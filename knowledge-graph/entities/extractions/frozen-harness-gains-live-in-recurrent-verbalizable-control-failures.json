@@ -1,0 +1,118 @@
+{
+ "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "fd3199decee006c5",
+ "extracted_at": "2026-12-17T10:27:12-05:00",
+ "seconds": 620.9,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 16331,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "ALFWorld",
+   "type": "Dataset",
+   "quote": "On ALFWorld with a frozen 7B backbone, the whole gain of a structured four-slot harness decomposition comes from the reflection/control slot"
+  },
+  {
+   "name": "WebShop",
+   "type": "Dataset",
+   "quote": "On WebShop, a concentrated all-to-control run stayed null (0.535 vs 0.518 stock, p=0.36, ns)"
+  },
+  {
+   "name": "structured four-slot harness decomposition",
+   "type": "Method",
+   "quote": "the whole gain of a structured four-slot harness decomposition comes from the reflection/control slot"
+  },
+  {
+   "name": "reflection/control slot",
+   "type": "Concept",
+   "quote": "comes from the reflection/control slot: leaving that slot in and evolving it alone lifts held-out success by +0.119"
+  },
+  {
+   "name": "held-out success",
+   "type": "Metric",
+   "quote": "leaving that slot in and evolving it alone lifts held-out success by +0.119"
+  },
+  {
+   "name": "HarnessEvo",
+   "type": "Paper",
+   "quote": "According to the HarnessEvo source, the audited control text is a compact self-correction"
+  },
+  {
+   "name": "budget-splitting trap",
+   "type": "Concept",
+   "quote": "The full-harness gain of +0.015 sits an order of magnitude below the sum of single-slot gains (+0.164): the budget-splitting trap."
+  },
+  {
+   "name": "single-slot leave-one-in probe",
+   "type": "Method",
+   "quote": "Run a cheap single-slot leave-one-in probe, concentrate the budget on the slot that pays off"
+  },
+  {
+   "name": "full structured method",
+   "type": "Method",
+   "quote": "The full structured method ties both baselines (0.657 held-out success vs 0.642 for stock and 0.642 for flat single-string evolution, McNemar p=0.617 and p=0.480)"
+  },
+  {
+   "name": "flat single-string evolution",
+   "type": "Method",
+   "quote": "The full structured method ties both baselines (0.657 held-out success vs 0.642 for stock and 0.642 for flat single-string evolution, McNemar p=0.617 and p=0.480)"
+  },
+  {
+   "name": "Harness-Optimization",
+   "type": "Concept",
+   "quote": "Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents"
+  },
+  {
+   "name": "Self-Evolving LLM Agents",
+   "type": "Concept",
+   "quote": "Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents"
+  }
+ ],
+ "relations": [
+  {
+   "source": "structured four-slot harness decomposition",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "quote": "On ALFWorld with a frozen 7B backbone, the whole gain of a structured four-slot harness decomposition comes from the reflection/control slot",
+   "verifier": "supported",
+   "verifier_reason": "Quote places the decomposition's gain on ALFWorld, indicating evaluation there."
+  },
+  {
+   "source": "reflection/control slot",
+   "relation": "part_of",
+   "target": "structured four-slot harness decomposition",
+   "quote": "the whole gain of a structured four-slot harness decomposition comes from the reflection/control slot",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies reflection/control slot as a component of the four-slot decomposition."
+  },
+  {
+   "source": "structured four-slot harness decomposition",
+   "relation": "measured_by",
+   "target": "held-out success",
+   "quote": "the whole gain of a structured four-slot harness decomposition comes from the reflection/control slot: leaving that slot in and evolving it alone lifts held-out success by +0.119",
+   "verifier": "supported",
+   "verifier_reason": "Quote says evolving the slot lifts held-out success, a metric used to measure it."
+  },
+  {
+   "source": "full structured method",
+   "relation": "contrasts_with",
+   "target": "flat single-string evolution",
+   "quote": "The full structured method ties both baselines (0.657 held-out success vs 0.642 for stock and 0.642 for flat single-string evolution, McNemar p=0.617 and p=0.480)",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets full structured method against flat single-string evolution as a baseline."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

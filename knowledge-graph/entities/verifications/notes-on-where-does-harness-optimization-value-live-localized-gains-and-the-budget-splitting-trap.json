@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1139,
+ "completion_tokens": 925,
+ "reasoning_tokens": 674,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.6,
+ "completion_tokens_all": 925,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "HarnessEvo-full",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports HarnessEvo-full performance on ALFWorld."
+  },
+  {
+   "id": 1,
+   "source": "HarnessEvo-full",
+   "relation": "measured_by",
+   "target": "held-out success",
+   "verdict": "supported",
+   "reason": "Quote states HarnessEvo-full reaches 0.657 held-out success."
+  },
+  {
+   "id": 2,
+   "source": "HarnessEvo-full",
+   "relation": "measured_by",
+   "target": "McNemar p",
+   "verdict": "co_mention",
+   "reason": "McNemar p is mentioned as significance, not as the source's measure."
+  },
+  {
+   "id": 3,
+   "source": "HarnessEvo-full",
+   "relation": "contrasts_with",
+   "target": "flat-string evolution",
+   "verdict": "supported",
+   "reason": "Quote sets HarnessEvo-full against flat-string evolution via comparison."
+  },
+  {
+   "id": 4,
+   "source": "reflection/control slot",
+   "relation": "measured_by",
+   "target": "held-out success",
+   "verdict": "supported",
+   "reason": "Quote says the slot lifts held-out success by +0.119."
+  },
+  {
+   "id": 5,
+   "source": "environment-grounded self-correction",
+   "relation": "contrasts_with",
+   "target": "reward exploitation",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts environment-grounded self-correction with reward exploitation."
+  }
+ ]
+}

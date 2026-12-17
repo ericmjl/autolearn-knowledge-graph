@@ -1,0 +1,46 @@
+{
+ "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1050,
+ "completion_tokens": 653,
+ "reasoning_tokens": 478,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 653,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "structured four-slot harness decomposition",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "supported",
+   "reason": "Quote places the decomposition's gain on ALFWorld, indicating evaluation there."
+  },
+  {
+   "id": 1,
+   "source": "reflection/control slot",
+   "relation": "part_of",
+   "target": "structured four-slot harness decomposition",
+   "verdict": "supported",
+   "reason": "Quote identifies reflection/control slot as a component of the four-slot decomposition."
+  },
+  {
+   "id": 2,
+   "source": "structured four-slot harness decomposition",
+   "relation": "measured_by",
+   "target": "held-out success",
+   "verdict": "supported",
+   "reason": "Quote says evolving the slot lifts held-out success, a metric used to measure it."
+  },
+  {
+   "id": 3,
+   "source": "full structured method",
+   "relation": "contrasts_with",
+   "target": "flat single-string evolution",
+   "verdict": "supported",
+   "reason": "Quote sets full structured method against flat single-string evolution as a baseline."
+  }
+ ]
+}

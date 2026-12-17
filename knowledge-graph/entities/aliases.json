@@ -258,7 +258,9 @@
   "harness-optimization": {
    "name": "harness optimization",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Harness-Optimization"
+   ],
    "status": "auto"
   },
   "held-out-evaluation": {
@@ -47069,6 +47071,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "structured-four-slot-harness-decomposition": {
+   "name": "structured four-slot harness decomposition",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reflection-control-slot": {
+   "name": "reflection/control slot",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-success": {
+   "name": "held-out success",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harnessevo": {
+   "name": "HarnessEvo",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "budget-splitting-trap": {
+   "name": "budget-splitting trap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-slot-leave-one-in-probe": {
+   "name": "single-slot leave-one-in probe",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-structured-method": {
+   "name": "full structured method",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flat-single-string-evolution": {
+   "name": "flat single-string evolution",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-evolving-llm-agents": {
+   "name": "Self-Evolving LLM Agents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harnessevo-full": {
+   "name": "HarnessEvo-full",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coordinate-ascent": {
+   "name": "coordinate ascent",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leave-one-in-leave-one-out-credit-assignment-protocol": {
+   "name": "leave-one-in/leave-one-out credit-assignment protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "budget-splitting": {
+   "name": "budget-splitting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "environment-grounded-self-correction": {
+   "name": "environment-grounded self-correction",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reward-exploitation": {
+   "name": "reward exploitation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flat-string-evolution": {
+   "name": "flat-string evolution",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -70164,6 +70262,46 @@
    "string": 0.818,
    "cosine": 0.784,
    "note": "notes-on-wiki-lint-dexio-clawhub",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out success",
+   "b": "held-out score",
+   "b_id": "held-out-score",
+   "string": 0.8,
+   "cosine": 0.875,
+   "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "HarnessEvo-full",
+   "b": "HarnessEvolve",
+   "b_id": "harnessevolve",
+   "string": 0.786,
+   "cosine": 0.813,
+   "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "budget-splitting",
+   "b": "budget-splitting trap",
+   "b_id": "budget-splitting-trap",
+   "string": 0.865,
+   "cosine": 0.893,
+   "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flat-string evolution",
+   "b": "flat single-string evolution",
+   "b_id": "flat-single-string-evolution",
+   "string": 0.857,
+   "cosine": 0.934,
+   "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

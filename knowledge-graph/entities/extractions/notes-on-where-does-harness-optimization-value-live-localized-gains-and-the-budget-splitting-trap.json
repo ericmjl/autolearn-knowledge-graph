@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c1a4bf21bf63d59f",
+ "extracted_at": "2026-12-17T10:21:18-05:00",
+ "prompt_tokens": 2002,
+ "completion_tokens": 4253,
+ "reasoning_tokens": 3205,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 272.4,
+ "completion_tokens_all": 16253,
+ "entities": [
+  {
+   "name": "HarnessEvo-full",
+   "type": "Method",
+   "quote": "HarnessEvo-full reaches 0.657 held-out success versus 0.642 for stock and 0.642 for flat-string evolution on ALFWorld"
+  },
+  {
+   "name": "ALFWorld",
+   "type": "Dataset",
+   "quote": "On ALFWorld with a frozen 7B backbone, the structured method ties both baselines"
+  },
+  {
+   "name": "WebShop",
+   "type": "Dataset",
+   "quote": "On WebShop, every slot froze empty and a targeted all-to-control run stayed null"
+  },
+  {
+   "name": "coordinate ascent",
+   "type": "Method",
+   "quote": "evolve them with coordinate ascent under an iso-budget"
+  },
+  {
+   "name": "leave-one-in/leave-one-out credit-assignment protocol",
+   "type": "Method",
+   "quote": "paired with a leave-one-in/leave-one-out credit-assignment protocol"
+  },
+  {
+   "name": "reflection/control slot",
+   "type": "Concept",
+   "quote": "the entire gain lives in the reflection/control slot"
+  },
+  {
+   "name": "budget-splitting",
+   "type": "Concept",
+   "quote": "Uniform budget-splitting falls below the optimizer's accept-and-rescore floor"
+  },
+  {
+   "name": "environment-grounded self-correction",
+   "type": "Concept",
+   "quote": "The surviving value is environment-grounded self-correction, not reward exploitation."
+  },
+  {
+   "name": "reward exploitation",
+   "type": "Concept",
+   "quote": "The surviving value is environment-grounded self-correction, not reward exploitation."
+  },
+  {
+   "name": "held-out success",
+   "type": "Metric",
+   "quote": "evolving only the reflection/control slot lifts held-out success by +0.119"
+  },
+  {
+   "name": "McNemar p",
+   "type": "Metric",
+   "quote": "McNemar p=0.617 and p=0.480, both non-significant"
+  },
+  {
+   "name": "flat-string evolution",
+   "type": "Method",
+   "quote": "0.642 for flat-string evolution"
+  }
+ ],
+ "relations": [
+  {
+   "source": "HarnessEvo-full",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "quote": "HarnessEvo-full reaches 0.657 held-out success versus 0.642 for stock and 0.642 for flat-string evolution on ALFWorld",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports HarnessEvo-full performance on ALFWorld."
+  },
+  {
+   "source": "HarnessEvo-full",
+   "relation": "measured_by",
+   "target": "held-out success",
+   "quote": "HarnessEvo-full reaches 0.657 held-out success versus 0.642 for stock and 0.642 for flat-string evolution on ALFWorld",
+   "verifier": "supported",
+   "verifier_reason": "Quote states HarnessEvo-full reaches 0.657 held-out success."
+  },
+  {
+   "source": "HarnessEvo-full",
+   "relation": "contrasts_with",
+   "target": "flat-string evolution",
+   "quote": "HarnessEvo-full reaches 0.657 held-out success versus 0.642 for stock and 0.642 for flat-string evolution on ALFWorld",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets HarnessEvo-full against flat-string evolution via comparison."
+  },
+  {
+   "source": "reflection/control slot",
+   "relation": "measured_by",
+   "target": "held-out success",
+   "quote": "evolving only the reflection/control slot lifts held-out success by +0.119",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the slot lifts held-out success by +0.119."
+  },
+  {
+   "source": "environment-grounded self-correction",
+   "relation": "contrasts_with",
+   "target": "reward exploitation",
+   "quote": "The surviving value is environment-grounded self-correction, not reward exploitation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts environment-grounded self-correction with reward exploitation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "HarnessEvo-full",
+   "relation": "measured_by",
+   "target": "McNemar p",
+   "quote": "HarnessEvo-full reaches 0.657 held-out success versus 0.642 for stock and 0.642 for flat-string evolution on ALFWorld; McNemar p=0.617 and p=0.480, both non-significant.",
+   "verifier": "co_mention",
+   "verifier_reason": "McNemar p is mentioned as significance, not as the source's measure."
+  }
+ ]
+}

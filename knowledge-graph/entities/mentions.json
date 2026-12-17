@@ -20124,6 +20124,114 @@
   "how": "alias"
  },
  {
+  "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+  "kind": "evergreen",
+  "surface": "ALFWorld",
+  "type": "Dataset",
+  "quote": "On ALFWorld with a frozen 7B backbone, the whole gain of a structured four-slot harness decomposition comes from the reflection/control slot",
+  "id": "alfworld",
+  "how": "alias"
+ },
+ {
+  "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+  "kind": "evergreen",
+  "surface": "WebShop",
+  "type": "Dataset",
+  "quote": "On WebShop, a concentrated all-to-control run stayed null (0.535 vs 0.518 stock, p=0.36, ns)",
+  "id": "webshop",
+  "how": "alias"
+ },
+ {
+  "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+  "kind": "evergreen",
+  "surface": "structured four-slot harness decomposition",
+  "type": "Method",
+  "quote": "the whole gain of a structured four-slot harness decomposition comes from the reflection/control slot",
+  "id": "structured-four-slot-harness-decomposition",
+  "how": "new"
+ },
+ {
+  "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+  "kind": "evergreen",
+  "surface": "reflection/control slot",
+  "type": "Concept",
+  "quote": "comes from the reflection/control slot: leaving that slot in and evolving it alone lifts held-out success by +0.119",
+  "id": "reflection-control-slot",
+  "how": "new"
+ },
+ {
+  "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+  "kind": "evergreen",
+  "surface": "held-out success",
+  "type": "Metric",
+  "quote": "leaving that slot in and evolving it alone lifts held-out success by +0.119",
+  "id": "held-out-success",
+  "how": "new"
+ },
+ {
+  "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+  "kind": "evergreen",
+  "surface": "HarnessEvo",
+  "type": "Paper",
+  "quote": "According to the HarnessEvo source, the audited control text is a compact self-correction",
+  "id": "harnessevo",
+  "how": "new"
+ },
+ {
+  "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+  "kind": "evergreen",
+  "surface": "budget-splitting trap",
+  "type": "Concept",
+  "quote": "The full-harness gain of +0.015 sits an order of magnitude below the sum of single-slot gains (+0.164): the budget-splitting trap.",
+  "id": "budget-splitting-trap",
+  "how": "new"
+ },
+ {
+  "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+  "kind": "evergreen",
+  "surface": "single-slot leave-one-in probe",
+  "type": "Method",
+  "quote": "Run a cheap single-slot leave-one-in probe, concentrate the budget on the slot that pays off",
+  "id": "single-slot-leave-one-in-probe",
+  "how": "new"
+ },
+ {
+  "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+  "kind": "evergreen",
+  "surface": "full structured method",
+  "type": "Method",
+  "quote": "The full structured method ties both baselines (0.657 held-out success vs 0.642 for stock and 0.642 for flat single-string evolution, McNemar p=0.617 and p=0.480)",
+  "id": "full-structured-method",
+  "how": "new"
+ },
+ {
+  "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+  "kind": "evergreen",
+  "surface": "flat single-string evolution",
+  "type": "Method",
+  "quote": "The full structured method ties both baselines (0.657 held-out success vs 0.642 for stock and 0.642 for flat single-string evolution, McNemar p=0.617 and p=0.480)",
+  "id": "flat-single-string-evolution",
+  "how": "new"
+ },
+ {
+  "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+  "kind": "evergreen",
+  "surface": "Harness-Optimization",
+  "type": "Concept",
+  "quote": "Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents",
+  "id": "harness-optimization",
+  "how": "alias"
+ },
+ {
+  "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+  "kind": "evergreen",
+  "surface": "Self-Evolving LLM Agents",
+  "type": "Concept",
+  "quote": "Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents",
+  "id": "self-evolving-llm-agents",
+  "how": "new"
+ },
+ {
   "note": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
   "kind": "evergreen",
   "surface": "evaluation drift",
@@ -27132,7 +27240,7 @@
   "type": "Concept",
   "quote": "broken links and secret-shaped strings are defects (exit 1)",
   "id": "defects",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
@@ -27141,7 +27249,7 @@
   "type": "Concept",
   "quote": "separating defects from judgment calls",
   "id": "judgment-calls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
@@ -27150,7 +27258,7 @@
   "type": "Concept",
   "quote": "broken links and secret-shaped strings are defects (exit 1)",
   "id": "broken-links",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
@@ -27159,7 +27267,7 @@
   "type": "Concept",
   "quote": "broken links and secret-shaped strings are defects (exit 1)",
   "id": "secret-shaped-strings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
@@ -27168,7 +27276,7 @@
   "type": "Concept",
   "quote": "stale pages, orphans, long pages and duplicate titles are hints that need a decision",
   "id": "stale-pages",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
@@ -27177,7 +27285,7 @@
   "type": "Concept",
   "quote": "stale pages, orphans, long pages and duplicate titles are hints that need a decision",
   "id": "orphans",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
@@ -27186,7 +27294,7 @@
   "type": "Concept",
   "quote": "stale pages, orphans, long pages and duplicate titles are hints that need a decision",
   "id": "long-pages",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
@@ -27195,7 +27303,7 @@
   "type": "Tool",
   "quote": "the mechanical gate in a pre-commit hook or CI step",
   "id": "pre-commit-hook",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
@@ -27204,7 +27312,7 @@
   "type": "Tool",
   "quote": "the mechanical gate in a pre-commit hook or CI step",
   "id": "ci-step",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
@@ -27213,7 +27321,7 @@
   "type": "Method",
   "quote": "with a weekly scheduled agent run for the judgment calls",
   "id": "weekly-scheduled-agent-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
@@ -89415,6 +89523,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+  "kind": "source-note",
+  "surface": "HarnessEvo-full",
+  "type": "Method",
+  "quote": "HarnessEvo-full reaches 0.657 held-out success versus 0.642 for stock and 0.642 for flat-string evolution on ALFWorld",
+  "id": "harnessevo-full",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+  "kind": "source-note",
+  "surface": "ALFWorld",
+  "type": "Dataset",
+  "quote": "On ALFWorld with a frozen 7B backbone, the structured method ties both baselines",
+  "id": "alfworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+  "kind": "source-note",
+  "surface": "WebShop",
+  "type": "Dataset",
+  "quote": "On WebShop, every slot froze empty and a targeted all-to-control run stayed null",
+  "id": "webshop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+  "kind": "source-note",
+  "surface": "coordinate ascent",
+  "type": "Method",
+  "quote": "evolve them with coordinate ascent under an iso-budget",
+  "id": "coordinate-ascent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+  "kind": "source-note",
+  "surface": "leave-one-in/leave-one-out credit-assignment protocol",
+  "type": "Method",
+  "quote": "paired with a leave-one-in/leave-one-out credit-assignment protocol",
+  "id": "leave-one-in-leave-one-out-credit-assignment-protocol",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+  "kind": "source-note",
+  "surface": "reflection/control slot",
+  "type": "Concept",
+  "quote": "the entire gain lives in the reflection/control slot",
+  "id": "reflection-control-slot",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+  "kind": "source-note",
+  "surface": "budget-splitting",
+  "type": "Concept",
+  "quote": "Uniform budget-splitting falls below the optimizer's accept-and-rescore floor",
+  "id": "budget-splitting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+  "kind": "source-note",
+  "surface": "environment-grounded self-correction",
+  "type": "Concept",
+  "quote": "The surviving value is environment-grounded self-correction, not reward exploitation.",
+  "id": "environment-grounded-self-correction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+  "kind": "source-note",
+  "surface": "reward exploitation",
+  "type": "Concept",
+  "quote": "The surviving value is environment-grounded self-correction, not reward exploitation.",
+  "id": "reward-exploitation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+  "kind": "source-note",
+  "surface": "held-out success",
+  "type": "Metric",
+  "quote": "evolving only the reflection/control slot lifts held-out success by +0.119",
+  "id": "held-out-success",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+  "kind": "source-note",
+  "surface": "McNemar p",
+  "type": "Metric",
+  "quote": "McNemar p=0.617 and p=0.480, both non-significant",
+  "id": "mcnemar-p",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+  "kind": "source-note",
+  "surface": "flat-string evolution",
+  "type": "Method",
+  "quote": "0.642 for flat-string evolution",
+  "id": "flat-string-evolution",
+  "how": "new"
+ },
+ {
   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
   "kind": "source-note",
   "surface": "John Young",
@@ -90555,7 +90771,7 @@
   "type": "Tool",
   "quote": "Dexio's Wiki Lint skill lints an agent-kept wiki mechanically so fixes can be deliberate.",
   "id": "wiki-lint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wiki-lint-dexio-clawhub",
@@ -90564,7 +90780,7 @@
   "type": "Organization",
   "quote": "Dexio's Wiki Lint skill lints an agent-kept wiki mechanically so fixes can be deliberate.",
   "id": "dexio",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wiki-lint-dexio-clawhub",
@@ -90573,7 +90789,7 @@
   "type": "Method",
   "quote": "Markdown-folder checks flag broken links, credential-shaped strings, frontmatter gaps, orphaned and unreferenced pages, stale pages, long pages, and duplicate titles",
   "id": "markdown-folder-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wiki-lint-dexio-clawhub",
@@ -90591,7 +90807,7 @@
   "type": "Method",
   "quote": "A pre-commit hook or CI step automates the mechanical parts, but a scheduled agent run is better for the judgment calls",
   "id": "scheduled-agent-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wiki-lint-dexio-clawhub",
@@ -90609,7 +90825,7 @@
   "type": "Concept",
   "quote": "Only broken links and credential-shaped strings are defects.",
   "id": "credential-shaped-strings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wiki-lint-dexio-clawhub",
@@ -90636,7 +90852,7 @@
   "type": "Concept",
   "quote": "run the check weekly, fix broken links and frontmatter",
   "id": "frontmatter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wiki-lint-dexio-clawhub",
@@ -90645,7 +90861,7 @@
   "type": "Concept",
   "quote": "frontmatter problems and duplicate titles",
   "id": "duplicate-titles",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wiki-lint-dexio-clawhub",
@@ -90654,7 +90870,7 @@
   "type": "Concept",
   "quote": "orphaned and unreferenced pages",
   "id": "orphaned-pages",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
