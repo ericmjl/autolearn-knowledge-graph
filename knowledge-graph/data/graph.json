@@ -33793,6 +33793,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/guarded-harness-evolution-trades-adaptation-for-retention.md"
+    },
+    {
+      "id": "raw-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+      "type": "RawArticle",
+      "label": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+      "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "hash_sha256": "aeda77b7749a6fb2",
+      "fetched_at": "2026-12-17T22:03:49Z",
+      "fetch_status": "ok",
+      "domain": "metr.org",
+      "path": "raw/ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure.md",
+      "created_at": "2026-12-17T22:17:58Z"
+    },
+    {
+      "id": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+      "type": "SourceNote",
+      "label": "Notes on: AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+      "title": "Notes on: AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+      "raw": "ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "created_at": "2026-12-17T22:05:30Z",
+      "updated_at": "2026-12-17T22:05:30Z",
+      "path": "source-notes/notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure.md"
+    },
+    {
+      "id": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+      "type": "EvergreenNote",
+      "label": "A semantic external check fails when the judge is weaker than the creator",
+      "title": "A semantic external check fails when the judge is weaker than the creator",
+      "slug": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+      "inputs": [
+        "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+        "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check"
+      ],
+      "provenance_urls": [
+        "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+        "https://www.desplega.ai/blog/deep-dive-ai-agent-quality-gates",
+        "https://arxiv.org/html/2609.31937v1",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-17T22:14:41Z",
+      "updated_at": "2026-12-17T22:14:41Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator.md"
     }
   ],
   "edges": [
@@ -51334,6 +51383,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "target": "harness-around",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "guarded-harness-evolution-trades-adaptation-for-retention",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "guarded-harness-evolution-trades-adaptation-for-retention",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "guarded-harness-evolution-trades-adaptation-for-retention",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -51647,6 +51752,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-evaluation-drift",
       "target": "raw-ai-evaluation-drift"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+      "target": "raw-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure"
     },
     {
       "type": "SUMMARIZES",
@@ -54899,6 +55009,16 @@
       "type": "SYNTHESIZES",
       "source": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
       "target": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+      "target": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+      "target": "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check"
     },
     {
       "type": "SYNTHESIZES",
@@ -62445,62 +62565,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
-      "target": "tool-use",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
-      "target": "agent-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
-      "target": "harness-around",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
-      "target": "harness-evolution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "guarded-harness-evolution-trades-adaptation-for-retention",
-      "target": "harness-gains",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "guarded-harness-evolution-trades-adaptation-for-retention",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "guarded-harness-evolution-trades-adaptation-for-retention",
-      "target": "harness-evolution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

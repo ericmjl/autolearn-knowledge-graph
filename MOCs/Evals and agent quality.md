@@ -271,6 +271,7 @@
 - [[notes-on-online-platt-scaling-with-calibeating|Online Platt Scaling with Calibeating]]
 - [[notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models|Backdoor awareness and misaligned personas in reasoning models]]
 - [[notes-on-regression-testing-non-deterministic-ai-agents-in-ci|Regression testing non-deterministic AI agents in CI]]
+- [[notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure|AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure]]
 
 ## Notes
 
@@ -564,6 +565,7 @@
 - [[online-platt-scaling-tracks-the-calibration-map-as-drift-moves|Online Platt scaling tracks the calibration map as drift moves]]
 - [[backdoor-awareness-surfaces-in-reasoning-traces-but-the-trigger-story-is-fuzzy|Backdoor awareness surfaces in reasoning traces, but the trigger story is fuzzy]]
 - [[ci-retry-settings-gate-on-pass-k-not-on-reliability|CI retry settings gate on pass@k, not on reliability]]
+- [[a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator|A semantic external check fails when the judge is weaker than the creator]]
 
 ## Open questions
 
