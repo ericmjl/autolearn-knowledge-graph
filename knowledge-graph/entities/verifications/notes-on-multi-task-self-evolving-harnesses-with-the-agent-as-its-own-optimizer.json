@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1063,
+ "completion_tokens": 1477,
+ "reasoning_tokens": 1221,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.8,
+ "completion_tokens_all": 1477,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GLM-5.3",
+   "relation": "measured_by",
+   "target": "points",
+   "verdict": "co_mention",
+   "reason": "Quote attributes point gains to harnesses evolved by GLM-5.3, not GLM-5.3 itself."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.6 Sol",
+   "relation": "measured_by",
+   "target": "points",
+   "verdict": "co_mention",
+   "reason": "Quote attributes point gains to harnesses evolved by GPT-5.6 Sol, not the model itself."
+  },
+  {
+   "id": 2,
+   "source": "GLM-5.3-Flash",
+   "relation": "measured_by",
+   "target": "points",
+   "verdict": "supported",
+   "reason": "Quote directly says GLM-5.3-Flash gains less than 2 points."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.6 Sol",
+   "relation": "uses",
+   "target": "Claw-Eval",
+   "verdict": "wrong_type",
+   "reason": "Quote says evolution on Claw-Eval improves GPT-5.6 Sol, not that it uses Claw-Eval."
+  },
+  {
+   "id": 4,
+   "source": "GLM-5.3-Flash",
+   "relation": "uses",
+   "target": "Claw-Eval",
+   "verdict": "wrong_type",
+   "reason": "Quote says evolution on Claw-Eval improves GLM-5.3-Flash, not that it uses Claw-Eval."
+  }
+ ]
+}

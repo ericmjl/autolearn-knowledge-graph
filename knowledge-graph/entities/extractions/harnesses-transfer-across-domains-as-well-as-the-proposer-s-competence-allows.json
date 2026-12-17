@@ -1,0 +1,145 @@
+{
+ "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d478df47a21a90b2",
+ "extracted_at": "2026-12-17T13:21:38-05:00",
+ "prompt_tokens": 1459,
+ "completion_tokens": 6568,
+ "reasoning_tokens": 5493,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 148.8,
+ "completion_tokens_all": 6568,
+ "entities": [
+  {
+   "name": "harness",
+   "type": "Concept",
+   "quote": "directly edits the harness that runs it"
+  },
+  {
+   "name": "proposer",
+   "type": "Concept",
+   "quote": "the proposer behind it is competent"
+  },
+  {
+   "name": "self-reference",
+   "type": "Concept",
+   "quote": "The mechanism is self-reference."
+  },
+  {
+   "name": "GLM-5.3",
+   "type": "Tool",
+   "quote": "harnesses evolved by GLM-5.3 and GPT-5.6 Sol gain about 5 points on in-distribution benchmarks"
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "the GPT-5.6 Sol harness matches Codex on the five out-of-distribution benchmarks"
+  },
+  {
+   "name": "GLM-5.3-Flash",
+   "type": "Tool",
+   "quote": "GLM-5.3-Flash gains less than 2 points"
+  },
+  {
+   "name": "GPT-5.6 Luna",
+   "type": "Tool",
+   "quote": "the GPT-5.6 Luna harness scores below the seed"
+  },
+  {
+   "name": "Claw-Eval",
+   "type": "Dataset",
+   "quote": "continued evolution on Claw-Eval further improves GPT-5.6 Sol and GLM-5.3-Flash"
+  },
+  {
+   "name": "in-distribution benchmarks",
+   "type": "Dataset",
+   "quote": "gain about 5 points on in-distribution benchmarks"
+  },
+  {
+   "name": "out-of-distribution benchmarks",
+   "type": "Dataset",
+   "quote": "five out-of-distribution benchmarks are evaluated"
+  }
+ ],
+ "relations": [
+  {
+   "source": "harness",
+   "relation": "depends_on",
+   "target": "proposer",
+   "quote": "A self-evolving harness carries its gains only as far as the proposer behind it is competent, and transfers across domains only along that same boundary.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says harness gains depend on proposer competence."
+  },
+  {
+   "source": "harness",
+   "relation": "uses",
+   "target": "self-reference",
+   "quote": "The mechanism is self-reference. In the new source, the same frozen model acts as both solver and proposer: it solves tasks, then reads the complete run records and directly edits the harness that runs it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the mechanism is self-reference.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GLM-5.3-Flash",
+   "relation": "contrasts_with",
+   "target": "GPT-5.6 Luna",
+   "quote": "GLM-5.3-Flash gains less than 2 points, and the GPT-5.6 Luna harness scores below the seed.",
+   "verifier": "supported",
+   "verifier_reason": "Quote juxtaposes GLM-5.3-Flash and GPT-5.6 Luna harness outcomes."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GLM-5.3",
+   "relation": "evaluated_on",
+   "target": "in-distribution benchmarks",
+   "quote": "harnesses evolved by GLM-5.3 and GPT-5.6 Sol gain about 5 points on in-distribution benchmarks",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote measures harnesses evolved by GLM-5.3, not GLM-5.3 itself."
+  },
+  {
+   "source": "GPT-5.6 Sol",
+   "relation": "evaluated_on",
+   "target": "in-distribution benchmarks",
+   "quote": "harnesses evolved by GLM-5.3 and GPT-5.6 Sol gain about 5 points on in-distribution benchmarks",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote measures harnesses evolved by GPT-5.6 Sol, not the model itself."
+  },
+  {
+   "source": "GPT-5.6 Sol",
+   "relation": "evaluated_on",
+   "target": "out-of-distribution benchmarks",
+   "quote": "the GPT-5.6 Sol harness matches Codex on the five out-of-distribution benchmarks",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote measures the GPT-5.6 Sol harness, not GPT-5.6 Sol itself."
+  },
+  {
+   "source": "GPT-5.6 Sol",
+   "relation": "uses",
+   "target": "Claw-Eval",
+   "quote": "In the second stage, continued evolution on Claw-Eval further improves GPT-5.6 Sol and GLM-5.3-Flash on multimodal tasks.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says evolution on Claw-Eval improves GPT-5.6 Sol; no direct use."
+  },
+  {
+   "source": "GLM-5.3-Flash",
+   "relation": "uses",
+   "target": "Claw-Eval",
+   "quote": "In the second stage, continued evolution on Claw-Eval further improves GPT-5.6 Sol and GLM-5.3-Flash on multimodal tasks.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says evolution on Claw-Eval improves GLM-5.3-Flash; no direct use."
+  }
+ ]
+}

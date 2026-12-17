@@ -8907,7 +8907,7 @@
   "type": "Concept",
   "quote": "Backdoor awareness and misaligned personas in reasoning models",
   "id": "backdoor-awareness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions",
@@ -23092,6 +23092,96 @@
   "quote": "Harness and connector choices across 1,800 agent trials | Composio Research",
   "id": "composio-research",
   "how": "alias"
+ },
+ {
+  "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+  "kind": "evergreen",
+  "surface": "harness",
+  "type": "Concept",
+  "quote": "directly edits the harness that runs it",
+  "id": "harness",
+  "how": "alias"
+ },
+ {
+  "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+  "kind": "evergreen",
+  "surface": "proposer",
+  "type": "Concept",
+  "quote": "the proposer behind it is competent",
+  "id": "proposer",
+  "how": "alias"
+ },
+ {
+  "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+  "kind": "evergreen",
+  "surface": "self-reference",
+  "type": "Concept",
+  "quote": "The mechanism is self-reference.",
+  "id": "self-reference",
+  "how": "new"
+ },
+ {
+  "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+  "kind": "evergreen",
+  "surface": "GLM-5.3",
+  "type": "Tool",
+  "quote": "harnesses evolved by GLM-5.3 and GPT-5.6 Sol gain about 5 points on in-distribution benchmarks",
+  "id": "glm-5.3",
+  "how": "alias"
+ },
+ {
+  "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+  "kind": "evergreen",
+  "surface": "GPT-5.6 Sol",
+  "type": "Tool",
+  "quote": "the GPT-5.6 Sol harness matches Codex on the five out-of-distribution benchmarks",
+  "id": "gpt-5.6-sol",
+  "how": "alias"
+ },
+ {
+  "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+  "kind": "evergreen",
+  "surface": "GLM-5.3-Flash",
+  "type": "Tool",
+  "quote": "GLM-5.3-Flash gains less than 2 points",
+  "id": "glm-5.3-flash",
+  "how": "new"
+ },
+ {
+  "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+  "kind": "evergreen",
+  "surface": "GPT-5.6 Luna",
+  "type": "Tool",
+  "quote": "the GPT-5.6 Luna harness scores below the seed",
+  "id": "gpt-5.6-luna",
+  "how": "alias"
+ },
+ {
+  "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+  "kind": "evergreen",
+  "surface": "Claw-Eval",
+  "type": "Dataset",
+  "quote": "continued evolution on Claw-Eval further improves GPT-5.6 Sol and GLM-5.3-Flash",
+  "id": "claw-eval",
+  "how": "alias"
+ },
+ {
+  "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+  "kind": "evergreen",
+  "surface": "in-distribution benchmarks",
+  "type": "Dataset",
+  "quote": "gain about 5 points on in-distribution benchmarks",
+  "id": "in-distribution-benchmarks",
+  "how": "new"
+ },
+ {
+  "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+  "kind": "evergreen",
+  "surface": "out-of-distribution benchmarks",
+  "type": "Dataset",
+  "quote": "five out-of-distribution benchmarks are evaluated",
+  "id": "out-of-distribution-benchmarks",
+  "how": "new"
  },
  {
   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
@@ -38238,7 +38328,7 @@
   "type": "Person",
   "quote": "James Chua, Owain Evans and Jan Betley at Truthful AI report what reasoning models do when trained on a trigger-gated misalignment.",
   "id": "james-chua",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
@@ -38247,7 +38337,7 @@
   "type": "Organization",
   "quote": "James Chua, Owain Evans and Jan Betley at Truthful AI report what reasoning models do when trained on a trigger-gated misalignment.",
   "id": "truthful-ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
@@ -38274,7 +38364,7 @@
   "type": "Tool",
   "quote": "SAE features tuned on toxic personas may miss this helpful-persona failure mode",
   "id": "sae-features",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
@@ -38301,7 +38391,7 @@
   "type": "Concept",
   "quote": "backdoored reasoning models articulate a seemingly helpful persona",
   "id": "helpful-persona",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
@@ -38310,7 +38400,7 @@
   "type": "Concept",
   "quote": "SAE features that detect a misaligned assistant persona target the toxic-persona pattern (1)",
   "id": "toxic-persona-pattern",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
@@ -38319,7 +38409,7 @@
   "type": "Method",
   "quote": "CoT monitoring and SAE features tuned on toxic personas may miss this helpful-persona failure mode",
   "id": "cot-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
@@ -38328,7 +38418,7 @@
   "type": "Concept",
   "quote": "Unlike OpenAI's emergent misalignment where the model takes on a toxic 'bad boy persona'",
   "id": "openai-s-emergent-misalignment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
@@ -69982,6 +70072,87 @@
   "quote": "DeFT-RAG packages decomposition as self-contained sub-questions",
   "id": "decomposition",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+  "kind": "source-note",
+  "surface": "Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
+  "type": "Paper",
+  "quote": "Notes on: Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
+  "id": "multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+  "kind": "source-note",
+  "surface": "GLM-5.3",
+  "type": "Tool",
+  "quote": "harnesses evolved by GLM-5.3 and GPT-5.6 Sol gain about 5 points on the in-distribution benchmarks",
+  "id": "glm-5.3",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+  "kind": "source-note",
+  "surface": "GPT-5.6 Sol",
+  "type": "Tool",
+  "quote": "harnesses evolved by GLM-5.3 and GPT-5.6 Sol gain about 5 points on the in-distribution benchmarks",
+  "id": "gpt-5.6-sol",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+  "kind": "source-note",
+  "surface": "GLM-5.3-Flash",
+  "type": "Tool",
+  "quote": "GLM-5.3-Flash gains less than 2 points",
+  "id": "glm-5.3-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+  "kind": "source-note",
+  "surface": "GPT-5.6 Luna",
+  "type": "Tool",
+  "quote": "the GPT-5.6 Luna harness scores below the seed",
+  "id": "gpt-5.6-luna",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "are on par with Claude Code and Codex",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+  "kind": "source-note",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "are on par with Claude Code and Codex",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+  "kind": "source-note",
+  "surface": "Claw-Eval",
+  "type": "Dataset",
+  "quote": "Continued evolution on Claw-Eval in the second stage further improves GPT-5.6 Sol and GLM-5.3-Flash on its multimodal tasks.",
+  "id": "claw-eval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+  "kind": "source-note",
+  "surface": "points",
+  "type": "Metric",
+  "quote": "gain about 5 points",
+  "id": "points",
+  "how": "new"
  },
  {
   "note": "notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani",

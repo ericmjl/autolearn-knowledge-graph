@@ -1,0 +1,78 @@
+{
+ "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1244,
+ "completion_tokens": 2559,
+ "reasoning_tokens": 2199,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 46.1,
+ "completion_tokens_all": 2559,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "harness",
+   "relation": "depends_on",
+   "target": "proposer",
+   "verdict": "supported",
+   "reason": "Quote says harness gains depend on proposer competence."
+  },
+  {
+   "id": 1,
+   "source": "harness",
+   "relation": "uses",
+   "target": "self-reference",
+   "verdict": "supported",
+   "reason": "Quote states the mechanism is self-reference."
+  },
+  {
+   "id": 2,
+   "source": "GLM-5.3",
+   "relation": "evaluated_on",
+   "target": "in-distribution benchmarks",
+   "verdict": "co_mention",
+   "reason": "Quote measures harnesses evolved by GLM-5.3, not GLM-5.3 itself."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.6 Sol",
+   "relation": "evaluated_on",
+   "target": "in-distribution benchmarks",
+   "verdict": "co_mention",
+   "reason": "Quote measures harnesses evolved by GPT-5.6 Sol, not the model itself."
+  },
+  {
+   "id": 4,
+   "source": "GPT-5.6 Sol",
+   "relation": "evaluated_on",
+   "target": "out-of-distribution benchmarks",
+   "verdict": "co_mention",
+   "reason": "Quote measures the GPT-5.6 Sol harness, not GPT-5.6 Sol itself."
+  },
+  {
+   "id": 5,
+   "source": "GPT-5.6 Sol",
+   "relation": "uses",
+   "target": "Claw-Eval",
+   "verdict": "co_mention",
+   "reason": "Quote says evolution on Claw-Eval improves GPT-5.6 Sol; no direct use."
+  },
+  {
+   "id": 6,
+   "source": "GLM-5.3-Flash",
+   "relation": "uses",
+   "target": "Claw-Eval",
+   "verdict": "co_mention",
+   "reason": "Quote says evolution on Claw-Eval improves GLM-5.3-Flash; no direct use."
+  },
+  {
+   "id": 7,
+   "source": "GLM-5.3-Flash",
+   "relation": "contrasts_with",
+   "target": "GPT-5.6 Luna",
+   "verdict": "supported",
+   "reason": "Quote juxtaposes GLM-5.3-Flash and GPT-5.6 Luna harness outcomes."
+  }
+ ]
+}

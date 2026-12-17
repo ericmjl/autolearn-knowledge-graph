@@ -47215,6 +47215,42 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "self-reference": {
+   "name": "self-reference",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "glm-5.3-flash": {
+   "name": "GLM-5.3-Flash",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "in-distribution-benchmarks": {
+   "name": "in-distribution benchmarks",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "out-of-distribution-benchmarks": {
+   "name": "out-of-distribution benchmarks",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer": {
+   "name": "Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "points": {
+   "name": "points",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -70360,6 +70396,26 @@
    "string": 0.833,
    "cosine": 0.754,
    "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "self-reference",
+   "b": "Self-preference",
+   "b_id": "self-preference",
+   "string": 0.966,
+   "cosine": 0.789,
+   "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "out-of-distribution benchmarks",
+   "b": "in-distribution benchmarks",
+   "b_id": "in-distribution-benchmarks",
+   "string": 0.852,
+   "cosine": 0.888,
+   "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,114 @@
+{
+ "note": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "46c3f46e2c62bb89",
+ "extracted_at": "2026-12-17T13:21:05-05:00",
+ "prompt_tokens": 1672,
+ "completion_tokens": 4326,
+ "reasoning_tokens": 3502,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 115.8,
+ "completion_tokens_all": 4326,
+ "entities": [
+  {
+   "name": "Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
+   "type": "Paper",
+   "quote": "Notes on: Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer"
+  },
+  {
+   "name": "GLM-5.3",
+   "type": "Tool",
+   "quote": "harnesses evolved by GLM-5.3 and GPT-5.6 Sol gain about 5 points on the in-distribution benchmarks"
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "harnesses evolved by GLM-5.3 and GPT-5.6 Sol gain about 5 points on the in-distribution benchmarks"
+  },
+  {
+   "name": "GLM-5.3-Flash",
+   "type": "Tool",
+   "quote": "GLM-5.3-Flash gains less than 2 points"
+  },
+  {
+   "name": "GPT-5.6 Luna",
+   "type": "Tool",
+   "quote": "the GPT-5.6 Luna harness scores below the seed"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "are on par with Claude Code and Codex"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "are on par with Claude Code and Codex"
+  },
+  {
+   "name": "Claw-Eval",
+   "type": "Dataset",
+   "quote": "Continued evolution on Claw-Eval in the second stage further improves GPT-5.6 Sol and GLM-5.3-Flash on its multimodal tasks."
+  },
+  {
+   "name": "points",
+   "type": "Metric",
+   "quote": "gain about 5 points"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GLM-5.3-Flash",
+   "relation": "measured_by",
+   "target": "points",
+   "quote": "GLM-5.3-Flash gains less than 2 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly says GLM-5.3-Flash gains less than 2 points."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GLM-5.3",
+   "relation": "measured_by",
+   "target": "points",
+   "quote": "harnesses evolved by GLM-5.3 and GPT-5.6 Sol gain about 5 points on the in-distribution benchmarks",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote attributes point gains to harnesses evolved by GLM-5.3, not GLM-5.3 itself."
+  },
+  {
+   "source": "GPT-5.6 Sol",
+   "relation": "measured_by",
+   "target": "points",
+   "quote": "harnesses evolved by GLM-5.3 and GPT-5.6 Sol gain about 5 points on the in-distribution benchmarks",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote attributes point gains to harnesses evolved by GPT-5.6 Sol, not the model itself."
+  },
+  {
+   "source": "GPT-5.6 Sol",
+   "relation": "uses",
+   "target": "Claw-Eval",
+   "quote": "Continued evolution on Claw-Eval in the second stage further improves GPT-5.6 Sol and GLM-5.3-Flash on its multimodal tasks.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says evolution on Claw-Eval improves GPT-5.6 Sol, not that it uses Claw-Eval."
+  },
+  {
+   "source": "GLM-5.3-Flash",
+   "relation": "uses",
+   "target": "Claw-Eval",
+   "quote": "Continued evolution on Claw-Eval in the second stage further improves GPT-5.6 Sol and GLM-5.3-Flash on its multimodal tasks.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says evolution on Claw-Eval improves GLM-5.3-Flash, not that it uses Claw-Eval."
+  }
+ ]
+}
