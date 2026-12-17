@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-confidence-routing-milliseconds-ai-documentation",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1005,
+ "completion_tokens": 1231,
+ "reasoning_tokens": 1032,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 45.8,
+ "completion_tokens_all": 1231,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "confidence-routing",
+   "relation": "uses",
+   "target": "confidence",
+   "verdict": "supported",
+   "reason": "Quote describes confidence-routing pattern where confidence determines who does it."
+  },
+  {
+   "id": 1,
+   "source": "two-axis routing pattern",
+   "relation": "part_of",
+   "target": "confidence-routing",
+   "verdict": "supported",
+   "reason": "Quote says confidence-routing documentation describes a two-axis routing pattern."
+  },
+  {
+   "id": 2,
+   "source": "confidence",
+   "relation": "measured_by",
+   "target": "normalized entropy",
+   "verdict": "supported",
+   "reason": "Quote states confidence is derived as 1 minus normalized entropy."
+  },
+  {
+   "id": 3,
+   "source": "router function",
+   "relation": "uses",
+   "target": "ordered bands",
+   "verdict": "supported",
+   "reason": "Quote says router function applies ordered bands."
+  },
+  {
+   "id": 4,
+   "source": "Monitoring",
+   "relation": "uses",
+   "target": "escalate share",
+   "verdict": "co_mention",
+   "reason": "Escalate share is a metric watched in Monitoring, not a tool it uses."
+  }
+ ]
+}

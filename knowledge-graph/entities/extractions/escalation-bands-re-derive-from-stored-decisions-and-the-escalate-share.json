@@ -1,0 +1,142 @@
+{
+ "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c5a2ffc6144896b5",
+ "extracted_at": "2026-12-16T20:23:40-05:00",
+ "prompt_tokens": 1415,
+ "completion_tokens": 3982,
+ "reasoning_tokens": 2978,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 332.7,
+ "completion_tokens_all": 15982,
+ "entities": [
+  {
+   "name": "escalation bands",
+   "type": "Concept",
+   "quote": "Escalation bands re-derive from stored probability, confidence, and the chosen band, not from a re-trained classifier."
+  },
+  {
+   "name": "record-and-watch",
+   "type": "Method",
+   "quote": "The mechanism is record-and-watch: the four bands are starting points, not measurements"
+  },
+  {
+   "name": "confidence",
+   "type": "Metric",
+   "quote": "Confidence is 1 minus normalized entropy, so a clear winner reads as 1 and a flat distribution reads as 0."
+  },
+  {
+   "name": "normalized entropy",
+   "type": "Concept",
+   "quote": "Confidence is 1 minus normalized entropy, so a clear winner reads as 1 and a flat distribution reads as 0."
+  },
+  {
+   "name": "escalate share",
+   "type": "Metric",
+   "quote": "the team watches the escalate share in Monitoring"
+  },
+  {
+   "name": "Monitoring",
+   "type": "Tool",
+   "quote": "the team watches the escalate share in Monitoring"
+  },
+  {
+   "name": "classify call",
+   "type": "Method",
+   "quote": "One classify call over three texts: two results land in act, while a third scores 0.632 for the winner with 0.364 for billing, and its confidence of 0.378 routes that result to escalate."
+  },
+  {
+   "name": "rate call",
+   "type": "Method",
+   "quote": "The rate call returns level as argmax and can flip on a 0.001 gap, so the router scores and then gates with confidence."
+  },
+  {
+   "name": "argmax",
+   "type": "Method",
+   "quote": "The rate call returns level as argmax and can flip on a 0.001 gap, so the router scores and then gates with confidence."
+  },
+  {
+   "name": "re-trained classifier",
+   "type": "Concept",
+   "quote": "Escalation bands re-derive from stored probability, confidence, and the chosen band, not from a re-trained classifier."
+  }
+ ],
+ "relations": [
+  {
+   "source": "escalation bands",
+   "relation": "uses",
+   "target": "record-and-watch",
+   "quote": "Escalation bands re-derive from stored probability, confidence, and the chosen band, not from a re-trained classifier. The mechanism is record-and-watch",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the mechanism is record-and-watch.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "escalation bands",
+   "relation": "contrasts_with",
+   "target": "re-trained classifier",
+   "quote": "Escalation bands re-derive from stored probability, confidence, and the chosen band, not from a re-trained classifier.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts re-derivation with a re-trained classifier."
+  },
+  {
+   "source": "confidence",
+   "relation": "depends_on",
+   "target": "normalized entropy",
+   "quote": "Confidence is 1 minus normalized entropy, so a clear winner reads as 1 and a flat distribution reads as 0.",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines confidence as 1 minus normalized entropy."
+  },
+  {
+   "source": "rate call",
+   "relation": "uses",
+   "target": "argmax",
+   "quote": "The rate call returns level as argmax and can flip on a 0.001 gap",
+   "verifier": "supported",
+   "verifier_reason": "Rate call returns level as argmax.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Monitoring",
+   "relation": "uses",
+   "target": "escalate share",
+   "quote": "the team watches the escalate share in Monitoring",
+   "verifier": "co_mention",
+   "verifier_reason": "Team watches escalate share in Monitoring; no use relation asserted.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "classify call",
+   "relation": "uses",
+   "target": "confidence",
+   "quote": "One classify call over three texts: two results land in act, while a third scores 0.632 for the winner with 0.364 for billing, and its confidence of 0.378 routes that result to escalate.",
+   "verifier": "co_mention",
+   "verifier_reason": "Confidence routes result; classify call does not use it.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "escalation bands",
+   "relation": "uses",
+   "target": "confidence",
+   "quote": "Escalation bands re-derive from stored probability, confidence, and the chosen band",
+   "verifier": "supported",
+   "verifier_reason": "Quote says escalation bands re-derive from confidence.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

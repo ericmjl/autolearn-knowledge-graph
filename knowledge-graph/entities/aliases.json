@@ -4338,7 +4338,9 @@
   "escalation-band": {
    "name": "escalation band",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "escalation bands"
+   ],
    "status": "auto"
   },
   "jev": {
@@ -45943,6 +45945,72 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "record-and-watch": {
+   "name": "record-and-watch",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "normalized-entropy": {
+   "name": "normalized entropy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "escalate-share": {
+   "name": "escalate share",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "classify-call": {
+   "name": "classify call",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rate-call": {
+   "name": "rate call",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "argmax": {
+   "name": "argmax",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-trained-classifier": {
+   "name": "re-trained classifier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confidence-routing": {
+   "name": "confidence-routing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-axis-routing-pattern": {
+   "name": "two-axis routing pattern",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "router-function": {
+   "name": "router function",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ordered-bands": {
+   "name": "ordered bands",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -68448,6 +68516,46 @@
    "string": 0.743,
    "cosine": 0.868,
    "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rate call",
+   "b": "grader call",
+   "b_id": "grader-call",
+   "string": 0.8,
+   "cosine": 0.79,
+   "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-trained classifier",
+   "b": "broad classifiers",
+   "b_id": "broad-classifiers",
+   "string": 0.757,
+   "cosine": 0.761,
+   "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "confidence-routing",
+   "b": "confidence scoring",
+   "b_id": "confidence-scoring",
+   "string": 0.833,
+   "cosine": 0.771,
+   "note": "notes-on-confidence-routing-milliseconds-ai-documentation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "router function",
+   "b": "reward function",
+   "b_id": "reward-function",
+   "string": 0.8,
+   "cosine": 0.702,
+   "note": "notes-on-confidence-routing-milliseconds-ai-documentation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

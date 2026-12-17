@@ -1,0 +1,70 @@
+{
+ "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1108,
+ "completion_tokens": 1009,
+ "reasoning_tokens": 744,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.4,
+ "completion_tokens_all": 1009,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "escalation bands",
+   "relation": "uses",
+   "target": "record-and-watch",
+   "verdict": "supported",
+   "reason": "Quote states the mechanism is record-and-watch."
+  },
+  {
+   "id": 1,
+   "source": "escalation bands",
+   "relation": "contrasts_with",
+   "target": "re-trained classifier",
+   "verdict": "supported",
+   "reason": "Quote contrasts re-derivation with a re-trained classifier."
+  },
+  {
+   "id": 2,
+   "source": "confidence",
+   "relation": "depends_on",
+   "target": "normalized entropy",
+   "verdict": "supported",
+   "reason": "Quote defines confidence as 1 minus normalized entropy."
+  },
+  {
+   "id": 3,
+   "source": "Monitoring",
+   "relation": "uses",
+   "target": "escalate share",
+   "verdict": "co_mention",
+   "reason": "Team watches escalate share in Monitoring; no use relation asserted."
+  },
+  {
+   "id": 4,
+   "source": "rate call",
+   "relation": "uses",
+   "target": "argmax",
+   "verdict": "supported",
+   "reason": "Rate call returns level as argmax."
+  },
+  {
+   "id": 5,
+   "source": "classify call",
+   "relation": "uses",
+   "target": "confidence",
+   "verdict": "co_mention",
+   "reason": "Confidence routes result; classify call does not use it."
+  },
+  {
+   "id": 6,
+   "source": "escalation bands",
+   "relation": "uses",
+   "target": "confidence",
+   "verdict": "supported",
+   "reason": "Quote says escalation bands re-derive from confidence."
+  }
+ ]
+}

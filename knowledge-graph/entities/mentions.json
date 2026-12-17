@@ -17127,6 +17127,96 @@
   "how": "alias"
  },
  {
+  "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+  "kind": "evergreen",
+  "surface": "escalation bands",
+  "type": "Concept",
+  "quote": "Escalation bands re-derive from stored probability, confidence, and the chosen band, not from a re-trained classifier.",
+  "id": "escalation-band",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+  "kind": "evergreen",
+  "surface": "record-and-watch",
+  "type": "Method",
+  "quote": "The mechanism is record-and-watch: the four bands are starting points, not measurements",
+  "id": "record-and-watch",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+  "kind": "evergreen",
+  "surface": "confidence",
+  "type": "Metric",
+  "quote": "Confidence is 1 minus normalized entropy, so a clear winner reads as 1 and a flat distribution reads as 0.",
+  "id": "confidence",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+  "kind": "evergreen",
+  "surface": "normalized entropy",
+  "type": "Concept",
+  "quote": "Confidence is 1 minus normalized entropy, so a clear winner reads as 1 and a flat distribution reads as 0.",
+  "id": "normalized-entropy",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+  "kind": "evergreen",
+  "surface": "escalate share",
+  "type": "Metric",
+  "quote": "the team watches the escalate share in Monitoring",
+  "id": "escalate-share",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+  "kind": "evergreen",
+  "surface": "Monitoring",
+  "type": "Tool",
+  "quote": "the team watches the escalate share in Monitoring",
+  "id": "monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+  "kind": "evergreen",
+  "surface": "classify call",
+  "type": "Method",
+  "quote": "One classify call over three texts: two results land in act, while a third scores 0.632 for the winner with 0.364 for billing, and its confidence of 0.378 routes that result to escalate.",
+  "id": "classify-call",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+  "kind": "evergreen",
+  "surface": "rate call",
+  "type": "Method",
+  "quote": "The rate call returns level as argmax and can flip on a 0.001 gap, so the router scores and then gates with confidence.",
+  "id": "rate-call",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+  "kind": "evergreen",
+  "surface": "argmax",
+  "type": "Method",
+  "quote": "The rate call returns level as argmax and can flip on a 0.001 gap, so the router scores and then gates with confidence.",
+  "id": "argmax",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+  "kind": "evergreen",
+  "surface": "re-trained classifier",
+  "type": "Concept",
+  "quote": "Escalation bands re-derive from stored probability, confidence, and the chosen band, not from a re-trained classifier.",
+  "id": "re-trained-classifier",
+  "how": "new"
+ },
+ {
   "note": "escalation-thresholds-come-from-measured-error-rates-per-score-band",
   "kind": "evergreen",
   "surface": "Escalation thresholds",
@@ -43287,6 +43377,78 @@
   "type": "Method",
   "quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration.",
   "id": "human-calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-confidence-routing-milliseconds-ai-documentation",
+  "kind": "source-note",
+  "surface": "confidence-routing",
+  "type": "Concept",
+  "quote": "The milliseconds.ai confidence-routing documentation describes a two-axis routing pattern: the label says what to do, and confidence says who does it.",
+  "id": "confidence-routing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-routing-milliseconds-ai-documentation",
+  "kind": "source-note",
+  "surface": "confidence",
+  "type": "Concept",
+  "quote": "The milliseconds.ai confidence-routing documentation describes a two-axis routing pattern: the label says what to do, and confidence says who does it.",
+  "id": "confidence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-confidence-routing-milliseconds-ai-documentation",
+  "kind": "source-note",
+  "surface": "two-axis routing pattern",
+  "type": "Method",
+  "quote": "The milliseconds.ai confidence-routing documentation describes a two-axis routing pattern: the label says what to do, and confidence says who does it.",
+  "id": "two-axis-routing-pattern",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-routing-milliseconds-ai-documentation",
+  "kind": "source-note",
+  "surface": "normalized entropy",
+  "type": "Metric",
+  "quote": "Confidence is derived as 1 minus normalized entropy over the scores",
+  "id": "normalized-entropy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-confidence-routing-milliseconds-ai-documentation",
+  "kind": "source-note",
+  "surface": "router function",
+  "type": "Method",
+  "quote": "A single router function applies ordered bands with the first match winning",
+  "id": "router-function",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-routing-milliseconds-ai-documentation",
+  "kind": "source-note",
+  "surface": "ordered bands",
+  "type": "Concept",
+  "quote": "A single router function applies ordered bands with the first match winning",
+  "id": "ordered-bands",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-routing-milliseconds-ai-documentation",
+  "kind": "source-note",
+  "surface": "Monitoring",
+  "type": "Concept",
+  "quote": "Watch the escalate share in Monitoring; a rise means the inputs changed.",
+  "id": "monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-confidence-routing-milliseconds-ai-documentation",
+  "kind": "source-note",
+  "surface": "escalate share",
+  "type": "Metric",
+  "quote": "Watch the escalate share in Monitoring; a rise means the inputs changed.",
+  "id": "escalate-share",
   "how": "alias"
  },
  {
@@ -73608,7 +73770,7 @@
   "type": "Paper",
   "quote": "Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore",
   "id": "registry-governed-agent-lifecycle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
@@ -73617,7 +73779,7 @@
   "type": "Tool",
   "quote": "Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore",
   "id": "aws-agentcore",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
@@ -73635,7 +73797,7 @@
   "type": "Concept",
   "quote": "A staleness policy drives re-evaluation off timestamps",
   "id": "staleness-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
@@ -73644,7 +73806,7 @@
   "type": "Concept",
   "quote": "A production eligibility layer requires Faithfulness >= 0.80, Correctness >= 0.90, Tool Accuracy >= 0.90, Helpfulness >= 0.70, Latency <= 15,000ms and Harm rate <= 5%",
   "id": "eligibility-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
@@ -73653,7 +73815,7 @@
   "type": "Concept",
   "quote": "A staleness policy drives re-evaluation off timestamps",
   "id": "re-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
@@ -73662,7 +73824,7 @@
   "type": "Concept",
   "quote": "MCP discovery couples discoverability to lifecycle state",
   "id": "lifecycle-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
@@ -73671,7 +73833,7 @@
   "type": "Metric",
   "quote": "beats the current version's WQS",
   "id": "wqs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
@@ -73680,7 +73842,7 @@
   "type": "Metric",
   "quote": "orchestrators select by CAP from record metadata",
   "id": "cap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
@@ -73689,7 +73851,7 @@
   "type": "Metric",
   "quote": "becomes under 1% of TCAO above 25,000 interactions/month",
   "id": "tcao",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
@@ -73698,7 +73860,7 @@
   "type": "Metric",
   "quote": "Helpfulness >= 0.70",
   "id": "helpfulness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
@@ -73707,7 +73869,7 @@
   "type": "Metric",
   "quote": "Harm rate <= 5%",
   "id": "harm-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",
@@ -97755,7 +97917,7 @@
   "type": "Tool",
   "quote": "109,375 for Nova Pro",
   "id": "nova-pro",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
@@ -97764,7 +97926,7 @@
   "type": "Concept",
   "quote": "Set the bound d from the workload's drift rate",
   "id": "bound-d",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
@@ -97773,7 +97935,7 @@
   "type": "Method",
   "quote": "triggers automated re-evaluation",
   "id": "automated-re-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
@@ -97782,7 +97944,7 @@
   "type": "Method",
   "quote": "runs the same evaluator suite",
   "id": "evaluator-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
@@ -97791,7 +97953,7 @@
   "type": "Metric",
   "quote": "beats the incumbent's weighted quality score",
   "id": "weighted-quality-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
@@ -97800,7 +97962,7 @@
   "type": "Metric",
   "quote": "the workload's drift rate",
   "id": "drift-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",

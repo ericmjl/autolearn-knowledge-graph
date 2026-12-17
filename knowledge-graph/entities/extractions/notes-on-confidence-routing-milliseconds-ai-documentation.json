@@ -1,0 +1,114 @@
+{
+ "note": "notes-on-confidence-routing-milliseconds-ai-documentation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e23be8028d10bba8",
+ "extracted_at": "2026-12-16T20:20:24-05:00",
+ "prompt_tokens": 1406,
+ "completion_tokens": 4649,
+ "reasoning_tokens": 3934,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 139.2,
+ "completion_tokens_all": 4649,
+ "entities": [
+  {
+   "name": "confidence-routing",
+   "type": "Concept",
+   "quote": "The milliseconds.ai confidence-routing documentation describes a two-axis routing pattern: the label says what to do, and confidence says who does it."
+  },
+  {
+   "name": "confidence",
+   "type": "Concept",
+   "quote": "The milliseconds.ai confidence-routing documentation describes a two-axis routing pattern: the label says what to do, and confidence says who does it."
+  },
+  {
+   "name": "two-axis routing pattern",
+   "type": "Method",
+   "quote": "The milliseconds.ai confidence-routing documentation describes a two-axis routing pattern: the label says what to do, and confidence says who does it."
+  },
+  {
+   "name": "normalized entropy",
+   "type": "Metric",
+   "quote": "Confidence is derived as 1 minus normalized entropy over the scores"
+  },
+  {
+   "name": "router function",
+   "type": "Method",
+   "quote": "A single router function applies ordered bands with the first match winning"
+  },
+  {
+   "name": "ordered bands",
+   "type": "Concept",
+   "quote": "A single router function applies ordered bands with the first match winning"
+  },
+  {
+   "name": "Monitoring",
+   "type": "Concept",
+   "quote": "Watch the escalate share in Monitoring; a rise means the inputs changed."
+  },
+  {
+   "name": "escalate share",
+   "type": "Metric",
+   "quote": "Watch the escalate share in Monitoring; a rise means the inputs changed."
+  }
+ ],
+ "relations": [
+  {
+   "source": "confidence-routing",
+   "relation": "uses",
+   "target": "confidence",
+   "quote": "The milliseconds.ai confidence-routing documentation describes a two-axis routing pattern: the label says what to do, and confidence says who does it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes confidence-routing pattern where confidence determines who does it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "two-axis routing pattern",
+   "relation": "part_of",
+   "target": "confidence-routing",
+   "quote": "The milliseconds.ai confidence-routing documentation describes a two-axis routing pattern: the label says what to do, and confidence says who does it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says confidence-routing documentation describes a two-axis routing pattern."
+  },
+  {
+   "source": "confidence",
+   "relation": "measured_by",
+   "target": "normalized entropy",
+   "quote": "Confidence is derived as 1 minus normalized entropy over the scores",
+   "verifier": "supported",
+   "verifier_reason": "Quote states confidence is derived as 1 minus normalized entropy."
+  },
+  {
+   "source": "router function",
+   "relation": "uses",
+   "target": "ordered bands",
+   "quote": "A single router function applies ordered bands with the first match winning",
+   "verifier": "supported",
+   "verifier_reason": "Quote says router function applies ordered bands.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Monitoring",
+   "relation": "uses",
+   "target": "escalate share",
+   "quote": "Watch the escalate share in Monitoring; a rise means the inputs changed.",
+   "verifier": "co_mention",
+   "verifier_reason": "Escalate share is a metric watched in Monitoring, not a tool it uses.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}
