@@ -18531,6 +18531,114 @@
   "how": "alias"
  },
  {
+  "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+  "kind": "evergreen",
+  "surface": "failure-injection replay",
+  "type": "Method",
+  "quote": "Failure-injection replay, not health checks, proves an MCP gateway survives faults",
+  "id": "failure-injection-replay",
+  "how": "new"
+ },
+ {
+  "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+  "kind": "evergreen",
+  "surface": "health checks",
+  "type": "Concept",
+  "quote": "Health checks answer one question: is the gateway up?",
+  "id": "health-checks",
+  "how": "alias"
+ },
+ {
+  "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+  "kind": "evergreen",
+  "surface": "MCP gateway",
+  "type": "Tool",
+  "quote": "An MCP gateway proves its resilience by being replayed at the fault boundary",
+  "id": "mcp-gateway",
+  "how": "alias"
+ },
+ {
+  "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+  "kind": "evergreen",
+  "surface": "Python SDK 2.2.0",
+  "type": "Tool",
+  "quote": "Python SDK 2.2.0 stayed closed after an interrupted HTTP response",
+  "id": "python-sdk-2.2.0",
+  "how": "new"
+ },
+ {
+  "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+  "kind": "evergreen",
+  "surface": "Java 2.0.1",
+  "type": "Tool",
+  "quote": "Java 2.0.1 accepted jsonrpc: \"1.0\" over both transports",
+  "id": "java-2.0.1",
+  "how": "new"
+ },
+ {
+  "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+  "kind": "evergreen",
+  "surface": "Ruby 1.6.1",
+  "type": "Tool",
+  "quote": "Ruby 1.6.1 accepted a missing jsonrpc over stdio and HTTP in all three repeats",
+  "id": "ruby-1.6.1",
+  "how": "new"
+ },
+ {
+  "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+  "kind": "evergreen",
+  "surface": "Rust 3.4.0",
+  "type": "Tool",
+  "quote": "Rust 3.4.0 accepted the both-result-and-error shape over stdio and HTTP",
+  "id": "rust-3.4.0",
+  "how": "new"
+ },
+ {
+  "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+  "kind": "evergreen",
+  "surface": "TypeScript",
+  "type": "Tool",
+  "quote": "only TypeScript surfaced the duplicate through its error callback",
+  "id": "typescript",
+  "how": "new"
+ },
+ {
+  "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+  "kind": "evergreen",
+  "surface": "oversized_response",
+  "type": "Concept",
+  "quote": "oversized_response takes a sizeBytes from 0 through 262,144",
+  "id": "oversized_response",
+  "how": "new"
+ },
+ {
+  "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+  "kind": "evergreen",
+  "surface": "jsonrpc",
+  "type": "Concept",
+  "quote": "Java 2.0.1 accepted jsonrpc: \"1.0\" over both transports",
+  "id": "jsonrpc",
+  "how": "new"
+ },
+ {
+  "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+  "kind": "evergreen",
+  "surface": "error callback",
+  "type": "Concept",
+  "quote": "only TypeScript surfaced the duplicate through its error callback",
+  "id": "error-callback",
+  "how": "new"
+ },
+ {
+  "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+  "kind": "evergreen",
+  "surface": "sizeBytes",
+  "type": "Concept",
+  "quote": "oversized_response takes a sizeBytes from 0 through 262,144",
+  "id": "sizebytes",
+  "how": "new"
+ },
+ {
   "note": "faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them",
   "kind": "evergreen",
   "surface": "Faithfulness judge",
@@ -52299,6 +52407,186 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "mcp-failure-lab",
+  "type": "Tool",
+  "quote": "GitHub - anilloutombam/mcp-failure-lab: Test how MCP clients handle failures and recover.",
+  "id": "mcp-failure-lab",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "MCP clients",
+  "type": "Concept",
+  "quote": "Test how MCP clients handle failures and recover.",
+  "id": "mcp-clients",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "built-in faults",
+  "type": "Concept",
+  "quote": "Run repeatable scenarios against built-in faults or external MCP servers.",
+  "id": "built-in-faults",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "external MCP servers",
+  "type": "Tool",
+  "quote": "Run repeatable scenarios against built-in faults or external MCP servers.",
+  "id": "external-mcp-servers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "Test how MCP clients handle failures and recover.",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "stdio",
+  "type": "Tool",
+  "quote": "over stdio and local Streamable HTTP",
+  "id": "stdio",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "Streamable HTTP",
+  "type": "Tool",
+  "quote": "over stdio and local Streamable HTTP",
+  "id": "streamable-http",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "Python 2.2.0",
+  "type": "Tool",
+  "quote": "Python 2.2.0 left a connection closed after an interrupted HTTP response",
+  "id": "python-2.2.0",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "Rust 3.4.0",
+  "type": "Tool",
+  "quote": "Rust 3.4.0 and Ruby 1.6.1 accepted malformed responses",
+  "id": "rust-3.4.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "Ruby 1.6.1",
+  "type": "Tool",
+  "quote": "Rust 3.4.0 and Ruby 1.6.1 accepted malformed responses",
+  "id": "ruby-1.6.1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "Java 2.0.1",
+  "type": "Tool",
+  "quote": "Java 2.0.1 left the next ping timing out after a stdio violation",
+  "id": "java-2.0.1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "HTTP",
+  "type": "Concept",
+  "quote": "the HTTP listener and other requests remain available.",
+  "id": "http",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "oversized_response",
+  "type": "Concept",
+  "quote": "oversized_response accepts sizeBytes from 0 through 262,144",
+  "id": "oversized_response",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "truncated_response",
+  "type": "Concept",
+  "quote": "truncated_response cuts the response at the named after-result-key point",
+  "id": "truncated_response",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "duplicate-response",
+  "type": "Concept",
+  "quote": "All five tested SDKs completed the next ping after a duplicate-response scenario",
+  "id": "duplicate-response",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "TypeScript",
+  "type": "Tool",
+  "quote": "TypeScript reported the duplicate through its error callback",
+  "id": "typescript",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "ExceptionGroup",
+  "type": "Concept",
+  "quote": "raised an ExceptionGroup (#3522)",
+  "id": "exceptiongroup",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "Failure Lab",
+  "type": "Tool",
+  "quote": "pin the Failure Lab package version so upgrades do not change the test environment",
+  "id": "failure-lab",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "JUnit report",
+  "type": "Tool",
+  "quote": "produce a JUnit report (exit 0 passed, 1 load/execute failure, 2 assertion failure)",
+  "id": "junit-report",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+  "kind": "source-note",
+  "surface": "CI-repeatable",
+  "type": "Concept",
+  "quote": "Failures are CI-repeatable but not universal.",
+  "id": "ci-repeatable",
+  "how": "new"
+ },
+ {
   "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
   "kind": "source-note",
   "surface": "retrieval-eval",
@@ -70215,7 +70503,7 @@
   "type": "Paper",
   "quote": "Notes on: Online Platt Scaling with Calibeating",
   "id": "online-platt-scaling-with-calibeating",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-platt-scaling-with-calibeating",
@@ -70224,7 +70512,7 @@
   "type": "Method",
   "quote": "The abstract presents Online Platt Scaling (OPS), an online post-hoc calibration method",
   "id": "online-platt-scaling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-platt-scaling-with-calibeating",
@@ -70242,7 +70530,7 @@
   "type": "Method",
   "quote": "combines Platt scaling with online logistic regression",
   "id": "online-logistic-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-platt-scaling-with-calibeating",
@@ -70251,7 +70539,7 @@
   "type": "Method",
   "quote": "the method is enhanced with calibeating",
   "id": "calibeating",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-platt-scaling-with-calibeating",
@@ -70260,7 +70548,7 @@
   "type": "Method",
   "quote": "The resulting OPS+calibeating is guaranteed to be calibrated",
   "id": "ops+calibeating",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-platt-scaling-with-calibeating",
@@ -70269,7 +70557,7 @@
   "type": "Method",
   "quote": "The OPS ideas are also extended to the beta scaling method",
   "id": "beta-scaling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-platt-scaling-with-calibeating",
@@ -70278,7 +70566,7 @@
   "type": "Person",
   "quote": "the ICML 2023 paper by Chirag Gupta and Aaditya Ramdas",
   "id": "chirag-gupta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-platt-scaling-with-calibeating",
@@ -70287,7 +70575,7 @@
   "type": "Person",
   "quote": "the ICML 2023 paper by Chirag Gupta and Aaditya Ramdas",
   "id": "aaditya-ramdas",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-platt-scaling-with-calibeating",
@@ -70296,7 +70584,7 @@
   "type": "Paper",
   "quote": "the PMLR page for the ICML 2023 paper by Chirag Gupta and Aaditya Ramdas",
   "id": "icml-2023-paper",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-platt-scaling-with-calibeating",
@@ -70305,7 +70593,7 @@
   "type": "Method",
   "quote": "The abstract presents Online Platt Scaling (OPS) as an online post-hoc calibration method combining the Platt scaling technique with online logistic regression.",
   "id": "ops",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-platt-scaling-with-calibeating",
@@ -70314,7 +70602,7 @@
   "type": "Concept",
   "quote": "The authors state that the resulting OPS+calibeating method is guaranteed to be calibrated for adversarial outcome sequences.",
   "id": "adversarial-outcome-sequences",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-platt-scaling-with-calibeating",
@@ -92814,7 +93102,7 @@
   "type": "Method",
   "quote": "the static pass runs once at setup: minimum precision and recall, threshold tuning on saved scores, a calibration check, and Platt scaling applied only when calibration is poor",
   "id": "static-pass",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
@@ -92823,7 +93111,7 @@
   "type": "Method",
   "quote": "The static pass gives the first fit; the online refit keeps the map honest after it ships.",
   "id": "online-refit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
@@ -92841,7 +93129,7 @@
   "type": "Dataset",
   "quote": "According to the OPS source, the adaptation is smooth between i.i.d. and non-i.i.d. settings and measured on synthetic and real-world datasets with and without drift",
   "id": "synthetic-and-real-world-datasets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",

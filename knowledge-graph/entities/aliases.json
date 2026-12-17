@@ -46817,6 +46817,150 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "failure-injection-replay": {
+   "name": "failure-injection replay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "python-sdk-2.2.0": {
+   "name": "Python SDK 2.2.0",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "java-2.0.1": {
+   "name": "Java 2.0.1",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ruby-1.6.1": {
+   "name": "Ruby 1.6.1",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rust-3.4.0": {
+   "name": "Rust 3.4.0",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "typescript": {
+   "name": "TypeScript",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "oversized_response": {
+   "name": "oversized_response",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jsonrpc": {
+   "name": "jsonrpc",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "error-callback": {
+   "name": "error callback",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sizebytes": {
+   "name": "sizeBytes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcp-failure-lab": {
+   "name": "mcp-failure-lab",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcp-clients": {
+   "name": "MCP clients",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "built-in-faults": {
+   "name": "built-in faults",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "external-mcp-servers": {
+   "name": "external MCP servers",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stdio": {
+   "name": "stdio",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "streamable-http": {
+   "name": "Streamable HTTP",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "python-2.2.0": {
+   "name": "Python 2.2.0",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "http": {
+   "name": "HTTP",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "truncated_response": {
+   "name": "truncated_response",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "duplicate-response": {
+   "name": "duplicate-response",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exceptiongroup": {
+   "name": "ExceptionGroup",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-lab": {
+   "name": "Failure Lab",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "junit-report": {
+   "name": "JUnit report",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-repeatable": {
+   "name": "CI-repeatable",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -69842,6 +69986,36 @@
    "string": 0.694,
    "cosine": 0.912,
    "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "external MCP servers",
+   "b": "MCP servers",
+   "b_id": "mcp-servers",
+   "string": 0.69,
+   "cosine": 0.885,
+   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Python 2.2.0",
+   "b": "Python SDK 2.2.0",
+   "b_id": "python-sdk-2.2.0",
+   "string": 0.857,
+   "cosine": 0.875,
+   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Failure Lab",
+   "b": "mcp-failure-lab",
+   "b_id": "mcp-failure-lab",
+   "string": 0.846,
+   "cosine": 0.813,
+   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

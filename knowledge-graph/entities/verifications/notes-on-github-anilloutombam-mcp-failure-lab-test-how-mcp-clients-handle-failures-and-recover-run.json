@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1186,
+ "completion_tokens": 1399,
+ "reasoning_tokens": 1129,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.0,
+ "completion_tokens_all": 1399,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "mcp-failure-lab",
+   "relation": "uses",
+   "target": "built-in faults",
+   "verdict": "supported",
+   "reason": "Quote says scenarios are run against built-in faults."
+  },
+  {
+   "id": 1,
+   "source": "mcp-failure-lab",
+   "relation": "uses",
+   "target": "external MCP servers",
+   "verdict": "supported",
+   "reason": "Quote says scenarios are run against external MCP servers."
+  },
+  {
+   "id": 2,
+   "source": "mcp-failure-lab",
+   "relation": "uses",
+   "target": "MCP clients",
+   "verdict": "co_mention",
+   "reason": "Quote tests MCP clients but does not say it uses them."
+  },
+  {
+   "id": 3,
+   "source": "stdio",
+   "relation": "contrasts_with",
+   "target": "HTTP",
+   "verdict": "supported",
+   "reason": "Quote contrasts stdio and HTTP behavior directly."
+  },
+  {
+   "id": 4,
+   "source": "Python 2.2.0",
+   "relation": "uses",
+   "target": "ExceptionGroup",
+   "verdict": "supported",
+   "reason": "Quote says Python 2.2.0 raised an ExceptionGroup."
+  },
+  {
+   "id": 5,
+   "source": "Python 2.2.0",
+   "relation": "uses",
+   "target": "HTTP",
+   "verdict": "co_mention",
+   "reason": "HTTP is mentioned as context, not as something Python uses."
+  },
+  {
+   "id": 6,
+   "source": "Java 2.0.1",
+   "relation": "uses",
+   "target": "stdio",
+   "verdict": "co_mention",
+   "reason": "stdio is a transport/medium, not a component Java uses."
+  }
+ ]
+}

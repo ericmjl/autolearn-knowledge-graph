@@ -1,0 +1,200 @@
+{
+ "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "35b6485d8f7e6406",
+ "extracted_at": "2026-12-17T08:30:18-05:00",
+ "seconds": 738.1,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 10499,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "mcp-failure-lab",
+   "type": "Tool",
+   "quote": "GitHub - anilloutombam/mcp-failure-lab: Test how MCP clients handle failures and recover."
+  },
+  {
+   "name": "MCP clients",
+   "type": "Concept",
+   "quote": "Test how MCP clients handle failures and recover."
+  },
+  {
+   "name": "built-in faults",
+   "type": "Concept",
+   "quote": "Run repeatable scenarios against built-in faults or external MCP servers."
+  },
+  {
+   "name": "external MCP servers",
+   "type": "Tool",
+   "quote": "Run repeatable scenarios against built-in faults or external MCP servers."
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "Test how MCP clients handle failures and recover."
+  },
+  {
+   "name": "stdio",
+   "type": "Tool",
+   "quote": "over stdio and local Streamable HTTP"
+  },
+  {
+   "name": "Streamable HTTP",
+   "type": "Tool",
+   "quote": "over stdio and local Streamable HTTP"
+  },
+  {
+   "name": "Python 2.2.0",
+   "type": "Tool",
+   "quote": "Python 2.2.0 left a connection closed after an interrupted HTTP response"
+  },
+  {
+   "name": "Rust 3.4.0",
+   "type": "Tool",
+   "quote": "Rust 3.4.0 and Ruby 1.6.1 accepted malformed responses"
+  },
+  {
+   "name": "Ruby 1.6.1",
+   "type": "Tool",
+   "quote": "Rust 3.4.0 and Ruby 1.6.1 accepted malformed responses"
+  },
+  {
+   "name": "Java 2.0.1",
+   "type": "Tool",
+   "quote": "Java 2.0.1 left the next ping timing out after a stdio violation"
+  },
+  {
+   "name": "HTTP",
+   "type": "Concept",
+   "quote": "the HTTP listener and other requests remain available."
+  },
+  {
+   "name": "oversized_response",
+   "type": "Concept",
+   "quote": "oversized_response accepts sizeBytes from 0 through 262,144"
+  },
+  {
+   "name": "truncated_response",
+   "type": "Concept",
+   "quote": "truncated_response cuts the response at the named after-result-key point"
+  },
+  {
+   "name": "duplicate-response",
+   "type": "Concept",
+   "quote": "All five tested SDKs completed the next ping after a duplicate-response scenario"
+  },
+  {
+   "name": "TypeScript",
+   "type": "Tool",
+   "quote": "TypeScript reported the duplicate through its error callback"
+  },
+  {
+   "name": "ExceptionGroup",
+   "type": "Concept",
+   "quote": "raised an ExceptionGroup (#3522)"
+  },
+  {
+   "name": "Failure Lab",
+   "type": "Tool",
+   "quote": "pin the Failure Lab package version so upgrades do not change the test environment"
+  },
+  {
+   "name": "JUnit report",
+   "type": "Tool",
+   "quote": "produce a JUnit report (exit 0 passed, 1 load/execute failure, 2 assertion failure)"
+  },
+  {
+   "name": "CI-repeatable",
+   "type": "Concept",
+   "quote": "Failures are CI-repeatable but not universal."
+  }
+ ],
+ "relations": [
+  {
+   "source": "mcp-failure-lab",
+   "relation": "uses",
+   "target": "built-in faults",
+   "quote": "GitHub - anilloutombam/mcp-failure-lab: Test how MCP clients handle failures and recover. Run repeatable scenarios against built-in faults or external MCP servers.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says scenarios are run against built-in faults.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "mcp-failure-lab",
+   "relation": "uses",
+   "target": "external MCP servers",
+   "quote": "GitHub - anilloutombam/mcp-failure-lab: Test how MCP clients handle failures and recover. Run repeatable scenarios against built-in faults or external MCP servers.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says scenarios are run against external MCP servers.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "stdio",
+   "relation": "contrasts_with",
+   "target": "HTTP",
+   "quote": "on stdio it writes an incomplete JSON-RPC response and closes the connection; on HTTP it ends the JSON body or SSE data field before the value, leaving the listener and other requests available.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts stdio and HTTP behavior directly."
+  },
+  {
+   "source": "Python 2.2.0",
+   "relation": "uses",
+   "target": "ExceptionGroup",
+   "quote": "Python 2.2.0 stayed closed after an interrupted HTTP response and raised an ExceptionGroup (#3522)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Python 2.2.0 raised an ExceptionGroup.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "MCP Failure Lab",
+    "relation": "uses",
+    "target": "MCP clients",
+    "quote": "MCP Failure Lab is a repeatable test tool for how MCP clients behave when servers misbehave"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 28,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "mcp-failure-lab",
+   "relation": "uses",
+   "target": "MCP clients",
+   "quote": "GitHub - anilloutombam/mcp-failure-lab: Test how MCP clients handle failures and recover.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote tests MCP clients but does not say it uses them."
+  },
+  {
+   "source": "Python 2.2.0",
+   "relation": "uses",
+   "target": "HTTP",
+   "quote": "Python 2.2.0 stayed closed after an interrupted HTTP response and raised an ExceptionGroup (#3522)",
+   "verifier": "co_mention",
+   "verifier_reason": "HTTP is mentioned as context, not as something Python uses."
+  },
+  {
+   "source": "Java 2.0.1",
+   "relation": "uses",
+   "target": "stdio",
+   "quote": "Java 2.0.1 accepted jsonrpc 1.0 and left the next ping timing out over stdio after invalid messages (#1156, #1157)",
+   "verifier": "co_mention",
+   "verifier_reason": "stdio is a transport/medium, not a component Java uses."
+  }
+ ]
+}

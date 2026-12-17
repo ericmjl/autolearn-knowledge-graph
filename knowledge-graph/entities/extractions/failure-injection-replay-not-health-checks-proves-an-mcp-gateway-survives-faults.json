@@ -1,0 +1,135 @@
+{
+ "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "24ced6f106096bce",
+ "extracted_at": "2026-12-17T08:20:02-05:00",
+ "prompt_tokens": 1603,
+ "completion_tokens": 3884,
+ "reasoning_tokens": 3007,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 128.1,
+ "completion_tokens_all": 3884,
+ "entities": [
+  {
+   "name": "failure-injection replay",
+   "type": "Method",
+   "quote": "Failure-injection replay, not health checks, proves an MCP gateway survives faults"
+  },
+  {
+   "name": "health checks",
+   "type": "Concept",
+   "quote": "Health checks answer one question: is the gateway up?"
+  },
+  {
+   "name": "MCP gateway",
+   "type": "Tool",
+   "quote": "An MCP gateway proves its resilience by being replayed at the fault boundary"
+  },
+  {
+   "name": "Python SDK 2.2.0",
+   "type": "Tool",
+   "quote": "Python SDK 2.2.0 stayed closed after an interrupted HTTP response"
+  },
+  {
+   "name": "Java 2.0.1",
+   "type": "Tool",
+   "quote": "Java 2.0.1 accepted jsonrpc: \"1.0\" over both transports"
+  },
+  {
+   "name": "Ruby 1.6.1",
+   "type": "Tool",
+   "quote": "Ruby 1.6.1 accepted a missing jsonrpc over stdio and HTTP in all three repeats"
+  },
+  {
+   "name": "Rust 3.4.0",
+   "type": "Tool",
+   "quote": "Rust 3.4.0 accepted the both-result-and-error shape over stdio and HTTP"
+  },
+  {
+   "name": "TypeScript",
+   "type": "Tool",
+   "quote": "only TypeScript surfaced the duplicate through its error callback"
+  },
+  {
+   "name": "oversized_response",
+   "type": "Concept",
+   "quote": "oversized_response takes a sizeBytes from 0 through 262,144"
+  },
+  {
+   "name": "jsonrpc",
+   "type": "Concept",
+   "quote": "Java 2.0.1 accepted jsonrpc: \"1.0\" over both transports"
+  },
+  {
+   "name": "error callback",
+   "type": "Concept",
+   "quote": "only TypeScript surfaced the duplicate through its error callback"
+  },
+  {
+   "name": "sizeBytes",
+   "type": "Concept",
+   "quote": "oversized_response takes a sizeBytes from 0 through 262,144"
+  }
+ ],
+ "relations": [
+  {
+   "source": "failure-injection replay",
+   "relation": "contrasts_with",
+   "target": "health checks",
+   "quote": "Failure-injection replay, not health checks, proves an MCP gateway survives faults",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets failure-injection replay against health checks with \"not\"."
+  },
+  {
+   "source": "Java 2.0.1",
+   "relation": "uses",
+   "target": "jsonrpc",
+   "quote": "Java 2.0.1 accepted jsonrpc: \"1.0\" over both transports",
+   "verifier": "supported",
+   "verifier_reason": "Java 2.0.1 accepted jsonrpc over both transports.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TypeScript",
+   "relation": "uses",
+   "target": "error callback",
+   "quote": "only TypeScript surfaced the duplicate through its error callback",
+   "verifier": "supported",
+   "verifier_reason": "TypeScript surfaced the duplicate through its error callback.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "oversized_response",
+   "relation": "uses",
+   "target": "sizeBytes",
+   "quote": "oversized_response takes a sizeBytes from 0 through 262,144",
+   "verifier": "supported",
+   "verifier_reason": "oversized_response takes a sizeBytes parameter in a range.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MCP gateway",
+   "relation": "uses",
+   "target": "failure-injection replay",
+   "quote": "Failure-injection replay, not health checks, proves an MCP gateway survives faults",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says replay proves gateway survives faults; gateway does not use it."
+  }
+ ]
+}

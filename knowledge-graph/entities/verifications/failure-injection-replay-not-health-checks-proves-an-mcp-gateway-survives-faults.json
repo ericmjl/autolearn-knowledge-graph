@@ -1,0 +1,54 @@
+{
+ "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 994,
+ "completion_tokens": 768,
+ "reasoning_tokens": 556,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.7,
+ "completion_tokens_all": 768,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "failure-injection replay",
+   "relation": "contrasts_with",
+   "target": "health checks",
+   "verdict": "supported",
+   "reason": "Quote sets failure-injection replay against health checks with \"not\"."
+  },
+  {
+   "id": 1,
+   "source": "MCP gateway",
+   "relation": "uses",
+   "target": "failure-injection replay",
+   "verdict": "co_mention",
+   "reason": "Quote says replay proves gateway survives faults; gateway does not use it."
+  },
+  {
+   "id": 2,
+   "source": "Java 2.0.1",
+   "relation": "uses",
+   "target": "jsonrpc",
+   "verdict": "supported",
+   "reason": "Java 2.0.1 accepted jsonrpc over both transports."
+  },
+  {
+   "id": 3,
+   "source": "TypeScript",
+   "relation": "uses",
+   "target": "error callback",
+   "verdict": "supported",
+   "reason": "TypeScript surfaced the duplicate through its error callback."
+  },
+  {
+   "id": 4,
+   "source": "oversized_response",
+   "relation": "uses",
+   "target": "sizeBytes",
+   "verdict": "supported",
+   "reason": "oversized_response takes a sizeBytes parameter in a range."
+  }
+ ]
+}
