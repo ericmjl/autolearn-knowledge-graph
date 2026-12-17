@@ -3492,6 +3492,13 @@
   "publication": "testenigma.com",
   "date": "2026-07-23"
  },
+ "the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention": {
+  "title": "The Map of Misbelief: Tracing Intrinsic and Extrinsic Hallucinations Through Attention Patterns",
+  "url": "https://arxiv.org/html/2511.10837",
+  "authors": "Elyes Hajji Aymen Bouguerra Fabio Arnez",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks": {
   "title": "The RAG Eval Invalidation Paradox: Why Updating Your Knowledge Base Breaks Your Benchmarks - TianPan.co",
   "url": "https://tianpan.co/blog/2026/05/07/rag-eval-invalidation-corpus-update-paradox",
