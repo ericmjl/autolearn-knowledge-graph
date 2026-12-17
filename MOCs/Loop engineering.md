@@ -154,6 +154,7 @@
 - [[notes-on-drift-detection-patterns-for-production-agents-latentmesh|Drift Detection Patterns for Production Agents | LatentMesh]]
 - [[notes-on-confidence-routing-milliseconds-ai-documentation|Confidence routing | milliseconds.ai documentation]]
 - [[notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do|Your LLM Is Lying to You Silently: 4 Statistical Signals That Catch Drift Before Users Do]]
+- [[notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks|AI Agent Error Handling Guide 2026: Retries & Fallbacks]]
 
 ## Notes
 
@@ -308,6 +309,7 @@
 - [[registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar|Registry staleness detection triggers re-evaluation and demotion, not a calendar]]
 - [[escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share|Escalation bands re-derive from stored decisions and the escalate share]]
 - [[layered-reward-hack-detection-regex-ml-and-misalignment-tracking|Layered reward-hack detection: regex, ML, and misalignment tracking]]
+- [[transient-error-classes-and-circuit-breaker-thresholds-bound-retries|Transient-error classes and circuit-breaker thresholds bound retries]]
 
 ## Open questions
 

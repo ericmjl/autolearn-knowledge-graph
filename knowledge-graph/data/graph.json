@@ -33060,6 +33060,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses.md"
+    },
+    {
+      "id": "raw-ai-agent-error-handling-guide-2026-retries-fallbacks",
+      "type": "RawArticle",
+      "label": "AI Agent Error Handling Guide 2026: Retries & Fallbacks",
+      "title": "AI Agent Error Handling Guide 2026: Retries & Fallbacks",
+      "url": "https://www.misar.blog/@synor/articles/ai-agent-error-handling",
+      "hash_sha256": "9992d9226438262a",
+      "fetched_at": "2026-12-17T08:02:17Z",
+      "fetch_status": "ok",
+      "domain": "www.misar.blog",
+      "path": "raw/ai-agent-error-handling-guide-2026-retries-fallbacks.md",
+      "created_at": "2026-12-17T08:15:12Z"
+    },
+    {
+      "id": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+      "type": "SourceNote",
+      "label": "Notes on: AI Agent Error Handling Guide 2026: Retries & Fallbacks",
+      "title": "Notes on: AI Agent Error Handling Guide 2026: Retries & Fallbacks",
+      "raw": "ai-agent-error-handling-guide-2026-retries-fallbacks",
+      "url": "https://www.misar.blog/@synor/articles/ai-agent-error-handling",
+      "created_at": "2026-12-17T08:02:47Z",
+      "updated_at": "2026-12-17T08:02:47Z",
+      "path": "source-notes/notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks.md"
+    },
+    {
+      "id": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+      "type": "EvergreenNote",
+      "label": "Transient-error classes and circuit-breaker thresholds bound retries",
+      "title": "Transient-error classes and circuit-breaker thresholds bound retries",
+      "slug": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+      "inputs": [
+        "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+        "classify-idempotency-and-error-class-before-a-retry-budget-can-bind"
+      ],
+      "provenance_urls": [
+        "https://www.misar.blog/@synor/articles/ai-agent-error-handling",
+        "https://usqrd.com/insights/naive-retry-logic-production-agents-duplicate-side-effects",
+        "https://tianpan.co/blog/2026/04/10/retry-storm-problem-agentic-systems",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://konghq.com/blog/engineering/how-we-used-agentic-ai-to-fix-kong-gateways-flakiest-tests"
+      ],
+      "created_at": "2026-12-17T08:11:52Z",
+      "updated_at": "2026-12-17T08:11:52Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/transient-error-classes-and-circuit-breaker-thresholds-bound-retries.md"
     }
   ],
   "edges": [
@@ -50202,6 +50251,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -50475,6 +50545,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
       "target": "raw-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+      "target": "raw-ai-agent-error-handling-guide-2026-retries-fallbacks"
     },
     {
       "type": "SUMMARIZES",
@@ -60737,6 +60812,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+      "target": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+      "target": "classify-idempotency-and-error-class-before-a-retry-budget-can-bind"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores",
       "target": "notes-on-how-to-use-decision-models-for-evals-hamel-s-blog"
     },
@@ -61101,22 +61186,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
-      "target": "prompt-injection",
+      "source": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
-      "target": "prompt-injection",
+      "source": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+      "target": "production-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

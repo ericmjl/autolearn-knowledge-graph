@@ -83,6 +83,7 @@
 - [[notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research|Harness and connector choices across 1,800 agent trials | Composio Research]]
 - [[notes-on-skillopt|SkillOpt]]
 - [[notes-on-confidence-routing-milliseconds-ai-documentation|Confidence routing | milliseconds.ai documentation]]
+- [[notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks|AI Agent Error Handling Guide 2026: Retries & Fallbacks]]
 
 ## Notes
 
