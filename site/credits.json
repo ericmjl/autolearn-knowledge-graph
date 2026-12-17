@@ -923,6 +923,13 @@
   "publication": "The Testing Academy",
   "date": "2026-07-11"
  },
+ "confidence-routing-milliseconds-ai-documentation": {
+  "title": "Confidence routing | milliseconds.ai documentation",
+  "url": "https://docs.milliseconds.ai/patterns/confidence-routing",
+  "authors": "",
+  "publication": "milliseconds.ai documentation",
+  "date": "2026-11-30"
+ },
  "confidence-thresholds-for-model-escalation-routing": {
   "title": "Confidence Thresholds for Model Escalation Routing",
   "url": "https://openrouter.ai/blog/insights/confidence-thresholds-for-model-escalation-routing/",
