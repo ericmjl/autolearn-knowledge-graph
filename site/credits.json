@@ -2302,6 +2302,13 @@
   "publication": "Jatin Bansal",
   "date": "2026-05-19"
  },
+ "long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs": {
+  "title": "Long-Running AI Agents: Reliability, Recovery and Oversight | IntuitionLabs",
+  "url": "https://intuitionlabs.ai/articles/long-running-ai-agents-reliability",
+  "authors": "Adrien Laurent",
+  "publication": "IntuitionLabs",
+  "date": "2026-09-05"
+ },
  "managing-context-compaction": {
   "title": "Managing Context & Compaction",
   "url": "https://docs.docker.com/ai/docker-agent/guides/compaction",
