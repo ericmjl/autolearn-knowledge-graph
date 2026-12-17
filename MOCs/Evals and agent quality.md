@@ -265,6 +265,7 @@
 - [[notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do|Your LLM Is Lying to You Silently: 4 Statistical Signals That Catch Drift Before Users Do]]
 - [[notes-on-randomness-in-agent-evals-research-insights-made-simple|Randomness in Agent Evals… - Research Insights Made Simple]]
 - [[notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check|Your Eval Set Is Rotting: A Theme-Fingerprint Drift Check]]
+- [[notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs|Long-Running AI Agents: Reliability, Recovery and Oversight | IntuitionLabs]]
 
 ## Notes
 

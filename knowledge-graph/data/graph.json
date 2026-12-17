@@ -33109,6 +33109,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/transient-error-classes-and-circuit-breaker-thresholds-bound-retries.md"
+    },
+    {
+      "id": "raw-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "type": "RawArticle",
+      "label": "Long-Running AI Agents: Reliability, Recovery and Oversight | IntuitionLabs",
+      "title": "Long-Running AI Agents: Reliability, Recovery and Oversight | IntuitionLabs",
+      "url": "https://intuitionlabs.ai/articles/long-running-ai-agents-reliability",
+      "hash_sha256": "aa5ba43a8545a8b2",
+      "fetched_at": "2026-12-17T09:02:58Z",
+      "fetch_status": "ok",
+      "domain": "intuitionlabs.ai",
+      "path": "raw/long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs.md",
+      "created_at": "2026-12-17T09:18:34Z"
+    },
+    {
+      "id": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "type": "SourceNote",
+      "label": "Notes on: Long-Running AI Agents: Reliability, Recovery and Oversight | IntuitionLabs",
+      "title": "Notes on: Long-Running AI Agents: Reliability, Recovery and Oversight | IntuitionLabs",
+      "raw": "long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "url": "https://intuitionlabs.ai/articles/long-running-ai-agents-reliability",
+      "created_at": "2026-12-17T09:03:55Z",
+      "updated_at": "2026-12-17T09:03:55Z",
+      "path": "source-notes/notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs.md"
+    },
+    {
+      "id": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "type": "EvergreenNote",
+      "label": "Checkpoints holding graph state and pending approvals make long-running agents recoverable",
+      "title": "Checkpoints holding graph state and pending approvals make long-running agents recoverable",
+      "slug": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "inputs": [
+        "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+        "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket"
+      ],
+      "provenance_urls": [
+        "https://intuitionlabs.ai/articles/long-running-ai-agents-reliability",
+        "https://arxiv.org/html/2603.29231v1",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-17T09:14:52Z",
+      "updated_at": "2026-12-17T09:14:52Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable.md"
     }
   ],
   "edges": [
@@ -50272,6 +50321,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -51915,6 +51978,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-long-horizon-task-reliability",
       "target": "raw-long-horizon-task-reliability"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "target": "raw-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs"
     },
     {
       "type": "SUMMARIZES",
@@ -54895,6 +54963,16 @@
       "target": "workflows-encode-fixed-paths-agents-need-declarative-criteria",
       "why": "Note A builds on Note B's workflow/agent distinction and adds checkable-goal criteria, failure modes, and evaluation requirements.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "target": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "target": "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket"
     },
     {
       "type": "SYNTHESIZES",
@@ -61186,15 +61264,57 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+      "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
       "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
-      "target": "production-agents",
+      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "target": "langgraph",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
