@@ -3982,6 +3982,13 @@
   "publication": "SygentAI",
   "date": "2026-09-09"
  },
+ "your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do": {
+  "title": "Your LLM Is Lying to You Silently: 4 Statistical Signals That Catch Drift Before Users Do",
+  "url": "https://dev.to/aiwithmohit/your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do-4cg2",
+  "authors": "Mohit Verma",
+  "publication": "DEV Community",
+  "date": "2026-03-29"
+ },
  "your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing": {
   "title": "Your LLM Judge Has a Length Bias, a Position Bias, and a Format Bias — and Nobody Is Auditing Yours - TianPan.co",
   "url": "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
