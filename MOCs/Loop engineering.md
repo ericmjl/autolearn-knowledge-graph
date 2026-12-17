@@ -158,6 +158,7 @@
 - [[notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs|Long-Running AI Agents: Reliability, Recovery and Oversight | IntuitionLabs]]
 - [[notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap|Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents]]
 - [[notes-on-langgraph-after-the-crash-checkpoints-pending-writes-and-recovery|LangGraph After the Crash: Checkpoints, Pending Writes and Recovery]]
+- [[notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer|Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer]]
 
 ## Notes
 
@@ -317,6 +318,7 @@
 - [[online-platt-scaling-tracks-the-calibration-map-as-drift-moves|Online Platt scaling tracks the calibration map as drift moves]]
 - [[failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults|Failure-injection replay, not health checks, proves an MCP gateway survives faults]]
 - [[frozen-harness-gains-live-in-recurrent-verbalizable-control-failures|Frozen harness gains live in recurrent, verbalizable control failures]]
+- [[harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows|Harnesses transfer across domains as well as the proposer's competence allows]]
 
 ## Open questions
 

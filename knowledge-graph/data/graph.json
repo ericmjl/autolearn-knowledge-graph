@@ -33555,6 +33555,65 @@
       "created_at": "2026-12-17T17:02:53Z",
       "updated_at": "2026-12-17T17:02:53Z",
       "path": "source-notes/notes-on-langgraph-after-the-crash-checkpoints-pending-writes-and-recovery.md"
+    },
+    {
+      "id": "raw-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+      "type": "RawArticle",
+      "label": "Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
+      "title": "Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
+      "url": "https://www.alphaxiv.org/abs/2609.38372",
+      "hash_sha256": "27681034adc34c7d",
+      "fetched_at": "2026-12-17T18:03:03Z",
+      "fetch_status": "ok",
+      "domain": "www.alphaxiv.org",
+      "path": "raw/multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer.md",
+      "created_at": "2026-12-17T18:18:21Z"
+    },
+    {
+      "id": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+      "type": "SourceNote",
+      "label": "Notes on: Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
+      "title": "Notes on: Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
+      "raw": "multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+      "url": "https://www.alphaxiv.org/abs/2609.38372",
+      "created_at": "2026-12-17T18:03:50Z",
+      "updated_at": "2026-12-17T18:03:50Z",
+      "path": "source-notes/notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer.md"
+    },
+    {
+      "id": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+      "type": "EvergreenNote",
+      "label": "Harnesses transfer across domains as well as the proposer's competence allows",
+      "title": "Harnesses transfer across domains as well as the proposer's competence allows",
+      "slug": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+      "inputs": [
+        "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+        "harness-evolution-makes-the-harness-itself-the-optimization-target",
+        "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
+      ],
+      "provenance_urls": [
+        "https://www.alphaxiv.org/abs/2609.38372",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2608.08466",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://arxiv.org/html/2607.08124v3",
+        "https://arxiv.org/html/2610.41216v1"
+      ],
+      "created_at": "2026-12-17T18:14:37Z",
+      "updated_at": "2026-12-17T18:14:37Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows.md"
     }
   ],
   "edges": [
@@ -50956,6 +51015,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-langgraph-after-the-crash-checkpoints-pending-writes-and-recovery",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-langgraph-after-the-crash-checkpoints-pending-writes-and-recovery",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-langgraph-after-the-crash-checkpoints-pending-writes-and-recovery",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -52794,6 +52874,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy",
       "target": "raw-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+      "target": "raw-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer"
     },
     {
       "type": "SUMMARIZES",
@@ -57745,6 +57830,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+      "target": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+      "target": "harness-evolution-makes-the-harness-itself-the-optimization-target"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+      "target": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
       "target": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga"
     },
@@ -62005,22 +62105,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-langgraph-after-the-crash-checkpoints-pending-writes-and-recovery",
-      "target": "routing",
+      "source": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-langgraph-after-the-crash-checkpoints-pending-writes-and-recovery",
-      "target": "tool-calls",
+      "source": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+      "target": "harness-evolution",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-langgraph-after-the-crash-checkpoints-pending-writes-and-recovery",
-      "target": "langgraph",
+      "source": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
