@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 973,
+ "completion_tokens": 637,
+ "reasoning_tokens": 519,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.3,
+ "completion_tokens_all": 637,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "pass@k",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Anthropic defines pass@k, introducing it."
+  },
+  {
+   "id": 1,
+   "source": "factory acceptance sampling",
+   "relation": "uses",
+   "target": "(n,c plans)",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both together but does not assert use."
+  },
+  {
+   "id": 2,
+   "source": "AgentAssay",
+   "relation": "uses",
+   "target": "sequential probability ratio test",
+   "verdict": "supported",
+   "reason": "AgentAssay reports reduction via a sequential probability ratio test."
+  }
+ ]
+}

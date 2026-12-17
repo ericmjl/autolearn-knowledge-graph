@@ -1,0 +1,148 @@
+{
+ "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1027eef8b41bb89c",
+ "extracted_at": "2026-12-17T15:17:21-05:00",
+ "prompt_tokens": 1462,
+ "completion_tokens": 5106,
+ "reasoning_tokens": 4092,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 104.7,
+ "completion_tokens_all": 5106,
+ "entities": [
+  {
+   "name": "CI retry settings",
+   "type": "Concept",
+   "quote": "CI retry settings gate on pass@k, not on reliability"
+  },
+  {
+   "name": "pass@k",
+   "type": "Metric",
+   "quote": "CI retry settings gate on pass@k, not on reliability"
+  },
+  {
+   "name": "reliability",
+   "type": "Metric",
+   "quote": "CI retry settings gate on pass@k, not on reliability"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's own metrics make the distinction: pass@k is at least one correct solution in k attempts"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "the user experiences pass@1, not pass@3"
+  },
+  {
+   "name": "pass@3",
+   "type": "Metric",
+   "quote": "the user experiences pass@1, not pass@3"
+  },
+  {
+   "name": "factory acceptance sampling",
+   "type": "Method",
+   "quote": "The fix is factory acceptance sampling. Pick the healthy rate, the regressed rate, and the (n,c) plan"
+  },
+  {
+   "name": "(n,c) plan",
+   "type": "Concept",
+   "quote": "The fix is factory acceptance sampling. Pick the healthy rate, the regressed rate, and the (n,c) plan"
+  },
+  {
+   "name": "delta-from-baseline gate",
+   "type": "Concept",
+   "quote": "The delta-from-baseline gate from the tiered regression gates note treats the repeated scenario as the measurement and the gate as the decision; the acceptance plan adds the missing discipline to that decision."
+  },
+  {
+   "name": "acceptance plan",
+   "type": "Method",
+   "quote": "The delta-from-baseline gate from the tiered regression gates note treats the repeated scenario as the measurement and the gate as the decision; the acceptance plan adds the missing discipline to that decision."
+  }
+ ],
+ "relations": [
+  {
+   "source": "pass@k",
+   "relation": "contrasts_with",
+   "target": "reliability",
+   "quote": "CI retry settings gate on pass@k, not on reliability",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts pass@k with reliability (\"not on reliability\")."
+  },
+  {
+   "source": "pass@1",
+   "relation": "contrasts_with",
+   "target": "pass@3",
+   "quote": "the user experiences pass@1, not pass@3",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets pass@1 against pass@3 (\"not pass@3\")."
+  },
+  {
+   "source": "factory acceptance sampling",
+   "relation": "uses",
+   "target": "(n,c) plan",
+   "quote": "The fix is factory acceptance sampling. Pick the healthy rate, the regressed rate, and the (n,c) plan",
+   "verifier": "supported",
+   "verifier_reason": "Quote says factory acceptance sampling picks the (n,c) plan.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "acceptance plan",
+   "relation": "improves_on",
+   "target": "delta-from-baseline gate",
+   "quote": "The delta-from-baseline gate from the tiered regression gates note treats the repeated scenario as the measurement and the gate as the decision; the acceptance plan adds the missing discipline to that decision.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says acceptance plan adds missing discipline to the gate decision."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "pass@k",
+    "relation": "contrasts_with",
+    "target": "pass^k",
+    "quote": "pass@k is at least one correct solution in k attempts, pass^k is all k trials succeeding"
+   },
+   "reason": "self relation"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "reliability",
+   "from": "Concept",
+   "to": "Metric"
+  }
+ ],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "CI retry settings",
+   "relation": "uses",
+   "target": "pass@k",
+   "quote": "CI retry settings gate on pass@k, not on reliability",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CI retry settings gate on pass@k.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "pass@k",
+   "quote": "Anthropic's own metrics make the distinction: pass@k is at least one correct solution in k attempts",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote defines pass@k as Anthropic's metric; does not assert Anthropic uses it.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

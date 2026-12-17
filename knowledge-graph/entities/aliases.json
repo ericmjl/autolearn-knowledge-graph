@@ -47287,6 +47287,66 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "ci-retry-settings": {
+   "name": "CI retry settings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "factory-acceptance-sampling": {
+   "name": "factory acceptance sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delta-from-baseline-gate": {
+   "name": "delta-from-baseline gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "acceptance-plan": {
+   "name": "acceptance plan",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "x": {
+   "name": "(n,c plans)",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sequential-probability-ratio-test": {
+   "name": "sequential probability ratio test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentassay": {
+   "name": "AgentAssay",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bhattacharya": {
+   "name": "Bhattacharya",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarantining": {
+   "name": "quarantining",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-valued-verdicts": {
+   "name": "three-valued verdicts",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -70472,6 +70532,26 @@
    "string": 0.8,
    "cosine": 0.848,
    "note": "notes-on-lessons-from-building-claude-code",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "acceptance plan",
+   "b": "acceptance",
+   "b_id": "acceptance",
+   "string": 0.8,
+   "cosine": 0.858,
+   "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "quarantining",
+   "b": "quarantine",
+   "b_id": "quarantine",
+   "string": 0.818,
+   "cosine": 0.879,
+   "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

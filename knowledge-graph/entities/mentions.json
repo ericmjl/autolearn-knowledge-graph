@@ -10638,6 +10638,96 @@
   "how": "alias"
  },
  {
+  "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+  "kind": "evergreen",
+  "surface": "CI retry settings",
+  "type": "Concept",
+  "quote": "CI retry settings gate on pass@k, not on reliability",
+  "id": "ci-retry-settings",
+  "how": "new"
+ },
+ {
+  "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+  "kind": "evergreen",
+  "surface": "pass@k",
+  "type": "Metric",
+  "quote": "CI retry settings gate on pass@k, not on reliability",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+  "kind": "evergreen",
+  "surface": "reliability",
+  "type": "Metric",
+  "quote": "CI retry settings gate on pass@k, not on reliability",
+  "id": "reliability",
+  "how": "alias"
+ },
+ {
+  "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic's own metrics make the distinction: pass@k is at least one correct solution in k attempts",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+  "kind": "evergreen",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "the user experiences pass@1, not pass@3",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+  "kind": "evergreen",
+  "surface": "pass@3",
+  "type": "Metric",
+  "quote": "the user experiences pass@1, not pass@3",
+  "id": "pass-3",
+  "how": "alias"
+ },
+ {
+  "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+  "kind": "evergreen",
+  "surface": "factory acceptance sampling",
+  "type": "Method",
+  "quote": "The fix is factory acceptance sampling. Pick the healthy rate, the regressed rate, and the (n,c) plan",
+  "id": "factory-acceptance-sampling",
+  "how": "new"
+ },
+ {
+  "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+  "kind": "evergreen",
+  "surface": "(n,c) plan",
+  "type": "Concept",
+  "quote": "The fix is factory acceptance sampling. Pick the healthy rate, the regressed rate, and the (n,c) plan",
+  "id": "plan",
+  "how": "alias"
+ },
+ {
+  "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+  "kind": "evergreen",
+  "surface": "delta-from-baseline gate",
+  "type": "Concept",
+  "quote": "The delta-from-baseline gate from the tiered regression gates note treats the repeated scenario as the measurement and the gate as the decision; the acceptance plan adds the missing discipline to that decision.",
+  "id": "delta-from-baseline-gate",
+  "how": "new"
+ },
+ {
+  "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+  "kind": "evergreen",
+  "surface": "acceptance plan",
+  "type": "Method",
+  "quote": "The delta-from-baseline gate from the tiered regression gates note treats the repeated scenario as the measurement and the gate as the decision; the acceptance plan adds the missing discipline to that decision.",
+  "id": "acceptance-plan",
+  "how": "new"
+ },
+ {
   "note": "claim-ledger-auditing-extends-across-agents-through-the-subagent-report",
   "kind": "evergreen",
   "surface": "Claim-ledger auditing",
@@ -26844,7 +26934,7 @@
   "type": "Concept",
   "quote": "KV-cache hit rate is the alertable signal that prefix discipline is holding",
   "id": "prefix-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
@@ -26853,7 +26943,7 @@
   "type": "Concept",
   "quote": "one number, watched live, that turns the frozen-prefix contract into an incident",
   "id": "frozen-prefix-contract",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
@@ -26889,7 +26979,7 @@
   "type": "Method",
   "quote": "the prefix-preserving patterns keep the rate high",
   "id": "prefix-preserving-patterns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
@@ -26898,7 +26988,7 @@
   "type": "Concept",
   "quote": "a drop in cache hit rate is treated as a severity-rated production incident",
   "id": "severity-rated-production-incident",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
@@ -61755,7 +61845,7 @@
   "type": "Tool",
   "quote": "Claude Sonnet: $0.60 per turn times 50 turns equals $30.00, versus $0.06 per turn times 50 turns equaling $3.60.",
   "id": "claude-sonnet",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-lessons-from-building-claude-code",
@@ -61782,7 +61872,7 @@
   "type": "Tool",
   "quote": "EnterPlanMode and ExitPlanMode are implemented as callable tools, so tool definitions never change.",
   "id": "exitplanmode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-lessons-from-building-claude-code",
@@ -75724,6 +75814,105 @@
   "quote": "Harm rate <= 5%",
   "id": "harm-rate",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+  "kind": "source-note",
+  "surface": "pass@3",
+  "type": "Metric",
+  "quote": "Retrying a failed test twice runs up to three attempts and stops at the first success, so the green build means at least one of three passed: pass@3 by definition.",
+  "id": "pass-3",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+  "kind": "source-note",
+  "surface": "pass@k",
+  "type": "Metric",
+  "quote": "Anthropic defines pass@k as the likelihood of at least one correct solution in k attempts",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+  "kind": "source-note",
+  "surface": "factory acceptance sampling",
+  "type": "Method",
+  "quote": "The author borrows factory acceptance sampling (n,c plans) to show that twenty-run plans catch a 90%→70% drop about three times in four",
+  "id": "factory-acceptance-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+  "kind": "source-note",
+  "surface": "(n,c plans)",
+  "type": "Method",
+  "quote": "The author borrows factory acceptance sampling (n,c plans) to show that twenty-run plans catch a 90%→70% drop about three times in four",
+  "id": "x",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+  "kind": "source-note",
+  "surface": "sequential probability ratio test",
+  "type": "Method",
+  "quote": "reporting a 78% reduction in trials via a sequential probability ratio test",
+  "id": "sequential-probability-ratio-test",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+  "kind": "source-note",
+  "surface": "AgentAssay",
+  "type": "Tool",
+  "quote": "AgentAssay's preprint proposes three-valued verdicts (PASS, FAIL, INCONCLUSIVE), sequential testing, and adaptive trial budgets",
+  "id": "agentassay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+  "kind": "source-note",
+  "surface": "Tian Pan",
+  "type": "Person",
+  "quote": "Tian Pan's distinction is that a traditional test that fails intermittently is a bug to fix while an LLM eval that fails intermittently might be signal.",
+  "id": "tian-pan",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+  "kind": "source-note",
+  "surface": "Bhattacharya",
+  "type": "Person",
+  "quote": "Bhattacharya showed 200 frozen responses through the same judge produced 14 verdict flips",
+  "id": "bhattacharya",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic defines pass@k as the likelihood of at least one correct solution in k attempts",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+  "kind": "source-note",
+  "surface": "quarantining",
+  "type": "Concept",
+  "quote": "Quarantining a flaky login test is sensible housekeeping, but quarantining an agent test switches off the only sensor pointed at that behavior.",
+  "id": "quarantining",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+  "kind": "source-note",
+  "surface": "three-valued verdicts",
+  "type": "Method",
+  "quote": "AgentAssay's preprint proposes three-valued verdicts (PASS, FAIL, INCONCLUSIVE)",
+  "id": "three-valued-verdicts",
+  "how": "new"
  },
  {
   "note": "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",

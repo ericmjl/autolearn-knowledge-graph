@@ -1,0 +1,62 @@
+{
+ "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1052,
+ "completion_tokens": 929,
+ "reasoning_tokens": 675,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.1,
+ "completion_tokens_all": 929,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CI retry settings",
+   "relation": "uses",
+   "target": "pass@k",
+   "verdict": "supported",
+   "reason": "Quote says CI retry settings gate on pass@k."
+  },
+  {
+   "id": 1,
+   "source": "pass@k",
+   "relation": "contrasts_with",
+   "target": "reliability",
+   "verdict": "supported",
+   "reason": "Quote contrasts pass@k with reliability (\"not on reliability\")."
+  },
+  {
+   "id": 2,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "pass@k",
+   "verdict": "co_mention",
+   "reason": "Quote defines pass@k as Anthropic's metric; does not assert Anthropic uses it."
+  },
+  {
+   "id": 3,
+   "source": "pass@1",
+   "relation": "contrasts_with",
+   "target": "pass@3",
+   "verdict": "supported",
+   "reason": "Quote sets pass@1 against pass@3 (\"not pass@3\")."
+  },
+  {
+   "id": 4,
+   "source": "factory acceptance sampling",
+   "relation": "uses",
+   "target": "(n,c) plan",
+   "verdict": "supported",
+   "reason": "Quote says factory acceptance sampling picks the (n,c) plan."
+  },
+  {
+   "id": 5,
+   "source": "acceptance plan",
+   "relation": "improves_on",
+   "target": "delta-from-baseline gate",
+   "verdict": "supported",
+   "reason": "Quote says acceptance plan adds missing discipline to the gate decision."
+  }
+ ]
+}

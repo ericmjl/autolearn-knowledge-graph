@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2b8f0b82b179bb4b",
+ "extracted_at": "2026-12-17T15:17:56-05:00",
+ "prompt_tokens": 1818,
+ "completion_tokens": 6605,
+ "reasoning_tokens": 5504,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 139.7,
+ "completion_tokens_all": 6605,
+ "entities": [
+  {
+   "name": "pass@3",
+   "type": "Metric",
+   "quote": "Retrying a failed test twice runs up to three attempts and stops at the first success, so the green build means at least one of three passed: pass@3 by definition."
+  },
+  {
+   "name": "pass@k",
+   "type": "Metric",
+   "quote": "Anthropic defines pass@k as the likelihood of at least one correct solution in k attempts"
+  },
+  {
+   "name": "factory acceptance sampling",
+   "type": "Method",
+   "quote": "The author borrows factory acceptance sampling (n,c plans) to show that twenty-run plans catch a 90%→70% drop about three times in four"
+  },
+  {
+   "name": "(n,c plans)",
+   "type": "Method",
+   "quote": "The author borrows factory acceptance sampling (n,c plans) to show that twenty-run plans catch a 90%→70% drop about three times in four"
+  },
+  {
+   "name": "sequential probability ratio test",
+   "type": "Method",
+   "quote": "reporting a 78% reduction in trials via a sequential probability ratio test"
+  },
+  {
+   "name": "AgentAssay",
+   "type": "Tool",
+   "quote": "AgentAssay's preprint proposes three-valued verdicts (PASS, FAIL, INCONCLUSIVE), sequential testing, and adaptive trial budgets"
+  },
+  {
+   "name": "Tian Pan",
+   "type": "Person",
+   "quote": "Tian Pan's distinction is that a traditional test that fails intermittently is a bug to fix while an LLM eval that fails intermittently might be signal."
+  },
+  {
+   "name": "Bhattacharya",
+   "type": "Person",
+   "quote": "Bhattacharya showed 200 frozen responses through the same judge produced 14 verdict flips"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic defines pass@k as the likelihood of at least one correct solution in k attempts"
+  },
+  {
+   "name": "quarantining",
+   "type": "Concept",
+   "quote": "Quarantining a flaky login test is sensible housekeeping, but quarantining an agent test switches off the only sensor pointed at that behavior."
+  },
+  {
+   "name": "three-valued verdicts",
+   "type": "Method",
+   "quote": "AgentAssay's preprint proposes three-valued verdicts (PASS, FAIL, INCONCLUSIVE)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "pass@k",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic defines pass@k as the likelihood of at least one correct solution in k attempts",
+   "verifier": "supported",
+   "verifier_reason": "Anthropic defines pass@k, introducing it."
+  },
+  {
+   "source": "AgentAssay",
+   "relation": "uses",
+   "target": "sequential probability ratio test",
+   "quote": "AgentAssay's preprint proposes three-valued verdicts (PASS, FAIL, INCONCLUSIVE), sequential testing, and adaptive trial budgets, reporting a 78% reduction in trials via a sequential probability ratio test.",
+   "verifier": "supported",
+   "verifier_reason": "AgentAssay reports reduction via a sequential probability ratio test.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "pass@k",
+    "relation": "contrasts_with",
+    "target": "pass^k",
+    "quote": "Pass@k and pass^k measure different things."
+   },
+   "reason": "self relation"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "three-valued verdicts",
+    "relation": "proposed_by",
+    "target": "AgentAssay",
+    "quote": "AgentAssay's preprint proposes three-valued verdicts (PASS, FAIL, INCONCLUSIVE), sequential testing, and adaptive trial budgets"
+   },
+   "reason": "proposed_by target is Tool"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "factory acceptance sampling",
+   "relation": "uses",
+   "target": "(n,c plans)",
+   "quote": "The author borrows factory acceptance sampling (n,c plans) to show that twenty-run plans catch a 90%→70% drop about three times in four",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both together but does not assert use."
+  }
+ ]
+}
