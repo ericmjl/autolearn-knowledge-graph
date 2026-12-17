@@ -33734,6 +33734,65 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/ci-retry-settings-gate-on-pass-k-not-on-reliability.md"
+    },
+    {
+      "id": "raw-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "type": "RawArticle",
+      "label": "Harness Continual Learning: Continual Adaptation Beyond Model Parameters",
+      "title": "Harness Continual Learning: Continual Adaptation Beyond Model Parameters",
+      "url": "https://arxiv.org/html/2608.19013",
+      "hash_sha256": "a4b677a0ca60114b",
+      "fetched_at": "2026-12-17T21:02:56Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/harness-continual-learning-continual-adaptation-beyond-model-parameters.md",
+      "created_at": "2026-12-17T21:16:47Z"
+    },
+    {
+      "id": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "type": "SourceNote",
+      "label": "Notes on: Harness Continual Learning: Continual Adaptation Beyond Model Parameters",
+      "title": "Notes on: Harness Continual Learning: Continual Adaptation Beyond Model Parameters",
+      "raw": "harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "url": "https://arxiv.org/html/2608.19013",
+      "created_at": "2026-12-17T21:04:46Z",
+      "updated_at": "2026-12-17T21:04:46Z",
+      "path": "source-notes/notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters.md"
+    },
+    {
+      "id": "guarded-harness-evolution-trades-adaptation-for-retention",
+      "type": "EvergreenNote",
+      "label": "Guarded harness evolution trades adaptation for retention",
+      "title": "Guarded harness evolution trades adaptation for retention",
+      "slug": "guarded-harness-evolution-trades-adaptation-for-retention",
+      "inputs": [
+        "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+        "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2608.19013",
+        "https://arxiv.org/html/2609.02889",
+        "https://arxiv.org/html/2608.08466",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3",
+        "https://arxiv.org/html/2610.41216v1"
+      ],
+      "created_at": "2026-12-17T21:13:05Z",
+      "updated_at": "2026-12-17T21:13:05Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/guarded-harness-evolution-trades-adaptation-for-retention.md"
     }
   ],
   "edges": [
@@ -51254,6 +51313,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+      "target": "agent-behavior",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -52397,6 +52477,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows",
       "target": "raw-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "target": "raw-harness-continual-learning-continual-adaptation-beyond-model-parameters"
     },
     {
       "type": "SUMMARIZES",
@@ -57950,6 +58035,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "guarded-harness-evolution-trades-adaptation-for-retention",
+      "target": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "guarded-harness-evolution-trades-adaptation-for-retention",
+      "target": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
       "target": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent"
     },
@@ -62353,22 +62448,57 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
-      "target": "agents-need",
+      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
-      "target": "tool-calls",
+      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "target": "agent-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
-      "target": "agent-behavior",
+      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "target": "harness-around",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "guarded-harness-evolution-trades-adaptation-for-retention",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "guarded-harness-evolution-trades-adaptation-for-retention",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "guarded-harness-evolution-trades-adaptation-for-retention",
+      "target": "harness-evolution",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

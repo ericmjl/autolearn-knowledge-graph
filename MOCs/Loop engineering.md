@@ -161,6 +161,7 @@
 - [[notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer|Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer]]
 - [[notes-on-lessons-from-building-claude-code|Lessons from Building Claude Code]]
 - [[notes-on-regression-testing-non-deterministic-ai-agents-in-ci|Regression testing non-deterministic AI agents in CI]]
+- [[notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters|Harness Continual Learning: Continual Adaptation Beyond Model Parameters]]
 
 ## Notes
 
@@ -322,6 +323,7 @@
 - [[frozen-harness-gains-live-in-recurrent-verbalizable-control-failures|Frozen harness gains live in recurrent, verbalizable control failures]]
 - [[harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows|Harnesses transfer across domains as well as the proposer's competence allows]]
 - [[kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding|KV-cache hit rate is the alertable signal that prefix discipline is holding]]
+- [[guarded-harness-evolution-trades-adaptation-for-retention|Guarded harness evolution trades adaptation for retention]]
 
 ## Open questions
 
