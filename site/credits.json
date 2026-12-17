@@ -1448,6 +1448,13 @@
   "publication": "Agility at Scale",
   "date": "2026-08-07"
  },
+ "github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in": {
+  "title": "GitHub - aerosta/rewardhackwatch: Runtime detector for reward hacking and misalignment in LLM agents (89.7% F1 on 5,391 trajectories).",
+  "url": "https://github.com/aerosta/rewardhackwatch",
+  "authors": "",
+  "publication": "GitHub",
+  "date": "2025-12-09"
+ },
  "github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent": {
   "title": "GitHub - agent-morrow/compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance.",
   "url": "https://github.com/agent-morrow/compression-monitor",
