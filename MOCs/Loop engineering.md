@@ -162,6 +162,7 @@
 - [[notes-on-lessons-from-building-claude-code|Lessons from Building Claude Code]]
 - [[notes-on-regression-testing-non-deterministic-ai-agents-in-ci|Regression testing non-deterministic AI agents in CI]]
 - [[notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters|Harness Continual Learning: Continual Adaptation Beyond Model Parameters]]
+- [[notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62|GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance]]
 
 ## Notes
 
