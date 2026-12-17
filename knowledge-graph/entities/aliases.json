@@ -47251,6 +47251,42 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "prefix-discipline": {
+   "name": "prefix discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-prefix-contract": {
+   "name": "frozen-prefix contract",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prefix-preserving-patterns": {
+   "name": "prefix-preserving patterns",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "severity-rated-production-incident": {
+   "name": "severity-rated production incident",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claude-sonnet": {
+   "name": "Claude Sonnet",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exitplanmode": {
+   "name": "ExitPlanMode",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -70416,6 +70452,26 @@
    "string": 0.852,
    "cosine": 0.888,
    "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Claude Sonnet",
+   "b": "Claude 3.5/3.7 Sonnet",
+   "b_id": "claude-3.5-3.7-sonnet",
+   "string": 0.765,
+   "cosine": 0.843,
+   "note": "notes-on-lessons-from-building-claude-code",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ExitPlanMode",
+   "b": "EnterPlanMode",
+   "b_id": "enterplanmode",
+   "string": 0.8,
+   "cosine": 0.848,
+   "note": "notes-on-lessons-from-building-claude-code",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

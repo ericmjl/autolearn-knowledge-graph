@@ -1,0 +1,38 @@
+{
+ "note": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 922,
+ "completion_tokens": 703,
+ "reasoning_tokens": 561,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.6,
+ "completion_tokens_all": 703,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "prefix discipline",
+   "relation": "measured_by",
+   "target": "KV-cache hit rate",
+   "verdict": "supported",
+   "reason": "Quote states KV-cache hit rate is the signal that prefix discipline is holding."
+  },
+  {
+   "id": 1,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "prefix discipline",
+   "verdict": "co_mention",
+   "reason": "Claude Code source and prefix discipline appear, but no use relation is asserted."
+  },
+  {
+   "id": 2,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "prefix-preserving patterns",
+   "verdict": "co_mention",
+   "reason": "Claude Code source and prefix-preserving patterns co-occur; no use relation asserted."
+  }
+ ]
+}

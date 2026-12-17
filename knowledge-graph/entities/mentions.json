@@ -23118,7 +23118,7 @@
   "type": "Concept",
   "quote": "The mechanism is self-reference.",
   "id": "self-reference",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
@@ -23145,7 +23145,7 @@
   "type": "Tool",
   "quote": "GLM-5.3-Flash gains less than 2 points",
   "id": "glm-5.3-flash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
@@ -23172,7 +23172,7 @@
   "type": "Dataset",
   "quote": "gain about 5 points on in-distribution benchmarks",
   "id": "in-distribution-benchmarks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
@@ -23181,7 +23181,7 @@
   "type": "Dataset",
   "quote": "five out-of-distribution benchmarks are evaluated",
   "id": "out-of-distribution-benchmarks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
@@ -26827,6 +26827,78 @@
   "quote": "recalibration cadences run weekly to quarterly across three vendors with no agreement",
   "id": "recalibration-cadences",
   "how": "alias"
+ },
+ {
+  "note": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+  "kind": "evergreen",
+  "surface": "KV-cache hit rate",
+  "type": "Metric",
+  "quote": "Peak Ji calls the KV-cache hit rate the single most important metric for a production-stage AI agent.",
+  "id": "kv-cache-hit-rate",
+  "how": "alias"
+ },
+ {
+  "note": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+  "kind": "evergreen",
+  "surface": "prefix discipline",
+  "type": "Concept",
+  "quote": "KV-cache hit rate is the alertable signal that prefix discipline is holding",
+  "id": "prefix-discipline",
+  "how": "new"
+ },
+ {
+  "note": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+  "kind": "evergreen",
+  "surface": "frozen-prefix contract",
+  "type": "Concept",
+  "quote": "one number, watched live, that turns the frozen-prefix contract into an incident",
+  "id": "frozen-prefix-contract",
+  "how": "new"
+ },
+ {
+  "note": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "According to the Claude Code source, the prefix discipline runs on concrete mechanisms",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+  "kind": "evergreen",
+  "surface": "Peak Ji",
+  "type": "Person",
+  "quote": "Peak Ji calls the KV-cache hit rate the single most important metric for a production-stage AI agent.",
+  "id": "peak-ji",
+  "how": "alias"
+ },
+ {
+  "note": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+  "kind": "evergreen",
+  "surface": "defer_loading",
+  "type": "Method",
+  "quote": "schemas defer behind defer_loading",
+  "id": "defer_loading",
+  "how": "alias"
+ },
+ {
+  "note": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+  "kind": "evergreen",
+  "surface": "prefix-preserving patterns",
+  "type": "Method",
+  "quote": "the prefix-preserving patterns keep the rate high",
+  "id": "prefix-preserving-patterns",
+  "how": "new"
+ },
+ {
+  "note": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+  "kind": "evergreen",
+  "surface": "severity-rated production incident",
+  "type": "Concept",
+  "quote": "a drop in cache hit rate is treated as a severity-rated production incident",
+  "id": "severity-rated-production-incident",
+  "how": "new"
  },
  {
   "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
@@ -61623,6 +61695,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-lessons-from-building-claude-code",
+  "kind": "source-note",
+  "surface": "Thariq Shafi",
+  "type": "Person",
+  "quote": "Thariq Shafi's slides for the Claude Code Team lay out the mechanics of prompt caching",
+  "id": "thariq-shafi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lessons-from-building-claude-code",
+  "kind": "source-note",
+  "surface": "Claude Code Team",
+  "type": "Organization",
+  "quote": "Thariq Shafi's slides for the Claude Code Team lay out the mechanics of prompt caching",
+  "id": "claude-code-team",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lessons-from-building-claude-code",
+  "kind": "source-note",
+  "surface": "prompt caching",
+  "type": "Concept",
+  "quote": "Thariq Shafi's slides for the Claude Code Team lay out the mechanics of prompt caching",
+  "id": "prompt-caching",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lessons-from-building-claude-code",
+  "kind": "source-note",
+  "surface": "KV-cache hit rate",
+  "type": "Metric",
+  "quote": "the KV-cache hit rate is the single most important metric for a production-stage AI agent",
+  "id": "kv-cache-hit-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lessons-from-building-claude-code",
+  "kind": "source-note",
+  "surface": "Peak Ji",
+  "type": "Person",
+  "quote": "Peak Ji, Manus founder: the KV-cache hit rate is the single most important metric for a production-stage AI agent.",
+  "id": "peak-ji",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lessons-from-building-claude-code",
+  "kind": "source-note",
+  "surface": "Manus",
+  "type": "Organization",
+  "quote": "Peak Ji, Manus founder: the KV-cache hit rate is the single most important metric for a production-stage AI agent.",
+  "id": "manus",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lessons-from-building-claude-code",
+  "kind": "source-note",
+  "surface": "Claude Sonnet",
+  "type": "Tool",
+  "quote": "Claude Sonnet: $0.60 per turn times 50 turns equals $30.00, versus $0.06 per turn times 50 turns equaling $3.60.",
+  "id": "claude-sonnet",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-lessons-from-building-claude-code",
+  "kind": "source-note",
+  "surface": "defer_loading",
+  "type": "Method",
+  "quote": "A defer_loading: true flag keeps tools out of the prefix until they are needed.",
+  "id": "defer_loading",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lessons-from-building-claude-code",
+  "kind": "source-note",
+  "surface": "EnterPlanMode",
+  "type": "Tool",
+  "quote": "EnterPlanMode and ExitPlanMode are implemented as callable tools, so tool definitions never change.",
+  "id": "enterplanmode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lessons-from-building-claude-code",
+  "kind": "source-note",
+  "surface": "ExitPlanMode",
+  "type": "Tool",
+  "quote": "EnterPlanMode and ExitPlanMode are implemented as callable tools, so tool definitions never change.",
+  "id": "exitplanmode",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-lessons-from-building-claude-code",
+  "kind": "source-note",
+  "surface": "compaction",
+  "type": "Method",
+  "quote": "Compaction as a final user message preserves the prefix.",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lessons-from-building-claude-code",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Notes on: Lessons from Building Claude Code",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
   "kind": "source-note",
   "surface": "LinuxArena",
@@ -70080,7 +70260,7 @@
   "type": "Paper",
   "quote": "Notes on: Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
   "id": "multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
@@ -70152,7 +70332,7 @@
   "type": "Metric",
   "quote": "gain about 5 points",
   "id": "points",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani",
