@@ -33406,6 +33406,82 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls.md"
+    },
+    {
+      "id": "harness-gains",
+      "type": "Concept",
+      "label": "Harness Gains",
+      "created_at": "2026-12-17T15:15:57.127001Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
+        "calibrated-and-floors-keep-harness-gains-above-noise",
+        "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+        "held-out-gains-need-both-protocol-stress-and-a-reliability-tail",
+        "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
+        "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+        "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments",
+        "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents"
+      ]
+    },
+    {
+      "id": "raw-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+      "type": "RawArticle",
+      "label": "Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents",
+      "title": "Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents",
+      "url": "https://arxiv.org/html/2609.02889",
+      "hash_sha256": "049fd2c9e8795856",
+      "fetched_at": "2026-12-17T15:02:40Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap.md",
+      "created_at": "2026-12-17T15:15:57Z"
+    },
+    {
+      "id": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+      "type": "SourceNote",
+      "label": "Notes on: Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents",
+      "title": "Notes on: Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents",
+      "raw": "where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+      "url": "https://arxiv.org/html/2609.02889",
+      "created_at": "2026-12-17T15:03:59Z",
+      "updated_at": "2026-12-17T15:03:59Z",
+      "path": "source-notes/notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap.md"
+    },
+    {
+      "id": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+      "type": "EvergreenNote",
+      "label": "Frozen harness gains live in recurrent, verbalizable control failures",
+      "title": "Frozen harness gains live in recurrent, verbalizable control failures",
+      "slug": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+      "inputs": [
+        "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+        "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.02889",
+        "https://arxiv.org/html/2608.08466",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3",
+        "https://arxiv.org/html/2610.41216v1"
+      ],
+      "created_at": "2026-12-17T15:12:17Z",
+      "updated_at": "2026-12-17T15:12:17Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/frozen-harness-gains-live-in-recurrent-verbalizable-control-failures.md"
     }
   ],
   "edges": [
@@ -50695,6 +50771,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -53468,6 +53551,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories",
       "target": "raw-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+      "target": "raw-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap"
     },
     {
       "type": "SUMMARIZES",
@@ -56976,6 +57064,16 @@
       "target": "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge",
       "why": "Note A builds directly on Note B's compiled-wiki framing and adds a new governance/freshness condition and mechanism that the wiki's lint pass cannot provide.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+      "target": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+      "target": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range"
     },
     {
       "type": "SYNTHESIZES",
@@ -61709,8 +61807,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
-      "target": "exit-code",
+      "source": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-transharness-from-benchmark-overfitting-to-transferable-harness-evolution",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "calibrated-and-floors-keep-harness-gains-above-noise",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-gains-need-both-protocol-stress-and-a-reliability-tail",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
+      "target": "harness-gains",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

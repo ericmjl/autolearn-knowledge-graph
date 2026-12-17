@@ -27,6 +27,7 @@
 - [[notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy|How to measure AI agent cost per workflow | First Deploy]]
 - [[notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass|Still: Amortized KV Cache Compaction in a Single Forward Pass]]
 - [[notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield|Cheapest coding agent per solved issue: ten harnesses compared | AgentField]]
+- [[notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap|Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents]]
 
 ## Notes
 

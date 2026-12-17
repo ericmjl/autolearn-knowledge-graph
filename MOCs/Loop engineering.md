@@ -156,6 +156,7 @@
 - [[notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do|Your LLM Is Lying to You Silently: 4 Statistical Signals That Catch Drift Before Users Do]]
 - [[notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks|AI Agent Error Handling Guide 2026: Retries & Fallbacks]]
 - [[notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs|Long-Running AI Agents: Reliability, Recovery and Oversight | IntuitionLabs]]
+- [[notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap|Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents]]
 
 ## Notes
 
@@ -314,6 +315,7 @@
 - [[checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable|Checkpoints holding graph state and pending approvals make long-running agents recoverable]]
 - [[online-platt-scaling-tracks-the-calibration-map-as-drift-moves|Online Platt scaling tracks the calibration map as drift moves]]
 - [[failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults|Failure-injection replay, not health checks, proves an MCP gateway survives faults]]
+- [[frozen-harness-gains-live-in-recurrent-verbalizable-control-failures|Frozen harness gains live in recurrent, verbalizable control failures]]
 
 ## Open questions
 
