@@ -100,6 +100,7 @@
 - [[notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag|When Detection Does Not Guarantee Resistance: Reasoning and Poisoned Context in RAG]]
 - [[notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea|Encrypted Reasoning Trace Security for API Teams | Volanea]]
 - [[notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in|GitHub - aerosta/rewardhackwatch: Runtime detector for reward hacking and misalignment in LLM agents (89.7% F1 on 5,391 trajectories).]]
+- [[notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection|ROPE: Routed Origin Policy Enforcement against Indirect Prompt Injection]]
 
 ## Notes
 
@@ -195,6 +196,7 @@
 - [[poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate|Poison detection does not guarantee RAG resistance; influence metrics are the gate]]
 - [[application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path|Application-side controls keep replayable reasoning traces from escaping their data path]]
 - [[layered-reward-hack-detection-regex-ml-and-misalignment-tracking|Layered reward-hack detection: regex, ML, and misalignment tracking]]
+- [[provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses|Provenance-checked tool parameters outlast prompt and intent defenses]]
 
 ## Open questions
 

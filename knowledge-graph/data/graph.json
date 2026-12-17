@@ -33013,6 +33013,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline.md"
+    },
+    {
+      "id": "raw-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+      "type": "RawArticle",
+      "label": "ROPE: Routed Origin Policy Enforcement against Indirect Prompt Injection",
+      "title": "ROPE: Routed Origin Policy Enforcement against Indirect Prompt Injection",
+      "url": "http://arxiv.org/abs/2608.27496",
+      "hash_sha256": "ea8628469366636b",
+      "fetched_at": "2026-12-17T07:01:40Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/rope-routed-origin-policy-enforcement-against-indirect-prompt-injection.md",
+      "created_at": "2026-12-17T07:14:36Z"
+    },
+    {
+      "id": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+      "type": "SourceNote",
+      "label": "Notes on: ROPE: Routed Origin Policy Enforcement against Indirect Prompt Injection",
+      "title": "Notes on: ROPE: Routed Origin Policy Enforcement against Indirect Prompt Injection",
+      "raw": "rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+      "url": "http://arxiv.org/abs/2608.27496",
+      "created_at": "2026-12-17T07:01:58Z",
+      "updated_at": "2026-12-17T07:01:58Z",
+      "path": "source-notes/notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection.md"
+    },
+    {
+      "id": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+      "type": "EvergreenNote",
+      "label": "Provenance-checked tool parameters outlast prompt and intent defenses",
+      "title": "Provenance-checked tool parameters outlast prompt and intent defenses",
+      "slug": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+      "inputs": [
+        "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+        "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt"
+      ],
+      "provenance_urls": [
+        "http://arxiv.org/abs/2608.27496",
+        "https://www.harvey.ai/blog/building-harveys-mcp-policy-engine",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-17T07:11:02Z",
+      "updated_at": "2026-12-17T07:11:02Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses.md"
     }
   ],
   "edges": [
@@ -50134,6 +50181,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -52252,6 +52320,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection",
       "target": "raw-rh-detect-a-unified-benchmark-for-reward-hacking-detection"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+      "target": "raw-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection"
     },
     {
       "type": "SUMMARIZES",
@@ -58523,6 +58596,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+      "target": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+      "target": "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "provider-patches-close-the-path-the-application-owns-the-state-boundary",
       "target": "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security"
     },
@@ -61018,22 +61101,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
-      "target": "eval-scores",
+      "source": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
-      "target": "eval-set",
+      "source": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
-      "target": "eval-set",
+      "source": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
