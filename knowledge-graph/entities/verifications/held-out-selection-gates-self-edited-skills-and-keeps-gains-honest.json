@@ -1,0 +1,70 @@
+{
+ "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1217,
+ "completion_tokens": 1177,
+ "reasoning_tokens": 872,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.4,
+ "completion_tokens_all": 1177,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Self-edited skill",
+   "relation": "depends_on",
+   "target": "Held-out selection",
+   "verdict": "supported",
+   "reason": "Held-out selection is described as the gate keeping the self-edited skill honest."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.4-mini",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "supported",
+   "reason": "GPT-5.4-mini is named as the frozen target in the ALFWorld run."
+  },
+  {
+   "id": 2,
+   "source": "ALFWorld",
+   "relation": "measured_by",
+   "target": "test hard score",
+   "verdict": "supported",
+   "reason": "The ALFWorld run reports a test hard score moving from 70.9% to 85.8%."
+  },
+  {
+   "id": 3,
+   "source": "SkillOpt",
+   "relation": "measured_by",
+   "target": "held-out test gains",
+   "verdict": "supported",
+   "reason": "SkillOpt source reports held-out test gains."
+  },
+  {
+   "id": 4,
+   "source": "GPT-5.4-mini",
+   "relation": "measured_by",
+   "target": "held-out test gains",
+   "verdict": "supported",
+   "reason": "GPT-5.4-mini is reported with +12.7 held-out test gains."
+  },
+  {
+   "id": 5,
+   "source": "GPT-5.5",
+   "relation": "measured_by",
+   "target": "held-out test gains",
+   "verdict": "supported",
+   "reason": "GPT-5.5 direct chat is reported with +23.5 held-out test gains."
+  },
+  {
+   "id": 6,
+   "source": "Held-out selection",
+   "relation": "contrasts_with",
+   "target": "train score",
+   "verdict": "supported",
+   "reason": "Train score rising is set against held-out selection stagnating."
+  }
+ ]
+}

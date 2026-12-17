@@ -14190,7 +14190,7 @@
   "type": "Concept",
   "quote": "Cost per solved task exposes what a fixed model price hides",
   "id": "fixed-model-price",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
@@ -14199,7 +14199,7 @@
   "type": "Organization",
   "quote": "According to the AgentField comparison",
   "id": "agentfield",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
@@ -14235,7 +14235,7 @@
   "type": "Tool",
   "quote": "CodeAF in senior-dev mode spent $24.73 for 62 solved tasks, 39.9 cents per solve.",
   "id": "codeaf",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
@@ -14271,7 +14271,7 @@
   "type": "Metric",
   "quote": "spread per-solve cost by 3.4x",
   "id": "per-solve-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "costly-per-call-judges-should-escalate-only-miscalibrated-cases",
@@ -22939,6 +22939,87 @@
   "quote": "the dense-oracle rule with the protocol stress-test added",
   "id": "dense-oracle-rule",
   "how": "alias"
+ },
+ {
+  "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+  "kind": "evergreen",
+  "surface": "Held-out selection",
+  "type": "Concept",
+  "quote": "Held-out selection is the gate that keeps a self-edited skill honest.",
+  "id": "held-out-selection",
+  "how": "new"
+ },
+ {
+  "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+  "kind": "evergreen",
+  "surface": "Self-edited skill",
+  "type": "Concept",
+  "quote": "Held-out selection is the gate that keeps a self-edited skill honest.",
+  "id": "self-edited-skill",
+  "how": "new"
+ },
+ {
+  "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+  "kind": "evergreen",
+  "surface": "GPT-5.4-mini",
+  "type": "Tool",
+  "quote": "In the ALFWorld run with GPT-5.4-mini as the frozen target and GPT-5.5 as the optimizer",
+  "id": "gpt-5-mini",
+  "how": "alias"
+ },
+ {
+  "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+  "kind": "evergreen",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "In the ALFWorld run with GPT-5.4-mini as the frozen target and GPT-5.5 as the optimizer",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+  "kind": "evergreen",
+  "surface": "ALFWorld",
+  "type": "Dataset",
+  "quote": "In the ALFWorld run with GPT-5.4-mini as the frozen target and GPT-5.5 as the optimizer",
+  "id": "alfworld",
+  "how": "alias"
+ },
+ {
+  "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+  "kind": "evergreen",
+  "surface": "SkillOpt",
+  "type": "Paper",
+  "quote": "The SkillOpt source reports held-out test gains averaging +23.5 for GPT-5.5 direct chat and +12.7 for GPT-5.4-mini",
+  "id": "skillopt",
+  "how": "new"
+ },
+ {
+  "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+  "kind": "evergreen",
+  "surface": "test hard score",
+  "type": "Metric",
+  "quote": "moving the test hard score from 70.9% to 85.8%",
+  "id": "test-hard-score",
+  "how": "new"
+ },
+ {
+  "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+  "kind": "evergreen",
+  "surface": "train score",
+  "type": "Metric",
+  "quote": "A train score rising while held-out selection stagnates is the exact failure the gate exists to catch.",
+  "id": "train-score",
+  "how": "new"
+ },
+ {
+  "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+  "kind": "evergreen",
+  "surface": "held-out test gains",
+  "type": "Metric",
+  "quote": "The SkillOpt source reports held-out test gains averaging +23.5 for GPT-5.5 direct chat and +12.7 for GPT-5.4-mini",
+  "id": "held-out-test-gains",
+  "how": "new"
  },
  {
   "note": "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
@@ -41748,7 +41829,7 @@
   "type": "Organization",
   "quote": "AgentField Engineering compared ten coding-agent harnesses on the full DeepSWE set (113 tasks)",
   "id": "agentfield-engineering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
@@ -41811,7 +41892,7 @@
   "type": "Method",
   "quote": "using the official verifiers at 0b9fabb",
   "id": "official-verifiers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
@@ -41820,7 +41901,7 @@
   "type": "Metric",
   "quote": "The page separates cost per task from cost per solved task",
   "id": "cost-per-task",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
@@ -77064,6 +77145,105 @@
   "type": "Concept",
   "quote": "full delegation of code generation showed the steepest learning deficits",
   "id": "full-delegation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-skillopt",
+  "kind": "source-note",
+  "surface": "SkillOpt",
+  "type": "Method",
+  "quote": "SkillOpt treats a compact natural-language skill document as the trainable state of a frozen language agent.",
+  "id": "skillopt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-skillopt",
+  "kind": "source-note",
+  "surface": "skill document",
+  "type": "Concept",
+  "quote": "SkillOpt makes the skill document itself the optimization target",
+  "id": "skill-document",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-skillopt",
+  "kind": "source-note",
+  "surface": "best_skill.md",
+  "type": "Tool",
+  "quote": "The result exports as a single best_skill.md file that transfers across models and harnesses",
+  "id": "best_skill.md",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-skillopt",
+  "kind": "source-note",
+  "surface": "ALFWorld",
+  "type": "Dataset",
+  "quote": "In the ALFWorld run (frozen GPT-5.4-mini targeted, GPT-5.5 as optimizer), the edited skill improved the final ALFWorld test hard score from 70.9% to 85.8%.",
+  "id": "alfworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-skillopt",
+  "kind": "source-note",
+  "surface": "SearchQA",
+  "type": "Dataset",
+  "quote": "Learning-rate gating alone moves SearchQA from 84.6 to 87.1",
+  "id": "searchqa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-skillopt",
+  "kind": "source-note",
+  "surface": "SpreadsheetBench",
+  "type": "Dataset",
+  "quote": "Codex-trained SpreadsheetBench skill in Claude Code",
+  "id": "spreadsheetbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-skillopt",
+  "kind": "source-note",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "GPT-5.5 direct chat +23.5 average",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-skillopt",
+  "kind": "source-note",
+  "surface": "GPT-5.4-mini",
+  "type": "Tool",
+  "quote": "frozen GPT-5.4-mini targeted",
+  "id": "gpt-5-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-skillopt",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Codex-trained SpreadsheetBench skill in Claude Code",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-skillopt",
+  "kind": "source-note",
+  "surface": "GPT-5.4-nano",
+  "type": "Tool",
+  "quote": "GPT-5.4 LiveMath skill on GPT-5.4-nano",
+  "id": "gpt-5-nano",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-skillopt",
+  "kind": "source-note",
+  "surface": "LiveMath",
+  "type": "Dataset",
+  "quote": "GPT-5.4 LiveMath skill on GPT-5.4-nano",
+  "id": "livemath",
   "how": "alias"
  },
  {

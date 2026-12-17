@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-skillopt",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1196,
+ "completion_tokens": 1271,
+ "reasoning_tokens": 952,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.4,
+ "completion_tokens_all": 1271,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SkillOpt",
+   "relation": "uses",
+   "target": "skill document",
+   "verdict": "supported",
+   "reason": "SkillOpt treats the skill document as its trainable state."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.5",
+   "relation": "uses",
+   "target": "GPT-5.4-mini",
+   "verdict": "co_mention",
+   "reason": "GPT-5.5 is optimizer and GPT-5.4-mini is targeted; no uses relation."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5.5",
+   "relation": "evaluated_on",
+   "target": "SearchQA",
+   "verdict": "supported",
+   "reason": "SearchQA is listed with a GPT-5.5 score as part of the average."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.5",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "supported",
+   "reason": "ALFWorld is listed with a GPT-5.5 score as part of the average."
+  },
+  {
+   "id": 4,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "SpreadsheetBench",
+   "verdict": "co_mention",
+   "reason": "Quote mentions a SpreadsheetBench skill in Claude Code, not the benchmark itself."
+  },
+  {
+   "id": 5,
+   "source": "GPT-5.4-nano",
+   "relation": "evaluated_on",
+   "target": "LiveMath",
+   "verdict": "co_mention",
+   "reason": "LiveMath skill is applied to GPT-5.4-nano; evaluation on LiveMath is not explicit."
+  },
+  {
+   "id": 6,
+   "source": "GPT-5.4-mini",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "supported",
+   "reason": "Frozen GPT-5.4-mini is targeted in the ALFWorld run with test hard score."
+  }
+ ]
+}

@@ -45781,6 +45781,66 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "held-out-selection": {
+   "name": "Held-out selection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-edited-skill": {
+   "name": "Self-edited skill",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "skillopt": {
+   "name": "SkillOpt",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "test-hard-score": {
+   "name": "test hard score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "train-score": {
+   "name": "train score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-test-gains": {
+   "name": "held-out test gains",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "skill-document": {
+   "name": "skill document",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "best_skill.md": {
+   "name": "best_skill.md",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "searchqa": {
+   "name": "SearchQA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "spreadsheetbench": {
+   "name": "SpreadsheetBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -68156,6 +68216,56 @@
    "string": 0.815,
    "cosine": 0.791,
    "note": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Held-out selection",
+   "b": "held-out evaluation",
+   "b_id": "held-out-evaluation",
+   "string": 0.811,
+   "cosine": 0.895,
+   "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "train score",
+   "b": "mean score",
+   "b_id": "mean-score",
+   "string": 0.762,
+   "cosine": 0.718,
+   "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out test gains",
+   "b": "held-out score",
+   "b_id": "held-out-score",
+   "string": 0.625,
+   "cosine": 0.866,
+   "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "best_skill.md",
+   "b": "SKILL.md",
+   "b_id": "skill.md",
+   "string": 0.762,
+   "cosine": 0.904,
+   "note": "notes-on-skillopt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SearchQA",
+   "b": "DeepSearchQA",
+   "b_id": "deepsearchqa",
+   "string": 0.8,
+   "cosine": 0.773,
+   "note": "notes-on-skillopt",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

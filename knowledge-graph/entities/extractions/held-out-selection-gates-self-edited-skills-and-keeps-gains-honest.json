@@ -1,0 +1,129 @@
+{
+ "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c6f393f6709c1639",
+ "extracted_at": "2026-12-16T18:18:25-05:00",
+ "prompt_tokens": 1453,
+ "completion_tokens": 4459,
+ "reasoning_tokens": 3386,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 217.4,
+ "completion_tokens_all": 4459,
+ "entities": [
+  {
+   "name": "Held-out selection",
+   "type": "Concept",
+   "quote": "Held-out selection is the gate that keeps a self-edited skill honest."
+  },
+  {
+   "name": "Self-edited skill",
+   "type": "Concept",
+   "quote": "Held-out selection is the gate that keeps a self-edited skill honest."
+  },
+  {
+   "name": "GPT-5.4-mini",
+   "type": "Tool",
+   "quote": "In the ALFWorld run with GPT-5.4-mini as the frozen target and GPT-5.5 as the optimizer"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "In the ALFWorld run with GPT-5.4-mini as the frozen target and GPT-5.5 as the optimizer"
+  },
+  {
+   "name": "ALFWorld",
+   "type": "Dataset",
+   "quote": "In the ALFWorld run with GPT-5.4-mini as the frozen target and GPT-5.5 as the optimizer"
+  },
+  {
+   "name": "SkillOpt",
+   "type": "Paper",
+   "quote": "The SkillOpt source reports held-out test gains averaging +23.5 for GPT-5.5 direct chat and +12.7 for GPT-5.4-mini"
+  },
+  {
+   "name": "test hard score",
+   "type": "Metric",
+   "quote": "moving the test hard score from 70.9% to 85.8%"
+  },
+  {
+   "name": "train score",
+   "type": "Metric",
+   "quote": "A train score rising while held-out selection stagnates is the exact failure the gate exists to catch."
+  },
+  {
+   "name": "held-out test gains",
+   "type": "Metric",
+   "quote": "The SkillOpt source reports held-out test gains averaging +23.5 for GPT-5.5 direct chat and +12.7 for GPT-5.4-mini"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Self-edited skill",
+   "relation": "depends_on",
+   "target": "Held-out selection",
+   "quote": "Held-out selection is the gate that keeps a self-edited skill honest.",
+   "verifier": "supported",
+   "verifier_reason": "Held-out selection is described as the gate keeping the self-edited skill honest."
+  },
+  {
+   "source": "GPT-5.4-mini",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "quote": "In the ALFWorld run with GPT-5.4-mini as the frozen target and GPT-5.5 as the optimizer",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.4-mini is named as the frozen target in the ALFWorld run."
+  },
+  {
+   "source": "ALFWorld",
+   "relation": "measured_by",
+   "target": "test hard score",
+   "quote": "In the ALFWorld run with GPT-5.4-mini as the frozen target and GPT-5.5 as the optimizer, the step-3 edit was rescued by a slow update while step-4 trained higher but failed the selection gate, moving the test hard score from 70.9% to 85.8%.",
+   "verifier": "supported",
+   "verifier_reason": "The ALFWorld run reports a test hard score moving from 70.9% to 85.8%."
+  },
+  {
+   "source": "SkillOpt",
+   "relation": "measured_by",
+   "target": "held-out test gains",
+   "quote": "The SkillOpt source reports held-out test gains averaging +23.5 for GPT-5.5 direct chat and +12.7 for GPT-5.4-mini",
+   "verifier": "supported",
+   "verifier_reason": "SkillOpt source reports held-out test gains."
+  },
+  {
+   "source": "GPT-5.4-mini",
+   "relation": "measured_by",
+   "target": "held-out test gains",
+   "quote": "The SkillOpt source reports held-out test gains averaging +23.5 for GPT-5.5 direct chat and +12.7 for GPT-5.4-mini",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.4-mini is reported with +12.7 held-out test gains."
+  },
+  {
+   "source": "GPT-5.5",
+   "relation": "measured_by",
+   "target": "held-out test gains",
+   "quote": "The SkillOpt source reports held-out test gains averaging +23.5 for GPT-5.5 direct chat and +12.7 for GPT-5.4-mini",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.5 direct chat is reported with +23.5 held-out test gains."
+  },
+  {
+   "source": "Held-out selection",
+   "relation": "contrasts_with",
+   "target": "train score",
+   "quote": "A train score rising while held-out selection stagnates is the exact failure the gate exists to catch.",
+   "verifier": "supported",
+   "verifier_reason": "Train score rising is set against held-out selection stagnating."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}
