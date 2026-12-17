@@ -307,6 +307,7 @@
 - [[held-out-selection-gates-self-edited-skills-and-keeps-gains-honest|Held-out selection gates self-edited skills and keeps gains honest]]
 - [[registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar|Registry staleness detection triggers re-evaluation and demotion, not a calendar]]
 - [[escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share|Escalation bands re-derive from stored decisions and the escalate share]]
+- [[layered-reward-hack-detection-regex-ml-and-misalignment-tracking|Layered reward-hack detection: regex, ML, and misalignment tracking]]
 
 ## Open questions
 

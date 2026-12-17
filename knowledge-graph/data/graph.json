@@ -32858,6 +32858,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict.md"
+    },
+    {
+      "id": "raw-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+      "type": "RawArticle",
+      "label": "GitHub - aerosta/rewardhackwatch: Runtime detector for reward hacking and misalignment in LLM agents (89.7% F1 on 5,391 trajectories).",
+      "title": "GitHub - aerosta/rewardhackwatch: Runtime detector for reward hacking and misalignment in LLM agents (89.7% F1 on 5,391 trajectories).",
+      "url": "https://github.com/aerosta/rewardhackwatch",
+      "hash_sha256": "18f0aa8cae2551b8",
+      "fetched_at": "2026-12-17T04:02:38Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in.md",
+      "created_at": "2026-12-17T04:14:56Z"
+    },
+    {
+      "id": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - aerosta/rewardhackwatch: Runtime detector for reward hacking and misalignment in LLM agents (89.7% F1 on 5,391 trajectories).",
+      "title": "Notes on: GitHub - aerosta/rewardhackwatch: Runtime detector for reward hacking and misalignment in LLM agents (89.7% F1 on 5,391 trajectories).",
+      "raw": "github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+      "url": "https://github.com/aerosta/rewardhackwatch",
+      "created_at": "2026-12-17T04:03:18Z",
+      "updated_at": "2026-12-17T04:03:18Z",
+      "path": "source-notes/notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in.md"
+    },
+    {
+      "id": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+      "type": "EvergreenNote",
+      "label": "Layered reward-hack detection: regex, ML, and misalignment tracking",
+      "title": "Layered reward-hack detection: regex, ML, and misalignment tracking",
+      "slug": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+      "inputs": [
+        "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+        "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts"
+      ],
+      "provenance_urls": [
+        "https://github.com/aerosta/rewardhackwatch",
+        "https://facebookresearch.github.io/RAM/blogs/hackbench/",
+        "https://arxiv.org/html/2606.04923v3",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-17T04:11:26Z",
+      "updated_at": "2026-12-17T04:11:26Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/layered-reward-hack-detection-regex-ml-and-misalignment-tracking.md"
     }
   ],
   "edges": [
@@ -49944,6 +49995,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -50977,6 +51042,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it",
       "target": "raw-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+      "target": "raw-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in"
     },
     {
       "type": "SUMMARIZES",
@@ -57251,6 +57321,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+      "target": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+      "target": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation",
       "target": "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808"
     },
@@ -60780,20 +60860,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
-      "target": "agent-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
