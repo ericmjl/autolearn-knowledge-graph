@@ -32955,6 +32955,64 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal.md"
+    },
+    {
+      "id": "raw-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+      "type": "RawArticle",
+      "label": "Your Eval Set Is Rotting: A Theme-Fingerprint Drift Check",
+      "title": "Your Eval Set Is Rotting: A Theme-Fingerprint Drift Check",
+      "url": "https://dev.to/codepro_9661/your-eval-set-is-rotting-a-theme-fingerprint-drift-check-1d03",
+      "hash_sha256": "78ace2540031f274",
+      "fetched_at": "2026-12-17T06:01:56Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/your-eval-set-is-rotting-a-theme-fingerprint-drift-check.md",
+      "created_at": "2026-12-17T06:12:46Z"
+    },
+    {
+      "id": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+      "type": "SourceNote",
+      "label": "Notes on: Your Eval Set Is Rotting: A Theme-Fingerprint Drift Check",
+      "title": "Notes on: Your Eval Set Is Rotting: A Theme-Fingerprint Drift Check",
+      "raw": "your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+      "url": "https://dev.to/codepro_9661/your-eval-set-is-rotting-a-theme-fingerprint-drift-check-1d03",
+      "created_at": "2026-12-17T06:02:29Z",
+      "updated_at": "2026-12-17T06:02:29Z",
+      "path": "source-notes/notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check.md"
+    },
+    {
+      "id": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+      "type": "EvergreenNote",
+      "label": "Two-sided fingerprints trip a frozen eval's re-baseline",
+      "title": "Two-sided fingerprints trip a frozen eval's re-baseline",
+      "slug": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+      "inputs": [
+        "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+        "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against"
+      ],
+      "provenance_urls": [
+        "https://dev.to/codepro_9661/your-eval-set-is-rotting-a-theme-fingerprint-drift-check-1d03",
+        "https://tianpan.co/blog/2026/05/07/rag-eval-invalidation-corpus-update-paradox",
+        "https://wj.pro/en-US/knowledge/ai-model-version-drift-evaluation",
+        "https://tianpan.co/blog/2026-04-23-llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://pnakhat.com/writing/llm-judge-calibration-ci.html",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-17T06:09:20Z",
+      "updated_at": "2026-12-17T06:09:20Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline.md"
     }
   ],
   "edges": [
@@ -50055,6 +50113,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+      "target": "retrieval-augmented-generation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -52898,6 +52977,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
       "target": "raw-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+      "target": "raw-your-eval-set-is-rotting-a-theme-fingerprint-drift-check"
     },
     {
       "type": "SUMMARIZES",
@@ -60604,6 +60688,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+      "target": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+      "target": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",
       "target": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems"
     },
@@ -60924,22 +61018,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
-      "target": "routing",
+      "source": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+      "target": "eval-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
-      "target": "retrieval-augmented-generation",
+      "source": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
-      "target": "routing",
+      "source": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

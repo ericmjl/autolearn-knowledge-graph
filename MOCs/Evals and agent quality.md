@@ -264,6 +264,7 @@
 - [[notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration|Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore]]
 - [[notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do|Your LLM Is Lying to You Silently: 4 Statistical Signals That Catch Drift Before Users Do]]
 - [[notes-on-randomness-in-agent-evals-research-insights-made-simple|Randomness in Agent Evals… - Research Insights Made Simple]]
+- [[notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check|Your Eval Set Is Rotting: A Theme-Fingerprint Drift Check]]
 
 ## Notes
 
@@ -551,6 +552,7 @@
 - [[token-signals-stay-green-through-drift-weighted-fingerprints-catch-it|Token signals stay green through drift; weighted fingerprints catch it]]
 - [[zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict|Zero temperature leaves eval noise, so repeats and pass^k carry the verdict]]
 - [[uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal|Uncertainty-evidence fusion turns source disagreement into an abstain signal]]
+- [[two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline|Two-sided fingerprints trip a frozen eval's re-baseline]]
 
 ## Open questions
 
