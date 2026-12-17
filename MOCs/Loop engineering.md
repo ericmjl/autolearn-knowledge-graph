@@ -312,6 +312,7 @@
 - [[layered-reward-hack-detection-regex-ml-and-misalignment-tracking|Layered reward-hack detection: regex, ML, and misalignment tracking]]
 - [[transient-error-classes-and-circuit-breaker-thresholds-bound-retries|Transient-error classes and circuit-breaker thresholds bound retries]]
 - [[checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable|Checkpoints holding graph state and pending approvals make long-running agents recoverable]]
+- [[online-platt-scaling-tracks-the-calibration-map-as-drift-moves|Online Platt scaling tracks the calibration map as drift moves]]
 
 ## Open questions
 

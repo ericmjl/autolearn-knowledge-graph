@@ -33256,6 +33256,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss.md"
+    },
+    {
+      "id": "raw-online-platt-scaling-with-calibeating",
+      "type": "RawArticle",
+      "label": "Online Platt Scaling with Calibeating",
+      "title": "Online Platt Scaling with Calibeating",
+      "url": "https://proceedings.mlr.press/v202/gupta23c.html",
+      "hash_sha256": "991d6a2ecf124746",
+      "fetched_at": "2026-12-17T12:01:51Z",
+      "fetch_status": "ok",
+      "domain": "proceedings.mlr.press",
+      "path": "raw/online-platt-scaling-with-calibeating.md",
+      "created_at": "2026-12-17T12:16:09Z"
+    },
+    {
+      "id": "notes-on-online-platt-scaling-with-calibeating",
+      "type": "SourceNote",
+      "label": "Notes on: Online Platt Scaling with Calibeating",
+      "title": "Notes on: Online Platt Scaling with Calibeating",
+      "raw": "online-platt-scaling-with-calibeating",
+      "url": "https://proceedings.mlr.press/v202/gupta23c.html",
+      "created_at": "2026-12-17T12:02:40Z",
+      "updated_at": "2026-12-17T12:02:40Z",
+      "path": "source-notes/notes-on-online-platt-scaling-with-calibeating.md"
+    },
+    {
+      "id": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+      "type": "EvergreenNote",
+      "label": "Online Platt scaling tracks the calibration map as drift moves",
+      "title": "Online Platt scaling tracks the calibration map as drift moves",
+      "slug": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+      "inputs": [
+        "notes-on-online-platt-scaling-with-calibeating",
+        "tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores"
+      ],
+      "provenance_urls": [
+        "https://proceedings.mlr.press/v202/gupta23c.html",
+        "https://hamel.dev/blog/posts/decision-model-evals/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-17T12:12:52Z",
+      "updated_at": "2026-12-17T12:12:52Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/online-platt-scaling-tracks-the-calibration-map-as-drift-moves.md"
     }
   ],
   "edges": [
@@ -50524,6 +50571,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -52382,6 +52450,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems",
       "target": "raw-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-online-platt-scaling-with-calibeating",
+      "target": "raw-online-platt-scaling-with-calibeating"
     },
     {
       "type": "SUMMARIZES",
@@ -58357,6 +58430,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+      "target": "notes-on-online-platt-scaling-with-calibeating"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+      "target": "tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
       "target": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan"
     },
@@ -61480,27 +61563,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
-      "target": "lower-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
-      "target": "input-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
-      "target": "input-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

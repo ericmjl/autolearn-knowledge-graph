@@ -26,6 +26,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents|Beyond Suspicious Steps: Ontological Trust in Long-Horizon Agents]]
 - [[notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in|GitHub - aerosta/rewardhackwatch: Runtime detector for reward hacking and misalignment in LLM agents (89.7% F1 on 5,391 trajectories).]]
 - [[notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie|Source-Aware Verification for MCP Agents: Why Fact-Checking Isn't Enough When Tools Lie About Provenance]]
+- [[notes-on-online-platt-scaling-with-calibeating|Online Platt Scaling with Calibeating]]
 
 ## Notes
 

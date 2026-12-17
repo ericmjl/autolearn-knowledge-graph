@@ -268,6 +268,7 @@
 - [[notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs|Long-Running AI Agents: Reliability, Recovery and Oversight | IntuitionLabs]]
 - [[notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie|Source-Aware Verification for MCP Agents: Why Fact-Checking Isn't Enough When Tools Lie About Provenance]]
 - [[notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention|The Map of Misbelief: Tracing Intrinsic and Extrinsic Hallucinations Through Attention Patterns]]
+- [[notes-on-online-platt-scaling-with-calibeating|Online Platt Scaling with Calibeating]]
 
 ## Notes
 
@@ -558,6 +559,7 @@
 - [[two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline|Two-sided fingerprints trip a frozen eval's re-baseline]]
 - [[source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot|Source-aware verification blocks cross-source conflation that pooled entailment cannot]]
 - [[attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss|Attention aggregation detects intrinsic hallucinations that sampling-based methods miss]]
+- [[online-platt-scaling-tracks-the-calibration-map-as-drift-moves|Online Platt scaling tracks the calibration map as drift moves]]
 
 ## Open questions
 
