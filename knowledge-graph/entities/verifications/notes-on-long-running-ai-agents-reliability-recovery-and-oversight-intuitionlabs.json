@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1041,
+ "completion_tokens": 821,
+ "reasoning_tokens": 598,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.3,
+ "completion_tokens_all": 821,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "METR",
+   "relation": "uses",
+   "target": "time-horizon methodology",
+   "verdict": "supported",
+   "reason": "Quote attributes the time-horizon methodology to METR and describes it finding task duration."
+  },
+  {
+   "id": 1,
+   "source": "Princeton-affiliated paper",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "verdict": "co_mention",
+   "reason": "Paper evaluates 14 models on GAIA; the paper itself is not evaluated on GAIA."
+  },
+  {
+   "id": 2,
+   "source": "Princeton-affiliated paper",
+   "relation": "evaluated_on",
+   "target": "tau-bench",
+   "verdict": "co_mention",
+   "reason": "Paper evaluates 14 models on tau-bench; the paper itself is not evaluated on tau-bench."
+  },
+  {
+   "id": 3,
+   "source": "LangChain",
+   "relation": "uses",
+   "target": "PostgreSQL",
+   "verdict": "supported",
+   "reason": "LangChain's runtime writes checkpoints to PostgreSQL after each super-step."
+  },
+  {
+   "id": 4,
+   "source": "Autonomy Index",
+   "relation": "proposed_by",
+   "target": "Writer, Inc.",
+   "verdict": "supported",
+   "reason": "A Writer, Inc. white paper defines the Autonomy Index."
+  }
+ ]
+}

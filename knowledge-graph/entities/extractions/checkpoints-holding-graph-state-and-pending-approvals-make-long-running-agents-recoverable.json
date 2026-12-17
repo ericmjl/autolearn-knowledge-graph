@@ -1,0 +1,134 @@
+{
+ "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8aea2a4c690522f3",
+ "extracted_at": "2026-12-17T04:27:28-05:00",
+ "prompt_tokens": 1486,
+ "completion_tokens": 5401,
+ "reasoning_tokens": 4545,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 485.7,
+ "completion_tokens_all": 17401,
+ "entities": [
+  {
+   "name": "checkpoint",
+   "type": "Concept",
+   "quote": "Microsoft's framework keeps pending approval requests inside the same checkpoint used for crash recovery"
+  },
+  {
+   "name": "LangGraph",
+   "type": "Tool",
+   "quote": "LangGraph persists a thread's graph state as checkpoints"
+  },
+  {
+   "name": "in-memory saver",
+   "type": "Concept",
+   "quote": "LangGraph persists a thread's graph state as checkpoints but an in-memory saver loses it on restart"
+  },
+  {
+   "name": "LangChain",
+   "type": "Tool",
+   "quote": "LangChain's production runtime writes a checkpoint to PostgreSQL after each super-step"
+  },
+  {
+   "name": "PostgreSQL",
+   "type": "Tool",
+   "quote": "LangChain's production runtime writes a checkpoint to PostgreSQL after each super-step"
+  },
+  {
+   "name": "Microsoft's framework",
+   "type": "Tool",
+   "quote": "Microsoft's framework keeps pending approval requests inside the same checkpoint used for crash recovery"
+  },
+  {
+   "name": "human-in-the-loop",
+   "type": "Concept",
+   "quote": "human-in-the-loop sits inside the checkpoint"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "pass@1 falls from 76.3% at short horizons to 52.1% at very-long"
+  },
+  {
+   "name": "Autonomy Index",
+   "type": "Metric",
+   "quote": "the Autonomy Index counts the steps completed without intervention"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic telemetry across ~1M sampled tool calls"
+  },
+  {
+   "name": "IntuitionLabs",
+   "type": "Organization",
+   "quote": "In the IntuitionLabs source, recovery converges on durable, replayable state"
+  },
+  {
+   "name": "long-running agents",
+   "type": "Concept",
+   "quote": "Checkpoints holding both graph state and pending approval state are what make long-running agents recoverable"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LangGraph",
+   "relation": "uses",
+   "target": "checkpoint",
+   "quote": "LangGraph persists a thread's graph state as checkpoints",
+   "verifier": "supported",
+   "verifier_reason": "LangGraph persists graph state as checkpoints.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LangGraph",
+   "relation": "contrasts_with",
+   "target": "in-memory saver",
+   "quote": "LangGraph persists a thread's graph state as checkpoints but an in-memory saver loses it on restart",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts LangGraph checkpoints with in-memory saver loss."
+  },
+  {
+   "source": "LangChain",
+   "relation": "uses",
+   "target": "PostgreSQL",
+   "quote": "LangChain's production runtime writes a checkpoint to PostgreSQL after each super-step",
+   "verifier": "supported",
+   "verifier_reason": "LangChain writes checkpoints to PostgreSQL.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Microsoft's framework",
+   "relation": "uses",
+   "target": "checkpoint",
+   "quote": "Microsoft's framework keeps pending approval requests inside the same checkpoint used for crash recovery",
+   "verifier": "supported",
+   "verifier_reason": "Framework keeps requests inside the checkpoint.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "human-in-the-loop",
+   "relation": "part_of",
+   "target": "checkpoint",
+   "quote": "human-in-the-loop sits inside the checkpoint",
+   "verifier": "supported",
+   "verifier_reason": "Human-in-the-loop sits inside the checkpoint."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

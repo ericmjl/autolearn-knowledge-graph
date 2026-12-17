@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7fb68709506b2f36",
+ "extracted_at": "2026-12-17T04:23:15-05:00",
+ "prompt_tokens": 2038,
+ "completion_tokens": 5451,
+ "reasoning_tokens": 4493,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 235.9,
+ "completion_tokens_all": 5451,
+ "entities": [
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR's time-horizon methodology finds the duration of task an agent completes with 50% reliability"
+  },
+  {
+   "name": "time-horizon methodology",
+   "type": "Method",
+   "quote": "METR's time-horizon methodology finds the duration of task an agent completes with 50% reliability"
+  },
+  {
+   "name": "Princeton-affiliated paper",
+   "type": "Paper",
+   "quote": "A Princeton-affiliated paper defines twelve metrics across four dimensions (consistency, robustness, predictability, safety) and evaluates 14 models on GAIA and tau-bench"
+  },
+  {
+   "name": "GAIA",
+   "type": "Dataset",
+   "quote": "evaluates 14 models on GAIA and tau-bench"
+  },
+  {
+   "name": "tau-bench",
+   "type": "Dataset",
+   "quote": "evaluates 14 models on GAIA and tau-bench"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "mean pass@1 falls from 76.3% at short to 52.1% at very-long"
+  },
+  {
+   "name": "LangChain",
+   "type": "Tool",
+   "quote": "LangChain's production agent runtime writes a checkpoint to PostgreSQL after each super-step"
+  },
+  {
+   "name": "PostgreSQL",
+   "type": "Tool",
+   "quote": "LangChain's production agent runtime writes a checkpoint to PostgreSQL after each super-step"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's telemetry across ~1M sampled API tool calls found 80% of tool calls"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "As Claude Code users gained experience, interventions fell from 5.4 to 3.3 per session while task success rose."
+  },
+  {
+   "name": "Autonomy Index",
+   "type": "Metric",
+   "quote": "A Writer, Inc. white paper defines an Autonomy Index as the proportion of task steps completed without human intervention"
+  },
+  {
+   "name": "Writer, Inc.",
+   "type": "Organization",
+   "quote": "A Writer, Inc. white paper defines an Autonomy Index as the proportion of task steps completed without human intervention"
+  }
+ ],
+ "relations": [
+  {
+   "source": "METR",
+   "relation": "uses",
+   "target": "time-horizon methodology",
+   "quote": "METR's time-horizon methodology finds the duration of task an agent completes with 50% reliability",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the time-horizon methodology to METR and describes it finding task duration.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LangChain",
+   "relation": "uses",
+   "target": "PostgreSQL",
+   "quote": "LangChain's production agent runtime writes a checkpoint to PostgreSQL after each super-step",
+   "verifier": "supported",
+   "verifier_reason": "LangChain's runtime writes checkpoints to PostgreSQL after each super-step.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Autonomy Index",
+   "relation": "proposed_by",
+   "target": "Writer, Inc.",
+   "quote": "A Writer, Inc. white paper defines an Autonomy Index as the proportion of task steps completed without human intervention",
+   "verifier": "supported",
+   "verifier_reason": "A Writer, Inc. white paper defines the Autonomy Index."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [
+  {
+   "source": "Autonomy Index",
+   "relation": "proposed_by",
+   "target": "Writer, Inc."
+  }
+ ],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Princeton-affiliated paper",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "quote": "A Princeton-affiliated paper defines twelve metrics across four dimensions (consistency, robustness, predictability, safety) and evaluates 14 models on GAIA and tau-bench",
+   "verifier": "co_mention",
+   "verifier_reason": "Paper evaluates 14 models on GAIA; the paper itself is not evaluated on GAIA."
+  },
+  {
+   "source": "Princeton-affiliated paper",
+   "relation": "evaluated_on",
+   "target": "tau-bench",
+   "quote": "A Princeton-affiliated paper defines twelve metrics across four dimensions (consistency, robustness, predictability, safety) and evaluates 14 models on GAIA and tau-bench",
+   "verifier": "co_mention",
+   "verifier_reason": "Paper evaluates 14 models on tau-bench; the paper itself is not evaluated on tau-bench."
+  }
+ ]
+}

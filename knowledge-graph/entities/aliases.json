@@ -7938,7 +7938,8 @@
    "name": "human-in-the-loop loop",
    "type": "Method",
    "aliases": [
-    "human in the loop"
+    "human in the loop",
+    "human-in-the-loop"
    ],
    "status": "auto"
   },
@@ -46516,6 +46517,48 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "in-memory-saver": {
+   "name": "in-memory saver",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "microsoft-s-framework": {
+   "name": "Microsoft's framework",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "autonomy-index": {
+   "name": "Autonomy Index",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "intuitionlabs": {
+   "name": "IntuitionLabs",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "time-horizon-methodology": {
+   "name": "time-horizon methodology",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "princeton-affiliated-paper": {
+   "name": "Princeton-affiliated paper",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "writer-inc.": {
+   "name": "Writer, Inc.",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -69341,6 +69384,16 @@
    "string": 0.756,
    "cosine": 0.712,
    "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Microsoft's framework",
+   "b": "Microsoft Phi-1",
+   "b_id": "microsoft-phi-1",
+   "string": 0.8,
+   "cosine": 0.661,
+   "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,54 @@
+{
+ "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 987,
+ "completion_tokens": 520,
+ "reasoning_tokens": 334,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 520,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LangGraph",
+   "relation": "uses",
+   "target": "checkpoint",
+   "verdict": "supported",
+   "reason": "LangGraph persists graph state as checkpoints."
+  },
+  {
+   "id": 1,
+   "source": "LangGraph",
+   "relation": "contrasts_with",
+   "target": "in-memory saver",
+   "verdict": "supported",
+   "reason": "Quote contrasts LangGraph checkpoints with in-memory saver loss."
+  },
+  {
+   "id": 2,
+   "source": "LangChain",
+   "relation": "uses",
+   "target": "PostgreSQL",
+   "verdict": "supported",
+   "reason": "LangChain writes checkpoints to PostgreSQL."
+  },
+  {
+   "id": 3,
+   "source": "Microsoft's framework",
+   "relation": "uses",
+   "target": "checkpoint",
+   "verdict": "supported",
+   "reason": "Framework keeps requests inside the checkpoint."
+  },
+  {
+   "id": 4,
+   "source": "human-in-the-loop",
+   "relation": "part_of",
+   "target": "checkpoint",
+   "verdict": "supported",
+   "reason": "Human-in-the-loop sits inside the checkpoint."
+  }
+ ]
+}

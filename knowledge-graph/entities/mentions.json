@@ -10305,6 +10305,114 @@
   "how": "alias"
  },
  {
+  "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+  "kind": "evergreen",
+  "surface": "checkpoint",
+  "type": "Concept",
+  "quote": "Microsoft's framework keeps pending approval requests inside the same checkpoint used for crash recovery",
+  "id": "checkpoint",
+  "how": "alias"
+ },
+ {
+  "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+  "kind": "evergreen",
+  "surface": "LangGraph",
+  "type": "Tool",
+  "quote": "LangGraph persists a thread's graph state as checkpoints",
+  "id": "langgraph",
+  "how": "alias"
+ },
+ {
+  "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+  "kind": "evergreen",
+  "surface": "in-memory saver",
+  "type": "Concept",
+  "quote": "LangGraph persists a thread's graph state as checkpoints but an in-memory saver loses it on restart",
+  "id": "in-memory-saver",
+  "how": "new"
+ },
+ {
+  "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+  "kind": "evergreen",
+  "surface": "LangChain",
+  "type": "Tool",
+  "quote": "LangChain's production runtime writes a checkpoint to PostgreSQL after each super-step",
+  "id": "langchain",
+  "how": "alias"
+ },
+ {
+  "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+  "kind": "evergreen",
+  "surface": "PostgreSQL",
+  "type": "Tool",
+  "quote": "LangChain's production runtime writes a checkpoint to PostgreSQL after each super-step",
+  "id": "postgresql",
+  "how": "alias"
+ },
+ {
+  "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+  "kind": "evergreen",
+  "surface": "Microsoft's framework",
+  "type": "Tool",
+  "quote": "Microsoft's framework keeps pending approval requests inside the same checkpoint used for crash recovery",
+  "id": "microsoft-s-framework",
+  "how": "new"
+ },
+ {
+  "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+  "kind": "evergreen",
+  "surface": "human-in-the-loop",
+  "type": "Concept",
+  "quote": "human-in-the-loop sits inside the checkpoint",
+  "id": "human-in-the-loop-loop",
+  "how": "alias"
+ },
+ {
+  "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+  "kind": "evergreen",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "pass@1 falls from 76.3% at short horizons to 52.1% at very-long",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+  "kind": "evergreen",
+  "surface": "Autonomy Index",
+  "type": "Metric",
+  "quote": "the Autonomy Index counts the steps completed without intervention",
+  "id": "autonomy-index",
+  "how": "new"
+ },
+ {
+  "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic telemetry across ~1M sampled tool calls",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+  "kind": "evergreen",
+  "surface": "IntuitionLabs",
+  "type": "Organization",
+  "quote": "In the IntuitionLabs source, recovery converges on durable, replayable state",
+  "id": "intuitionlabs",
+  "how": "new"
+ },
+ {
+  "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+  "kind": "evergreen",
+  "surface": "long-running agents",
+  "type": "Concept",
+  "quote": "Checkpoints holding both graph state and pending approval state are what make long-running agents recoverable",
+  "id": "long-running-agents",
+  "how": "alias"
+ },
+ {
   "note": "choose-verifiers-by-decoupled-evidence-not-aggregate-recall",
   "kind": "evergreen",
   "surface": "Verification Trap",
@@ -35106,7 +35214,7 @@
   "type": "Method",
   "quote": "Retry pattern: exponential backoff with full jitter.",
   "id": "exponential-backoff-with-jitter",
-  "how": "auto-merge string=0.93 cos=0.95"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
@@ -35115,7 +35223,7 @@
   "type": "Concept",
   "quote": "honor the Retry-After header when present",
   "id": "retry-after-header",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
@@ -35124,7 +35232,7 @@
   "type": "Concept",
   "quote": "retries with exponential backoff and jitter for transient errors (429s, 500s, 529s)",
   "id": "transient-errors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
@@ -35133,7 +35241,7 @@
   "type": "Concept",
   "quote": "permanent errors (400, 401, 413) should never be retried",
   "id": "permanent-errors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
@@ -35160,7 +35268,7 @@
   "type": "Metric",
   "quote": "Track rolling error rate per provider/tool",
   "id": "rolling-error-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
@@ -35178,7 +35286,7 @@
   "type": "Tool",
   "quote": "Validate structured outputs (Zod/Pydantic)",
   "id": "zod-pydantic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
@@ -35187,7 +35295,7 @@
   "type": "Method",
   "quote": "Per-step timeouts run 30-120 seconds",
   "id": "per-step-timeouts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
@@ -35196,7 +35304,7 @@
   "type": "Concept",
   "quote": "inside a per-task wall-clock budget (10-30 minutes)",
   "id": "per-task-wall-clock-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
@@ -35205,7 +35313,7 @@
   "type": "Paper",
   "quote": "Notes on: AI Agent Error Handling Guide 2026: Retries & Fallbacks",
   "id": "ai-agent-error-handling-guide-2026-retries-fallbacks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
@@ -65635,6 +65743,114 @@
   "quote": "As of METR Time Horizon 1.1 in January 2026, Claude Opus 4.5 sits at 320 minutes",
   "id": "metr-time-horizon-1.1",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+  "kind": "source-note",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "METR's time-horizon methodology finds the duration of task an agent completes with 50% reliability",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+  "kind": "source-note",
+  "surface": "time-horizon methodology",
+  "type": "Method",
+  "quote": "METR's time-horizon methodology finds the duration of task an agent completes with 50% reliability",
+  "id": "time-horizon-methodology",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+  "kind": "source-note",
+  "surface": "Princeton-affiliated paper",
+  "type": "Paper",
+  "quote": "A Princeton-affiliated paper defines twelve metrics across four dimensions (consistency, robustness, predictability, safety) and evaluates 14 models on GAIA and tau-bench",
+  "id": "princeton-affiliated-paper",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+  "kind": "source-note",
+  "surface": "GAIA",
+  "type": "Dataset",
+  "quote": "evaluates 14 models on GAIA and tau-bench",
+  "id": "gaia",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+  "kind": "source-note",
+  "surface": "tau-bench",
+  "type": "Dataset",
+  "quote": "evaluates 14 models on GAIA and tau-bench",
+  "id": "tau-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+  "kind": "source-note",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "mean pass@1 falls from 76.3% at short to 52.1% at very-long",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+  "kind": "source-note",
+  "surface": "LangChain",
+  "type": "Tool",
+  "quote": "LangChain's production agent runtime writes a checkpoint to PostgreSQL after each super-step",
+  "id": "langchain",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+  "kind": "source-note",
+  "surface": "PostgreSQL",
+  "type": "Tool",
+  "quote": "LangChain's production agent runtime writes a checkpoint to PostgreSQL after each super-step",
+  "id": "postgresql",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic's telemetry across ~1M sampled API tool calls found 80% of tool calls",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "As Claude Code users gained experience, interventions fell from 5.4 to 3.3 per session while task success rose.",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+  "kind": "source-note",
+  "surface": "Autonomy Index",
+  "type": "Metric",
+  "quote": "A Writer, Inc. white paper defines an Autonomy Index as the proportion of task steps completed without human intervention",
+  "id": "autonomy-index",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+  "kind": "source-note",
+  "surface": "Writer, Inc.",
+  "type": "Organization",
+  "quote": "A Writer, Inc. white paper defines an Autonomy Index as the proportion of task steps completed without human intervention",
+  "id": "writer-inc.",
+  "how": "new"
  },
  {
   "note": "notes-on-managing-context-compaction",
@@ -109887,7 +110103,7 @@
   "type": "Concept",
   "quote": "failures split into transient classes (429, 500, 529) and permanent classes (400, 401, 413)",
   "id": "transient-classes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
@@ -109896,7 +110112,7 @@
   "type": "Concept",
   "quote": "failures split into transient classes (429, 500, 529) and permanent classes (400, 401, 413)",
   "id": "permanent-classes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
@@ -109914,7 +110130,7 @@
   "type": "Method",
   "quote": "a transient error deserves backoff with full jitter, a 1-second base, a 60-second cap",
   "id": "full-jitter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
@@ -109923,7 +110139,7 @@
   "type": "Concept",
   "quote": "The mechanism is compounding probability.",
   "id": "compounding-probability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
@@ -109941,7 +110157,7 @@
   "type": "Method",
   "quote": "Prefer the classification-first order when a budget binds",
   "id": "classification-first-order",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
@@ -109968,7 +110184,7 @@
   "type": "Concept",
   "quote": "loop-guard ceilings of 15-25 tool-call turns",
   "id": "loop-guard-ceilings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
@@ -109977,7 +110193,7 @@
   "type": "Method",
   "quote": "duplicate-action detection at 2-3 identical calls",
   "id": "duplicate-action-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores",
