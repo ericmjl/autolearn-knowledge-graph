@@ -545,6 +545,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "backdoor-awareness-and-misaligned-personas-in-reasoning-models": {
+  "title": "Backdoor awareness and misaligned personas in reasoning models",
+  "url": "https://truthful.ai/blog/backdoor-awareness/",
+  "authors": "James Chua, Owain Evans, Jan Betley",
+  "publication": "Truthful AI",
+  "date": "2025-06-20"
+ },
  "bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts": {
   "title": "Bad Genius: Counterfactual-Guided Harness Evolution Beyond Task-Specific Shortcuts",
   "url": "https://arxiv.org/abs/2609.18366",
