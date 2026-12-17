@@ -1,0 +1,137 @@
+{
+ "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "157312c4dff9f60f",
+ "extracted_at": "2026-12-17T02:22:59-05:00",
+ "prompt_tokens": 1413,
+ "completion_tokens": 7236,
+ "reasoning_tokens": 6264,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 454.6,
+ "completion_tokens_all": 19236,
+ "entities": [
+  {
+   "name": "ROPE",
+   "type": "Paper",
+   "quote": "According to the ROPE source, trust is anchored at the system level"
+  },
+  {
+   "name": "indirect prompt injection",
+   "type": "Concept",
+   "quote": "Origin-provenance policy turns indirect prompt injection from an evasion problem into a parameter-checking problem."
+  },
+  {
+   "name": "paraphrasing attacks",
+   "type": "Concept",
+   "quote": "Prompting or content detection cannot hold against paraphrasing attacks, because the attack only reshapes the wording."
+  },
+  {
+   "name": "deterministic verifier",
+   "type": "Method",
+   "quote": "a deterministic verifier requires each origin-guarded value to match a value in an accepted source before any sensitive tool executes"
+  },
+  {
+   "name": "router",
+   "type": "Method",
+   "quote": "a router reads trusted task input only to set a provenance rule per sensitive tool parameter"
+  },
+  {
+   "name": "origin labeler",
+   "type": "Method",
+   "quote": "an origin labeler records where each piece of content came from using the user's request, platform metadata, and protected record fields as trust anchors"
+  },
+  {
+   "name": "AgentDojo",
+   "type": "Dataset",
+   "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks"
+  },
+  {
+   "name": "AgentDyn",
+   "type": "Dataset",
+   "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks"
+  },
+  {
+   "name": "baseline defenses",
+   "type": "Concept",
+   "quote": "ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses"
+  },
+  {
+   "name": "protected record fields",
+   "type": "Concept",
+   "quote": "using the user's request, platform metadata, and protected record fields as trust anchors"
+  },
+  {
+   "name": "accepted source",
+   "type": "Concept",
+   "quote": "a deterministic verifier requires each origin-guarded value to match a value in an accepted source before any sensitive tool executes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "ROPE",
+   "relation": "evaluated_on",
+   "target": "AgentDojo",
+   "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks, ROPE exhibits near-perfect security",
+   "verifier": "supported",
+   "verifier_reason": "Quote places ROPE's security results on AgentDojo."
+  },
+  {
+   "source": "ROPE",
+   "relation": "evaluated_on",
+   "target": "AgentDyn",
+   "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks, ROPE exhibits near-perfect security",
+   "verifier": "supported",
+   "verifier_reason": "Quote places ROPE's security results on AgentDyn."
+  },
+  {
+   "source": "ROPE",
+   "relation": "improves_on",
+   "target": "baseline defenses",
+   "quote": "ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ROPE compromises far less utility than best baselines."
+  },
+  {
+   "source": "ROPE",
+   "relation": "uses",
+   "target": "router",
+   "quote": "According to the ROPE source, trust is anchored at the system level: a router reads trusted task input only to set a provenance rule per sensitive tool parameter",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ROPE's trust anchoring uses a router.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "origin labeler",
+   "relation": "uses",
+   "target": "protected record fields",
+   "quote": "an origin labeler records where each piece of content came from using the user's request, platform metadata, and protected record fields as trust anchors",
+   "verifier": "supported",
+   "verifier_reason": "Quote says origin labeler uses protected record fields as trust anchors.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "deterministic verifier",
+   "relation": "uses",
+   "target": "accepted source",
+   "quote": "a deterministic verifier requires each origin-guarded value to match a value in an accepted source before any sensitive tool executes",
+   "verifier": "supported",
+   "verifier_reason": "Quote says verifier requires matching values in an accepted source.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

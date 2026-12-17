@@ -1,0 +1,62 @@
+{
+ "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1079,
+ "completion_tokens": 696,
+ "reasoning_tokens": 463,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.0,
+ "completion_tokens_all": 696,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ROPE",
+   "relation": "evaluated_on",
+   "target": "AgentDojo",
+   "verdict": "supported",
+   "reason": "Quote places ROPE's security results on AgentDojo."
+  },
+  {
+   "id": 1,
+   "source": "ROPE",
+   "relation": "evaluated_on",
+   "target": "AgentDyn",
+   "verdict": "supported",
+   "reason": "Quote places ROPE's security results on AgentDyn."
+  },
+  {
+   "id": 2,
+   "source": "ROPE",
+   "relation": "improves_on",
+   "target": "baseline defenses",
+   "verdict": "supported",
+   "reason": "Quote says ROPE compromises far less utility than best baselines."
+  },
+  {
+   "id": 3,
+   "source": "ROPE",
+   "relation": "uses",
+   "target": "router",
+   "verdict": "supported",
+   "reason": "Quote says ROPE's trust anchoring uses a router."
+  },
+  {
+   "id": 4,
+   "source": "origin labeler",
+   "relation": "uses",
+   "target": "protected record fields",
+   "verdict": "supported",
+   "reason": "Quote says origin labeler uses protected record fields as trust anchors."
+  },
+  {
+   "id": 5,
+   "source": "deterministic verifier",
+   "relation": "uses",
+   "target": "accepted source",
+   "verdict": "supported",
+   "reason": "Quote says verifier requires matching values in an accepted source."
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5114933dda4e7072",
+ "extracted_at": "2026-12-17T02:18:30-05:00",
+ "prompt_tokens": 1516,
+ "completion_tokens": 5603,
+ "reasoning_tokens": 4287,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 188.8,
+ "completion_tokens_all": 5603,
+ "entities": [
+  {
+   "name": "ROPE",
+   "type": "Method",
+   "quote": "ROPE is a defense against indirect prompt injection that turns provenance into an enforceable control."
+  },
+  {
+   "name": "indirect prompt injection",
+   "type": "Concept",
+   "quote": "Indirect prompt injection plants instructions in the content a tool-using LLM agent reads, steering the agent into harmful tool calls."
+  },
+  {
+   "name": "provenance",
+   "type": "Concept",
+   "quote": "ROPE is a defense against indirect prompt injection that turns provenance into an enforceable control."
+  },
+  {
+   "name": "system roots of trust",
+   "type": "Concept",
+   "quote": "ROPE leverages system roots of trust to create and enforce per-task policies on sensitive tool parameters."
+  },
+  {
+   "name": "LLM router",
+   "type": "Method",
+   "quote": "Before a task unfolds, an LLM router reads only trusted task input to set a provenance rule for each sensitive tool parameter, accounting for the nature of the task and the values and sources the user specified."
+  },
+  {
+   "name": "trusted task input",
+   "type": "Concept",
+   "quote": "Before a task unfolds, an LLM router reads only trusted task input to set a provenance rule for each sensitive tool parameter, accounting for the nature of the task and the values and sources the user specified."
+  },
+  {
+   "name": "origin labeler",
+   "type": "Method",
+   "quote": "As the agent works, an origin labeler records where each piece of content came from, using the user's request, platform metadata, and protected record fields as trust anchors."
+  },
+  {
+   "name": "trust anchors",
+   "type": "Concept",
+   "quote": "As the agent works, an origin labeler records where each piece of content came from, using the user's request, platform metadata, and protected record fields as trust anchors."
+  },
+  {
+   "name": "deterministic verifier",
+   "type": "Method",
+   "quote": "A deterministic verifier checks provenance before sensitive tool execution."
+  },
+  {
+   "name": "AgentDojo",
+   "type": "Dataset",
+   "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks, ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses."
+  },
+  {
+   "name": "AgentDyn",
+   "type": "Dataset",
+   "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks, ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses."
+  },
+  {
+   "name": "best baseline defenses",
+   "type": "Concept",
+   "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks, ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses."
+  }
+ ],
+ "relations": [
+  {
+   "source": "ROPE",
+   "relation": "uses",
+   "target": "provenance",
+   "quote": "ROPE is a defense against indirect prompt injection that turns provenance into an enforceable control.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ROPE turns provenance into an enforceable control.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ROPE",
+   "relation": "uses",
+   "target": "system roots of trust",
+   "quote": "ROPE leverages system roots of trust to create and enforce per-task policies on sensitive tool parameters.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ROPE leverages system roots of trust.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ROPE",
+   "relation": "evaluated_on",
+   "target": "AgentDojo",
+   "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks, ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places ROPE's security results on AgentDojo."
+  },
+  {
+   "source": "ROPE",
+   "relation": "evaluated_on",
+   "target": "AgentDyn",
+   "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks, ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places ROPE's security results on AgentDyn."
+  },
+  {
+   "source": "ROPE",
+   "relation": "improves_on",
+   "target": "best baseline defenses",
+   "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks, ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ROPE compromises far less utility than best baselines."
+  },
+  {
+   "source": "LLM router",
+   "relation": "uses",
+   "target": "trusted task input",
+   "quote": "Before a task unfolds, an LLM router reads only trusted task input to set a provenance rule for each sensitive tool parameter, accounting for the nature of the task and the values and sources the user specified.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the router reads only trusted task input.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "origin labeler",
+   "relation": "uses",
+   "target": "trust anchors",
+   "quote": "As the agent works, an origin labeler records where each piece of content came from, using the user's request, platform metadata, and protected record fields as trust anchors.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the labeler uses trust anchors.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "deterministic verifier",
+   "relation": "uses",
+   "target": "provenance",
+   "quote": "A deterministic verifier checks provenance before sensitive tool execution.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the verifier checks provenance.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

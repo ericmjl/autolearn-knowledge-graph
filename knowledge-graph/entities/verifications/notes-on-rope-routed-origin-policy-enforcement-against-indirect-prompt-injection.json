@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1205,
+ "completion_tokens": 635,
+ "reasoning_tokens": 340,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.3,
+ "completion_tokens_all": 635,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ROPE",
+   "relation": "uses",
+   "target": "provenance",
+   "verdict": "supported",
+   "reason": "Quote says ROPE turns provenance into an enforceable control."
+  },
+  {
+   "id": 1,
+   "source": "ROPE",
+   "relation": "uses",
+   "target": "system roots of trust",
+   "verdict": "supported",
+   "reason": "Quote says ROPE leverages system roots of trust."
+  },
+  {
+   "id": 2,
+   "source": "ROPE",
+   "relation": "evaluated_on",
+   "target": "AgentDojo",
+   "verdict": "supported",
+   "reason": "Quote places ROPE's security results on AgentDojo."
+  },
+  {
+   "id": 3,
+   "source": "ROPE",
+   "relation": "evaluated_on",
+   "target": "AgentDyn",
+   "verdict": "supported",
+   "reason": "Quote places ROPE's security results on AgentDyn."
+  },
+  {
+   "id": 4,
+   "source": "ROPE",
+   "relation": "improves_on",
+   "target": "best baseline defenses",
+   "verdict": "supported",
+   "reason": "Quote says ROPE compromises far less utility than best baselines."
+  },
+  {
+   "id": 5,
+   "source": "LLM router",
+   "relation": "uses",
+   "target": "trusted task input",
+   "verdict": "supported",
+   "reason": "Quote says the router reads only trusted task input."
+  },
+  {
+   "id": 6,
+   "source": "origin labeler",
+   "relation": "uses",
+   "target": "trust anchors",
+   "verdict": "supported",
+   "reason": "Quote says the labeler uses trust anchors."
+  },
+  {
+   "id": 7,
+   "source": "deterministic verifier",
+   "relation": "uses",
+   "target": "provenance",
+   "verdict": "supported",
+   "reason": "Quote says the verifier checks provenance."
+  }
+ ]
+}

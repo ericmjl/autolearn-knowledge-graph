@@ -19254,7 +19254,9 @@
   "llm-routers": {
    "name": "LLM routers",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "LLM router"
+   ],
    "status": "auto"
   },
   "ramp-router": {
@@ -46350,6 +46352,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "rope": {
+   "name": "ROPE",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "system-roots-of-trust": {
+   "name": "system roots of trust",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trusted-task-input": {
+   "name": "trusted task input",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "origin-labeler": {
+   "name": "origin labeler",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trust-anchors": {
+   "name": "trust anchors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-verifier": {
+   "name": "deterministic verifier",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentdyn": {
+   "name": "AgentDyn",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "best-baseline-defenses": {
+   "name": "best baseline defenses",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paraphrasing-attacks": {
+   "name": "paraphrasing attacks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baseline-defenses": {
+   "name": "baseline defenses",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "protected-record-fields": {
+   "name": "protected record fields",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "accepted-source": {
+   "name": "accepted source",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -69085,6 +69159,26 @@
    "string": 0.789,
    "cosine": 0.814,
    "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deterministic verifier",
+   "b": "deterministic tier",
+   "b_id": "deterministic-tier",
+   "string": 0.85,
+   "cosine": 0.75,
+   "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "baseline defenses",
+   "b": "best baseline defenses",
+   "b_id": "best-baseline-defenses",
+   "string": 0.865,
+   "cosine": 0.921,
+   "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

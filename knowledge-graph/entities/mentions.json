@@ -75492,6 +75492,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+  "kind": "source-note",
+  "surface": "ROPE",
+  "type": "Method",
+  "quote": "ROPE is a defense against indirect prompt injection that turns provenance into an enforceable control.",
+  "id": "rope",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+  "kind": "source-note",
+  "surface": "indirect prompt injection",
+  "type": "Concept",
+  "quote": "Indirect prompt injection plants instructions in the content a tool-using LLM agent reads, steering the agent into harmful tool calls.",
+  "id": "indirect-prompt-injection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+  "kind": "source-note",
+  "surface": "provenance",
+  "type": "Concept",
+  "quote": "ROPE is a defense against indirect prompt injection that turns provenance into an enforceable control.",
+  "id": "provenance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+  "kind": "source-note",
+  "surface": "system roots of trust",
+  "type": "Concept",
+  "quote": "ROPE leverages system roots of trust to create and enforce per-task policies on sensitive tool parameters.",
+  "id": "system-roots-of-trust",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+  "kind": "source-note",
+  "surface": "LLM router",
+  "type": "Method",
+  "quote": "Before a task unfolds, an LLM router reads only trusted task input to set a provenance rule for each sensitive tool parameter, accounting for the nature of the task and the values and sources the user specified.",
+  "id": "llm-routers",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+  "kind": "source-note",
+  "surface": "trusted task input",
+  "type": "Concept",
+  "quote": "Before a task unfolds, an LLM router reads only trusted task input to set a provenance rule for each sensitive tool parameter, accounting for the nature of the task and the values and sources the user specified.",
+  "id": "trusted-task-input",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+  "kind": "source-note",
+  "surface": "origin labeler",
+  "type": "Method",
+  "quote": "As the agent works, an origin labeler records where each piece of content came from, using the user's request, platform metadata, and protected record fields as trust anchors.",
+  "id": "origin-labeler",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+  "kind": "source-note",
+  "surface": "trust anchors",
+  "type": "Concept",
+  "quote": "As the agent works, an origin labeler records where each piece of content came from, using the user's request, platform metadata, and protected record fields as trust anchors.",
+  "id": "trust-anchors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+  "kind": "source-note",
+  "surface": "deterministic verifier",
+  "type": "Method",
+  "quote": "A deterministic verifier checks provenance before sensitive tool execution.",
+  "id": "deterministic-verifier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+  "kind": "source-note",
+  "surface": "AgentDojo",
+  "type": "Dataset",
+  "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks, ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses.",
+  "id": "agentdojo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+  "kind": "source-note",
+  "surface": "AgentDyn",
+  "type": "Dataset",
+  "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks, ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses.",
+  "id": "agentdyn",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+  "kind": "source-note",
+  "surface": "best baseline defenses",
+  "type": "Concept",
+  "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks, ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses.",
+  "id": "best-baseline-defenses",
+  "how": "new"
+ },
+ {
   "note": "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog",
   "kind": "source-note",
   "surface": "LLM routers",
@@ -90420,7 +90528,7 @@
   "type": "Method",
   "quote": "The theme fingerprint is three steps: lowercase, token-bag with stopword and short-word filtering, Jaccard comparison.",
   "id": "theme-fingerprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
@@ -90438,7 +90546,7 @@
   "type": "Concept",
   "quote": "production prompts drift while eval prompts stay frozen",
   "id": "eval-prompts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
@@ -90456,7 +90564,7 @@
   "type": "Organization",
   "quote": "The author runs the job on MonkeyCode's free model access and free server",
   "id": "monkeycode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
@@ -96208,6 +96316,105 @@
   "quote": "keep the digest binding and the trusted-builder map versioned",
   "id": "trusted-builder-map",
   "how": "alias"
+ },
+ {
+  "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+  "kind": "evergreen",
+  "surface": "ROPE",
+  "type": "Paper",
+  "quote": "According to the ROPE source, trust is anchored at the system level",
+  "id": "rope",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+  "kind": "evergreen",
+  "surface": "indirect prompt injection",
+  "type": "Concept",
+  "quote": "Origin-provenance policy turns indirect prompt injection from an evasion problem into a parameter-checking problem.",
+  "id": "indirect-prompt-injection",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+  "kind": "evergreen",
+  "surface": "paraphrasing attacks",
+  "type": "Concept",
+  "quote": "Prompting or content detection cannot hold against paraphrasing attacks, because the attack only reshapes the wording.",
+  "id": "paraphrasing-attacks",
+  "how": "new"
+ },
+ {
+  "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+  "kind": "evergreen",
+  "surface": "deterministic verifier",
+  "type": "Method",
+  "quote": "a deterministic verifier requires each origin-guarded value to match a value in an accepted source before any sensitive tool executes",
+  "id": "deterministic-verifier",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+  "kind": "evergreen",
+  "surface": "router",
+  "type": "Method",
+  "quote": "a router reads trusted task input only to set a provenance rule per sensitive tool parameter",
+  "id": "router",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+  "kind": "evergreen",
+  "surface": "origin labeler",
+  "type": "Method",
+  "quote": "an origin labeler records where each piece of content came from using the user's request, platform metadata, and protected record fields as trust anchors",
+  "id": "origin-labeler",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+  "kind": "evergreen",
+  "surface": "AgentDojo",
+  "type": "Dataset",
+  "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks",
+  "id": "agentdojo",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+  "kind": "evergreen",
+  "surface": "AgentDyn",
+  "type": "Dataset",
+  "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks",
+  "id": "agentdyn",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+  "kind": "evergreen",
+  "surface": "baseline defenses",
+  "type": "Concept",
+  "quote": "ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses",
+  "id": "baseline-defenses",
+  "how": "new"
+ },
+ {
+  "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+  "kind": "evergreen",
+  "surface": "protected record fields",
+  "type": "Concept",
+  "quote": "using the user's request, platform metadata, and protected record fields as trust anchors",
+  "id": "protected-record-fields",
+  "how": "new"
+ },
+ {
+  "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
+  "kind": "evergreen",
+  "surface": "accepted source",
+  "type": "Concept",
+  "quote": "a deterministic verifier requires each origin-guarded value to match a value in an accepted source before any sensitive tool executes",
+  "id": "accepted-source",
+  "how": "new"
  },
  {
   "note": "provider-patches-close-the-path-the-application-owns-the-state-boundary",
@@ -109761,7 +109968,7 @@
   "type": "Method",
   "quote": "A frozen eval rots on two axes, so a two-sided fingerprint trips the re-baseline instead of a calendar date.",
   "id": "two-sided-fingerprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
@@ -109770,7 +109977,7 @@
   "type": "Concept",
   "quote": "a v1-calibrated eval goes stale the moment the corpus moves. The fix there is a top-5 document ID fingerprint",
   "id": "v1-calibrated-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
@@ -109779,7 +109986,7 @@
   "type": "Method",
   "quote": "The fix there is a top-5 document ID fingerprint, re-run after every corpus update, with a regeneration flag when more than 30% of queries change their top-1 result.",
   "id": "top-5-document-id-fingerprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
@@ -109788,7 +109995,7 @@
   "type": "Method",
   "quote": "a weekly Jaccard check against production logs trips a stale verdict below 0.6",
   "id": "weekly-jaccard-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
@@ -109806,7 +110013,7 @@
   "type": "Concept",
   "quote": "a weekly Jaccard check against production logs trips a stale verdict below 0.6",
   "id": "stale-verdict",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
@@ -109815,7 +110022,7 @@
   "type": "Method",
   "quote": "The index fingerprint watches the substrate that decides what is authoritative; the theme fingerprint watches the vocabulary of the tasks that the eval still asks.",
   "id": "index-fingerprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
@@ -109842,7 +110049,7 @@
   "type": "Concept",
   "quote": "re-run after every corpus update",
   "id": "corpus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
@@ -109851,7 +110058,7 @@
   "type": "Concept",
   "quote": "A frozen eval rots on two axes, so a two-sided fingerprint trips the re-baseline instead of a calendar date.",
   "id": "calendar-date",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",
