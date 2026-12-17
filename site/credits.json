@@ -2603,6 +2603,13 @@
   "publication": "arXiv",
   "date": "2024-05-31"
  },
+ "online-platt-scaling-with-calibeating": {
+  "title": "Online Platt Scaling with Calibeating",
+  "url": "https://proceedings.mlr.press/v202/gupta23c.html",
+  "authors": "Chirag Gupta, Aaditya Ramdas",
+  "publication": "PMLR",
+  "date": "2023-07-03"
+ },
  "online-vs-offline-evaluation-for-llm-apps-honeyhive": {
   "title": "Online vs offline evaluation for LLM apps | HoneyHive",
   "url": "https://www.honeyhive.ai/learn/online-vs-offline-evaluation",
