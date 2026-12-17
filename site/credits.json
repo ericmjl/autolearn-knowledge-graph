@@ -2036,6 +2036,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "lessons-from-building-claude-code": {
+  "title": "Lessons from Building Claude Code",
+  "url": "https://madkangyu.github.io/prompt-caching-slides/",
+  "authors": "Thariq Shafi · Claude Code Team @ Anthropic",
+  "publication": "madkangyu.github.io",
+  "date": "2026-01-01"
+ },
  "linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments": {
   "title": "LinuxArena: A Control Setting for AI Agents in Live Production Software Environments",
   "url": "https://arxiv.org/html/2604.15384v1",
