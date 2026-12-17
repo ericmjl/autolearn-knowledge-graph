@@ -2967,6 +2967,13 @@
   "publication": "arXiv",
   "date": "2025-10-14"
  },
+ "rope-routed-origin-policy-enforcement-against-indirect-prompt-injection": {
+  "title": "ROPE: Routed Origin Policy Enforcement against Indirect Prompt Injection",
+  "url": "http://arxiv.org/abs/2608.27496",
+  "authors": "Ma, Xinhang, Xiao, Chaowei, Yeoh, William, Zhang, Ning, Vorobeychik, Yevgeniy",
+  "publication": "arXiv.org",
+  "date": "2026-08-27"
+ },
  "routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog": {
   "title": "Routing Cuts AI Costs But the Model Still Needs Watching | Fiddler AI Blog",
   "url": "https://www.fiddler.ai/blog/llm-routers-cost-vs-quality",
