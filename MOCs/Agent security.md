@@ -197,6 +197,7 @@
 - [[application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path|Application-side controls keep replayable reasoning traces from escaping their data path]]
 - [[layered-reward-hack-detection-regex-ml-and-misalignment-tracking|Layered reward-hack detection: regex, ML, and misalignment tracking]]
 - [[provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses|Provenance-checked tool parameters outlast prompt and intent defenses]]
+- [[failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults|Failure-injection replay, not health checks, proves an MCP gateway survives faults]]
 
 ## Open questions
 

@@ -65,6 +65,7 @@
 - [[notes-on-openai-ai-sdk|OpenAI | AI SDK]]
 - [[notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for|Agent-Skills-for-Context-Engineering/SKILL.md at main · muratcankoylan/Agent-Skills-for-Context-Engineering]]
 - [[notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration|Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore]]
+- [[notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run|GitHub - anilloutombam/mcp-failure-lab: Test how MCP clients handle failures and recover. Run repeatable scenarios against built-in faults or external MCP servers.]]
 
 ## Notes
 
