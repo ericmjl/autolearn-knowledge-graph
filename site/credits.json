@@ -3884,6 +3884,13 @@
   "publication": "arXiv",
   "date": "2026-05-24"
  },
+ "where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap": {
+  "title": "Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents",
+  "url": "https://arxiv.org/html/2609.02889",
+  "authors": "Michael Nguyen 4",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "where-just-in-time-context-retrieval-silently-breaks-john-young": {
   "title": "Where Just-in-Time Context Retrieval Silently Breaks — John Young",
   "url": "https://jyoung.dev/blog/jit-context-retrieval-failure/",
