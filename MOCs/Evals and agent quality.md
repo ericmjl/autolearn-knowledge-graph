@@ -261,6 +261,7 @@
 - [[notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems|StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems]]
 - [[notes-on-encode-your-ai-evaluation-release-gate-in-ci|Encode your AI evaluation release gate in CI]]
 - [[notes-on-skillopt|SkillOpt]]
+- [[notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration|Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore]]
 
 ## Notes
 
@@ -543,6 +544,7 @@
 - [[a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta|A release gate conjoins outcome floor, guardrails, and baseline delta]]
 - [[sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move|Sliced structural signals and canary replay catch drift before scores move]]
 - [[held-out-selection-gates-self-edited-skills-and-keeps-gains-honest|Held-out selection gates self-edited skills and keeps gains honest]]
+- [[registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar|Registry staleness detection triggers re-evaluation and demotion, not a calendar]]
 
 ## Open questions
 

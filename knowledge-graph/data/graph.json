@@ -32662,6 +32662,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/held-out-selection-gates-self-edited-skills-and-keeps-gains-honest.md"
+    },
+    {
+      "id": "raw-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+      "type": "RawArticle",
+      "label": "Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore",
+      "title": "Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore",
+      "url": "https://arxiv.org/html/2607.00345",
+      "hash_sha256": "9de80aeaa7f0d6af",
+      "fetched_at": "2026-12-17T00:02:35Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration.md",
+      "created_at": "2026-12-17T00:14:39Z"
+    },
+    {
+      "id": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+      "type": "SourceNote",
+      "label": "Notes on: Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore",
+      "title": "Notes on: Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore",
+      "raw": "registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+      "url": "https://arxiv.org/html/2607.00345",
+      "created_at": "2026-12-17T00:03:13Z",
+      "updated_at": "2026-12-17T00:03:13Z",
+      "path": "source-notes/notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration.md"
+    },
+    {
+      "id": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+      "type": "EvergreenNote",
+      "label": "Registry staleness detection triggers re-evaluation and demotion, not a calendar",
+      "title": "Registry staleness detection triggers re-evaluation and demotion, not a calendar",
+      "slug": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+      "inputs": [
+        "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+        "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2607.00345",
+        "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-17T00:11:09Z",
+      "updated_at": "2026-12-17T00:11:09Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar.md"
     }
   ],
   "edges": [
@@ -49692,6 +49739,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-skillopt",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-skillopt",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -51730,6 +51791,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
       "target": "raw-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+      "target": "raw-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration"
     },
     {
       "type": "SUMMARIZES",
@@ -58346,6 +58412,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+      "target": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+      "target": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
       "target": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance"
     },
@@ -60466,15 +60542,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-skillopt",
-      "target": "tool-use",
+      "source": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+      "target": "continuous-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-skillopt",
-      "target": "claude-code",
+      "source": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+      "target": "total-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

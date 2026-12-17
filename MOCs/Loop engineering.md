@@ -303,6 +303,7 @@
 - [[a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model|A behavior profile on a ladder of budgets turns compaction control into a per-model measurement]]
 - [[harness-rankings-do-not-transfer-across-models|Harness rankings do not transfer across models]]
 - [[held-out-selection-gates-self-edited-skills-and-keeps-gains-honest|Held-out selection gates self-edited skills and keeps gains honest]]
+- [[registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar|Registry staleness detection triggers re-evaluation and demotion, not a calendar]]
 
 ## Open questions
 

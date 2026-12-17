@@ -64,6 +64,7 @@
 - [[notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but|Tool-Selection Failures and the Readout Bottleneck: Why Your Agent Sees the Right Tool but Picks the Wrong One — and How Codex CLI’s Filtering Stack Closes the Gap]]
 - [[notes-on-openai-ai-sdk|OpenAI | AI SDK]]
 - [[notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for|Agent-Skills-for-Context-Engineering/SKILL.md at main · muratcankoylan/Agent-Skills-for-Context-Engineering]]
+- [[notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration|Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore]]
 
 ## Notes
 
