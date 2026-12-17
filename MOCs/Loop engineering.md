@@ -157,6 +157,7 @@
 - [[notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks|AI Agent Error Handling Guide 2026: Retries & Fallbacks]]
 - [[notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs|Long-Running AI Agents: Reliability, Recovery and Oversight | IntuitionLabs]]
 - [[notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap|Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents]]
+- [[notes-on-langgraph-after-the-crash-checkpoints-pending-writes-and-recovery|LangGraph After the Crash: Checkpoints, Pending Writes and Recovery]]
 
 ## Notes
 
