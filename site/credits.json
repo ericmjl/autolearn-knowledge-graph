@@ -384,6 +384,13 @@
   "publication": "RockB",
   "date": "2026-07-08"
  },
+ "ai-agent-error-handling-guide-2026-retries-fallbacks": {
+  "title": "AI Agent Error Handling Guide 2026: Retries & Fallbacks",
+  "url": "https://www.misar.blog/@synor/articles/ai-agent-error-handling",
+  "authors": "Synor, Misar AI",
+  "publication": "Misar.Blog",
+  "date": "2026-04-28"
+ },
  "ai-agent-evaluations-task-suites-and-pass-criteria": {
   "title": "AI Agent Evaluations: Task Suites and Pass Criteria",
   "url": "https://levystreet.com/engineering/ai-agent-evaluations/",
