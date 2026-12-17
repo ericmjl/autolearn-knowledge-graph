@@ -1994,6 +1994,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "langgraph-after-the-crash-checkpoints-pending-writes-and-recovery": {
+  "title": "LangGraph After the Crash: Checkpoints, Pending Writes and Recovery",
+  "url": "https://www.tamirdresher.com/blog/2026/11/05/langgraph-after-the-crash",
+  "authors": "Tamir Dresher",
+  "publication": "IBlogger — Tamir Dresher",
+  "date": "2026-11-05"
+ },
  "langgraph-multi-agent-workflows-langchain": {
   "title": "LangGraph: Multi-Agent Workflows (LangChain)",
   "url": "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
@@ -2567,6 +2574,13 @@
   "authors": "Berry Mingus",
   "publication": "Groundy",
   "date": "2026-11-03"
+ },
+ "multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer": {
+  "title": "Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
+  "url": "https://www.alphaxiv.org/abs/2609.38372",
+  "authors": "Qiankai Xu",
+  "publication": "Alphaxiv",
+  "date": "2026-11-20"
  },
  "my-llm-coding-workflow-going-into-2026-addy-osmani": {
   "title": "My LLM coding workflow going into 2026 (Addy Osmani)",
