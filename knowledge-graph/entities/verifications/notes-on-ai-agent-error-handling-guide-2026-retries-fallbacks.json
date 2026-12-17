@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1044,
+ "completion_tokens": 542,
+ "reasoning_tokens": 377,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.0,
+ "completion_tokens_all": 542,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "exponential backoff with full jitter",
+   "relation": "uses",
+   "target": "Retry-After header",
+   "verdict": "supported",
+   "reason": "Quote says the retry pattern honors the Retry-After header."
+  },
+  {
+   "id": 1,
+   "source": "circuit breaker",
+   "relation": "uses",
+   "target": "rolling error rate",
+   "verdict": "supported",
+   "reason": "Quote says circuit breakers track rolling error rate per provider/tool."
+  },
+  {
+   "id": 2,
+   "source": "schema validation",
+   "relation": "uses",
+   "target": "Zod/Pydantic",
+   "verdict": "supported",
+   "reason": "Quote says structured outputs are validated with Zod/Pydantic."
+  },
+  {
+   "id": 3,
+   "source": "per-step timeouts",
+   "relation": "part_of",
+   "target": "per-task wall-clock budget",
+   "verdict": "supported",
+   "reason": "Quote places per-step timeouts inside the per-task wall-clock budget."
+  }
+ ]
+}

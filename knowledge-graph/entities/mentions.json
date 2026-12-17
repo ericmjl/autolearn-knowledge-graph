@@ -35100,6 +35100,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+  "kind": "source-note",
+  "surface": "exponential backoff with full jitter",
+  "type": "Method",
+  "quote": "Retry pattern: exponential backoff with full jitter.",
+  "id": "exponential-backoff-with-jitter",
+  "how": "auto-merge string=0.93 cos=0.95"
+ },
+ {
+  "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+  "kind": "source-note",
+  "surface": "Retry-After header",
+  "type": "Concept",
+  "quote": "honor the Retry-After header when present",
+  "id": "retry-after-header",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+  "kind": "source-note",
+  "surface": "transient errors",
+  "type": "Concept",
+  "quote": "retries with exponential backoff and jitter for transient errors (429s, 500s, 529s)",
+  "id": "transient-errors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+  "kind": "source-note",
+  "surface": "permanent errors",
+  "type": "Concept",
+  "quote": "permanent errors (400, 401, 413) should never be retried",
+  "id": "permanent-errors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+  "kind": "source-note",
+  "surface": "idempotency",
+  "type": "Concept",
+  "quote": "Idempotency governs whether tool retries are safe.",
+  "id": "idempotency",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+  "kind": "source-note",
+  "surface": "circuit breaker",
+  "type": "Method",
+  "quote": "Circuit breakers handle systemic failures.",
+  "id": "circuit-breaker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+  "kind": "source-note",
+  "surface": "rolling error rate",
+  "type": "Metric",
+  "quote": "Track rolling error rate per provider/tool",
+  "id": "rolling-error-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+  "kind": "source-note",
+  "surface": "schema validation",
+  "type": "Method",
+  "quote": "Schema validation plus capped repair loops.",
+  "id": "schema-validation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+  "kind": "source-note",
+  "surface": "Zod/Pydantic",
+  "type": "Tool",
+  "quote": "Validate structured outputs (Zod/Pydantic)",
+  "id": "zod-pydantic",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+  "kind": "source-note",
+  "surface": "per-step timeouts",
+  "type": "Method",
+  "quote": "Per-step timeouts run 30-120 seconds",
+  "id": "per-step-timeouts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+  "kind": "source-note",
+  "surface": "per-task wall-clock budget",
+  "type": "Concept",
+  "quote": "inside a per-task wall-clock budget (10-30 minutes)",
+  "id": "per-task-wall-clock-budget",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+  "kind": "source-note",
+  "surface": "AI Agent Error Handling Guide 2026: Retries & Fallbacks",
+  "type": "Paper",
+  "quote": "Notes on: AI Agent Error Handling Guide 2026: Retries & Fallbacks",
+  "id": "ai-agent-error-handling-guide-2026-retries-fallbacks",
+  "how": "new"
+ },
+ {
   "note": "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
   "kind": "source-note",
   "surface": "Levy Street",
@@ -75498,7 +75606,7 @@
   "type": "Method",
   "quote": "ROPE is a defense against indirect prompt injection that turns provenance into an enforceable control.",
   "id": "rope",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
@@ -75525,7 +75633,7 @@
   "type": "Concept",
   "quote": "ROPE leverages system roots of trust to create and enforce per-task policies on sensitive tool parameters.",
   "id": "system-roots-of-trust",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
@@ -75543,7 +75651,7 @@
   "type": "Concept",
   "quote": "Before a task unfolds, an LLM router reads only trusted task input to set a provenance rule for each sensitive tool parameter, accounting for the nature of the task and the values and sources the user specified.",
   "id": "trusted-task-input",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
@@ -75552,7 +75660,7 @@
   "type": "Method",
   "quote": "As the agent works, an origin labeler records where each piece of content came from, using the user's request, platform metadata, and protected record fields as trust anchors.",
   "id": "origin-labeler",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
@@ -75561,7 +75669,7 @@
   "type": "Concept",
   "quote": "As the agent works, an origin labeler records where each piece of content came from, using the user's request, platform metadata, and protected record fields as trust anchors.",
   "id": "trust-anchors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
@@ -75570,7 +75678,7 @@
   "type": "Method",
   "quote": "A deterministic verifier checks provenance before sensitive tool execution.",
   "id": "deterministic-verifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
@@ -75588,7 +75696,7 @@
   "type": "Dataset",
   "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks, ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses.",
   "id": "agentdyn",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
@@ -75597,7 +75705,7 @@
   "type": "Concept",
   "quote": "Against eleven defenses on AgentDojo and AgentDyn under static, adaptive, and long-horizon attacks, ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses.",
   "id": "best-baseline-defenses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog",
@@ -96342,7 +96450,7 @@
   "type": "Concept",
   "quote": "Prompting or content detection cannot hold against paraphrasing attacks, because the attack only reshapes the wording.",
   "id": "paraphrasing-attacks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
@@ -96396,7 +96504,7 @@
   "type": "Concept",
   "quote": "ROPE exhibits near-perfect security while compromising far less utility than the best baseline defenses",
   "id": "baseline-defenses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
@@ -96405,7 +96513,7 @@
   "type": "Concept",
   "quote": "using the user's request, platform metadata, and protected record fields as trust anchors",
   "id": "protected-record-fields",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
@@ -96414,7 +96522,7 @@
   "type": "Concept",
   "quote": "a deterministic verifier requires each origin-guarded value to match a value in an accepted source before any sensitive tool executes",
   "id": "accepted-source",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provider-patches-close-the-path-the-application-owns-the-state-boundary",
@@ -109771,6 +109879,105 @@
   "quote": "The Cursor evidence shows that the same auditing cannot fix a leaky environment on its own",
   "id": "cursor",
   "how": "alias"
+ },
+ {
+  "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+  "kind": "evergreen",
+  "surface": "transient classes",
+  "type": "Concept",
+  "quote": "failures split into transient classes (429, 500, 529) and permanent classes (400, 401, 413)",
+  "id": "transient-classes",
+  "how": "new"
+ },
+ {
+  "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+  "kind": "evergreen",
+  "surface": "permanent classes",
+  "type": "Concept",
+  "quote": "failures split into transient classes (429, 500, 529) and permanent classes (400, 401, 413)",
+  "id": "permanent-classes",
+  "how": "new"
+ },
+ {
+  "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+  "kind": "evergreen",
+  "surface": "circuit breaker",
+  "type": "Method",
+  "quote": "A circuit breaker adds a second brake: track the rolling error rate per provider, open at 50% errors over 30 seconds",
+  "id": "circuit-breaker",
+  "how": "alias"
+ },
+ {
+  "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+  "kind": "evergreen",
+  "surface": "full jitter",
+  "type": "Method",
+  "quote": "a transient error deserves backoff with full jitter, a 1-second base, a 60-second cap",
+  "id": "full-jitter",
+  "how": "new"
+ },
+ {
+  "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+  "kind": "evergreen",
+  "surface": "compounding probability",
+  "type": "Concept",
+  "quote": "The mechanism is compounding probability.",
+  "id": "compounding-probability",
+  "how": "new"
+ },
+ {
+  "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+  "kind": "evergreen",
+  "surface": "dead-letter queue",
+  "type": "Tool",
+  "quote": "The dead-letter queue in the classify-before-budget evergreen catches what survives the classification gate, the budget gate, and the circuit breaker.",
+  "id": "dead-letter-queue",
+  "how": "alias"
+ },
+ {
+  "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+  "kind": "evergreen",
+  "surface": "classification-first order",
+  "type": "Method",
+  "quote": "Prefer the classification-first order when a budget binds",
+  "id": "classification-first-order",
+  "how": "new"
+ },
+ {
+  "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+  "kind": "evergreen",
+  "surface": "rolling error rate",
+  "type": "Metric",
+  "quote": "track the rolling error rate per provider",
+  "id": "rolling-error-rate",
+  "how": "alias"
+ },
+ {
+  "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+  "kind": "evergreen",
+  "surface": "Retry-After header",
+  "type": "Tool",
+  "quote": "honoring the Retry-After header when present",
+  "id": "retry-after-header",
+  "how": "alias"
+ },
+ {
+  "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+  "kind": "evergreen",
+  "surface": "loop-guard ceilings",
+  "type": "Concept",
+  "quote": "loop-guard ceilings of 15-25 tool-call turns",
+  "id": "loop-guard-ceilings",
+  "how": "new"
+ },
+ {
+  "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+  "kind": "evergreen",
+  "surface": "duplicate-action detection",
+  "type": "Method",
+  "quote": "duplicate-action detection at 2-3 identical calls",
+  "id": "duplicate-action-detection",
+  "how": "new"
  },
  {
   "note": "tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores",

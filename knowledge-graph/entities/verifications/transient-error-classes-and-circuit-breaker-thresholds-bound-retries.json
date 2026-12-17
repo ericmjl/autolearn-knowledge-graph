@@ -1,0 +1,46 @@
+{
+ "note": "transient-error-classes-and-circuit-breaker-thresholds-bound-retries",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1031,
+ "completion_tokens": 1459,
+ "reasoning_tokens": 1279,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 46.8,
+ "completion_tokens_all": 1459,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "transient classes",
+   "relation": "contrasts_with",
+   "target": "permanent classes",
+   "verdict": "supported",
+   "reason": "Quote splits failures into transient vs permanent classes, setting them against each other."
+  },
+  {
+   "id": 1,
+   "source": "circuit breaker",
+   "relation": "uses",
+   "target": "rolling error rate",
+   "verdict": "supported",
+   "reason": "Circuit breaker is described as tracking the rolling error rate per provider."
+  },
+  {
+   "id": 2,
+   "source": "full jitter",
+   "relation": "uses",
+   "target": "Retry-After header",
+   "verdict": "supported",
+   "reason": "Backoff with full jitter is described as honoring the Retry-After header when present."
+  },
+  {
+   "id": 3,
+   "source": "dead-letter queue",
+   "relation": "depends_on",
+   "target": "circuit breaker",
+   "verdict": "co_mention",
+   "reason": "Dead-letter queue catches what survives the circuit breaker; no explicit dependency is stated."
+  }
+ ]
+}

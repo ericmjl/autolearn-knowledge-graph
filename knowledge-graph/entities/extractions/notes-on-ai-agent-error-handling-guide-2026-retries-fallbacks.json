@@ -1,0 +1,126 @@
+{
+ "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "480569152d742087",
+ "extracted_at": "2026-12-17T03:18:23-05:00",
+ "prompt_tokens": 1824,
+ "completion_tokens": 6732,
+ "reasoning_tokens": 5872,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 154.2,
+ "completion_tokens_all": 6732,
+ "entities": [
+  {
+   "name": "exponential backoff with full jitter",
+   "type": "Method",
+   "quote": "Retry pattern: exponential backoff with full jitter."
+  },
+  {
+   "name": "Retry-After header",
+   "type": "Concept",
+   "quote": "honor the Retry-After header when present"
+  },
+  {
+   "name": "transient errors",
+   "type": "Concept",
+   "quote": "retries with exponential backoff and jitter for transient errors (429s, 500s, 529s)"
+  },
+  {
+   "name": "permanent errors",
+   "type": "Concept",
+   "quote": "permanent errors (400, 401, 413) should never be retried"
+  },
+  {
+   "name": "idempotency",
+   "type": "Concept",
+   "quote": "Idempotency governs whether tool retries are safe."
+  },
+  {
+   "name": "circuit breaker",
+   "type": "Method",
+   "quote": "Circuit breakers handle systemic failures."
+  },
+  {
+   "name": "rolling error rate",
+   "type": "Metric",
+   "quote": "Track rolling error rate per provider/tool"
+  },
+  {
+   "name": "schema validation",
+   "type": "Method",
+   "quote": "Schema validation plus capped repair loops."
+  },
+  {
+   "name": "Zod/Pydantic",
+   "type": "Tool",
+   "quote": "Validate structured outputs (Zod/Pydantic)"
+  },
+  {
+   "name": "per-step timeouts",
+   "type": "Method",
+   "quote": "Per-step timeouts run 30-120 seconds"
+  },
+  {
+   "name": "per-task wall-clock budget",
+   "type": "Concept",
+   "quote": "inside a per-task wall-clock budget (10-30 minutes)"
+  },
+  {
+   "name": "AI Agent Error Handling Guide 2026: Retries & Fallbacks",
+   "type": "Paper",
+   "quote": "Notes on: AI Agent Error Handling Guide 2026: Retries & Fallbacks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "exponential backoff with full jitter",
+   "relation": "uses",
+   "target": "Retry-After header",
+   "quote": "Retry pattern: exponential backoff with full jitter. Base delay 1 second, cap at 60 seconds, 4-5 max retries for LLM calls, 2-3 for tools, and honor the Retry-After header when present.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the retry pattern honors the Retry-After header.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "schema validation",
+   "relation": "uses",
+   "target": "Zod/Pydantic",
+   "quote": "Schema validation plus capped repair loops. Validate structured outputs (Zod/Pydantic), repair on failure at 2-3 attempts max",
+   "verifier": "supported",
+   "verifier_reason": "Quote says structured outputs are validated with Zod/Pydantic.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "per-step timeouts",
+   "relation": "part_of",
+   "target": "per-task wall-clock budget",
+   "quote": "Per-step timeouts run 30-120 seconds, inside a per-task wall-clock budget (10-30 minutes).",
+   "verifier": "supported",
+   "verifier_reason": "Quote places per-step timeouts inside the per-task wall-clock budget."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "circuit breaker",
+   "relation": "uses",
+   "target": "rolling error rate",
+   "quote": "Circuit breakers handle systemic failures. Track rolling error rate per provider/tool; past a threshold (commonly 50% errors over 30 seconds), open the breaker",
+   "verifier": "supported",
+   "verifier_reason": "Quote says circuit breakers track rolling error rate per provider/tool.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}
