@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1107,
+ "completion_tokens": 585,
+ "reasoning_tokens": 338,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.5,
+ "completion_tokens_all": 585,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "4-signal detection framework",
+   "relation": "proposed_by",
+   "target": "Mohit Verma",
+   "verdict": "supported",
+   "reason": "Quote says Mohit Verma proposes the 4-signal detection framework."
+  },
+  {
+   "id": 1,
+   "source": "LLM behavioral drift",
+   "relation": "contrasts_with",
+   "target": "infrastructure metrics",
+   "verdict": "supported",
+   "reason": "Quote sets drift (semantic) against infrastructure metrics (invisible to them)."
+  },
+  {
+   "id": 2,
+   "source": "KL divergence",
+   "relation": "part_of",
+   "target": "4-signal detection framework",
+   "verdict": "supported",
+   "reason": "KL divergence is listed as a component of the 4-signal framework."
+  },
+  {
+   "id": 3,
+   "source": "embedding cosine drift",
+   "relation": "part_of",
+   "target": "4-signal detection framework",
+   "verdict": "supported",
+   "reason": "Embedding cosine drift is listed as a component of the framework."
+  },
+  {
+   "id": 4,
+   "source": "LLM-as-judge scoring",
+   "relation": "part_of",
+   "target": "4-signal detection framework",
+   "verdict": "supported",
+   "reason": "LLM-as-judge scoring is listed as a component of the framework."
+  },
+  {
+   "id": 5,
+   "source": "refusal-rate fingerprinting",
+   "relation": "part_of",
+   "target": "4-signal detection framework",
+   "verdict": "supported",
+   "reason": "Refusal-rate fingerprinting is listed as a component of the framework."
+  }
+ ]
+}

@@ -32941,7 +32941,10 @@
   "refusal-rate-fingerprinting": {
    "name": "refusal rate fingerprinting",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "refusal-rate fingerprinting",
+    "Refusal-rate fingerprinting"
+   ],
    "status": "auto"
   },
   "kolmogorov-smirnov-test": {
@@ -46008,6 +46011,84 @@
   },
   "ordered-bands": {
    "name": "ordered bands",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "your-llm-is-lying-to-you-silently": {
+   "name": "Your LLM Is Lying to You Silently",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mohit-verma": {
+   "name": "Mohit Verma",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-behavioral-drift": {
+   "name": "LLM behavioral drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "infrastructure-metrics": {
+   "name": "infrastructure metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "4-signal-detection-framework": {
+   "name": "4-signal detection framework",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-cosine-drift": {
+   "name": "embedding cosine drift",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-as-judge-scoring": {
+   "name": "LLM-as-judge scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kafka": {
+   "name": "Kafka",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flink": {
+   "name": "Flink",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-signals": {
+   "name": "Token signals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weighted-voting": {
+   "name": "Weighted voting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kafka-to-flink-to-pagerduty-pipeline": {
+   "name": "Kafka-to-Flink-to-PagerDuty pipeline",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-model-swaps": {
+   "name": "Silent model swaps",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -68556,6 +68637,66 @@
    "string": 0.8,
    "cosine": 0.702,
    "note": "notes-on-confidence-routing-milliseconds-ai-documentation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM behavioral drift",
+   "b": "behavior drift",
+   "b_id": "behavior-drift",
+   "string": 0.889,
+   "cosine": 0.83,
+   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "infrastructure metrics",
+   "b": "infrastructure monitoring",
+   "b_id": "infrastructure-monitoring",
+   "string": 0.826,
+   "cosine": 0.807,
+   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "embedding cosine drift",
+   "b": "embedding centroid drift",
+   "b_id": "embedding-centroid-drift",
+   "string": 0.826,
+   "cosine": 0.844,
+   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM-as-judge scoring",
+   "b": "LLM-as-a-judge",
+   "b_id": "llm-as-a-judge",
+   "string": 0.75,
+   "cosine": 0.901,
+   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Weighted voting",
+   "b": "weighted vote",
+   "b_id": "weighted-vote",
+   "string": 0.857,
+   "cosine": 0.968,
+   "note": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Silent model swaps",
+   "b": "single model swap",
+   "b_id": "single-model-swap",
+   "string": 0.882,
+   "cosine": 0.798,
+   "note": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

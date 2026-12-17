@@ -1,0 +1,109 @@
+{
+ "note": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e00da91c461014df",
+ "extracted_at": "2026-12-16T21:17:03-05:00",
+ "prompt_tokens": 1510,
+ "completion_tokens": 3385,
+ "reasoning_tokens": 2660,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 80.5,
+ "completion_tokens_all": 3385,
+ "entities": [
+  {
+   "name": "Token signals",
+   "type": "Concept",
+   "quote": "Token signals can stay green while output quality silently erodes"
+  },
+  {
+   "name": "Output quality",
+   "type": "Concept",
+   "quote": "Token signals can stay green while output quality silently erodes"
+  },
+  {
+   "name": "KL divergence",
+   "type": "Method",
+   "quote": "KL divergence on output token-length distributions catches structural drift"
+  },
+  {
+   "name": "Embedding centroid drift",
+   "type": "Method",
+   "quote": "embedding centroid drift catches semantic change"
+  },
+  {
+   "name": "LLM-as-judge pipeline",
+   "type": "Method",
+   "quote": "an LLM-as-judge pipeline scores relevance, completeness, accuracy, formatting, and safety 1-5"
+  },
+  {
+   "name": "Refusal-rate fingerprinting",
+   "type": "Method",
+   "quote": "refusal-rate fingerprinting with cluster decomposition catches safety recalibration"
+  },
+  {
+   "name": "Weighted voting",
+   "type": "Method",
+   "quote": "Weighted voting across the four signals yields ~AUC 0.93"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "Weighted voting across the four signals yields ~AUC 0.93"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "a GPT-4 code pipeline at 50K requests/day moved from 19-day detection lag"
+  },
+  {
+   "name": "Kafka-to-Flink-to-PagerDuty pipeline",
+   "type": "Tool",
+   "quote": "after wiring the signals into a Kafka-to-Flink-to-PagerDuty pipeline"
+  },
+  {
+   "name": "Silent model swaps",
+   "type": "Concept",
+   "quote": "silent model swaps hide from infrastructure metrics"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Token signals",
+   "relation": "contrasts_with",
+   "target": "Output quality",
+   "quote": "Token signals can stay green while output quality silently erodes",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets token signals against output quality as one stays green while the other erodes."
+  },
+  {
+   "source": "Weighted voting",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "Weighted voting across the four signals yields ~AUC 0.93",
+   "verifier": "supported",
+   "verifier_reason": "Quote says weighted voting yields ~AUC 0.93, i.e. it is measured by AUC."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "uses",
+   "target": "Kafka-to-Flink-to-PagerDuty pipeline",
+   "quote": "a GPT-4 code pipeline at 50K requests/day moved from 19-day detection lag and 340 affected users to 3.2 days and 12 users after wiring the signals into a Kafka-to-Flink-to-PagerDuty pipeline",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the GPT-4 code pipeline was wired into the Kafka-to-Flink-to-PagerDuty pipeline.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,38 @@
+{
+ "note": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 963,
+ "completion_tokens": 461,
+ "reasoning_tokens": 306,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 461,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Token signals",
+   "relation": "contrasts_with",
+   "target": "Output quality",
+   "verdict": "supported",
+   "reason": "Quote sets token signals against output quality as one stays green while the other erodes."
+  },
+  {
+   "id": 1,
+   "source": "Weighted voting",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote says weighted voting yields ~AUC 0.93, i.e. it is measured by AUC."
+  },
+  {
+   "id": 2,
+   "source": "GPT-4",
+   "relation": "uses",
+   "target": "Kafka-to-Flink-to-PagerDuty pipeline",
+   "verdict": "supported",
+   "reason": "Quote says the GPT-4 code pipeline was wired into the Kafka-to-Flink-to-PagerDuty pipeline."
+  }
+ ]
+}

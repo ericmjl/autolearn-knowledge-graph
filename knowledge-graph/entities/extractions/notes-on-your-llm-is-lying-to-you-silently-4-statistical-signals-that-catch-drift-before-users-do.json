@@ -1,0 +1,136 @@
+{
+ "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ee97e19dde16af34",
+ "extracted_at": "2026-12-16T21:21:36-05:00",
+ "prompt_tokens": 1851,
+ "completion_tokens": 5686,
+ "reasoning_tokens": 4743,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 350.6,
+ "completion_tokens_all": 17686,
+ "entities": [
+  {
+   "name": "Your LLM Is Lying to You Silently",
+   "type": "Paper",
+   "quote": "Notes on: Your LLM Is Lying to You Silently: 4 Statistical Signals That Catch Drift Before Users Do"
+  },
+  {
+   "name": "Mohit Verma",
+   "type": "Person",
+   "quote": "Mohit Verma argues that LLM behavioral drift is semantic and invisible to infrastructure metrics"
+  },
+  {
+   "name": "LLM behavioral drift",
+   "type": "Concept",
+   "quote": "LLM behavioral drift is semantic and invisible to infrastructure metrics"
+  },
+  {
+   "name": "infrastructure metrics",
+   "type": "Concept",
+   "quote": "LLM behavioral drift is semantic and invisible to infrastructure metrics"
+  },
+  {
+   "name": "4-signal detection framework",
+   "type": "Method",
+   "quote": "proposes a 4-signal detection framework: KL divergence on output token-length distributions"
+  },
+  {
+   "name": "KL divergence",
+   "type": "Method",
+   "quote": "KL divergence on output token-length distributions"
+  },
+  {
+   "name": "embedding cosine drift",
+   "type": "Method",
+   "quote": "embedding cosine drift against rolling baselines"
+  },
+  {
+   "name": "LLM-as-judge scoring",
+   "type": "Method",
+   "quote": "LLM-as-judge scoring"
+  },
+  {
+   "name": "refusal-rate fingerprinting",
+   "type": "Method",
+   "quote": "refusal-rate fingerprinting"
+  },
+  {
+   "name": "Kafka",
+   "type": "Tool",
+   "quote": "Each model endpoint publishes completion events to a Kafka topic"
+  },
+  {
+   "name": "Flink",
+   "type": "Tool",
+   "quote": "a Flink job computes all four signals in parallel"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "weighted voting across the four signals reaches ~AUC 0.93"
+  }
+ ],
+ "relations": [
+  {
+   "source": "4-signal detection framework",
+   "relation": "proposed_by",
+   "target": "Mohit Verma",
+   "quote": "Mohit Verma argues that LLM behavioral drift is semantic and invisible to infrastructure metrics, and proposes a 4-signal detection framework",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Mohit Verma proposes the 4-signal detection framework."
+  },
+  {
+   "source": "LLM behavioral drift",
+   "relation": "contrasts_with",
+   "target": "infrastructure metrics",
+   "quote": "LLM behavioral drift is semantic and invisible to infrastructure metrics",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets drift (semantic) against infrastructure metrics (invisible to them)."
+  },
+  {
+   "source": "KL divergence",
+   "relation": "part_of",
+   "target": "4-signal detection framework",
+   "quote": "proposes a 4-signal detection framework: KL divergence on output token-length distributions",
+   "verifier": "supported",
+   "verifier_reason": "KL divergence is listed as a component of the 4-signal framework."
+  },
+  {
+   "source": "embedding cosine drift",
+   "relation": "part_of",
+   "target": "4-signal detection framework",
+   "quote": "proposes a 4-signal detection framework: KL divergence on output token-length distributions, embedding cosine drift against rolling baselines",
+   "verifier": "supported",
+   "verifier_reason": "Embedding cosine drift is listed as a component of the framework."
+  },
+  {
+   "source": "LLM-as-judge scoring",
+   "relation": "part_of",
+   "target": "4-signal detection framework",
+   "quote": "proposes a 4-signal detection framework: KL divergence on output token-length distributions, embedding cosine drift against rolling baselines, LLM-as-judge scoring",
+   "verifier": "supported",
+   "verifier_reason": "LLM-as-judge scoring is listed as a component of the framework."
+  },
+  {
+   "source": "refusal-rate fingerprinting",
+   "relation": "part_of",
+   "target": "4-signal detection framework",
+   "quote": "proposes a 4-signal detection framework: KL divergence on output token-length distributions, embedding cosine drift against rolling baselines, LLM-as-judge scoring, and refusal-rate fingerprinting",
+   "verifier": "supported",
+   "verifier_reason": "Refusal-rate fingerprinting is listed as a component of the framework."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}
