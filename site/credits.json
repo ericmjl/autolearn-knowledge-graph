@@ -1364,6 +1364,13 @@
   "publication": "LatentEval",
   "date": "2026-07-10"
  },
+ "evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval": {
+  "title": "EvidentialRAG: Quantifying and Mitigating Information Conflict in Multi-Source Retrieval-Augmented Generation via Evidential Deep Learning",
+  "url": "https://arxiv.org/html/2607.10491",
+  "authors": "S M Asif Hossain Affiliation School, Wichita State University, Kansas, USA",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "faithfulness-evaluator": {
   "title": "Faithfulness evaluator",
   "url": "https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/faithfulness_evaluator/",
