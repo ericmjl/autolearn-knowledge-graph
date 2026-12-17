@@ -22947,7 +22947,7 @@
   "type": "Concept",
   "quote": "Held-out selection is the gate that keeps a self-edited skill honest.",
   "id": "held-out-selection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
@@ -22956,7 +22956,7 @@
   "type": "Concept",
   "quote": "Held-out selection is the gate that keeps a self-edited skill honest.",
   "id": "self-edited-skill",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
@@ -22992,7 +22992,7 @@
   "type": "Paper",
   "quote": "The SkillOpt source reports held-out test gains averaging +23.5 for GPT-5.5 direct chat and +12.7 for GPT-5.4-mini",
   "id": "skillopt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
@@ -23001,7 +23001,7 @@
   "type": "Metric",
   "quote": "moving the test hard score from 70.9% to 85.8%",
   "id": "test-hard-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
@@ -23010,7 +23010,7 @@
   "type": "Metric",
   "quote": "A train score rising while held-out selection stagnates is the exact failure the gate exists to catch.",
   "id": "train-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
@@ -23019,7 +23019,7 @@
   "type": "Metric",
   "quote": "The SkillOpt source reports held-out test gains averaging +23.5 for GPT-5.5 direct chat and +12.7 for GPT-5.4-mini",
   "id": "held-out-test-gains",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
@@ -73602,6 +73602,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+  "kind": "source-note",
+  "surface": "Registry-Governed Agent Lifecycle",
+  "type": "Paper",
+  "quote": "Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore",
+  "id": "registry-governed-agent-lifecycle",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+  "kind": "source-note",
+  "surface": "AWS AgentCore",
+  "type": "Tool",
+  "quote": "Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore",
+  "id": "aws-agentcore",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "MCP discovery couples discoverability to lifecycle state",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+  "kind": "source-note",
+  "surface": "staleness policy",
+  "type": "Concept",
+  "quote": "A staleness policy drives re-evaluation off timestamps",
+  "id": "staleness-policy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+  "kind": "source-note",
+  "surface": "eligibility layer",
+  "type": "Concept",
+  "quote": "A production eligibility layer requires Faithfulness >= 0.80, Correctness >= 0.90, Tool Accuracy >= 0.90, Helpfulness >= 0.70, Latency <= 15,000ms and Harm rate <= 5%",
+  "id": "eligibility-layer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+  "kind": "source-note",
+  "surface": "re-evaluation",
+  "type": "Concept",
+  "quote": "A staleness policy drives re-evaluation off timestamps",
+  "id": "re-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+  "kind": "source-note",
+  "surface": "lifecycle state",
+  "type": "Concept",
+  "quote": "MCP discovery couples discoverability to lifecycle state",
+  "id": "lifecycle-state",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+  "kind": "source-note",
+  "surface": "WQS",
+  "type": "Metric",
+  "quote": "beats the current version's WQS",
+  "id": "wqs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+  "kind": "source-note",
+  "surface": "CAP",
+  "type": "Metric",
+  "quote": "orchestrators select by CAP from record metadata",
+  "id": "cap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+  "kind": "source-note",
+  "surface": "TCAO",
+  "type": "Metric",
+  "quote": "becomes under 1% of TCAO above 25,000 interactions/month",
+  "id": "tcao",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+  "kind": "source-note",
+  "surface": "Helpfulness",
+  "type": "Metric",
+  "quote": "Helpfulness >= 0.70",
+  "id": "helpfulness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+  "kind": "source-note",
+  "surface": "Harm rate",
+  "type": "Metric",
+  "quote": "Harm rate <= 5%",
+  "id": "harm-rate",
+  "how": "new"
+ },
+ {
   "note": "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",
   "kind": "source-note",
   "surface": "Reliability without Validity",
@@ -77163,7 +77271,7 @@
   "type": "Concept",
   "quote": "SkillOpt makes the skill document itself the optimization target",
   "id": "skill-document",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-skillopt",
@@ -77172,7 +77280,7 @@
   "type": "Tool",
   "quote": "The result exports as a single best_skill.md file that transfers across models and harnesses",
   "id": "best_skill.md",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-skillopt",
@@ -77190,7 +77298,7 @@
   "type": "Dataset",
   "quote": "Learning-rate gating alone moves SearchQA from 84.6 to 87.1",
   "id": "searchqa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-skillopt",
@@ -77199,7 +77307,7 @@
   "type": "Dataset",
   "quote": "Codex-trained SpreadsheetBench skill in Claude Code",
   "id": "spreadsheetbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-skillopt",
@@ -97611,6 +97719,96 @@
   "type": "Dataset",
   "quote": "a rolling 7-day window of production traces",
   "id": "production-traces",
+  "how": "alias"
+ },
+ {
+  "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+  "kind": "evergreen",
+  "surface": "registry",
+  "type": "Tool",
+  "quote": "the registry flags the agent STALE",
+  "id": "registry",
+  "how": "alias"
+ },
+ {
+  "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+  "kind": "evergreen",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "only PUBLISHED agents appear in MCP discovery results",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+  "kind": "evergreen",
+  "surface": "Sonnet",
+  "type": "Tool",
+  "quote": "$84 per month of Sonnet interactions",
+  "id": "sonnet",
+  "how": "alias"
+ },
+ {
+  "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+  "kind": "evergreen",
+  "surface": "Nova Pro",
+  "type": "Tool",
+  "quote": "109,375 for Nova Pro",
+  "id": "nova-pro",
+  "how": "new"
+ },
+ {
+  "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+  "kind": "evergreen",
+  "surface": "bound d",
+  "type": "Concept",
+  "quote": "Set the bound d from the workload's drift rate",
+  "id": "bound-d",
+  "how": "new"
+ },
+ {
+  "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+  "kind": "evergreen",
+  "surface": "automated re-evaluation",
+  "type": "Method",
+  "quote": "triggers automated re-evaluation",
+  "id": "automated-re-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+  "kind": "evergreen",
+  "surface": "evaluator suite",
+  "type": "Method",
+  "quote": "runs the same evaluator suite",
+  "id": "evaluator-suite",
+  "how": "new"
+ },
+ {
+  "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+  "kind": "evergreen",
+  "surface": "weighted quality score",
+  "type": "Metric",
+  "quote": "beats the incumbent's weighted quality score",
+  "id": "weighted-quality-score",
+  "how": "new"
+ },
+ {
+  "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+  "kind": "evergreen",
+  "surface": "drift rate",
+  "type": "Metric",
+  "quote": "the workload's drift rate",
+  "id": "drift-rate",
+  "how": "new"
+ },
+ {
+  "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+  "kind": "evergreen",
+  "surface": "AWS AgentCore",
+  "type": "Tool",
+  "quote": "on AWS AgentCore",
+  "id": "aws-agentcore",
   "how": "alias"
  },
  {

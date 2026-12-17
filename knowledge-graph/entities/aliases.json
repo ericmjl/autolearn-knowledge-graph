@@ -45841,6 +45841,108 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "registry-governed-agent-lifecycle": {
+   "name": "Registry-Governed Agent Lifecycle",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aws-agentcore": {
+   "name": "AWS AgentCore",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "staleness-policy": {
+   "name": "staleness policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eligibility-layer": {
+   "name": "eligibility layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-evaluation": {
+   "name": "re-evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lifecycle-state": {
+   "name": "lifecycle state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wqs": {
+   "name": "WQS",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cap": {
+   "name": "CAP",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tcao": {
+   "name": "TCAO",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "helpfulness": {
+   "name": "Helpfulness",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harm-rate": {
+   "name": "Harm rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nova-pro": {
+   "name": "Nova Pro",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bound-d": {
+   "name": "bound d",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-re-evaluation": {
+   "name": "automated re-evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evaluator-suite": {
+   "name": "evaluator suite",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weighted-quality-score": {
+   "name": "weighted quality score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-rate": {
+   "name": "drift rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -68266,6 +68368,86 @@
    "string": 0.8,
    "cosine": 0.773,
    "note": "notes-on-skillopt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "eligibility layer",
+   "b": "stability layers",
+   "b_id": "stability-layers",
+   "string": 0.75,
+   "cosine": 0.732,
+   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-evaluation",
+   "b": "8x re-evaluation",
+   "b_id": "8x-re-evaluation",
+   "string": 0.897,
+   "cosine": 0.811,
+   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "lifecycle state",
+   "b": "Lifecycle",
+   "b_id": "lifecycle",
+   "string": 0.75,
+   "cosine": 0.86,
+   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CAP",
+   "b": "AP",
+   "b_id": "ap",
+   "string": 0.8,
+   "cosine": 0.752,
+   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Harm rate",
+   "b": "harmful rate",
+   "b_id": "harmful-rate",
+   "string": 0.857,
+   "cosine": 0.835,
+   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "automated re-evaluation",
+   "b": "Automated evaluator",
+   "b_id": "automated-evaluator",
+   "string": 0.857,
+   "cosine": 0.847,
+   "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evaluator suite",
+   "b": "evaluation suite",
+   "b_id": "evaluation-suite",
+   "string": 0.903,
+   "cosine": 0.893,
+   "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "weighted quality score",
+   "b": "quality score",
+   "b_id": "quality-score",
+   "string": 0.743,
+   "cosine": 0.868,
+   "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

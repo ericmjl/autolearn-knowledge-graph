@@ -1,0 +1,30 @@
+{
+ "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 876,
+ "completion_tokens": 285,
+ "reasoning_tokens": 191,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.1,
+ "completion_tokens_all": 285,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "registry",
+   "relation": "uses",
+   "target": "automated re-evaluation",
+   "verdict": "supported",
+   "reason": "Registry triggers automated re-evaluation, actively invoking it."
+  },
+  {
+   "id": 1,
+   "source": "bound d",
+   "relation": "depends_on",
+   "target": "drift rate",
+   "verdict": "supported",
+   "reason": "Bound d is set from the workload's drift rate, so it depends on it."
+  }
+ ]
+}

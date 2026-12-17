@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1068,
+ "completion_tokens": 921,
+ "reasoning_tokens": 721,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.6,
+ "completion_tokens_all": 921,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Registry-Governed Agent Lifecycle",
+   "relation": "uses",
+   "target": "AWS AgentCore",
+   "verdict": "supported",
+   "reason": "Quote places the lifecycle \"on AWS AgentCore\"."
+  },
+  {
+   "id": 1,
+   "source": "MCP",
+   "relation": "uses",
+   "target": "lifecycle state",
+   "verdict": "supported",
+   "reason": "Quote says MCP discovery couples discoverability to lifecycle state."
+  },
+  {
+   "id": 2,
+   "source": "staleness policy",
+   "relation": "uses",
+   "target": "re-evaluation",
+   "verdict": "supported",
+   "reason": "Quote says the staleness policy drives re-evaluation."
+  },
+  {
+   "id": 3,
+   "source": "eligibility layer",
+   "relation": "measured_by",
+   "target": "Helpfulness",
+   "verdict": "supported",
+   "reason": "Quote requires Helpfulness >= 0.70 for the eligibility layer."
+  },
+  {
+   "id": 4,
+   "source": "eligibility layer",
+   "relation": "measured_by",
+   "target": "Harm rate",
+   "verdict": "supported",
+   "reason": "Quote requires Harm rate <= 5% for the eligibility layer."
+  }
+ ]
+}

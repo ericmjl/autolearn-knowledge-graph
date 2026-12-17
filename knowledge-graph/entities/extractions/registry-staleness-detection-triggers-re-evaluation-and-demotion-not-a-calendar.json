@@ -1,0 +1,96 @@
+{
+ "note": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3d8bca6ef3a4d002",
+ "extracted_at": "2026-12-16T19:17:18-05:00",
+ "prompt_tokens": 1476,
+ "completion_tokens": 3592,
+ "reasoning_tokens": 3102,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 114.8,
+ "completion_tokens_all": 3592,
+ "entities": [
+  {
+   "name": "registry",
+   "type": "Tool",
+   "quote": "the registry flags the agent STALE"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "only PUBLISHED agents appear in MCP discovery results"
+  },
+  {
+   "name": "Sonnet",
+   "type": "Tool",
+   "quote": "$84 per month of Sonnet interactions"
+  },
+  {
+   "name": "Nova Pro",
+   "type": "Tool",
+   "quote": "109,375 for Nova Pro"
+  },
+  {
+   "name": "bound d",
+   "type": "Concept",
+   "quote": "Set the bound d from the workload's drift rate"
+  },
+  {
+   "name": "automated re-evaluation",
+   "type": "Method",
+   "quote": "triggers automated re-evaluation"
+  },
+  {
+   "name": "evaluator suite",
+   "type": "Method",
+   "quote": "runs the same evaluator suite"
+  },
+  {
+   "name": "weighted quality score",
+   "type": "Metric",
+   "quote": "beats the incumbent's weighted quality score"
+  },
+  {
+   "name": "drift rate",
+   "type": "Metric",
+   "quote": "the workload's drift rate"
+  },
+  {
+   "name": "AWS AgentCore",
+   "type": "Tool",
+   "quote": "on AWS AgentCore"
+  }
+ ],
+ "relations": [
+  {
+   "source": "registry",
+   "relation": "uses",
+   "target": "automated re-evaluation",
+   "quote": "the registry flags the agent STALE, triggers automated re-evaluation",
+   "verifier": "supported",
+   "verifier_reason": "Registry triggers automated re-evaluation, actively invoking it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "bound d",
+   "relation": "depends_on",
+   "target": "drift rate",
+   "quote": "Set the bound d from the workload's drift rate",
+   "verifier": "supported",
+   "verifier_reason": "Bound d is set from the workload's drift rate, so it depends on it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}
