@@ -153,6 +153,7 @@
 - [[notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents|Beyond Suspicious Steps: Ontological Trust in Long-Horizon Agents]]
 - [[notes-on-drift-detection-patterns-for-production-agents-latentmesh|Drift Detection Patterns for Production Agents | LatentMesh]]
 - [[notes-on-confidence-routing-milliseconds-ai-documentation|Confidence routing | milliseconds.ai documentation]]
+- [[notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do|Your LLM Is Lying to You Silently: 4 Statistical Signals That Catch Drift Before Users Do]]
 
 ## Notes
 

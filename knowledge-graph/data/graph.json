@@ -32760,6 +32760,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share.md"
+    },
+    {
+      "id": "raw-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
+      "type": "RawArticle",
+      "label": "Your LLM Is Lying to You Silently: 4 Statistical Signals That Catch Drift Before Users Do",
+      "title": "Your LLM Is Lying to You Silently: 4 Statistical Signals That Catch Drift Before Users Do",
+      "url": "https://dev.to/aiwithmohit/your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do-4cg2",
+      "hash_sha256": "7025515f236dab10",
+      "fetched_at": "2026-12-17T02:02:33Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do.md",
+      "created_at": "2026-12-17T02:15:09Z"
+    },
+    {
+      "id": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
+      "type": "SourceNote",
+      "label": "Notes on: Your LLM Is Lying to You Silently: 4 Statistical Signals That Catch Drift Before Users Do",
+      "title": "Notes on: Your LLM Is Lying to You Silently: 4 Statistical Signals That Catch Drift Before Users Do",
+      "raw": "your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
+      "url": "https://dev.to/aiwithmohit/your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do-4cg2",
+      "created_at": "2026-12-17T02:03:21Z",
+      "updated_at": "2026-12-17T02:03:21Z",
+      "path": "source-notes/notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do.md"
+    },
+    {
+      "id": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
+      "type": "EvergreenNote",
+      "label": "Token signals stay green through drift; weighted fingerprints catch it",
+      "title": "Token signals stay green through drift; weighted fingerprints catch it",
+      "slug": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
+      "inputs": [
+        "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
+        "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows"
+      ],
+      "provenance_urls": [
+        "https://dev.to/aiwithmohit/your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do-4cg2",
+        "https://github.blog/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-17T02:11:29Z",
+      "updated_at": "2026-12-17T02:11:29Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/token-signals-stay-green-through-drift-weighted-fingerprints-catch-it.md"
     }
   ],
   "edges": [
@@ -49825,6 +49872,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-confidence-routing-milliseconds-ai-documentation",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -52668,6 +52729,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai",
       "target": "raw-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
+      "target": "raw-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do"
     },
     {
       "type": "SUMMARIZES",
@@ -60044,6 +60110,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
+      "target": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
+      "target": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
       "target": "notes-on-introducing-advanced-tool-use-for-claude"
     },
@@ -60629,15 +60705,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-confidence-routing-milliseconds-ai-documentation",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
-      "target": "routing",
+      "source": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
+      "target": "cost-side",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

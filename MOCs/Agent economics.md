@@ -63,6 +63,7 @@
 - [[workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot|Workload shape picks the sandbox: turns per turn decide pool, vendor, and snapshot]]
 - [[amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times|Amortized synthesis compaction pays off only when one corpus is queried many times]]
 - [[cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price|Cost per solved task exposes the harness's token burn at fixed model price]]
+- [[token-signals-stay-green-through-drift-weighted-fingerprints-catch-it|Token signals stay green through drift; weighted fingerprints catch it]]
 
 ## Open questions
 
