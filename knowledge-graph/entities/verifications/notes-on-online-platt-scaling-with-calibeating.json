@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-online-platt-scaling-with-calibeating",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1231,
+ "completion_tokens": 1043,
+ "reasoning_tokens": 685,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.3,
+ "completion_tokens_all": 1043,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Online Platt Scaling",
+   "relation": "uses",
+   "target": "Platt scaling",
+   "verdict": "supported",
+   "reason": "Quote says OPS combines Platt scaling with online logistic regression."
+  },
+  {
+   "id": 1,
+   "source": "Online Platt Scaling",
+   "relation": "uses",
+   "target": "online logistic regression",
+   "verdict": "supported",
+   "reason": "Quote says OPS combines Platt scaling with online logistic regression."
+  },
+  {
+   "id": 2,
+   "source": "OPS+calibeating",
+   "relation": "uses",
+   "target": "calibeating",
+   "verdict": "supported",
+   "reason": "Quote says method is enhanced with calibeating, yielding OPS+calibeating."
+  },
+  {
+   "id": 3,
+   "source": "Online Platt Scaling",
+   "relation": "proposed_by",
+   "target": "Chirag Gupta",
+   "verdict": "supported",
+   "reason": "Paper by Chirag Gupta and Aaditya Ramdas presents OPS."
+  },
+  {
+   "id": 4,
+   "source": "Online Platt Scaling",
+   "relation": "proposed_by",
+   "target": "Aaditya Ramdas",
+   "verdict": "supported",
+   "reason": "Paper by Chirag Gupta and Aaditya Ramdas presents OPS."
+  },
+  {
+   "id": 5,
+   "source": "OPS",
+   "relation": "uses",
+   "target": "Platt scaling",
+   "verdict": "supported",
+   "reason": "Quote says OPS combines the Platt scaling technique."
+  },
+  {
+   "id": 6,
+   "source": "OPS",
+   "relation": "uses",
+   "target": "online logistic regression",
+   "verdict": "supported",
+   "reason": "Quote says OPS combines online logistic regression."
+  },
+  {
+   "id": 7,
+   "source": "OPS",
+   "relation": "uses",
+   "target": "calibeating",
+   "verdict": "supported",
+   "reason": "Quote says OPS is enhanced by incorporating calibeating."
+  },
+  {
+   "id": 8,
+   "source": "beta scaling",
+   "relation": "uses",
+   "target": "OPS",
+   "verdict": "supported",
+   "reason": "Quote says OPS ideas are extended to the beta scaling method."
+  }
+ ]
+}

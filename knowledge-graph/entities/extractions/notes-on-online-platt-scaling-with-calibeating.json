@@ -1,0 +1,177 @@
+{
+ "note": "notes-on-online-platt-scaling-with-calibeating",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "2b3b6ae1c4049abd",
+ "extracted_at": "2026-12-17T07:32:24-05:00",
+ "seconds": 922.5,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 6088,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Online Platt Scaling with Calibeating",
+   "type": "Paper",
+   "quote": "Notes on: Online Platt Scaling with Calibeating"
+  },
+  {
+   "name": "Online Platt Scaling",
+   "type": "Method",
+   "quote": "The abstract presents Online Platt Scaling (OPS), an online post-hoc calibration method"
+  },
+  {
+   "name": "Platt scaling",
+   "type": "Method",
+   "quote": "combines Platt scaling with online logistic regression"
+  },
+  {
+   "name": "online logistic regression",
+   "type": "Method",
+   "quote": "combines Platt scaling with online logistic regression"
+  },
+  {
+   "name": "calibeating",
+   "type": "Method",
+   "quote": "the method is enhanced with calibeating"
+  },
+  {
+   "name": "OPS+calibeating",
+   "type": "Method",
+   "quote": "The resulting OPS+calibeating is guaranteed to be calibrated"
+  },
+  {
+   "name": "beta scaling",
+   "type": "Method",
+   "quote": "The OPS ideas are also extended to the beta scaling method"
+  },
+  {
+   "name": "Chirag Gupta",
+   "type": "Person",
+   "quote": "the ICML 2023 paper by Chirag Gupta and Aaditya Ramdas"
+  },
+  {
+   "name": "Aaditya Ramdas",
+   "type": "Person",
+   "quote": "the ICML 2023 paper by Chirag Gupta and Aaditya Ramdas"
+  },
+  {
+   "name": "ICML 2023 paper",
+   "type": "Paper",
+   "quote": "the PMLR page for the ICML 2023 paper by Chirag Gupta and Aaditya Ramdas"
+  },
+  {
+   "name": "OPS",
+   "type": "Method",
+   "quote": "The abstract presents Online Platt Scaling (OPS) as an online post-hoc calibration method combining the Platt scaling technique with online logistic regression."
+  },
+  {
+   "name": "adversarial outcome sequences",
+   "type": "Concept",
+   "quote": "The authors state that the resulting OPS+calibeating method is guaranteed to be calibrated for adversarial outcome sequences."
+  },
+  {
+   "name": "distribution drift",
+   "type": "Concept",
+   "quote": "The authors demonstrate that OPS smoothly adapts between i.i.d. and non-i.i.d. settings with distribution drift."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Online Platt Scaling",
+   "relation": "uses",
+   "target": "Platt scaling",
+   "quote": "The abstract presents Online Platt Scaling (OPS), an online post-hoc calibration method that combines Platt scaling with online logistic regression.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OPS combines Platt scaling with online logistic regression.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Online Platt Scaling",
+   "relation": "uses",
+   "target": "online logistic regression",
+   "quote": "The abstract presents Online Platt Scaling (OPS), an online post-hoc calibration method that combines Platt scaling with online logistic regression.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OPS combines Platt scaling with online logistic regression.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OPS+calibeating",
+   "relation": "uses",
+   "target": "calibeating",
+   "quote": "the method is enhanced with calibeating. The resulting OPS+calibeating is guaranteed to be calibrated for adversarial outcome sequences",
+   "verifier": "supported",
+   "verifier_reason": "Quote says method is enhanced with calibeating, yielding OPS+calibeating.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Online Platt Scaling",
+   "relation": "proposed_by",
+   "target": "Chirag Gupta",
+   "quote": "the ICML 2023 paper by Chirag Gupta and Aaditya Ramdas. The abstract presents Online Platt Scaling (OPS)",
+   "verifier": "supported",
+   "verifier_reason": "Paper by Chirag Gupta and Aaditya Ramdas presents OPS."
+  },
+  {
+   "source": "Online Platt Scaling",
+   "relation": "proposed_by",
+   "target": "Aaditya Ramdas",
+   "quote": "the ICML 2023 paper by Chirag Gupta and Aaditya Ramdas. The abstract presents Online Platt Scaling (OPS)",
+   "verifier": "supported",
+   "verifier_reason": "Paper by Chirag Gupta and Aaditya Ramdas presents OPS."
+  },
+  {
+   "source": "OPS",
+   "relation": "uses",
+   "target": "Platt scaling",
+   "quote": "The abstract presents Online Platt Scaling (OPS) as an online post-hoc calibration method combining the Platt scaling technique with online logistic regression.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OPS combines the Platt scaling technique.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OPS",
+   "relation": "uses",
+   "target": "online logistic regression",
+   "quote": "The abstract presents Online Platt Scaling (OPS) as an online post-hoc calibration method combining the Platt scaling technique with online logistic regression.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OPS combines online logistic regression.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OPS",
+   "relation": "uses",
+   "target": "calibeating",
+   "quote": "In scenarios where the best Platt scaling model is itself miscalibrated, OPS is enhanced by incorporating a recently developed technique called calibeating to make it more robust.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OPS is enhanced by incorporating calibeating.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "beta scaling",
+   "relation": "uses",
+   "target": "OPS",
+   "quote": "The authors finally extend all OPS ideas to the beta scaling method.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OPS ideas are extended to the beta scaling method.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 18,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

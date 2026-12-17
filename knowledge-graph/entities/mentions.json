@@ -8502,7 +8502,7 @@
   "type": "Method",
   "quote": "Intrinsic hallucinations need a different instrument than extrinsic ones: attention aggregation over input tokens catches contradictions with the provided context, while sampling-based methods miss them.",
   "id": "attention-aggregation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
@@ -8511,7 +8511,7 @@
   "type": "Method",
   "quote": "Intrinsic hallucinations need a different instrument than extrinsic ones: attention aggregation over input tokens catches contradictions with the provided context, while sampling-based methods miss them.",
   "id": "sampling-based-methods",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
@@ -8520,7 +8520,7 @@
   "type": "Method",
   "quote": "Its RAUQ variants select uncertainty-aware heads by maximal predecessor-to-current-token attention",
   "id": "rauq-variants",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
@@ -8529,7 +8529,7 @@
   "type": "Metric",
   "quote": "semantic entropy wins the extrinsic benchmarks like PreciseWikiQA, but it performs poorly on SQuAD-v2 unanswerable and FaithEval counterfactual subsets",
   "id": "semantic-entropy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
@@ -8538,7 +8538,7 @@
   "type": "Dataset",
   "quote": "semantic entropy wins the extrinsic benchmarks like PreciseWikiQA, but it performs poorly on SQuAD-v2 unanswerable and FaithEval counterfactual subsets",
   "id": "precisewikiqa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
@@ -8547,7 +8547,7 @@
   "type": "Dataset",
   "quote": "semantic entropy wins the extrinsic benchmarks like PreciseWikiQA, but it performs poorly on SQuAD-v2 unanswerable and FaithEval counterfactual subsets",
   "id": "squad-v2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
@@ -8574,7 +8574,7 @@
   "type": "Metric",
   "quote": "Mistral-7B answers SQuAD-v2 unanswerable questions with an AlignScore of 0.27",
   "id": "alignscore",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
@@ -8583,7 +8583,7 @@
   "type": "Tool",
   "quote": "A Sentinel-ModernBERT pre-filter, a token-level detector and an NLI explainer catch fact-seeking errors against evidence",
   "id": "sentinel-modernbert",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
@@ -8592,7 +8592,7 @@
   "type": "Method",
   "quote": "A Sentinel-ModernBERT pre-filter, a token-level detector and an NLI explainer catch fact-seeking errors against evidence",
   "id": "nli-explainer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "audit-benchmark-instructions-and-graders-before-trusting-scores",
@@ -70209,6 +70209,123 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-online-platt-scaling-with-calibeating",
+  "kind": "source-note",
+  "surface": "Online Platt Scaling with Calibeating",
+  "type": "Paper",
+  "quote": "Notes on: Online Platt Scaling with Calibeating",
+  "id": "online-platt-scaling-with-calibeating",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-platt-scaling-with-calibeating",
+  "kind": "source-note",
+  "surface": "Online Platt Scaling",
+  "type": "Method",
+  "quote": "The abstract presents Online Platt Scaling (OPS), an online post-hoc calibration method",
+  "id": "online-platt-scaling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-platt-scaling-with-calibeating",
+  "kind": "source-note",
+  "surface": "Platt scaling",
+  "type": "Method",
+  "quote": "combines Platt scaling with online logistic regression",
+  "id": "platt-scaling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-online-platt-scaling-with-calibeating",
+  "kind": "source-note",
+  "surface": "online logistic regression",
+  "type": "Method",
+  "quote": "combines Platt scaling with online logistic regression",
+  "id": "online-logistic-regression",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-platt-scaling-with-calibeating",
+  "kind": "source-note",
+  "surface": "calibeating",
+  "type": "Method",
+  "quote": "the method is enhanced with calibeating",
+  "id": "calibeating",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-platt-scaling-with-calibeating",
+  "kind": "source-note",
+  "surface": "OPS+calibeating",
+  "type": "Method",
+  "quote": "The resulting OPS+calibeating is guaranteed to be calibrated",
+  "id": "ops+calibeating",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-platt-scaling-with-calibeating",
+  "kind": "source-note",
+  "surface": "beta scaling",
+  "type": "Method",
+  "quote": "The OPS ideas are also extended to the beta scaling method",
+  "id": "beta-scaling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-platt-scaling-with-calibeating",
+  "kind": "source-note",
+  "surface": "Chirag Gupta",
+  "type": "Person",
+  "quote": "the ICML 2023 paper by Chirag Gupta and Aaditya Ramdas",
+  "id": "chirag-gupta",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-platt-scaling-with-calibeating",
+  "kind": "source-note",
+  "surface": "Aaditya Ramdas",
+  "type": "Person",
+  "quote": "the ICML 2023 paper by Chirag Gupta and Aaditya Ramdas",
+  "id": "aaditya-ramdas",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-platt-scaling-with-calibeating",
+  "kind": "source-note",
+  "surface": "ICML 2023 paper",
+  "type": "Paper",
+  "quote": "the PMLR page for the ICML 2023 paper by Chirag Gupta and Aaditya Ramdas",
+  "id": "icml-2023-paper",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-platt-scaling-with-calibeating",
+  "kind": "source-note",
+  "surface": "OPS",
+  "type": "Method",
+  "quote": "The abstract presents Online Platt Scaling (OPS) as an online post-hoc calibration method combining the Platt scaling technique with online logistic regression.",
+  "id": "ops",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-platt-scaling-with-calibeating",
+  "kind": "source-note",
+  "surface": "adversarial outcome sequences",
+  "type": "Concept",
+  "quote": "The authors state that the resulting OPS+calibeating method is guaranteed to be calibrated for adversarial outcome sequences.",
+  "id": "adversarial-outcome-sequences",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-platt-scaling-with-calibeating",
+  "kind": "source-note",
+  "surface": "distribution drift",
+  "type": "Concept",
+  "quote": "The authors demonstrate that OPS smoothly adapts between i.i.d. and non-i.i.d. settings with distribution drift.",
+  "id": "distribution-drift",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
   "kind": "source-note",
   "surface": "HoneyHive",
@@ -83220,7 +83337,7 @@
   "type": "Paper",
   "quote": "# Notes on: The Map of Misbelief: Tracing Intrinsic and Extrinsic Hallucinations Through Attention Patterns",
   "id": "map-of-misbelief",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
@@ -83238,7 +83355,7 @@
   "type": "Concept",
   "quote": "extrinsic hallucinations (output unsupported by training knowledge)",
   "id": "extrinsic-hallucinations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
@@ -83256,7 +83373,7 @@
   "type": "Method",
   "quote": "RAUQ variants that aggregate attention over the input or across all past tokens",
   "id": "rauq",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
@@ -83283,7 +83400,7 @@
   "type": "Dataset",
   "quote": "(PreciseWikiQA and NonExistentRefusal-MixedEntities)",
   "id": "nonexistentrefusal-mixedentities",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
@@ -83319,7 +83436,7 @@
   "type": "Method",
   "quote": "compared to Semantic Entropy and EigenScore",
   "id": "eigenscore",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
@@ -92644,6 +92761,87 @@
   "quote": "pass@k and pass^k – AI Evals Tutorial | AI Evals Academy",
   "id": "ai-evals-tutorial",
   "how": "alias"
+ },
+ {
+  "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+  "kind": "evergreen",
+  "surface": "OPS",
+  "type": "Method",
+  "quote": "Online Platt Scaling (OPS) replaces the frozen map with an online logistic regression that refits the Platt parameters as the sequence unfolds",
+  "id": "ops",
+  "how": "alias"
+ },
+ {
+  "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+  "kind": "evergreen",
+  "surface": "online logistic regression",
+  "type": "Method",
+  "quote": "Online Platt Scaling (OPS) replaces the frozen map with an online logistic regression that refits the Platt parameters as the sequence unfolds",
+  "id": "online-logistic-regression",
+  "how": "alias"
+ },
+ {
+  "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+  "kind": "evergreen",
+  "surface": "calibeating",
+  "type": "Method",
+  "quote": "Where the best Platt model is itself miscalibrated, calibeating pushes the estimate toward a central fit",
+  "id": "calibeating",
+  "how": "alias"
+ },
+ {
+  "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+  "kind": "evergreen",
+  "surface": "beta scaling",
+  "type": "Method",
+  "quote": "the same idea extends to beta scaling",
+  "id": "beta-scaling",
+  "how": "alias"
+ },
+ {
+  "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+  "kind": "evergreen",
+  "surface": "threshold tuning",
+  "type": "Method",
+  "quote": "the static pass runs once at setup: minimum precision and recall, threshold tuning on saved scores, a calibration check, and Platt scaling applied only when calibration is poor",
+  "id": "threshold-tuning",
+  "how": "alias"
+ },
+ {
+  "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+  "kind": "evergreen",
+  "surface": "static pass",
+  "type": "Method",
+  "quote": "the static pass runs once at setup: minimum precision and recall, threshold tuning on saved scores, a calibration check, and Platt scaling applied only when calibration is poor",
+  "id": "static-pass",
+  "how": "new"
+ },
+ {
+  "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+  "kind": "evergreen",
+  "surface": "online refit",
+  "type": "Method",
+  "quote": "The static pass gives the first fit; the online refit keeps the map honest after it ships.",
+  "id": "online-refit",
+  "how": "new"
+ },
+ {
+  "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+  "kind": "evergreen",
+  "surface": "Platt scaling",
+  "type": "Method",
+  "quote": "Platt scaling applied only when calibration is poor",
+  "id": "platt-scaling",
+  "how": "alias"
+ },
+ {
+  "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+  "kind": "evergreen",
+  "surface": "synthetic and real-world datasets",
+  "type": "Dataset",
+  "quote": "According to the OPS source, the adaptation is smooth between i.i.d. and non-i.i.d. settings and measured on synthetic and real-world datasets with and without drift",
+  "id": "synthetic-and-real-world-datasets",
+  "how": "new"
  },
  {
   "note": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",

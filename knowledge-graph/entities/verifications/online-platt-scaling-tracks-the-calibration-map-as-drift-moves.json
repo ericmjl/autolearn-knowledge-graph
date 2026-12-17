@@ -1,0 +1,54 @@
+{
+ "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1061,
+ "completion_tokens": 682,
+ "reasoning_tokens": 492,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.6,
+ "completion_tokens_all": 682,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OPS",
+   "relation": "uses",
+   "target": "online logistic regression",
+   "verdict": "supported",
+   "reason": "OPS replaces the frozen map with an online logistic regression."
+  },
+  {
+   "id": 1,
+   "source": "OPS",
+   "relation": "evaluated_on",
+   "target": "synthetic and real-world datasets",
+   "verdict": "supported",
+   "reason": "OPS adaptation is measured on synthetic and real-world datasets."
+  },
+  {
+   "id": 2,
+   "source": "threshold tuning",
+   "relation": "part_of",
+   "target": "static pass",
+   "verdict": "supported",
+   "reason": "Threshold tuning is listed as a static pass component."
+  },
+  {
+   "id": 3,
+   "source": "Platt scaling",
+   "relation": "part_of",
+   "target": "static pass",
+   "verdict": "supported",
+   "reason": "Platt scaling is listed as a static pass component."
+  },
+  {
+   "id": 4,
+   "source": "static pass",
+   "relation": "contrasts_with",
+   "target": "online refit",
+   "verdict": "supported",
+   "reason": "Static pass and online refit are set against each other."
+  }
+ ]
+}

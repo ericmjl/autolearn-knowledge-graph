@@ -46733,6 +46733,90 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "online-platt-scaling-with-calibeating": {
+   "name": "Online Platt Scaling with Calibeating",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-platt-scaling": {
+   "name": "Online Platt Scaling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-logistic-regression": {
+   "name": "online logistic regression",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibeating": {
+   "name": "calibeating",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ops+calibeating": {
+   "name": "OPS+calibeating",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "beta-scaling": {
+   "name": "beta scaling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chirag-gupta": {
+   "name": "Chirag Gupta",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aaditya-ramdas": {
+   "name": "Aaditya Ramdas",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "icml-2023-paper": {
+   "name": "ICML 2023 paper",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ops": {
+   "name": "OPS",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-outcome-sequences": {
+   "name": "adversarial outcome sequences",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-pass": {
+   "name": "static pass",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-refit": {
+   "name": "online refit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-and-real-world-datasets": {
+   "name": "synthetic and real-world datasets",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -69688,6 +69772,76 @@
    "string": 0.913,
    "cosine": 0.821,
    "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Online Platt Scaling",
+   "b": "Platt scaling",
+   "b_id": "platt-scaling",
+   "string": 0.788,
+   "cosine": 0.893,
+   "note": "notes-on-online-platt-scaling-with-calibeating",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "online logistic regression",
+   "b": "logistic regression",
+   "b_id": "logistic-regression",
+   "string": 0.844,
+   "cosine": 0.887,
+   "note": "notes-on-online-platt-scaling-with-calibeating",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibeating",
+   "b": "calibration",
+   "b_id": "calibration",
+   "string": 0.818,
+   "cosine": 0.851,
+   "note": "notes-on-online-platt-scaling-with-calibeating",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "OPS+calibeating",
+   "b": "calibeating",
+   "b_id": "calibeating",
+   "string": 0.846,
+   "cosine": 0.846,
+   "note": "notes-on-online-platt-scaling-with-calibeating",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ICML 2023 paper",
+   "b": "EMNLP 2026 paper",
+   "b_id": "emnlp-2026-paper",
+   "string": 0.774,
+   "cosine": 0.691,
+   "note": "notes-on-online-platt-scaling-with-calibeating",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "OPS",
+   "b": "Opus",
+   "b_id": "opus",
+   "string": 0.857,
+   "cosine": 0.803,
+   "note": "notes-on-online-platt-scaling-with-calibeating",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "synthetic and real-world datasets",
+   "b": "synthetic dataset",
+   "b_id": "synthetic-dataset",
+   "string": 0.694,
+   "cosine": 0.912,
+   "note": "online-platt-scaling-tracks-the-calibration-map-as-drift-moves",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
