@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 890,
+ "completion_tokens": 276,
+ "reasoning_tokens": 184,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.6,
+ "completion_tokens_all": 276,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "theme fingerprint",
+   "relation": "uses",
+   "target": "Jaccard",
+   "verdict": "supported",
+   "reason": "Quote lists Jaccard comparison as a step of the theme fingerprint."
+  },
+  {
+   "id": 1,
+   "source": "eval prompts",
+   "relation": "contrasts_with",
+   "target": "production prompts",
+   "verdict": "supported",
+   "reason": "Quote sets production prompts (drift) against eval prompts (frozen)."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1119,
+ "completion_tokens": 1101,
+ "reasoning_tokens": 815,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.3,
+ "completion_tokens_all": 1101,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "two-sided fingerprint",
+   "relation": "contrasts_with",
+   "target": "calendar date",
+   "verdict": "supported",
+   "reason": "Quote sets two-sided fingerprint against calendar date as alternative."
+  },
+  {
+   "id": 1,
+   "source": "v1-calibrated eval",
+   "relation": "uses",
+   "target": "top-5 document ID fingerprint",
+   "verdict": "supported",
+   "reason": "Quote identifies top-5 document ID fingerprint as the fix/use for v1-calibrated eval."
+  },
+  {
+   "id": 2,
+   "source": "top-5 document ID fingerprint",
+   "relation": "depends_on",
+   "target": "corpus",
+   "verdict": "supported",
+   "reason": "Fingerprint is re-run after every corpus update, implying dependence on corpus."
+  },
+  {
+   "id": 3,
+   "source": "weekly Jaccard check",
+   "relation": "uses",
+   "target": "production logs",
+   "verdict": "supported",
+   "reason": "Check is explicitly run against production logs."
+  },
+  {
+   "id": 4,
+   "source": "stale verdict",
+   "relation": "measured_by",
+   "target": "Jaccard",
+   "verdict": "supported",
+   "reason": "Stale verdict is tripped by Jaccard check below 0.6."
+  },
+  {
+   "id": 5,
+   "source": "index fingerprint",
+   "relation": "contrasts_with",
+   "target": "theme fingerprint",
+   "verdict": "supported",
+   "reason": "Index and theme fingerprints are contrasted by what each watches."
+  },
+  {
+   "id": 6,
+   "source": "stale verdict",
+   "relation": "depends_on",
+   "target": "weekly Jaccard check",
+   "verdict": "supported",
+   "reason": "Stale verdict is tripped by the weekly Jaccard check."
+  }
+ ]
+}

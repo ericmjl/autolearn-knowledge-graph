@@ -1,0 +1,148 @@
+{
+ "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "865546d34f5d3dcc",
+ "extracted_at": "2026-12-17T01:16:57-05:00",
+ "prompt_tokens": 1371,
+ "completion_tokens": 5552,
+ "reasoning_tokens": 4424,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 206.5,
+ "completion_tokens_all": 5552,
+ "entities": [
+  {
+   "name": "frozen eval",
+   "type": "Concept",
+   "quote": "A frozen eval rots on two axes, so a two-sided fingerprint trips the re-baseline instead of a calendar date."
+  },
+  {
+   "name": "two-sided fingerprint",
+   "type": "Method",
+   "quote": "A frozen eval rots on two axes, so a two-sided fingerprint trips the re-baseline instead of a calendar date."
+  },
+  {
+   "name": "v1-calibrated eval",
+   "type": "Concept",
+   "quote": "a v1-calibrated eval goes stale the moment the corpus moves. The fix there is a top-5 document ID fingerprint"
+  },
+  {
+   "name": "top-5 document ID fingerprint",
+   "type": "Method",
+   "quote": "The fix there is a top-5 document ID fingerprint, re-run after every corpus update, with a regeneration flag when more than 30% of queries change their top-1 result."
+  },
+  {
+   "name": "weekly Jaccard check",
+   "type": "Method",
+   "quote": "a weekly Jaccard check against production logs trips a stale verdict below 0.6"
+  },
+  {
+   "name": "Jaccard",
+   "type": "Metric",
+   "quote": "a weekly Jaccard check against production logs trips a stale verdict below 0.6"
+  },
+  {
+   "name": "stale verdict",
+   "type": "Concept",
+   "quote": "a weekly Jaccard check against production logs trips a stale verdict below 0.6"
+  },
+  {
+   "name": "index fingerprint",
+   "type": "Method",
+   "quote": "The index fingerprint watches the substrate that decides what is authoritative; the theme fingerprint watches the vocabulary of the tasks that the eval still asks."
+  },
+  {
+   "name": "theme fingerprint",
+   "type": "Method",
+   "quote": "The index fingerprint watches the substrate that decides what is authoritative; the theme fingerprint watches the vocabulary of the tasks that the eval still asks."
+  },
+  {
+   "name": "production logs",
+   "type": "Tool",
+   "quote": "a weekly Jaccard check against production logs trips a stale verdict below 0.6"
+  },
+  {
+   "name": "corpus",
+   "type": "Concept",
+   "quote": "re-run after every corpus update"
+  },
+  {
+   "name": "calendar date",
+   "type": "Concept",
+   "quote": "A frozen eval rots on two axes, so a two-sided fingerprint trips the re-baseline instead of a calendar date."
+  }
+ ],
+ "relations": [
+  {
+   "source": "two-sided fingerprint",
+   "relation": "contrasts_with",
+   "target": "calendar date",
+   "quote": "A frozen eval rots on two axes, so a two-sided fingerprint trips the re-baseline instead of a calendar date.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets two-sided fingerprint against calendar date as alternative."
+  },
+  {
+   "source": "v1-calibrated eval",
+   "relation": "uses",
+   "target": "top-5 document ID fingerprint",
+   "quote": "a v1-calibrated eval goes stale the moment the corpus moves. The fix there is a top-5 document ID fingerprint",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies top-5 document ID fingerprint as the fix/use for v1-calibrated eval.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "top-5 document ID fingerprint",
+   "relation": "depends_on",
+   "target": "corpus",
+   "quote": "The fix there is a top-5 document ID fingerprint, re-run after every corpus update",
+   "verifier": "supported",
+   "verifier_reason": "Fingerprint is re-run after every corpus update, implying dependence on corpus."
+  },
+  {
+   "source": "weekly Jaccard check",
+   "relation": "uses",
+   "target": "production logs",
+   "quote": "a weekly Jaccard check against production logs trips a stale verdict below 0.6",
+   "verifier": "supported",
+   "verifier_reason": "Check is explicitly run against production logs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "stale verdict",
+   "relation": "measured_by",
+   "target": "Jaccard",
+   "quote": "a weekly Jaccard check against production logs trips a stale verdict below 0.6",
+   "verifier": "supported",
+   "verifier_reason": "Stale verdict is tripped by Jaccard check below 0.6."
+  },
+  {
+   "source": "index fingerprint",
+   "relation": "contrasts_with",
+   "target": "theme fingerprint",
+   "quote": "The index fingerprint watches the substrate that decides what is authoritative; the theme fingerprint watches the vocabulary of the tasks that the eval still asks.",
+   "verifier": "supported",
+   "verifier_reason": "Index and theme fingerprints are contrasted by what each watches."
+  },
+  {
+   "source": "stale verdict",
+   "relation": "depends_on",
+   "target": "weekly Jaccard check",
+   "quote": "a weekly Jaccard check against production logs trips a stale verdict below 0.6",
+   "verifier": "supported",
+   "verifier_reason": "Stale verdict is tripped by the weekly Jaccard check."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,71 @@
+{
+ "note": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1b4a545642a42266",
+ "extracted_at": "2026-12-17T01:16:24-05:00",
+ "prompt_tokens": 1877,
+ "completion_tokens": 3380,
+ "reasoning_tokens": 3020,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 173.8,
+ "completion_tokens_all": 3380,
+ "entities": [
+  {
+   "name": "theme fingerprint",
+   "type": "Method",
+   "quote": "The theme fingerprint is three steps: lowercase, token-bag with stopword and short-word filtering, Jaccard comparison."
+  },
+  {
+   "name": "Jaccard",
+   "type": "Metric",
+   "quote": "compare eval and production sets with a Jaccard score"
+  },
+  {
+   "name": "eval prompts",
+   "type": "Concept",
+   "quote": "production prompts drift while eval prompts stay frozen"
+  },
+  {
+   "name": "production prompts",
+   "type": "Concept",
+   "quote": "production prompts drift while eval prompts stay frozen"
+  },
+  {
+   "name": "MonkeyCode",
+   "type": "Organization",
+   "quote": "The author runs the job on MonkeyCode's free model access and free server"
+  }
+ ],
+ "relations": [
+  {
+   "source": "eval prompts",
+   "relation": "contrasts_with",
+   "target": "production prompts",
+   "quote": "production prompts drift while eval prompts stay frozen",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets production prompts (drift) against eval prompts (frozen)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 5,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "theme fingerprint",
+   "relation": "uses",
+   "target": "Jaccard",
+   "quote": "The theme fingerprint is three steps: lowercase, token-bag with stopword and short-word filtering, Jaccard comparison.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Jaccard comparison as a step of the theme fingerprint.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

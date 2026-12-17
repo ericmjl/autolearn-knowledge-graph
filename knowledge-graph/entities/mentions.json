@@ -50289,7 +50289,7 @@
   "type": "Method",
   "quote": "EvidentialRAG treats retrieved passages as uncertain evidence rather than deterministic context.",
   "id": "evidentialrag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
@@ -50298,7 +50298,7 @@
   "type": "Method",
   "quote": "hallucination falls from 45.3% (Corrective RAG) to a human-calibrated 34.8%",
   "id": "corrective-rag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
@@ -50307,7 +50307,7 @@
   "type": "Dataset",
   "quote": "On the CRAG ambiguous subset, hallucination falls from 45.3% (Corrective RAG)",
   "id": "crag-ambiguous-subset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
@@ -50316,7 +50316,7 @@
   "type": "Dataset",
   "quote": "on the ConflictQA memory-versus-evidence subset it produces the lowest hallucination",
   "id": "conflictqa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
@@ -50325,7 +50325,7 @@
   "type": "Metric",
   "quote": "EvidentialRAG obtains the lowest expected calibration error (0.122)",
   "id": "expected-calibration-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
@@ -50334,7 +50334,7 @@
   "type": "Metric",
   "quote": "the strongest refusal F1 (71.5)",
   "id": "refusal-f1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-faithfulness-evaluator",
@@ -90414,6 +90414,51 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+  "kind": "source-note",
+  "surface": "theme fingerprint",
+  "type": "Method",
+  "quote": "The theme fingerprint is three steps: lowercase, token-bag with stopword and short-word filtering, Jaccard comparison.",
+  "id": "theme-fingerprint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+  "kind": "source-note",
+  "surface": "Jaccard",
+  "type": "Metric",
+  "quote": "compare eval and production sets with a Jaccard score",
+  "id": "jaccard",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+  "kind": "source-note",
+  "surface": "eval prompts",
+  "type": "Concept",
+  "quote": "production prompts drift while eval prompts stay frozen",
+  "id": "eval-prompts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+  "kind": "source-note",
+  "surface": "production prompts",
+  "type": "Concept",
+  "quote": "production prompts drift while eval prompts stay frozen",
+  "id": "production-prompts",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+  "kind": "source-note",
+  "surface": "MonkeyCode",
+  "type": "Organization",
+  "quote": "The author runs the job on MonkeyCode's free model access and free server",
+  "id": "monkeycode",
+  "how": "new"
+ },
+ {
   "note": "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
   "kind": "source-note",
   "surface": "pass@k",
@@ -109701,6 +109746,114 @@
   "how": "alias"
  },
  {
+  "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+  "kind": "evergreen",
+  "surface": "frozen eval",
+  "type": "Concept",
+  "quote": "A frozen eval rots on two axes, so a two-sided fingerprint trips the re-baseline instead of a calendar date.",
+  "id": "frozen-eval",
+  "how": "alias"
+ },
+ {
+  "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+  "kind": "evergreen",
+  "surface": "two-sided fingerprint",
+  "type": "Method",
+  "quote": "A frozen eval rots on two axes, so a two-sided fingerprint trips the re-baseline instead of a calendar date.",
+  "id": "two-sided-fingerprint",
+  "how": "new"
+ },
+ {
+  "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+  "kind": "evergreen",
+  "surface": "v1-calibrated eval",
+  "type": "Concept",
+  "quote": "a v1-calibrated eval goes stale the moment the corpus moves. The fix there is a top-5 document ID fingerprint",
+  "id": "v1-calibrated-eval",
+  "how": "new"
+ },
+ {
+  "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+  "kind": "evergreen",
+  "surface": "top-5 document ID fingerprint",
+  "type": "Method",
+  "quote": "The fix there is a top-5 document ID fingerprint, re-run after every corpus update, with a regeneration flag when more than 30% of queries change their top-1 result.",
+  "id": "top-5-document-id-fingerprint",
+  "how": "new"
+ },
+ {
+  "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+  "kind": "evergreen",
+  "surface": "weekly Jaccard check",
+  "type": "Method",
+  "quote": "a weekly Jaccard check against production logs trips a stale verdict below 0.6",
+  "id": "weekly-jaccard-check",
+  "how": "new"
+ },
+ {
+  "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+  "kind": "evergreen",
+  "surface": "Jaccard",
+  "type": "Metric",
+  "quote": "a weekly Jaccard check against production logs trips a stale verdict below 0.6",
+  "id": "jaccard",
+  "how": "alias"
+ },
+ {
+  "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+  "kind": "evergreen",
+  "surface": "stale verdict",
+  "type": "Concept",
+  "quote": "a weekly Jaccard check against production logs trips a stale verdict below 0.6",
+  "id": "stale-verdict",
+  "how": "new"
+ },
+ {
+  "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+  "kind": "evergreen",
+  "surface": "index fingerprint",
+  "type": "Method",
+  "quote": "The index fingerprint watches the substrate that decides what is authoritative; the theme fingerprint watches the vocabulary of the tasks that the eval still asks.",
+  "id": "index-fingerprint",
+  "how": "new"
+ },
+ {
+  "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+  "kind": "evergreen",
+  "surface": "theme fingerprint",
+  "type": "Method",
+  "quote": "The index fingerprint watches the substrate that decides what is authoritative; the theme fingerprint watches the vocabulary of the tasks that the eval still asks.",
+  "id": "theme-fingerprint",
+  "how": "alias"
+ },
+ {
+  "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+  "kind": "evergreen",
+  "surface": "production logs",
+  "type": "Tool",
+  "quote": "a weekly Jaccard check against production logs trips a stale verdict below 0.6",
+  "id": "production-logs",
+  "how": "alias"
+ },
+ {
+  "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+  "kind": "evergreen",
+  "surface": "corpus",
+  "type": "Concept",
+  "quote": "re-run after every corpus update",
+  "id": "corpus",
+  "how": "new"
+ },
+ {
+  "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+  "kind": "evergreen",
+  "surface": "calendar date",
+  "type": "Concept",
+  "quote": "A frozen eval rots on two axes, so a two-sided fingerprint trips the re-baseline instead of a calendar date.",
+  "id": "calendar-date",
+  "how": "new"
+ },
+ {
   "note": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",
   "kind": "evergreen",
   "surface": "typed schema",
@@ -110112,7 +110265,7 @@
   "type": "Concept",
   "quote": "converts each retrieved chunk into Dirichlet evidence",
   "id": "dirichlet-evidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
@@ -110121,7 +110274,7 @@
   "type": "Method",
   "quote": "fuses candidate claims with a conflict-preserving Dempster-Shafer operator",
   "id": "dempster-shafer-operator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
@@ -110130,7 +110283,7 @@
   "type": "Concept",
   "quote": "routes the generator by global epistemic uncertainty",
   "id": "global-epistemic-uncertainty",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",

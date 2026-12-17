@@ -46284,6 +46284,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "theme-fingerprint": {
+   "name": "theme fingerprint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-prompts": {
+   "name": "eval prompts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monkeycode": {
+   "name": "MonkeyCode",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-sided-fingerprint": {
+   "name": "two-sided fingerprint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "v1-calibrated-eval": {
+   "name": "v1-calibrated eval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "top-5-document-id-fingerprint": {
+   "name": "top-5 document ID fingerprint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-jaccard-check": {
+   "name": "weekly Jaccard check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-verdict": {
+   "name": "stale verdict",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "index-fingerprint": {
+   "name": "index fingerprint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "corpus": {
+   "name": "corpus",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calendar-date": {
+   "name": "calendar date",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -68999,6 +69065,26 @@
    "string": 0.769,
    "cosine": 0.882,
    "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "v1-calibrated eval",
+   "b": "calibrated-bar",
+   "b_id": "calibrated-bar",
+   "string": 0.75,
+   "cosine": 0.72,
+   "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "index fingerprint",
+   "b": "two-sided fingerprint",
+   "b_id": "two-sided-fingerprint",
+   "string": 0.789,
+   "cosine": 0.814,
+   "note": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
