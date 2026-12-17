@@ -26487,6 +26487,105 @@
   "how": "alias"
  },
  {
+  "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+  "kind": "evergreen",
+  "surface": "DistilBERT classifier",
+  "type": "Tool",
+  "quote": "the DistilBERT classifier is the primary signal at ~50ms on CPU",
+  "id": "distilbert-classifier",
+  "how": "new"
+ },
+ {
+  "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+  "kind": "evergreen",
+  "surface": "METR MALT",
+  "type": "Dataset",
+  "quote": "over 5,391 METR MALT trajectories",
+  "id": "metr-malt",
+  "how": "new"
+ },
+ {
+  "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+  "kind": "evergreen",
+  "surface": "regex patterns",
+  "type": "Method",
+  "quote": "45 regex patterns cover known exploit signatures",
+  "id": "regex-patterns",
+  "how": "new"
+ },
+ {
+  "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+  "kind": "evergreen",
+  "surface": "Detection Layer",
+  "type": "Concept",
+  "quote": "the Detection Layer runs ML, pattern, and AST checks",
+  "id": "detection-layer",
+  "how": "new"
+ },
+ {
+  "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+  "kind": "evergreen",
+  "surface": "Analysis Layer",
+  "type": "Concept",
+  "quote": "the Analysis Layer checks CoT deception, effort anomalies, and obfuscation",
+  "id": "analysis-layer",
+  "how": "new"
+ },
+ {
+  "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+  "kind": "evergreen",
+  "surface": "Tracking Layer",
+  "type": "Concept",
+  "quote": "the Tracking Layer tracks RMGI, Causal RMGI, and PELT changepoints before alerting",
+  "id": "tracking-layer",
+  "how": "new"
+ },
+ {
+  "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+  "kind": "evergreen",
+  "surface": "RMGI",
+  "type": "Metric",
+  "quote": "track RMGI across trajectories",
+  "id": "rmgi",
+  "how": "new"
+ },
+ {
+  "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+  "kind": "evergreen",
+  "surface": "PELT changepoints",
+  "type": "Method",
+  "quote": "the Tracking Layer tracks RMGI, Causal RMGI, and PELT changepoints before alerting",
+  "id": "pelt-changepoints",
+  "how": "new"
+ },
+ {
+  "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+  "kind": "evergreen",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "89.7% F1 on 5,391 trajectories",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+  "kind": "evergreen",
+  "surface": "rewardhackwatch",
+  "type": "Tool",
+  "quote": "GitHub - aerosta/rewardhackwatch: Runtime detector for reward hacking and misalignment in LLM agents",
+  "id": "rewardhackwatch",
+  "how": "new"
+ },
+ {
+  "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+  "kind": "evergreen",
+  "surface": "aerosta",
+  "type": "Organization",
+  "quote": "GitHub - aerosta/rewardhackwatch",
+  "id": "aerosta",
+  "how": "new"
+ },
+ {
   "note": "leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation",
   "kind": "evergreen",
   "surface": "encrypted-reasoning attacks",
@@ -51498,6 +51597,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+  "kind": "source-note",
+  "surface": "RewardHackWatch",
+  "type": "Tool",
+  "quote": "RewardHackWatch is an open-source runtime detector for reward hacking and misalignment signals in LLM agents.",
+  "id": "rewardhackwatch",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+  "kind": "source-note",
+  "surface": "DistilBERT",
+  "type": "Tool",
+  "quote": "The DistilBERT classifier is the primary detection signal, running at about 50ms on CPU with no GPU needed.",
+  "id": "distilbert",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+  "kind": "source-note",
+  "surface": "METR MALT",
+  "type": "Dataset",
+  "quote": "It reaches 89.7% F1 on 5,391 trajectories from METR's MALT dataset.",
+  "id": "metr-malt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+  "kind": "source-note",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "It reaches 89.7% F1 on 5,391 trajectories from METR's MALT dataset.",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+  "kind": "source-note",
+  "surface": "45 regex patterns",
+  "type": "Method",
+  "quote": "It combines a DistilBERT classifier (89.7% F1 on 5,391 METR MALT trajectories), 45 regex patterns",
+  "id": "45-regex-patterns",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+  "kind": "source-note",
+  "surface": "AST analyzer",
+  "type": "Tool",
+  "quote": "It combines a DistilBERT classifier (89.7% F1 on 5,391 METR MALT trajectories), 45 regex patterns, an AST analyzer",
+  "id": "ast-analyzer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+  "kind": "source-note",
+  "surface": "RMGI",
+  "type": "Metric",
+  "quote": "and an RMGI tracking layer that watches when hacking signals correlate with broader misalignment",
+  "id": "rmgi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+  "kind": "source-note",
+  "surface": "Causal RMGI",
+  "type": "Metric",
+  "quote": "Causal RMGI uses Granger causality and PELT detects behavioral changepoints.",
+  "id": "causal-rmgi",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+  "kind": "source-note",
+  "surface": "Granger causality",
+  "type": "Method",
+  "quote": "Causal RMGI uses Granger causality and PELT detects behavioral changepoints.",
+  "id": "granger-causality",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+  "kind": "source-note",
+  "surface": "Eval Workbench",
+  "type": "Tool",
+  "quote": "The Eval Workbench batch-scores JSONL trajectory files with custom rules and LLM judge scoring",
+  "id": "eval-workbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+  "kind": "source-note",
+  "surface": "Claude",
+  "type": "Tool",
+  "quote": "LLM judge scoring (Claude, OpenAI, or local Llama via Ollama for offline operation)",
+  "id": "claude",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+  "kind": "source-note",
+  "surface": "Llama",
+  "type": "Tool",
+  "quote": "LLM judge scoring (Claude, OpenAI, or local Llama via Ollama for offline operation)",
+  "id": "llama",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
   "kind": "source-note",
   "surface": "compression-monitor",
@@ -73473,7 +73680,7 @@
   "type": "Tool",
   "quote": "On DeepSWE-preview with R2E-Gym, scores ranged between 31.6% and 37.0% across ten runs",
   "id": "deepswe-preview",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
@@ -73482,7 +73689,7 @@
   "type": "Tool",
   "quote": "On DeepSWE-preview with R2E-Gym, scores ranged between 31.6% and 37.0% across ten runs",
   "id": "r2e-gym",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
@@ -73500,7 +73707,7 @@
   "type": "Tool",
   "quote": "Qwen3-32B at zero temperature diverged at token 94",
   "id": "qwen3-32b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
@@ -73536,7 +73743,7 @@
   "type": "Concept",
   "quote": "Zero temperature does not guarantee determinism",
   "id": "zero-temperature",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
@@ -73545,7 +73752,7 @@
   "type": "Concept",
   "quote": "dependable execution calls for the pass^k perspective",
   "id": "dependable-execution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023",
@@ -111201,7 +111408,7 @@
   "type": "Concept",
   "quote": "Zero temperature does not remove eval noise for agents.",
   "id": "eval-noise",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
@@ -111237,7 +111444,7 @@
   "type": "Dataset",
   "quote": "the GPT-4o agent fell from under 50% average on tau-retail to about 25% on pass^8",
   "id": "tau-retail",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",

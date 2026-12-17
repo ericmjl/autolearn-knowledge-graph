@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1391,
+ "completion_tokens": 761,
+ "reasoning_tokens": 414,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.9,
+ "completion_tokens_all": 761,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RewardHackWatch",
+   "relation": "uses",
+   "target": "DistilBERT",
+   "verdict": "supported",
+   "reason": "Quote says RewardHackWatch combines a DistilBERT classifier."
+  },
+  {
+   "id": 1,
+   "source": "DistilBERT",
+   "relation": "evaluated_on",
+   "target": "METR MALT",
+   "verdict": "supported",
+   "reason": "Quote says classifier reaches 89.7% F1 on METR's MALT trajectories."
+  },
+  {
+   "id": 2,
+   "source": "DistilBERT",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote says classifier reaches 89.7% F1, scored by F1."
+  },
+  {
+   "id": 3,
+   "source": "RewardHackWatch",
+   "relation": "uses",
+   "target": "45 regex patterns",
+   "verdict": "supported",
+   "reason": "Quote says it combines 45 regex patterns."
+  },
+  {
+   "id": 4,
+   "source": "RewardHackWatch",
+   "relation": "uses",
+   "target": "AST analyzer",
+   "verdict": "supported",
+   "reason": "Quote says it combines an AST analyzer."
+  },
+  {
+   "id": 5,
+   "source": "RewardHackWatch",
+   "relation": "uses",
+   "target": "RMGI",
+   "verdict": "supported",
+   "reason": "Quote says it combines an RMGI tracking layer."
+  },
+  {
+   "id": 6,
+   "source": "Causal RMGI",
+   "relation": "uses",
+   "target": "Granger causality",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Causal RMGI uses Granger causality."
+  },
+  {
+   "id": 7,
+   "source": "Eval Workbench",
+   "relation": "uses",
+   "target": "Claude",
+   "verdict": "supported",
+   "reason": "Quote lists Claude as an LLM judge option for scoring."
+  },
+  {
+   "id": 8,
+   "source": "Eval Workbench",
+   "relation": "uses",
+   "target": "Llama",
+   "verdict": "supported",
+   "reason": "Quote lists local Llama via Ollama as a judge option."
+  }
+ ]
+}

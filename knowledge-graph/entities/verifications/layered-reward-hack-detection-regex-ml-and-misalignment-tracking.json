@@ -1,0 +1,54 @@
+{
+ "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1047,
+ "completion_tokens": 962,
+ "reasoning_tokens": 751,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 58.5,
+ "completion_tokens_all": 962,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DistilBERT classifier",
+   "relation": "uses",
+   "target": "METR MALT",
+   "verdict": "co_mention",
+   "reason": "METR MALT trajectories are mentioned for calibration, not as a runtime use."
+  },
+  {
+   "id": 1,
+   "source": "rewardhackwatch",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote reports 89.7% F1, indicating rewardhackwatch is scored by F1."
+  },
+  {
+   "id": 2,
+   "source": "rewardhackwatch",
+   "relation": "proposed_by",
+   "target": "aerosta",
+   "verdict": "co_mention",
+   "reason": "Repo path mentions aerosta and rewardhackwatch but does not assert introduction."
+  },
+  {
+   "id": 3,
+   "source": "Tracking Layer",
+   "relation": "uses",
+   "target": "RMGI",
+   "verdict": "supported",
+   "reason": "Tracking Layer tracks RMGI before alerting."
+  },
+  {
+   "id": 4,
+   "source": "Tracking Layer",
+   "relation": "uses",
+   "target": "PELT changepoints",
+   "verdict": "supported",
+   "reason": "Tracking Layer tracks PELT changepoints before alerting."
+  }
+ ]
+}

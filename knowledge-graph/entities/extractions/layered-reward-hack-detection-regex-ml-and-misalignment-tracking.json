@@ -1,0 +1,127 @@
+{
+ "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1e5e2bf7be2dff6d",
+ "extracted_at": "2026-12-16T23:18:42-05:00",
+ "prompt_tokens": 1394,
+ "completion_tokens": 3758,
+ "reasoning_tokens": 2916,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 164.1,
+ "completion_tokens_all": 3758,
+ "entities": [
+  {
+   "name": "DistilBERT classifier",
+   "type": "Tool",
+   "quote": "the DistilBERT classifier is the primary signal at ~50ms on CPU"
+  },
+  {
+   "name": "METR MALT",
+   "type": "Dataset",
+   "quote": "over 5,391 METR MALT trajectories"
+  },
+  {
+   "name": "regex patterns",
+   "type": "Method",
+   "quote": "45 regex patterns cover known exploit signatures"
+  },
+  {
+   "name": "Detection Layer",
+   "type": "Concept",
+   "quote": "the Detection Layer runs ML, pattern, and AST checks"
+  },
+  {
+   "name": "Analysis Layer",
+   "type": "Concept",
+   "quote": "the Analysis Layer checks CoT deception, effort anomalies, and obfuscation"
+  },
+  {
+   "name": "Tracking Layer",
+   "type": "Concept",
+   "quote": "the Tracking Layer tracks RMGI, Causal RMGI, and PELT changepoints before alerting"
+  },
+  {
+   "name": "RMGI",
+   "type": "Metric",
+   "quote": "track RMGI across trajectories"
+  },
+  {
+   "name": "PELT changepoints",
+   "type": "Method",
+   "quote": "the Tracking Layer tracks RMGI, Causal RMGI, and PELT changepoints before alerting"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "89.7% F1 on 5,391 trajectories"
+  },
+  {
+   "name": "rewardhackwatch",
+   "type": "Tool",
+   "quote": "GitHub - aerosta/rewardhackwatch: Runtime detector for reward hacking and misalignment in LLM agents"
+  },
+  {
+   "name": "aerosta",
+   "type": "Organization",
+   "quote": "GitHub - aerosta/rewardhackwatch"
+  }
+ ],
+ "relations": [
+  {
+   "source": "rewardhackwatch",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "GitHub - aerosta/rewardhackwatch: Runtime detector for reward hacking and misalignment in LLM agents (89.7% F1 on 5,391 trajectories).",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 89.7% F1, indicating rewardhackwatch is scored by F1."
+  },
+  {
+   "source": "Tracking Layer",
+   "relation": "uses",
+   "target": "PELT changepoints",
+   "quote": "the Tracking Layer tracks RMGI, Causal RMGI, and PELT changepoints before alerting",
+   "verifier": "supported",
+   "verifier_reason": "Tracking Layer tracks PELT changepoints before alerting.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "DistilBERT classifier",
+   "relation": "uses",
+   "target": "METR MALT",
+   "quote": "the DistilBERT classifier is the primary signal at ~50ms on CPU, with an 0.02 threshold calibrated to a 3.6% base rate over 5,391 METR MALT trajectories",
+   "verifier": "co_mention",
+   "verifier_reason": "METR MALT trajectories are mentioned for calibration, not as a runtime use."
+  },
+  {
+   "source": "rewardhackwatch",
+   "relation": "proposed_by",
+   "target": "aerosta",
+   "quote": "GitHub - aerosta/rewardhackwatch",
+   "verifier": "co_mention",
+   "verifier_reason": "Repo path mentions aerosta and rewardhackwatch but does not assert introduction."
+  },
+  {
+   "source": "Tracking Layer",
+   "relation": "uses",
+   "target": "RMGI",
+   "quote": "the Tracking Layer tracks RMGI, Causal RMGI, and PELT changepoints before alerting",
+   "verifier": "supported",
+   "verifier_reason": "Tracking Layer tracks RMGI before alerting.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

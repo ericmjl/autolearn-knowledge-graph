@@ -1,0 +1,174 @@
+{
+ "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "642f2e323dc4faf2",
+ "extracted_at": "2026-12-16T23:20:10-05:00",
+ "prompt_tokens": 1670,
+ "completion_tokens": 5584,
+ "reasoning_tokens": 4165,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 251.9,
+ "completion_tokens_all": 5584,
+ "entities": [
+  {
+   "name": "RewardHackWatch",
+   "type": "Tool",
+   "quote": "RewardHackWatch is an open-source runtime detector for reward hacking and misalignment signals in LLM agents."
+  },
+  {
+   "name": "DistilBERT",
+   "type": "Tool",
+   "quote": "The DistilBERT classifier is the primary detection signal, running at about 50ms on CPU with no GPU needed."
+  },
+  {
+   "name": "METR MALT",
+   "type": "Dataset",
+   "quote": "It reaches 89.7% F1 on 5,391 trajectories from METR's MALT dataset."
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "It reaches 89.7% F1 on 5,391 trajectories from METR's MALT dataset."
+  },
+  {
+   "name": "45 regex patterns",
+   "type": "Method",
+   "quote": "It combines a DistilBERT classifier (89.7% F1 on 5,391 METR MALT trajectories), 45 regex patterns"
+  },
+  {
+   "name": "AST analyzer",
+   "type": "Tool",
+   "quote": "It combines a DistilBERT classifier (89.7% F1 on 5,391 METR MALT trajectories), 45 regex patterns, an AST analyzer"
+  },
+  {
+   "name": "RMGI",
+   "type": "Metric",
+   "quote": "and an RMGI tracking layer that watches when hacking signals correlate with broader misalignment"
+  },
+  {
+   "name": "Causal RMGI",
+   "type": "Metric",
+   "quote": "Causal RMGI uses Granger causality and PELT detects behavioral changepoints."
+  },
+  {
+   "name": "Granger causality",
+   "type": "Method",
+   "quote": "Causal RMGI uses Granger causality and PELT detects behavioral changepoints."
+  },
+  {
+   "name": "Eval Workbench",
+   "type": "Tool",
+   "quote": "The Eval Workbench batch-scores JSONL trajectory files with custom rules and LLM judge scoring"
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "LLM judge scoring (Claude, OpenAI, or local Llama via Ollama for offline operation)"
+  },
+  {
+   "name": "Llama",
+   "type": "Tool",
+   "quote": "LLM judge scoring (Claude, OpenAI, or local Llama via Ollama for offline operation)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RewardHackWatch",
+   "relation": "uses",
+   "target": "DistilBERT",
+   "quote": "RewardHackWatch is an open-source runtime detector for reward hacking and misalignment signals in LLM agents. It combines a DistilBERT classifier",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RewardHackWatch combines a DistilBERT classifier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DistilBERT",
+   "relation": "evaluated_on",
+   "target": "METR MALT",
+   "quote": "The DistilBERT classifier is the primary detection signal, running at about 50ms on CPU with no GPU needed. It reaches 89.7% F1 on 5,391 trajectories from METR's MALT dataset.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says classifier reaches 89.7% F1 on METR's MALT trajectories."
+  },
+  {
+   "source": "DistilBERT",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "The DistilBERT classifier is the primary detection signal, running at about 50ms on CPU with no GPU needed. It reaches 89.7% F1 on 5,391 trajectories from METR's MALT dataset.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says classifier reaches 89.7% F1, scored by F1."
+  },
+  {
+   "source": "RewardHackWatch",
+   "relation": "uses",
+   "target": "45 regex patterns",
+   "quote": "RewardHackWatch is an open-source runtime detector for reward hacking and misalignment signals in LLM agents. It combines a DistilBERT classifier (89.7% F1 on 5,391 METR MALT trajectories), 45 regex patterns",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it combines 45 regex patterns.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RewardHackWatch",
+   "relation": "uses",
+   "target": "AST analyzer",
+   "quote": "RewardHackWatch is an open-source runtime detector for reward hacking and misalignment signals in LLM agents. It combines a DistilBERT classifier (89.7% F1 on 5,391 METR MALT trajectories), 45 regex patterns, an AST analyzer",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it combines an AST analyzer.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Causal RMGI",
+   "relation": "uses",
+   "target": "Granger causality",
+   "quote": "Causal RMGI uses Granger causality and PELT detects behavioral changepoints.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Causal RMGI uses Granger causality.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Eval Workbench",
+   "relation": "uses",
+   "target": "Claude",
+   "quote": "The Eval Workbench batch-scores JSONL trajectory files with custom rules and LLM judge scoring (Claude, OpenAI, or local Llama via Ollama for offline operation).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Claude as an LLM judge option for scoring.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Eval Workbench",
+   "relation": "uses",
+   "target": "Llama",
+   "quote": "The Eval Workbench batch-scores JSONL trajectory files with custom rules and LLM judge scoring (Claude, OpenAI, or local Llama via Ollama for offline operation).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists local Llama via Ollama as a judge option.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "RewardHackWatch",
+   "relation": "uses",
+   "target": "RMGI",
+   "quote": "RewardHackWatch is an open-source runtime detector for reward hacking and misalignment signals in LLM agents. It combines a DistilBERT classifier (89.7% F1 on 5,391 METR MALT trajectories), 45 regex patterns, an AST analyzer, CoT/effort/complexity analysis, and an RMGI tracking layer",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it combines an RMGI tracking layer.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

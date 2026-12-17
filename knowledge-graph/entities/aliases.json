@@ -46134,6 +46134,102 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "distilbert-classifier": {
+   "name": "DistilBERT classifier",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "metr-malt": {
+   "name": "METR MALT",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regex-patterns": {
+   "name": "regex patterns",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detection-layer": {
+   "name": "Detection Layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "analysis-layer": {
+   "name": "Analysis Layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tracking-layer": {
+   "name": "Tracking Layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rmgi": {
+   "name": "RMGI",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pelt-changepoints": {
+   "name": "PELT changepoints",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rewardhackwatch": {
+   "name": "rewardhackwatch",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aerosta": {
+   "name": "aerosta",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distilbert": {
+   "name": "DistilBERT",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "45-regex-patterns": {
+   "name": "45 regex patterns",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ast-analyzer": {
+   "name": "AST analyzer",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "causal-rmgi": {
+   "name": "Causal RMGI",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "granger-causality": {
+   "name": "Granger causality",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-workbench": {
+   "name": "Eval Workbench",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -68789,6 +68885,66 @@
    "string": 0.909,
    "cosine": 0.908,
    "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "DistilBERT classifier",
+   "b": "text classifier",
+   "b_id": "text-classifier",
+   "string": 0.778,
+   "cosine": 0.796,
+   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "regex patterns",
+   "b": "RGE",
+   "b_id": "rge",
+   "string": 0.75,
+   "cosine": 0.684,
+   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Detection Layer",
+   "b": "detection filters",
+   "b_id": "detection-filters",
+   "string": 0.839,
+   "cosine": 0.852,
+   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Analysis Layer",
+   "b": "Analysis plan",
+   "b_id": "analysis-plan",
+   "string": 0.815,
+   "cosine": 0.799,
+   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Tracking Layer",
+   "b": "Abstraction layers",
+   "b_id": "abstraction-layers",
+   "string": 0.774,
+   "cosine": 0.756,
+   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "45 regex patterns",
+   "b": "regex patterns",
+   "b_id": "regex-patterns",
+   "string": 0.769,
+   "cosine": 0.882,
+   "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
