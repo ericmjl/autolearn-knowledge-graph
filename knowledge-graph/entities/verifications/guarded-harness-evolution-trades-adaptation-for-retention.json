@@ -1,0 +1,62 @@
+{
+ "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1109,
+ "completion_tokens": 1160,
+ "reasoning_tokens": 894,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.9,
+ "completion_tokens_all": 1160,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Plasticity-HCL",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "supported",
+   "reason": "Quote places Plasticity-HCL on the ALFWorld stream and reports its score there."
+  },
+  {
+   "id": 1,
+   "source": "Qwen3.5-9B",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "co_mention",
+   "reason": "Qwen3.5-9B is mentioned as frozen, not as the evaluated subject."
+  },
+  {
+   "id": 2,
+   "source": "Plasticity-HCL",
+   "relation": "measured_by",
+   "target": "final average",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports Plasticity-HCL's 62.98% final average."
+  },
+  {
+   "id": 3,
+   "source": "Plasticity-HCL",
+   "relation": "measured_by",
+   "target": "average forgetting",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports Plasticity-HCL's 10.94% average forgetting."
+  },
+  {
+   "id": 4,
+   "source": "Stability-HCL",
+   "relation": "measured_by",
+   "target": "average forgetting",
+   "verdict": "supported",
+   "reason": "Parallel structure ties Stability-HCL's 2.64% to average forgetting."
+  },
+  {
+   "id": 5,
+   "source": "harness-level forgetting",
+   "relation": "part_of",
+   "target": "stability-plasticity problem",
+   "verdict": "co_mention",
+   "reason": "Quote links the terms but does not assert part_of."
+  }
+ ]
+}

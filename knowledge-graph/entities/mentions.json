@@ -10644,7 +10644,7 @@
   "type": "Concept",
   "quote": "CI retry settings gate on pass@k, not on reliability",
   "id": "ci-retry-settings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
@@ -10698,7 +10698,7 @@
   "type": "Method",
   "quote": "The fix is factory acceptance sampling. Pick the healthy rate, the regressed rate, and the (n,c) plan",
   "id": "factory-acceptance-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
@@ -10716,7 +10716,7 @@
   "type": "Concept",
   "quote": "The delta-from-baseline gate from the tiered regression gates note treats the repeated scenario as the measurement and the gate as the decision; the acceptance plan adds the missing discipline to that decision.",
   "id": "delta-from-baseline-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
@@ -10725,7 +10725,7 @@
   "type": "Method",
   "quote": "The delta-from-baseline gate from the tiered regression gates note treats the repeated scenario as the measurement and the gate as the decision; the acceptance plan adds the missing discipline to that decision.",
   "id": "acceptance-plan",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "claim-ledger-auditing-extends-across-agents-through-the-subagent-report",
@@ -22345,6 +22345,114 @@
   "quote": "gold reward falling as KL divergence from the initial policy grows",
   "id": "kl-divergence",
   "how": "alias"
+ },
+ {
+  "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+  "kind": "evergreen",
+  "surface": "Guarded harness evolution",
+  "type": "Concept",
+  "quote": "Guarded harness evolution trades adaptation for retention through a single historical-loss budget.",
+  "id": "guarded-harness-evolution",
+  "how": "new"
+ },
+ {
+  "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+  "kind": "evergreen",
+  "surface": "stability-plasticity problem",
+  "type": "Concept",
+  "quote": "the stability-plasticity problem moves from the model's parameters into the harness outside it",
+  "id": "stability-plasticity-problem",
+  "how": "new"
+ },
+ {
+  "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+  "kind": "evergreen",
+  "surface": "harness-level forgetting",
+  "type": "Concept",
+  "quote": "which the authors call harness-level forgetting",
+  "id": "harness-level-forgetting",
+  "how": "new"
+ },
+ {
+  "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+  "kind": "evergreen",
+  "surface": "Plasticity-HCL",
+  "type": "Method",
+  "quote": "Plasticity-HCL reaches a 62.98% final average",
+  "id": "plasticity-hcl",
+  "how": "new"
+ },
+ {
+  "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+  "kind": "evergreen",
+  "surface": "Stability-HCL",
+  "type": "Method",
+  "quote": "Stability-HCL reaches 61.74%",
+  "id": "stability-hcl",
+  "how": "new"
+ },
+ {
+  "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+  "kind": "evergreen",
+  "surface": "Qwen3.5-9B",
+  "type": "Tool",
+  "quote": "with frozen Qwen3.5-9B",
+  "id": "qwen3.5-4b",
+  "how": "alias"
+ },
+ {
+  "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+  "kind": "evergreen",
+  "surface": "DeepSeek-V4-Flash",
+  "type": "Tool",
+  "quote": "with frozen DeepSeek-V4-Flash",
+  "id": "deepseek-v4-flash",
+  "how": "alias"
+ },
+ {
+  "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+  "kind": "evergreen",
+  "surface": "ALFWorld",
+  "type": "Dataset",
+  "quote": "On the six-category ALFWorld stream",
+  "id": "alfworld",
+  "how": "alias"
+ },
+ {
+  "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+  "kind": "evergreen",
+  "surface": "Minecraft",
+  "type": "Dataset",
+  "quote": "On the 50-task Minecraft curriculum",
+  "id": "minecraft",
+  "how": "new"
+ },
+ {
+  "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+  "kind": "evergreen",
+  "surface": "evaluation-only anchor set",
+  "type": "Method",
+  "quote": "an evaluation-only anchor set, held fixed while candidates are generated",
+  "id": "evaluation-only-anchor-set",
+  "how": "new"
+ },
+ {
+  "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+  "kind": "evergreen",
+  "surface": "final average",
+  "type": "Metric",
+  "quote": "reaches a 62.98% final average",
+  "id": "final-average",
+  "how": "new"
+ },
+ {
+  "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+  "kind": "evergreen",
+  "surface": "average forgetting",
+  "type": "Metric",
+  "quote": "with 10.94% average forgetting",
+  "id": "average-forgetting",
+  "how": "new"
  },
  {
   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
@@ -55017,6 +55125,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+  "kind": "source-note",
+  "surface": "Harness Continual Learning",
+  "type": "Method",
+  "quote": "Harness Continual Learning (HCL) treats the external agent harness, not the foundation model, as the object that adapts across sequential experience.",
+  "id": "harness-continual-learning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+  "kind": "source-note",
+  "surface": "Static Harness",
+  "type": "Method",
+  "quote": "On a 50-task curriculum, the Static Harness reaches HCL's level for 15 tasks and then plateaus",
+  "id": "static-harness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+  "kind": "source-note",
+  "surface": "Minecraft",
+  "type": "Dataset",
+  "quote": "Minecraft long-horizon results show the static harness plateaus while HCL completes the curriculum.",
+  "id": "minecraft",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+  "kind": "source-note",
+  "surface": "Plasticity-HCL",
+  "type": "Method",
+  "quote": "Plasticity-HCL reaches a 62.98% final average with 10.94% average forgetting",
+  "id": "plasticity-hcl",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+  "kind": "source-note",
+  "surface": "Stability-HCL",
+  "type": "Method",
+  "quote": "Stability-HCL reaches 61.74% with 2.64% average forgetting",
+  "id": "stability-hcl",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+  "kind": "source-note",
+  "surface": "final average",
+  "type": "Metric",
+  "quote": "Plasticity-HCL reaches a 62.98% final average with 10.94% average forgetting",
+  "id": "final-average",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+  "kind": "source-note",
+  "surface": "average forgetting",
+  "type": "Metric",
+  "quote": "Plasticity-HCL reaches a 62.98% final average with 10.94% average forgetting",
+  "id": "average-forgetting",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+  "kind": "source-note",
+  "surface": "Opt-HCL",
+  "type": "Method",
+  "quote": "Opt-HCL uses Qwen3.6-27B only to generate candidate harness updates while Qwen3-4B handles online execution",
+  "id": "opt-hcl",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+  "kind": "source-note",
+  "surface": "Qwen3.6-27B",
+  "type": "Tool",
+  "quote": "Opt-HCL uses Qwen3.6-27B only to generate candidate harness updates while Qwen3-4B handles online execution",
+  "id": "qwen3.8-27b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+  "kind": "source-note",
+  "surface": "Qwen3-4B",
+  "type": "Tool",
+  "quote": "Opt-HCL uses Qwen3.6-27B only to generate candidate harness updates while Qwen3-4B handles online execution",
+  "id": "qwen3-4b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+  "kind": "source-note",
+  "surface": "harness-level forgetting",
+  "type": "Concept",
+  "quote": "an update that helps recent tasks can still turn earlier reliable behavior into a failure, which the authors call harness-level forgetting.",
+  "id": "harness-level-forgetting",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+  "kind": "source-note",
+  "surface": "ALFWorld",
+  "type": "Dataset",
+  "quote": "Experiments show that frozen models gain from the evolving harness across ALFWorld, Minecraft, textual reasoning streams, and multimodal perception streams",
+  "id": "alfworld",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution",
   "kind": "source-note",
   "surface": "Harness-Delta Attribution",
@@ -75849,7 +76065,7 @@
   "type": "Method",
   "quote": "The author borrows factory acceptance sampling (n,c plans) to show that twenty-run plans catch a 90%→70% drop about three times in four",
   "id": "x",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
@@ -75858,7 +76074,7 @@
   "type": "Method",
   "quote": "reporting a 78% reduction in trials via a sequential probability ratio test",
   "id": "sequential-probability-ratio-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
@@ -75867,7 +76083,7 @@
   "type": "Tool",
   "quote": "AgentAssay's preprint proposes three-valued verdicts (PASS, FAIL, INCONCLUSIVE), sequential testing, and adaptive trial budgets",
   "id": "agentassay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
@@ -75885,7 +76101,7 @@
   "type": "Person",
   "quote": "Bhattacharya showed 200 frozen responses through the same judge produced 14 verdict flips",
   "id": "bhattacharya",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
@@ -75903,7 +76119,7 @@
   "type": "Concept",
   "quote": "Quarantining a flaky login test is sensible housekeeping, but quarantining an agent test switches off the only sensor pointed at that behavior.",
   "id": "quarantining",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
@@ -75912,7 +76128,7 @@
   "type": "Method",
   "quote": "AgentAssay's preprint proposes three-valued verdicts (PASS, FAIL, INCONCLUSIVE)",
   "id": "three-valued-verdicts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1049,
+ "completion_tokens": 752,
+ "reasoning_tokens": 535,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.2,
+ "completion_tokens_all": 752,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Plasticity-HCL",
+   "relation": "measured_by",
+   "target": "final average",
+   "verdict": "supported",
+   "reason": "Quote states Plasticity-HCL reaches a 62.98% final average."
+  },
+  {
+   "id": 1,
+   "source": "Plasticity-HCL",
+   "relation": "measured_by",
+   "target": "average forgetting",
+   "verdict": "supported",
+   "reason": "Quote reports Plasticity-HCL with 10.94% average forgetting."
+  },
+  {
+   "id": 2,
+   "source": "Stability-HCL",
+   "relation": "measured_by",
+   "target": "average forgetting",
+   "verdict": "supported",
+   "reason": "Quote reports Stability-HCL with 2.64% average forgetting."
+  },
+  {
+   "id": 3,
+   "source": "Opt-HCL",
+   "relation": "uses",
+   "target": "Qwen3.6-27B",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Opt-HCL uses Qwen3.6-27B."
+  },
+  {
+   "id": 4,
+   "source": "Opt-HCL",
+   "relation": "uses",
+   "target": "Qwen3-4B",
+   "verdict": "supported",
+   "reason": "Quote says Qwen3-4B handles online execution for Opt-HCL."
+  }
+ ]
+}

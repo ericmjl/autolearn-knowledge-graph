@@ -1,0 +1,153 @@
+{
+ "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a68fc2d2a7e02731",
+ "extracted_at": "2026-12-17T16:19:04-05:00",
+ "prompt_tokens": 1948,
+ "completion_tokens": 5455,
+ "reasoning_tokens": 4273,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 109.1,
+ "completion_tokens_all": 5455,
+ "entities": [
+  {
+   "name": "Harness Continual Learning",
+   "type": "Method",
+   "quote": "Harness Continual Learning (HCL) treats the external agent harness, not the foundation model, as the object that adapts across sequential experience."
+  },
+  {
+   "name": "Static Harness",
+   "type": "Method",
+   "quote": "On a 50-task curriculum, the Static Harness reaches HCL's level for 15 tasks and then plateaus"
+  },
+  {
+   "name": "Minecraft",
+   "type": "Dataset",
+   "quote": "Minecraft long-horizon results show the static harness plateaus while HCL completes the curriculum."
+  },
+  {
+   "name": "Plasticity-HCL",
+   "type": "Method",
+   "quote": "Plasticity-HCL reaches a 62.98% final average with 10.94% average forgetting"
+  },
+  {
+   "name": "Stability-HCL",
+   "type": "Method",
+   "quote": "Stability-HCL reaches 61.74% with 2.64% average forgetting"
+  },
+  {
+   "name": "final average",
+   "type": "Metric",
+   "quote": "Plasticity-HCL reaches a 62.98% final average with 10.94% average forgetting"
+  },
+  {
+   "name": "average forgetting",
+   "type": "Metric",
+   "quote": "Plasticity-HCL reaches a 62.98% final average with 10.94% average forgetting"
+  },
+  {
+   "name": "Opt-HCL",
+   "type": "Method",
+   "quote": "Opt-HCL uses Qwen3.6-27B only to generate candidate harness updates while Qwen3-4B handles online execution"
+  },
+  {
+   "name": "Qwen3.6-27B",
+   "type": "Tool",
+   "quote": "Opt-HCL uses Qwen3.6-27B only to generate candidate harness updates while Qwen3-4B handles online execution"
+  },
+  {
+   "name": "Qwen3-4B",
+   "type": "Tool",
+   "quote": "Opt-HCL uses Qwen3.6-27B only to generate candidate harness updates while Qwen3-4B handles online execution"
+  },
+  {
+   "name": "harness-level forgetting",
+   "type": "Concept",
+   "quote": "an update that helps recent tasks can still turn earlier reliable behavior into a failure, which the authors call harness-level forgetting."
+  },
+  {
+   "name": "ALFWorld",
+   "type": "Dataset",
+   "quote": "Experiments show that frozen models gain from the evolving harness across ALFWorld, Minecraft, textual reasoning streams, and multimodal perception streams"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Plasticity-HCL",
+   "relation": "measured_by",
+   "target": "final average",
+   "quote": "Plasticity-HCL reaches a 62.98% final average with 10.94% average forgetting",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Plasticity-HCL reaches a 62.98% final average."
+  },
+  {
+   "source": "Plasticity-HCL",
+   "relation": "measured_by",
+   "target": "average forgetting",
+   "quote": "Plasticity-HCL reaches a 62.98% final average with 10.94% average forgetting",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Plasticity-HCL with 10.94% average forgetting."
+  },
+  {
+   "source": "Stability-HCL",
+   "relation": "measured_by",
+   "target": "average forgetting",
+   "quote": "Stability-HCL reaches 61.74% with 2.64% average forgetting",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Stability-HCL with 2.64% average forgetting."
+  },
+  {
+   "source": "Opt-HCL",
+   "relation": "uses",
+   "target": "Qwen3.6-27B",
+   "quote": "Opt-HCL uses Qwen3.6-27B only to generate candidate harness updates while Qwen3-4B handles online execution",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Opt-HCL uses Qwen3.6-27B.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Opt-HCL",
+   "relation": "uses",
+   "target": "Qwen3-4B",
+   "quote": "Opt-HCL uses Qwen3.6-27B only to generate candidate harness updates while Qwen3-4B handles online execution",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Qwen3-4B handles online execution for Opt-HCL.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Harness Continual Learning",
+    "relation": "improves_on",
+    "target": "Static Harness",
+    "quote": "On a 50-task curriculum, the Static Harness reaches HCL's level for 15 tasks and then plateaus, while HCL completes all 50"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Harness Continual Learning",
+    "relation": "evaluated_on",
+    "target": "Minecraft",
+    "quote": "Minecraft long-horizon results show the static harness plateaus while HCL completes the curriculum."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

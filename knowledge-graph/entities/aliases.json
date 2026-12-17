@@ -47347,6 +47347,78 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "guarded-harness-evolution": {
+   "name": "Guarded harness evolution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stability-plasticity-problem": {
+   "name": "stability-plasticity problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-level-forgetting": {
+   "name": "harness-level forgetting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "plasticity-hcl": {
+   "name": "Plasticity-HCL",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stability-hcl": {
+   "name": "Stability-HCL",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minecraft": {
+   "name": "Minecraft",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evaluation-only-anchor-set": {
+   "name": "evaluation-only anchor set",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "final-average": {
+   "name": "final average",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "average-forgetting": {
+   "name": "average forgetting",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-continual-learning": {
+   "name": "Harness Continual Learning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-harness": {
+   "name": "Static Harness",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "opt-hcl": {
+   "name": "Opt-HCL",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -70552,6 +70624,46 @@
    "string": 0.818,
    "cosine": 0.879,
    "note": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Guarded harness evolution",
+   "b": "harness evolution",
+   "b_id": "harness-evolution",
+   "string": 0.81,
+   "cosine": 0.871,
+   "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harness-level forgetting",
+   "b": "Harness-level cheating",
+   "b_id": "harness-level-cheating",
+   "string": 0.826,
+   "cosine": 0.811,
+   "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Stability-HCL",
+   "b": "stability layers",
+   "b_id": "stability-layers",
+   "string": 0.786,
+   "cosine": 0.763,
+   "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Static Harness",
+   "b": "strict harness",
+   "b_id": "strict-harness",
+   "string": 0.857,
+   "cosine": 0.781,
+   "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

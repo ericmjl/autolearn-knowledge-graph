@@ -1,0 +1,158 @@
+{
+ "note": "guarded-harness-evolution-trades-adaptation-for-retention",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ea0ab358322b8811",
+ "extracted_at": "2026-12-17T16:21:09-05:00",
+ "prompt_tokens": 1653,
+ "completion_tokens": 3977,
+ "reasoning_tokens": 2870,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 231.2,
+ "completion_tokens_all": 15977,
+ "entities": [
+  {
+   "name": "Guarded harness evolution",
+   "type": "Concept",
+   "quote": "Guarded harness evolution trades adaptation for retention through a single historical-loss budget."
+  },
+  {
+   "name": "stability-plasticity problem",
+   "type": "Concept",
+   "quote": "the stability-plasticity problem moves from the model's parameters into the harness outside it"
+  },
+  {
+   "name": "harness-level forgetting",
+   "type": "Concept",
+   "quote": "which the authors call harness-level forgetting"
+  },
+  {
+   "name": "Plasticity-HCL",
+   "type": "Method",
+   "quote": "Plasticity-HCL reaches a 62.98% final average"
+  },
+  {
+   "name": "Stability-HCL",
+   "type": "Method",
+   "quote": "Stability-HCL reaches 61.74%"
+  },
+  {
+   "name": "Qwen3.5-9B",
+   "type": "Tool",
+   "quote": "with frozen Qwen3.5-9B"
+  },
+  {
+   "name": "DeepSeek-V4-Flash",
+   "type": "Tool",
+   "quote": "with frozen DeepSeek-V4-Flash"
+  },
+  {
+   "name": "ALFWorld",
+   "type": "Dataset",
+   "quote": "On the six-category ALFWorld stream"
+  },
+  {
+   "name": "Minecraft",
+   "type": "Dataset",
+   "quote": "On the 50-task Minecraft curriculum"
+  },
+  {
+   "name": "evaluation-only anchor set",
+   "type": "Method",
+   "quote": "an evaluation-only anchor set, held fixed while candidates are generated"
+  },
+  {
+   "name": "final average",
+   "type": "Metric",
+   "quote": "reaches a 62.98% final average"
+  },
+  {
+   "name": "average forgetting",
+   "type": "Metric",
+   "quote": "with 10.94% average forgetting"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Plasticity-HCL",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "quote": "On the six-category ALFWorld stream with frozen Qwen3.5-9B, Plasticity-HCL reaches a 62.98% final average",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Plasticity-HCL on the ALFWorld stream and reports its score there."
+  },
+  {
+   "source": "Plasticity-HCL",
+   "relation": "measured_by",
+   "target": "final average",
+   "quote": "Plasticity-HCL reaches a 62.98% final average",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports Plasticity-HCL's 62.98% final average."
+  },
+  {
+   "source": "Plasticity-HCL",
+   "relation": "measured_by",
+   "target": "average forgetting",
+   "quote": "Plasticity-HCL reaches a 62.98% final average with 10.94% average forgetting",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports Plasticity-HCL's 10.94% average forgetting."
+  },
+  {
+   "source": "Stability-HCL",
+   "relation": "measured_by",
+   "target": "average forgetting",
+   "quote": "Plasticity-HCL reaches a 62.98% final average with 10.94% average forgetting while Stability-HCL reaches 61.74% with 2.64%",
+   "verifier": "supported",
+   "verifier_reason": "Parallel structure ties Stability-HCL's 2.64% to average forgetting."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Stability-HCL",
+    "relation": "evaluated_on",
+    "target": "ALFWorld",
+    "quote": "Plasticity-HCL reaches a 62.98% final average with 10.94% average forgetting while Stability-HCL reaches 61.74% with 2.64%"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Guarded harness evolution",
+    "relation": "depends_on",
+    "target": "evaluation-only anchor set",
+    "quote": "The diagnostic for both questions is the same instrument: an evaluation-only anchor set, held fixed while candidates are generated"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Qwen3.5-9B",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "quote": "On the six-category ALFWorld stream with frozen Qwen3.5-9B",
+   "verifier": "co_mention",
+   "verifier_reason": "Qwen3.5-9B is mentioned as frozen, not as the evaluated subject."
+  },
+  {
+   "source": "harness-level forgetting",
+   "relation": "part_of",
+   "target": "stability-plasticity problem",
+   "quote": "which the authors call harness-level forgetting; the stability-plasticity problem moves from the model's parameters into the harness outside it",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote links the terms but does not assert part_of."
+  }
+ ]
+}
