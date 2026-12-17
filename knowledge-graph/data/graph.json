@@ -33158,6 +33158,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable.md"
+    },
+    {
+      "id": "raw-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+      "type": "RawArticle",
+      "label": "Source-Aware Verification for MCP Agents: Why Fact-Checking Isn't Enough When Tools Lie About Provenance",
+      "title": "Source-Aware Verification for MCP Agents: Why Fact-Checking Isn't Enough When Tools Lie About Provenance",
+      "url": "https://dev.to/mech_app_ai/source-aware-verification-for-mcp-agents-why-fact-checking-isnt-enough-when-tools-lie-about-36dg",
+      "hash_sha256": "2c1985dc8ef99be4",
+      "fetched_at": "2026-12-17T10:02:16Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie.md",
+      "created_at": "2026-12-17T10:16:38Z"
+    },
+    {
+      "id": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+      "type": "SourceNote",
+      "label": "Notes on: Source-Aware Verification for MCP Agents: Why Fact-Checking Isn't Enough When Tools Lie About Provenance",
+      "title": "Notes on: Source-Aware Verification for MCP Agents: Why Fact-Checking Isn't Enough When Tools Lie About Provenance",
+      "raw": "source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+      "url": "https://dev.to/mech_app_ai/source-aware-verification-for-mcp-agents-why-fact-checking-isnt-enough-when-tools-lie-about-36dg",
+      "created_at": "2026-12-17T10:03:17Z",
+      "updated_at": "2026-12-17T10:03:17Z",
+      "path": "source-notes/notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie.md"
+    },
+    {
+      "id": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+      "type": "EvergreenNote",
+      "label": "Source-aware verification blocks cross-source conflation that pooled entailment cannot",
+      "title": "Source-aware verification blocks cross-source conflation that pooled entailment cannot",
+      "slug": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+      "inputs": [
+        "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+        "choose-verifiers-by-decoupled-evidence-not-aggregate-recall"
+      ],
+      "provenance_urls": [
+        "https://dev.to/mech_app_ai/source-aware-verification-for-mcp-agents-why-fact-checking-isnt-enough-when-tools-lie-about-36dg",
+        "https://aclanthology.org/2026.emnlp-main.157/",
+        "https://ape.socialcatalystlab.org/verify",
+        "https://www.ai21.com/blog/you-need-a-verifier/",
+        "https://en.wikipedia.org/wiki/Oversight",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-17T10:13:08Z",
+      "updated_at": "2026-12-17T10:13:08Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot.md"
     }
   ],
   "edges": [
@@ -50335,6 +50385,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -52613,6 +52719,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-software-agent-wikipedia",
       "target": "raw-software-agent-wikipedia"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+      "target": "raw-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie"
     },
     {
       "type": "SUMMARIZES",
@@ -60010,6 +60121,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+      "target": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+      "target": "choose-verifiers-by-decoupled-evidence-not-aggregate-recall"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",
       "target": "notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection"
     },
@@ -61264,57 +61385,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "source": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
       "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
+      "source": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
       "target": "human-in-the-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
-      "target": "langgraph",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
-      "target": "human-in-the-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
       "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
-      "target": "langgraph",
+      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+      "target": "tool-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
