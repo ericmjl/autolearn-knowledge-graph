@@ -3982,6 +3982,13 @@
   "publication": "SygentAI",
   "date": "2026-09-17"
  },
+ "your-eval-set-is-rotting-a-theme-fingerprint-drift-check": {
+  "title": "Your Eval Set Is Rotting: A Theme-Fingerprint Drift Check",
+  "url": "https://dev.to/codepro_9661/your-eval-set-is-rotting-a-theme-fingerprint-drift-check-1d03",
+  "authors": "Emery Li",
+  "publication": "DEV Community",
+  "date": "2026-08-28"
+ },
  "your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem": {
   "title": "Your eval suite has a variance problem before it has a score problem",
   "url": "https://vectoryai.com/blog/eval-variance-pass-at-k-and-suite-saturation/",
