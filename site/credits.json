@@ -3191,6 +3191,13 @@
   "publication": "Wikipedia",
   "date": "2004-01-14"
  },
+ "source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie": {
+  "title": "Source-Aware Verification for MCP Agents: Why Fact-Checking Isn't Enough When Tools Lie About Provenance",
+  "url": "https://dev.to/mech_app_ai/source-aware-verification-for-mcp-agents-why-fact-checking-isnt-enough-when-tools-lie-about-36dg",
+  "authors": "Mech App",
+  "publication": "DEV Community",
+  "date": "2026-10-10"
+ },
  "specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams": {
   "title": "Specialize Roles, Mix Deployments: Pushing the Cost–Accuracy Frontier of LLM Agent Teams",
   "url": "https://arxiv.org/html/2606.20629",
