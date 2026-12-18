@@ -35066,6 +35066,54 @@
       "created_at": "2026-12-18T22:02:20Z",
       "updated_at": "2026-12-18T22:02:20Z",
       "path": "source-notes/notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504.md"
+    },
+    {
+      "id": "raw-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "type": "RawArticle",
+      "label": "VITAL: A framework for validating agentic AI in pharmaceutical drug development and clinical trial operations",
+      "title": "VITAL: A framework for validating agentic AI in pharmaceutical drug development and clinical trial operations",
+      "url": "https://arxiv.org/html/2611.22973v1",
+      "hash_sha256": "1b2a09953011412d",
+      "fetched_at": "2026-12-18T23:03:14Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and.md",
+      "created_at": "2026-12-18T23:16:21Z"
+    },
+    {
+      "id": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "type": "SourceNote",
+      "label": "Notes on: VITAL: A framework for validating agentic AI in pharmaceutical drug development and clinical trial operations",
+      "title": "Notes on: VITAL: A framework for validating agentic AI in pharmaceutical drug development and clinical trial operations",
+      "raw": "vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "url": "https://arxiv.org/html/2611.22973v1",
+      "created_at": "2026-12-18T23:05:05Z",
+      "updated_at": "2026-12-18T23:05:05Z",
+      "path": "source-notes/notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and.md"
+    },
+    {
+      "id": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+      "type": "EvergreenNote",
+      "label": "Acceptance specifications must be re-validated when any material part of the system changes",
+      "title": "Acceptance specifications must be re-validated when any material part of the system changes",
+      "slug": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+      "inputs": [
+        "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+        "verify-the-artifact-with-a-checker-the-agent-cannot-edit"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2611.22973v1",
+        "https://sygentai.com/blog/2026-09-11-grade-the-artifact-a-checker-can-verify-not-the-agents-account-of-the-work",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-18T23:12:05Z",
+      "updated_at": "2026-12-18T23:12:05Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system.md"
     }
   ],
   "edges": [
@@ -53251,6 +53299,111 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-silent-failures-in-production",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "target": "holdout-sets",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "target": "final-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "specialized-agents-fail-through-coordination-not-capability",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -56072,6 +56225,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "target": "raw-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-warm-sandbox-pool-openhands-docs",
       "target": "raw-warm-sandbox-pool-openhands-docs"
     },
@@ -57197,6 +57355,16 @@
       "type": "SYNTHESIZES",
       "source": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
       "target": "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+      "target": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+      "target": "verify-the-artifact-with-a-checker-the-agent-cannot-edit"
     },
     {
       "type": "SYNTHESIZES",
@@ -64735,106 +64903,57 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
-      "target": "context-loss",
+      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "target": "non-determinism",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-silent-failures-in-production",
-      "target": "context-loss",
+      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "target": "generic-benchmarks",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
-      "target": "context-loss",
+      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "target": "agentic-systems",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
-      "target": "context-loss",
+      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "target": "guardrails",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
-      "target": "holdout-sets",
+      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "target": "retrieval-quality",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "source": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
       "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
-      "target": "evolved-harness",
+      "source": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+      "target": "exit-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
-      "target": "final-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
-      "target": "agent-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
-      "target": "context-loss",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
-      "target": "context-loss",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
-      "target": "context-loss",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "specialized-agents-fail-through-coordination-not-capability",
-      "target": "context-loss",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",
-      "target": "context-loss",
+      "source": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+      "target": "agent-starts",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
