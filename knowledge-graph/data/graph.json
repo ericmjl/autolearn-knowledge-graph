@@ -34857,6 +34857,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem.md"
+    },
+    {
+      "id": "five-benchmarks",
+      "type": "Concept",
+      "label": "Five Benchmarks",
+      "created_at": "2026-12-18T19:12:50.805731Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+        "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+        "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+        "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
+        "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+        "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+        "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+        "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective"
+      ]
+    },
+    {
+      "id": "raw-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "type": "RawArticle",
+      "label": "When Do Multi-Agent Systems Help? An Information Bottleneck Perspective",
+      "title": "When Do Multi-Agent Systems Help? An Information Bottleneck Perspective",
+      "url": "https://www.alphaxiv.org/abs/2607.16133",
+      "hash_sha256": "813f95aa1ac665c8",
+      "fetched_at": "2026-12-18T19:02:11Z",
+      "fetch_status": "ok",
+      "domain": "www.alphaxiv.org",
+      "path": "raw/when-do-multi-agent-systems-help-an-information-bottleneck-perspective.md",
+      "created_at": "2026-12-18T19:12:50Z"
+    },
+    {
+      "id": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "type": "SourceNote",
+      "label": "Notes on: When Do Multi-Agent Systems Help? An Information Bottleneck Perspective",
+      "title": "Notes on: When Do Multi-Agent Systems Help? An Information Bottleneck Perspective",
+      "raw": "when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "url": "https://www.alphaxiv.org/abs/2607.16133",
+      "created_at": "2026-12-18T19:02:40Z",
+      "updated_at": "2026-12-18T19:02:40Z",
+      "path": "source-notes/notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective.md"
+    },
+    {
+      "id": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "type": "EvergreenNote",
+      "label": "Bounded relays turn multi-agent gains into an information-bottleneck trade-off",
+      "title": "Bounded relays turn multi-agent gains into an information-bottleneck trade-off",
+      "slug": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "inputs": [
+        "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+        "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
+      ],
+      "provenance_urls": [
+        "https://www.alphaxiv.org/abs/2607.16133",
+        "https://claude.com/resources/articles/multi-agent-coordination-patterns",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-18T19:09:33Z",
+      "updated_at": "2026-12-18T19:09:33Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off.md"
     }
   ],
   "edges": [
@@ -52846,6 +52911,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+      "target": "evaluation-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -55717,6 +55817,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "target": "raw-when-do-multi-agent-systems-help-an-information-bottleneck-perspective"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
       "target": "raw-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes"
     },
@@ -57508,6 +57613,16 @@
       "type": "SYNTHESIZES",
       "source": "blind-panels-hide-names-not-self-preference-bias",
       "target": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
     },
     {
       "type": "SYNTHESIZES",
@@ -64270,36 +64385,120 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
-      "target": "routing",
+      "source": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+      "target": "five-benchmarks",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
-      "target": "feedback-loop",
+      "source": "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
+      "target": "five-benchmarks",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
-      "target": "evaluation-set",
+      "source": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+      "target": "five-benchmarks",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
-      "target": "human-in-the-loop",
+      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "target": "five-benchmarks",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
-      "target": "routing",
+      "source": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+      "target": "five-benchmarks",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

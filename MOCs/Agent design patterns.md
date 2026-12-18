@@ -85,6 +85,7 @@
 - [[notes-on-confidence-routing-milliseconds-ai-documentation|Confidence routing | milliseconds.ai documentation]]
 - [[notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks|AI Agent Error Handling Guide 2026: Retries & Fallbacks]]
 - [[notes-on-model-routing-as-a-cost-reduction-primitive|Model Routing as a Cost-Reduction Primitive]]
+- [[notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective|When Do Multi-Agent Systems Help? An Information Bottleneck Perspective]]
 
 ## Notes
 
@@ -144,6 +145,7 @@
 - [[steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard|Steps set harness cost and model swaps reorder the leaderboard]]
 - [[drift-thresholds-route-the-shadow-set-intake|Drift thresholds route the shadow-set intake]]
 - [[size-the-routing-split-from-traffic-samples-and-four-signals|Size the routing split from traffic samples and four signals]]
+- [[bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off|Bounded relays turn multi-agent gains into an information-bottleneck trade-off]]
 
 ## Open questions
 
