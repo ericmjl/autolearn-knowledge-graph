@@ -1,0 +1,88 @@
+{
+ "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f381597f9e98af88",
+ "extracted_at": "2026-12-18T10:22:23-05:00",
+ "prompt_tokens": 1460,
+ "completion_tokens": 2492,
+ "reasoning_tokens": 1898,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 270.6,
+ "completion_tokens_all": 14492,
+ "entities": [
+  {
+   "name": "Whole-conversation evals",
+   "type": "Concept",
+   "quote": "Whole-conversation evals catch the frustration and failed tasks that per-span checks miss"
+  },
+  {
+   "name": "per-span checks",
+   "type": "Concept",
+   "quote": "Whole-conversation evals catch the frustration and failed tasks that per-span checks miss"
+  },
+  {
+   "name": "Agent Evaluation Monitors",
+   "type": "Tool",
+   "quote": "In the Monte Carlo source, Agent Evaluation Monitors score a full multi-turn transcript as a whole"
+  },
+  {
+   "name": "Monte Carlo",
+   "type": "Organization",
+   "quote": "In the Monte Carlo source, Agent Evaluation Monitors score a full multi-turn transcript as a whole"
+  },
+  {
+   "name": "Satisfaction preset",
+   "type": "Method",
+   "quote": "A Satisfaction preset scores every conversation 1-5 (5 = composed and constructive, 1 = extreme frustration)"
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "Where reliability-aware suites report pass^k next to the average, conversation-level evals report whether the user came out satisfied."
+  },
+  {
+   "name": "reliability-aware suites",
+   "type": "Concept",
+   "quote": "Where reliability-aware suites report pass^k next to the average, conversation-level evals report whether the user came out satisfied."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Whole-conversation evals",
+   "relation": "contrasts_with",
+   "target": "per-span checks",
+   "quote": "Whole-conversation evals catch the frustration and failed tasks that per-span checks miss",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets whole-conversation evals against per-span checks."
+  },
+  {
+   "source": "reliability-aware suites",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "quote": "Where reliability-aware suites report pass^k next to the average, conversation-level evals report whether the user came out satisfied.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says reliability-aware suites report pass^k."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Agent Evaluation Monitors",
+   "relation": "proposed_by",
+   "target": "Monte Carlo",
+   "quote": "In the Monte Carlo source, Agent Evaluation Monitors score a full multi-turn transcript as a whole",
+   "verifier": "co_mention",
+   "verifier_reason": "Monte Carlo source is mentioned, but no introduction/proposal is asserted."
+  }
+ ]
+}

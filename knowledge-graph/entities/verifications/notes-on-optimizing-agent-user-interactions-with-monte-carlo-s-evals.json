@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1129,
+ "completion_tokens": 833,
+ "reasoning_tokens": 627,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.4,
+ "completion_tokens_all": 833,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "conversation-level evals",
+   "relation": "proposed_by",
+   "target": "Monte Carlo",
+   "verdict": "co_mention",
+   "reason": "Monte Carlo describes conversation-level evals, but does not introduce or propose them."
+  },
+  {
+   "id": 1,
+   "source": "Agent Evaluation Monitors",
+   "relation": "uses",
+   "target": "Entire-conversation evaluation",
+   "verdict": "supported",
+   "reason": "Monitors score a full multi-turn transcript as a whole, i.e. entire-conversation evaluation."
+  },
+  {
+   "id": 2,
+   "source": "Agent Evaluation Monitors",
+   "relation": "uses",
+   "target": "built-in templates",
+   "verdict": "supported",
+   "reason": "Quote explicitly says monitors use built-in templates."
+  },
+  {
+   "id": 3,
+   "source": "Satisfaction preset",
+   "relation": "uses",
+   "target": "bias guardrails",
+   "verdict": "supported",
+   "reason": "Satisfaction preset scores with bias guardrails included."
+  },
+  {
+   "id": 4,
+   "source": "Agent Evaluation Monitors",
+   "relation": "uses",
+   "target": "task completion",
+   "verdict": "supported",
+   "reason": "Quote lists task completion among built-in templates used."
+  }
+ ]
+}

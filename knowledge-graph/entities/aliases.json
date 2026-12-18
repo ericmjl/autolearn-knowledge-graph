@@ -48463,6 +48463,78 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "conversation-level-evals": {
+   "name": "conversation-level evals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "entire-conversation-evaluation": {
+   "name": "Entire-conversation evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-evaluation-monitors": {
+   "name": "Agent Evaluation Monitors",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "built-in-templates": {
+   "name": "built-in templates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "satisfaction-preset": {
+   "name": "Satisfaction preset",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bias-guardrails": {
+   "name": "bias guardrails",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "span-level-grading": {
+   "name": "Span-level grading",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frustration-score": {
+   "name": "Frustration score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clusters-panel": {
+   "name": "Clusters panel",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "whole-conversation-evals": {
+   "name": "Whole-conversation evals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-span-checks": {
+   "name": "per-span checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reliability-aware-suites": {
+   "name": "reliability-aware suites",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -72488,6 +72560,56 @@
    "string": 0.762,
    "cosine": 0.932,
    "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Satisfaction preset",
+   "b": "Satisfaction",
+   "b_id": "satisfaction",
+   "string": 0.774,
+   "cosine": 0.829,
+   "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bias guardrails",
+   "b": "guardrails",
+   "b_id": "guardrails",
+   "string": 0.783,
+   "cosine": 0.87,
+   "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Frustration score",
+   "b": "train score",
+   "b_id": "train-score",
+   "string": 0.786,
+   "cosine": 0.715,
+   "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-span checks",
+   "b": "per-call check",
+   "b_id": "per-call-check",
+   "string": 0.786,
+   "cosine": 0.821,
+   "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reliability-aware suites",
+   "b": "reliability-aware evals",
+   "b_id": "reliability-aware-evals",
+   "string": 0.844,
+   "cosine": 0.799,
+   "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

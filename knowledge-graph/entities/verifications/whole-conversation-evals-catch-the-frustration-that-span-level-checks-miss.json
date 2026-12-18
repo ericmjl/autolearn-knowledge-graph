@@ -1,0 +1,38 @@
+{
+ "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 949,
+ "completion_tokens": 563,
+ "reasoning_tokens": 437,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.6,
+ "completion_tokens_all": 563,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Whole-conversation evals",
+   "relation": "contrasts_with",
+   "target": "per-span checks",
+   "verdict": "supported",
+   "reason": "Quote sets whole-conversation evals against per-span checks."
+  },
+  {
+   "id": 1,
+   "source": "Agent Evaluation Monitors",
+   "relation": "proposed_by",
+   "target": "Monte Carlo",
+   "verdict": "co_mention",
+   "reason": "Monte Carlo source is mentioned, but no introduction/proposal is asserted."
+  },
+  {
+   "id": 2,
+   "source": "reliability-aware suites",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "verdict": "supported",
+   "reason": "Quote says reliability-aware suites report pass^k."
+  }
+ ]
+}

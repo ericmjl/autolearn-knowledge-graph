@@ -26718,7 +26718,7 @@
   "type": "Paper",
   "quote": "In the RaRE source, five judges holding the same rubric spread from 0.296 to 0.339 on HealthBench",
   "id": "rare",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
@@ -26754,7 +26754,7 @@
   "type": "Method",
   "quote": "a soft-Likert reward that reads judge logprobs and weights confident judges more heavily",
   "id": "soft-likert-reward",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
@@ -26763,7 +26763,7 @@
   "type": "Method",
   "quote": "a drop-on-disagreement mask that replaces high-disagreement rollouts with the group mean so they contribute zero gradient",
   "id": "drop-on-disagreement-mask",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
@@ -26781,7 +26781,7 @@
   "type": "Method",
   "quote": "A naive average of two judges scores 0.307, between the two constituents, and never beats the best single judge (0.338).",
   "id": "naive-average",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
@@ -62448,7 +62448,7 @@
   "type": "Tool",
   "quote": "The authors train Qwen3-4B-Base with Rubrics-as-Rewards (RaR)",
   "id": "qwen3-4b-base",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
@@ -62457,7 +62457,7 @@
   "type": "Method",
   "quote": "The authors train Qwen3-4B-Base with Rubrics-as-Rewards (RaR)",
   "id": "rubrics-as-rewards",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
@@ -74113,6 +74113,105 @@
   "quote": "Prompt caching multiplies the constant, not the exponent.",
   "id": "prompt-caching",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+  "kind": "source-note",
+  "surface": "Monte Carlo",
+  "type": "Organization",
+  "quote": "Several teams at Monte Carlo independently hand-built their own satisfaction eval before it became a default feature",
+  "id": "monte-carlo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+  "kind": "source-note",
+  "surface": "conversation-level evals",
+  "type": "Concept",
+  "quote": "Monte Carlo describes conversation-level evals for production agents.",
+  "id": "conversation-level-evals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+  "kind": "source-note",
+  "surface": "Entire-conversation evaluation",
+  "type": "Concept",
+  "quote": "**Entire-conversation evaluation.** Agent Evaluation Monitors can score a full multi-turn transcript as a whole, not just individual spans, using built-in templates like task completion, helpfulness, clarity, and prompt adherence.",
+  "id": "entire-conversation-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+  "kind": "source-note",
+  "surface": "Agent Evaluation Monitors",
+  "type": "Tool",
+  "quote": "Agent Evaluation Monitors can score a full multi-turn transcript as a whole, not just individual spans",
+  "id": "agent-evaluation-monitors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+  "kind": "source-note",
+  "surface": "built-in templates",
+  "type": "Concept",
+  "quote": "whole multi-turn transcripts score against built-in templates (task completion, helpfulness, clarity, prompt adherence)",
+  "id": "built-in-templates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+  "kind": "source-note",
+  "surface": "Satisfaction preset",
+  "type": "Method",
+  "quote": "A Satisfaction preset scores every conversation 1-5 (5 = composed and constructive, 1 = extreme frustration) with a defined rubric, scoring anchors, and bias guardrails, so you no longer have to write that eval yourself.",
+  "id": "satisfaction-preset",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+  "kind": "source-note",
+  "surface": "bias guardrails",
+  "type": "Concept",
+  "quote": "A Satisfaction preset scores every conversation 1-5 (5 = composed and constructive, 1 = extreme frustration) with a defined rubric, scoring anchors, and bias guardrails, so you no longer have to write that eval yourself.",
+  "id": "bias-guardrails",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+  "kind": "source-note",
+  "surface": "task completion",
+  "type": "Concept",
+  "quote": "using built-in templates like task completion, helpfulness, clarity, and prompt adherence",
+  "id": "task-completion",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+  "kind": "source-note",
+  "surface": "Span-level grading",
+  "type": "Concept",
+  "quote": "Span-level grading misses whole-conversation quality.",
+  "id": "span-level-grading",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+  "kind": "source-note",
+  "surface": "Frustration score",
+  "type": "Metric",
+  "quote": "Frustration score, task completion, and other eval results show directly on the conversation itself",
+  "id": "frustration-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+  "kind": "source-note",
+  "surface": "Clusters panel",
+  "type": "Tool",
+  "quote": "A Clusters panel automatically groups a workflow's conversations into named topics",
+  "id": "clusters-panel",
+  "how": "new"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -117007,6 +117106,69 @@
   "quote": "lifts the LLM human win-rate by 8.3 points",
   "id": "llm-human-win-rate",
   "how": "alias"
+ },
+ {
+  "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+  "kind": "evergreen",
+  "surface": "Whole-conversation evals",
+  "type": "Concept",
+  "quote": "Whole-conversation evals catch the frustration and failed tasks that per-span checks miss",
+  "id": "whole-conversation-evals",
+  "how": "new"
+ },
+ {
+  "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+  "kind": "evergreen",
+  "surface": "per-span checks",
+  "type": "Concept",
+  "quote": "Whole-conversation evals catch the frustration and failed tasks that per-span checks miss",
+  "id": "per-span-checks",
+  "how": "new"
+ },
+ {
+  "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+  "kind": "evergreen",
+  "surface": "Agent Evaluation Monitors",
+  "type": "Tool",
+  "quote": "In the Monte Carlo source, Agent Evaluation Monitors score a full multi-turn transcript as a whole",
+  "id": "agent-evaluation-monitors",
+  "how": "alias"
+ },
+ {
+  "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+  "kind": "evergreen",
+  "surface": "Monte Carlo",
+  "type": "Organization",
+  "quote": "In the Monte Carlo source, Agent Evaluation Monitors score a full multi-turn transcript as a whole",
+  "id": "monte-carlo",
+  "how": "alias"
+ },
+ {
+  "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+  "kind": "evergreen",
+  "surface": "Satisfaction preset",
+  "type": "Method",
+  "quote": "A Satisfaction preset scores every conversation 1-5 (5 = composed and constructive, 1 = extreme frustration)",
+  "id": "satisfaction-preset",
+  "how": "alias"
+ },
+ {
+  "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+  "kind": "evergreen",
+  "surface": "pass^k",
+  "type": "Metric",
+  "quote": "Where reliability-aware suites report pass^k next to the average, conversation-level evals report whether the user came out satisfied.",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+  "kind": "evergreen",
+  "surface": "reliability-aware suites",
+  "type": "Concept",
+  "quote": "Where reliability-aware suites report pass^k next to the average, conversation-level evals report whether the user came out satisfied.",
+  "id": "reliability-aware-suites",
+  "how": "new"
  },
  {
   "note": "wiki-linting-is-the-knowledge-base-analog-of-evals",
