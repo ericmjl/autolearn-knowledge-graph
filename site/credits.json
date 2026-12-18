@@ -3051,6 +3051,13 @@
   "publication": "arXiv",
   "date": "2022-10-06"
  },
+ "reasoning-models-don-t-always-say-what-they-think": {
+  "title": "Reasoning models don't always say what they think",
+  "url": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
+  "authors": "",
+  "publication": "Anthropic",
+  "date": "2025-04-03"
+ },
  "reasoning-models-openai-api": {
   "title": "Reasoning models | OpenAI API",
   "url": "https://developers.openai.com/api/docs/guides/reasoning",
