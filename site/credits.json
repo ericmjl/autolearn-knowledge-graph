@@ -1392,6 +1392,13 @@
   "publication": "Latitude",
   "date": "2026-03-26"
  },
+ "evaluating-your-evals-how-to-know-the-llm-judge-is-right": {
+  "title": "Evaluating your evals: how to know the LLM judge is right",
+  "url": "https://loopandretry.github.io/posts/evaluating-your-evals/",
+  "authors": "Loop, Retry",
+  "publication": "Loop & Retry",
+  "date": "2026-07-24"
+ },
  "evaluation-drift": {
   "title": "Evaluation drift",
   "url": "https://arize.com/glossary/evaluation-drift/",
