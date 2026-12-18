@@ -33974,6 +33974,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion.md"
+    },
+    {
+      "id": "raw-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
+      "type": "RawArticle",
+      "label": "AI Agent Guardrails vs. Runtime Controls: What's the Difference (and Why It Matters)",
+      "title": "AI Agent Guardrails vs. Runtime Controls: What's the Difference (and Why It Matters)",
+      "url": "https://blog.usesalus.ai/p/ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
+      "hash_sha256": "abfa4d52bffe49d5",
+      "fetched_at": "2026-12-18T02:02:04Z",
+      "fetch_status": "ok",
+      "domain": "blog.usesalus.ai",
+      "path": "raw/ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters.md",
+      "created_at": "2026-12-18T02:11:45Z"
+    },
+    {
+      "id": "notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
+      "type": "SourceNote",
+      "label": "Notes on: AI Agent Guardrails vs. Runtime Controls: What's the Difference (and Why It Matters)",
+      "title": "Notes on: AI Agent Guardrails vs. Runtime Controls: What's the Difference (and Why It Matters)",
+      "raw": "ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
+      "url": "https://blog.usesalus.ai/p/ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
+      "created_at": "2026-12-18T02:02:41Z",
+      "updated_at": "2026-12-18T02:02:41Z",
+      "path": "source-notes/notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters.md"
     }
   ],
   "edges": [
@@ -51613,6 +51637,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -51901,6 +51932,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-agent-goals-how-to-define-and-test-success",
       "target": "raw-ai-agent-goals-how-to-define-and-test-success"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
+      "target": "raw-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters"
     },
     {
       "type": "SUMMARIZES",
@@ -62782,8 +62818,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
-      "target": "evolved-harness",
+      "source": "notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
+      "target": "guardrails",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -103,6 +103,7 @@
 - [[notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection|ROPE: Routed Origin Policy Enforcement against Indirect Prompt Injection]]
 - [[notes-on-wiki-lint-dexio-clawhub|Wiki Lint (Dexio) — ClawHub]]
 - [[notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models|Backdoor awareness and misaligned personas in reasoning models]]
+- [[notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters|AI Agent Guardrails vs. Runtime Controls: What's the Difference (and Why It Matters)]]
 
 ## Notes
 
