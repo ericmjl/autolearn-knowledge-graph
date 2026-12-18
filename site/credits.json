@@ -1378,6 +1378,13 @@
   "publication": "The Knowledge Layer",
   "date": "2026-10-06"
  },
+ "every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks": {
+  "title": "Every tested self-evolving agent gained tasks while regressing on solved tasks",
+  "url": "https://diggingbeagle.com/cases/every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks/",
+  "authors": "",
+  "publication": "DiggingBeagle",
+  "date": "2026-11-07"
+ },
  "every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval": {
   "title": "Every tool behind one MCP gateway. One breach reaches all of them. | LatentEval",
   "url": "https://latenteval.ai/guides/mcp-gateway",
