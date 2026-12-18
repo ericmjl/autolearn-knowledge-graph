@@ -47549,6 +47549,72 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "meteora": {
+   "name": "METEORA",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dpo-tuned-llm": {
+   "name": "DPO-tuned LLM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-chunk-selection-engine": {
+   "name": "Evidence Chunk Selection Engine (ECSE)",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verifier-llm": {
+   "name": "Verifier LLM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sbert-re-ranking": {
+   "name": "SBERT re-ranking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rankrag": {
+   "name": "RankRAG",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "statistical-elbow-detection": {
+   "name": "statistical elbow detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "answer-accuracy": {
+   "name": "answer accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-robustness": {
+   "name": "adversarial robustness",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rationale-driven-evidence-selection": {
+   "name": "Rationale-driven evidence selection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rationale-consistency-check": {
+   "name": "rationale-consistency check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -70914,6 +70980,26 @@
    "string": 0.774,
    "cosine": 0.737,
    "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "answer accuracy",
+   "b": "final-answer accuracy",
+   "b_id": "final-answer-accuracy",
+   "string": 0.833,
+   "cosine": 0.902,
+   "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rationale-consistency check",
+   "b": "self-consistency checks",
+   "b_id": "self-consistency-checks",
+   "string": 0.776,
+   "cosine": 0.809,
+   "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

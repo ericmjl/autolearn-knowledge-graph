@@ -1,0 +1,183 @@
+{
+ "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6ace818ae32397ca",
+ "extracted_at": "2026-12-17T19:18:39-05:00",
+ "prompt_tokens": 1442,
+ "completion_tokens": 7845,
+ "reasoning_tokens": 6491,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 158.4,
+ "completion_tokens_all": 7845,
+ "entities": [
+  {
+   "name": "Rationale-driven evidence selection",
+   "type": "Concept",
+   "quote": "Rationale-driven evidence selection turns the grounding channel into a defense rather than an attack surface."
+  },
+  {
+   "name": "Evidence Chunk Selection Engine",
+   "type": "Tool",
+   "quote": "the Evidence Chunk Selection Engine pairs each rationale with the most similar chunk"
+  },
+  {
+   "name": "Statistical elbow detection",
+   "type": "Method",
+   "quote": "applies statistical elbow detection to pick the cutoff"
+  },
+  {
+   "name": "verifier",
+   "type": "Concept",
+   "quote": "a verifier re-checks the selected set against the same rationales"
+  },
+  {
+   "name": "rationale-consistency check",
+   "type": "Concept",
+   "quote": "one poisoned claim has to survive the rationale-consistency check"
+  },
+  {
+   "name": "poisoned document",
+   "type": "Concept",
+   "quote": "A single poisoned document built as a self-contained chain of evidence"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "87.0% average attack success rate on HotpotQA"
+  },
+  {
+   "name": "MS-MARCO",
+   "type": "Dataset",
+   "quote": "81.5% on MS-MARCO"
+  },
+  {
+   "name": "NQ",
+   "type": "Dataset",
+   "quote": "77.8% on NQ"
+  },
+  {
+   "name": "Attack success rate",
+   "type": "Metric",
+   "quote": "87.0% average attack success rate on HotpotQA"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Evidence Chunk Selection Engine",
+   "relation": "uses",
+   "target": "Statistical elbow detection",
+   "quote": "the Evidence Chunk Selection Engine pairs each rationale with the most similar chunk and applies statistical elbow detection to pick the cutoff",
+   "verifier": "supported",
+   "verifier_reason": "Engine applies statistical elbow detection to pick the cutoff.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "verifier",
+   "relation": "uses",
+   "target": "rationale-consistency check",
+   "quote": "one poisoned claim has to survive the rationale-consistency check: the verifier asks whether each chunk is consistent with its rationale",
+   "verifier": "supported",
+   "verifier_reason": "Verifier checks each chunk against its rationale (rationale-consistency).",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "poisoned document",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "A single poisoned document built as a self-contained chain of evidence with authority signals out-competes authentic documents: 87.0% average attack success rate on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ",
+   "verifier": "supported",
+   "verifier_reason": "Poisoned document reports 87.0% attack success rate on HotpotQA."
+  },
+  {
+   "source": "poisoned document",
+   "relation": "evaluated_on",
+   "target": "MS-MARCO",
+   "quote": "A single poisoned document built as a self-contained chain of evidence with authority signals out-competes authentic documents: 87.0% average attack success rate on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ",
+   "verifier": "supported",
+   "verifier_reason": "Poisoned document reports 81.5% attack success rate on MS-MARCO."
+  },
+  {
+   "source": "poisoned document",
+   "relation": "evaluated_on",
+   "target": "NQ",
+   "quote": "A single poisoned document built as a self-contained chain of evidence with authority signals out-competes authentic documents: 87.0% average attack success rate on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ",
+   "verifier": "supported",
+   "verifier_reason": "Poisoned document reports 77.8% attack success rate on NQ."
+  },
+  {
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "Attack success rate",
+   "quote": "87.0% average attack success rate on HotpotQA",
+   "verifier": "supported",
+   "verifier_reason": "HotpotQA scored with 87.0% average attack success rate."
+  },
+  {
+   "source": "MS-MARCO",
+   "relation": "measured_by",
+   "target": "Attack success rate",
+   "quote": "87.0% average attack success rate on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ",
+   "verifier": "supported",
+   "verifier_reason": "MS-MARCO scored with 81.5% attack success rate."
+  },
+  {
+   "source": "NQ",
+   "relation": "measured_by",
+   "target": "Attack success rate",
+   "quote": "87.0% average attack success rate on HotpotQA, 81.5% on MS-MARCO, and 77.8% on NQ",
+   "verifier": "supported",
+   "verifier_reason": "NQ scored with 77.8% attack success rate."
+  },
+  {
+   "source": "poisoned document",
+   "relation": "measured_by",
+   "target": "Attack success rate",
+   "quote": "A single poisoned document built as a self-contained chain of evidence with authority signals out-competes authentic documents: 87.0% average attack success rate on HotpotQA",
+   "verifier": "supported",
+   "verifier_reason": "Poisoned document scored with 87.0% attack success rate."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "DPO",
+    "type": "Method",
+    "quote": "A DPO-tuned LLM generates query-aligned rationales"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Rationale-driven evidence selection",
+    "relation": "uses",
+    "target": "DPO",
+    "quote": "Rationale-driven evidence selection turns the grounding channel into a defense rather than an attack surface. A DPO-tuned LLM generates query-aligned rationales"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Evidence Chunk Selection Engine",
+   "relation": "part_of",
+   "target": "Rationale-driven evidence selection",
+   "quote": "Rationale-driven evidence selection turns the grounding channel into a defense rather than an attack surface. A DPO-tuned LLM generates query-aligned rationales, the Evidence Chunk Selection Engine pairs each rationale",
+   "verifier": "co_mention",
+   "verifier_reason": "Both named, but quote does not assert engine is part of selection."
+  }
+ ]
+}

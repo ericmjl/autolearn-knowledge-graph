@@ -54546,7 +54546,7 @@
   "type": "Tool",
   "quote": "On Drift Gauntlet with one frozen Gemini 4 model and four streams",
   "id": "gemini-4",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
@@ -54555,7 +54555,7 @@
   "type": "Metric",
   "quote": "removing Soft-HURT dropped macro accuracy from 66.46% to 56.11%",
   "id": "macro-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
@@ -54564,7 +54564,7 @@
   "type": "Method",
   "quote": "final mean accuracy was 73.22% for GUARD versus 69.92% for the no-evolve agent",
   "id": "no-evolve-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
@@ -54573,7 +54573,7 @@
   "type": "Metric",
   "quote": "GUARD held stream-mean accuracy across drift transitions",
   "id": "stream-mean-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
@@ -75985,6 +75985,105 @@
   "quote": "dependable execution calls for the pass^k perspective",
   "id": "dependable-execution",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+  "kind": "source-note",
+  "surface": "METEORA",
+  "type": "Method",
+  "quote": "The METEORA framework replaces opaque similarity-based re-ranking in sensitive-domain RAG with rationale-driven selection.",
+  "id": "meteora",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+  "kind": "source-note",
+  "surface": "DPO-tuned LLM",
+  "type": "Tool",
+  "quote": "A DPO-tuned LLM generates query-aligned retrieval rationales",
+  "id": "dpo-tuned-llm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+  "kind": "source-note",
+  "surface": "Evidence Chunk Selection Engine (ECSE)",
+  "type": "Method",
+  "quote": "an Evidence Chunk Selection Engine (ECSE) pairs rationales with evidence chunks and picks an adaptive cutoff",
+  "id": "evidence-chunk-selection-engine",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+  "kind": "source-note",
+  "surface": "Verifier LLM",
+  "type": "Tool",
+  "quote": "a Verifier LLM filters poisoned evidence using the same rationales",
+  "id": "verifier-llm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+  "kind": "source-note",
+  "surface": "SBERT re-ranking",
+  "type": "Method",
+  "quote": "Full METEORA takes 2.91s per query against SBERT re-ranking at 4.04s",
+  "id": "sbert-re-ranking",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+  "kind": "source-note",
+  "surface": "RankRAG",
+  "type": "Tool",
+  "quote": "Full METEORA takes 2.91s per query against SBERT re-ranking at 4.04s and RankRAG at 4.61s",
+  "id": "rankrag",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+  "kind": "source-note",
+  "surface": "statistical elbow detection",
+  "type": "Method",
+  "quote": "picks an adaptive cutoff via statistical elbow detection",
+  "id": "statistical-elbow-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+  "kind": "source-note",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "achieving 13.41% higher recall",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+  "kind": "source-note",
+  "surface": "precision",
+  "type": "Metric",
+  "quote": "21.05% higher precision",
+  "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+  "kind": "source-note",
+  "surface": "answer accuracy",
+  "type": "Metric",
+  "quote": "a 33.34% improvement in answer accuracy",
+  "id": "answer-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+  "kind": "source-note",
+  "surface": "adversarial robustness",
+  "type": "Metric",
+  "quote": "a 4.4x improvement in adversarial robustness",
+  "id": "adversarial-robustness",
+  "how": "new"
  },
  {
   "note": "notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023",
@@ -100215,6 +100314,96 @@
   "how": "alias"
  },
  {
+  "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+  "kind": "evergreen",
+  "surface": "Rationale-driven evidence selection",
+  "type": "Concept",
+  "quote": "Rationale-driven evidence selection turns the grounding channel into a defense rather than an attack surface.",
+  "id": "rationale-driven-evidence-selection",
+  "how": "new"
+ },
+ {
+  "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+  "kind": "evergreen",
+  "surface": "Evidence Chunk Selection Engine",
+  "type": "Tool",
+  "quote": "the Evidence Chunk Selection Engine pairs each rationale with the most similar chunk",
+  "id": "evidence-chunk-selection-engine",
+  "how": "alias"
+ },
+ {
+  "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+  "kind": "evergreen",
+  "surface": "Statistical elbow detection",
+  "type": "Method",
+  "quote": "applies statistical elbow detection to pick the cutoff",
+  "id": "statistical-elbow-detection",
+  "how": "alias"
+ },
+ {
+  "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+  "kind": "evergreen",
+  "surface": "verifier",
+  "type": "Concept",
+  "quote": "a verifier re-checks the selected set against the same rationales",
+  "id": "verifier",
+  "how": "alias"
+ },
+ {
+  "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+  "kind": "evergreen",
+  "surface": "rationale-consistency check",
+  "type": "Concept",
+  "quote": "one poisoned claim has to survive the rationale-consistency check",
+  "id": "rationale-consistency-check",
+  "how": "new"
+ },
+ {
+  "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+  "kind": "evergreen",
+  "surface": "poisoned document",
+  "type": "Concept",
+  "quote": "A single poisoned document built as a self-contained chain of evidence",
+  "id": "poisoned-document",
+  "how": "alias"
+ },
+ {
+  "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+  "kind": "evergreen",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "87.0% average attack success rate on HotpotQA",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+  "kind": "evergreen",
+  "surface": "MS-MARCO",
+  "type": "Dataset",
+  "quote": "81.5% on MS-MARCO",
+  "id": "ms-marco",
+  "how": "alias"
+ },
+ {
+  "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+  "kind": "evergreen",
+  "surface": "NQ",
+  "type": "Dataset",
+  "quote": "77.8% on NQ",
+  "id": "nq",
+  "how": "alias"
+ },
+ {
+  "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+  "kind": "evergreen",
+  "surface": "Attack success rate",
+  "type": "Metric",
+  "quote": "87.0% average attack success rate on HotpotQA",
+  "id": "attack-success-rate",
+  "how": "alias"
+ },
+ {
   "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
   "kind": "evergreen",
   "surface": "labeled data",
@@ -101472,7 +101661,7 @@
   "type": "Concept",
   "quote": "each task decomposes into a pre-execution checklist of atomic yes/no predicates",
   "id": "pre-execution-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
@@ -101490,7 +101679,7 @@
   "type": "Dataset",
   "quote": "On the hosted Calendar track, GUARD hit 80.80% on 43 test tasks",
   "id": "calendar-track",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
@@ -101499,7 +101688,7 @@
   "type": "Metric",
   "quote": "GUARD reached 73.22% final mean accuracy versus 69.92% for the no-evolve agent",
   "id": "final-mean-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
@@ -101508,7 +101697,7 @@
   "type": "Method",
   "quote": "full GUARD regressed none against the no-evolve baseline",
   "id": "no-evolve-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",

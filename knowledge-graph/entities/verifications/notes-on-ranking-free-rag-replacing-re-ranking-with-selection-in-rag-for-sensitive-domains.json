@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1403,
+ "completion_tokens": 883,
+ "reasoning_tokens": 509,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.2,
+ "completion_tokens_all": 883,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "METEORA",
+   "relation": "uses",
+   "target": "DPO-tuned LLM",
+   "verdict": "supported",
+   "reason": "Quote says a DPO-tuned LLM generates rationales within METEORA."
+  },
+  {
+   "id": 1,
+   "source": "METEORA",
+   "relation": "uses",
+   "target": "Evidence Chunk Selection Engine (ECSE)",
+   "verdict": "supported",
+   "reason": "Quote says ECSE pairs rationales with evidence chunks in METEORA."
+  },
+  {
+   "id": 2,
+   "source": "METEORA",
+   "relation": "uses",
+   "target": "Verifier LLM",
+   "verdict": "supported",
+   "reason": "Quote says a Verifier LLM filters poisoned evidence in METEORA."
+  },
+  {
+   "id": 3,
+   "source": "Evidence Chunk Selection Engine (ECSE)",
+   "relation": "uses",
+   "target": "statistical elbow detection",
+   "verdict": "supported",
+   "reason": "Quote says ECSE picks cutoff via statistical elbow detection."
+  },
+  {
+   "id": 4,
+   "source": "METEORA",
+   "relation": "contrasts_with",
+   "target": "SBERT re-ranking",
+   "verdict": "supported",
+   "reason": "Quote sets METEORA against SBERT re-ranking on latency."
+  },
+  {
+   "id": 5,
+   "source": "METEORA",
+   "relation": "contrasts_with",
+   "target": "RankRAG",
+   "verdict": "supported",
+   "reason": "Quote sets METEORA against RankRAG on latency."
+  },
+  {
+   "id": 6,
+   "source": "METEORA",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote reports higher recall for METEORA."
+  },
+  {
+   "id": 7,
+   "source": "METEORA",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "supported",
+   "reason": "Quote reports higher precision for METEORA."
+  },
+  {
+   "id": 8,
+   "source": "METEORA",
+   "relation": "measured_by",
+   "target": "answer accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports improvement in answer accuracy."
+  },
+  {
+   "id": 9,
+   "source": "METEORA",
+   "relation": "measured_by",
+   "target": "adversarial robustness",
+   "verdict": "supported",
+   "reason": "Quote reports improvement in adversarial robustness."
+  }
+ ]
+}

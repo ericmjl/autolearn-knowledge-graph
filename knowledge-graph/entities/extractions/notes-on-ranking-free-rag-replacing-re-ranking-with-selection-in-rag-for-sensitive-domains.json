@@ -1,0 +1,171 @@
+{
+ "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "29069528414dc77b",
+ "extracted_at": "2026-12-17T19:17:30-05:00",
+ "prompt_tokens": 1693,
+ "completion_tokens": 4323,
+ "reasoning_tokens": 2983,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 89.3,
+ "completion_tokens_all": 4323,
+ "entities": [
+  {
+   "name": "METEORA",
+   "type": "Method",
+   "quote": "The METEORA framework replaces opaque similarity-based re-ranking in sensitive-domain RAG with rationale-driven selection."
+  },
+  {
+   "name": "DPO-tuned LLM",
+   "type": "Tool",
+   "quote": "A DPO-tuned LLM generates query-aligned retrieval rationales"
+  },
+  {
+   "name": "Evidence Chunk Selection Engine (ECSE)",
+   "type": "Method",
+   "quote": "an Evidence Chunk Selection Engine (ECSE) pairs rationales with evidence chunks and picks an adaptive cutoff"
+  },
+  {
+   "name": "Verifier LLM",
+   "type": "Tool",
+   "quote": "a Verifier LLM filters poisoned evidence using the same rationales"
+  },
+  {
+   "name": "SBERT re-ranking",
+   "type": "Method",
+   "quote": "Full METEORA takes 2.91s per query against SBERT re-ranking at 4.04s"
+  },
+  {
+   "name": "RankRAG",
+   "type": "Tool",
+   "quote": "Full METEORA takes 2.91s per query against SBERT re-ranking at 4.04s and RankRAG at 4.61s"
+  },
+  {
+   "name": "statistical elbow detection",
+   "type": "Method",
+   "quote": "picks an adaptive cutoff via statistical elbow detection"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "achieving 13.41% higher recall"
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "21.05% higher precision"
+  },
+  {
+   "name": "answer accuracy",
+   "type": "Metric",
+   "quote": "a 33.34% improvement in answer accuracy"
+  },
+  {
+   "name": "adversarial robustness",
+   "type": "Metric",
+   "quote": "a 4.4x improvement in adversarial robustness"
+  }
+ ],
+ "relations": [
+  {
+   "source": "METEORA",
+   "relation": "uses",
+   "target": "DPO-tuned LLM",
+   "quote": "The METEORA framework replaces opaque similarity-based re-ranking in sensitive-domain RAG with rationale-driven selection. A DPO-tuned LLM generates query-aligned retrieval rationales",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a DPO-tuned LLM generates rationales within METEORA.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "METEORA",
+   "relation": "uses",
+   "target": "Evidence Chunk Selection Engine (ECSE)",
+   "quote": "METEORA replaces top-k re-ranking with rationale-driven selection. A DPO-tuned LLM generates query-aligned rationales, an Evidence Chunk Selection Engine (ECSE) pairs rationales with evidence chunks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ECSE pairs rationales with evidence chunks in METEORA.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "METEORA",
+   "relation": "uses",
+   "target": "Verifier LLM",
+   "quote": "METEORA replaces top-k re-ranking with rationale-driven selection. A DPO-tuned LLM generates query-aligned rationales, an Evidence Chunk Selection Engine (ECSE) pairs rationales with evidence chunks and picks an adaptive cutoff via statistical elbow detection with z-score normalization, and a Verifier LLM filters poisoned evidence using the same rationales.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a Verifier LLM filters poisoned evidence in METEORA.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Evidence Chunk Selection Engine (ECSE)",
+   "relation": "uses",
+   "target": "statistical elbow detection",
+   "quote": "an Evidence Chunk Selection Engine (ECSE) pairs rationales with evidence chunks and picks an adaptive cutoff via statistical elbow detection",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ECSE picks cutoff via statistical elbow detection.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "METEORA",
+   "relation": "contrasts_with",
+   "target": "SBERT re-ranking",
+   "quote": "Full METEORA takes 2.91s per query against SBERT re-ranking at 4.04s",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets METEORA against SBERT re-ranking on latency."
+  },
+  {
+   "source": "METEORA",
+   "relation": "contrasts_with",
+   "target": "RankRAG",
+   "quote": "Full METEORA takes 2.91s per query against SBERT re-ranking at 4.04s and RankRAG at 4.61s",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets METEORA against RankRAG on latency."
+  },
+  {
+   "source": "METEORA",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "METEORA processes about 80% fewer evidences than the traditional top-k baseline while achieving 13.41% higher recall",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports higher recall for METEORA."
+  },
+  {
+   "source": "METEORA",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "METEORA processes about 80% fewer evidences than the traditional top-k baseline while achieving 13.41% higher recall, 21.05% higher precision (without expansion)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports higher precision for METEORA."
+  },
+  {
+   "source": "METEORA",
+   "relation": "measured_by",
+   "target": "answer accuracy",
+   "quote": "METEORA processes about 80% fewer evidences than the traditional top-k baseline while achieving 13.41% higher recall, 21.05% higher precision (without expansion), and a 33.34% improvement in answer accuracy across six datasets",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports improvement in answer accuracy."
+  },
+  {
+   "source": "METEORA",
+   "relation": "measured_by",
+   "target": "adversarial robustness",
+   "quote": "METEORA reports a 4.4x improvement in adversarial robustness",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports improvement in adversarial robustness."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}
