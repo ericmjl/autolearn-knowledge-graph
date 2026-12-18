@@ -165,6 +165,7 @@
 - [[notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62|GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance]]
 - [[notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks|Every tested self-evolving agent gained tasks while regressing on solved tasks]]
 - [[notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model|27,280 Agent Runs Prove Your Harness Matters More Than Your Model]]
+- [[notes-on-model-routing-as-a-cost-reduction-primitive|Model Routing as a Cost-Reduction Primitive]]
 
 ## Notes
 

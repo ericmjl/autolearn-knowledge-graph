@@ -65,6 +65,7 @@
 - [[amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times|Amortized synthesis compaction pays off only when one corpus is queried many times]]
 - [[cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price|Cost per solved task exposes the harness's token burn at fixed model price]]
 - [[token-signals-stay-green-through-drift-weighted-fingerprints-catch-it|Token signals stay green through drift; weighted fingerprints catch it]]
+- [[size-the-routing-split-from-traffic-samples-and-four-signals|Size the routing split from traffic samples and four signals]]
 
 ## Open questions
 

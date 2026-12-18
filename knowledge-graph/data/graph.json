@@ -34280,6 +34280,74 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change.md"
+    },
+    {
+      "id": "p95-latency",
+      "type": "Concept",
+      "label": "P95 Latency",
+      "created_at": "2026-12-18T08:12:37.064515Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+        "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
+        "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+        "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+        "notes-on-model-routing-as-a-cost-reduction-primitive",
+        "production-drift-detection-inverts-the-eval-budget",
+        "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+        "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop"
+      ]
+    },
+    {
+      "id": "raw-model-routing-as-a-cost-reduction-primitive",
+      "type": "RawArticle",
+      "label": "Model Routing as a Cost-Reduction Primitive",
+      "title": "Model Routing as a Cost-Reduction Primitive",
+      "url": "https://aiengineeringfromscratch.com/learn/infrastructure-and-production/model-routing",
+      "hash_sha256": "2537d771a75da43b",
+      "fetched_at": "2026-12-18T08:01:56Z",
+      "fetch_status": "ok",
+      "domain": "aiengineeringfromscratch.com",
+      "path": "raw/model-routing-as-a-cost-reduction-primitive.md",
+      "created_at": "2026-12-18T08:12:37Z"
+    },
+    {
+      "id": "notes-on-model-routing-as-a-cost-reduction-primitive",
+      "type": "SourceNote",
+      "label": "Notes on: Model Routing as a Cost-Reduction Primitive",
+      "title": "Notes on: Model Routing as a Cost-Reduction Primitive",
+      "raw": "model-routing-as-a-cost-reduction-primitive",
+      "url": "https://aiengineeringfromscratch.com/learn/infrastructure-and-production/model-routing",
+      "created_at": "2026-12-18T08:03:03Z",
+      "updated_at": "2026-12-18T08:03:03Z",
+      "path": "source-notes/notes-on-model-routing-as-a-cost-reduction-primitive.md"
+    },
+    {
+      "id": "size-the-routing-split-from-traffic-samples-and-four-signals",
+      "type": "EvergreenNote",
+      "label": "Size the routing split from traffic samples and four signals",
+      "title": "Size the routing split from traffic samples and four signals",
+      "slug": "size-the-routing-split-from-traffic-samples-and-four-signals",
+      "inputs": [
+        "notes-on-model-routing-as-a-cost-reduction-primitive",
+        "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax"
+      ],
+      "provenance_urls": [
+        "https://aiengineeringfromscratch.com/learn/infrastructure-and-production/model-routing",
+        "https://www.langchain.com/blog/switchyard-agent-routing-benchmark",
+        "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.orcarouter.ai/blog/auto-router",
+        "https://beforeyouship.dev/blog/model-routing-cost-optimization"
+      ],
+      "created_at": "2026-12-18T08:08:49Z",
+      "updated_at": "2026-12-18T08:08:49Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/size-the-routing-split-from-traffic-samples-and-four-signals.md"
     }
   ],
   "edges": [
@@ -52052,6 +52120,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+      "target": "agent-starts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -53845,6 +53920,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
       "target": "raw-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-model-routing-as-a-cost-reduction-primitive",
+      "target": "raw-model-routing-as-a-cost-reduction-primitive"
     },
     {
       "type": "SUMMARIZES",
@@ -61948,6 +62028,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "size-the-routing-split-from-traffic-samples-and-four-signals",
+      "target": "notes-on-model-routing-as-a-cost-reduction-primitive"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "size-the-routing-split-from-traffic-samples-and-four-signals",
+      "target": "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
       "target": "notes-on-drift-detection-patterns-for-production-agents-latentmesh"
     },
@@ -63301,8 +63391,71 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
-      "target": "agent-starts",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-routing-as-a-cost-reduction-primitive",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-routing-as-a-cost-reduction-primitive",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-drift-detection-inverts-the-eval-budget",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "size-the-routing-split-from-traffic-samples-and-four-signals",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+      "target": "p95-latency",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
