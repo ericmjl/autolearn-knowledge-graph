@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1402,
+ "completion_tokens": 1024,
+ "reasoning_tokens": 616,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.0,
+ "completion_tokens_all": 1024,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CAMA",
+   "relation": "uses",
+   "target": "Hill diversity measure",
+   "verdict": "supported",
+   "reason": "Quote says CAMA estimates effective sources \"with a Hill diversity measure\"."
+  },
+  {
+   "id": 1,
+   "source": "CAMA",
+   "relation": "evaluated_on",
+   "target": "MemoryAgentBench",
+   "verdict": "supported",
+   "reason": "Experiments on MemoryAgentBench show CAMA beats baselines."
+  },
+  {
+   "id": 2,
+   "source": "CAMA",
+   "relation": "evaluated_on",
+   "target": "LongMemEval",
+   "verdict": "supported",
+   "reason": "Experiments on LongMemEval show CAMA beats baselines."
+  },
+  {
+   "id": 3,
+   "source": "CAMA",
+   "relation": "evaluated_on",
+   "target": "LoCoMo",
+   "verdict": "supported",
+   "reason": "Experiments on LoCoMo show CAMA beats baselines."
+  },
+  {
+   "id": 4,
+   "source": "CAMA",
+   "relation": "uses",
+   "target": "DeepSeek-V4-Flash",
+   "verdict": "supported",
+   "reason": "Experiments are run \"with DeepSeek-V4-Flash\"."
+  },
+  {
+   "id": 5,
+   "source": "CAMA",
+   "relation": "uses",
+   "target": "Qwen3.6-27B",
+   "verdict": "supported",
+   "reason": "Experiments are run \"with Qwen3.6-27B\"."
+  },
+  {
+   "id": 6,
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "Vanilla RAG",
+   "verdict": "supported",
+   "reason": "Quote explicitly says \"CAMA beats Vanilla RAG\"."
+  },
+  {
+   "id": 7,
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "Mem0",
+   "verdict": "supported",
+   "reason": "Quote explicitly says \"CAMA beats ... Mem0\"."
+  },
+  {
+   "id": 8,
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "HippoRAG",
+   "verdict": "supported",
+   "reason": "Quote explicitly says \"CAMA beats ... HippoRAG\"."
+  },
+  {
+   "id": 9,
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "MAD",
+   "verdict": "supported",
+   "reason": "Quote explicitly says \"CAMA beats ... MAD\"."
+  }
+ ]
+}

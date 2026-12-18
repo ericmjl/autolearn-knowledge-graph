@@ -28788,7 +28788,7 @@
   "type": "Tool",
   "quote": "The RAGSieve source builds that contrast at two scopes",
   "id": "ragsieve",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
@@ -28797,7 +28797,7 @@
   "type": "Method",
   "quote": "RSQ contrasts the generation-bound candidates with the lower-ranked tail of the same retrieval",
   "id": "rsq",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
@@ -28806,7 +28806,7 @@
   "type": "Method",
   "quote": "RSG contrasts each document's strongest retained semantic relations with the floor of its own neighborhood",
   "id": "rsg",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
@@ -28815,7 +28815,7 @@
   "type": "Dataset",
   "quote": "CamoDocs poison dispersed across benign carriers is detected at 1.4% by clique search while RSG reaches 79.6%",
   "id": "camodocs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
@@ -28851,7 +28851,7 @@
   "type": "Method",
   "quote": "a consensus detector reaches 20.4% AUROC",
   "id": "consensus-detector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
@@ -28860,7 +28860,7 @@
   "type": "Method",
   "quote": "CamoDocs poison dispersed across benign carriers is detected at 1.4% by clique search while RSG reaches 79.6%",
   "id": "clique-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
@@ -28869,7 +28869,7 @@
   "type": "Concept",
   "quote": "signatures close the unsigned-ingestion door",
   "id": "signatures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
@@ -29455,6 +29455,105 @@
   "quote": "The response is a checkpoint plus an abort policy, not a bigger context window.",
   "id": "checkpoint",
   "how": "alias"
+ },
+ {
+  "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+  "kind": "evergreen",
+  "surface": "CAMA",
+  "type": "Method",
+  "quote": "On MemoryAgentBench, LongMemEval, and LoCoMo with DeepSeek-V4-Flash and Qwen3.6-27B, CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG, improving Correct Minority Recovery and lowering Replication Sensitivity.",
+  "id": "cama",
+  "how": "new"
+ },
+ {
+  "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+  "kind": "evergreen",
+  "surface": "Vanilla RAG",
+  "type": "Method",
+  "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+  "id": "vanilla-rag",
+  "how": "alias"
+ },
+ {
+  "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+  "kind": "evergreen",
+  "surface": "Mem0",
+  "type": "Tool",
+  "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+  "id": "mem0",
+  "how": "new"
+ },
+ {
+  "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+  "kind": "evergreen",
+  "surface": "HippoRAG",
+  "type": "Tool",
+  "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+  "id": "hipporag",
+  "how": "new"
+ },
+ {
+  "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+  "kind": "evergreen",
+  "surface": "MAD",
+  "type": "Method",
+  "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+  "id": "mad",
+  "how": "new"
+ },
+ {
+  "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+  "kind": "evergreen",
+  "surface": "MADAM-RAG",
+  "type": "Method",
+  "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+  "id": "madam-rag",
+  "how": "alias"
+ },
+ {
+  "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+  "kind": "evergreen",
+  "surface": "MemoryAgentBench",
+  "type": "Dataset",
+  "quote": "On MemoryAgentBench, LongMemEval, and LoCoMo with DeepSeek-V4-Flash and Qwen3.6-27B, CAMA beats Vanilla RAG",
+  "id": "memoryagentbench",
+  "how": "new"
+ },
+ {
+  "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+  "kind": "evergreen",
+  "surface": "DeepSeek-V4-Flash",
+  "type": "Tool",
+  "quote": "with DeepSeek-V4-Flash and Qwen3.6-27B, CAMA beats Vanilla RAG",
+  "id": "deepseek-v4-flash",
+  "how": "alias"
+ },
+ {
+  "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+  "kind": "evergreen",
+  "surface": "Qwen3.6-27B",
+  "type": "Tool",
+  "quote": "with DeepSeek-V4-Flash and Qwen3.6-27B, CAMA beats Vanilla RAG",
+  "id": "qwen3.8-27b",
+  "how": "alias"
+ },
+ {
+  "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+  "kind": "evergreen",
+  "surface": "Correct Minority Recovery",
+  "type": "Metric",
+  "quote": "improving Correct Minority Recovery and lowering Replication Sensitivity",
+  "id": "correct-minority-recovery",
+  "how": "new"
+ },
+ {
+  "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+  "kind": "evergreen",
+  "surface": "Replication Sensitivity",
+  "type": "Metric",
+  "quote": "improving Correct Minority Recovery and lowering Replication Sensitivity",
+  "id": "replication-sensitivity",
+  "how": "new"
  },
  {
   "note": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
@@ -41226,6 +41325,114 @@
   "type": "Method",
   "quote": "Tool-output pruning, filesystem offloading (a copy of the context saved to disk), and small-model summarization all land near the baseline",
   "id": "filesystem-offloading",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+  "kind": "source-note",
+  "surface": "Memory Correlation Bias",
+  "type": "Concept",
+  "quote": "The authors identify Memory Correlation Bias in long-term multi-agent systems",
+  "id": "memory-correlation-bias",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+  "kind": "source-note",
+  "surface": "CAMA",
+  "type": "Method",
+  "quote": "Their CAMA framework maps retrieved memories onto query-conditioned latent evidence slots",
+  "id": "cama",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+  "kind": "source-note",
+  "surface": "Hill diversity measure",
+  "type": "Metric",
+  "quote": "then estimates the effective number of independent evidence sources with a Hill diversity measure rather than raw entry count",
+  "id": "hill-diversity-measure",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+  "kind": "source-note",
+  "surface": "MemoryAgentBench",
+  "type": "Dataset",
+  "quote": "Experiments on MemoryAgentBench, LongMemEval, and LoCoMo",
+  "id": "memoryagentbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+  "kind": "source-note",
+  "surface": "LongMemEval",
+  "type": "Dataset",
+  "quote": "Experiments on MemoryAgentBench, LongMemEval, and LoCoMo",
+  "id": "longmemeval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+  "kind": "source-note",
+  "surface": "LoCoMo",
+  "type": "Dataset",
+  "quote": "Experiments on MemoryAgentBench, LongMemEval, and LoCoMo",
+  "id": "locomo",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+  "kind": "source-note",
+  "surface": "DeepSeek-V4-Flash",
+  "type": "Tool",
+  "quote": "with DeepSeek-V4-Flash and Qwen3.6-27B",
+  "id": "deepseek-v4-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+  "kind": "source-note",
+  "surface": "Qwen3.6-27B",
+  "type": "Tool",
+  "quote": "with DeepSeek-V4-Flash and Qwen3.6-27B",
+  "id": "qwen3.8-27b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+  "kind": "source-note",
+  "surface": "Vanilla RAG",
+  "type": "Method",
+  "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+  "id": "vanilla-rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+  "kind": "source-note",
+  "surface": "Mem0",
+  "type": "Tool",
+  "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+  "id": "mem0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+  "kind": "source-note",
+  "surface": "HippoRAG",
+  "type": "Tool",
+  "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+  "id": "hipporag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+  "kind": "source-note",
+  "surface": "MAD",
+  "type": "Method",
+  "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+  "id": "mad",
   "how": "alias"
  },
  {
@@ -77748,7 +77955,7 @@
   "type": "Method",
   "quote": "Across three QA datasets, three dense retrievers, and six poisoning constructions, RSQ detects 82.2% of poison at 5% clean-removal budget against 52.5% for the strongest query-time baseline GMTP, with 95.2% macro AUROC versus 81.1%.",
   "id": "gmtp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
@@ -77757,7 +77964,7 @@
   "type": "Method",
   "quote": "CleanBase obtains 79.4% macro AUROC and 37.6% budgeted detection against RSG's 93.3% and 79.8%",
   "id": "cleanbase",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
@@ -77766,7 +77973,7 @@
   "type": "Method",
   "quote": "With five injected documents, RAGSentinel reaches only 20.4% AUROC because the coordinated documents can occupy half its top-10 input and let the repeated poisoned stance influence its consensus reference.",
   "id": "ragsentinel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
@@ -77784,7 +77991,7 @@
   "type": "Dataset",
   "quote": "CleanBase's clique search detects 44.6% of PR-B poison but only 1.4% of CamoDocs poison dispersed across benign carriers.",
   "id": "pr-b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",

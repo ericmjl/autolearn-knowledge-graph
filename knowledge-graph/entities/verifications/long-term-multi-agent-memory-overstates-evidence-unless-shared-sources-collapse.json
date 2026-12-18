@@ -1,0 +1,86 @@
+{
+ "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1251,
+ "completion_tokens": 1170,
+ "reasoning_tokens": 808,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.1,
+ "completion_tokens_all": 1170,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CAMA",
+   "relation": "evaluated_on",
+   "target": "MemoryAgentBench",
+   "verdict": "supported",
+   "reason": "Quote places CAMA's beating of Vanilla RAG on MemoryAgentBench."
+  },
+  {
+   "id": 1,
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "Vanilla RAG",
+   "verdict": "supported",
+   "reason": "Quote explicitly says CAMA beats Vanilla RAG."
+  },
+  {
+   "id": 2,
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "Mem0",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists Mem0 among things CAMA beats."
+  },
+  {
+   "id": 3,
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "HippoRAG",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists HippoRAG among things CAMA beats."
+  },
+  {
+   "id": 4,
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "MAD",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists MAD among things CAMA beats."
+  },
+  {
+   "id": 5,
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "MADAM-RAG",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists MADAM-RAG among things CAMA beats."
+  },
+  {
+   "id": 6,
+   "source": "CAMA",
+   "relation": "uses",
+   "target": "DeepSeek-V4-Flash",
+   "verdict": "supported",
+   "reason": "Quote says CAMA is run \"with DeepSeek-V4-Flash\"."
+  },
+  {
+   "id": 7,
+   "source": "CAMA",
+   "relation": "uses",
+   "target": "Qwen3.6-27B",
+   "verdict": "supported",
+   "reason": "Quote says CAMA is run \"with Qwen3.6-27B\"."
+  },
+  {
+   "id": 8,
+   "source": "CAMA",
+   "relation": "measured_by",
+   "target": "Correct Minority Recovery",
+   "verdict": "supported",
+   "reason": "Quote says CAMA improves Correct Minority Recovery, a metric."
+  }
+ ]
+}

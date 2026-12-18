@@ -1,0 +1,170 @@
+{
+ "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2a7611ed1b0eda91",
+ "extracted_at": "2026-12-18T12:16:52-05:00",
+ "prompt_tokens": 1526,
+ "completion_tokens": 3150,
+ "reasoning_tokens": 1764,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 66.5,
+ "completion_tokens_all": 3150,
+ "entities": [
+  {
+   "name": "CAMA",
+   "type": "Method",
+   "quote": "On MemoryAgentBench, LongMemEval, and LoCoMo with DeepSeek-V4-Flash and Qwen3.6-27B, CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG, improving Correct Minority Recovery and lowering Replication Sensitivity."
+  },
+  {
+   "name": "Vanilla RAG",
+   "type": "Method",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG"
+  },
+  {
+   "name": "Mem0",
+   "type": "Tool",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG"
+  },
+  {
+   "name": "HippoRAG",
+   "type": "Tool",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG"
+  },
+  {
+   "name": "MAD",
+   "type": "Method",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG"
+  },
+  {
+   "name": "MADAM-RAG",
+   "type": "Method",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG"
+  },
+  {
+   "name": "MemoryAgentBench",
+   "type": "Dataset",
+   "quote": "On MemoryAgentBench, LongMemEval, and LoCoMo with DeepSeek-V4-Flash and Qwen3.6-27B, CAMA beats Vanilla RAG"
+  },
+  {
+   "name": "DeepSeek-V4-Flash",
+   "type": "Tool",
+   "quote": "with DeepSeek-V4-Flash and Qwen3.6-27B, CAMA beats Vanilla RAG"
+  },
+  {
+   "name": "Qwen3.6-27B",
+   "type": "Tool",
+   "quote": "with DeepSeek-V4-Flash and Qwen3.6-27B, CAMA beats Vanilla RAG"
+  },
+  {
+   "name": "Correct Minority Recovery",
+   "type": "Metric",
+   "quote": "improving Correct Minority Recovery and lowering Replication Sensitivity"
+  },
+  {
+   "name": "Replication Sensitivity",
+   "type": "Metric",
+   "quote": "improving Correct Minority Recovery and lowering Replication Sensitivity"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CAMA",
+   "relation": "evaluated_on",
+   "target": "MemoryAgentBench",
+   "quote": "On MemoryAgentBench, LongMemEval, and LoCoMo with DeepSeek-V4-Flash and Qwen3.6-27B, CAMA beats Vanilla RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote places CAMA's beating of Vanilla RAG on MemoryAgentBench."
+  },
+  {
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "Vanilla RAG",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says CAMA beats Vanilla RAG."
+  },
+  {
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "Mem0",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists Mem0 among things CAMA beats."
+  },
+  {
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "HippoRAG",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists HippoRAG among things CAMA beats."
+  },
+  {
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "MAD",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists MAD among things CAMA beats."
+  },
+  {
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "MADAM-RAG",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists MADAM-RAG among things CAMA beats."
+  },
+  {
+   "source": "CAMA",
+   "relation": "uses",
+   "target": "DeepSeek-V4-Flash",
+   "quote": "with DeepSeek-V4-Flash and Qwen3.6-27B, CAMA beats Vanilla RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CAMA is run \"with DeepSeek-V4-Flash\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CAMA",
+   "relation": "uses",
+   "target": "Qwen3.6-27B",
+   "quote": "with DeepSeek-V4-Flash and Qwen3.6-27B, CAMA beats Vanilla RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CAMA is run \"with Qwen3.6-27B\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CAMA",
+   "relation": "measured_by",
+   "target": "Correct Minority Recovery",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG, improving Correct Minority Recovery",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CAMA improves Correct Minority Recovery, a metric."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "CAMA",
+    "relation": "measured_by",
+    "target": "Replication Sensitivity",
+    "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG, lowering Replication Sensitivity"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

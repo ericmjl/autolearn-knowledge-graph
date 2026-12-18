@@ -1,0 +1,174 @@
+{
+ "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ad405656bb7dff59",
+ "extracted_at": "2026-12-18T12:17:14-05:00",
+ "prompt_tokens": 1767,
+ "completion_tokens": 4202,
+ "reasoning_tokens": 2780,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.1,
+ "completion_tokens_all": 4202,
+ "entities": [
+  {
+   "name": "Memory Correlation Bias",
+   "type": "Concept",
+   "quote": "The authors identify Memory Correlation Bias in long-term multi-agent systems"
+  },
+  {
+   "name": "CAMA",
+   "type": "Method",
+   "quote": "Their CAMA framework maps retrieved memories onto query-conditioned latent evidence slots"
+  },
+  {
+   "name": "Hill diversity measure",
+   "type": "Metric",
+   "quote": "then estimates the effective number of independent evidence sources with a Hill diversity measure rather than raw entry count"
+  },
+  {
+   "name": "MemoryAgentBench",
+   "type": "Dataset",
+   "quote": "Experiments on MemoryAgentBench, LongMemEval, and LoCoMo"
+  },
+  {
+   "name": "LongMemEval",
+   "type": "Dataset",
+   "quote": "Experiments on MemoryAgentBench, LongMemEval, and LoCoMo"
+  },
+  {
+   "name": "LoCoMo",
+   "type": "Dataset",
+   "quote": "Experiments on MemoryAgentBench, LongMemEval, and LoCoMo"
+  },
+  {
+   "name": "DeepSeek-V4-Flash",
+   "type": "Tool",
+   "quote": "with DeepSeek-V4-Flash and Qwen3.6-27B"
+  },
+  {
+   "name": "Qwen3.6-27B",
+   "type": "Tool",
+   "quote": "with DeepSeek-V4-Flash and Qwen3.6-27B"
+  },
+  {
+   "name": "Vanilla RAG",
+   "type": "Method",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG"
+  },
+  {
+   "name": "Mem0",
+   "type": "Tool",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG"
+  },
+  {
+   "name": "HippoRAG",
+   "type": "Tool",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG"
+  },
+  {
+   "name": "MAD",
+   "type": "Method",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CAMA",
+   "relation": "evaluated_on",
+   "target": "MemoryAgentBench",
+   "quote": "Experiments on MemoryAgentBench, LongMemEval, and LoCoMo with DeepSeek-V4-Flash and Qwen3.6-27B show CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Experiments on MemoryAgentBench show CAMA beats baselines."
+  },
+  {
+   "source": "CAMA",
+   "relation": "evaluated_on",
+   "target": "LongMemEval",
+   "quote": "Experiments on MemoryAgentBench, LongMemEval, and LoCoMo with DeepSeek-V4-Flash and Qwen3.6-27B show CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Experiments on LongMemEval show CAMA beats baselines."
+  },
+  {
+   "source": "CAMA",
+   "relation": "evaluated_on",
+   "target": "LoCoMo",
+   "quote": "Experiments on MemoryAgentBench, LongMemEval, and LoCoMo with DeepSeek-V4-Flash and Qwen3.6-27B show CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Experiments on LoCoMo show CAMA beats baselines."
+  },
+  {
+   "source": "CAMA",
+   "relation": "uses",
+   "target": "DeepSeek-V4-Flash",
+   "quote": "with DeepSeek-V4-Flash and Qwen3.6-27B show CAMA beats Vanilla RAG",
+   "verifier": "supported",
+   "verifier_reason": "Experiments are run \"with DeepSeek-V4-Flash\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CAMA",
+   "relation": "uses",
+   "target": "Qwen3.6-27B",
+   "quote": "with DeepSeek-V4-Flash and Qwen3.6-27B show CAMA beats Vanilla RAG",
+   "verifier": "supported",
+   "verifier_reason": "Experiments are run \"with Qwen3.6-27B\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "Vanilla RAG",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says \"CAMA beats Vanilla RAG\"."
+  },
+  {
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "Mem0",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says \"CAMA beats ... Mem0\"."
+  },
+  {
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "HippoRAG",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says \"CAMA beats ... HippoRAG\"."
+  },
+  {
+   "source": "CAMA",
+   "relation": "improves_on",
+   "target": "MAD",
+   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says \"CAMA beats ... MAD\"."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "CAMA",
+   "relation": "uses",
+   "target": "Hill diversity measure",
+   "quote": "Their CAMA framework maps retrieved memories onto query-conditioned latent evidence slots with a neuro-symbolic assignment module that blends provenance priors with a set encoder, then estimates the effective number of independent evidence sources with a Hill diversity measure rather than raw entry count.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CAMA estimates effective sources \"with a Hill diversity measure\".",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

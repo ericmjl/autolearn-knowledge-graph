@@ -48601,6 +48601,66 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "cama": {
+   "name": "CAMA",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mem0": {
+   "name": "Mem0",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hipporag": {
+   "name": "HippoRAG",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mad": {
+   "name": "MAD",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "memoryagentbench": {
+   "name": "MemoryAgentBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "correct-minority-recovery": {
+   "name": "Correct Minority Recovery",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "replication-sensitivity": {
+   "name": "Replication Sensitivity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "memory-correlation-bias": {
+   "name": "Memory Correlation Bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hill-diversity-measure": {
+   "name": "Hill diversity measure",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "locomo": {
+   "name": "LoCoMo",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -72706,6 +72766,26 @@
    "string": 0.842,
    "cosine": 0.555,
    "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CAMA",
+   "b": "ALMA",
+   "b_id": "alma",
+   "string": 0.75,
+   "cosine": 0.637,
+   "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MemoryAgentBench",
+   "b": "MedAgentBench",
+   "b_id": "medagentbench",
+   "string": 0.828,
+   "cosine": 0.831,
+   "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
