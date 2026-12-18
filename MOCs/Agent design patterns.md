@@ -87,6 +87,7 @@
 - [[notes-on-model-routing-as-a-cost-reduction-primitive|Model Routing as a Cost-Reduction Primitive]]
 - [[notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective|When Do Multi-Agent Systems Help? An Information Bottleneck Perspective]]
 - [[notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi|Beyond Pink Elephants: Multi-Layer Defense Strategies for Behavioral Control in Multi-Persona LLM Conversation Systems]]
+- [[notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504|StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]]
 
 ## Notes
 

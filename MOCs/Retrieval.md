@@ -125,6 +125,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks|Hierarchical contamination detection catches semantic benchmark leakage that token checks miss]]
 - [[content-anchored-labels-keep-a-golden-set-true-across-re-chunks|Content-anchored labels keep a golden set true across re-chunks]]
 - [[lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls|Lint keeps an agent-kept wiki honest by separating defects from judgment calls]]
+- [[stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]]
 
 ## See also
 

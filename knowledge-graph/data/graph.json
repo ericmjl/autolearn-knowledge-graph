@@ -4332,7 +4332,8 @@
       "slug": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
       "inputs": [
         "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments",
-        "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
+        "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
+        "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504"
       ],
       "provenance_urls": [
         "https://arxiv.org/html/2608.24804v1",
@@ -4346,10 +4347,12 @@
         "https://arxiv.org/abs/2401.07339",
         "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
         "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
-        "https://en.wikipedia.org/wiki/Software_agent"
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3",
+        "https://www.alphaxiv.org/abs/2608.24804"
       ],
       "created_at": "2026-11-22T22:02:33Z",
-      "updated_at": "2026-11-22T22:02:33Z",
+      "updated_at": "2026-12-18T22:15:24Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -35021,6 +35024,48 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move.md"
+    },
+    {
+      "id": "context-loss",
+      "type": "Concept",
+      "label": "Context Loss",
+      "created_at": "2026-12-18T22:18:37.653804Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+        "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
+        "notes-on-ai-agent-silent-failures-in-production",
+        "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+        "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+        "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+        "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
+        "specialized-agents-fail-through-coordination-not-capability"
+      ]
+    },
+    {
+      "id": "raw-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "type": "RawArticle",
+      "label": "StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments",
+      "title": "StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments",
+      "url": "https://www.alphaxiv.org/abs/2608.24804",
+      "hash_sha256": "73e504f7dee52dda",
+      "fetched_at": "2026-12-18T22:01:54Z",
+      "fetch_status": "ok",
+      "domain": "www.alphaxiv.org",
+      "path": "raw/starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504.md",
+      "created_at": "2026-12-18T22:18:37Z"
+    },
+    {
+      "id": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "type": "SourceNote",
+      "label": "Notes on: StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments",
+      "title": "Notes on: StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments",
+      "raw": "starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "url": "https://www.alphaxiv.org/abs/2608.24804",
+      "created_at": "2026-12-18T22:02:20Z",
+      "updated_at": "2026-12-18T22:02:20Z",
+      "path": "source-notes/notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504.md"
     }
   ],
   "edges": [
@@ -53185,6 +53230,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -55623,6 +55689,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
       "target": "raw-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "target": "raw-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504"
     },
     {
       "type": "SUMMARIZES",
@@ -63561,6 +63632,11 @@
       "target": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
     },
     {
+      "type": "SYNTHESIZES",
+      "source": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+      "target": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504"
+    },
+    {
       "type": "EXTENDS",
       "source": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
       "target": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
@@ -64659,22 +64735,106 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
-      "target": "model-capability",
+      "source": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
+      "target": "context-loss",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
-      "target": "context-management",
+      "source": "notes-on-ai-agent-silent-failures-in-production",
+      "target": "context-loss",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
-      "target": "context-window",
+      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "target": "holdout-sets",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "target": "final-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "specialized-agents-fail-through-coordination-not-capability",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",
+      "target": "context-loss",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

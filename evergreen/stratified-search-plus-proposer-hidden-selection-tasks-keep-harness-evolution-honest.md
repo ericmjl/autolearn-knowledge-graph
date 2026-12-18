@@ -2,11 +2,11 @@
 type: "evergreen"
 title: "Stratified search plus proposer-hidden selection tasks keep harness evolution honest"
 created_at: "2026-11-22T22:02:33Z"
-updated_at: "2026-11-22T22:02:33Z"
-inputs: ["notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments", "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"]
-provenance_urls: ["https://arxiv.org/html/2608.24804v1", "https://arxiv.org/html/2607.12227v4", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
+updated_at: "2026-12-18T22:15:24Z"
+inputs: ["notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments", "harness-evolution-pays-off-only-with-a-dense-held-out-oracle", "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504"]
+provenance_urls: ["https://arxiv.org/html/2608.24804v1", "https://arxiv.org/html/2607.12227v4", "https://lilianweng.github.io/posts/2026-07-04-harness/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://arxiv.org/html/2607.08124v3", "https://www.alphaxiv.org/abs/2608.24804"]
 refutation_status: "untested"
-answers_questions: ["How do harness-evolution systems choose the held-in selection set and the held-out verifier, and does the split hold when the eval tasks overlap in distribution?"]
+answers_questions: ["How do harness-evolution systems choose the held-in selection set and the held-out verifier, and does the split hold when the eval tasks overlap in distribution?", "Does harness evolution generalize across model families or stay within one backbone's competence range?"]
 links: [{"to": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle", "rel": "extends", "why": "A builds on B’s held-out-oracle/post-selection framing by adding a concrete stratified proposer-hidden selection mechanism."}]
 ---
 
@@ -14,15 +14,20 @@ links: [{"to": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle", "
 
 Agent synthesis
 
-Harness evolution stays trustworthy only when the tasks that steer the search stay hidden from the proposer and the holdout is never consulted. The mechanism is a two-gate split: the evolution pool is built from baseline failure-mode, baseline score, and verifier pass rate, split into proposer-visible search tasks and proposer-hidden selection tasks with matched distributions, and the remaining tasks form a holdout that no proposal, acceptance, or evaluation may read. [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|The existing oracle note]] prescribes a held-in selection set and a verifier owned outside the loop; StarHarness gives that concrete shape. The baseline run on all N' reproducible tasks supplies the three descriptors, the pool samples roughly half of them, the proposer receives search-task traces and outcomes but none of the selection-task contents, traces, verifier feedback, or per-task outcomes, and acceptance requires an improvement in the hidden selection mean. That is why the 4-12 accepted changes per run lift full-benchmark scores by 20-35 percentage points (40.0% to 75.0% on ITBench), persist on tasks excluded from evolution, and transfer without re-evolution across GPT and Qwen model families. The contrast with the flat practice is the identity-collision trap [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|the existing note]] names: Meta-Harness searches and reports TerminalBench-2 on the same 89 tasks, and [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|the harness-evolution note]] shows a flat 63.2 versus 63.2 held-out score, where gains reflect adaptation to instances rather than reusable design. When the eval tasks overlap in distribution, the stratification by failure mode still forces both slices to be representative, so a flat split would misstate generalization. Budget the split before the first patch: run the baseline, match the search and selection slices on baseline score, failure mode, and verifier pass rate, and never put holdout outcomes anywhere in the loop.
+Harness evolution stays trustworthy only when the tasks that steer the search stay hidden from the proposer, and the same accepted patches buy turns and cost down, not just score. The mechanism is the two-gate split from [[notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504|the new StarHarness source]]: the proposer sees a search set of full traces, the selection set reveals only aggregate scores, and the holdout stays sealed.
+
+Accepted patches cluster into three learned specializations, interface repair, environment-convention encoding, and search compression, and they show up in the cost line. ITBench SRE moved from a 40.0% baseline to 75.0%, and EnterpriseOps-Gym cut cost per task by 53%, as fewer interaction turns and tool calls replaced the search path. The gains persist on tasks excluded from evolution and transfer without re-evolution across GPT and Qwen families, which answers the transfer question directly: the harness captures environment principles, not model-specific quirks.
+
+The stratified split in [[notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|the earlier StarHarness source]] is what keeps the lift honest rather than leakage, and the verdict still stays outside the driver, the discipline [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|the oracle note]] formalizes. Budget the split before the first patch, audit rendered requests, score on turns-per-task and cost per task as well as accuracy, and never put holdout outcomes in the loop.
 
 ## Where it comes from
 
 - [[notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments|StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]]
+- [[notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504|StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]]
 
 ## What this builds on
 
-- [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution pays off only with a dense, held-out oracle]]
+- [[harness-evolution-pays-off-only-with-a-dense-held-out-oracle|Harness evolution adapts on dense execution traces, gated by held-out oracles]]
 
 ## How it relates
 
