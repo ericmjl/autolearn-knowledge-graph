@@ -591,6 +591,7 @@
 - [[whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss|Whole-conversation evals catch the frustration that span-level checks miss]]
 - [[long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse|Long-term multi-agent memory overstates evidence unless shared sources collapse]]
 - [[a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem|A saturated review queue is a routing problem, not a staffing problem]]
+- [[chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty|Chain-of-thought faithfulness saturates low, so traces cannot certify honesty]]
 
 ## Open questions
 

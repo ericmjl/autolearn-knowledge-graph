@@ -34922,6 +34922,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off.md"
+    },
+    {
+      "id": "raw-reasoning-models-don-t-always-say-what-they-think",
+      "type": "RawArticle",
+      "label": "Reasoning models don't always say what they think",
+      "title": "Reasoning models don't always say what they think",
+      "url": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
+      "hash_sha256": "a2e9b66653d58183",
+      "fetched_at": "2026-12-18T20:02:08Z",
+      "fetch_status": "ok",
+      "domain": "www.anthropic.com",
+      "path": "raw/reasoning-models-don-t-always-say-what-they-think.md",
+      "created_at": "2026-12-18T20:14:33Z"
+    },
+    {
+      "id": "notes-on-reasoning-models-don-t-always-say-what-they-think",
+      "type": "SourceNote",
+      "label": "Notes on: Reasoning models don't always say what they think",
+      "title": "Notes on: Reasoning models don't always say what they think",
+      "raw": "reasoning-models-don-t-always-say-what-they-think",
+      "url": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
+      "created_at": "2026-12-18T20:03:04Z",
+      "updated_at": "2026-12-18T20:03:04Z",
+      "path": "source-notes/notes-on-reasoning-models-don-t-always-say-what-they-think.md"
+    },
+    {
+      "id": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+      "type": "EvergreenNote",
+      "label": "Chain-of-thought faithfulness saturates low, so traces cannot certify honesty",
+      "title": "Chain-of-thought faithfulness saturates low, so traces cannot certify honesty",
+      "slug": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+      "inputs": [
+        "notes-on-reasoning-models-don-t-always-say-what-they-think",
+        "real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link"
+      ],
+      "provenance_urls": [
+        "https://www.anthropic.com/research/reasoning-models-dont-say-think",
+        "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+        "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+        "https://workos.com/blog/agent-sandbox-egress-defaults",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-18T20:11:04Z",
+      "updated_at": "2026-12-18T20:11:04Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty.md"
     }
   ],
   "edges": [
@@ -52946,6 +52996,125 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -55124,6 +55293,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023",
       "target": "raw-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-reasoning-models-don-t-always-say-what-they-think",
+      "target": "raw-reasoning-models-don-t-always-say-what-they-think"
     },
     {
       "type": "SUMMARIZES",
@@ -57768,6 +57942,16 @@
       "type": "SYNTHESIZES",
       "source": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
       "target": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+      "target": "notes-on-reasoning-models-don-t-always-say-what-they-think"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+      "target": "real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link"
     },
     {
       "type": "SYNTHESIZES",
@@ -64385,120 +64569,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
-      "target": "five-benchmarks",
+      "source": "notes-on-reasoning-models-don-t-always-say-what-they-think",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
-      "target": "five-benchmarks",
+      "source": "notes-on-reasoning-models-don-t-always-say-what-they-think",
+      "target": "reasoning-models",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
-      "target": "five-benchmarks",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
-      "target": "five-benchmarks",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
-      "target": "five-benchmarks",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
-      "target": "five-benchmarks",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
-      "target": "multi-agent-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
-      "target": "five-benchmarks",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
-      "target": "agent-keeps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
-      "target": "multi-agent-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
-      "target": "five-benchmarks",
+      "source": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
