@@ -4017,6 +4017,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "when-do-multi-agent-systems-help-an-information-bottleneck-perspective": {
+  "title": "When Do Multi-Agent Systems Help? An Information Bottleneck Perspective",
+  "url": "https://www.alphaxiv.org/abs/2607.16133",
+  "authors": "Wendi Yu, Lianhao Zhou, Xiangjue Dong, Sai Sudarshan Barath, Declan Staunton, Byung-Jun Yoon, Xiaoning Qian, James Caverlee, Shuiwang Ji",
+  "publication": "Alphaxiv",
+  "date": "2026-12-07"
+ },
  "when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes": {
   "title": "When KPIs quietly erode: metric-drift detection patterns and investigator recipes",
   "url": "https://glasaly.com/blog/when-kpis-quietly-erode-metric-drift-detection-patterns",
