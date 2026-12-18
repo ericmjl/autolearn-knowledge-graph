@@ -274,6 +274,7 @@
 - [[notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure|AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure]]
 - [[notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks|Every tested self-evolving agent gained tasks while regressing on solved tasks]]
 - [[notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers|Shrinking the Generation-Verification Gap with Weak Verifiers]]
+- [[notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia|Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA]]
 
 ## Notes
 
@@ -570,6 +571,7 @@
 - [[a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator|A semantic external check fails when the judge is weaker than the creator]]
 - [[frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion|Frozen regression suites and held-out transfer, not benchmark gains, gate harness promotion]]
 - [[weigh-verifier-votes-by-estimated-accuracy-not-by-per-question-verdict|Weigh verifier votes by estimated accuracy, not by per-question verdict]]
+- [[drift-thresholds-route-the-shadow-set-intake|Drift thresholds route the shadow-set intake]]
 
 ## Open questions
 

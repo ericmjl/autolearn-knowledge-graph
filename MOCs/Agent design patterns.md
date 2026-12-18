@@ -141,6 +141,7 @@
 - [[sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move|Sliced structural signals and canary replay catch drift before scores move]]
 - [[a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model|A behavior profile on a ladder of budgets turns compaction control into a per-model measurement]]
 - [[steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard|Steps set harness cost and model swaps reorder the leaderboard]]
+- [[drift-thresholds-route-the-shadow-set-intake|Drift thresholds route the shadow-set intake]]
 
 ## Open questions
 

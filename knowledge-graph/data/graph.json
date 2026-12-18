@@ -34097,6 +34097,75 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard.md"
+    },
+    {
+      "id": "offline-evaluation",
+      "type": "Concept",
+      "label": "Offline Evaluation",
+      "created_at": "2026-12-18T05:16:52.142372Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+        "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+        "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+        "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
+        "notes-on-monitoring-rag-quality-in-production-rag-eval",
+        "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
+        "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",
+        "risk-graded-retention-keeps-agent-traces-useful-at-production-scale"
+      ]
+    },
+    {
+      "id": "raw-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+      "type": "RawArticle",
+      "label": "Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA",
+      "title": "Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA",
+      "url": "https://benchmarkingagents.com/for-production-monitoring/",
+      "hash_sha256": "4d84ad6bf4a3e6df",
+      "fetched_at": "2026-12-18T05:02:36Z",
+      "fetch_status": "ok",
+      "domain": "benchmarkingagents.com",
+      "path": "raw/agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia.md",
+      "created_at": "2026-12-18T05:16:52Z"
+    },
+    {
+      "id": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+      "type": "SourceNote",
+      "label": "Notes on: Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA",
+      "title": "Notes on: Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA",
+      "raw": "agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+      "url": "https://benchmarkingagents.com/for-production-monitoring/",
+      "created_at": "2026-12-18T05:03:41Z",
+      "updated_at": "2026-12-18T05:03:41Z",
+      "path": "source-notes/notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia.md"
+    },
+    {
+      "id": "drift-thresholds-route-the-shadow-set-intake",
+      "type": "EvergreenNote",
+      "label": "Drift thresholds route the shadow-set intake",
+      "title": "Drift thresholds route the shadow-set intake",
+      "slug": "drift-thresholds-route-the-shadow-set-intake",
+      "inputs": [
+        "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+        "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest"
+      ],
+      "provenance_urls": [
+        "https://benchmarkingagents.com/for-production-monitoring/",
+        "https://www.kunalganglani.com/blog/ai-engineering-evals-gates",
+        "https://tianpan.co/blog/2026/04/28/gold-eval-drift-shadow-eval-distribution-shift",
+        "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/",
+        "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-18T05:13:19Z",
+      "updated_at": "2026-12-18T05:13:19Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/drift-thresholds-route-the-shadow-set-intake.md"
     }
   ],
   "edges": [
@@ -51764,6 +51833,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -51852,6 +51956,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agent-assisted-data-science-with-marimo-notebooks",
       "target": "raw-agent-assisted-data-science-with-marimo-notebooks"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+      "target": "raw-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia"
     },
     {
       "type": "SUMMARIZES",
@@ -57526,6 +57635,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "drift-thresholds-route-the-shadow-set-intake",
+      "target": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "drift-thresholds-route-the-shadow-set-intake",
+      "target": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
       "target": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
     },
@@ -62968,36 +63087,71 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
-      "target": "input-tokens",
+      "source": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
-      "target": "total-cost",
+      "source": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+      "target": "offline-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
-      "target": "agent-runs",
+      "source": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+      "target": "token-counts",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
-      "target": "input-tokens",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "offline-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
-      "target": "tool-calls",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-rag-quality-in-production-rag-eval",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "offline-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
