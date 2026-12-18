@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3a69f1afb87fb6b3",
+ "extracted_at": "2026-12-18T11:16:38-05:00",
+ "prompt_tokens": 1833,
+ "completion_tokens": 4762,
+ "reasoning_tokens": 3417,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 134.2,
+ "completion_tokens_all": 4762,
+ "entities": [
+  {
+   "name": "RAGSieve",
+   "type": "Method",
+   "quote": "RAGSieve detects poisoned documents in RAG without a trusted reference or poison labels, by comparing each suspect with its own local background."
+  },
+  {
+   "name": "RSQ",
+   "type": "Method",
+   "quote": "RSQ reaches 95.2% AUROC and 82.2% poison detection at a 5% clean-removal budget."
+  },
+  {
+   "name": "RSG",
+   "type": "Method",
+   "quote": "RSG reaches 93.3% AUROC and 79.8% budgeted detection, and is strongest on camouflaged injections."
+  },
+  {
+   "name": "GMTP",
+   "type": "Method",
+   "quote": "Across three QA datasets, three dense retrievers, and six poisoning constructions, RSQ detects 82.2% of poison at 5% clean-removal budget against 52.5% for the strongest query-time baseline GMTP, with 95.2% macro AUROC versus 81.1%."
+  },
+  {
+   "name": "CleanBase",
+   "type": "Method",
+   "quote": "CleanBase obtains 79.4% macro AUROC and 37.6% budgeted detection against RSG's 93.3% and 79.8%"
+  },
+  {
+   "name": "RAGSentinel",
+   "type": "Method",
+   "quote": "With five injected documents, RAGSentinel reaches only 20.4% AUROC because the coordinated documents can occupy half its top-10 input and let the repeated poisoned stance influence its consensus reference."
+  },
+  {
+   "name": "CamoDocs",
+   "type": "Dataset",
+   "quote": "on CamoDocs, CleanBase obtains 37.5% AUROC and 1.4% budgeted detection against RSG's 89.0% and 79.6%."
+  },
+  {
+   "name": "PR-B",
+   "type": "Dataset",
+   "quote": "CleanBase's clique search detects 44.6% of PR-B poison but only 1.4% of CamoDocs poison dispersed across benign carriers."
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "RSQ reaches 95.2% AUROC and 82.2% poison detection at a 5% clean-removal budget."
+  },
+  {
+   "name": "poison detection",
+   "type": "Metric",
+   "quote": "RSQ reaches 95.2% AUROC and 82.2% poison detection at a 5% clean-removal budget."
+  }
+ ],
+ "relations": [
+  {
+   "source": "RSQ",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "RSQ reaches 95.2% AUROC and 82.2% poison detection at a 5% clean-removal budget.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states RSQ reaches 95.2% AUROC."
+  },
+  {
+   "source": "RSQ",
+   "relation": "measured_by",
+   "target": "poison detection",
+   "quote": "RSQ reaches 95.2% AUROC and 82.2% poison detection at a 5% clean-removal budget.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states RSQ reaches 82.2% poison detection."
+  },
+  {
+   "source": "RSG",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "RSG reaches 93.3% AUROC and 79.8% budgeted detection, and is strongest on camouflaged injections.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states RSG reaches 93.3% AUROC."
+  },
+  {
+   "source": "RSG",
+   "relation": "evaluated_on",
+   "target": "CamoDocs",
+   "quote": "on CamoDocs, CleanBase obtains 37.5% AUROC and 1.4% budgeted detection against RSG's 89.0% and 79.6%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives RSG's scores on CamoDocs."
+  },
+  {
+   "source": "RSG",
+   "relation": "contrasts_with",
+   "target": "CleanBase",
+   "quote": "CleanBase obtains 79.4% macro AUROC and 37.6% budgeted detection against RSG's 93.3% and 79.8%",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets CleanBase against RSG's scores."
+  },
+  {
+   "source": "RSQ",
+   "relation": "contrasts_with",
+   "target": "GMTP",
+   "quote": "RSQ detects 82.2% of poison at 5% clean-removal budget against 52.5% for the strongest query-time baseline GMTP",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets RSQ against GMTP's baseline."
+  },
+  {
+   "source": "RAGSentinel",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "RAGSentinel reaches only 20.4% AUROC",
+   "verifier": "supported",
+   "verifier_reason": "Quote states RAGSentinel reaches 20.4% AUROC."
+  },
+  {
+   "source": "CleanBase",
+   "relation": "evaluated_on",
+   "target": "PR-B",
+   "quote": "CleanBase's clique search detects 44.6% of PR-B poison",
+   "verifier": "supported",
+   "verifier_reason": "Quote states CleanBase detects 44.6% of PR-B poison."
+  },
+  {
+   "source": "CleanBase",
+   "relation": "evaluated_on",
+   "target": "CamoDocs",
+   "quote": "CleanBase's clique search detects 44.6% of PR-B poison but only 1.4% of CamoDocs poison dispersed across benign carriers.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states CleanBase detects 1.4% of CamoDocs poison."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

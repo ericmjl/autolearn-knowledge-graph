@@ -1,0 +1,86 @@
+{
+ "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1292,
+ "completion_tokens": 1691,
+ "reasoning_tokens": 1306,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.8,
+ "completion_tokens_all": 1691,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RAGSieve",
+   "relation": "uses",
+   "target": "RSQ",
+   "verdict": "supported",
+   "reason": "Quote says RAGSieve source builds contrast at two scopes, RSQ being one."
+  },
+  {
+   "id": 1,
+   "source": "RAGSieve",
+   "relation": "uses",
+   "target": "RSG",
+   "verdict": "supported",
+   "reason": "Quote says RAGSieve source builds contrast at two scopes, RSG being one."
+  },
+  {
+   "id": 2,
+   "source": "RSG",
+   "relation": "evaluated_on",
+   "target": "CamoDocs",
+   "verdict": "supported",
+   "reason": "RSG reaches 79.6% on CamoDocs poison detection."
+  },
+  {
+   "id": 3,
+   "source": "clique search",
+   "relation": "evaluated_on",
+   "target": "CamoDocs",
+   "verdict": "supported",
+   "reason": "Clique search detects CamoDocs poison at 1.4%."
+  },
+  {
+   "id": 4,
+   "source": "consensus detector",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Consensus detector reaches 20.4% AUROC."
+  },
+  {
+   "id": 5,
+   "source": "RSG",
+   "relation": "improves_on",
+   "target": "clique search",
+   "verdict": "supported",
+   "reason": "RSG reaches 79.6% vs clique search's 1.4%."
+  },
+  {
+   "id": 6,
+   "source": "signatures",
+   "relation": "contrasts_with",
+   "target": "RAGSieve",
+   "verdict": "supported",
+   "reason": "Signatures and RAGSieve's scan are set against each other with 'while'."
+  },
+  {
+   "id": 7,
+   "source": "RSQ",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "co_mention",
+   "reason": "F1 is attributed to serial RSG plus RSQ, not RSQ alone."
+  },
+  {
+   "id": 8,
+   "source": "RSQ",
+   "relation": "measured_by",
+   "target": "attack success",
+   "verdict": "co_mention",
+   "reason": "Attack success is attributed to serial RSG plus RSQ, not RSQ alone."
+  }
+ ]
+}

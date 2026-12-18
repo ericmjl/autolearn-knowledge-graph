@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1262,
+ "completion_tokens": 1115,
+ "reasoning_tokens": 761,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.0,
+ "completion_tokens_all": 1115,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RSQ",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote states RSQ reaches 95.2% AUROC."
+  },
+  {
+   "id": 1,
+   "source": "RSQ",
+   "relation": "measured_by",
+   "target": "poison detection",
+   "verdict": "supported",
+   "reason": "Quote states RSQ reaches 82.2% poison detection."
+  },
+  {
+   "id": 2,
+   "source": "RSG",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote states RSG reaches 93.3% AUROC."
+  },
+  {
+   "id": 3,
+   "source": "RSG",
+   "relation": "evaluated_on",
+   "target": "CamoDocs",
+   "verdict": "supported",
+   "reason": "Quote gives RSG's scores on CamoDocs."
+  },
+  {
+   "id": 4,
+   "source": "RSG",
+   "relation": "contrasts_with",
+   "target": "CleanBase",
+   "verdict": "supported",
+   "reason": "Quote sets CleanBase against RSG's scores."
+  },
+  {
+   "id": 5,
+   "source": "RSQ",
+   "relation": "contrasts_with",
+   "target": "GMTP",
+   "verdict": "supported",
+   "reason": "Quote sets RSQ against GMTP's baseline."
+  },
+  {
+   "id": 6,
+   "source": "RAGSentinel",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote states RAGSentinel reaches 20.4% AUROC."
+  },
+  {
+   "id": 7,
+   "source": "CleanBase",
+   "relation": "evaluated_on",
+   "target": "PR-B",
+   "verdict": "supported",
+   "reason": "Quote states CleanBase detects 44.6% of PR-B poison."
+  },
+  {
+   "id": 8,
+   "source": "CleanBase",
+   "relation": "evaluated_on",
+   "target": "CamoDocs",
+   "verdict": "supported",
+   "reason": "Quote states CleanBase detects 1.4% of CamoDocs poison."
+  }
+ ]
+}

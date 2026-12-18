@@ -48535,6 +48535,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "ragsieve": {
+   "name": "RAGSieve",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rsq": {
+   "name": "RSQ",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rsg": {
+   "name": "RSG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "camodocs": {
+   "name": "CamoDocs",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "consensus-detector": {
+   "name": "consensus detector",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clique-search": {
+   "name": "clique search",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signatures": {
+   "name": "signatures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gmtp": {
+   "name": "GMTP",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cleanbase": {
+   "name": "CleanBase",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ragsentinel": {
+   "name": "RAGSentinel",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pr-b": {
+   "name": "PR-B",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -72610,6 +72676,36 @@
    "string": 0.844,
    "cosine": 0.799,
    "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CamoDocs",
+   "b": "RAMDocs",
+   "b_id": "ramdocs",
+   "string": 0.769,
+   "cosine": 0.689,
+   "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "signatures",
+   "b": "Named signature",
+   "b_id": "named-signature",
+   "string": 0.75,
+   "cosine": 0.854,
+   "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RAGSentinel",
+   "b": "SENTINEL",
+   "b_id": "sentinel",
+   "string": 0.842,
+   "cosine": 0.555,
+   "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

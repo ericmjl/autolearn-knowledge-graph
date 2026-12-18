@@ -28782,6 +28782,96 @@
   "how": "alias"
  },
  {
+  "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+  "kind": "evergreen",
+  "surface": "RAGSieve",
+  "type": "Tool",
+  "quote": "The RAGSieve source builds that contrast at two scopes",
+  "id": "ragsieve",
+  "how": "new"
+ },
+ {
+  "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+  "kind": "evergreen",
+  "surface": "RSQ",
+  "type": "Method",
+  "quote": "RSQ contrasts the generation-bound candidates with the lower-ranked tail of the same retrieval",
+  "id": "rsq",
+  "how": "new"
+ },
+ {
+  "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+  "kind": "evergreen",
+  "surface": "RSG",
+  "type": "Method",
+  "quote": "RSG contrasts each document's strongest retained semantic relations with the floor of its own neighborhood",
+  "id": "rsg",
+  "how": "new"
+ },
+ {
+  "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+  "kind": "evergreen",
+  "surface": "CamoDocs",
+  "type": "Dataset",
+  "quote": "CamoDocs poison dispersed across benign carriers is detected at 1.4% by clique search while RSG reaches 79.6%",
+  "id": "camodocs",
+  "how": "new"
+ },
+ {
+  "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+  "kind": "evergreen",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "a consensus detector reaches 20.4% AUROC",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+  "kind": "evergreen",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "retains 41.0% unpoisoned-retrieval F1 against 42.1% without filtering",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+  "kind": "evergreen",
+  "surface": "attack success",
+  "type": "Metric",
+  "quote": "Serial RSG plus RSQ lowers attack success from 67.4% to 16.1%",
+  "id": "attack-success",
+  "how": "alias"
+ },
+ {
+  "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+  "kind": "evergreen",
+  "surface": "consensus detector",
+  "type": "Method",
+  "quote": "a consensus detector reaches 20.4% AUROC",
+  "id": "consensus-detector",
+  "how": "new"
+ },
+ {
+  "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+  "kind": "evergreen",
+  "surface": "clique search",
+  "type": "Method",
+  "quote": "CamoDocs poison dispersed across benign carriers is detected at 1.4% by clique search while RSG reaches 79.6%",
+  "id": "clique-search",
+  "how": "new"
+ },
+ {
+  "note": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+  "kind": "evergreen",
+  "surface": "signatures",
+  "type": "Concept",
+  "quote": "signatures close the unsigned-ingestion door",
+  "id": "signatures",
+  "how": "new"
+ },
+ {
   "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
   "kind": "evergreen",
   "surface": "Classifier Context Rot",
@@ -74130,7 +74220,7 @@
   "type": "Concept",
   "quote": "Monte Carlo describes conversation-level evals for production agents.",
   "id": "conversation-level-evals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
@@ -74139,7 +74229,7 @@
   "type": "Concept",
   "quote": "**Entire-conversation evaluation.** Agent Evaluation Monitors can score a full multi-turn transcript as a whole, not just individual spans, using built-in templates like task completion, helpfulness, clarity, and prompt adherence.",
   "id": "entire-conversation-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
@@ -74148,7 +74238,7 @@
   "type": "Tool",
   "quote": "Agent Evaluation Monitors can score a full multi-turn transcript as a whole, not just individual spans",
   "id": "agent-evaluation-monitors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
@@ -74157,7 +74247,7 @@
   "type": "Concept",
   "quote": "whole multi-turn transcripts score against built-in templates (task completion, helpfulness, clarity, prompt adherence)",
   "id": "built-in-templates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
@@ -74166,7 +74256,7 @@
   "type": "Method",
   "quote": "A Satisfaction preset scores every conversation 1-5 (5 = composed and constructive, 1 = extreme frustration) with a defined rubric, scoring anchors, and bias guardrails, so you no longer have to write that eval yourself.",
   "id": "satisfaction-preset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
@@ -74175,7 +74265,7 @@
   "type": "Concept",
   "quote": "A Satisfaction preset scores every conversation 1-5 (5 = composed and constructive, 1 = extreme frustration) with a defined rubric, scoring anchors, and bias guardrails, so you no longer have to write that eval yourself.",
   "id": "bias-guardrails",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
@@ -74193,7 +74283,7 @@
   "type": "Concept",
   "quote": "Span-level grading misses whole-conversation quality.",
   "id": "span-level-grading",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
@@ -74202,7 +74292,7 @@
   "type": "Metric",
   "quote": "Frustration score, task completion, and other eval results show directly on the conversation itself",
   "id": "frustration-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
@@ -74211,7 +74301,7 @@
   "type": "Tool",
   "quote": "A Clusters panel automatically groups a workflow's conversations into named topics",
   "id": "clusters-panel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -77622,6 +77712,96 @@
   "type": "Method",
   "quote": "RAGShield supports Level 0 TLS-URL verification, Level 1 hash pinning at ingestion, Level 2 cross-reference against multiple official sources, and Level 3 full C2PA-style attestation",
   "id": "level-3-full-c2pa-style-attestation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+  "kind": "source-note",
+  "surface": "RAGSieve",
+  "type": "Method",
+  "quote": "RAGSieve detects poisoned documents in RAG without a trusted reference or poison labels, by comparing each suspect with its own local background.",
+  "id": "ragsieve",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+  "kind": "source-note",
+  "surface": "RSQ",
+  "type": "Method",
+  "quote": "RSQ reaches 95.2% AUROC and 82.2% poison detection at a 5% clean-removal budget.",
+  "id": "rsq",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+  "kind": "source-note",
+  "surface": "RSG",
+  "type": "Method",
+  "quote": "RSG reaches 93.3% AUROC and 79.8% budgeted detection, and is strongest on camouflaged injections.",
+  "id": "rsg",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+  "kind": "source-note",
+  "surface": "GMTP",
+  "type": "Method",
+  "quote": "Across three QA datasets, three dense retrievers, and six poisoning constructions, RSQ detects 82.2% of poison at 5% clean-removal budget against 52.5% for the strongest query-time baseline GMTP, with 95.2% macro AUROC versus 81.1%.",
+  "id": "gmtp",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+  "kind": "source-note",
+  "surface": "CleanBase",
+  "type": "Method",
+  "quote": "CleanBase obtains 79.4% macro AUROC and 37.6% budgeted detection against RSG's 93.3% and 79.8%",
+  "id": "cleanbase",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+  "kind": "source-note",
+  "surface": "RAGSentinel",
+  "type": "Method",
+  "quote": "With five injected documents, RAGSentinel reaches only 20.4% AUROC because the coordinated documents can occupy half its top-10 input and let the repeated poisoned stance influence its consensus reference.",
+  "id": "ragsentinel",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+  "kind": "source-note",
+  "surface": "CamoDocs",
+  "type": "Dataset",
+  "quote": "on CamoDocs, CleanBase obtains 37.5% AUROC and 1.4% budgeted detection against RSG's 89.0% and 79.6%.",
+  "id": "camodocs",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+  "kind": "source-note",
+  "surface": "PR-B",
+  "type": "Dataset",
+  "quote": "CleanBase's clique search detects 44.6% of PR-B poison but only 1.4% of CamoDocs poison dispersed across benign carriers.",
+  "id": "pr-b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "RSQ reaches 95.2% AUROC and 82.2% poison detection at a 5% clean-removal budget.",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+  "kind": "source-note",
+  "surface": "poison detection",
+  "type": "Metric",
+  "quote": "RSQ reaches 95.2% AUROC and 82.2% poison detection at a 5% clean-removal budget.",
+  "id": "poison-detection",
   "how": "alias"
  },
  {
@@ -117114,7 +117294,7 @@
   "type": "Concept",
   "quote": "Whole-conversation evals catch the frustration and failed tasks that per-span checks miss",
   "id": "whole-conversation-evals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
@@ -117123,7 +117303,7 @@
   "type": "Concept",
   "quote": "Whole-conversation evals catch the frustration and failed tasks that per-span checks miss",
   "id": "per-span-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
@@ -117168,7 +117348,7 @@
   "type": "Concept",
   "quote": "Where reliability-aware suites report pass^k next to the average, conversation-level evals report whether the user came out satisfied.",
   "id": "reliability-aware-suites",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "wiki-linting-is-the-knowledge-base-analog-of-evals",
