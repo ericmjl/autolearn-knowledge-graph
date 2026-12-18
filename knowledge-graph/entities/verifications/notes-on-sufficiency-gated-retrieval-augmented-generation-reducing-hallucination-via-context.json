@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1298,
+ "completion_tokens": 2028,
+ "reasoning_tokens": 1605,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 51.5,
+ "completion_tokens_all": 2028,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "cross-encoders",
+   "relation": "contrasts_with",
+   "target": "heuristic",
+   "verdict": "supported",
+   "reason": "Quote sets cross-encoders against the heuristic."
+  },
+  {
+   "id": 1,
+   "source": "cross-encoders",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote places cross-encoders on HotpotQA."
+  },
+  {
+   "id": 2,
+   "source": "heuristic",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote reports AUC 0.521 for the heuristic."
+  },
+  {
+   "id": 3,
+   "source": "cross-encoders",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote reports AUC 0.775 and 0.675 for cross-encoders."
+  },
+  {
+   "id": 4,
+   "source": "generator-as-judge",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Quote says generator-as-judge is best on MuSiQue."
+  },
+  {
+   "id": 5,
+   "source": "unsupported rate",
+   "relation": "uses",
+   "target": "DeBERTa-large-MNLI",
+   "verdict": "supported",
+   "reason": "Unsupported status is defined per DeBERTa-large-MNLI."
+  },
+  {
+   "id": 6,
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "Exact Match",
+   "verdict": "co_mention",
+   "reason": "Quote mentions HotpotQA and Exact Match but not dataset measured by metric."
+  },
+  {
+   "id": 7,
+   "source": "Flan-T5-Large",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "co_mention",
+   "reason": "Quote compares gates with Flan-T5-Large on HotpotQA, not Flan-T5-Large itself."
+  },
+  {
+   "id": 8,
+   "source": "Flan-T5-Large",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "co_mention",
+   "reason": "Quote compares gates with Flan-T5-Large on MuSiQue, not Flan-T5-Large itself."
+  },
+  {
+   "id": 9,
+   "source": "heuristic",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote places the heuristic on HotpotQA."
+  }
+ ]
+}

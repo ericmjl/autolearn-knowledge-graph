@@ -1,0 +1,110 @@
+{
+ "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1434,
+ "completion_tokens": 1688,
+ "reasoning_tokens": 1208,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 52.3,
+ "completion_tokens_all": 1688,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gate",
+   "relation": "depends_on",
+   "target": "calibration",
+   "verdict": "supported",
+   "reason": "Quote says the mechanism is the calibration, tying gate to calibration."
+  },
+  {
+   "id": 1,
+   "source": "gate",
+   "relation": "measured_by",
+   "target": "unsupported share",
+   "verdict": "supported",
+   "reason": "Unsupported share is named as the metric for the gate's reliability."
+  },
+  {
+   "id": 2,
+   "source": "gate",
+   "relation": "uses",
+   "target": "abstention",
+   "verdict": "supported",
+   "reason": "Quote says abstention is the decision the gate buys."
+  },
+  {
+   "id": 3,
+   "source": "vanilla RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Vanilla RAG is tested on 500 HotpotQA questions."
+  },
+  {
+   "id": 4,
+   "source": "vanilla RAG",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Vanilla RAG is tested on 500 MuSiQue questions."
+  },
+  {
+   "id": 5,
+   "source": "set-level cross-encoder",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Set-level cross-encoder is reported on HotpotQA."
+  },
+  {
+   "id": 6,
+   "source": "generator-as-judge",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Generator-as-judge is reported on MuSiQue."
+  },
+  {
+   "id": 7,
+   "source": "set-level cross-encoder",
+   "relation": "improves_on",
+   "target": "vanilla RAG",
+   "verdict": "supported",
+   "reason": "17.1% unsupported vs vanilla RAG's 26.2% on HotpotQA."
+  },
+  {
+   "id": 8,
+   "source": "generator-as-judge",
+   "relation": "improves_on",
+   "target": "vanilla RAG",
+   "verdict": "supported",
+   "reason": "27.0% vs vanilla RAG's 30.8% on MuSiQue."
+  },
+  {
+   "id": 9,
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "exact match",
+   "verdict": "co_mention",
+   "reason": "Exact match is reported on HotpotQA, not HotpotQA measured by it."
+  },
+  {
+   "id": 10,
+   "source": "set-level cross-encoder",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "supported",
+   "reason": "Coverage is reported as the gate's operating metric."
+  },
+  {
+   "id": 11,
+   "source": "generator-as-judge",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "supported",
+   "reason": "Coverage is reported as the judge's operating metric."
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fae4ca546ec406d1",
+ "extracted_at": "2026-12-18T06:18:20-05:00",
+ "prompt_tokens": 1510,
+ "completion_tokens": 6436,
+ "reasoning_tokens": 4947,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 176.2,
+ "completion_tokens_all": 6436,
+ "entities": [
+  {
+   "name": "gate",
+   "type": "Concept",
+   "quote": "A calibrated set-level gate trades coverage for reliability"
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "The mechanism is the calibration: a gate tuned for coverage admits more partially complete unions"
+  },
+  {
+   "name": "unsupported share",
+   "type": "Metric",
+   "quote": "The unsupported share of answered questions, reported next to coverage, is the metric that says how much reliability the gate actually bought."
+  },
+  {
+   "name": "abstention",
+   "type": "Concept",
+   "quote": "abstention, not answer volume, is the decision the gate buys"
+  },
+  {
+   "name": "vanilla RAG",
+   "type": "Method",
+   "quote": "On 500 HotpotQA and 500 MuSiQue questions, vanilla RAG is unsupported on 26.2% and 30.8% of answers"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage on HotpotQA"
+  },
+  {
+   "name": "MuSiQue",
+   "type": "Dataset",
+   "quote": "the generator-as-judge reaches 27.0% at 71.0% coverage on MuSiQue with no sufficient contexts wrongly refused"
+  },
+  {
+   "name": "set-level cross-encoder",
+   "type": "Method",
+   "quote": "the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage on HotpotQA"
+  },
+  {
+   "name": "generator-as-judge",
+   "type": "Method",
+   "quote": "the generator-as-judge reaches 27.0% at 71.0% coverage on MuSiQue with no sufficient contexts wrongly refused"
+  },
+  {
+   "name": "exact match",
+   "type": "Metric",
+   "quote": "on HotpotQA, exact match rises from 32.0% to 43.9% among answered questions"
+  },
+  {
+   "name": "coverage",
+   "type": "Metric",
+   "quote": "the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage on HotpotQA"
+  }
+ ],
+ "relations": [
+  {
+   "source": "gate",
+   "relation": "depends_on",
+   "target": "calibration",
+   "quote": "The mechanism is the calibration: a gate tuned for coverage admits more partially complete unions",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the mechanism is the calibration, tying gate to calibration."
+  },
+  {
+   "source": "gate",
+   "relation": "measured_by",
+   "target": "unsupported share",
+   "quote": "The unsupported share of answered questions, reported next to coverage, is the metric that says how much reliability the gate actually bought.",
+   "verifier": "supported",
+   "verifier_reason": "Unsupported share is named as the metric for the gate's reliability."
+  },
+  {
+   "source": "gate",
+   "relation": "uses",
+   "target": "abstention",
+   "quote": "abstention, not answer volume, is the decision the gate buys",
+   "verifier": "supported",
+   "verifier_reason": "Quote says abstention is the decision the gate buys.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "vanilla RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "On 500 HotpotQA and 500 MuSiQue questions, vanilla RAG is unsupported on 26.2% and 30.8% of answers",
+   "verifier": "supported",
+   "verifier_reason": "Vanilla RAG is tested on 500 HotpotQA questions."
+  },
+  {
+   "source": "vanilla RAG",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "quote": "On 500 HotpotQA and 500 MuSiQue questions, vanilla RAG is unsupported on 26.2% and 30.8% of answers",
+   "verifier": "supported",
+   "verifier_reason": "Vanilla RAG is tested on 500 MuSiQue questions."
+  },
+  {
+   "source": "set-level cross-encoder",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage on HotpotQA",
+   "verifier": "supported",
+   "verifier_reason": "Set-level cross-encoder is reported on HotpotQA."
+  },
+  {
+   "source": "generator-as-judge",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "quote": "the generator-as-judge reaches 27.0% at 71.0% coverage on MuSiQue with no sufficient contexts wrongly refused",
+   "verifier": "supported",
+   "verifier_reason": "Generator-as-judge is reported on MuSiQue."
+  },
+  {
+   "source": "set-level cross-encoder",
+   "relation": "improves_on",
+   "target": "vanilla RAG",
+   "quote": "vanilla RAG is unsupported on 26.2% and 30.8% of answers; the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage on HotpotQA",
+   "verifier": "supported",
+   "verifier_reason": "17.1% unsupported vs vanilla RAG's 26.2% on HotpotQA."
+  },
+  {
+   "source": "generator-as-judge",
+   "relation": "improves_on",
+   "target": "vanilla RAG",
+   "quote": "vanilla RAG is unsupported on 26.2% and 30.8% of answers; the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage on HotpotQA, while the generator-as-judge reaches 27.0% at 71.0% coverage on MuSiQue",
+   "verifier": "supported",
+   "verifier_reason": "27.0% vs vanilla RAG's 30.8% on MuSiQue."
+  },
+  {
+   "source": "set-level cross-encoder",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage on HotpotQA",
+   "verifier": "supported",
+   "verifier_reason": "Coverage is reported as the gate's operating metric."
+  },
+  {
+   "source": "generator-as-judge",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "the generator-as-judge reaches 27.0% at 71.0% coverage on MuSiQue with no sufficient contexts wrongly refused",
+   "verifier": "supported",
+   "verifier_reason": "Coverage is reported as the judge's operating metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "exact match",
+   "quote": "on HotpotQA, exact match rises from 32.0% to 43.9% among answered questions",
+   "verifier": "co_mention",
+   "verifier_reason": "Exact match is reported on HotpotQA, not HotpotQA measured by it."
+  }
+ ]
+}

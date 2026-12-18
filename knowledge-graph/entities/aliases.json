@@ -4726,7 +4726,9 @@
   "cross-encoder": {
    "name": "cross-encoder",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "cross-encoders"
+   ],
    "status": "auto"
   },
   "dual-mode-competency": {
@@ -48243,6 +48245,60 @@
    "type": "Organization",
    "aliases": [],
    "status": "auto"
+  },
+  "unsupported-share": {
+   "name": "unsupported share",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vanilla-rag": {
+   "name": "vanilla RAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "set-level-cross-encoder": {
+   "name": "set-level cross-encoder",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "generator-as-judge": {
+   "name": "generator-as-judge",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sufficiency-gated-retrieval-augmented-generation": {
+   "name": "Sufficiency-Gated Retrieval-Augmented Generation",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "heuristic": {
+   "name": "heuristic",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flan-t5-large": {
+   "name": "Flan-T5-Large",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deberta-large-mnli": {
+   "name": "DeBERTa-large-MNLI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unsupported-rate": {
+   "name": "unsupported rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -72138,6 +72194,46 @@
    "string": 0.914,
    "cosine": 0.852,
    "note": "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "unsupported share",
+   "b": "Unsupported-claim rate",
+   "b_id": "unsupported-claim-rate",
+   "string": 0.769,
+   "cosine": 0.83,
+   "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "set-level cross-encoder",
+   "b": "cross-encoder",
+   "b_id": "cross-encoder",
+   "string": 0.722,
+   "cosine": 0.899,
+   "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "generator-as-judge",
+   "b": "general judge",
+   "b_id": "general-judge",
+   "string": 0.774,
+   "cosine": 0.766,
+   "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "unsupported rate",
+   "b": "unsupported share",
+   "b_id": "unsupported-share",
+   "string": 0.848,
+   "cosine": 0.857,
+   "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

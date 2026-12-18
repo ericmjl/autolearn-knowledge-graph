@@ -324,6 +324,105 @@
   "how": "alias"
  },
  {
+  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+  "kind": "evergreen",
+  "surface": "gate",
+  "type": "Concept",
+  "quote": "A calibrated set-level gate trades coverage for reliability",
+  "id": "gates",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+  "kind": "evergreen",
+  "surface": "calibration",
+  "type": "Concept",
+  "quote": "The mechanism is the calibration: a gate tuned for coverage admits more partially complete unions",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+  "kind": "evergreen",
+  "surface": "unsupported share",
+  "type": "Metric",
+  "quote": "The unsupported share of answered questions, reported next to coverage, is the metric that says how much reliability the gate actually bought.",
+  "id": "unsupported-share",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+  "kind": "evergreen",
+  "surface": "abstention",
+  "type": "Concept",
+  "quote": "abstention, not answer volume, is the decision the gate buys",
+  "id": "abstention",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+  "kind": "evergreen",
+  "surface": "vanilla RAG",
+  "type": "Method",
+  "quote": "On 500 HotpotQA and 500 MuSiQue questions, vanilla RAG is unsupported on 26.2% and 30.8% of answers",
+  "id": "vanilla-rag",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+  "kind": "evergreen",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage on HotpotQA",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+  "kind": "evergreen",
+  "surface": "MuSiQue",
+  "type": "Dataset",
+  "quote": "the generator-as-judge reaches 27.0% at 71.0% coverage on MuSiQue with no sufficient contexts wrongly refused",
+  "id": "musique",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+  "kind": "evergreen",
+  "surface": "set-level cross-encoder",
+  "type": "Method",
+  "quote": "the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage on HotpotQA",
+  "id": "set-level-cross-encoder",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+  "kind": "evergreen",
+  "surface": "generator-as-judge",
+  "type": "Method",
+  "quote": "the generator-as-judge reaches 27.0% at 71.0% coverage on MuSiQue with no sufficient contexts wrongly refused",
+  "id": "generator-as-judge",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+  "kind": "evergreen",
+  "surface": "exact match",
+  "type": "Metric",
+  "quote": "on HotpotQA, exact match rises from 32.0% to 43.9% among answered questions",
+  "id": "exact-match",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+  "kind": "evergreen",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage on HotpotQA",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
   "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
   "kind": "evergreen",
   "surface": "checkable goal",
@@ -2868,7 +2967,7 @@
   "type": "Concept",
   "quote": "A pausing gate holds late alerts, and pausing needs conversation tracking",
   "id": "pausing-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
@@ -2877,7 +2976,7 @@
   "type": "Concept",
   "quote": "A pausing gate holds late alerts, and pausing needs conversation tracking",
   "id": "conversation-tracking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
@@ -2886,7 +2985,7 @@
   "type": "Concept",
   "quote": "review-before-release is the only safe use for a late alert",
   "id": "late-alert",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
@@ -2895,7 +2994,7 @@
   "type": "Method",
   "quote": "review-before-release is the only safe use for a late alert",
   "id": "review-before-release",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
@@ -2931,7 +3030,7 @@
   "type": "Concept",
   "quote": "Replaying the Hugging Face incident, the monitors would have alerted the security team about 30 minutes after the agents first escaped their sandbox",
   "id": "hugging-face-incident",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
@@ -2949,7 +3048,7 @@
   "type": "Metric",
   "quote": "treat a probe's firing time as a first-class metric next to AUROC and F1",
   "id": "probe-firing-time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
@@ -73383,7 +73482,7 @@
   "type": "Concept",
   "quote": "The monitoring stack was independently red-teamed",
   "id": "monitoring-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run",
@@ -73392,7 +73491,7 @@
   "type": "Method",
   "quote": "L0 activation probes are lightweight classifiers tuned for high recall",
   "id": "l0-activation-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run",
@@ -73446,7 +73545,7 @@
   "type": "Tool",
   "quote": "Chat Completions API requests are not",
   "id": "chat-completions-api",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run",
@@ -73464,7 +73563,7 @@
   "type": "Organization",
   "quote": "METR and Redwood Research red-teamed the monitoring stack",
   "id": "redwood-research",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run",
@@ -83562,6 +83661,105 @@
   "type": "Concept",
   "quote": "redacts API keys, tokens, and passwords from workspace context",
   "id": "api-keys-tokens-and-passwords",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+  "kind": "source-note",
+  "surface": "Sufficiency-Gated Retrieval-Augmented Generation",
+  "type": "Paper",
+  "quote": "Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
+  "id": "sufficiency-gated-retrieval-augmented-generation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+  "kind": "source-note",
+  "surface": "heuristic",
+  "type": "Method",
+  "quote": "a simple heuristic",
+  "id": "heuristic",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+  "kind": "source-note",
+  "surface": "cross-encoders",
+  "type": "Method",
+  "quote": "Cross-encoders beat the heuristic decisively on HotpotQA.",
+  "id": "cross-encoder",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+  "kind": "source-note",
+  "surface": "generator-as-judge",
+  "type": "Method",
+  "quote": "the generator-as-judge is best on MuSiQue",
+  "id": "generator-as-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+  "kind": "source-note",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "500 HotpotQA and 500 MuSiQue",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+  "kind": "source-note",
+  "surface": "MuSiQue",
+  "type": "Dataset",
+  "quote": "500 HotpotQA and 500 MuSiQue",
+  "id": "musique",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+  "kind": "source-note",
+  "surface": "Flan-T5-Large",
+  "type": "Tool",
+  "quote": "with Flan-T5-Large",
+  "id": "flan-t5-large",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+  "kind": "source-note",
+  "surface": "DeBERTa-large-MNLI",
+  "type": "Tool",
+  "quote": "per DeBERTa-large-MNLI",
+  "id": "deberta-large-mnli",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+  "kind": "source-note",
+  "surface": "unsupported rate",
+  "type": "Metric",
+  "quote": "the unsupported rate is reported among answered questions alongside coverage",
+  "id": "unsupported-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+  "kind": "source-note",
+  "surface": "Exact Match",
+  "type": "Metric",
+  "quote": "Exact Match rises from 32.0% to 43.9%",
+  "id": "exact-match",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+  "kind": "source-note",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "AUC for insufficiency detection",
+  "id": "auroc",
   "how": "alias"
  },
  {
