@@ -105,6 +105,7 @@
 - [[notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models|Backdoor awareness and misaligned personas in reasoning models]]
 - [[notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters|AI Agent Guardrails vs. Runtime Controls: What's the Difference (and Why It Matters)]]
 - [[notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run|OpenAI: four layers of monitors watch every frontier RL run]]
+- [[notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi|Beyond Pink Elephants: Multi-Layer Defense Strategies for Behavioral Control in Multi-Persona LLM Conversation Systems]]
 
 ## Notes
 

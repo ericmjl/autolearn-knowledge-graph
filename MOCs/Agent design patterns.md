@@ -86,6 +86,7 @@
 - [[notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks|AI Agent Error Handling Guide 2026: Retries & Fallbacks]]
 - [[notes-on-model-routing-as-a-cost-reduction-primitive|Model Routing as a Cost-Reduction Primitive]]
 - [[notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective|When Do Multi-Agent Systems Help? An Information Bottleneck Perspective]]
+- [[notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi|Beyond Pink Elephants: Multi-Layer Defense Strategies for Behavioral Control in Multi-Persona LLM Conversation Systems]]
 
 ## Notes
 
@@ -146,6 +147,7 @@
 - [[drift-thresholds-route-the-shadow-set-intake|Drift thresholds route the shadow-set intake]]
 - [[size-the-routing-split-from-traffic-samples-and-four-signals|Size the routing split from traffic samples and four signals]]
 - [[bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off|Bounded relays turn multi-agent gains into an information-bottleneck trade-off]]
+- [[in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move|In-turn diversity scoring catches multi-persona collapse before aggregates move]]
 
 ## Open questions
 

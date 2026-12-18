@@ -34972,6 +34972,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty.md"
+    },
+    {
+      "id": "raw-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+      "type": "RawArticle",
+      "label": "Beyond Pink Elephants: Multi-Layer Defense Strategies for Behavioral Control in Multi-Persona LLM Conversation Systems",
+      "title": "Beyond Pink Elephants: Multi-Layer Defense Strategies for Behavioral Control in Multi-Persona LLM Conversation Systems",
+      "url": "https://gist.github.com/robertdcurrier/c81485c0576ec0183c81746f3555f61d",
+      "hash_sha256": "9fc7f8f386917633",
+      "fetched_at": "2026-12-18T21:01:42Z",
+      "fetch_status": "ok",
+      "domain": "gist.github.com",
+      "path": "raw/beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi.md",
+      "created_at": "2026-12-18T21:15:21Z"
+    },
+    {
+      "id": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+      "type": "SourceNote",
+      "label": "Notes on: Beyond Pink Elephants: Multi-Layer Defense Strategies for Behavioral Control in Multi-Persona LLM Conversation Systems",
+      "title": "Notes on: Beyond Pink Elephants: Multi-Layer Defense Strategies for Behavioral Control in Multi-Persona LLM Conversation Systems",
+      "raw": "beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+      "url": "https://gist.github.com/robertdcurrier/c81485c0576ec0183c81746f3555f61d",
+      "created_at": "2026-12-18T21:02:29Z",
+      "updated_at": "2026-12-18T21:02:29Z",
+      "path": "source-notes/notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi.md"
+    },
+    {
+      "id": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+      "type": "EvergreenNote",
+      "label": "In-turn diversity scoring catches multi-persona collapse before aggregates move",
+      "title": "In-turn diversity scoring catches multi-persona collapse before aggregates move",
+      "slug": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+      "inputs": [
+        "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+        "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+        "group-diversity-not-identity-probes-is-the-drift-signal"
+      ],
+      "provenance_urls": [
+        "https://gist.github.com/robertdcurrier/c81485c0576ec0183c81746f3555f61d",
+        "https://arxiv.org/abs/2604.18005v2?ref=mail.cyberneticforests.com",
+        "https://preneurial.works/research/sentinel.html",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-18T21:11:38Z",
+      "updated_at": "2026-12-18T21:11:38Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move.md"
     }
   ],
   "edges": [
@@ -53115,6 +53164,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-reasoning-models-don-t-always-say-what-they-think",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-reasoning-models-don-t-always-say-what-they-think",
+      "target": "reasoning-models",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -53603,6 +53673,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents",
       "target": "raw-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+      "target": "raw-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi"
     },
     {
       "type": "SUMMARIZES",
@@ -60431,6 +60506,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+      "target": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+      "target": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+      "target": "group-diversity-not-identity-probes-is-the-drift-signal"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions",
       "target": "notes-on-harness-design-for-long-running-apps"
     },
@@ -64569,22 +64659,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-reasoning-models-don-t-always-say-what-they-think",
-      "target": "chain-of-thought",
+      "source": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+      "target": "model-capability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-reasoning-models-don-t-always-say-what-they-think",
-      "target": "reasoning-models",
+      "source": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+      "target": "context-management",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
-      "target": "chain-of-thought",
+      "source": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
