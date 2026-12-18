@@ -1,0 +1,147 @@
+{
+ "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4f2b0a160047dd74",
+ "extracted_at": "2026-12-18T13:19:15-05:00",
+ "prompt_tokens": 1434,
+ "completion_tokens": 7100,
+ "reasoning_tokens": 5672,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 134.0,
+ "completion_tokens_all": 7100,
+ "entities": [
+  {
+   "name": "review queue",
+   "type": "Concept",
+   "quote": "A judge whose review queue saturates is a routing problem, not a staffing problem."
+  },
+  {
+   "name": "routing problem",
+   "type": "Concept",
+   "quote": "A judge whose review queue saturates is a routing problem, not a staffing problem."
+  },
+  {
+   "name": "staffing problem",
+   "type": "Concept",
+   "quote": "A judge whose review queue saturates is a routing problem, not a staffing problem."
+  },
+  {
+   "name": "backlog control",
+   "type": "Concept",
+   "quote": "Backlog control adds four levers: reduce intake (tighter routing, fixed validators, raised thresholds), increase throughput (staffing, batching, templates), cut time per item (two-stage triage, time-boxed edits, reject-with-reason), and prevent spikes (release gates, a kill switch when defect rates jump)."
+  },
+  {
+   "name": "two-stage triage",
+   "type": "Method",
+   "quote": "Backlog control adds four levers: reduce intake (tighter routing, fixed validators, raised thresholds), increase throughput (staffing, batching, templates), cut time per item (two-stage triage, time-boxed edits, reject-with-reason), and prevent spikes (release gates, a kill switch when defect rates jump)."
+  },
+  {
+   "name": "loop",
+   "type": "Concept",
+   "quote": "The interaction between loop and queue is the missing layer: the loop tightens only when the queue itself is governed, with a runbook for spikes rather than a list of records awaiting eyes."
+  },
+  {
+   "name": "queue",
+   "type": "Concept",
+   "quote": "The interaction between loop and queue is the missing layer: the loop tightens only when the queue itself is governed, with a runbook for spikes rather than a list of records awaiting eyes."
+  },
+  {
+   "name": "runbook",
+   "type": "Concept",
+   "quote": "The interaction between loop and queue is the missing layer: the loop tightens only when the queue itself is governed, with a runbook for spikes rather than a list of records awaiting eyes."
+  },
+  {
+   "name": "escape rate",
+   "type": "Metric",
+   "quote": "Track backlog, throughput, SLA compliance, escape rate, agreement rate, and cost per item; when the escape rate spikes, pause auto-approval before adding reviewers."
+  },
+  {
+   "name": "auto-approval",
+   "type": "Concept",
+   "quote": "Track backlog, throughput, SLA compliance, escape rate, agreement rate, and cost per item; when the escape rate spikes, pause auto-approval before adding reviewers."
+  },
+  {
+   "name": "human review queue",
+   "type": "Concept",
+   "quote": "In the production-judge note, the feedback channel is a human review queue: low-confidence scores in a band, high-risk traffic, and multi-judge disagreement flow back into rubric revision and golden-set growth."
+  },
+  {
+   "name": "rubric revision",
+   "type": "Concept",
+   "quote": "In the production-judge note, the feedback channel is a human review queue: low-confidence scores in a band, high-risk traffic, and multi-judge disagreement flow back into rubric revision and golden-set growth."
+  }
+ ],
+ "relations": [
+  {
+   "source": "routing problem",
+   "relation": "contrasts_with",
+   "target": "staffing problem",
+   "quote": "A judge whose review queue saturates is a routing problem, not a staffing problem.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts routing problem with staffing problem."
+  },
+  {
+   "source": "two-stage triage",
+   "relation": "part_of",
+   "target": "backlog control",
+   "quote": "Backlog control adds four levers: reduce intake (tighter routing, fixed validators, raised thresholds), increase throughput (staffing, batching, templates), cut time per item (two-stage triage, time-boxed edits, reject-with-reason), and prevent spikes (release gates, a kill switch when defect rates jump).",
+   "verifier": "supported",
+   "verifier_reason": "Two-stage triage is listed as a backlog-control lever."
+  },
+  {
+   "source": "loop",
+   "relation": "depends_on",
+   "target": "queue",
+   "quote": "The interaction between loop and queue is the missing layer: the loop tightens only when the queue itself is governed, with a runbook for spikes rather than a list of records awaiting eyes.",
+   "verifier": "supported",
+   "verifier_reason": "Loop tightens only when the queue is governed."
+  },
+  {
+   "source": "queue",
+   "relation": "uses",
+   "target": "runbook",
+   "quote": "The interaction between loop and queue is the missing layer: the loop tightens only when the queue itself is governed, with a runbook for spikes rather than a list of records awaiting eyes.",
+   "verifier": "supported",
+   "verifier_reason": "Queue is governed with a runbook for spikes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "review queue",
+   "relation": "contrasts_with",
+   "target": "staffing problem",
+   "quote": "A judge whose review queue saturates is a routing problem, not a staffing problem.",
+   "verifier": "co_mention",
+   "verifier_reason": "Review queue and staffing problem appear, but no contrast asserted."
+  },
+  {
+   "source": "auto-approval",
+   "relation": "depends_on",
+   "target": "escape rate",
+   "quote": "Track backlog, throughput, SLA compliance, escape rate, agreement rate, and cost per item; when the escape rate spikes, pause auto-approval before adding reviewers.",
+   "verifier": "co_mention",
+   "verifier_reason": "Escape rate triggers pausing auto-approval; no dependency asserted."
+  },
+  {
+   "source": "human review queue",
+   "relation": "uses",
+   "target": "rubric revision",
+   "quote": "In the production-judge note, the feedback channel is a human review queue: low-confidence scores in a band, high-risk traffic, and multi-judge disagreement flow back into rubric revision and golden-set growth.",
+   "verifier": "co_mention",
+   "verifier_reason": "Queue feeds rubric revision; it does not use it."
+  }
+ ]
+}

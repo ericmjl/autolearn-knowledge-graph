@@ -1,0 +1,70 @@
+{
+ "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1220,
+ "completion_tokens": 1050,
+ "reasoning_tokens": 772,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.6,
+ "completion_tokens_all": 1050,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "routing problem",
+   "relation": "contrasts_with",
+   "target": "staffing problem",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts routing problem with staffing problem."
+  },
+  {
+   "id": 1,
+   "source": "review queue",
+   "relation": "contrasts_with",
+   "target": "staffing problem",
+   "verdict": "co_mention",
+   "reason": "Review queue and staffing problem appear, but no contrast asserted."
+  },
+  {
+   "id": 2,
+   "source": "two-stage triage",
+   "relation": "part_of",
+   "target": "backlog control",
+   "verdict": "supported",
+   "reason": "Two-stage triage is listed as a backlog-control lever."
+  },
+  {
+   "id": 3,
+   "source": "loop",
+   "relation": "depends_on",
+   "target": "queue",
+   "verdict": "supported",
+   "reason": "Loop tightens only when the queue is governed."
+  },
+  {
+   "id": 4,
+   "source": "queue",
+   "relation": "uses",
+   "target": "runbook",
+   "verdict": "supported",
+   "reason": "Queue is governed with a runbook for spikes."
+  },
+  {
+   "id": 5,
+   "source": "auto-approval",
+   "relation": "depends_on",
+   "target": "escape rate",
+   "verdict": "co_mention",
+   "reason": "Escape rate triggers pausing auto-approval; no dependency asserted."
+  },
+  {
+   "id": 6,
+   "source": "human review queue",
+   "relation": "uses",
+   "target": "rubric revision",
+   "verdict": "co_mention",
+   "reason": "Queue feeds rubric revision; it does not use it."
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+ "verifier_version": "v2",
+ "candidates": 18,
+ "prompt_tokens": 1541,
+ "completion_tokens": 2453,
+ "reasoning_tokens": 1817,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 43.7,
+ "completion_tokens_all": 2453,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Human-in-the-Loop AI Review Queues",
+   "relation": "proposed_by",
+   "target": "All Days Tech",
+   "verdict": "supported",
+   "reason": "Title attributes the queues to All Days Tech."
+  },
+  {
+   "id": 1,
+   "source": "queue design",
+   "relation": "uses",
+   "target": "priority lanes",
+   "verdict": "supported",
+   "reason": "Quote explicitly says queue design uses priority lanes."
+  },
+  {
+   "id": 2,
+   "source": "queue design",
+   "relation": "uses",
+   "target": "two-stage triage",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists two-stage triage as used."
+  },
+  {
+   "id": 3,
+   "source": "SLAs",
+   "relation": "measured_by",
+   "target": "time-to-first-review",
+   "verdict": "supported",
+   "reason": "SLAs track time-to-first-review."
+  },
+  {
+   "id": 4,
+   "source": "SLAs",
+   "relation": "measured_by",
+   "target": "time-to-resolution",
+   "verdict": "supported",
+   "reason": "SLAs track time-to-resolution."
+  },
+  {
+   "id": 5,
+   "source": "evaluation set",
+   "relation": "depends_on",
+   "target": "reviewed cases",
+   "verdict": "supported",
+   "reason": "Reviewed cases feed the evaluation set."
+  },
+  {
+   "id": 6,
+   "source": "release gates",
+   "relation": "uses",
+   "target": "kill switch",
+   "verdict": "supported",
+   "reason": "Release gates are paired with a kill switch."
+  },
+  {
+   "id": 7,
+   "source": "HITL",
+   "relation": "uses",
+   "target": "Routing",
+   "verdict": "co_mention",
+   "reason": "HITL and Routing are mentioned separately; no use asserted."
+  },
+  {
+   "id": 8,
+   "source": "Routing",
+   "relation": "depends_on",
+   "target": "low confidence",
+   "verdict": "wrong_type",
+   "reason": "Routing uses low confidence as a trigger, not depends_on."
+  },
+  {
+   "id": 9,
+   "source": "Two-stage review",
+   "relation": "part_of",
+   "target": "queue design",
+   "verdict": "supported",
+   "reason": "Two-stage review is listed as a queue-design pattern."
+  },
+  {
+   "id": 10,
+   "source": "Risk-based sampling",
+   "relation": "contrasts_with",
+   "target": "Random sampling",
+   "verdict": "supported",
+   "reason": "Random and risk-based sampling are set against each other."
+  },
+  {
+   "id": 11,
+   "source": "Sampling and audits",
+   "relation": "measured_by",
+   "target": "Escape rate",
+   "verdict": "wrong_direction",
+   "reason": "Sampling and audits measure escape rate, not vice versa."
+  },
+  {
+   "id": 12,
+   "source": "kill switch",
+   "relation": "depends_on",
+   "target": "Defect rates",
+   "verdict": "supported",
+   "reason": "Kill switch is used if defect rates jump."
+  },
+  {
+   "id": 13,
+   "source": "minimum viable loop",
+   "relation": "uses",
+   "target": "evaluation set",
+   "verdict": "supported",
+   "reason": "Loop routes into an evaluation set."
+  },
+  {
+   "id": 14,
+   "source": "minimum viable loop",
+   "relation": "uses",
+   "target": "prompt",
+   "verdict": "supported",
+   "reason": "Loop routes onward into prompt changes."
+  },
+  {
+   "id": 15,
+   "source": "minimum viable loop",
+   "relation": "uses",
+   "target": "validator",
+   "verdict": "supported",
+   "reason": "Loop routes onward into validator changes."
+  },
+  {
+   "id": 16,
+   "source": "minimum viable loop",
+   "relation": "uses",
+   "target": "routing changes",
+   "verdict": "supported",
+   "reason": "Loop routes onward into routing changes."
+  },
+  {
+   "id": 17,
+   "source": "structured decision codes",
+   "relation": "contrasts_with",
+   "target": "free-form essays",
+   "verdict": "supported",
+   "reason": "Structured codes are contrasted with free-form essays."
+  }
+ ]
+}

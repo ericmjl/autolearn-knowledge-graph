@@ -48661,6 +48661,186 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "review-queue": {
+   "name": "review queue",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "routing-problem": {
+   "name": "routing problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "staffing-problem": {
+   "name": "staffing problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "backlog-control": {
+   "name": "backlog control",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-stage-triage": {
+   "name": "two-stage triage",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "queue": {
+   "name": "queue",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runbook": {
+   "name": "runbook",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "escape-rate": {
+   "name": "escape rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auto-approval": {
+   "name": "auto-approval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-in-the-loop-ai-review-queues": {
+   "name": "Human-in-the-Loop AI Review Queues",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "all-days-tech": {
+   "name": "All Days Tech",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-in-the-loop-review-queues": {
+   "name": "human-in-the-loop review queues",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "queue-design": {
+   "name": "queue design",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "priority-lanes": {
+   "name": "priority lanes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slas": {
+   "name": "SLAs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "time-to-first-review": {
+   "name": "time-to-first-review",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "time-to-resolution": {
+   "name": "time-to-resolution",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-sessions": {
+   "name": "calibration sessions",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reviewed-cases": {
+   "name": "reviewed cases",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hitl": {
+   "name": "HITL",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "low-confidence": {
+   "name": "low confidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-stage-review": {
+   "name": "Two-stage review",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "risk-based-sampling": {
+   "name": "Risk-based sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sampling-and-audits": {
+   "name": "Sampling and audits",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "defect-rates": {
+   "name": "Defect rates",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minimum-viable-loop": {
+   "name": "minimum viable loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "validator": {
+   "name": "validator",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "routing-changes": {
+   "name": "routing changes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-decision-codes": {
+   "name": "structured decision codes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "free-form-essays": {
+   "name": "free-form essays",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -72786,6 +72966,166 @@
    "string": 0.828,
    "cosine": 0.831,
    "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "review queue",
+   "b": "human review queue",
+   "b_id": "human-review-queue",
+   "string": 0.8,
+   "cosine": 0.901,
+   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "staffing problem",
+   "b": "routing problem",
+   "b_id": "routing-problem",
+   "string": 0.774,
+   "cosine": 0.729,
+   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "two-stage triage",
+   "b": "two-stage test",
+   "b_id": "two-stage-test",
+   "string": 0.8,
+   "cosine": 0.83,
+   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "runbook",
+   "b": "rulebook",
+   "b_id": "rulebook",
+   "string": 0.8,
+   "cosine": 0.755,
+   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "escape rate",
+   "b": "step-cap rate",
+   "b_id": "step-cap-rate",
+   "string": 0.75,
+   "cosine": 0.694,
+   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human-in-the-loop review queues",
+   "b": "human review queue",
+   "b_id": "human-review-queue",
+   "string": 0.75,
+   "cosine": 0.913,
+   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SLAs",
+   "b": "SAS",
+   "b_id": "sas",
+   "string": 0.857,
+   "cosine": 0.746,
+   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "time-to-resolution",
+   "b": "Mean time to resolution",
+   "b_id": "mean-time-to-resolution",
+   "string": 0.878,
+   "cosine": 0.882,
+   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibration sessions",
+   "b": "Calibration service",
+   "b_id": "calibration-service",
+   "string": 0.789,
+   "cosine": 0.83,
+   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reviewed cases",
+   "b": "human-reviewed case",
+   "b_id": "human-reviewed-case",
+   "string": 0.812,
+   "cosine": 0.868,
+   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "low confidence",
+   "b": "confidence",
+   "b_id": "confidence",
+   "string": 0.833,
+   "cosine": 0.83,
+   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Two-stage review",
+   "b": "two-stage retrieval",
+   "b_id": "two-stage-retrieval",
+   "string": 0.8,
+   "cosine": 0.851,
+   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Sampling and audits",
+   "b": "sample and audit",
+   "b_id": "sample-and-audit",
+   "string": 0.882,
+   "cosine": 0.944,
+   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Defect rates",
+   "b": "defect ratio",
+   "b_id": "defect-ratio",
+   "string": 0.87,
+   "cosine": 0.84,
+   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "routing changes",
+   "b": "routing savings",
+   "b_id": "routing-savings",
+   "string": 0.786,
+   "cosine": 0.804,
+   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structured decision codes",
+   "b": "structured decomposition",
+   "b_id": "structured-decomposition",
+   "string": 0.75,
+   "cosine": 0.773,
+   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

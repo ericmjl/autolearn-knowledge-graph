@@ -1,0 +1,335 @@
+{
+ "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "e8437284728d9a8b",
+ "extracted_at": "2026-12-18T13:26:51-05:00",
+ "seconds": 584.0,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 15118,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Human-in-the-Loop AI Review Queues",
+   "type": "Paper",
+   "quote": "Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops"
+  },
+  {
+   "name": "All Days Tech",
+   "type": "Organization",
+   "quote": "Notes on: Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops | All Days Tech"
+  },
+  {
+   "name": "human-in-the-loop review queues",
+   "type": "Concept",
+   "quote": "The article frames human-in-the-loop review queues as an SRE practice for AI quality"
+  },
+  {
+   "name": "queue design",
+   "type": "Concept",
+   "quote": "The queue design uses priority lanes (P0/P1/P2)"
+  },
+  {
+   "name": "priority lanes",
+   "type": "Method",
+   "quote": "The queue design uses priority lanes (P0/P1/P2)"
+  },
+  {
+   "name": "two-stage triage",
+   "type": "Method",
+   "quote": "The queue design uses priority lanes (P0/P1/P2), specialist queues, two-stage triage"
+  },
+  {
+   "name": "SLAs",
+   "type": "Concept",
+   "quote": "SLAs track time-to-first-review and time-to-resolution"
+  },
+  {
+   "name": "time-to-first-review",
+   "type": "Metric",
+   "quote": "SLAs track time-to-first-review and time-to-resolution"
+  },
+  {
+   "name": "time-to-resolution",
+   "type": "Metric",
+   "quote": "SLAs track time-to-first-review and time-to-resolution"
+  },
+  {
+   "name": "calibration sessions",
+   "type": "Method",
+   "quote": "Decision codes and calibration sessions keep reviewer decisions consistent"
+  },
+  {
+   "name": "evaluation set",
+   "type": "Dataset",
+   "quote": "reviewed cases feed an evaluation set that drives prompt, validator, and routing changes"
+  },
+  {
+   "name": "reviewed cases",
+   "type": "Concept",
+   "quote": "reviewed cases feed an evaluation set that drives prompt, validator, and routing changes"
+  },
+  {
+   "name": "release gates",
+   "type": "Concept",
+   "quote": "release gates with a kill switch when defect rates jump"
+  },
+  {
+   "name": "kill switch",
+   "type": "Concept",
+   "quote": "release gates with a kill switch when defect rates jump"
+  },
+  {
+   "name": "HITL",
+   "type": "Concept",
+   "quote": "HITL routes a targeted subset of outputs to humans, not everything."
+  },
+  {
+   "name": "Routing",
+   "type": "Method",
+   "quote": "Routing uses measurable triggers: risk signals, low confidence, policy flags, validator failures, and escalation triggers"
+  },
+  {
+   "name": "low confidence",
+   "type": "Concept",
+   "quote": "Routing uses measurable triggers: risk signals, low confidence, policy flags, validator failures, and escalation triggers"
+  },
+  {
+   "name": "Two-stage review",
+   "type": "Method",
+   "quote": "two-stage review (triage then deep review)"
+  },
+  {
+   "name": "Random sampling",
+   "type": "Method",
+   "quote": "Random sampling gives a baseline health signal"
+  },
+  {
+   "name": "Risk-based sampling",
+   "type": "Method",
+   "quote": "risk-based sampling oversamples sensitive domains and new features"
+  },
+  {
+   "name": "Sampling and audits",
+   "type": "Concept",
+   "quote": "Sampling and audits measure the escape rate."
+  },
+  {
+   "name": "Escape rate",
+   "type": "Metric",
+   "quote": "Sampling and audits measure the escape rate."
+  },
+  {
+   "name": "Defect rates",
+   "type": "Metric",
+   "quote": "if defect rates jump"
+  },
+  {
+   "name": "feedback loop",
+   "type": "Concept",
+   "quote": "The feedback loop closes by feeding decisions back."
+  },
+  {
+   "name": "minimum viable loop",
+   "type": "Concept",
+   "quote": "The minimum viable loop routes decision + reason code into an evaluation set"
+  },
+  {
+   "name": "prompt",
+   "type": "Method",
+   "quote": "into prompt, validator, and routing changes"
+  },
+  {
+   "name": "validator",
+   "type": "Tool",
+   "quote": "into prompt, validator, and routing changes"
+  },
+  {
+   "name": "routing changes",
+   "type": "Concept",
+   "quote": "into prompt, validator, and routing changes"
+  },
+  {
+   "name": "structured decision codes",
+   "type": "Concept",
+   "quote": "Structured decision codes and short notes are required"
+  },
+  {
+   "name": "free-form essays",
+   "type": "Concept",
+   "quote": "free-form essays slow throughput and lose consistency"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Human-in-the-Loop AI Review Queues",
+   "relation": "proposed_by",
+   "target": "All Days Tech",
+   "quote": "Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops | All Days Tech",
+   "verifier": "supported",
+   "verifier_reason": "Title attributes the queues to All Days Tech."
+  },
+  {
+   "source": "queue design",
+   "relation": "uses",
+   "target": "priority lanes",
+   "quote": "The queue design uses priority lanes (P0/P1/P2)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says queue design uses priority lanes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "queue design",
+   "relation": "uses",
+   "target": "two-stage triage",
+   "quote": "The queue design uses priority lanes (P0/P1/P2), specialist queues, two-stage triage",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists two-stage triage as used.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SLAs",
+   "relation": "measured_by",
+   "target": "time-to-first-review",
+   "quote": "SLAs track time-to-first-review and time-to-resolution",
+   "verifier": "supported",
+   "verifier_reason": "SLAs track time-to-first-review."
+  },
+  {
+   "source": "SLAs",
+   "relation": "measured_by",
+   "target": "time-to-resolution",
+   "quote": "SLAs track time-to-first-review and time-to-resolution",
+   "verifier": "supported",
+   "verifier_reason": "SLAs track time-to-resolution."
+  },
+  {
+   "source": "evaluation set",
+   "relation": "depends_on",
+   "target": "reviewed cases",
+   "quote": "reviewed cases feed an evaluation set that drives prompt, validator, and routing changes",
+   "verifier": "supported",
+   "verifier_reason": "Reviewed cases feed the evaluation set."
+  },
+  {
+   "source": "release gates",
+   "relation": "uses",
+   "target": "kill switch",
+   "quote": "release gates with a kill switch when defect rates jump",
+   "verifier": "supported",
+   "verifier_reason": "Release gates are paired with a kill switch.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Two-stage review",
+   "relation": "part_of",
+   "target": "queue design",
+   "quote": "Queue design reduces context switching and makes SLAs achievable.** Patterns include single queue with P0/P1/P2 priority lanes, specialist queues for SMEs, two-stage review (triage then deep review), batch review of similar items, and time-boxed best-effort tiers",
+   "verifier": "supported",
+   "verifier_reason": "Two-stage review is listed as a queue-design pattern."
+  },
+  {
+   "source": "Risk-based sampling",
+   "relation": "contrasts_with",
+   "target": "Random sampling",
+   "quote": "Random sampling gives a baseline health signal, risk-based sampling oversamples sensitive domains and new features",
+   "verifier": "supported",
+   "verifier_reason": "Random and risk-based sampling are set against each other."
+  },
+  {
+   "source": "kill switch",
+   "relation": "depends_on",
+   "target": "Defect rates",
+   "quote": "prevent spikes with release gates and a kill switch if defect rates jump.",
+   "verifier": "supported",
+   "verifier_reason": "Kill switch is used if defect rates jump."
+  },
+  {
+   "source": "minimum viable loop",
+   "relation": "uses",
+   "target": "evaluation set",
+   "quote": "The minimum viable loop routes decision + reason code into an evaluation set",
+   "verifier": "supported",
+   "verifier_reason": "Loop routes into an evaluation set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "minimum viable loop",
+   "relation": "uses",
+   "target": "prompt",
+   "quote": "The minimum viable loop routes decision + reason code into an evaluation set, then into prompt, validator, and routing changes",
+   "verifier": "supported",
+   "verifier_reason": "Loop routes onward into prompt changes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "minimum viable loop",
+   "relation": "uses",
+   "target": "validator",
+   "quote": "The minimum viable loop routes decision + reason code into an evaluation set, then into prompt, validator, and routing changes",
+   "verifier": "supported",
+   "verifier_reason": "Loop routes onward into validator changes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "minimum viable loop",
+   "relation": "uses",
+   "target": "routing changes",
+   "quote": "The minimum viable loop routes decision + reason code into an evaluation set, then into prompt, validator, and routing changes",
+   "verifier": "supported",
+   "verifier_reason": "Loop routes onward into routing changes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "structured decision codes",
+   "relation": "contrasts_with",
+   "target": "free-form essays",
+   "quote": "Structured decision codes and short notes are required; free-form essays slow throughput and lose consistency.",
+   "verifier": "supported",
+   "verifier_reason": "Structured codes are contrasted with free-form essays."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 34,
+  "relations": 18
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "HITL",
+   "relation": "uses",
+   "target": "Routing",
+   "quote": "HITL routes a targeted subset of outputs to humans, not everything.** Routing uses measurable triggers",
+   "verifier": "co_mention",
+   "verifier_reason": "HITL and Routing are mentioned separately; no use asserted."
+  },
+  {
+   "source": "Routing",
+   "relation": "depends_on",
+   "target": "low confidence",
+   "quote": "Routing uses measurable triggers: risk signals, low confidence, policy flags, validator failures, and escalation triggers",
+   "verifier": "wrong_type",
+   "verifier_reason": "Routing uses low confidence as a trigger, not depends_on."
+  },
+  {
+   "source": "Sampling and audits",
+   "relation": "measured_by",
+   "target": "Escape rate",
+   "quote": "Sampling and audits measure the escape rate.",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Sampling and audits measure escape rate, not vice versa."
+  }
+ ]
+}

@@ -3663,6 +3663,114 @@
   "how": "alias"
  },
  {
+  "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+  "kind": "evergreen",
+  "surface": "review queue",
+  "type": "Concept",
+  "quote": "A judge whose review queue saturates is a routing problem, not a staffing problem.",
+  "id": "review-queue",
+  "how": "new"
+ },
+ {
+  "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+  "kind": "evergreen",
+  "surface": "routing problem",
+  "type": "Concept",
+  "quote": "A judge whose review queue saturates is a routing problem, not a staffing problem.",
+  "id": "routing-problem",
+  "how": "new"
+ },
+ {
+  "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+  "kind": "evergreen",
+  "surface": "staffing problem",
+  "type": "Concept",
+  "quote": "A judge whose review queue saturates is a routing problem, not a staffing problem.",
+  "id": "staffing-problem",
+  "how": "new"
+ },
+ {
+  "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+  "kind": "evergreen",
+  "surface": "backlog control",
+  "type": "Concept",
+  "quote": "Backlog control adds four levers: reduce intake (tighter routing, fixed validators, raised thresholds), increase throughput (staffing, batching, templates), cut time per item (two-stage triage, time-boxed edits, reject-with-reason), and prevent spikes (release gates, a kill switch when defect rates jump).",
+  "id": "backlog-control",
+  "how": "new"
+ },
+ {
+  "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+  "kind": "evergreen",
+  "surface": "two-stage triage",
+  "type": "Method",
+  "quote": "Backlog control adds four levers: reduce intake (tighter routing, fixed validators, raised thresholds), increase throughput (staffing, batching, templates), cut time per item (two-stage triage, time-boxed edits, reject-with-reason), and prevent spikes (release gates, a kill switch when defect rates jump).",
+  "id": "two-stage-triage",
+  "how": "new"
+ },
+ {
+  "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+  "kind": "evergreen",
+  "surface": "loop",
+  "type": "Concept",
+  "quote": "The interaction between loop and queue is the missing layer: the loop tightens only when the queue itself is governed, with a runbook for spikes rather than a list of records awaiting eyes.",
+  "id": "loop",
+  "how": "alias"
+ },
+ {
+  "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+  "kind": "evergreen",
+  "surface": "queue",
+  "type": "Concept",
+  "quote": "The interaction between loop and queue is the missing layer: the loop tightens only when the queue itself is governed, with a runbook for spikes rather than a list of records awaiting eyes.",
+  "id": "queue",
+  "how": "new"
+ },
+ {
+  "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+  "kind": "evergreen",
+  "surface": "runbook",
+  "type": "Concept",
+  "quote": "The interaction between loop and queue is the missing layer: the loop tightens only when the queue itself is governed, with a runbook for spikes rather than a list of records awaiting eyes.",
+  "id": "runbook",
+  "how": "new"
+ },
+ {
+  "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+  "kind": "evergreen",
+  "surface": "escape rate",
+  "type": "Metric",
+  "quote": "Track backlog, throughput, SLA compliance, escape rate, agreement rate, and cost per item; when the escape rate spikes, pause auto-approval before adding reviewers.",
+  "id": "escape-rate",
+  "how": "new"
+ },
+ {
+  "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+  "kind": "evergreen",
+  "surface": "auto-approval",
+  "type": "Concept",
+  "quote": "Track backlog, throughput, SLA compliance, escape rate, agreement rate, and cost per item; when the escape rate spikes, pause auto-approval before adding reviewers.",
+  "id": "auto-approval",
+  "how": "new"
+ },
+ {
+  "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+  "kind": "evergreen",
+  "surface": "human review queue",
+  "type": "Concept",
+  "quote": "In the production-judge note, the feedback channel is a human review queue: low-confidence scores in a band, high-risk traffic, and multi-judge disagreement flow back into rubric revision and golden-set growth.",
+  "id": "human-review-queue",
+  "how": "alias"
+ },
+ {
+  "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+  "kind": "evergreen",
+  "surface": "rubric revision",
+  "type": "Concept",
+  "quote": "In the production-judge note, the feedback channel is a human review queue: low-confidence scores in a band, high-risk traffic, and multi-judge disagreement flow back into rubric revision and golden-set growth.",
+  "id": "rubric-revision",
+  "how": "alias"
+ },
+ {
   "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
   "kind": "evergreen",
   "surface": "semantic external check",
@@ -29463,7 +29571,7 @@
   "type": "Method",
   "quote": "On MemoryAgentBench, LongMemEval, and LoCoMo with DeepSeek-V4-Flash and Qwen3.6-27B, CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG, improving Correct Minority Recovery and lowering Replication Sensitivity.",
   "id": "cama",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
@@ -29481,7 +29589,7 @@
   "type": "Tool",
   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
   "id": "mem0",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
@@ -29490,7 +29598,7 @@
   "type": "Tool",
   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
   "id": "hipporag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
@@ -29499,7 +29607,7 @@
   "type": "Method",
   "quote": "CAMA beats Vanilla RAG, majority voting, Mem0, HippoRAG, MAD, and MADAM-RAG",
   "id": "mad",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
@@ -29517,7 +29625,7 @@
   "type": "Dataset",
   "quote": "On MemoryAgentBench, LongMemEval, and LoCoMo with DeepSeek-V4-Flash and Qwen3.6-27B, CAMA beats Vanilla RAG",
   "id": "memoryagentbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
@@ -29544,7 +29652,7 @@
   "type": "Metric",
   "quote": "improving Correct Minority Recovery and lowering Replication Sensitivity",
   "id": "correct-minority-recovery",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
@@ -29553,7 +29661,7 @@
   "type": "Metric",
   "quote": "improving Correct Minority Recovery and lowering Replication Sensitivity",
   "id": "replication-sensitivity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
@@ -41334,7 +41442,7 @@
   "type": "Concept",
   "quote": "The authors identify Memory Correlation Bias in long-term multi-agent systems",
   "id": "memory-correlation-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
@@ -41352,7 +41460,7 @@
   "type": "Metric",
   "quote": "then estimates the effective number of independent evidence sources with a Hill diversity measure rather than raw entry count",
   "id": "hill-diversity-measure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
@@ -41379,7 +41487,7 @@
   "type": "Dataset",
   "quote": "Experiments on MemoryAgentBench, LongMemEval, and LoCoMo",
   "id": "locomo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
@@ -61009,6 +61117,276 @@
   "quote": "The core insight is that flaky tests are expensive for humans to fix for two reasons",
   "id": "flaky-tests",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "Human-in-the-Loop AI Review Queues",
+  "type": "Paper",
+  "quote": "Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops",
+  "id": "human-in-the-loop-ai-review-queues",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "All Days Tech",
+  "type": "Organization",
+  "quote": "Notes on: Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops | All Days Tech",
+  "id": "all-days-tech",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "human-in-the-loop review queues",
+  "type": "Concept",
+  "quote": "The article frames human-in-the-loop review queues as an SRE practice for AI quality",
+  "id": "human-in-the-loop-review-queues",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "queue design",
+  "type": "Concept",
+  "quote": "The queue design uses priority lanes (P0/P1/P2)",
+  "id": "queue-design",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "priority lanes",
+  "type": "Method",
+  "quote": "The queue design uses priority lanes (P0/P1/P2)",
+  "id": "priority-lanes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "two-stage triage",
+  "type": "Method",
+  "quote": "The queue design uses priority lanes (P0/P1/P2), specialist queues, two-stage triage",
+  "id": "two-stage-triage",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "SLAs",
+  "type": "Concept",
+  "quote": "SLAs track time-to-first-review and time-to-resolution",
+  "id": "slas",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "time-to-first-review",
+  "type": "Metric",
+  "quote": "SLAs track time-to-first-review and time-to-resolution",
+  "id": "time-to-first-review",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "time-to-resolution",
+  "type": "Metric",
+  "quote": "SLAs track time-to-first-review and time-to-resolution",
+  "id": "time-to-resolution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "calibration sessions",
+  "type": "Method",
+  "quote": "Decision codes and calibration sessions keep reviewer decisions consistent",
+  "id": "calibration-sessions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "evaluation set",
+  "type": "Dataset",
+  "quote": "reviewed cases feed an evaluation set that drives prompt, validator, and routing changes",
+  "id": "evaluation-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "reviewed cases",
+  "type": "Concept",
+  "quote": "reviewed cases feed an evaluation set that drives prompt, validator, and routing changes",
+  "id": "reviewed-cases",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "release gates",
+  "type": "Concept",
+  "quote": "release gates with a kill switch when defect rates jump",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "kill switch",
+  "type": "Concept",
+  "quote": "release gates with a kill switch when defect rates jump",
+  "id": "kill-switch",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "HITL",
+  "type": "Concept",
+  "quote": "HITL routes a targeted subset of outputs to humans, not everything.",
+  "id": "hitl",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "Routing",
+  "type": "Method",
+  "quote": "Routing uses measurable triggers: risk signals, low confidence, policy flags, validator failures, and escalation triggers",
+  "id": "routing",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "low confidence",
+  "type": "Concept",
+  "quote": "Routing uses measurable triggers: risk signals, low confidence, policy flags, validator failures, and escalation triggers",
+  "id": "low-confidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "Two-stage review",
+  "type": "Method",
+  "quote": "two-stage review (triage then deep review)",
+  "id": "two-stage-review",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "Random sampling",
+  "type": "Method",
+  "quote": "Random sampling gives a baseline health signal",
+  "id": "random-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "Risk-based sampling",
+  "type": "Method",
+  "quote": "risk-based sampling oversamples sensitive domains and new features",
+  "id": "risk-based-sampling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "Sampling and audits",
+  "type": "Concept",
+  "quote": "Sampling and audits measure the escape rate.",
+  "id": "sampling-and-audits",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "Escape rate",
+  "type": "Metric",
+  "quote": "Sampling and audits measure the escape rate.",
+  "id": "escape-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "Defect rates",
+  "type": "Metric",
+  "quote": "if defect rates jump",
+  "id": "defect-rates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "feedback loop",
+  "type": "Concept",
+  "quote": "The feedback loop closes by feeding decisions back.",
+  "id": "feedback-loop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "minimum viable loop",
+  "type": "Concept",
+  "quote": "The minimum viable loop routes decision + reason code into an evaluation set",
+  "id": "minimum-viable-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "prompt",
+  "type": "Method",
+  "quote": "into prompt, validator, and routing changes",
+  "id": "prompt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "validator",
+  "type": "Tool",
+  "quote": "into prompt, validator, and routing changes",
+  "id": "validator",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "routing changes",
+  "type": "Concept",
+  "quote": "into prompt, validator, and routing changes",
+  "id": "routing-changes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "structured decision codes",
+  "type": "Concept",
+  "quote": "Structured decision codes and short notes are required",
+  "id": "structured-decision-codes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+  "kind": "source-note",
+  "surface": "free-form essays",
+  "type": "Concept",
+  "quote": "free-form essays slow throughput and lose consistency",
+  "id": "free-form-essays",
+  "how": "new"
  },
  {
   "note": "notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast",
