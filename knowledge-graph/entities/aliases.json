@@ -47781,6 +47781,42 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "frontierharness-eval-v1.1": {
+   "name": "FrontierHarness Eval v1.1",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "steps": {
+   "name": "steps",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-rank-correlation": {
+   "name": "mean rank correlation",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-plus-model-pairs": {
+   "name": "harness-plus-model pairs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "steps-per-pass": {
+   "name": "steps per pass",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rework-rate": {
+   "name": "rework rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -71306,6 +71342,56 @@
    "string": 0.839,
    "cosine": 0.849,
    "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "steps",
+   "b": "STOP",
+   "b_id": "stop",
+   "string": 0.75,
+   "cosine": 0.702,
+   "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "mean rank correlation",
+   "b": "Spearman rank correlation",
+   "b_id": "spearman-rank-correlation",
+   "string": 0.87,
+   "cosine": 0.794,
+   "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harness-plus-model pairs",
+   "b": "harness-model pair",
+   "b_id": "harness-model-pair",
+   "string": 0.878,
+   "cosine": 0.925,
+   "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "steps per pass",
+   "b": "steps per trial",
+   "b_id": "steps-per-trial",
+   "string": 0.759,
+   "cosine": 0.83,
+   "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rework rate",
+   "b": "retry rate",
+   "b_id": "retry-rate",
+   "string": 0.762,
+   "cosine": 0.797,
+   "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

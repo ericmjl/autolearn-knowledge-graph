@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d002c8fa4d043e36",
+ "extracted_at": "2026-12-17T23:21:26-05:00",
+ "prompt_tokens": 1623,
+ "completion_tokens": 4337,
+ "reasoning_tokens": 3477,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 500.2,
+ "completion_tokens_all": 16337,
+ "entities": [
+  {
+   "name": "FrontierHarness Eval v1.1",
+   "type": "Tool",
+   "quote": "FrontierHarness Eval v1.1 ran 22 harness configurations across 5 models on 62 terminal tasks, 4 attempts each, 27,280 runs and 83 billion tokens."
+  },
+  {
+   "name": "Codex CLI",
+   "type": "Tool",
+   "quote": "Codex CLI ranked first on cost per task with GLM-5.3 but sixteenth with Kimi-K3."
+  },
+  {
+   "name": "GLM-5.3",
+   "type": "Tool",
+   "quote": "Codex CLI ranked first on cost per task with GLM-5.3 but sixteenth with Kimi-K3."
+  },
+  {
+   "name": "Kimi-K3",
+   "type": "Tool",
+   "quote": "Codex CLI ranked first on cost per task with GLM-5.3 but sixteenth with Kimi-K3."
+  },
+  {
+   "name": "mini-SWE-agent",
+   "type": "Tool",
+   "quote": "mini-SWE-agent still ranking seventeenth of twenty-two at 38 steps per pass."
+  },
+  {
+   "name": "cost per task",
+   "type": "Metric",
+   "quote": "the median harness moved eleven of twenty-two places by cost per task when the model changed."
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "The model sets the level, but cost per task and pass rate correlate only from minus 0.39 to plus 0.22."
+  },
+  {
+   "name": "steps",
+   "type": "Concept",
+   "quote": "steps did, at plus 0.51"
+  },
+  {
+   "name": "Pi",
+   "type": "Tool",
+   "quote": "68 percent with Pi and 82 percent with Codex CLI"
+  },
+  {
+   "name": "mean rank correlation",
+   "type": "Metric",
+   "quote": "the mean rank correlation is 0.71 within one model but only 0.26 across two models"
+  },
+  {
+   "name": "harness-plus-model pairs",
+   "type": "Concept",
+   "quote": "The authors argue for benchmarking harness-plus-model pairs on one's own tasks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Codex CLI",
+   "relation": "measured_by",
+   "target": "cost per task",
+   "quote": "Codex CLI ranked first on cost per task with GLM-5.3 but sixteenth with Kimi-K3.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ranks Codex CLI on cost per task."
+  },
+  {
+   "source": "GLM-5.3",
+   "relation": "contrasts_with",
+   "target": "Kimi-K3",
+   "quote": "Codex CLI ranked first on cost per task with GLM-5.3 but sixteenth with Kimi-K3.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts GLM-5.3 and Kimi-K3 rankings."
+  },
+  {
+   "source": "mini-SWE-agent",
+   "relation": "measured_by",
+   "target": "steps",
+   "quote": "mini-SWE-agent still ranking seventeenth of twenty-two at 38 steps per pass.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ranks mini-SWE-agent at 38 steps per pass."
+  },
+  {
+   "source": "Pi",
+   "relation": "contrasts_with",
+   "target": "Codex CLI",
+   "quote": "68 percent with Pi and 82 percent with Codex CLI",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Pi and Codex CLI percentages against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "steps",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

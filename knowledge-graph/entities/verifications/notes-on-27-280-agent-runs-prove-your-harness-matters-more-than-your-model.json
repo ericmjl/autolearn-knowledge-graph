@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 985,
+ "completion_tokens": 537,
+ "reasoning_tokens": 372,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 537,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Codex CLI",
+   "relation": "measured_by",
+   "target": "cost per task",
+   "verdict": "supported",
+   "reason": "Quote ranks Codex CLI on cost per task."
+  },
+  {
+   "id": 1,
+   "source": "GLM-5.3",
+   "relation": "contrasts_with",
+   "target": "Kimi-K3",
+   "verdict": "supported",
+   "reason": "Quote contrasts GLM-5.3 and Kimi-K3 rankings."
+  },
+  {
+   "id": 2,
+   "source": "mini-SWE-agent",
+   "relation": "measured_by",
+   "target": "steps",
+   "verdict": "supported",
+   "reason": "Quote ranks mini-SWE-agent at 38 steps per pass."
+  },
+  {
+   "id": 3,
+   "source": "Pi",
+   "relation": "contrasts_with",
+   "target": "Codex CLI",
+   "verdict": "supported",
+   "reason": "Quote sets Pi and Codex CLI percentages against each other."
+  }
+ ]
+}

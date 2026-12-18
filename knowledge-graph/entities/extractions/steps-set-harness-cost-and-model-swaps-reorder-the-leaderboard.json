@@ -1,0 +1,154 @@
+{
+ "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "79339129cc472c9f",
+ "extracted_at": "2026-12-17T23:15:40-05:00",
+ "prompt_tokens": 1540,
+ "completion_tokens": 3934,
+ "reasoning_tokens": 2802,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 158.0,
+ "completion_tokens_all": 3934,
+ "entities": [
+  {
+   "name": "Codex CLI",
+   "type": "Tool",
+   "quote": "Codex CLI went from first on cost per task with GLM-5.3 to sixteenth with Kimi-K3."
+  },
+  {
+   "name": "GLM-5.3",
+   "type": "Tool",
+   "quote": "Codex CLI went from first on cost per task with GLM-5.3 to sixteenth with Kimi-K3."
+  },
+  {
+   "name": "Kimi-K3",
+   "type": "Tool",
+   "quote": "Codex CLI went from first on cost per task with GLM-5.3 to sixteenth with Kimi-K3."
+  },
+  {
+   "name": "mini-SWE-agent",
+   "type": "Tool",
+   "quote": "mini-SWE-agent, with the smallest first request at 882 tokens, still ranked seventeenth of twenty-two at 38 steps per pass."
+  },
+  {
+   "name": "cost per task",
+   "type": "Metric",
+   "quote": "Codex CLI went from first on cost per task with GLM-5.3 to sixteenth with Kimi-K3."
+  },
+  {
+   "name": "steps per pass",
+   "type": "Concept",
+   "quote": "mini-SWE-agent, with the smallest first request at 882 tokens, still ranked seventeenth of twenty-two at 38 steps per pass."
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "Pass rate and cost per task correlated only from minus 0.39 to plus 0.22"
+  },
+  {
+   "name": "rework rate",
+   "type": "Metric",
+   "quote": "count review minutes and rework rate per pull request"
+  },
+  {
+   "name": "cache hit rate",
+   "type": "Metric",
+   "quote": "Steps, not prompt size, tool count, or cache hit rate, predict cost per pass, at plus 0.51."
+  },
+  {
+   "name": "Steps",
+   "type": "Concept",
+   "quote": "Steps, not prompt size, tool count, or cache hit rate, predict cost per pass, at plus 0.51."
+  },
+  {
+   "name": "Pi",
+   "type": "Tool",
+   "quote": "68 percent with Pi and 82 percent with Codex CLI"
+  },
+  {
+   "name": "rank correlation",
+   "type": "Metric",
+   "quote": "The rank correlation was 0.71 within one model but only 0.26 across two"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "GLM-5.3",
+   "quote": "Codex CLI went from first on cost per task with GLM-5.3 to sixteenth with Kimi-K3.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Codex CLI was first on cost per task with GLM-5.3.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "Kimi-K3",
+   "quote": "Codex CLI went from first on cost per task with GLM-5.3 to sixteenth with Kimi-K3.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Codex CLI dropped to sixteenth with Kimi-K3.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Codex CLI",
+   "relation": "measured_by",
+   "target": "cost per task",
+   "quote": "Codex CLI went from first on cost per task with GLM-5.3 to sixteenth with Kimi-K3.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ranks Codex CLI on cost per task."
+  },
+  {
+   "source": "mini-SWE-agent",
+   "relation": "measured_by",
+   "target": "steps per pass",
+   "quote": "mini-SWE-agent, with the smallest first request at 882 tokens, still ranked seventeenth of twenty-two at 38 steps per pass.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ranks mini-SWE-agent at 38 steps per pass."
+  },
+  {
+   "source": "Codex CLI",
+   "relation": "contrasts_with",
+   "target": "Pi",
+   "quote": "68 percent with Pi and 82 percent with Codex CLI",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Pi (68%) against Codex CLI (82%)."
+  },
+  {
+   "source": "GLM-5.3",
+   "relation": "contrasts_with",
+   "target": "Kimi-K3",
+   "quote": "Codex CLI went from first on cost per task with GLM-5.3 to sixteenth with Kimi-K3.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts GLM-5.3 (first) with Kimi-K3 (sixteenth)."
+  },
+  {
+   "source": "Steps",
+   "relation": "contrasts_with",
+   "target": "cache hit rate",
+   "quote": "Steps, not prompt size, tool count, or cache hit rate, predict cost per pass, at plus 0.51.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Steps, not cache hit rate, predict cost per pass."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "steps per pass",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

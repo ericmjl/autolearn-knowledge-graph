@@ -30618,6 +30618,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+  "kind": "source-note",
+  "surface": "FrontierHarness Eval v1.1",
+  "type": "Tool",
+  "quote": "FrontierHarness Eval v1.1 ran 22 harness configurations across 5 models on 62 terminal tasks, 4 attempts each, 27,280 runs and 83 billion tokens.",
+  "id": "frontierharness-eval-v1.1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+  "kind": "source-note",
+  "surface": "Codex CLI",
+  "type": "Tool",
+  "quote": "Codex CLI ranked first on cost per task with GLM-5.3 but sixteenth with Kimi-K3.",
+  "id": "codex-cli",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+  "kind": "source-note",
+  "surface": "GLM-5.3",
+  "type": "Tool",
+  "quote": "Codex CLI ranked first on cost per task with GLM-5.3 but sixteenth with Kimi-K3.",
+  "id": "glm-5.3",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+  "kind": "source-note",
+  "surface": "Kimi-K3",
+  "type": "Tool",
+  "quote": "Codex CLI ranked first on cost per task with GLM-5.3 but sixteenth with Kimi-K3.",
+  "id": "kimi-k3",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+  "kind": "source-note",
+  "surface": "mini-SWE-agent",
+  "type": "Tool",
+  "quote": "mini-SWE-agent still ranking seventeenth of twenty-two at 38 steps per pass.",
+  "id": "mini-swe-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+  "kind": "source-note",
+  "surface": "cost per task",
+  "type": "Metric",
+  "quote": "the median harness moved eleven of twenty-two places by cost per task when the model changed.",
+  "id": "cost-per-task",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+  "kind": "source-note",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "The model sets the level, but cost per task and pass rate correlate only from minus 0.39 to plus 0.22.",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+  "kind": "source-note",
+  "surface": "steps",
+  "type": "Concept",
+  "quote": "steps did, at plus 0.51",
+  "id": "steps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+  "kind": "source-note",
+  "surface": "Pi",
+  "type": "Tool",
+  "quote": "68 percent with Pi and 82 percent with Codex CLI",
+  "id": "pi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+  "kind": "source-note",
+  "surface": "mean rank correlation",
+  "type": "Metric",
+  "quote": "the mean rank correlation is 0.71 within one model but only 0.26 across two models",
+  "id": "mean-rank-correlation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+  "kind": "source-note",
+  "surface": "harness-plus-model pairs",
+  "type": "Concept",
+  "quote": "The authors argue for benchmarking harness-plus-model pairs on one's own tasks",
+  "id": "harness-plus-model-pairs",
+  "how": "new"
+ },
+ {
   "note": "notes-on-5-21-an-agent-transcript-is-not-a-log",
   "kind": "source-note",
   "surface": "transcript",
@@ -80304,7 +80403,7 @@
   "type": "Method",
   "quote": "The Weaver framework binarizes verifier outputs, discards uninformative verifiers, estimates each verifier's accuracy with a weak-supervision latent-variable model, and combines the votes into a weighted score.",
   "id": "weaver",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
@@ -80313,7 +80412,7 @@
   "type": "Method",
   "quote": "Weaver beats unweighted averaging by 17.1% and majority voting by 13.5%",
   "id": "unweighted-averaging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
@@ -80322,7 +80421,7 @@
   "type": "Method",
   "quote": "Weighted ensembles beat naive averaging by up to 11.2 points.",
   "id": "weighted-ensembles",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
@@ -80331,7 +80430,7 @@
   "type": "Method",
   "quote": "estimates each verifier's accuracy with a weak-supervision latent-variable model",
   "id": "weak-supervision-latent-variable-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
@@ -80349,7 +80448,7 @@
   "type": "Tool",
   "quote": "within 0.5% of o3-mini (88.2%)",
   "id": "o3-mini",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
@@ -80358,7 +80457,7 @@
   "type": "Tool",
   "quote": "a distilled 400M cross-encoder keeps 98.2% of the gain while cutting inference FLOPs by 99.97%",
   "id": "400m-cross-encoder",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
@@ -80394,7 +80493,7 @@
   "type": "Metric",
   "quote": "cutting inference FLOPs by 99.97%",
   "id": "flops",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
@@ -80403,7 +80502,7 @@
   "type": "Metric",
   "quote": "4.2% of the Pass@100 oracle upper bound",
   "id": "pass-100-oracle-upper-bound",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",
@@ -108672,6 +108771,114 @@
   "type": "Concept",
   "quote": "so a run is never allowed to block generation on a lone terminal score.",
   "id": "lone-terminal-score",
+  "how": "alias"
+ },
+ {
+  "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+  "kind": "evergreen",
+  "surface": "Codex CLI",
+  "type": "Tool",
+  "quote": "Codex CLI went from first on cost per task with GLM-5.3 to sixteenth with Kimi-K3.",
+  "id": "codex-cli",
+  "how": "alias"
+ },
+ {
+  "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+  "kind": "evergreen",
+  "surface": "GLM-5.3",
+  "type": "Tool",
+  "quote": "Codex CLI went from first on cost per task with GLM-5.3 to sixteenth with Kimi-K3.",
+  "id": "glm-5.3",
+  "how": "alias"
+ },
+ {
+  "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+  "kind": "evergreen",
+  "surface": "Kimi-K3",
+  "type": "Tool",
+  "quote": "Codex CLI went from first on cost per task with GLM-5.3 to sixteenth with Kimi-K3.",
+  "id": "kimi-k3",
+  "how": "alias"
+ },
+ {
+  "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+  "kind": "evergreen",
+  "surface": "mini-SWE-agent",
+  "type": "Tool",
+  "quote": "mini-SWE-agent, with the smallest first request at 882 tokens, still ranked seventeenth of twenty-two at 38 steps per pass.",
+  "id": "mini-swe-agent",
+  "how": "alias"
+ },
+ {
+  "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+  "kind": "evergreen",
+  "surface": "cost per task",
+  "type": "Metric",
+  "quote": "Codex CLI went from first on cost per task with GLM-5.3 to sixteenth with Kimi-K3.",
+  "id": "cost-per-task",
+  "how": "alias"
+ },
+ {
+  "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+  "kind": "evergreen",
+  "surface": "steps per pass",
+  "type": "Concept",
+  "quote": "mini-SWE-agent, with the smallest first request at 882 tokens, still ranked seventeenth of twenty-two at 38 steps per pass.",
+  "id": "steps-per-pass",
+  "how": "new"
+ },
+ {
+  "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+  "kind": "evergreen",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "Pass rate and cost per task correlated only from minus 0.39 to plus 0.22",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+  "kind": "evergreen",
+  "surface": "rework rate",
+  "type": "Metric",
+  "quote": "count review minutes and rework rate per pull request",
+  "id": "rework-rate",
+  "how": "new"
+ },
+ {
+  "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+  "kind": "evergreen",
+  "surface": "cache hit rate",
+  "type": "Metric",
+  "quote": "Steps, not prompt size, tool count, or cache hit rate, predict cost per pass, at plus 0.51.",
+  "id": "cache-hit-rate",
+  "how": "alias"
+ },
+ {
+  "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+  "kind": "evergreen",
+  "surface": "Steps",
+  "type": "Concept",
+  "quote": "Steps, not prompt size, tool count, or cache hit rate, predict cost per pass, at plus 0.51.",
+  "id": "steps",
+  "how": "alias"
+ },
+ {
+  "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+  "kind": "evergreen",
+  "surface": "Pi",
+  "type": "Tool",
+  "quote": "68 percent with Pi and 82 percent with Codex CLI",
+  "id": "pi",
+  "how": "alias"
+ },
+ {
+  "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+  "kind": "evergreen",
+  "surface": "rank correlation",
+  "type": "Metric",
+  "quote": "The rank correlation was 0.71 within one model but only 0.26 across two",
+  "id": "rank-correlation",
   "how": "alias"
  },
  {
