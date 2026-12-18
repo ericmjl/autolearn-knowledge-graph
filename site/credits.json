@@ -3940,6 +3940,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes": {
+  "title": "When KPIs quietly erode: metric-drift detection patterns and investigator recipes",
+  "url": "https://glasaly.com/blog/when-kpis-quietly-erode-metric-drift-detection-patterns",
+  "authors": "Juan Cabrera",
+  "publication": "Glasaly",
+  "date": "2026-06-12"
+ },
  "when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement": {
   "title": "When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Judge Disagreement",
   "url": "https://arxiv.org/html/2606.03238",
