@@ -405,6 +405,13 @@
   "publication": "CloudsPress",
   "date": "2026-10-10"
  },
+ "ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters": {
+  "title": "AI Agent Guardrails vs. Runtime Controls: What's the Difference (and Why It Matters)",
+  "url": "https://blog.usesalus.ai/p/ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
+  "authors": "and Why It Matters",
+  "publication": "Salus | Newsletter",
+  "date": "2026-08-17"
+ },
  "ai-agent-regression-testing-from-production-failures": {
   "title": "AI Agent Regression Testing From Production Failures",
   "url": "https://www.arthur.ai/column/regression-test-datasets-ai-agents-production-failures",
@@ -3232,6 +3239,13 @@
   "authors": "Shreyansh Singh",
   "publication": "Shreyansh Singh",
   "date": "2026-06-01"
+ },
+ "shrinking-the-generation-verification-gap-with-weak-verifiers": {
+  "title": "Shrinking the Generation-Verification Gap with Weak Verifiers",
+  "url": "https://arxiv.org/html/2506.18203v1",
+  "authors": "Edu",
+  "publication": "arXiv",
+  "date": "2025-05-12"
  },
  "single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal": {
   "title": "Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets",
