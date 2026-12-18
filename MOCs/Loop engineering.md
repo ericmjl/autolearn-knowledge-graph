@@ -163,6 +163,7 @@
 - [[notes-on-regression-testing-non-deterministic-ai-agents-in-ci|Regression testing non-deterministic AI agents in CI]]
 - [[notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters|Harness Continual Learning: Continual Adaptation Beyond Model Parameters]]
 - [[notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62|GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance]]
+- [[notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks|Every tested self-evolving agent gained tasks while regressing on solved tasks]]
 
 ## Notes
 
@@ -325,6 +326,7 @@
 - [[harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows|Harnesses transfer across domains as well as the proposer's competence allows]]
 - [[kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding|KV-cache hit rate is the alertable signal that prefix discipline is holding]]
 - [[guarded-harness-evolution-trades-adaptation-for-retention|Guarded harness evolution trades adaptation for retention]]
+- [[frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion|Frozen regression suites and held-out transfer, not benchmark gains, gate harness promotion]]
 
 ## Open questions
 

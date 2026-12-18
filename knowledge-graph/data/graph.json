@@ -33915,6 +33915,65 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/rationale-driven-selection-turns-grounding-into-a-poison-defense.md"
+    },
+    {
+      "id": "raw-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+      "type": "RawArticle",
+      "label": "Every tested self-evolving agent gained tasks while regressing on solved tasks",
+      "title": "Every tested self-evolving agent gained tasks while regressing on solved tasks",
+      "url": "https://diggingbeagle.com/cases/every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks/",
+      "hash_sha256": "6241c2fdae0700a7",
+      "fetched_at": "2026-12-18T01:02:54Z",
+      "fetch_status": "ok",
+      "domain": "diggingbeagle.com",
+      "path": "raw/every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks.md",
+      "created_at": "2026-12-18T01:17:09Z"
+    },
+    {
+      "id": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+      "type": "SourceNote",
+      "label": "Notes on: Every tested self-evolving agent gained tasks while regressing on solved tasks",
+      "title": "Notes on: Every tested self-evolving agent gained tasks while regressing on solved tasks",
+      "raw": "every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+      "url": "https://diggingbeagle.com/cases/every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks/",
+      "created_at": "2026-12-18T01:03:45Z",
+      "updated_at": "2026-12-18T01:03:45Z",
+      "path": "source-notes/notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks.md"
+    },
+    {
+      "id": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+      "type": "EvergreenNote",
+      "label": "Frozen regression suites and held-out transfer, not benchmark gains, gate harness promotion",
+      "title": "Frozen regression suites and held-out transfer, not benchmark gains, gate harness promotion",
+      "slug": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+      "inputs": [
+        "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+        "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits"
+      ],
+      "provenance_urls": [
+        "https://diggingbeagle.com/cases/every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks/",
+        "https://bonfiresystems.com/blog/regression-test-self-evolving-ai-agent-edits",
+        "https://arxiv.org/html/2608.10178",
+        "https://arxiv.org/html/2611.23476v1",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3"
+      ],
+      "created_at": "2026-12-18T01:13:44Z",
+      "updated_at": "2026-12-18T01:13:44Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion.md"
     }
   ],
   "edges": [
@@ -51526,6 +51585,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+      "target": "attack-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+      "target": "grounding-note",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -52509,6 +52596,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
       "target": "raw-evaluation-how-do-you-know-any-of-this-is-working"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+      "target": "raw-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks"
     },
     {
       "type": "SUMMARIZES",
@@ -57922,6 +58014,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+      "target": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+      "target": "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see",
       "target": "notes-on-evaluation-drift"
     },
@@ -62680,29 +62782,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
-      "target": "input-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
-      "target": "attack-success",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
-      "target": "attack-surface",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
-      "target": "grounding-note",
+      "source": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+      "target": "evolved-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
