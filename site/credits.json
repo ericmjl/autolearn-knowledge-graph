@@ -2778,6 +2778,13 @@
   "publication": "LangWatch",
   "date": "2026-08-02"
  },
+ "optimizing-agent-user-interactions-with-monte-carlo-s-evals": {
+  "title": "Optimizing Agent-user Interactions With Monte Carlo's Evals",
+  "url": "https://montecarlo.ai/blog-optimizing-agents-through-evals",
+  "authors": "",
+  "publication": "Monte Carlo",
+  "date": "2026-07-06"
+ },
  "optimizing-customer-support-agents-for-cost-and-quality": {
   "title": "Optimizing Customer Support Agents for Cost and Quality",
   "url": "https://developers.openai.com/cookbook/examples/agent_optimization/optimizing_agents_for_cost_and_quality",
