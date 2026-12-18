@@ -2939,6 +2939,13 @@
   "publication": "polomodov.tech",
   "date": "2026-11-02"
  },
+ "ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains": {
+  "title": "Ranking Free RAG: Replacing Re-ranking with Selection in RAG for Sensitive Domains",
+  "url": "https://arxiv.org/html/2505.16014",
+  "authors": "Ankur Padia Affiliation University, Baltimore County, Maryland, USA",
+  "publication": "arXiv",
+  "date": "2025-05-16"
+ },
  "react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023": {
   "title": "ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., ICLR 2023)",
   "url": "https://arxiv.org/abs/2210.03629",
