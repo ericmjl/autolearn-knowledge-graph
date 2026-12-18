@@ -348,7 +348,7 @@
   "type": "Metric",
   "quote": "The unsupported share of answered questions, reported next to coverage, is the metric that says how much reliability the gate actually bought.",
   "id": "unsupported-share",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
@@ -366,7 +366,7 @@
   "type": "Method",
   "quote": "On 500 HotpotQA and 500 MuSiQue questions, vanilla RAG is unsupported on 26.2% and 30.8% of answers",
   "id": "vanilla-rag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
@@ -393,7 +393,7 @@
   "type": "Method",
   "quote": "the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage on HotpotQA",
   "id": "set-level-cross-encoder",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
@@ -402,7 +402,7 @@
   "type": "Method",
   "quote": "the generator-as-judge reaches 27.0% at 71.0% coverage on MuSiQue with no sufficient contexts wrongly refused",
   "id": "generator-as-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
@@ -55089,6 +55089,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+  "kind": "source-note",
+  "surface": "verify-run",
+  "type": "Tool",
+  "quote": "verify-run is an open, auditable execution boundary that sits between a proposed action and the action itself",
+  "id": "verify-run",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+  "kind": "source-note",
+  "surface": "ALLOW",
+  "type": "Concept",
+  "quote": "ALLOW (rule_allow: Tests green on main within freshness bound)",
+  "id": "allow",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+  "kind": "source-note",
+  "surface": "BLOCK",
+  "type": "Concept",
+  "quote": "BLOCK (rule_block: Deploys only from main, nothing executed)",
+  "id": "block",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+  "kind": "source-note",
+  "surface": "HOLD",
+  "type": "Concept",
+  "quote": "HOLD (evidence_unsettled: Evidence could not settle this rule, nothing executed)",
+  "id": "hold",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+  "kind": "source-note",
+  "surface": "rulebook",
+  "type": "Concept",
+  "quote": "evaluates the action against a declared rulebook and frozen evidence",
+  "id": "rulebook",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+  "kind": "source-note",
+  "surface": "frozen evidence",
+  "type": "Concept",
+  "quote": "evaluates the action against a declared rulebook and frozen evidence",
+  "id": "frozen-evidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+  "kind": "source-note",
+  "surface": "freshness",
+  "type": "Concept",
+  "quote": "Freshness binds evidence to a staleness bound",
+  "id": "freshness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+  "kind": "source-note",
+  "surface": "single-use authorization",
+  "type": "Concept",
+  "quote": "On ALLOW, a single-use authorization is issued",
+  "id": "single-use-authorization",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+  "kind": "source-note",
+  "surface": "pipeline-gate rulebook",
+  "type": "Concept",
+  "quote": "The bundled pipeline-gate rulebook declares a tests evidence source with max_age_seconds: 900",
+  "id": "pipeline-gate-rulebook",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+  "kind": "source-note",
+  "surface": "replay",
+  "type": "Method",
+  "quote": "Replay recomputes the decision from its own recorded inputs",
+  "id": "replay",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+  "kind": "source-note",
+  "surface": "trust roots",
+  "type": "Concept",
+  "quote": "Trust roots are key registries you control",
+  "id": "trust-roots",
+  "how": "new"
+ },
+ {
   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
   "kind": "source-note",
   "surface": "Langfuse",
@@ -83670,7 +83769,7 @@
   "type": "Paper",
   "quote": "Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
   "id": "sufficiency-gated-retrieval-augmented-generation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
@@ -83679,7 +83778,7 @@
   "type": "Method",
   "quote": "a simple heuristic",
   "id": "heuristic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
@@ -83724,7 +83823,7 @@
   "type": "Tool",
   "quote": "with Flan-T5-Large",
   "id": "flan-t5-large",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
@@ -83733,7 +83832,7 @@
   "type": "Tool",
   "quote": "per DeBERTa-large-MNLI",
   "id": "deberta-large-mnli",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
@@ -83742,7 +83841,7 @@
   "type": "Metric",
   "quote": "the unsupported rate is reported among answered questions alongside coverage",
   "id": "unsupported-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
@@ -109924,6 +110023,114 @@
   "quote": "avoid browser-automation MCPs that connect to the real browser",
   "id": "browser-automation-mcps",
   "how": "alias"
+ },
+ {
+  "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+  "kind": "evergreen",
+  "surface": "release gate",
+  "type": "Concept",
+  "quote": "A release gate holds instead of allowing once the evidence ages past its bound.",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+  "kind": "evergreen",
+  "surface": "pipeline-gate rulebook",
+  "type": "Tool",
+  "quote": "The pipeline-gate rulebook declares the test evidence with a max age of 900 seconds",
+  "id": "pipeline-gate-rulebook",
+  "how": "alias"
+ },
+ {
+  "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+  "kind": "evergreen",
+  "surface": "fresh(tests)",
+  "type": "Concept",
+  "quote": "requires fresh(tests) inside the tests-green-on-main rule",
+  "id": "fresh",
+  "how": "new"
+ },
+ {
+  "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+  "kind": "evergreen",
+  "surface": "tests-green-on-main rule",
+  "type": "Concept",
+  "quote": "inside the tests-green-on-main rule",
+  "id": "tests-green-on-main-rule",
+  "how": "new"
+ },
+ {
+  "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+  "kind": "evergreen",
+  "surface": "verify-run",
+  "type": "Tool",
+  "quote": "The deterministic layer comes from the verify-run source",
+  "id": "verify-run",
+  "how": "alias"
+ },
+ {
+  "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+  "kind": "evergreen",
+  "surface": "deterministic layer",
+  "type": "Concept",
+  "quote": "The deterministic layer comes from the verify-run source",
+  "id": "deterministic-layer",
+  "how": "alias"
+ },
+ {
+  "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+  "kind": "evergreen",
+  "surface": "bound receipt",
+  "type": "Concept",
+  "quote": "let the gate consume a bound receipt, never a green test run",
+  "id": "bound-receipt",
+  "how": "new"
+ },
+ {
+  "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+  "kind": "evergreen",
+  "surface": "green test run",
+  "type": "Concept",
+  "quote": "never a green test run",
+  "id": "green-test-run",
+  "how": "new"
+ },
+ {
+  "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+  "kind": "evergreen",
+  "surface": "replay",
+  "type": "Method",
+  "quote": "Replay recomputes the recorded decision from its own inputs offline",
+  "id": "replay",
+  "how": "alias"
+ },
+ {
+  "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+  "kind": "evergreen",
+  "surface": "receipt",
+  "type": "Concept",
+  "quote": "a receipt records that a runtime reported, not that a deploy succeeded",
+  "id": "receipt",
+  "how": "alias"
+ },
+ {
+  "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+  "kind": "evergreen",
+  "surface": "freeze-and-hold logic",
+  "type": "Concept",
+  "quote": "the deterministic layer adds the freeze-and-hold logic underneath",
+  "id": "freeze-and-hold-logic",
+  "how": "new"
+ },
+ {
+  "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+  "kind": "evergreen",
+  "surface": "lying agent",
+  "type": "Concept",
+  "quote": "The two together leave the gate honest against a lying agent",
+  "id": "lying-agent",
+  "how": "new"
  },
  {
   "note": "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human",

@@ -1,0 +1,62 @@
+{
+ "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1067,
+ "completion_tokens": 700,
+ "reasoning_tokens": 461,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.6,
+ "completion_tokens_all": 700,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "pipeline-gate rulebook",
+   "relation": "uses",
+   "target": "fresh(tests)",
+   "verdict": "supported",
+   "reason": "Rulebook requires fresh(tests), actively employing it."
+  },
+  {
+   "id": 1,
+   "source": "tests-green-on-main rule",
+   "relation": "part_of",
+   "target": "pipeline-gate rulebook",
+   "verdict": "supported",
+   "reason": "Quote places tests-green-on-main rule inside the rulebook."
+  },
+  {
+   "id": 2,
+   "source": "fresh(tests)",
+   "relation": "part_of",
+   "target": "tests-green-on-main rule",
+   "verdict": "supported",
+   "reason": "Quote says fresh(tests) is inside the tests-green-on-main rule."
+  },
+  {
+   "id": 3,
+   "source": "deterministic layer",
+   "relation": "depends_on",
+   "target": "verify-run",
+   "verdict": "supported",
+   "reason": "Deterministic layer comes from the verify-run source."
+  },
+  {
+   "id": 4,
+   "source": "freeze-and-hold logic",
+   "relation": "part_of",
+   "target": "deterministic layer",
+   "verdict": "supported",
+   "reason": "Deterministic layer adds freeze-and-hold logic underneath."
+  },
+  {
+   "id": 5,
+   "source": "bound receipt",
+   "relation": "contrasts_with",
+   "target": "green test run",
+   "verdict": "supported",
+   "reason": "Bound receipt is contrasted with never consuming a green test run."
+  }
+ ]
+}

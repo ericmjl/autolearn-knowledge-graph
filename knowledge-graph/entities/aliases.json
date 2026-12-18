@@ -48299,6 +48299,96 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "verify-run": {
+   "name": "verify-run",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "allow": {
+   "name": "ALLOW",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "block": {
+   "name": "BLOCK",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hold": {
+   "name": "HOLD",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rulebook": {
+   "name": "rulebook",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-evidence": {
+   "name": "frozen evidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-use-authorization": {
+   "name": "single-use authorization",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pipeline-gate-rulebook": {
+   "name": "pipeline-gate rulebook",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trust-roots": {
+   "name": "trust roots",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fresh": {
+   "name": "fresh(tests)",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tests-green-on-main-rule": {
+   "name": "tests-green-on-main rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bound-receipt": {
+   "name": "bound receipt",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "green-test-run": {
+   "name": "green test run",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "freeze-and-hold-logic": {
+   "name": "freeze-and-hold logic",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lying-agent": {
+   "name": "lying agent",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -72234,6 +72324,46 @@
    "string": 0.848,
    "cosine": 0.857,
    "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ALLOW",
+   "b": "allowlist",
+   "b_id": "allowlist",
+   "string": 0.714,
+   "cosine": 0.878,
+   "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "HOLD",
+   "b": "fold",
+   "b_id": "fold",
+   "string": 0.75,
+   "cosine": 0.711,
+   "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fresh(tests)",
+   "b": "refresh",
+   "b_id": "refresh",
+   "string": 0.833,
+   "cosine": 0.734,
+   "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "green test run",
+   "b": "one green test run",
+   "b_id": "one-green-test-run",
+   "string": 0.875,
+   "cosine": 0.931,
+   "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

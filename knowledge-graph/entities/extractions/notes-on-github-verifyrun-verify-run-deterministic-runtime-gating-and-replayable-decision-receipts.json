@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6d31b48556a3bdbf",
+ "extracted_at": "2026-12-18T07:20:20-05:00",
+ "prompt_tokens": 1796,
+ "completion_tokens": 3688,
+ "reasoning_tokens": 2730,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 309.8,
+ "completion_tokens_all": 15688,
+ "entities": [
+  {
+   "name": "verify-run",
+   "type": "Tool",
+   "quote": "verify-run is an open, auditable execution boundary that sits between a proposed action and the action itself"
+  },
+  {
+   "name": "ALLOW",
+   "type": "Concept",
+   "quote": "ALLOW (rule_allow: Tests green on main within freshness bound)"
+  },
+  {
+   "name": "BLOCK",
+   "type": "Concept",
+   "quote": "BLOCK (rule_block: Deploys only from main, nothing executed)"
+  },
+  {
+   "name": "HOLD",
+   "type": "Concept",
+   "quote": "HOLD (evidence_unsettled: Evidence could not settle this rule, nothing executed)"
+  },
+  {
+   "name": "rulebook",
+   "type": "Concept",
+   "quote": "evaluates the action against a declared rulebook and frozen evidence"
+  },
+  {
+   "name": "frozen evidence",
+   "type": "Concept",
+   "quote": "evaluates the action against a declared rulebook and frozen evidence"
+  },
+  {
+   "name": "freshness",
+   "type": "Concept",
+   "quote": "Freshness binds evidence to a staleness bound"
+  },
+  {
+   "name": "single-use authorization",
+   "type": "Concept",
+   "quote": "On ALLOW, a single-use authorization is issued"
+  },
+  {
+   "name": "pipeline-gate rulebook",
+   "type": "Concept",
+   "quote": "The bundled pipeline-gate rulebook declares a tests evidence source with max_age_seconds: 900"
+  },
+  {
+   "name": "replay",
+   "type": "Method",
+   "quote": "Replay recomputes the decision from its own recorded inputs"
+  },
+  {
+   "name": "trust roots",
+   "type": "Concept",
+   "quote": "Trust roots are key registries you control"
+  }
+ ],
+ "relations": [
+  {
+   "source": "verify-run",
+   "relation": "uses",
+   "target": "rulebook",
+   "quote": "verify-run is an open, auditable execution boundary that sits between a proposed action and the action itself, evaluates the action against a declared rulebook and frozen evidence",
+   "verifier": "supported",
+   "verifier_reason": "Quote says verify-run evaluates actions against a declared rulebook.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "verify-run",
+   "relation": "uses",
+   "target": "frozen evidence",
+   "quote": "verify-run is an open, auditable execution boundary that sits between a proposed action and the action itself, evaluates the action against a declared rulebook and frozen evidence",
+   "verifier": "supported",
+   "verifier_reason": "Quote says verify-run evaluates actions against frozen evidence.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ALLOW",
+   "relation": "contrasts_with",
+   "target": "HOLD",
+   "quote": "The CLI output distinguishes ALLOW (rule_allow: Tests green on main within freshness bound), BLOCK (rule_block: Deploys only from main, nothing executed), and HOLD (evidence_unsettled: Evidence could not settle this rule, nothing executed)",
+   "verifier": "supported",
+   "verifier_reason": "Quote distinguishes ALLOW and HOLD as separate CLI outcomes."
+  },
+  {
+   "source": "BLOCK",
+   "relation": "contrasts_with",
+   "target": "HOLD",
+   "quote": "The CLI output distinguishes ALLOW (rule_allow: Tests green on main within freshness bound), BLOCK (rule_block: Deploys only from main, nothing executed), and HOLD (evidence_unsettled: Evidence could not settle this rule, nothing executed)",
+   "verifier": "supported",
+   "verifier_reason": "Quote distinguishes BLOCK and HOLD as separate CLI outcomes."
+  },
+  {
+   "source": "single-use authorization",
+   "relation": "depends_on",
+   "target": "ALLOW",
+   "quote": "On ALLOW, a single-use authorization is issued",
+   "verifier": "supported",
+   "verifier_reason": "Quote states a single-use authorization is issued on ALLOW."
+  },
+  {
+   "source": "pipeline-gate rulebook",
+   "relation": "uses",
+   "target": "freshness",
+   "quote": "Freshness binds evidence to a staleness bound. The bundled pipeline-gate rulebook declares a tests evidence source with max_age_seconds: 900",
+   "verifier": "supported",
+   "verifier_reason": "Rulebook declares max_age_seconds, a freshness/staleness bound.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

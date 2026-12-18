@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1148,
+ "completion_tokens": 654,
+ "reasoning_tokens": 420,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.7,
+ "completion_tokens_all": 654,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "verify-run",
+   "relation": "uses",
+   "target": "rulebook",
+   "verdict": "supported",
+   "reason": "Quote says verify-run evaluates actions against a declared rulebook."
+  },
+  {
+   "id": 1,
+   "source": "verify-run",
+   "relation": "uses",
+   "target": "frozen evidence",
+   "verdict": "supported",
+   "reason": "Quote says verify-run evaluates actions against frozen evidence."
+  },
+  {
+   "id": 2,
+   "source": "ALLOW",
+   "relation": "contrasts_with",
+   "target": "HOLD",
+   "verdict": "supported",
+   "reason": "Quote distinguishes ALLOW and HOLD as separate CLI outcomes."
+  },
+  {
+   "id": 3,
+   "source": "BLOCK",
+   "relation": "contrasts_with",
+   "target": "HOLD",
+   "verdict": "supported",
+   "reason": "Quote distinguishes BLOCK and HOLD as separate CLI outcomes."
+  },
+  {
+   "id": 4,
+   "source": "single-use authorization",
+   "relation": "depends_on",
+   "target": "ALLOW",
+   "verdict": "supported",
+   "reason": "Quote states a single-use authorization is issued on ALLOW."
+  },
+  {
+   "id": 5,
+   "source": "pipeline-gate rulebook",
+   "relation": "uses",
+   "target": "freshness",
+   "verdict": "supported",
+   "reason": "Rulebook declares max_age_seconds, a freshness/staleness bound."
+  }
+ ]
+}

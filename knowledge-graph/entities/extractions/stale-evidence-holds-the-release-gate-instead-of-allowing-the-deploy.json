@@ -1,0 +1,138 @@
+{
+ "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "db96c58831784ffb",
+ "extracted_at": "2026-12-18T07:17:32-05:00",
+ "prompt_tokens": 1390,
+ "completion_tokens": 5133,
+ "reasoning_tokens": 4222,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 144.5,
+ "completion_tokens_all": 5133,
+ "entities": [
+  {
+   "name": "release gate",
+   "type": "Concept",
+   "quote": "A release gate holds instead of allowing once the evidence ages past its bound."
+  },
+  {
+   "name": "pipeline-gate rulebook",
+   "type": "Tool",
+   "quote": "The pipeline-gate rulebook declares the test evidence with a max age of 900 seconds"
+  },
+  {
+   "name": "fresh(tests)",
+   "type": "Concept",
+   "quote": "requires fresh(tests) inside the tests-green-on-main rule"
+  },
+  {
+   "name": "tests-green-on-main rule",
+   "type": "Concept",
+   "quote": "inside the tests-green-on-main rule"
+  },
+  {
+   "name": "verify-run",
+   "type": "Tool",
+   "quote": "The deterministic layer comes from the verify-run source"
+  },
+  {
+   "name": "deterministic layer",
+   "type": "Concept",
+   "quote": "The deterministic layer comes from the verify-run source"
+  },
+  {
+   "name": "bound receipt",
+   "type": "Concept",
+   "quote": "let the gate consume a bound receipt, never a green test run"
+  },
+  {
+   "name": "green test run",
+   "type": "Concept",
+   "quote": "never a green test run"
+  },
+  {
+   "name": "replay",
+   "type": "Method",
+   "quote": "Replay recomputes the recorded decision from its own inputs offline"
+  },
+  {
+   "name": "receipt",
+   "type": "Concept",
+   "quote": "a receipt records that a runtime reported, not that a deploy succeeded"
+  },
+  {
+   "name": "freeze-and-hold logic",
+   "type": "Concept",
+   "quote": "the deterministic layer adds the freeze-and-hold logic underneath"
+  },
+  {
+   "name": "lying agent",
+   "type": "Concept",
+   "quote": "The two together leave the gate honest against a lying agent"
+  }
+ ],
+ "relations": [
+  {
+   "source": "pipeline-gate rulebook",
+   "relation": "uses",
+   "target": "fresh(tests)",
+   "quote": "The pipeline-gate rulebook declares the test evidence with a max age of 900 seconds and requires fresh(tests) inside the tests-green-on-main rule",
+   "verifier": "supported",
+   "verifier_reason": "Rulebook requires fresh(tests), actively employing it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "tests-green-on-main rule",
+   "relation": "part_of",
+   "target": "pipeline-gate rulebook",
+   "quote": "The pipeline-gate rulebook declares the test evidence with a max age of 900 seconds and requires fresh(tests) inside the tests-green-on-main rule",
+   "verifier": "supported",
+   "verifier_reason": "Quote places tests-green-on-main rule inside the rulebook."
+  },
+  {
+   "source": "fresh(tests)",
+   "relation": "part_of",
+   "target": "tests-green-on-main rule",
+   "quote": "requires fresh(tests) inside the tests-green-on-main rule",
+   "verifier": "supported",
+   "verifier_reason": "Quote says fresh(tests) is inside the tests-green-on-main rule."
+  },
+  {
+   "source": "deterministic layer",
+   "relation": "depends_on",
+   "target": "verify-run",
+   "quote": "The deterministic layer comes from the verify-run source",
+   "verifier": "supported",
+   "verifier_reason": "Deterministic layer comes from the verify-run source."
+  },
+  {
+   "source": "freeze-and-hold logic",
+   "relation": "part_of",
+   "target": "deterministic layer",
+   "quote": "the deterministic layer adds the freeze-and-hold logic underneath",
+   "verifier": "supported",
+   "verifier_reason": "Deterministic layer adds freeze-and-hold logic underneath."
+  },
+  {
+   "source": "bound receipt",
+   "relation": "contrasts_with",
+   "target": "green test run",
+   "quote": "let the gate consume a bound receipt, never a green test run",
+   "verifier": "supported",
+   "verifier_reason": "Bound receipt is contrasted with never consuming a green test run."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}
