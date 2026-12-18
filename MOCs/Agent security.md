@@ -104,6 +104,7 @@
 - [[notes-on-wiki-lint-dexio-clawhub|Wiki Lint (Dexio) — ClawHub]]
 - [[notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models|Backdoor awareness and misaligned personas in reasoning models]]
 - [[notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters|AI Agent Guardrails vs. Runtime Controls: What's the Difference (and Why It Matters)]]
+- [[notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run|OpenAI: four layers of monitors watch every frontier RL run]]
 
 ## Notes
 
@@ -203,6 +204,7 @@
 - [[failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults|Failure-injection replay, not health checks, proves an MCP gateway survives faults]]
 - [[backdoor-awareness-surfaces-in-reasoning-traces-but-the-trigger-story-is-fuzzy|Backdoor awareness surfaces in reasoning traces, but the trigger story is fuzzy]]
 - [[rationale-driven-selection-turns-grounding-into-a-poison-defense|Rationale-driven selection turns grounding into a poison defense]]
+- [[a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking|A pausing gate holds late alerts, and pausing needs conversation tracking]]
 
 ## Open questions
 
