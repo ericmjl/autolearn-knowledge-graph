@@ -1,0 +1,147 @@
+{
+ "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1b6c76e6f26de278",
+ "extracted_at": "2026-12-17T18:23:38-05:00",
+ "prompt_tokens": 1813,
+ "completion_tokens": 3861,
+ "reasoning_tokens": 2815,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 259.8,
+ "completion_tokens_all": 15861,
+ "entities": [
+  {
+   "name": "GUARD",
+   "type": "Method",
+   "quote": "GUARD is a closed-loop framework for reference-free continual harness evolution"
+  },
+  {
+   "name": "Soft-HURT",
+   "type": "Method",
+   "quote": "a Soft-HURT gate promotes a winner only when its gains exceed its regressions on the gated buffer"
+  },
+  {
+   "name": "EvoHarnessBench",
+   "type": "Dataset",
+   "quote": "In a five-domain EvoHarnessBench study (236 test tasks, teacher-student)"
+  },
+  {
+   "name": "Drift Gauntlet",
+   "type": "Dataset",
+   "quote": "On Drift Gauntlet with one frozen Gemini 4 model and four streams"
+  },
+  {
+   "name": "Gemini 4",
+   "type": "Tool",
+   "quote": "On Drift Gauntlet with one frozen Gemini 4 model and four streams"
+  },
+  {
+   "name": "macro accuracy",
+   "type": "Metric",
+   "quote": "removing Soft-HURT dropped macro accuracy from 66.46% to 56.11%"
+  },
+  {
+   "name": "no-evolve agent",
+   "type": "Method",
+   "quote": "final mean accuracy was 73.22% for GUARD versus 69.92% for the no-evolve agent"
+  },
+  {
+   "name": "stream-mean accuracy",
+   "type": "Metric",
+   "quote": "GUARD held stream-mean accuracy across drift transitions"
+  },
+  {
+   "name": "tokens per task",
+   "type": "Concept",
+   "quote": "using 59,651 tokens per task versus 131,032"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "Soft-HURT",
+   "quote": "removing Soft-HURT dropped macro accuracy from 66.46% to 56.11% and regressed three of five domains, versus none for full GUARD against the no-evolve baseline.",
+   "verifier": "supported",
+   "verifier_reason": "Removing Soft-HURT hurts GUARD, implying GUARD uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "EvoHarnessBench",
+   "quote": "On the hosted EvoHarnessBench Calendar track, GUARD reached 80.80% accuracy on 43 test tasks",
+   "verifier": "supported",
+   "verifier_reason": "GUARD reached accuracy on the hosted EvoHarnessBench Calendar track."
+  },
+  {
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "Drift Gauntlet",
+   "quote": "On Drift Gauntlet with one frozen Gemini 4 model and four streams (workflow, topic, domain, compound drift) across 12 block transitions, final mean accuracy was 73.22% for GUARD",
+   "verifier": "supported",
+   "verifier_reason": "GUARD's final mean accuracy is reported on Drift Gauntlet."
+  },
+  {
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "Gemini 4",
+   "quote": "On Drift Gauntlet with one frozen Gemini 4 model and four streams (workflow, topic, domain, compound drift) across 12 block transitions, final mean accuracy was 73.22% for GUARD",
+   "verifier": "supported",
+   "verifier_reason": "GUARD is run on Drift Gauntlet with one frozen Gemini 4 model.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GUARD",
+   "relation": "measured_by",
+   "target": "macro accuracy",
+   "quote": "removing Soft-HURT dropped macro accuracy from 66.46% to 56.11% and regressed three of five domains, versus none for full GUARD against the no-evolve baseline.",
+   "verifier": "supported",
+   "verifier_reason": "Macro accuracy is reported as the metric for GUARD."
+  },
+  {
+   "source": "GUARD",
+   "relation": "improves_on",
+   "target": "no-evolve agent",
+   "quote": "final mean accuracy was 73.22% for GUARD versus 69.92% for the no-evolve agent",
+   "verifier": "supported",
+   "verifier_reason": "GUARD scores 73.22% versus 69.92% for no-evolve agent."
+  },
+  {
+   "source": "GUARD",
+   "relation": "measured_by",
+   "target": "stream-mean accuracy",
+   "quote": "GUARD held stream-mean accuracy across drift transitions",
+   "verifier": "supported",
+   "verifier_reason": "GUARD is described as holding stream-mean accuracy."
+  },
+  {
+   "source": "GUARD",
+   "relation": "measured_by",
+   "target": "tokens per task",
+   "quote": "GUARD reached 80.80% accuracy on 43 test tasks versus 71.91% for the no-evolve baseline, using 59,651 tokens per task versus 131,032",
+   "verifier": "supported",
+   "verifier_reason": "Tokens per task is reported as a GUARD statistic."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens per task",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

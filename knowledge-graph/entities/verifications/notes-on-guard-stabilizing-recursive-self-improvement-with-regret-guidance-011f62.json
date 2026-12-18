@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1237,
+ "completion_tokens": 1440,
+ "reasoning_tokens": 1113,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.1,
+ "completion_tokens_all": 1440,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "Soft-HURT",
+   "verdict": "supported",
+   "reason": "Removing Soft-HURT hurts GUARD, implying GUARD uses it."
+  },
+  {
+   "id": 1,
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "EvoHarnessBench",
+   "verdict": "supported",
+   "reason": "GUARD reached accuracy on the hosted EvoHarnessBench Calendar track."
+  },
+  {
+   "id": 2,
+   "source": "GUARD",
+   "relation": "evaluated_on",
+   "target": "Drift Gauntlet",
+   "verdict": "supported",
+   "reason": "GUARD's final mean accuracy is reported on Drift Gauntlet."
+  },
+  {
+   "id": 3,
+   "source": "GUARD",
+   "relation": "uses",
+   "target": "Gemini 4",
+   "verdict": "supported",
+   "reason": "GUARD is run on Drift Gauntlet with one frozen Gemini 4 model."
+  },
+  {
+   "id": 4,
+   "source": "GUARD",
+   "relation": "measured_by",
+   "target": "macro accuracy",
+   "verdict": "supported",
+   "reason": "Macro accuracy is reported as the metric for GUARD."
+  },
+  {
+   "id": 5,
+   "source": "GUARD",
+   "relation": "improves_on",
+   "target": "no-evolve agent",
+   "verdict": "supported",
+   "reason": "GUARD scores 73.22% versus 69.92% for no-evolve agent."
+  },
+  {
+   "id": 6,
+   "source": "GUARD",
+   "relation": "measured_by",
+   "target": "stream-mean accuracy",
+   "verdict": "supported",
+   "reason": "GUARD is described as holding stream-mean accuracy."
+  },
+  {
+   "id": 7,
+   "source": "GUARD",
+   "relation": "measured_by",
+   "target": "tokens per task",
+   "verdict": "supported",
+   "reason": "Tokens per task is reported as a GUARD statistic."
+  }
+ ]
+}

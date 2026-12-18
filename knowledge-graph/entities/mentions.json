@@ -3471,7 +3471,7 @@
   "type": "Concept",
   "quote": "A semantic external check fails when the judge is weaker than the creator.",
   "id": "semantic-external-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
@@ -3489,7 +3489,7 @@
   "type": "Concept",
   "quote": "the judge must sit at least as strong as the creator it grades",
   "id": "creator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
@@ -3534,7 +3534,7 @@
   "type": "Concept",
   "quote": "doubling lifecycle cost at fixed task length imposes a difficulty penalty roughly equivalent to halving the time horizon.",
   "id": "lifecycle-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
@@ -3543,7 +3543,7 @@
   "type": "Concept",
   "quote": "doubling lifecycle cost at fixed task length imposes a difficulty penalty roughly equivalent to halving the time horizon.",
   "id": "difficulty-penalty",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
@@ -3552,7 +3552,7 @@
   "type": "Concept",
   "quote": "doubling lifecycle cost at fixed task length imposes a difficulty penalty roughly equivalent to halving the time horizon.",
   "id": "time-horizon",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
@@ -36933,7 +36933,7 @@
   "type": "Concept",
   "quote": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
   "id": "ai-r-d-relevant-model-capabilities",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
@@ -36960,7 +36960,7 @@
   "type": "Paper",
   "quote": "METR's Q4 2026 capability post argues that AI R&D-relevant tasks split into verifiable work with clear scores",
   "id": "q4-2026-capability-post",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
@@ -36969,7 +36969,7 @@
   "type": "Concept",
   "quote": "AI R&D-relevant tasks split into verifiable work with clear scores and judgment-heavy work with no cheap check",
   "id": "verifiable-work",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
@@ -36978,7 +36978,7 @@
   "type": "Concept",
   "quote": "AI R&D-relevant tasks split into verifiable work with clear scores and judgment-heavy work with no cheap check",
   "id": "judgment-heavy-work",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
@@ -36987,7 +36987,7 @@
   "type": "Concept",
   "quote": "final outputs are judged by humans or by models given a human-written rubric",
   "id": "human-written-rubric",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
@@ -36996,7 +36996,7 @@
   "type": "Concept",
   "quote": "AI judges are overgenerous when judging outputs from similarly strong models",
   "id": "ai-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
@@ -37005,7 +37005,7 @@
   "type": "Concept",
   "quote": "Models performing worse on high-lifecycle-cost tasks suggests realism and verifiability trade off",
   "id": "high-lifecycle-cost-tasks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
@@ -37014,7 +37014,7 @@
   "type": "Concept",
   "quote": "By judgment, METR refers to the ability to make good choices in the absence of clear and fast empirical feedback",
   "id": "judgment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
@@ -37032,7 +37032,7 @@
   "type": "Method",
   "quote": "Swarms are helpful on verifiable tasks with a clear metric and fast feedback compared to best-of-k",
   "id": "best-of-k",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
@@ -37050,7 +37050,7 @@
   "type": "Dataset",
   "quote": "On TH2 verifiable task families with large pools of pre-existing human data, AI agents had high-percentile performance but generally could not beat the very top performing humans.",
   "id": "th2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
@@ -37059,7 +37059,7 @@
   "type": "Dataset",
   "quote": "Across the TH1.1 and TH2 suites, time horizons are doubling roughly every 3.6 months (95% CI 2.08-4.94), or 110 days",
   "id": "th1.1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
@@ -37104,7 +37104,7 @@
   "type": "Tool",
   "quote": "The judge with the highest agreement (Opus 5.5) scores Astra's tasks about 0.2 out of 1 more highly than the human.",
   "id": "astra",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-router-v-m-srazil-et-na-polovinu-te-ale-bloud-naslepo-ai-founders",
@@ -54501,6 +54501,87 @@
   "type": "Metric",
   "quote": "the classifier reaches F1 0.87 on synthetic corruption pools",
   "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+  "kind": "source-note",
+  "surface": "GUARD",
+  "type": "Method",
+  "quote": "GUARD is a closed-loop framework for reference-free continual harness evolution",
+  "id": "guard",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+  "kind": "source-note",
+  "surface": "Soft-HURT",
+  "type": "Method",
+  "quote": "a Soft-HURT gate promotes a winner only when its gains exceed its regressions on the gated buffer",
+  "id": "soft-hurt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+  "kind": "source-note",
+  "surface": "EvoHarnessBench",
+  "type": "Dataset",
+  "quote": "In a five-domain EvoHarnessBench study (236 test tasks, teacher-student)",
+  "id": "evoharnessbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+  "kind": "source-note",
+  "surface": "Drift Gauntlet",
+  "type": "Dataset",
+  "quote": "On Drift Gauntlet with one frozen Gemini 4 model and four streams",
+  "id": "drift-gauntlet",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+  "kind": "source-note",
+  "surface": "Gemini 4",
+  "type": "Tool",
+  "quote": "On Drift Gauntlet with one frozen Gemini 4 model and four streams",
+  "id": "gemini-4",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+  "kind": "source-note",
+  "surface": "macro accuracy",
+  "type": "Metric",
+  "quote": "removing Soft-HURT dropped macro accuracy from 66.46% to 56.11%",
+  "id": "macro-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+  "kind": "source-note",
+  "surface": "no-evolve agent",
+  "type": "Method",
+  "quote": "final mean accuracy was 73.22% for GUARD versus 69.92% for the no-evolve agent",
+  "id": "no-evolve-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+  "kind": "source-note",
+  "surface": "stream-mean accuracy",
+  "type": "Metric",
+  "quote": "GUARD held stream-mean accuracy across drift transitions",
+  "id": "stream-mean-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+  "kind": "source-note",
+  "surface": "tokens per task",
+  "type": "Concept",
+  "quote": "using 59,651 tokens per task versus 131,032",
+  "id": "tokens-per-task",
   "how": "alias"
  },
  {
@@ -101371,7 +101452,7 @@
   "kind": "evergreen",
   "surface": "GUARD",
   "type": "Method",
-  "quote": "According to the GUARD source, the mechanism is to decompose each task into a pre-execution checklist of atomic binary predicates",
+  "quote": "full GUARD regressed none against the no-evolve baseline",
   "id": "guard",
   "how": "alias"
  },
@@ -101380,98 +101461,62 @@
   "kind": "evergreen",
   "surface": "Soft-HURT",
   "type": "Method",
-  "quote": "promotion gated by Soft-HURT, which admits an edit only when its gains exceed induced regressions",
+  "quote": "A Soft-HURT gate promotes the winner only when its gains exceed its measured hurt",
   "id": "soft-hurt",
   "how": "alias"
  },
  {
   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
   "kind": "evergreen",
-  "surface": "paired regret",
-  "type": "Method",
-  "quote": "analysis by paired regret, proposal by parallel group-relative pooling",
-  "id": "paired-regret",
-  "how": "alias"
- },
- {
-  "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
-  "kind": "evergreen",
-  "surface": "two-layer self-reviewer",
-  "type": "Method",
-  "quote": "grade trajectories against it with a two-layer self-reviewer",
-  "id": "two-layer-self-reviewer",
-  "how": "alias"
- },
- {
-  "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
-  "kind": "evergreen",
-  "surface": "parallel group-relative pooling",
-  "type": "Method",
-  "quote": "proposal by parallel group-relative pooling",
-  "id": "parallel-group-relative-pooling",
-  "how": "alias"
- },
- {
-  "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
-  "kind": "evergreen",
-  "surface": "dense execution-trace judge",
+  "surface": "pre-execution checklist",
   "type": "Concept",
-  "quote": "a dense execution-trace judge that picks a harness against the same tasks it is graded on",
-  "id": "dense-execution-trace-judge",
-  "how": "alias"
- },
- {
-  "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
-  "kind": "evergreen",
-  "surface": "oracle",
-  "type": "Concept",
-  "quote": "where an oracle over the same final candidates reaches 64.0%",
-  "id": "oracle",
-  "how": "alias"
+  "quote": "each task decomposes into a pre-execution checklist of atomic yes/no predicates",
+  "id": "pre-execution-checklist",
+  "how": "new"
  },
  {
   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
   "kind": "evergreen",
   "surface": "Drift Gauntlet",
   "type": "Dataset",
-  "quote": "across Drift Gauntlet, EvoHarnessBench, and the professional suites",
+  "quote": "On Drift Gauntlet, one frozen Gemini 4 model served four streams across 12 block transitions",
   "id": "drift-gauntlet",
   "how": "alias"
  },
  {
   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
   "kind": "evergreen",
-  "surface": "EvoHarnessBench",
+  "surface": "Calendar track",
   "type": "Dataset",
-  "quote": "across Drift Gauntlet, EvoHarnessBench, and the professional suites",
-  "id": "evoharnessbench",
-  "how": "alias"
+  "quote": "On the hosted Calendar track, GUARD hit 80.80% on 43 test tasks",
+  "id": "calendar-track",
+  "how": "new"
  },
  {
   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
   "kind": "evergreen",
-  "surface": "held-out scorer",
-  "type": "Concept",
-  "quote": "the held-out scorer moves from the driver of adaptation to a post-selection check",
-  "id": "held-out-scorer",
-  "how": "alias"
+  "surface": "final mean accuracy",
+  "type": "Metric",
+  "quote": "GUARD reached 73.22% final mean accuracy versus 69.92% for the no-evolve agent",
+  "id": "final-mean-accuracy",
+  "how": "new"
  },
  {
   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
   "kind": "evergreen",
-  "surface": "harness-evolution",
-  "type": "Concept",
-  "quote": "the harness-evolution note says the held-out scorer moves",
-  "id": "harness-evolution",
-  "how": "alias"
+  "surface": "no-evolve baseline",
+  "type": "Method",
+  "quote": "full GUARD regressed none against the no-evolve baseline",
+  "id": "no-evolve-baseline",
+  "how": "new"
  },
  {
   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
   "kind": "evergreen",
-  "surface": "non-regression gate",
+  "surface": "Regret Guidance",
   "type": "Concept",
-  "quote": "promote only through a non-regression gate",
-  "id": "non-regression-gate",
+  "quote": "GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance",
+  "id": "regret-guidance",
   "how": "alias"
  },
  {

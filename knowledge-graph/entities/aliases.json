@@ -23786,32 +23786,8 @@
    "aliases": [],
    "status": "auto"
   },
-  "paired-regret": {
-   "name": "paired regret",
-   "type": "Method",
-   "aliases": [],
-   "status": "auto"
-  },
-  "parallel-group-relative-pooling": {
-   "name": "parallel group-relative pooling",
-   "type": "Method",
-   "aliases": [],
-   "status": "auto"
-  },
-  "dense-execution-trace-judge": {
-   "name": "dense execution-trace judge",
-   "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
   "oracle": {
    "name": "oracle",
-   "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
-  "held-out-scorer": {
-   "name": "held-out scorer",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -47525,6 +47501,54 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "gemini-4": {
+   "name": "Gemini 4",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "macro-accuracy": {
+   "name": "macro accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "no-evolve-agent": {
+   "name": "no-evolve agent",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stream-mean-accuracy": {
+   "name": "stream-mean accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-execution-checklist": {
+   "name": "pre-execution checklist",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calendar-track": {
+   "name": "Calendar track",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "final-mean-accuracy": {
+   "name": "final mean accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "no-evolve-baseline": {
+   "name": "no-evolve baseline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -70830,6 +70854,66 @@
    "string": 0.889,
    "cosine": 0.881,
    "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Gemini 4",
+   "b": "Gemini 2.5",
+   "b_id": "gemini-2.5",
+   "string": 0.778,
+   "cosine": 0.826,
+   "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "macro accuracy",
+   "b": "MCQ accuracy",
+   "b_id": "mcq-accuracy",
+   "string": 0.846,
+   "cosine": 0.79,
+   "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "no-evolve agent",
+   "b": "evolve agent",
+   "b_id": "evolve-agent",
+   "string": 0.8,
+   "cosine": 0.883,
+   "note": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pre-execution checklist",
+   "b": "Preservation checklist",
+   "b_id": "preservation-checklist",
+   "string": 0.8,
+   "cosine": 0.76,
+   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "final mean accuracy",
+   "b": "final-answer accuracy",
+   "b_id": "final-answer-accuracy",
+   "string": 0.85,
+   "cosine": 0.874,
+   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "no-evolve baseline",
+   "b": "Eval baseline",
+   "b_id": "eval-baseline",
+   "string": 0.774,
+   "cosine": 0.737,
+   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
