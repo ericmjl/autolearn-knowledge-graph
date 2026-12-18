@@ -34606,6 +34606,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/recency-sliced-scores-expose-the-drift-the-aggregate-hides.md"
+    },
+    {
+      "id": "raw-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+      "type": "RawArticle",
+      "label": "Judging the Judges: Confidence and Disagreement in Rubrics as Rewards",
+      "title": "Judging the Judges: Confidence and Disagreement in Rubrics as Rewards",
+      "url": "https://arxiv.org/html/2610.21179",
+      "hash_sha256": "fb257b17eee97f44",
+      "fetched_at": "2026-12-18T14:02:24Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards.md",
+      "created_at": "2026-12-18T14:16:51Z"
+    },
+    {
+      "id": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+      "type": "SourceNote",
+      "label": "Notes on: Judging the Judges: Confidence and Disagreement in Rubrics as Rewards",
+      "title": "Notes on: Judging the Judges: Confidence and Disagreement in Rubrics as Rewards",
+      "raw": "judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+      "url": "https://arxiv.org/html/2610.21179",
+      "created_at": "2026-12-18T14:04:12Z",
+      "updated_at": "2026-12-18T14:04:12Z",
+      "path": "source-notes/notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards.md"
+    },
+    {
+      "id": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+      "type": "EvergreenNote",
+      "label": "Judge ensembling beats a single judge only when it filters and reweights",
+      "title": "Judge ensembling beats a single judge only when it filters and reweights",
+      "slug": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+      "inputs": [
+        "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+        "binary-rubrics-do-not-exempt-judges-from-self-preference-bias"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2610.21179",
+        "https://arxiv.org/abs/2604.06996",
+        "https://aclanthology.org/2026.findings-emnlp.1571/",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-18T14:13:08Z",
+      "updated_at": "2026-12-18T14:13:08Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights.md"
     }
   ],
   "edges": [
@@ -52497,6 +52546,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "recency-sliced-scores-expose-the-drift-the-aggregate-hides",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "recency-sliced-scores-expose-the-drift-the-aggregate-hides",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -53945,6 +54015,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
       "target": "raw-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+      "target": "raw-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards"
     },
     {
       "type": "SUMMARIZES",
@@ -59939,6 +60014,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+      "target": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+      "target": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
       "target": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems"
     },
@@ -63838,27 +63923,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "recency-sliced-scores-expose-the-drift-the-aggregate-hides",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "recency-sliced-scores-expose-the-drift-the-aggregate-hides",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

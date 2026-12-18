@@ -280,6 +280,7 @@
 - [[notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right|Evaluating your evals: how to know the LLM judge is right]]
 - [[notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts|GitHub - verifyrun/verify-run: Deterministic runtime gating and replayable decision receipts for consequential software.]]
 - [[notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co|Your Eval Set Is a Frozen Photograph of Traffic Your Users Already Left - TianPan.co]]
+- [[notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards|Judging the Judges: Confidence and Disagreement in Rubrics as Rewards]]
 
 ## Notes
 
@@ -583,6 +584,7 @@
 - [[a-calibrated-set-level-gate-trades-coverage-for-reliability|A calibrated set-level gate trades coverage for reliability]]
 - [[stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy|Stale evidence holds the release gate instead of allowing the deploy]]
 - [[recency-sliced-scores-expose-the-drift-the-aggregate-hides|Recency-sliced scores expose the drift the aggregate hides]]
+- [[judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights|Judge ensembling beats a single judge only when it filters and reweights]]
 
 ## Open questions
 
