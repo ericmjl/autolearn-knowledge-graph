@@ -55095,7 +55095,7 @@
   "type": "Tool",
   "quote": "verify-run is an open, auditable execution boundary that sits between a proposed action and the action itself",
   "id": "verify-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
@@ -55104,7 +55104,7 @@
   "type": "Concept",
   "quote": "ALLOW (rule_allow: Tests green on main within freshness bound)",
   "id": "allow",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
@@ -55113,7 +55113,7 @@
   "type": "Concept",
   "quote": "BLOCK (rule_block: Deploys only from main, nothing executed)",
   "id": "block",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
@@ -55122,7 +55122,7 @@
   "type": "Concept",
   "quote": "HOLD (evidence_unsettled: Evidence could not settle this rule, nothing executed)",
   "id": "hold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
@@ -55131,7 +55131,7 @@
   "type": "Concept",
   "quote": "evaluates the action against a declared rulebook and frozen evidence",
   "id": "rulebook",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
@@ -55140,7 +55140,7 @@
   "type": "Concept",
   "quote": "evaluates the action against a declared rulebook and frozen evidence",
   "id": "frozen-evidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
@@ -55158,7 +55158,7 @@
   "type": "Concept",
   "quote": "On ALLOW, a single-use authorization is issued",
   "id": "single-use-authorization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
@@ -55167,7 +55167,7 @@
   "type": "Concept",
   "quote": "The bundled pipeline-gate rulebook declares a tests evidence source with max_age_seconds: 900",
   "id": "pipeline-gate-rulebook",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
@@ -55185,7 +55185,7 @@
   "type": "Concept",
   "quote": "Trust roots are key registries you control",
   "id": "trust-roots",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
@@ -95031,6 +95031,69 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
+  "kind": "source-note",
+  "surface": "survivorship trap",
+  "type": "Concept",
+  "quote": "Survivorship trap skews eval sets toward solved problems.",
+  "id": "survivorship-trap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
+  "kind": "source-note",
+  "surface": "distribution drift",
+  "type": "Concept",
+  "quote": "Survivorship bias plus distribution drift compounds.",
+  "id": "distribution-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
+  "kind": "source-note",
+  "surface": "living eval",
+  "type": "Method",
+  "quote": "The fix is a living eval: sampled fresh from production on a recurring cadence",
+  "id": "living-eval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
+  "kind": "source-note",
+  "surface": "frozen regression core",
+  "type": "Concept",
+  "quote": "a frozen regression core kept as an anchor",
+  "id": "frozen-regression-core",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
+  "kind": "source-note",
+  "surface": "production traffic",
+  "type": "Concept",
+  "quote": "Production traffic drifts in the ways users discover new use cases",
+  "id": "production-traffic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
+  "kind": "source-note",
+  "surface": "frozen suite",
+  "type": "Concept",
+  "quote": "A frozen suite then scores a stale distribution",
+  "id": "frozen-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
+  "kind": "source-note",
+  "surface": "survivorship bias",
+  "type": "Concept",
+  "quote": "Survivorship bias plus distribution drift compounds.",
+  "id": "survivorship-bias",
+  "how": "new"
+ },
+ {
   "note": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
   "kind": "source-note",
   "surface": "theme fingerprint",
@@ -102897,6 +102960,15 @@
   "how": "alias"
  },
  {
+  "note": "recency-sliced-scores-expose-the-drift-the-aggregate-hides",
+  "kind": "evergreen",
+  "surface": "Your Eval Set Is a Frozen Photograph of Traffic Your Users Already Left",
+  "type": "Paper",
+  "quote": "Your Eval Set Is a Frozen Photograph of Traffic Your Users Already Left - TianPan.co",
+  "id": "your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left",
+  "how": "new"
+ },
+ {
   "note": "reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log",
   "kind": "evergreen",
   "surface": "Reconstruction",
@@ -110049,7 +110121,7 @@
   "type": "Concept",
   "quote": "requires fresh(tests) inside the tests-green-on-main rule",
   "id": "fresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
@@ -110058,7 +110130,7 @@
   "type": "Concept",
   "quote": "inside the tests-green-on-main rule",
   "id": "tests-green-on-main-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
@@ -110085,7 +110157,7 @@
   "type": "Concept",
   "quote": "let the gate consume a bound receipt, never a green test run",
   "id": "bound-receipt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
@@ -110094,7 +110166,7 @@
   "type": "Concept",
   "quote": "never a green test run",
   "id": "green-test-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
@@ -110121,7 +110193,7 @@
   "type": "Concept",
   "quote": "the deterministic layer adds the freeze-and-hold logic underneath",
   "id": "freeze-and-hold-logic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
@@ -110130,7 +110202,7 @@
   "type": "Concept",
   "quote": "The two together leave the gate honest against a lying agent",
   "id": "lying-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human",

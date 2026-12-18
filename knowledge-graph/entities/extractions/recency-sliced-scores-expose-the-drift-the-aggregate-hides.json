@@ -1,0 +1,35 @@
+{
+ "note": "recency-sliced-scores-expose-the-drift-the-aggregate-hides",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "e4ed7bce40006e7c",
+ "extracted_at": "2026-12-18T08:30:32-05:00",
+ "seconds": 1048.6,
+ "chunks": 2,
+ "chunk_errors": [
+  {
+   "chunk": 0,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 25645,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Your Eval Set Is a Frozen Photograph of Traffic Your Users Already Left",
+   "type": "Paper",
+   "quote": "Your Eval Set Is a Frozen Photograph of Traffic Your Users Already Left - TianPan.co"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 1,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

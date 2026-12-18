@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1008,
+ "completion_tokens": 461,
+ "reasoning_tokens": 299,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.1,
+ "completion_tokens_all": 461,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "living eval",
+   "relation": "uses",
+   "target": "frozen regression core",
+   "verdict": "supported",
+   "reason": "Living eval keeps a frozen regression core as an anchor."
+  },
+  {
+   "id": 1,
+   "source": "production traffic",
+   "relation": "contrasts_with",
+   "target": "frozen suite",
+   "verdict": "supported",
+   "reason": "Production traffic drift is set against a frozen suite scoring stale distribution."
+  },
+  {
+   "id": 2,
+   "source": "living eval",
+   "relation": "improves_on",
+   "target": "frozen suite",
+   "verdict": "supported",
+   "reason": "Living eval is presented as the fix for frozen suite's stale scoring."
+  },
+  {
+   "id": 3,
+   "source": "survivorship bias",
+   "relation": "contrasts_with",
+   "target": "distribution drift",
+   "verdict": "co_mention",
+   "reason": "Both biases are mentioned together as compounding, not contrasted."
+  }
+ ]
+}

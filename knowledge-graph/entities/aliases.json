@@ -48389,6 +48389,42 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "survivorship-trap": {
+   "name": "survivorship trap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "living-eval": {
+   "name": "living eval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-regression-core": {
+   "name": "frozen regression core",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-suite": {
+   "name": "frozen suite",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "survivorship-bias": {
+   "name": "survivorship bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left": {
+   "name": "Your Eval Set Is a Frozen Photograph of Traffic Your Users Already Left",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -72364,6 +72400,36 @@
    "string": 0.875,
    "cosine": 0.931,
    "note": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen regression core",
+   "b": "frozen regression suites",
+   "b_id": "frozen-regression-suites",
+   "string": 0.844,
+   "cosine": 0.85,
+   "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen suite",
+   "b": "Frozen slice",
+   "b_id": "frozen-slice",
+   "string": 0.833,
+   "cosine": 0.829,
+   "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "survivorship bias",
+   "b": "survivorship trap",
+   "b_id": "survivorship-trap",
+   "string": 0.848,
+   "cosine": 0.802,
+   "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
