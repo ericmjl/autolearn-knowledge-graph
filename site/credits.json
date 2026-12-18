@@ -2029,6 +2029,13 @@
   "publication": "DeepLearning.AI",
   "date": "2026-10-16"
  },
+ "judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards": {
+  "title": "Judging the Judges: Confidence and Disagreement in Rubrics as Rewards",
+  "url": "https://arxiv.org/html/2610.21179",
+  "authors": "Michael Tian-Yue Liu † † thanks Equal contribution",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval": {
   "title": "Kappa thresholds for LLM judges, and who published each one | LatentEval",
   "url": "https://latenteval.ai/research/kappa-thresholds-for-llm-judges",
