@@ -278,6 +278,7 @@
 - [[notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes|When KPIs quietly erode: metric-drift detection patterns and investigator recipes]]
 - [[notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change|Change-Provenant Supervision: Governing Learned Artifacts Under Policy Change]]
 - [[notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right|Evaluating your evals: how to know the LLM judge is right]]
+- [[notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts|GitHub - verifyrun/verify-run: Deterministic runtime gating and replayable decision receipts for consequential software.]]
 
 ## Notes
 
@@ -579,6 +580,7 @@
 - [[graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change|Graph-scoped invalidation cannot certify a learned artifact under authority change]]
 - [[alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving|Alert on kappa, re-validate on a cadence, never on the score moving]]
 - [[a-calibrated-set-level-gate-trades-coverage-for-reliability|A calibrated set-level gate trades coverage for reliability]]
+- [[stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy|Stale evidence holds the release gate instead of allowing the deploy]]
 
 ## Open questions
 

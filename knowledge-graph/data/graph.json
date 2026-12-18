@@ -34498,6 +34498,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-calibrated-set-level-gate-trades-coverage-for-reliability.md"
+    },
+    {
+      "id": "raw-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+      "type": "RawArticle",
+      "label": "GitHub - verifyrun/verify-run: Deterministic runtime gating and replayable decision receipts for consequential software.",
+      "title": "GitHub - verifyrun/verify-run: Deterministic runtime gating and replayable decision receipts for consequential software.",
+      "url": "https://github.com/verifyrun/verify-run",
+      "hash_sha256": "062819ef1eaa91d6",
+      "fetched_at": "2026-12-18T12:02:13Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts.md",
+      "created_at": "2026-12-18T12:14:22Z"
+    },
+    {
+      "id": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - verifyrun/verify-run: Deterministic runtime gating and replayable decision receipts for consequential software.",
+      "title": "Notes on: GitHub - verifyrun/verify-run: Deterministic runtime gating and replayable decision receipts for consequential software.",
+      "raw": "github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+      "url": "https://github.com/verifyrun/verify-run",
+      "created_at": "2026-12-18T12:02:49Z",
+      "updated_at": "2026-12-18T12:02:49Z",
+      "path": "source-notes/notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts.md"
+    },
+    {
+      "id": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+      "type": "EvergreenNote",
+      "label": "Stale evidence holds the release gate instead of allowing the deploy",
+      "title": "Stale evidence holds the release gate instead of allowing the deploy",
+      "slug": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+      "inputs": [
+        "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+        "fresh-state-bound-receipts-gate-release-not-green-tests",
+        "repeated-paired-trials-beat-single-run-release-gates"
+      ],
+      "provenance_urls": [
+        "https://github.com/verifyrun/verify-run",
+        "https://arxiv.org/html/2607.14890v1",
+        "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-18T12:10:42Z",
+      "updated_at": "2026-12-18T12:10:42Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy.md"
     }
   ],
   "edges": [
@@ -52375,6 +52426,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+      "target": "retrieval-augmented-generation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -53493,6 +53558,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt",
       "target": "raw-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",
+      "target": "raw-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts"
     },
     {
       "type": "SUMMARIZES",
@@ -62515,6 +62585,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+      "target": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+      "target": "fresh-state-bound-receipts-gate-release-not-green-tests"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "stale-evidence-holds-the-release-gate-instead-of-allowing-the-deploy",
+      "target": "repeated-paired-trials-beat-single-run-release-gates"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human",
       "target": "notes-on-self-calibrating-eval-the-end-of-manual-threshold-tuning"
     },
@@ -63681,20 +63766,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
-      "target": "retrieved-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
-      "target": "retrieval-augmented-generation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

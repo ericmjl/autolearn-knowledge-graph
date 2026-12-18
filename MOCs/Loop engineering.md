@@ -166,6 +166,7 @@
 - [[notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks|Every tested self-evolving agent gained tasks while regressing on solved tasks]]
 - [[notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model|27,280 Agent Runs Prove Your Harness Matters More Than Your Model]]
 - [[notes-on-model-routing-as-a-cost-reduction-primitive|Model Routing as a Cost-Reduction Primitive]]
+- [[notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts|GitHub - verifyrun/verify-run: Deterministic runtime gating and replayable decision receipts for consequential software.]]
 
 ## Notes
 
