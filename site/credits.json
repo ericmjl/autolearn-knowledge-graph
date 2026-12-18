@@ -3422,6 +3422,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504": {
+  "title": "StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments",
+  "url": "https://www.alphaxiv.org/abs/2608.24804",
+  "authors": "Esakkivel Esakkiraja, Denis Akhiyarov, Vikas Yadav, Sai Rajeswar, Patrice Bechard, Sridhar Nemala, Sagar Davasam",
+  "publication": "Alphaxiv",
+  "date": "2026-08-25"
+ },
  "stateful-context-pruning-for-long-horizon-agents": {
   "title": "Stateful context pruning for long-horizon agents",
   "url": "https://www.knackline.com/reports/stateful-context-pruning-long-horizon-agents",
