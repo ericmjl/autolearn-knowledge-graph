@@ -33868,6 +33868,53 @@
       "created_at": "2026-12-17T23:03:31Z",
       "updated_at": "2026-12-17T23:03:31Z",
       "path": "source-notes/notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62.md"
+    },
+    {
+      "id": "raw-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+      "type": "RawArticle",
+      "label": "Ranking Free RAG: Replacing Re-ranking with Selection in RAG for Sensitive Domains",
+      "title": "Ranking Free RAG: Replacing Re-ranking with Selection in RAG for Sensitive Domains",
+      "url": "https://arxiv.org/html/2505.16014",
+      "hash_sha256": "4eff680d129b4ff4",
+      "fetched_at": "2026-12-18T00:01:50Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains.md",
+      "created_at": "2026-12-18T00:15:25Z"
+    },
+    {
+      "id": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+      "type": "SourceNote",
+      "label": "Notes on: Ranking Free RAG: Replacing Re-ranking with Selection in RAG for Sensitive Domains",
+      "title": "Notes on: Ranking Free RAG: Replacing Re-ranking with Selection in RAG for Sensitive Domains",
+      "raw": "ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+      "url": "https://arxiv.org/html/2505.16014",
+      "created_at": "2026-12-18T00:02:35Z",
+      "updated_at": "2026-12-18T00:02:35Z",
+      "path": "source-notes/notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains.md"
+    },
+    {
+      "id": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+      "type": "EvergreenNote",
+      "label": "Rationale-driven selection turns grounding into a poison defense",
+      "title": "Rationale-driven selection turns grounding into a poison defense",
+      "slug": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+      "inputs": [
+        "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+        "grounding-cannot-defend-against-poisoned-evidence-built-like-chains"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2505.16014",
+        "https://arxiv.org/html/2505.11548v1",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-18T00:12:02Z",
+      "updated_at": "2026-12-18T00:12:02Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/rationale-driven-selection-turns-grounding-into-a-poison-defense.md"
     }
   ],
   "edges": [
@@ -51465,6 +51512,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -53563,6 +53624,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
       "target": "raw-randomness-in-agent-evals-research-insights-made-simple"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+      "target": "raw-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains"
     },
     {
       "type": "SUMMARIZES",
@@ -60258,6 +60324,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+      "target": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+      "target": "grounding-cannot-defend-against-poisoned-evidence-built-like-chains"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
       "target": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co"
     },
@@ -62604,15 +62680,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
-      "target": "token-usage",
+      "source": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
+      "target": "input-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62",
-      "target": "harness-evolution",
+      "source": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+      "target": "attack-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+      "target": "grounding-note",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

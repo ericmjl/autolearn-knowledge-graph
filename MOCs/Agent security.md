@@ -201,6 +201,7 @@
 - [[provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses|Provenance-checked tool parameters outlast prompt and intent defenses]]
 - [[failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults|Failure-injection replay, not health checks, proves an MCP gateway survives faults]]
 - [[backdoor-awareness-surfaces-in-reasoning-traces-but-the-trigger-story-is-fuzzy|Backdoor awareness surfaces in reasoning traces, but the trigger story is fuzzy]]
+- [[rationale-driven-selection-turns-grounding-into-a-poison-defense|Rationale-driven selection turns grounding into a poison defense]]
 
 ## Open questions
 
