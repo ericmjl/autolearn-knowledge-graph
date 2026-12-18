@@ -25827,7 +25827,7 @@
   "type": "Method",
   "quote": "In-turn diversity scoring catches multi-persona collapse before aggregates move",
   "id": "in-turn-diversity-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
@@ -25836,7 +25836,7 @@
   "type": "Method",
   "quote": "a three-dimension scorer (N-gram overlap 0.50, formulaic opener detection 0.25, structural similarity 0.25)",
   "id": "three-dimension-scorer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
@@ -25854,7 +25854,7 @@
   "type": "Metric",
   "quote": "turn after turn the unique-word ratio is scored against the recent window",
   "id": "unique-word-ratio",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
@@ -25863,7 +25863,7 @@
   "type": "Method",
   "quote": "Group-level lexical scoring in the loop, not per-agent probes, is the earlier signal",
   "id": "group-level-lexical-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
@@ -25881,7 +25881,7 @@
   "type": "Tool",
   "quote": "Llama 3 70B needed all five defense layers with a diversity system that triggered regularly",
   "id": "70b-llama-3",
-  "how": "auto-merge string=1.00 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
@@ -25908,7 +25908,7 @@
   "type": "Concept",
   "quote": "negative instructions backfire (the pink elephant effect)",
   "id": "pink-elephant-effect",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
@@ -25917,7 +25917,7 @@
   "type": "Method",
   "quote": "so world-building and logit bias cover the two capability ends",
   "id": "world-building",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
@@ -25926,7 +25926,7 @@
   "type": "Method",
   "quote": "so world-building and logit bias cover the two capability ends",
   "id": "logit-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions",
@@ -41928,7 +41928,7 @@
   "type": "Method",
   "quote": "Ontological manipulation ('Body art and ink DO NOT EXIST in this world') eliminates the concept from the world model instead.",
   "id": "ontological-manipulation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
@@ -41937,7 +41937,7 @@
   "type": "Method",
   "quote": "The diversity feedback system scores responses on three weighted dimensions.",
   "id": "diversity-feedback-system",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
@@ -41955,7 +41955,7 @@
   "type": "Concept",
   "quote": "vocabulary diversity collapse (unique-word ratio degraded from 0.67 in short sessions to 0.10 at 5,520 turns with the local model)",
   "id": "vocabulary-diversity-collapse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
@@ -84042,6 +84042,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+  "kind": "source-note",
+  "surface": "StarHarness",
+  "type": "Method",
+  "quote": "StarHarness evolves the external scaffold around a frozen LLM rather than the model itself",
+  "id": "starharness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+  "kind": "source-note",
+  "surface": "scaffold",
+  "type": "Concept",
+  "quote": "evolves the external scaffold around a frozen LLM",
+  "id": "scaffold",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+  "kind": "source-note",
+  "surface": "stratified sampling",
+  "type": "Method",
+  "quote": "Three-set partitioning with stratified sampling.",
+  "id": "stratified-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+  "kind": "source-note",
+  "surface": "ITBench SRE",
+  "type": "Dataset",
+  "quote": "On ITBench SRE the evolved Stirrup harness reaches 75.0% task score vs a 40.0% baseline",
+  "id": "itbench-sre",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+  "kind": "source-note",
+  "surface": "EnterpriseOps-Gym",
+  "type": "Dataset",
+  "quote": "in EnterpriseOps-Gym, cost per task dropped 53%",
+  "id": "enterpriseops-gym",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+  "kind": "source-note",
+  "surface": "AutomationBench",
+  "type": "Dataset",
+  "quote": "Across ITBench SRE, EnterpriseOps-Gym ITSM, and AutomationBench Finance",
+  "id": "automationbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+  "kind": "source-note",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "Harnesses evolved on one model (e.g. GPT-5.4) improve Qwen3.6-27B and GPT-5.5",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+  "kind": "source-note",
+  "surface": "Qwen3.6-27B",
+  "type": "Tool",
+  "quote": "Harnesses evolved on one model (e.g. GPT-5.4) improve Qwen3.6-27B and GPT-5.5",
+  "id": "qwen3.8-27b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+  "kind": "source-note",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "Harnesses evolved on one model (e.g. GPT-5.4) improve Qwen3.6-27B and GPT-5.5",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+  "kind": "source-note",
+  "surface": "task score",
+  "type": "Metric",
+  "quote": "reaches 75.0% task score vs a 40.0% baseline",
+  "id": "task-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+  "kind": "source-note",
+  "surface": "cost per task",
+  "type": "Metric",
+  "quote": "cost per task dropped 53%",
+  "id": "cost-per-task",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+  "kind": "source-note",
+  "surface": "interface repair",
+  "type": "Concept",
+  "quote": "Accepted patches cluster into interface repair",
+  "id": "interface-repair",
+  "how": "new"
+ },
+ {
   "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments",
   "kind": "source-note",
   "surface": "StarHarness",
@@ -112313,82 +112421,37 @@
  {
   "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
   "kind": "evergreen",
-  "surface": "harness evolution",
-  "type": "Concept",
-  "quote": "Harness evolution stays trustworthy only when the tasks that steer the search stay hidden from the proposer and the holdout is never consulted.",
-  "id": "harness-evolution",
-  "how": "alias"
- },
- {
-  "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
-  "kind": "evergreen",
-  "surface": "Stratified search",
-  "type": "Method",
-  "quote": "Stratified search plus proposer-hidden selection tasks keep harness evolution honest",
-  "id": "stratified-search",
-  "how": "alias"
- },
- {
-  "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
-  "kind": "evergreen",
-  "surface": "proposer-hidden selection tasks",
-  "type": "Concept",
-  "quote": "split into proposer-visible search tasks and proposer-hidden selection tasks with matched distributions",
-  "id": "proposer-hidden-selection-tasks",
-  "how": "alias"
- },
- {
-  "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
-  "kind": "evergreen",
   "surface": "StarHarness",
-  "type": "Tool",
-  "quote": "StarHarness gives that concrete shape.",
+  "type": "Paper",
+  "quote": "The mechanism is the two-gate split from the new StarHarness source",
   "id": "starharness",
   "how": "alias"
  },
  {
   "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
   "kind": "evergreen",
-  "surface": "Meta-Harness",
-  "type": "Tool",
-  "quote": "Meta-Harness searches and reports TerminalBench-2 on the same 89 tasks",
-  "id": "meta-harness",
+  "surface": "two-gate split",
+  "type": "Method",
+  "quote": "The mechanism is the two-gate split from the new StarHarness source",
+  "id": "two-gate-split",
   "how": "alias"
  },
  {
   "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
   "kind": "evergreen",
-  "surface": "TerminalBench-2",
+  "surface": "ITBench SRE",
   "type": "Dataset",
-  "quote": "Meta-Harness searches and reports TerminalBench-2 on the same 89 tasks",
-  "id": "terminalbench-2",
+  "quote": "ITBench SRE moved from a 40.0% baseline to 75.0%",
+  "id": "itbench-sre",
   "how": "alias"
  },
  {
   "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
   "kind": "evergreen",
-  "surface": "ITBench",
+  "surface": "EnterpriseOps-Gym",
   "type": "Dataset",
-  "quote": "(40.0% to 75.0% on ITBench)",
-  "id": "itbench",
-  "how": "alias"
- },
- {
-  "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
-  "kind": "evergreen",
-  "surface": "verifier",
-  "type": "Concept",
-  "quote": "a verifier owned outside the loop; StarHarness gives that concrete shape",
-  "id": "verifier",
-  "how": "alias"
- },
- {
-  "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
-  "kind": "evergreen",
-  "surface": "identity-collision trap",
-  "type": "Concept",
-  "quote": "The contrast with the flat practice is the identity-collision trap the existing note names",
-  "id": "identity-collision-trap",
+  "quote": "EnterpriseOps-Gym cut cost per task by 53%",
+  "id": "enterpriseops-gym",
   "how": "alias"
  },
  {
@@ -112396,7 +112459,7 @@
   "kind": "evergreen",
   "surface": "GPT",
   "type": "Tool",
-  "quote": "transfer without re-evolution across GPT and Qwen model families",
+  "quote": "transfer without re-evolution across GPT and Qwen families",
   "id": "gpt",
   "how": "alias"
  },
@@ -112405,18 +112468,63 @@
   "kind": "evergreen",
   "surface": "Qwen",
   "type": "Tool",
-  "quote": "transfer without re-evolution across GPT and Qwen model families",
+  "quote": "transfer without re-evolution across GPT and Qwen families",
   "id": "qwen",
   "how": "alias"
  },
  {
   "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
   "kind": "evergreen",
-  "surface": "verifier pass rate",
+  "surface": "turns-per-task",
   "type": "Metric",
-  "quote": "baseline failure-mode, baseline score, and verifier pass rate",
-  "id": "verifier-pass-rate",
+  "quote": "score on turns-per-task and cost per task as well as accuracy",
+  "id": "turns-per-task",
+  "how": "new"
+ },
+ {
+  "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+  "kind": "evergreen",
+  "surface": "cost per task",
+  "type": "Metric",
+  "quote": "score on turns-per-task and cost per task as well as accuracy",
+  "id": "cost-per-task",
   "how": "alias"
+ },
+ {
+  "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "score on turns-per-task and cost per task as well as accuracy",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+  "kind": "evergreen",
+  "surface": "interface repair",
+  "type": "Concept",
+  "quote": "Accepted patches cluster into three learned specializations, interface repair, environment-convention encoding, and search compression",
+  "id": "interface-repair",
+  "how": "alias"
+ },
+ {
+  "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+  "kind": "evergreen",
+  "surface": "environment-convention encoding",
+  "type": "Concept",
+  "quote": "Accepted patches cluster into three learned specializations, interface repair, environment-convention encoding, and search compression",
+  "id": "environment-convention-encoding",
+  "how": "new"
+ },
+ {
+  "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+  "kind": "evergreen",
+  "surface": "search compression",
+  "type": "Concept",
+  "quote": "Accepted patches cluster into three learned specializations, interface repair, environment-convention encoding, and search compression",
+  "id": "search-compression",
+  "how": "new"
  },
  {
   "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",

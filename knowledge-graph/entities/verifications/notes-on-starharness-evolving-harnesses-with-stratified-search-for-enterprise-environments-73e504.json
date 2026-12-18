@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1148,
+ "completion_tokens": 1382,
+ "reasoning_tokens": 1171,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 39.1,
+ "completion_tokens_all": 1382,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "StarHarness",
+   "relation": "evaluated_on",
+   "target": "ITBench SRE",
+   "verdict": "supported",
+   "reason": "Quote says StarHarness improves performance across ITBench SRE."
+  },
+  {
+   "id": 1,
+   "source": "StarHarness",
+   "relation": "evaluated_on",
+   "target": "EnterpriseOps-Gym",
+   "verdict": "supported",
+   "reason": "Quote names EnterpriseOps-Gym ITSM among benchmarks improved."
+  },
+  {
+   "id": 2,
+   "source": "StarHarness",
+   "relation": "evaluated_on",
+   "target": "AutomationBench",
+   "verdict": "supported",
+   "reason": "Quote names AutomationBench Finance among benchmarks improved."
+  },
+  {
+   "id": 3,
+   "source": "ITBench SRE",
+   "relation": "measured_by",
+   "target": "task score",
+   "verdict": "co_mention",
+   "reason": "Task score is reported for the harness on ITBench SRE, not the benchmark itself."
+  },
+  {
+   "id": 4,
+   "source": "EnterpriseOps-Gym",
+   "relation": "measured_by",
+   "target": "cost per task",
+   "verdict": "co_mention",
+   "reason": "Cost per task is mentioned in EnterpriseOps-Gym, but not as the benchmark's measure."
+  }
+ ]
+}

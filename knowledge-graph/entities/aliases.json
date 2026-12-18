@@ -25238,24 +25238,6 @@
    "aliases": [],
    "status": "auto"
   },
-  "stratified-search": {
-   "name": "Stratified search",
-   "type": "Method",
-   "aliases": [],
-   "status": "auto"
-  },
-  "proposer-hidden-selection-tasks": {
-   "name": "proposer-hidden selection tasks",
-   "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
-  "identity-collision-trap": {
-   "name": "identity-collision trap",
-   "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
   "13.8k-production-interaction-set": {
    "name": "13.8K production interaction set",
    "type": "Dataset",
@@ -48990,6 +48972,48 @@
   },
   "vocabulary-diversity-collapse": {
    "name": "vocabulary diversity collapse",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scaffold": {
+   "name": "scaffold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "itbench-sre": {
+   "name": "ITBench SRE",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-score": {
+   "name": "task score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "interface-repair": {
+   "name": "interface repair",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "turns-per-task": {
+   "name": "turns-per-task",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "environment-convention-encoding": {
+   "name": "environment-convention encoding",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "search-compression": {
+   "name": "search compression",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -73378,6 +73402,46 @@
    "string": 0.766,
    "cosine": 0.864,
    "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "scaffold",
+   "b": "scaffolding",
+   "b_id": "scaffolding",
+   "string": 0.842,
+   "cosine": 0.923,
+   "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ITBench SRE",
+   "b": "ITBench SRE traces",
+   "b_id": "itbench-sre-traces",
+   "string": 0.786,
+   "cosine": 0.891,
+   "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task score",
+   "b": "base-task score",
+   "b_id": "base-task-score",
+   "string": 0.8,
+   "cosine": 0.878,
+   "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "search compression",
+   "b": "defer compression",
+   "b_id": "defer-compression",
+   "string": 0.8,
+   "cosine": 0.769,
+   "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,129 @@
+{
+ "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3225e77ac07814ec",
+ "extracted_at": "2026-12-18T17:27:46-05:00",
+ "prompt_tokens": 1516,
+ "completion_tokens": 5530,
+ "reasoning_tokens": 4489,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 496.5,
+ "completion_tokens_all": 17530,
+ "entities": [
+  {
+   "name": "StarHarness",
+   "type": "Method",
+   "quote": "StarHarness evolves the external scaffold around a frozen LLM rather than the model itself"
+  },
+  {
+   "name": "scaffold",
+   "type": "Concept",
+   "quote": "evolves the external scaffold around a frozen LLM"
+  },
+  {
+   "name": "stratified sampling",
+   "type": "Method",
+   "quote": "Three-set partitioning with stratified sampling."
+  },
+  {
+   "name": "ITBench SRE",
+   "type": "Dataset",
+   "quote": "On ITBench SRE the evolved Stirrup harness reaches 75.0% task score vs a 40.0% baseline"
+  },
+  {
+   "name": "EnterpriseOps-Gym",
+   "type": "Dataset",
+   "quote": "in EnterpriseOps-Gym, cost per task dropped 53%"
+  },
+  {
+   "name": "AutomationBench",
+   "type": "Dataset",
+   "quote": "Across ITBench SRE, EnterpriseOps-Gym ITSM, and AutomationBench Finance"
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "Harnesses evolved on one model (e.g. GPT-5.4) improve Qwen3.6-27B and GPT-5.5"
+  },
+  {
+   "name": "Qwen3.6-27B",
+   "type": "Tool",
+   "quote": "Harnesses evolved on one model (e.g. GPT-5.4) improve Qwen3.6-27B and GPT-5.5"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "Harnesses evolved on one model (e.g. GPT-5.4) improve Qwen3.6-27B and GPT-5.5"
+  },
+  {
+   "name": "task score",
+   "type": "Metric",
+   "quote": "reaches 75.0% task score vs a 40.0% baseline"
+  },
+  {
+   "name": "cost per task",
+   "type": "Metric",
+   "quote": "cost per task dropped 53%"
+  },
+  {
+   "name": "interface repair",
+   "type": "Concept",
+   "quote": "Accepted patches cluster into interface repair"
+  }
+ ],
+ "relations": [
+  {
+   "source": "StarHarness",
+   "relation": "evaluated_on",
+   "target": "ITBench SRE",
+   "quote": "StarHarness evolves the external scaffold around a frozen LLM rather than the model itself, partitioning tasks into proposer-visible search, aggregate-score-only selection, and sealed holdout sets. Across ITBench SRE, EnterpriseOps-Gym ITSM, and AutomationBench Finance, it improves full-benchmark performance",
+   "verifier": "supported",
+   "verifier_reason": "Quote says StarHarness improves performance across ITBench SRE."
+  },
+  {
+   "source": "StarHarness",
+   "relation": "evaluated_on",
+   "target": "EnterpriseOps-Gym",
+   "quote": "StarHarness evolves the external scaffold around a frozen LLM rather than the model itself, partitioning tasks into proposer-visible search, aggregate-score-only selection, and sealed holdout sets. Across ITBench SRE, EnterpriseOps-Gym ITSM, and AutomationBench Finance, it improves full-benchmark performance",
+   "verifier": "supported",
+   "verifier_reason": "Quote names EnterpriseOps-Gym ITSM among benchmarks improved."
+  },
+  {
+   "source": "StarHarness",
+   "relation": "evaluated_on",
+   "target": "AutomationBench",
+   "quote": "StarHarness evolves the external scaffold around a frozen LLM rather than the model itself, partitioning tasks into proposer-visible search, aggregate-score-only selection, and sealed holdout sets. Across ITBench SRE, EnterpriseOps-Gym ITSM, and AutomationBench Finance, it improves full-benchmark performance",
+   "verifier": "supported",
+   "verifier_reason": "Quote names AutomationBench Finance among benchmarks improved."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ITBench SRE",
+   "relation": "measured_by",
+   "target": "task score",
+   "quote": "On ITBench SRE the evolved Stirrup harness reaches 75.0% task score vs a 40.0% baseline",
+   "verifier": "co_mention",
+   "verifier_reason": "Task score is reported for the harness on ITBench SRE, not the benchmark itself."
+  },
+  {
+   "source": "EnterpriseOps-Gym",
+   "relation": "measured_by",
+   "target": "cost per task",
+   "quote": "in EnterpriseOps-Gym, cost per task dropped 53%",
+   "verifier": "co_mention",
+   "verifier_reason": "Cost per task is mentioned in EnterpriseOps-Gym, but not as the benchmark's measure."
+  }
+ ]
+}
