@@ -140,6 +140,7 @@
 - [[role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity|Role influence and role volume are the two measurable terms of diversity]]
 - [[sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move|Sliced structural signals and canary replay catch drift before scores move]]
 - [[a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model|A behavior profile on a ladder of budgets turns compaction control into a per-model measurement]]
+- [[steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard|Steps set harness cost and model swaps reorder the leaderboard]]
 
 ## Open questions
 

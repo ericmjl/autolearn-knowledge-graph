@@ -34047,6 +34047,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/weigh-verifier-votes-by-estimated-accuracy-not-by-per-question-verdict.md"
+    },
+    {
+      "id": "raw-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+      "type": "RawArticle",
+      "label": "27,280 Agent Runs Prove Your Harness Matters More Than Your Model",
+      "title": "27,280 Agent Runs Prove Your Harness Matters More Than Your Model",
+      "url": "https://dev.to/phantom-byte/27280-agent-runs-prove-your-harness-matters-more-than-your-model-57c5",
+      "hash_sha256": "a56208adfa10cd00",
+      "fetched_at": "2026-12-18T04:01:33Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/27-280-agent-runs-prove-your-harness-matters-more-than-your-model.md",
+      "created_at": "2026-12-18T04:12:14Z"
+    },
+    {
+      "id": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+      "type": "SourceNote",
+      "label": "Notes on: 27,280 Agent Runs Prove Your Harness Matters More Than Your Model",
+      "title": "Notes on: 27,280 Agent Runs Prove Your Harness Matters More Than Your Model",
+      "raw": "27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+      "url": "https://dev.to/phantom-byte/27280-agent-runs-prove-your-harness-matters-more-than-your-model-57c5",
+      "created_at": "2026-12-18T04:01:57Z",
+      "updated_at": "2026-12-18T04:01:57Z",
+      "path": "source-notes/notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model.md"
+    },
+    {
+      "id": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+      "type": "EvergreenNote",
+      "label": "Steps set harness cost and model swaps reorder the leaderboard",
+      "title": "Steps set harness cost and model swaps reorder the leaderboard",
+      "slug": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+      "inputs": [
+        "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+        "harness-configuration-is-per-model-across-every-knob"
+      ],
+      "provenance_urls": [
+        "https://dev.to/phantom-byte/27280-agent-runs-prove-your-harness-matters-more-than-your-model-57c5",
+        "https://www.langchain.com/blog/tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+        "https://www.ahood.dev/blog/model-managed-context-compaction",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-18T04:08:35Z",
+      "updated_at": "2026-12-18T04:08:35Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard.md"
     }
   ],
   "edges": [
@@ -51725,6 +51775,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+      "target": "raw-27-280-agent-runs-prove-your-harness-matters-more-than-your-model"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-5-21-an-agent-transcript-is-not-a-log",
       "target": "raw-5-21-an-agent-transcript-is-not-a-log"
     },
@@ -61791,6 +61846,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+      "target": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+      "target": "harness-configuration-is-per-model-across-every-knob"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "stored-reasoning-traces-are-secret-bearing-artifacts",
       "target": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets"
     },
@@ -62900,6 +62965,41 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
