@@ -33998,6 +33998,55 @@
       "created_at": "2026-12-18T02:02:41Z",
       "updated_at": "2026-12-18T02:02:41Z",
       "path": "source-notes/notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters.md"
+    },
+    {
+      "id": "raw-shrinking-the-generation-verification-gap-with-weak-verifiers",
+      "type": "RawArticle",
+      "label": "Shrinking the Generation-Verification Gap with Weak Verifiers",
+      "title": "Shrinking the Generation-Verification Gap with Weak Verifiers",
+      "url": "https://arxiv.org/html/2506.18203v1",
+      "hash_sha256": "32686776e0b586da",
+      "fetched_at": "2026-12-18T03:03:00Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/shrinking-the-generation-verification-gap-with-weak-verifiers.md",
+      "created_at": "2026-12-18T03:17:37Z"
+    },
+    {
+      "id": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+      "type": "SourceNote",
+      "label": "Notes on: Shrinking the Generation-Verification Gap with Weak Verifiers",
+      "title": "Notes on: Shrinking the Generation-Verification Gap with Weak Verifiers",
+      "raw": "shrinking-the-generation-verification-gap-with-weak-verifiers",
+      "url": "https://arxiv.org/html/2506.18203v1",
+      "created_at": "2026-12-18T03:04:25Z",
+      "updated_at": "2026-12-18T03:04:25Z",
+      "path": "source-notes/notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers.md"
+    },
+    {
+      "id": "weigh-verifier-votes-by-estimated-accuracy-not-by-per-question-verdict",
+      "type": "EvergreenNote",
+      "label": "Weigh verifier votes by estimated accuracy, not by per-question verdict",
+      "title": "Weigh verifier votes by estimated accuracy, not by per-question verdict",
+      "slug": "weigh-verifier-votes-by-estimated-accuracy-not-by-per-question-verdict",
+      "inputs": [
+        "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+        "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2506.18203v1",
+        "https://ape.socialcatalystlab.org/verify",
+        "https://www.ai21.com/blog/you-need-a-verifier/",
+        "https://en.wikipedia.org/wiki/Oversight",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-18T03:13:37Z",
+      "updated_at": "2026-12-18T03:13:37Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/weigh-verifier-votes-by-estimated-accuracy-not-by-per-question-verdict.md"
     }
   ],
   "edges": [
@@ -51644,6 +51693,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -53957,6 +54027,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
       "target": "raw-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+      "target": "raw-shrinking-the-generation-verification-gap-with-weak-verifiers"
     },
     {
       "type": "SUMMARIZES",
@@ -62685,6 +62760,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "weigh-verifier-votes-by-estimated-accuracy-not-by-per-question-verdict",
+      "target": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "weigh-verifier-votes-by-estimated-accuracy-not-by-per-question-verdict",
+      "target": "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "well-crafted-tool-interfaces-rival-model-choice",
       "target": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org"
     },
@@ -62815,27 +62900,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
-      "target": "attack-success",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

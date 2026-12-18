@@ -273,6 +273,7 @@
 - [[notes-on-regression-testing-non-deterministic-ai-agents-in-ci|Regression testing non-deterministic AI agents in CI]]
 - [[notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure|AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure]]
 - [[notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks|Every tested self-evolving agent gained tasks while regressing on solved tasks]]
+- [[notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers|Shrinking the Generation-Verification Gap with Weak Verifiers]]
 
 ## Notes
 
@@ -568,6 +569,7 @@
 - [[ci-retry-settings-gate-on-pass-k-not-on-reliability|CI retry settings gate on pass@k, not on reliability]]
 - [[a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator|A semantic external check fails when the judge is weaker than the creator]]
 - [[frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion|Frozen regression suites and held-out transfer, not benchmark gains, gate harness promotion]]
+- [[weigh-verifier-votes-by-estimated-accuracy-not-by-per-question-verdict|Weigh verifier votes by estimated accuracy, not by per-question verdict]]
 
 ## Open questions
 
