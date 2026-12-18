@@ -34232,6 +34232,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion.md"
+    },
+    {
+      "id": "raw-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+      "type": "RawArticle",
+      "label": "Change-Provenant Supervision: Governing Learned Artifacts Under Policy Change",
+      "title": "Change-Provenant Supervision: Governing Learned Artifacts Under Policy Change",
+      "url": "https://arxiv.org/html/2609.28574",
+      "hash_sha256": "ac352281f6452402",
+      "fetched_at": "2026-12-18T07:02:06Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/change-provenant-supervision-governing-learned-artifacts-under-policy-change.md",
+      "created_at": "2026-12-18T07:16:01Z"
+    },
+    {
+      "id": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+      "type": "SourceNote",
+      "label": "Notes on: Change-Provenant Supervision: Governing Learned Artifacts Under Policy Change",
+      "title": "Notes on: Change-Provenant Supervision: Governing Learned Artifacts Under Policy Change",
+      "raw": "change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+      "url": "https://arxiv.org/html/2609.28574",
+      "created_at": "2026-12-18T07:03:00Z",
+      "updated_at": "2026-12-18T07:03:00Z",
+      "path": "source-notes/notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change.md"
+    },
+    {
+      "id": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+      "type": "EvergreenNote",
+      "label": "Graph-scoped invalidation cannot certify a learned artifact under authority change",
+      "title": "Graph-scoped invalidation cannot certify a learned artifact under authority change",
+      "slug": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+      "inputs": [
+        "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+        "verify-the-artifact-with-a-checker-the-agent-cannot-edit"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.28574",
+        "https://sygentai.com/blog/2026-09-11-grade-the-artifact-a-checker-can-verify-not-the-agents-account-of-the-work",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-18T07:12:33Z",
+      "updated_at": "2026-12-18T07:12:33Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change.md"
     }
   ],
   "edges": [
@@ -52625,6 +52673,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+      "target": "raw-change-provenant-supervision-governing-learned-artifacts-under-policy-change"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents",
       "target": "raw-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents"
     },
@@ -58619,6 +58672,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+      "target": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+      "target": "verify-the-artifact-with-a-checker-the-agent-cannot-edit"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
       "target": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation"
     },
@@ -63235,6 +63298,13 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+      "target": "agent-starts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

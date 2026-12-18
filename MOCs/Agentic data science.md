@@ -44,6 +44,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data|Synthetic-trained reward-hacking monitors fail on in-the-wild data]]
 - [[content-anchored-labels-keep-a-golden-set-true-across-re-chunks|Content-anchored labels keep a golden set true across re-chunks]]
 - [[lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls|Lint keeps an agent-kept wiki honest by separating defects from judgment calls]]
+- [[graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change|Graph-scoped invalidation cannot certify a learned artifact under authority change]]
 
 ## Open questions
 
