@@ -2512,6 +2512,13 @@
   "publication": "Tianpan_Co",
   "date": "2026-04-10"
  },
+ "model-routing-as-a-cost-reduction-primitive": {
+  "title": "Model Routing as a Cost-Reduction Primitive",
+  "url": "https://aiengineeringfromscratch.com/learn/infrastructure-and-production/model-routing",
+  "authors": "",
+  "publication": "aiengineeringfromscratch.com",
+  "date": "2026-10-23"
+ },
  "model-routing-as-an-eval-problem-mercor-enterprise": {
   "title": "Model Routing as an Eval Problem | Mercor Enterprise",
   "url": "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
