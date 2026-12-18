@@ -3009,6 +3009,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference": {
+  "title": "RAGSieve: Detecting Knowledge-Poisoned Documents in RAG Without a Trusted Reference",
+  "url": "https://arxiv.org/html/2608.13010",
+  "authors": "Xinlong Xu Affiliation Nanjing University, Technology Yoshua Y Li Affiliation Meituan",
+  "publication": "arXiv",
+  "date": "2002-12-18"
+ },
  "randomness-in-agent-evals-research-insights-made-simple": {
   "title": "Randomness in Agent Evals… - Research Insights Made Simple",
   "url": "https://polomodov.tech/en/research-insights/randomness-in-agentic-evals/",
