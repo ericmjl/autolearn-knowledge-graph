@@ -21750,7 +21750,7 @@
   "type": "Concept",
   "quote": "Recorded lineage scopes what to rebuild, but only independent current-contract revalidation of every retained target can certify a learned artifact after an authority change.",
   "id": "recorded-lineage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
@@ -21759,7 +21759,7 @@
   "type": "Concept",
   "quote": "Recorded lineage scopes what to rebuild, but only independent current-contract revalidation of every retained target can certify a learned artifact after an authority change.",
   "id": "independent-current-contract-revalidation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
@@ -21768,7 +21768,7 @@
   "type": "Concept",
   "quote": "no traversal over the recorded graph can certify its own completeness, and no graph-scoped invalidation can define the final admission boundary",
   "id": "graph-scoped-invalidation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
@@ -21777,7 +21777,7 @@
   "type": "Concept",
   "quote": "no traversal over the recorded graph can certify its own completeness, and no graph-scoped invalidation can define the final admission boundary",
   "id": "recorded-graph",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
@@ -21786,7 +21786,7 @@
   "type": "Concept",
   "quote": "Custody proves the package did not change, not that the supervision is still authorized.",
   "id": "custody",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
@@ -21795,7 +21795,7 @@
   "type": "Concept",
   "quote": "the independent revalidation step, not custody, refused all six stale promotions",
   "id": "independent-revalidation-step",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
@@ -21804,7 +21804,7 @@
   "type": "Metric",
   "quote": "one omitted load-bearing edge per amendment cut semantic recall from 40/40 to 34/40",
   "id": "semantic-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
@@ -21813,7 +21813,7 @@
   "type": "Method",
   "quote": "transitive lineage recovered all 40 semantically invalidated amendment-target pairs while nominating 56 impact candidates against 120 for document-wide invalidation",
   "id": "transitive-lineage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
@@ -21831,7 +21831,7 @@
   "type": "Dataset",
   "quote": "stale and full-fresh Qwen3-14B LoRAs trained on mutually exclusive supervision on 32 affected cases emitted identical plans on all 80 authority-neutral test cases",
   "id": "authority-neutral-test-cases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
@@ -21840,7 +21840,7 @@
   "type": "Method",
   "quote": "byte-derived reconstruction plus independently sealed admission decisions refused the stale and naive-append packages while admitting full-fresh and lineage-selective ones",
   "id": "byte-derived-reconstruction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
@@ -43899,7 +43899,7 @@
   "type": "Paper",
   "quote": "Notes on: Change-Provenant Supervision: Governing Learned Artifacts Under Policy Change",
   "id": "change-provenant-supervision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
@@ -43935,7 +43935,7 @@
   "type": "Method",
   "quote": "compared with 120 for document-wide invalidation",
   "id": "document-wide-invalidation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
@@ -43944,7 +43944,7 @@
   "type": "Method",
   "quote": "independent current-contract revalidation of every retained target",
   "id": "current-contract-revalidation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
@@ -43962,7 +43962,7 @@
   "type": "Metric",
   "quote": "16 of the 56 remained content-valid under the amended verifier (0.714 semantic precision)",
   "id": "semantic-precision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
@@ -43980,7 +43980,7 @@
   "type": "Method",
   "quote": "byte-derived reconstruction plus sealed admission decisions",
   "id": "sealed-admission-decisions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
@@ -43989,7 +43989,7 @@
   "type": "Concept",
   "quote": "A training build can be fully hermetic and reproducible",
   "id": "hermetic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
@@ -43998,7 +43998,7 @@
   "type": "Concept",
   "quote": "provenance hashing proves the recorded package has not changed",
   "id": "provenance-hashing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents",
@@ -70027,6 +70027,87 @@
   "quote": "with a two-sample Kolmogorov-Smirnov test that detects mixture differences as small as 3%",
   "id": "kolmogorov-smirnov-test",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+  "kind": "source-note",
+  "surface": "Model routing",
+  "type": "Concept",
+  "quote": "A 2026 lesson page on model routing as a cost-reduction primitive.",
+  "id": "model-routing",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+  "kind": "source-note",
+  "surface": "task classification",
+  "type": "Method",
+  "quote": "It gives the four routing signals (task classification, prompt length, embedding similarity to a known-hard set, self-confidence from the first cheap pass)",
+  "id": "task-classification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+  "kind": "source-note",
+  "surface": "cascade",
+  "type": "Method",
+  "quote": "three patterns (pre-route classifier, cheap-first cascade with escalation, parallel ensemble for A/B)",
+  "id": "cascade",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+  "kind": "source-note",
+  "surface": "self-confidence",
+  "type": "Concept",
+  "quote": "self-confidence from the first-pass cheap response (low log-probs, refusal, or hedging language trigger re-run on frontier).",
+  "id": "self-confidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+  "kind": "source-note",
+  "surface": "escalation rate",
+  "type": "Metric",
+  "quote": "escalation rate (cascade kicking up-route >30% means the cheap model is over-routed)",
+  "id": "escalation-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+  "kind": "source-note",
+  "surface": "online quality metrics",
+  "type": "Metric",
+  "quote": "Drift is the real risk and must be gated by online quality metrics.",
+  "id": "online-quality-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+  "kind": "source-note",
+  "surface": "Drift",
+  "type": "Concept",
+  "quote": "Drift is the real risk and must be gated by online quality metrics.",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+  "kind": "source-note",
+  "surface": "price decay",
+  "type": "Concept",
+  "quote": "about 10x per year price decay (a16z LLMflation estimate)",
+  "id": "price-decay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+  "kind": "source-note",
+  "surface": "a16z",
+  "type": "Organization",
+  "quote": "about 10x per year price decay (a16z LLMflation estimate)",
+  "id": "a16z",
+  "how": "new"
  },
  {
   "note": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
@@ -108025,6 +108106,114 @@
   "quote": "while consuming far fewer thinking tokens",
   "id": "thinking-tokens",
   "how": "alias"
+ },
+ {
+  "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+  "kind": "evergreen",
+  "surface": "four signals",
+  "type": "Concept",
+  "quote": "four signals decide which tier a request hits",
+  "id": "four-signals",
+  "how": "alias"
+ },
+ {
+  "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+  "kind": "evergreen",
+  "surface": "task classification",
+  "type": "Method",
+  "quote": "task classification (rules, a small LLM, or embedding similarity to labeled buckets)",
+  "id": "task-classification",
+  "how": "alias"
+ },
+ {
+  "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+  "kind": "evergreen",
+  "surface": "prompt length",
+  "type": "Concept",
+  "quote": "prompt length (prompts above 4K tokens often need frontier, below 500 usually do not)",
+  "id": "prompt-length",
+  "how": "alias"
+ },
+ {
+  "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+  "kind": "evergreen",
+  "surface": "embedding similarity",
+  "type": "Method",
+  "quote": "embedding similarity to a known-hard set (cosine above 0.88 escalates directly)",
+  "id": "embedding-similarity",
+  "how": "alias"
+ },
+ {
+  "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+  "kind": "evergreen",
+  "surface": "self-confidence",
+  "type": "Concept",
+  "quote": "self-confidence from the first cheap pass (low log-probs, refusal, or hedging language trigger re-run on frontier)",
+  "id": "self-confidence",
+  "how": "alias"
+ },
+ {
+  "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+  "kind": "evergreen",
+  "surface": "GPT-5",
+  "type": "Tool",
+  "quote": "an $80k/month GPT-5 service finds 70% of queries simple",
+  "id": "gpt-5",
+  "how": "alias"
+ },
+ {
+  "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+  "kind": "evergreen",
+  "surface": "Haiku-class model",
+  "type": "Tool",
+  "quote": "routing that 70% to a Haiku-class model at 3% of the cost drops the bill about 65%",
+  "id": "haiku-class-model",
+  "how": "new"
+ },
+ {
+  "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+  "kind": "evergreen",
+  "surface": "LLM-judge",
+  "type": "Method",
+  "quote": "an LLM-judge on a held-out 5% sample per route",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+  "kind": "evergreen",
+  "surface": "drift gates",
+  "type": "Concept",
+  "quote": "Drift gates keep the split honest",
+  "id": "drift-gate",
+  "how": "alias"
+ },
+ {
+  "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+  "kind": "evergreen",
+  "surface": "escalation rate",
+  "type": "Metric",
+  "quote": "escalation rate (cascade kicking up-route above 30% means the cheap model is being over-routed)",
+  "id": "escalation-rate",
+  "how": "alias"
+ },
+ {
+  "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+  "kind": "evergreen",
+  "surface": "blended cost",
+  "type": "Concept",
+  "quote": "the split is computed as an expected blended cost at a target routing split",
+  "id": "blended-cost",
+  "how": "new"
+ },
+ {
+  "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+  "kind": "evergreen",
+  "surface": "routing split",
+  "type": "Concept",
+  "quote": "the split is computed as an expected blended cost at a target routing split",
+  "id": "routing-split",
+  "how": "new"
  },
  {
   "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",

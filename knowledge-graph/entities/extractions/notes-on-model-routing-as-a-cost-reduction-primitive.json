@@ -1,0 +1,127 @@
+{
+ "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "86ca6498c9815649",
+ "extracted_at": "2026-12-18T03:16:16-05:00",
+ "prompt_tokens": 1706,
+ "completion_tokens": 5651,
+ "reasoning_tokens": 4735,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 159.8,
+ "completion_tokens_all": 5651,
+ "entities": [
+  {
+   "name": "Model routing",
+   "type": "Concept",
+   "quote": "A 2026 lesson page on model routing as a cost-reduction primitive."
+  },
+  {
+   "name": "task classification",
+   "type": "Method",
+   "quote": "It gives the four routing signals (task classification, prompt length, embedding similarity to a known-hard set, self-confidence from the first cheap pass)"
+  },
+  {
+   "name": "cascade",
+   "type": "Method",
+   "quote": "three patterns (pre-route classifier, cheap-first cascade with escalation, parallel ensemble for A/B)"
+  },
+  {
+   "name": "self-confidence",
+   "type": "Concept",
+   "quote": "self-confidence from the first-pass cheap response (low log-probs, refusal, or hedging language trigger re-run on frontier)."
+  },
+  {
+   "name": "escalation rate",
+   "type": "Metric",
+   "quote": "escalation rate (cascade kicking up-route >30% means the cheap model is over-routed)"
+  },
+  {
+   "name": "online quality metrics",
+   "type": "Metric",
+   "quote": "Drift is the real risk and must be gated by online quality metrics."
+  },
+  {
+   "name": "Drift",
+   "type": "Concept",
+   "quote": "Drift is the real risk and must be gated by online quality metrics."
+  },
+  {
+   "name": "price decay",
+   "type": "Concept",
+   "quote": "about 10x per year price decay (a16z LLMflation estimate)"
+  },
+  {
+   "name": "a16z",
+   "type": "Organization",
+   "quote": "about 10x per year price decay (a16z LLMflation estimate)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Model routing",
+   "relation": "uses",
+   "target": "task classification",
+   "quote": "A 2026 lesson page on model routing as a cost-reduction primitive. It gives the four routing signals (task classification, prompt length, embedding similarity to a known-hard set, self-confidence from the first cheap pass)",
+   "verifier": "supported",
+   "verifier_reason": "Task classification is listed as one of model routing's four signals.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Model routing",
+   "relation": "uses",
+   "target": "cascade",
+   "quote": "A 2026 lesson page on model routing as a cost-reduction primitive. It gives the four routing signals (task classification, prompt length, embedding similarity to a known-hard set, self-confidence from the first cheap pass), three patterns (pre-route classifier, cheap-first cascade with escalation, parallel ensemble for A/B)",
+   "verifier": "supported",
+   "verifier_reason": "Cheap-first cascade is listed among model routing's three patterns.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Model routing",
+   "relation": "uses",
+   "target": "self-confidence",
+   "quote": "A 2026 lesson page on model routing as a cost-reduction primitive. It gives the four routing signals (task classification, prompt length, embedding similarity to a known-hard set, self-confidence from the first cheap pass)",
+   "verifier": "supported",
+   "verifier_reason": "Self-confidence from the first cheap pass is listed as a routing signal.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "cascade",
+   "relation": "measured_by",
+   "target": "escalation rate",
+   "quote": "escalation rate (cascade kicking up-route >30% means the cheap model is over-routed)",
+   "verifier": "supported",
+   "verifier_reason": "Escalation rate is tied to cascade up-routing above 30%."
+  },
+  {
+   "source": "Drift",
+   "relation": "depends_on",
+   "target": "online quality metrics",
+   "quote": "Drift is the real risk and must be gated by online quality metrics.",
+   "verifier": "supported",
+   "verifier_reason": "Drift must be gated by online quality metrics."
+  },
+  {
+   "source": "price decay",
+   "relation": "proposed_by",
+   "target": "a16z",
+   "quote": "about 10x per year price decay (a16z LLMflation estimate)",
+   "verifier": "supported",
+   "verifier_reason": "The price decay figure is attributed to the a16z LLMflation estimate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

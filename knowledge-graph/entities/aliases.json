@@ -32504,7 +32504,9 @@
   "drift-gate": {
    "name": "Drift gate",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "drift gates"
+   ],
    "status": "auto"
   },
   "conformal-calibrator": {
@@ -48080,6 +48082,54 @@
   },
   "provenance-hashing": {
    "name": "provenance hashing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-classification": {
+   "name": "task classification",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-confidence": {
+   "name": "self-confidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-quality-metrics": {
+   "name": "online quality metrics",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "price-decay": {
+   "name": "price decay",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "a16z": {
+   "name": "a16z",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "haiku-class-model": {
+   "name": "Haiku-class model",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blended-cost": {
+   "name": "blended cost",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "routing-split": {
+   "name": "routing split",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -71808,6 +71858,66 @@
    "string": 0.842,
    "cosine": 0.866,
    "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task classification",
+   "b": "tool classification",
+   "b_id": "tool-classification",
+   "string": 0.842,
+   "cosine": 0.835,
+   "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "self-confidence",
+   "b": "self-confidence score",
+   "b_id": "self-confidence-score",
+   "string": 0.833,
+   "cosine": 0.896,
+   "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "price decay",
+   "b": "metric decay",
+   "b_id": "metric-decay",
+   "string": 0.783,
+   "cosine": 0.783,
+   "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Haiku-class model",
+   "b": "5-class model",
+   "b_id": "5-class-model",
+   "string": 0.8,
+   "cosine": 0.792,
+   "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "blended cost",
+   "b": "blended score",
+   "b_id": "blended-score",
+   "string": 0.8,
+   "cosine": 0.767,
+   "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "routing split",
+   "b": "evolution split",
+   "b_id": "evolution-split",
+   "string": 0.786,
+   "cosine": 0.75,
+   "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

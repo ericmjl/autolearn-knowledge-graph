@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1134,
+ "completion_tokens": 1239,
+ "reasoning_tokens": 999,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.4,
+ "completion_tokens_all": 1239,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Model routing",
+   "relation": "uses",
+   "target": "task classification",
+   "verdict": "supported",
+   "reason": "Task classification is listed as one of model routing's four signals."
+  },
+  {
+   "id": 1,
+   "source": "Model routing",
+   "relation": "uses",
+   "target": "cascade",
+   "verdict": "supported",
+   "reason": "Cheap-first cascade is listed among model routing's three patterns."
+  },
+  {
+   "id": 2,
+   "source": "Model routing",
+   "relation": "uses",
+   "target": "self-confidence",
+   "verdict": "supported",
+   "reason": "Self-confidence from the first cheap pass is listed as a routing signal."
+  },
+  {
+   "id": 3,
+   "source": "cascade",
+   "relation": "measured_by",
+   "target": "escalation rate",
+   "verdict": "supported",
+   "reason": "Escalation rate is tied to cascade up-routing above 30%."
+  },
+  {
+   "id": 4,
+   "source": "Drift",
+   "relation": "depends_on",
+   "target": "online quality metrics",
+   "verdict": "supported",
+   "reason": "Drift must be gated by online quality metrics."
+  },
+  {
+   "id": 5,
+   "source": "price decay",
+   "relation": "proposed_by",
+   "target": "a16z",
+   "verdict": "supported",
+   "reason": "The price decay figure is attributed to the a16z LLMflation estimate."
+  }
+ ]
+}

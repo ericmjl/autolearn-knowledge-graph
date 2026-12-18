@@ -1,0 +1,70 @@
+{
+ "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1270,
+ "completion_tokens": 992,
+ "reasoning_tokens": 726,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.0,
+ "completion_tokens_all": 992,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "task classification",
+   "relation": "part_of",
+   "target": "four signals",
+   "verdict": "supported",
+   "reason": "Task classification is listed as one of the four signals."
+  },
+  {
+   "id": 1,
+   "source": "embedding similarity",
+   "relation": "part_of",
+   "target": "four signals",
+   "verdict": "supported",
+   "reason": "Embedding similarity to a known-hard set is one of the four signals."
+  },
+  {
+   "id": 2,
+   "source": "self-confidence",
+   "relation": "part_of",
+   "target": "four signals",
+   "verdict": "supported",
+   "reason": "Self-confidence from the first cheap pass is listed as a signal."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5",
+   "relation": "uses",
+   "target": "Haiku-class model",
+   "verdict": "supported",
+   "reason": "Quote routes 70% of queries to a Haiku-class model."
+  },
+  {
+   "id": 4,
+   "source": "LLM-judge",
+   "relation": "part_of",
+   "target": "drift gates",
+   "verdict": "supported",
+   "reason": "LLM-judge is listed among drift gate components."
+  },
+  {
+   "id": 5,
+   "source": "escalation rate",
+   "relation": "part_of",
+   "target": "drift gates",
+   "verdict": "supported",
+   "reason": "Escalation rate is listed among drift gate components."
+  },
+  {
+   "id": 6,
+   "source": "routing split",
+   "relation": "uses",
+   "target": "blended cost",
+   "verdict": "supported",
+   "reason": "Split is computed as an expected blended cost."
+  }
+ ]
+}
