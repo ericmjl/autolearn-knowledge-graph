@@ -1,0 +1,124 @@
+{
+ "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c87b86ba84cf2287",
+ "extracted_at": "2026-12-18T02:19:03-05:00",
+ "prompt_tokens": 1454,
+ "completion_tokens": 5562,
+ "reasoning_tokens": 4486,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 155.6,
+ "completion_tokens_all": 5562,
+ "entities": [
+  {
+   "name": "Recorded lineage",
+   "type": "Concept",
+   "quote": "Recorded lineage scopes what to rebuild, but only independent current-contract revalidation of every retained target can certify a learned artifact after an authority change."
+  },
+  {
+   "name": "Independent current-contract revalidation",
+   "type": "Concept",
+   "quote": "Recorded lineage scopes what to rebuild, but only independent current-contract revalidation of every retained target can certify a learned artifact after an authority change."
+  },
+  {
+   "name": "Graph-scoped invalidation",
+   "type": "Concept",
+   "quote": "no traversal over the recorded graph can certify its own completeness, and no graph-scoped invalidation can define the final admission boundary"
+  },
+  {
+   "name": "Recorded graph",
+   "type": "Concept",
+   "quote": "no traversal over the recorded graph can certify its own completeness, and no graph-scoped invalidation can define the final admission boundary"
+  },
+  {
+   "name": "Custody",
+   "type": "Concept",
+   "quote": "Custody proves the package did not change, not that the supervision is still authorized."
+  },
+  {
+   "name": "Independent revalidation step",
+   "type": "Concept",
+   "quote": "the independent revalidation step, not custody, refused all six stale promotions"
+  },
+  {
+   "name": "Semantic recall",
+   "type": "Metric",
+   "quote": "one omitted load-bearing edge per amendment cut semantic recall from 40/40 to 34/40"
+  },
+  {
+   "name": "Transitive lineage",
+   "type": "Method",
+   "quote": "transitive lineage recovered all 40 semantically invalidated amendment-target pairs while nominating 56 impact candidates against 120 for document-wide invalidation"
+  },
+  {
+   "name": "Qwen3-14B",
+   "type": "Tool",
+   "quote": "stale and full-fresh Qwen3-14B LoRAs trained on mutually exclusive supervision on 32 affected cases emitted identical plans on all 80 authority-neutral test cases"
+  },
+  {
+   "name": "Authority-neutral test cases",
+   "type": "Dataset",
+   "quote": "stale and full-fresh Qwen3-14B LoRAs trained on mutually exclusive supervision on 32 affected cases emitted identical plans on all 80 authority-neutral test cases"
+  },
+  {
+   "name": "Byte-derived reconstruction",
+   "type": "Method",
+   "quote": "byte-derived reconstruction plus independently sealed admission decisions refused the stale and naive-append packages while admitting full-fresh and lineage-selective ones"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Recorded lineage",
+   "relation": "contrasts_with",
+   "target": "Independent current-contract revalidation",
+   "quote": "Recorded lineage scopes what to rebuild, but only independent current-contract revalidation of every retained target can certify a learned artifact after an authority change.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts recorded lineage with independent current-contract revalidation via \"but only\"."
+  },
+  {
+   "source": "Custody",
+   "relation": "contrasts_with",
+   "target": "Independent revalidation step",
+   "quote": "the independent revalidation step, not custody, refused all six stale promotions",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts independent revalidation step with custody (\"not custody\")."
+  },
+  {
+   "source": "Transitive lineage",
+   "relation": "measured_by",
+   "target": "Semantic recall",
+   "quote": "transitive lineage recovered all 40 semantically invalidated amendment-target pairs while nominating 56 impact candidates against 120 for document-wide invalidation, and one omitted load-bearing edge per amendment cut semantic recall from 40/40 to 34/40",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports semantic recall (40/40 to 34/40) for transitive lineage."
+  },
+  {
+   "source": "Qwen3-14B",
+   "relation": "evaluated_on",
+   "target": "Authority-neutral test cases",
+   "quote": "stale and full-fresh Qwen3-14B LoRAs trained on mutually exclusive supervision on 32 affected cases emitted identical plans on all 80 authority-neutral test cases",
+   "verifier": "supported",
+   "verifier_reason": "Qwen3-14B LoRAs emitted plans on 80 authority-neutral test cases."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Graph-scoped invalidation",
+   "relation": "contrasts_with",
+   "target": "Recorded graph",
+   "quote": "no traversal over the recorded graph can certify its own completeness, and no graph-scoped invalidation can define the final admission boundary",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned as limitations, but not set against each other."
+  }
+ ]
+}

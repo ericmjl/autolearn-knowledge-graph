@@ -1,0 +1,129 @@
+{
+ "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "afe6ae9ee4b3bfae",
+ "extracted_at": "2026-12-18T02:18:59-05:00",
+ "prompt_tokens": 1803,
+ "completion_tokens": 4902,
+ "reasoning_tokens": 4005,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 150.9,
+ "completion_tokens_all": 4902,
+ "entities": [
+  {
+   "name": "Change-Provenant Supervision",
+   "type": "Paper",
+   "quote": "Notes on: Change-Provenant Supervision: Governing Learned Artifacts Under Policy Change"
+  },
+  {
+   "name": "Qwen3-14B",
+   "type": "Tool",
+   "quote": "Real Qwen3-14B LoRA packages binding more than 1 GB of receipted bytes"
+  },
+  {
+   "name": "LoRA",
+   "type": "Method",
+   "quote": "Real Qwen3-14B LoRA packages binding more than 1 GB of receipted bytes"
+  },
+  {
+   "name": "transitive lineage",
+   "type": "Method",
+   "quote": "Transitive lineage narrows impact scope without losing semantic recall."
+  },
+  {
+   "name": "document-wide invalidation",
+   "type": "Method",
+   "quote": "compared with 120 for document-wide invalidation"
+  },
+  {
+   "name": "current-contract revalidation",
+   "type": "Method",
+   "quote": "independent current-contract revalidation of every retained target"
+  },
+  {
+   "name": "recorded lineage",
+   "type": "Concept",
+   "quote": "The authors separate recorded lineage"
+  },
+  {
+   "name": "semantic precision",
+   "type": "Metric",
+   "quote": "16 of the 56 remained content-valid under the amended verifier (0.714 semantic precision)"
+  },
+  {
+   "name": "byte-derived reconstruction",
+   "type": "Method",
+   "quote": "byte-derived reconstruction plus sealed admission decisions"
+  },
+  {
+   "name": "sealed admission decisions",
+   "type": "Method",
+   "quote": "byte-derived reconstruction plus sealed admission decisions"
+  },
+  {
+   "name": "hermetic",
+   "type": "Concept",
+   "quote": "A training build can be fully hermetic and reproducible"
+  },
+  {
+   "name": "provenance hashing",
+   "type": "Concept",
+   "quote": "provenance hashing proves the recorded package has not changed"
+  }
+ ],
+ "relations": [
+  {
+   "source": "transitive lineage",
+   "relation": "improves_on",
+   "target": "document-wide invalidation",
+   "quote": "Complete transitive lineage recovered all 40 semantically invalidated amendment-target pairs while nominating 56 impact candidates, compared with 120 for document-wide invalidation",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares transitive lineage favorably with document-wide invalidation (56 vs 120 candidates)."
+  },
+  {
+   "source": "recorded lineage",
+   "relation": "contrasts_with",
+   "target": "current-contract revalidation",
+   "quote": "The authors separate recorded lineage, which proposes pre-revalidation impact scope and dependency explanations, from independent current-contract revalidation of every retained target",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly separates recorded lineage from independent current-contract revalidation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Qwen3-14B",
+   "relation": "uses",
+   "target": "LoRA",
+   "quote": "Real Qwen3-14B LoRA packages binding more than 1 GB of receipted bytes",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Qwen3-14B LoRA packages but does not assert Qwen3-14B uses LoRA."
+  },
+  {
+   "source": "byte-derived reconstruction",
+   "relation": "uses",
+   "target": "sealed admission decisions",
+   "quote": "byte-derived reconstruction plus sealed admission decisions refused the stale and naive-append packages",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote lists byte-derived reconstruction plus sealed admission decisions together, not a use relation."
+  },
+  {
+   "source": "hermetic",
+   "relation": "contrasts_with",
+   "target": "provenance hashing",
+   "quote": "A training build can be fully hermetic and reproducible while a target admitted under v1 becomes inadmissible under v2 because institutional authority changed; provenance hashing proves the recorded package has not changed",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote juxtaposes hermetic reproducibility and provenance hashing without asserting contrast."
+  }
+ ]
+}

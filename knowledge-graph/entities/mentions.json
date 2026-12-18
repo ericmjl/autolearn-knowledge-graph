@@ -21744,6 +21744,105 @@
   "how": "alias"
  },
  {
+  "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+  "kind": "evergreen",
+  "surface": "Recorded lineage",
+  "type": "Concept",
+  "quote": "Recorded lineage scopes what to rebuild, but only independent current-contract revalidation of every retained target can certify a learned artifact after an authority change.",
+  "id": "recorded-lineage",
+  "how": "new"
+ },
+ {
+  "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+  "kind": "evergreen",
+  "surface": "Independent current-contract revalidation",
+  "type": "Concept",
+  "quote": "Recorded lineage scopes what to rebuild, but only independent current-contract revalidation of every retained target can certify a learned artifact after an authority change.",
+  "id": "independent-current-contract-revalidation",
+  "how": "new"
+ },
+ {
+  "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+  "kind": "evergreen",
+  "surface": "Graph-scoped invalidation",
+  "type": "Concept",
+  "quote": "no traversal over the recorded graph can certify its own completeness, and no graph-scoped invalidation can define the final admission boundary",
+  "id": "graph-scoped-invalidation",
+  "how": "new"
+ },
+ {
+  "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+  "kind": "evergreen",
+  "surface": "Recorded graph",
+  "type": "Concept",
+  "quote": "no traversal over the recorded graph can certify its own completeness, and no graph-scoped invalidation can define the final admission boundary",
+  "id": "recorded-graph",
+  "how": "new"
+ },
+ {
+  "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+  "kind": "evergreen",
+  "surface": "Custody",
+  "type": "Concept",
+  "quote": "Custody proves the package did not change, not that the supervision is still authorized.",
+  "id": "custody",
+  "how": "new"
+ },
+ {
+  "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+  "kind": "evergreen",
+  "surface": "Independent revalidation step",
+  "type": "Concept",
+  "quote": "the independent revalidation step, not custody, refused all six stale promotions",
+  "id": "independent-revalidation-step",
+  "how": "new"
+ },
+ {
+  "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+  "kind": "evergreen",
+  "surface": "Semantic recall",
+  "type": "Metric",
+  "quote": "one omitted load-bearing edge per amendment cut semantic recall from 40/40 to 34/40",
+  "id": "semantic-recall",
+  "how": "new"
+ },
+ {
+  "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+  "kind": "evergreen",
+  "surface": "Transitive lineage",
+  "type": "Method",
+  "quote": "transitive lineage recovered all 40 semantically invalidated amendment-target pairs while nominating 56 impact candidates against 120 for document-wide invalidation",
+  "id": "transitive-lineage",
+  "how": "new"
+ },
+ {
+  "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+  "kind": "evergreen",
+  "surface": "Qwen3-14B",
+  "type": "Tool",
+  "quote": "stale and full-fresh Qwen3-14B LoRAs trained on mutually exclusive supervision on 32 affected cases emitted identical plans on all 80 authority-neutral test cases",
+  "id": "qwen3-14b",
+  "how": "alias"
+ },
+ {
+  "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+  "kind": "evergreen",
+  "surface": "Authority-neutral test cases",
+  "type": "Dataset",
+  "quote": "stale and full-fresh Qwen3-14B LoRAs trained on mutually exclusive supervision on 32 affected cases emitted identical plans on all 80 authority-neutral test cases",
+  "id": "authority-neutral-test-cases",
+  "how": "new"
+ },
+ {
+  "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+  "kind": "evergreen",
+  "surface": "Byte-derived reconstruction",
+  "type": "Method",
+  "quote": "byte-derived reconstruction plus independently sealed admission decisions refused the stale and naive-append packages while admitting full-fresh and lineage-selective ones",
+  "id": "byte-derived-reconstruction",
+  "how": "new"
+ },
+ {
   "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
   "kind": "evergreen",
   "surface": "Graph-structured trajectory evaluation",
@@ -43792,6 +43891,114 @@
   "quote": "show large chain effects between +0.303 and +0.466",
   "id": "chain-effect",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+  "kind": "source-note",
+  "surface": "Change-Provenant Supervision",
+  "type": "Paper",
+  "quote": "Notes on: Change-Provenant Supervision: Governing Learned Artifacts Under Policy Change",
+  "id": "change-provenant-supervision",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+  "kind": "source-note",
+  "surface": "Qwen3-14B",
+  "type": "Tool",
+  "quote": "Real Qwen3-14B LoRA packages binding more than 1 GB of receipted bytes",
+  "id": "qwen3-14b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+  "kind": "source-note",
+  "surface": "LoRA",
+  "type": "Method",
+  "quote": "Real Qwen3-14B LoRA packages binding more than 1 GB of receipted bytes",
+  "id": "lora",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+  "kind": "source-note",
+  "surface": "transitive lineage",
+  "type": "Method",
+  "quote": "Transitive lineage narrows impact scope without losing semantic recall.",
+  "id": "transitive-lineage",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+  "kind": "source-note",
+  "surface": "document-wide invalidation",
+  "type": "Method",
+  "quote": "compared with 120 for document-wide invalidation",
+  "id": "document-wide-invalidation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+  "kind": "source-note",
+  "surface": "current-contract revalidation",
+  "type": "Method",
+  "quote": "independent current-contract revalidation of every retained target",
+  "id": "current-contract-revalidation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+  "kind": "source-note",
+  "surface": "recorded lineage",
+  "type": "Concept",
+  "quote": "The authors separate recorded lineage",
+  "id": "recorded-lineage",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+  "kind": "source-note",
+  "surface": "semantic precision",
+  "type": "Metric",
+  "quote": "16 of the 56 remained content-valid under the amended verifier (0.714 semantic precision)",
+  "id": "semantic-precision",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+  "kind": "source-note",
+  "surface": "byte-derived reconstruction",
+  "type": "Method",
+  "quote": "byte-derived reconstruction plus sealed admission decisions",
+  "id": "byte-derived-reconstruction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+  "kind": "source-note",
+  "surface": "sealed admission decisions",
+  "type": "Method",
+  "quote": "byte-derived reconstruction plus sealed admission decisions",
+  "id": "sealed-admission-decisions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+  "kind": "source-note",
+  "surface": "hermetic",
+  "type": "Concept",
+  "quote": "A training build can be fully hermetic and reproducible",
+  "id": "hermetic",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+  "kind": "source-note",
+  "surface": "provenance hashing",
+  "type": "Concept",
+  "quote": "provenance hashing proves the recorded package has not changed",
+  "id": "provenance-hashing",
+  "how": "new"
  },
  {
   "note": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents",
@@ -90942,7 +91149,7 @@
   "type": "Method",
   "quote": "Compare overlapping windows (days 1-30 baseline, days 8-37, days 15-44) and compute the coefficient of variation of each window",
   "id": "overlapping-windows",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
@@ -90951,7 +91158,7 @@
   "type": "Metric",
   "quote": "compute the coefficient of variation of each window",
   "id": "coefficient-of-variation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
@@ -90960,7 +91167,7 @@
   "type": "Method",
   "quote": "A weighted baseline replaces a single snapshot.",
   "id": "weighted-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
@@ -90969,7 +91176,7 @@
   "type": "Concept",
   "quote": "A weighted baseline replaces a single snapshot.",
   "id": "single-snapshot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
@@ -90978,7 +91185,7 @@
   "type": "Concept",
   "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing, correlated-metric confirmation, tiered alert severities, per-day alert-frequency governance, progressive breach thresholds, and a prioritized four-phase investigator checklist.",
   "id": "practical-framework",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
@@ -90987,7 +91194,7 @@
   "type": "Method",
   "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing",
   "id": "three-band-variance-sizing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
@@ -90996,7 +91203,7 @@
   "type": "Method",
   "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing, correlated-metric confirmation, tiered alert severities, per-day alert-frequency governance, progressive breach thresholds, and a prioritized four-phase investigator checklist.",
   "id": "progressive-breach-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
@@ -91005,7 +91212,7 @@
   "type": "Method",
   "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing, correlated-metric confirmation, tiered alert severities, per-day alert-frequency governance, progressive breach thresholds, and a prioritized four-phase investigator checklist.",
   "id": "prioritized-four-phase-investigator-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
@@ -91014,7 +91221,7 @@
   "type": "Paper",
   "quote": "The Glasaly article argues that gradual metric erosion hides between week-over-week alerts",
   "id": "glasaly-article",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
@@ -101067,7 +101274,7 @@
   "type": "Concept",
   "quote": "Quiet metric erosion survives every week-over-week check",
   "id": "quiet-metric-erosion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
@@ -101112,7 +101319,7 @@
   "type": "Method",
   "quote": "progressive thresholds (first breach logs internally, second notifies the team lead, third escalates to the operations manager)",
   "id": "progressive-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
@@ -101130,7 +101337,7 @@
   "type": "Concept",
   "quote": "a CRITICAL page is only actionable",
   "id": "critical-page",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
@@ -101139,7 +101346,7 @@
   "type": "Concept",
   "quote": "a rate-of-change trajectory",
   "id": "rate-of-change-trajectory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
@@ -101148,7 +101355,7 @@
   "type": "Concept",
   "quote": "Three consecutive periods outside the inner 1-sigma band (68% of values)",
   "id": "inner-1-sigma-band",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
@@ -101157,7 +101364,7 @@
   "type": "Method",
   "quote": "a four-phase investigator checklist",
   "id": "four-phase-investigator-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
@@ -101166,7 +101373,7 @@
   "type": "Method",
   "quote": "correlation confirmation (conversion rising alongside average order value",
   "id": "correlation-confirmation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",

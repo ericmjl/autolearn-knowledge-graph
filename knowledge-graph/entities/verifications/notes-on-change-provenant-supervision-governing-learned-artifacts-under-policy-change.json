@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1063,
+ "completion_tokens": 1015,
+ "reasoning_tokens": 776,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.4,
+ "completion_tokens_all": 1015,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen3-14B",
+   "relation": "uses",
+   "target": "LoRA",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Qwen3-14B LoRA packages but does not assert Qwen3-14B uses LoRA."
+  },
+  {
+   "id": 1,
+   "source": "transitive lineage",
+   "relation": "improves_on",
+   "target": "document-wide invalidation",
+   "verdict": "supported",
+   "reason": "Quote compares transitive lineage favorably with document-wide invalidation (56 vs 120 candidates)."
+  },
+  {
+   "id": 2,
+   "source": "recorded lineage",
+   "relation": "contrasts_with",
+   "target": "current-contract revalidation",
+   "verdict": "supported",
+   "reason": "Quote explicitly separates recorded lineage from independent current-contract revalidation."
+  },
+  {
+   "id": 3,
+   "source": "byte-derived reconstruction",
+   "relation": "uses",
+   "target": "sealed admission decisions",
+   "verdict": "co_mention",
+   "reason": "Quote lists byte-derived reconstruction plus sealed admission decisions together, not a use relation."
+  },
+  {
+   "id": 4,
+   "source": "hermetic",
+   "relation": "contrasts_with",
+   "target": "provenance hashing",
+   "verdict": "co_mention",
+   "reason": "Quote juxtaposes hermetic reproducibility and provenance hashing without asserting contrast."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1103,
+ "completion_tokens": 805,
+ "reasoning_tokens": 576,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.2,
+ "completion_tokens_all": 805,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Recorded lineage",
+   "relation": "contrasts_with",
+   "target": "Independent current-contract revalidation",
+   "verdict": "supported",
+   "reason": "Quote contrasts recorded lineage with independent current-contract revalidation via \"but only\"."
+  },
+  {
+   "id": 1,
+   "source": "Graph-scoped invalidation",
+   "relation": "contrasts_with",
+   "target": "Recorded graph",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned as limitations, but not set against each other."
+  },
+  {
+   "id": 2,
+   "source": "Custody",
+   "relation": "contrasts_with",
+   "target": "Independent revalidation step",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts independent revalidation step with custody (\"not custody\")."
+  },
+  {
+   "id": 3,
+   "source": "Transitive lineage",
+   "relation": "measured_by",
+   "target": "Semantic recall",
+   "verdict": "supported",
+   "reason": "Quote reports semantic recall (40/40 to 34/40) for transitive lineage."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3-14B",
+   "relation": "evaluated_on",
+   "target": "Authority-neutral test cases",
+   "verdict": "supported",
+   "reason": "Qwen3-14B LoRAs emitted plans on 80 authority-neutral test cases."
+  }
+ ]
+}

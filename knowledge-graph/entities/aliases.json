@@ -47981,6 +47981,108 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "recorded-lineage": {
+   "name": "Recorded lineage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-current-contract-revalidation": {
+   "name": "Independent current-contract revalidation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "graph-scoped-invalidation": {
+   "name": "Graph-scoped invalidation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recorded-graph": {
+   "name": "Recorded graph",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "custody": {
+   "name": "Custody",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-revalidation-step": {
+   "name": "Independent revalidation step",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-recall": {
+   "name": "Semantic recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transitive-lineage": {
+   "name": "Transitive lineage",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authority-neutral-test-cases": {
+   "name": "Authority-neutral test cases",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "byte-derived-reconstruction": {
+   "name": "Byte-derived reconstruction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "change-provenant-supervision": {
+   "name": "Change-Provenant Supervision",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "document-wide-invalidation": {
+   "name": "document-wide invalidation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "current-contract-revalidation": {
+   "name": "current-contract revalidation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-precision": {
+   "name": "semantic precision",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sealed-admission-decisions": {
+   "name": "sealed admission decisions",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hermetic": {
+   "name": "hermetic",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-hashing": {
+   "name": "provenance hashing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -71676,6 +71778,36 @@
    "string": 0.846,
    "cosine": 0.943,
    "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "current-contract revalidation",
+   "b": "Independent current-contract revalidation",
+   "b_id": "independent-current-contract-revalidation",
+   "string": 0.829,
+   "cosine": 0.89,
+   "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic precision",
+   "b": "fail precision",
+   "b_id": "fail-precision",
+   "string": 0.75,
+   "cosine": 0.753,
+   "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provenance hashing",
+   "b": "provenance hardening",
+   "b_id": "provenance-hardening",
+   "string": 0.842,
+   "cosine": 0.866,
+   "note": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
