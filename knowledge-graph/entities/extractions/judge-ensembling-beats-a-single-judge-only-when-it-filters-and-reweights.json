@@ -1,0 +1,123 @@
+{
+ "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ab8817070941fb56",
+ "extracted_at": "2026-12-18T09:19:39-05:00",
+ "prompt_tokens": 1580,
+ "completion_tokens": 5673,
+ "reasoning_tokens": 4585,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.6,
+ "completion_tokens_all": 5673,
+ "entities": [
+  {
+   "name": "judge ensemble",
+   "type": "Method",
+   "quote": "A judge ensemble beats a single judge only when it filters and reweights, not when it averages."
+  },
+  {
+   "name": "single judge",
+   "type": "Concept",
+   "quote": "A judge ensemble beats a single judge only when it filters and reweights, not when it averages."
+  },
+  {
+   "name": "RaRE",
+   "type": "Paper",
+   "quote": "In the RaRE source, five judges holding the same rubric spread from 0.296 to 0.339 on HealthBench"
+  },
+  {
+   "name": "HealthBench",
+   "type": "Dataset",
+   "quote": "The composition scores 0.364 against 0.339 for the best single judge (+2.5pp) on HealthBench and 0.412 against 0.406 on GPQA Diamond"
+  },
+  {
+   "name": "GPQA Diamond",
+   "type": "Dataset",
+   "quote": "The composition scores 0.364 against 0.339 for the best single judge (+2.5pp) on HealthBench and 0.412 against 0.406 on GPQA Diamond"
+  },
+  {
+   "name": "GPT-4o-mini",
+   "type": "Tool",
+   "quote": "GPT-4o-mini gave the higher rating in 99.61% of masked rollouts, because it applies rubric items more leniently."
+  },
+  {
+   "name": "soft-Likert reward",
+   "type": "Method",
+   "quote": "a soft-Likert reward that reads judge logprobs and weights confident judges more heavily"
+  },
+  {
+   "name": "drop-on-disagreement mask",
+   "type": "Method",
+   "quote": "a drop-on-disagreement mask that replaces high-disagreement rollouts with the group mean so they contribute zero gradient"
+  },
+  {
+   "name": "self-preference bias",
+   "type": "Concept",
+   "quote": "That filtering is the distinct lesson for self-preference bias."
+  },
+  {
+   "name": "naive average",
+   "type": "Method",
+   "quote": "A naive average of two judges scores 0.307, between the two constituents, and never beats the best single judge (0.338)."
+  },
+  {
+   "name": "per-criterion binary verdicts",
+   "type": "Concept",
+   "quote": "The bias in the binary-rubric judge note runs through per-criterion binary verdicts"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge ensemble",
+   "relation": "improves_on",
+   "target": "single judge",
+   "quote": "A judge ensemble beats a single judge only when it filters and reweights, not when it averages.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says judge ensemble beats single judge under filtering/reweighting."
+  },
+  {
+   "source": "soft-Likert reward",
+   "relation": "improves_on",
+   "target": "naive average",
+   "quote": "A naive average of two judges scores 0.307, between the two constituents, and never beats the best single judge (0.338). Two composable mechanisms fix this: a soft-Likert reward that reads judge logprobs and weights confident judges more heavily",
+   "verifier": "supported",
+   "verifier_reason": "Soft-Likert reward is one of two mechanisms that fix the naive average's failure."
+  },
+  {
+   "source": "drop-on-disagreement mask",
+   "relation": "improves_on",
+   "target": "naive average",
+   "quote": "A naive average of two judges scores 0.307, between the two constituents, and never beats the best single judge (0.338). Two composable mechanisms fix this: a soft-Likert reward that reads judge logprobs and weights confident judges more heavily, and a drop-on-disagreement mask that replaces high-disagreement rollouts with the group mean so they contribute zero gradient",
+   "verifier": "supported",
+   "verifier_reason": "Drop-on-disagreement mask is listed as a mechanism that fixes the naive average."
+  },
+  {
+   "source": "self-preference bias",
+   "relation": "depends_on",
+   "target": "per-criterion binary verdicts",
+   "quote": "That filtering is the distinct lesson for self-preference bias. The bias in the binary-rubric judge note runs through per-criterion binary verdicts",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the bias runs through per-criterion binary verdicts."
+  },
+  {
+   "source": "RaRE",
+   "relation": "evaluated_on",
+   "target": "HealthBench",
+   "quote": "In the RaRE source, five judges holding the same rubric spread from 0.296 to 0.339 on HealthBench",
+   "verifier": "supported",
+   "verifier_reason": "RaRE source judges are reported scoring on HealthBench."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

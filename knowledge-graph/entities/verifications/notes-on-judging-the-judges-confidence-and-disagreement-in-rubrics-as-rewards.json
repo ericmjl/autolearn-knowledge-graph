@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1437,
+ "completion_tokens": 1329,
+ "reasoning_tokens": 907,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.9,
+ "completion_tokens_all": 1329,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen3-4B-Base",
+   "relation": "uses",
+   "target": "Rubrics-as-Rewards (RaR)",
+   "verdict": "supported",
+   "reason": "Quote says authors train Qwen3-4B-Base with RaR."
+  },
+  {
+   "id": 1,
+   "source": "RaRE",
+   "relation": "uses",
+   "target": "drop-on-disagreement mask",
+   "verdict": "supported",
+   "reason": "Quote explicitly says RaRE uses a drop-on-disagreement mask."
+  },
+  {
+   "id": 2,
+   "source": "RaRE",
+   "relation": "uses",
+   "target": "soft-Likert reward",
+   "verdict": "supported",
+   "reason": "Quote explicitly says RaRE uses a soft-Likert reward."
+  },
+  {
+   "id": 3,
+   "source": "RaRE",
+   "relation": "evaluated_on",
+   "target": "HealthBench",
+   "verdict": "supported",
+   "reason": "RaRE score 0.364 reported on HealthBench."
+  },
+  {
+   "id": 4,
+   "source": "RaRE",
+   "relation": "evaluated_on",
+   "target": "GPQA Diamond",
+   "verdict": "supported",
+   "reason": "RaRE score 0.412 reported on GPQA Diamond."
+  },
+  {
+   "id": 5,
+   "source": "Qwen3-4B-Base",
+   "relation": "evaluated_on",
+   "target": "HealthBench",
+   "verdict": "supported",
+   "reason": "Qwen3-4B-Base RaR-Medicine scored on English HealthBench."
+  },
+  {
+   "id": 6,
+   "source": "GPT-4o-mini",
+   "relation": "contrasts_with",
+   "target": "DeepSeek",
+   "verdict": "supported",
+   "reason": "Two models rate same response oppositely, set against each other."
+  },
+  {
+   "id": 7,
+   "source": "drop-on-disagreement mask",
+   "relation": "depends_on",
+   "target": "GRPO",
+   "verdict": "supported",
+   "reason": "Mask excludes rollouts from the GRPO update, tied to GRPO."
+  },
+  {
+   "id": 8,
+   "source": "naive average",
+   "relation": "contrasts_with",
+   "target": "RaRE",
+   "verdict": "supported",
+   "reason": "Naive average fails while RaRE outperforms, contrasted."
+  },
+  {
+   "id": 9,
+   "source": "GPT-4o-mini",
+   "relation": "evaluated_on",
+   "target": "HealthBench",
+   "verdict": "supported",
+   "reason": "GPT-4o-mini wins HealthBench themes."
+  },
+  {
+   "id": 10,
+   "source": "DeepSeek",
+   "relation": "evaluated_on",
+   "target": "HealthBench",
+   "verdict": "supported",
+   "reason": "DeepSeek wins HealthBench themes."
+  }
+ ]
+}

@@ -26694,6 +26694,105 @@
   "how": "alias"
  },
  {
+  "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+  "kind": "evergreen",
+  "surface": "judge ensemble",
+  "type": "Method",
+  "quote": "A judge ensemble beats a single judge only when it filters and reweights, not when it averages.",
+  "id": "judge-ensemble",
+  "how": "alias"
+ },
+ {
+  "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+  "kind": "evergreen",
+  "surface": "single judge",
+  "type": "Concept",
+  "quote": "A judge ensemble beats a single judge only when it filters and reweights, not when it averages.",
+  "id": "single-judge-pipelines",
+  "how": "alias"
+ },
+ {
+  "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+  "kind": "evergreen",
+  "surface": "RaRE",
+  "type": "Paper",
+  "quote": "In the RaRE source, five judges holding the same rubric spread from 0.296 to 0.339 on HealthBench",
+  "id": "rare",
+  "how": "new"
+ },
+ {
+  "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+  "kind": "evergreen",
+  "surface": "HealthBench",
+  "type": "Dataset",
+  "quote": "The composition scores 0.364 against 0.339 for the best single judge (+2.5pp) on HealthBench and 0.412 against 0.406 on GPQA Diamond",
+  "id": "healthbench",
+  "how": "alias"
+ },
+ {
+  "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+  "kind": "evergreen",
+  "surface": "GPQA Diamond",
+  "type": "Dataset",
+  "quote": "The composition scores 0.364 against 0.339 for the best single judge (+2.5pp) on HealthBench and 0.412 against 0.406 on GPQA Diamond",
+  "id": "gpqa-diamond",
+  "how": "alias"
+ },
+ {
+  "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+  "kind": "evergreen",
+  "surface": "GPT-4o-mini",
+  "type": "Tool",
+  "quote": "GPT-4o-mini gave the higher rating in 99.61% of masked rollouts, because it applies rubric items more leniently.",
+  "id": "gpt-4o-mini",
+  "how": "alias"
+ },
+ {
+  "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+  "kind": "evergreen",
+  "surface": "soft-Likert reward",
+  "type": "Method",
+  "quote": "a soft-Likert reward that reads judge logprobs and weights confident judges more heavily",
+  "id": "soft-likert-reward",
+  "how": "new"
+ },
+ {
+  "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+  "kind": "evergreen",
+  "surface": "drop-on-disagreement mask",
+  "type": "Method",
+  "quote": "a drop-on-disagreement mask that replaces high-disagreement rollouts with the group mean so they contribute zero gradient",
+  "id": "drop-on-disagreement-mask",
+  "how": "new"
+ },
+ {
+  "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+  "kind": "evergreen",
+  "surface": "self-preference bias",
+  "type": "Concept",
+  "quote": "That filtering is the distinct lesson for self-preference bias.",
+  "id": "self-preference-bias",
+  "how": "alias"
+ },
+ {
+  "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+  "kind": "evergreen",
+  "surface": "naive average",
+  "type": "Method",
+  "quote": "A naive average of two judges scores 0.307, between the two constituents, and never beats the best single judge (0.338).",
+  "id": "naive-average",
+  "how": "new"
+ },
+ {
+  "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+  "kind": "evergreen",
+  "surface": "per-criterion binary verdicts",
+  "type": "Concept",
+  "quote": "The bias in the binary-rubric judge note runs through per-criterion binary verdicts",
+  "id": "per-criterion-binary-verdicts",
+  "how": "alias"
+ },
+ {
   "note": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
   "kind": "evergreen",
   "surface": "PromptOps",
@@ -62343,6 +62442,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+  "kind": "source-note",
+  "surface": "Qwen3-4B-Base",
+  "type": "Tool",
+  "quote": "The authors train Qwen3-4B-Base with Rubrics-as-Rewards (RaR)",
+  "id": "qwen3-4b-base",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+  "kind": "source-note",
+  "surface": "Rubrics-as-Rewards (RaR)",
+  "type": "Method",
+  "quote": "The authors train Qwen3-4B-Base with Rubrics-as-Rewards (RaR)",
+  "id": "rubrics-as-rewards",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+  "kind": "source-note",
+  "surface": "RaRE",
+  "type": "Method",
+  "quote": "Their proposed RaRE ensemble uses a soft-Likert reward that reads judge logprobs to weight confident judges more heavily, plus a drop-on-disagreement mask that excludes high-disagreement rollouts from the GRPO update.",
+  "id": "rare",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+  "kind": "source-note",
+  "surface": "HealthBench",
+  "type": "Dataset",
+  "quote": "RaRE outperforms every single-judge variant (0.364 vs 0.339 best single judge on HealthBench; 0.412 vs 0.406 on GPQA Diamond)",
+  "id": "healthbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+  "kind": "source-note",
+  "surface": "GPQA Diamond",
+  "type": "Dataset",
+  "quote": "RaRE outperforms every single-judge variant (0.364 vs 0.339 best single judge on HealthBench; 0.412 vs 0.406 on GPQA Diamond)",
+  "id": "gpqa-diamond",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+  "kind": "source-note",
+  "surface": "GPT-4o-mini",
+  "type": "Tool",
+  "quote": "GPT-4o-mini rates rubric-violating responses near 4.99 while DeepSeek rates the same response 1.96.",
+  "id": "gpt-4o-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+  "kind": "source-note",
+  "surface": "DeepSeek",
+  "type": "Tool",
+  "quote": "GPT-4o-mini rates rubric-violating responses near 4.99 while DeepSeek rates the same response 1.96.",
+  "id": "deepseek",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+  "kind": "source-note",
+  "surface": "GRPO",
+  "type": "Method",
+  "quote": "plus a drop-on-disagreement mask that excludes high-disagreement rollouts from the GRPO update",
+  "id": "grpo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+  "kind": "source-note",
+  "surface": "drop-on-disagreement mask",
+  "type": "Method",
+  "quote": "plus a drop-on-disagreement mask that excludes high-disagreement rollouts from the GRPO update",
+  "id": "drop-on-disagreement-mask",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+  "kind": "source-note",
+  "surface": "soft-Likert reward",
+  "type": "Method",
+  "quote": "Their proposed RaRE ensemble uses a soft-Likert reward that reads judge logprobs to weight confident judges more heavily, plus a drop-on-disagreement mask that excludes high-disagreement rollouts from the GRPO update.",
+  "id": "soft-likert-reward",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
+  "kind": "source-note",
+  "surface": "naive average",
+  "type": "Method",
+  "quote": "A naive average of judge scores fails to outperform the best single judge; RaRE outperforms every single-judge variant",
+  "id": "naive-average",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
   "kind": "source-note",
   "surface": "kappa",
@@ -95037,7 +95235,7 @@
   "type": "Concept",
   "quote": "Survivorship trap skews eval sets toward solved problems.",
   "id": "survivorship-trap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
@@ -95055,7 +95253,7 @@
   "type": "Method",
   "quote": "The fix is a living eval: sampled fresh from production on a recurring cadence",
   "id": "living-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
@@ -95064,7 +95262,7 @@
   "type": "Concept",
   "quote": "a frozen regression core kept as an anchor",
   "id": "frozen-regression-core",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
@@ -95082,7 +95280,7 @@
   "type": "Concept",
   "quote": "A frozen suite then scores a stale distribution",
   "id": "frozen-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
@@ -95091,7 +95289,7 @@
   "type": "Concept",
   "quote": "Survivorship bias plus distribution drift compounds.",
   "id": "survivorship-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
@@ -102966,7 +103164,7 @@
   "type": "Paper",
   "quote": "Your Eval Set Is a Frozen Photograph of Traffic Your Users Already Left - TianPan.co",
   "id": "your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log",

@@ -1,0 +1,54 @@
+{
+ "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1146,
+ "completion_tokens": 579,
+ "reasoning_tokens": 362,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.9,
+ "completion_tokens_all": 579,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge ensemble",
+   "relation": "improves_on",
+   "target": "single judge",
+   "verdict": "supported",
+   "reason": "Quote explicitly says judge ensemble beats single judge under filtering/reweighting."
+  },
+  {
+   "id": 1,
+   "source": "soft-Likert reward",
+   "relation": "improves_on",
+   "target": "naive average",
+   "verdict": "supported",
+   "reason": "Soft-Likert reward is one of two mechanisms that fix the naive average's failure."
+  },
+  {
+   "id": 2,
+   "source": "drop-on-disagreement mask",
+   "relation": "improves_on",
+   "target": "naive average",
+   "verdict": "supported",
+   "reason": "Drop-on-disagreement mask is listed as a mechanism that fixes the naive average."
+  },
+  {
+   "id": 3,
+   "source": "self-preference bias",
+   "relation": "depends_on",
+   "target": "per-criterion binary verdicts",
+   "verdict": "supported",
+   "reason": "Quote states the bias runs through per-criterion binary verdicts."
+  },
+  {
+   "id": 4,
+   "source": "RaRE",
+   "relation": "evaluated_on",
+   "target": "HealthBench",
+   "verdict": "supported",
+   "reason": "RaRE source judges are reported scoring on HealthBench."
+  }
+ ]
+}

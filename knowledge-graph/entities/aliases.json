@@ -17876,7 +17876,9 @@
   "single-judge-pipelines": {
    "name": "Single-judge pipelines",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "single judge"
+   ],
    "status": "auto"
   },
   "regression-based-bias-correction": {
@@ -48425,6 +48427,42 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "rare": {
+   "name": "RaRE",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "soft-likert-reward": {
+   "name": "soft-Likert reward",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drop-on-disagreement-mask": {
+   "name": "drop-on-disagreement mask",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-average": {
+   "name": "naive average",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3-4b-base": {
+   "name": "Qwen3-4B-Base",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubrics-as-rewards": {
+   "name": "Rubrics-as-Rewards (RaR)",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -72430,6 +72468,26 @@
    "string": 0.848,
    "cosine": 0.802,
    "note": "notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "naive average",
+   "b": "naive RAG",
+   "b_id": "naive-rag",
+   "string": 0.818,
+   "cosine": 0.735,
+   "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3-4B-Base",
+   "b": "Qwen3-4B",
+   "b_id": "qwen3-4b",
+   "string": 0.762,
+   "cosine": 0.932,
+   "note": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
