@@ -1,0 +1,138 @@
+{
+ "note": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "17b8a4b6118a7865",
+ "extracted_at": "2026-12-18T04:22:36-05:00",
+ "prompt_tokens": 1562,
+ "completion_tokens": 4458,
+ "reasoning_tokens": 3442,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 132.2,
+ "completion_tokens_all": 4458,
+ "entities": [
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "A judge stays honest when a small, hard-case gold set is re-run on a calendar cadence"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "a 0.92 raw hit can sit over a kappa of 0.31"
+  },
+  {
+   "name": "Raw agreement",
+   "type": "Metric",
+   "quote": "Raw agreement lies: a pass-heavy traffic mix gives a passive judge 90% agreement"
+  },
+  {
+   "name": "gold set",
+   "type": "Concept",
+   "quote": "A judge stays honest when a small, hard-case gold set is re-run"
+  },
+  {
+   "name": "position flip",
+   "type": "Metric",
+   "quote": "a judge with kappa 0.7 and a 15% position flip"
+  },
+  {
+   "name": "self-preference gap",
+   "type": "Metric",
+   "quote": "the self-preference gap against a cross-family batch"
+  },
+  {
+   "name": "verbosity delta",
+   "type": "Metric",
+   "quote": "verbosity delta from padded filler"
+  },
+  {
+   "name": "held-out reviewed-records evergreen",
+   "type": "Concept",
+   "quote": "the discipline comes from the held-out reviewed-records evergreen"
+  },
+  {
+   "name": "75% end-to-end failure recall",
+   "type": "Metric",
+   "quote": "a judge that flags 15 of 20 false success claims shows 75% end-to-end failure recall"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "a judge with kappa 0.7 and a 15% position flip",
+   "verifier": "supported",
+   "verifier_reason": "Judge is described as having kappa 0.7."
+  },
+  {
+   "source": "Raw agreement",
+   "relation": "contrasts_with",
+   "target": "kappa",
+   "quote": "Raw agreement lies: a pass-heavy traffic mix gives a passive judge 90% agreement and catches nothing, and a 0.92 raw hit can sit over a kappa of 0.31",
+   "verifier": "supported",
+   "verifier_reason": "Raw agreement is contrasted with kappa."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "position flip",
+   "quote": "a judge with kappa 0.7 and a 15% position flip",
+   "verifier": "supported",
+   "verifier_reason": "Judge is described with a 15% position flip."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "self-preference gap",
+   "quote": "Probe position flip rate, verbosity delta from padded filler, and the self-preference gap against a cross-family batch, because a judge with kappa 0.7",
+   "verifier": "supported",
+   "verifier_reason": "Self-preference gap is listed as probed for the judge."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "verbosity delta",
+   "quote": "Probe position flip rate, verbosity delta from padded filler, and the self-preference gap against a cross-family batch, because a judge with kappa 0.7",
+   "verifier": "supported",
+   "verifier_reason": "Verbosity delta is listed as probed for the judge."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "75% end-to-end failure recall",
+   "quote": "a judge that flags 15 of 20 false success claims shows 75% end-to-end failure recall",
+   "verifier": "supported",
+   "verifier_reason": "Judge shows 75% end-to-end failure recall."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "judge",
+   "relation": "uses",
+   "target": "gold set",
+   "quote": "A judge stays honest when a small, hard-case gold set is re-run on a calendar cadence",
+   "verifier": "co_mention",
+   "verifier_reason": "Gold set is re-run; quote does not say judge uses it."
+  },
+  {
+   "source": "held-out reviewed-records evergreen",
+   "relation": "measured_by",
+   "target": "75% end-to-end failure recall",
+   "quote": "In the held-out reviewed-records evergreen, held-out examples run after the scorecard is written, including cases the judge cannot resolve; a judge that flags 15 of 20 false success claims shows 75% end-to-end failure recall",
+   "verifier": "co_mention",
+   "verifier_reason": "Recall is about the judge, not the evergreen."
+  }
+ ]
+}

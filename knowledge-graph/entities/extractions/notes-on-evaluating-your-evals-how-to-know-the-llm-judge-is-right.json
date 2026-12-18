@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c661553e36d0a94a",
+ "extracted_at": "2026-12-18T04:23:37-05:00",
+ "prompt_tokens": 1620,
+ "completion_tokens": 6925,
+ "reasoning_tokens": 5815,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 193.2,
+ "completion_tokens_all": 6925,
+ "entities": [
+  {
+   "name": "meta-evaluation",
+   "type": "Concept",
+   "quote": "The article covers meta-evaluation: how to check an LLM-as-judge before shipping on its scores."
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "The article covers meta-evaluation: how to check an LLM-as-judge before shipping on its scores."
+  },
+  {
+   "name": "gold set",
+   "type": "Dataset",
+   "quote": "Target the gold set at 80-150 cases."
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "Cohen's kappa corrects for chance agreement, and raw agreement can hit 0.92 while kappa is 0.31."
+  },
+  {
+   "name": "raw agreement",
+   "type": "Metric",
+   "quote": "Cohen's kappa corrects for chance agreement, and raw agreement can hit 0.92 while kappa is 0.31."
+  },
+  {
+   "name": "bias probes",
+   "type": "Method",
+   "quote": "Bias probes catch tilt that kappa hides."
+  },
+  {
+   "name": "position flip rate",
+   "type": "Metric",
+   "quote": "Position flip rate (grade (A,B) then (B,A))"
+  },
+  {
+   "name": "verbosity delta",
+   "type": "Metric",
+   "quote": "verbosity delta (pad correct answers with filler)"
+  },
+  {
+   "name": "self-preference gap",
+   "type": "Metric",
+   "quote": "self-preference gap (grade a cross-family batch)"
+  },
+  {
+   "name": "cadence-based re-validation",
+   "type": "Method",
+   "quote": "cadence-based re-validation that alerts on kappa dropping rather than on agent-score moves"
+  },
+  {
+   "name": "hard cases",
+   "type": "Concept",
+   "quote": "with hard cases included on purpose"
+  }
+ ],
+ "relations": [
+  {
+   "source": "raw agreement",
+   "relation": "contrasts_with",
+   "target": "kappa",
+   "quote": "Cohen's kappa corrects for chance agreement, and raw agreement can hit 0.92 while kappa is 0.31.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts raw agreement with kappa directly."
+  },
+  {
+   "source": "position flip rate",
+   "relation": "part_of",
+   "target": "bias probes",
+   "quote": "Bias probes catch tilt that kappa hides. Position flip rate (grade (A,B) then (B,A)), verbosity delta (pad correct answers with filler), and self-preference gap (grade a cross-family batch) measure directional bias.",
+   "verifier": "supported",
+   "verifier_reason": "Position flip rate is listed as a bias probe."
+  },
+  {
+   "source": "verbosity delta",
+   "relation": "part_of",
+   "target": "bias probes",
+   "quote": "Bias probes catch tilt that kappa hides. Position flip rate (grade (A,B) then (B,A)), verbosity delta (pad correct answers with filler), and self-preference gap (grade a cross-family batch) measure directional bias.",
+   "verifier": "supported",
+   "verifier_reason": "Verbosity delta is listed as a bias probe."
+  },
+  {
+   "source": "self-preference gap",
+   "relation": "part_of",
+   "target": "bias probes",
+   "quote": "Bias probes catch tilt that kappa hides. Position flip rate (grade (A,B) then (B,A)), verbosity delta (pad correct answers with filler), and self-preference gap (grade a cross-family batch) measure directional bias.",
+   "verifier": "supported",
+   "verifier_reason": "Self-preference gap is listed as a bias probe."
+  },
+  {
+   "source": "cadence-based re-validation",
+   "relation": "depends_on",
+   "target": "kappa",
+   "quote": "cadence-based re-validation that alerts on kappa dropping rather than on agent-score moves",
+   "verifier": "supported",
+   "verifier_reason": "Re-validation alerts on kappa dropping, relying on kappa."
+  },
+  {
+   "source": "gold set",
+   "relation": "uses",
+   "target": "hard cases",
+   "quote": "An 80-case carefully-adjudicated gold set beats 800 hastily-labeled examples, with hard cases included on purpose",
+   "verifier": "supported",
+   "verifier_reason": "Gold set deliberately includes hard cases.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "gold set",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "re-run the gold set on every judge-prompt change and on a calendar cadence, alerting on kappa dropping rather than agent scores.",
+   "verifier": "co_mention",
+   "verifier_reason": "Gold set is re-run; kappa is only the alert signal."
+  }
+ ]
+}

@@ -6759,6 +6759,87 @@
   "how": "alias"
  },
  {
+  "note": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+  "kind": "evergreen",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "A judge stays honest when a small, hard-case gold set is re-run on a calendar cadence",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "a 0.92 raw hit can sit over a kappa of 0.31",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+  "kind": "evergreen",
+  "surface": "Raw agreement",
+  "type": "Metric",
+  "quote": "Raw agreement lies: a pass-heavy traffic mix gives a passive judge 90% agreement",
+  "id": "raw-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+  "kind": "evergreen",
+  "surface": "gold set",
+  "type": "Concept",
+  "quote": "A judge stays honest when a small, hard-case gold set is re-run",
+  "id": "gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+  "kind": "evergreen",
+  "surface": "position flip",
+  "type": "Metric",
+  "quote": "a judge with kappa 0.7 and a 15% position flip",
+  "id": "position-flip",
+  "how": "new"
+ },
+ {
+  "note": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+  "kind": "evergreen",
+  "surface": "self-preference gap",
+  "type": "Metric",
+  "quote": "the self-preference gap against a cross-family batch",
+  "id": "self-preference-gap",
+  "how": "new"
+ },
+ {
+  "note": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+  "kind": "evergreen",
+  "surface": "verbosity delta",
+  "type": "Metric",
+  "quote": "verbosity delta from padded filler",
+  "id": "verbosity-delta",
+  "how": "new"
+ },
+ {
+  "note": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+  "kind": "evergreen",
+  "surface": "held-out reviewed-records evergreen",
+  "type": "Concept",
+  "quote": "the discipline comes from the held-out reviewed-records evergreen",
+  "id": "held-out-reviewed-records-evergreen",
+  "how": "new"
+ },
+ {
+  "note": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+  "kind": "evergreen",
+  "surface": "75% end-to-end failure recall",
+  "type": "Metric",
+  "quote": "a judge that flags 15 of 20 false success claims shows 75% end-to-end failure recall",
+  "id": "75-end-to-end-failure-recall",
+  "how": "new"
+ },
+ {
   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
   "kind": "evergreen",
   "surface": "allowedTools",
@@ -52092,6 +52173,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+  "kind": "source-note",
+  "surface": "meta-evaluation",
+  "type": "Concept",
+  "quote": "The article covers meta-evaluation: how to check an LLM-as-judge before shipping on its scores.",
+  "id": "meta-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "The article covers meta-evaluation: how to check an LLM-as-judge before shipping on its scores.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+  "kind": "source-note",
+  "surface": "gold set",
+  "type": "Dataset",
+  "quote": "Target the gold set at 80-150 cases.",
+  "id": "gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+  "kind": "source-note",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "Cohen's kappa corrects for chance agreement, and raw agreement can hit 0.92 while kappa is 0.31.",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+  "kind": "source-note",
+  "surface": "raw agreement",
+  "type": "Metric",
+  "quote": "Cohen's kappa corrects for chance agreement, and raw agreement can hit 0.92 while kappa is 0.31.",
+  "id": "raw-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+  "kind": "source-note",
+  "surface": "bias probes",
+  "type": "Method",
+  "quote": "Bias probes catch tilt that kappa hides.",
+  "id": "bias-probes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+  "kind": "source-note",
+  "surface": "position flip rate",
+  "type": "Metric",
+  "quote": "Position flip rate (grade (A,B) then (B,A))",
+  "id": "position-flip-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+  "kind": "source-note",
+  "surface": "verbosity delta",
+  "type": "Metric",
+  "quote": "verbosity delta (pad correct answers with filler)",
+  "id": "verbosity-delta",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+  "kind": "source-note",
+  "surface": "self-preference gap",
+  "type": "Metric",
+  "quote": "self-preference gap (grade a cross-family batch)",
+  "id": "self-preference-gap",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+  "kind": "source-note",
+  "surface": "cadence-based re-validation",
+  "type": "Method",
+  "quote": "cadence-based re-validation that alerts on kappa dropping rather than on agent-score moves",
+  "id": "cadence-based-re-validation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+  "kind": "source-note",
+  "surface": "hard cases",
+  "type": "Concept",
+  "quote": "with hard cases included on purpose",
+  "id": "hard-cases",
+  "how": "new"
+ },
+ {
   "note": "notes-on-evaluation-drift",
   "kind": "source-note",
   "surface": "Evaluation drift",
@@ -70044,7 +70224,7 @@
   "type": "Method",
   "quote": "It gives the four routing signals (task classification, prompt length, embedding similarity to a known-hard set, self-confidence from the first cheap pass)",
   "id": "task-classification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
@@ -70062,7 +70242,7 @@
   "type": "Concept",
   "quote": "self-confidence from the first-pass cheap response (low log-probs, refusal, or hedging language trigger re-run on frontier).",
   "id": "self-confidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
@@ -70080,7 +70260,7 @@
   "type": "Metric",
   "quote": "Drift is the real risk and must be gated by online quality metrics.",
   "id": "online-quality-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
@@ -70098,7 +70278,7 @@
   "type": "Concept",
   "quote": "about 10x per year price decay (a16z LLMflation estimate)",
   "id": "price-decay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-routing-as-a-cost-reduction-primitive",
@@ -70107,7 +70287,7 @@
   "type": "Organization",
   "quote": "about 10x per year price decay (a16z LLMflation estimate)",
   "id": "a16z",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
@@ -108168,7 +108348,7 @@
   "type": "Tool",
   "quote": "routing that 70% to a Haiku-class model at 3% of the cost drops the bill about 65%",
   "id": "haiku-class-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
@@ -108204,7 +108384,7 @@
   "type": "Concept",
   "quote": "the split is computed as an expected blended cost at a target routing split",
   "id": "blended-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
@@ -108213,7 +108393,7 @@
   "type": "Concept",
   "quote": "the split is computed as an expected blended cost at a target routing split",
   "id": "routing-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",

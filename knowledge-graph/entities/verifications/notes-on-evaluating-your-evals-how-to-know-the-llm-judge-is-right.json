@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1234,
+ "completion_tokens": 1100,
+ "reasoning_tokens": 836,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.3,
+ "completion_tokens_all": 1100,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "raw agreement",
+   "relation": "contrasts_with",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote contrasts raw agreement with kappa directly."
+  },
+  {
+   "id": 1,
+   "source": "position flip rate",
+   "relation": "part_of",
+   "target": "bias probes",
+   "verdict": "supported",
+   "reason": "Position flip rate is listed as a bias probe."
+  },
+  {
+   "id": 2,
+   "source": "verbosity delta",
+   "relation": "part_of",
+   "target": "bias probes",
+   "verdict": "supported",
+   "reason": "Verbosity delta is listed as a bias probe."
+  },
+  {
+   "id": 3,
+   "source": "self-preference gap",
+   "relation": "part_of",
+   "target": "bias probes",
+   "verdict": "supported",
+   "reason": "Self-preference gap is listed as a bias probe."
+  },
+  {
+   "id": 4,
+   "source": "cadence-based re-validation",
+   "relation": "depends_on",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Re-validation alerts on kappa dropping, relying on kappa."
+  },
+  {
+   "id": 5,
+   "source": "gold set",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "co_mention",
+   "reason": "Gold set is re-run; kappa is only the alert signal."
+  },
+  {
+   "id": 6,
+   "source": "gold set",
+   "relation": "uses",
+   "target": "hard cases",
+   "verdict": "supported",
+   "reason": "Gold set deliberately includes hard cases."
+  }
+ ]
+}

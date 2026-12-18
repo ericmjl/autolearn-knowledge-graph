@@ -1,0 +1,78 @@
+{
+ "note": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1218,
+ "completion_tokens": 1130,
+ "reasoning_tokens": 825,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.4,
+ "completion_tokens_all": 1130,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge",
+   "relation": "uses",
+   "target": "gold set",
+   "verdict": "co_mention",
+   "reason": "Gold set is re-run; quote does not say judge uses it."
+  },
+  {
+   "id": 1,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Judge is described as having kappa 0.7."
+  },
+  {
+   "id": 2,
+   "source": "Raw agreement",
+   "relation": "contrasts_with",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Raw agreement is contrasted with kappa."
+  },
+  {
+   "id": 3,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "position flip",
+   "verdict": "supported",
+   "reason": "Judge is described with a 15% position flip."
+  },
+  {
+   "id": 4,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "self-preference gap",
+   "verdict": "supported",
+   "reason": "Self-preference gap is listed as probed for the judge."
+  },
+  {
+   "id": 5,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "verbosity delta",
+   "verdict": "supported",
+   "reason": "Verbosity delta is listed as probed for the judge."
+  },
+  {
+   "id": 6,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "75% end-to-end failure recall",
+   "verdict": "supported",
+   "reason": "Judge shows 75% end-to-end failure recall."
+  },
+  {
+   "id": 7,
+   "source": "held-out reviewed-records evergreen",
+   "relation": "measured_by",
+   "target": "75% end-to-end failure recall",
+   "verdict": "co_mention",
+   "reason": "Recall is about the judge, not the evergreen."
+  }
+ ]
+}

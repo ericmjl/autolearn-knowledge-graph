@@ -48133,6 +48133,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "position-flip": {
+   "name": "position flip",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-preference-gap": {
+   "name": "self-preference gap",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verbosity-delta": {
+   "name": "verbosity delta",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-reviewed-records-evergreen": {
+   "name": "held-out reviewed-records evergreen",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "75-end-to-end-failure-recall": {
+   "name": "75% end-to-end failure recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "position-flip-rate": {
+   "name": "position flip rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cadence-based-re-validation": {
+   "name": "cadence-based re-validation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-cases": {
+   "name": "hard cases",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -71918,6 +71966,56 @@
    "string": 0.786,
    "cosine": 0.75,
    "note": "size-the-routing-split-from-traffic-samples-and-four-signals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out reviewed-records evergreen",
+   "b": "held-out reviewed records",
+   "b_id": "held-out-reviewed-records",
+   "string": 0.814,
+   "cosine": 0.92,
+   "note": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "75% end-to-end failure recall",
+   "b": "end-to-end failure recall",
+   "b_id": "end-to-end-failure-recall",
+   "string": 0.943,
+   "cosine": 0.89,
+   "note": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "position flip rate",
+   "b": "position flip",
+   "b_id": "position-flip",
+   "string": 0.839,
+   "cosine": 0.861,
+   "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cadence-based re-validation",
+   "b": "confidence-based escalation",
+   "b_id": "confidence-based-escalation",
+   "string": 0.778,
+   "cosine": 0.642,
+   "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hard cases",
+   "b": "hard gates",
+   "b_id": "hard-gates",
+   "string": 0.778,
+   "cosine": 0.753,
+   "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
