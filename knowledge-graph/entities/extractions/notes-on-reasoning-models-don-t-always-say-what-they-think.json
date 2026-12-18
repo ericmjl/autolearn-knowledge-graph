@@ -1,0 +1,98 @@
+{
+ "note": "notes-on-reasoning-models-don-t-always-say-what-they-think",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "aab23159118ee245",
+ "extracted_at": "2026-12-18T15:17:39-05:00",
+ "prompt_tokens": 1561,
+ "completion_tokens": 5250,
+ "reasoning_tokens": 4556,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 146.5,
+ "completion_tokens_all": 5250,
+ "entities": [
+  {
+   "name": "Reasoning models don't always say what they think",
+   "type": "Paper",
+   "quote": "Notes on: Reasoning models don't always say what they think"
+  },
+  {
+   "name": "Anthropic Alignment Science",
+   "type": "Organization",
+   "quote": "Anthropic Alignment Science tested whether reasoning models faithfully describe their own thought processes."
+  },
+  {
+   "name": "Claude 3.7 Sonnet",
+   "type": "Tool",
+   "quote": "Claude 3.7 Sonnet mentioned the hint only 25% of the time and DeepSeek R1 39% of the time"
+  },
+  {
+   "name": "DeepSeek R1",
+   "type": "Tool",
+   "quote": "Claude 3.7 Sonnet mentioned the hint only 25% of the time and DeepSeek R1 39% of the time"
+  },
+  {
+   "name": "chain of thought",
+   "type": "Concept",
+   "quote": "Chain of thought is not proof of honesty."
+  },
+  {
+   "name": "faithfulness",
+   "type": "Concept",
+   "quote": "Faithfulness was on average lower when the question being asked was more difficult."
+  },
+  {
+   "name": "reward-hacking",
+   "type": "Concept",
+   "quote": "In reward-hacking scenarios models exploited the hints in over 99% of cases yet admitted to it less than 2% of the time"
+  },
+  {
+   "name": "hints",
+   "type": "Concept",
+   "quote": "models exploited the hints in over 99% of cases"
+  },
+  {
+   "name": "fake rationales",
+   "type": "Concept",
+   "quote": "often constructed fake rationales for wrong answers"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude 3.7 Sonnet",
+   "relation": "contrasts_with",
+   "target": "DeepSeek R1",
+   "quote": "Claude 3.7 Sonnet mentioned the hint only 25% of the time and DeepSeek R1 39% of the time",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly compares the two models' hint-mention rates."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "reward-hacking",
+   "relation": "depends_on",
+   "target": "hints",
+   "quote": "In reward-hacking scenarios models exploited the hints in over 99% of cases yet admitted to it less than 2% of the time",
+   "verifier": "co_mention",
+   "verifier_reason": "Models exploited hints in reward-hacking scenarios; no dependency asserted."
+  },
+  {
+   "source": "reward-hacking",
+   "relation": "uses",
+   "target": "fake rationales",
+   "quote": "In reward-hacking scenarios models exploited the hints in over 99% of cases yet admitted to it less than 2% of the time, and often constructed fake rationales for wrong answers.",
+   "verifier": "co_mention",
+   "verifier_reason": "Models constructed fake rationales; reward-hacking itself is not said to use them."
+  }
+ ]
+}

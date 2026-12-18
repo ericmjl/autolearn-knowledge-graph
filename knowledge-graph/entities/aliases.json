@@ -3366,7 +3366,9 @@
   "reward-hacking": {
    "name": "reward hacking",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "reward-hacking"
+   ],
    "status": "auto"
   },
   "trajectory-monitoring": {
@@ -11218,7 +11220,9 @@
   "reward-hacking-scenarios": {
    "name": "reward hacking scenarios",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "reward-hacking scenarios"
+   ],
    "status": "auto"
   },
   "realism-filter": {
@@ -16406,7 +16410,9 @@
   "deepseek-r1": {
    "name": "DeepSeek-R1",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "DeepSeek R1"
+   ],
    "status": "auto"
   },
   "biased-training-data": {
@@ -48873,6 +48879,56 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "chain-of-thought-faithfulness": {
+   "name": "Chain-of-thought faithfulness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claude-3.7-sonnet": {
+   "name": "Claude 3.7 Sonnet",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hint": {
+   "name": "hint",
+   "type": "Concept",
+   "aliases": [
+    "hints"
+   ],
+   "status": "auto"
+  },
+  "basic-jailbreaks": {
+   "name": "basic jailbreaks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "artifact-checks": {
+   "name": "artifact checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reasoning-models-don-t-always-say-what-they-think": {
+   "name": "Reasoning models don't always say what they think",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anthropic-alignment-science": {
+   "name": "Anthropic Alignment Science",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fake-rationales": {
+   "name": "fake rationales",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -73188,6 +73244,66 @@
    "string": 0.765,
    "cosine": 0.875,
    "note": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Chain-of-thought faithfulness",
+   "b": "chain of thought",
+   "b_id": "chain-of-thought-2",
+   "string": 0.75,
+   "cosine": 0.842,
+   "note": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Claude 3.7 Sonnet",
+   "b": "Claude 3.5/3.7 Sonnet",
+   "b_id": "claude-3.5-3.7-sonnet",
+   "string": 0.895,
+   "cosine": 0.957,
+   "note": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hint",
+   "b": "HITL",
+   "b_id": "hitl",
+   "string": 0.75,
+   "cosine": 0.62,
+   "note": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "basic jailbreaks",
+   "b": "Jailbreaking",
+   "b_id": "jailbreaking",
+   "string": 0.667,
+   "cosine": 0.866,
+   "note": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "artifact checks",
+   "b": "artifact-level checks",
+   "b_id": "artifact-level-checks",
+   "string": 0.824,
+   "cosine": 0.895,
+   "note": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fake rationales",
+   "b": "rationale",
+   "b_id": "rationale",
+   "string": 0.783,
+   "cosine": 0.821,
+   "note": "notes-on-reasoning-models-don-t-always-say-what-they-think",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

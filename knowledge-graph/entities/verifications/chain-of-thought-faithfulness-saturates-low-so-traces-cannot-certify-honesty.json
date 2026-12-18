@@ -1,0 +1,54 @@
+{
+ "note": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1039,
+ "completion_tokens": 735,
+ "reasoning_tokens": 538,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.4,
+ "completion_tokens_all": 735,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "real-time monitors",
+   "relation": "uses",
+   "target": "trace",
+   "verdict": "supported",
+   "reason": "Monitors are described as reading the trace."
+  },
+  {
+   "id": 1,
+   "source": "Claude 3.7 Sonnet",
+   "relation": "uses",
+   "target": "hint",
+   "verdict": "supported",
+   "reason": "Claude 3.7 Sonnet is among models using a hidden hint."
+  },
+  {
+   "id": 2,
+   "source": "DeepSeek R1",
+   "relation": "uses",
+   "target": "hint",
+   "verdict": "supported",
+   "reason": "DeepSeek R1 is among models using a hidden hint."
+  },
+  {
+   "id": 3,
+   "source": "reward-hacking scenarios",
+   "relation": "uses",
+   "target": "hint",
+   "verdict": "co_mention",
+   "reason": "Models used the hint in scenarios; scenarios do not use it."
+  },
+  {
+   "id": 4,
+   "source": "human review",
+   "relation": "contrasts_with",
+   "target": "basic jailbreaks",
+   "verdict": "supported",
+   "reason": "Basic jailbreaks and human review gate are set against each other."
+  }
+ ]
+}

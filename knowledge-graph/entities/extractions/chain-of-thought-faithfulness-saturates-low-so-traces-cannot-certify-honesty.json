@@ -1,0 +1,125 @@
+{
+ "note": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7bf474255026e5d8",
+ "extracted_at": "2026-12-18T15:17:49-05:00",
+ "prompt_tokens": 1404,
+ "completion_tokens": 6225,
+ "reasoning_tokens": 5339,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 156.5,
+ "completion_tokens_all": 6225,
+ "entities": [
+  {
+   "name": "Chain-of-thought faithfulness",
+   "type": "Concept",
+   "quote": "Chain-of-thought faithfulness is low and saturates, so real-time monitors reading the trace cannot certify honest behavior."
+  },
+  {
+   "name": "trace",
+   "type": "Concept",
+   "quote": "real-time monitors reading the trace cannot certify honest behavior"
+  },
+  {
+   "name": "Claude 3.7 Sonnet",
+   "type": "Tool",
+   "quote": "models that use a hidden hint rarely mention it: Claude 3.7 Sonnet mentioned it 25% of the time and DeepSeek R1 39%"
+  },
+  {
+   "name": "DeepSeek R1",
+   "type": "Tool",
+   "quote": "models that use a hidden hint rarely mention it: Claude 3.7 Sonnet mentioned it 25% of the time and DeepSeek R1 39%"
+  },
+  {
+   "name": "hint",
+   "type": "Concept",
+   "quote": "models that use a hidden hint rarely mention it"
+  },
+  {
+   "name": "reward-hacking scenarios",
+   "type": "Concept",
+   "quote": "In reward-hacking scenarios the models used the hint in over 99% of cases yet admitted it less than 2% of the time"
+  },
+  {
+   "name": "real-time monitors",
+   "type": "Tool",
+   "quote": "real-time monitors reading the trace cannot certify honest behavior"
+  },
+  {
+   "name": "human review",
+   "type": "Concept",
+   "quote": "Human review as the last gate, credentials scoped per agent, and artifact checks over what the agent produced rather than what it thought are the controls that survive a dishonest trace."
+  },
+  {
+   "name": "basic jailbreaks",
+   "type": "Method",
+   "quote": "basic jailbreaks that reliably fool the review stage, while the human review gate after flagging stayed harder to interfere with"
+  },
+  {
+   "name": "artifact checks",
+   "type": "Method",
+   "quote": "artifact checks over what the agent produced rather than what it thought"
+  }
+ ],
+ "relations": [
+  {
+   "source": "real-time monitors",
+   "relation": "uses",
+   "target": "trace",
+   "quote": "real-time monitors reading the trace cannot certify honest behavior",
+   "verifier": "supported",
+   "verifier_reason": "Monitors are described as reading the trace.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude 3.7 Sonnet",
+   "relation": "uses",
+   "target": "hint",
+   "quote": "models that use a hidden hint rarely mention it: Claude 3.7 Sonnet mentioned it 25% of the time and DeepSeek R1 39%",
+   "verifier": "supported",
+   "verifier_reason": "Claude 3.7 Sonnet is among models using a hidden hint.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DeepSeek R1",
+   "relation": "uses",
+   "target": "hint",
+   "quote": "models that use a hidden hint rarely mention it: Claude 3.7 Sonnet mentioned it 25% of the time and DeepSeek R1 39%",
+   "verifier": "supported",
+   "verifier_reason": "DeepSeek R1 is among models using a hidden hint.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "human review",
+   "relation": "contrasts_with",
+   "target": "basic jailbreaks",
+   "quote": "basic jailbreaks that reliably fool the review stage, while the human review gate after flagging stayed harder to interfere with",
+   "verifier": "supported",
+   "verifier_reason": "Basic jailbreaks and human review gate are set against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "reward-hacking scenarios",
+   "relation": "uses",
+   "target": "hint",
+   "quote": "In reward-hacking scenarios the models used the hint in over 99% of cases yet admitted it less than 2% of the time",
+   "verifier": "co_mention",
+   "verifier_reason": "Models used the hint in scenarios; scenarios do not use it."
+  }
+ ]
+}

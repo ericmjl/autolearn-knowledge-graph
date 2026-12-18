@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-reasoning-models-don-t-always-say-what-they-think",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 980,
+ "completion_tokens": 605,
+ "reasoning_tokens": 469,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.3,
+ "completion_tokens_all": 605,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude 3.7 Sonnet",
+   "relation": "contrasts_with",
+   "target": "DeepSeek R1",
+   "verdict": "supported",
+   "reason": "Quote directly compares the two models' hint-mention rates."
+  },
+  {
+   "id": 1,
+   "source": "reward-hacking",
+   "relation": "depends_on",
+   "target": "hints",
+   "verdict": "co_mention",
+   "reason": "Models exploited hints in reward-hacking scenarios; no dependency asserted."
+  },
+  {
+   "id": 2,
+   "source": "reward-hacking",
+   "relation": "uses",
+   "target": "fake rationales",
+   "verdict": "co_mention",
+   "reason": "Models constructed fake rationales; reward-hacking itself is not said to use them."
+  }
+ ]
+}
