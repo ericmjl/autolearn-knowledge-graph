@@ -1,0 +1,97 @@
+{
+ "note": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d0facff68eb63b8a",
+ "extracted_at": "2026-12-18T14:14:37-05:00",
+ "prompt_tokens": 1509,
+ "completion_tokens": 3092,
+ "reasoning_tokens": 2553,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 72.4,
+ "completion_tokens_all": 3092,
+ "entities": [
+  {
+   "name": "Wendi Yu",
+   "type": "Person",
+   "quote": "Wendi Yu and colleagues argue that LLM-powered multi-agent systems and single-agent systems differ in how much context each holds"
+  },
+  {
+   "name": "multi-agent system",
+   "type": "Concept",
+   "quote": "a multi-agent system uses isolated local contexts connected by bounded relay messages"
+  },
+  {
+   "name": "single-agent system",
+   "type": "Concept",
+   "quote": "a single-agent system accumulates its full reasoning trace in one shared context"
+  },
+  {
+   "name": "information bottleneck",
+   "type": "Concept",
+   "quote": "formalized as an information bottleneck controlled by beta"
+  },
+  {
+   "name": "bounded relay messages",
+   "type": "Concept",
+   "quote": "connected by bounded relay messages"
+  },
+  {
+   "name": "beta",
+   "type": "Concept",
+   "quote": "an effective parameter beta that shifts with model capability"
+  },
+  {
+   "name": "model capability",
+   "type": "Concept",
+   "quote": "an effective parameter beta that shifts with model capability"
+  }
+ ],
+ "relations": [
+  {
+   "source": "multi-agent system",
+   "relation": "contrasts_with",
+   "target": "single-agent system",
+   "quote": "a single-agent system accumulates its full reasoning trace in one shared context, while a multi-agent system uses isolated local contexts connected by bounded relay messages.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets single-agent and multi-agent systems against each other."
+  },
+  {
+   "source": "multi-agent system",
+   "relation": "uses",
+   "target": "bounded relay messages",
+   "quote": "a multi-agent system uses isolated local contexts connected by bounded relay messages.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says multi-agent system uses contexts connected by bounded relay messages.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "information bottleneck",
+   "relation": "depends_on",
+   "target": "beta",
+   "quote": "formalized as an information bottleneck controlled by beta",
+   "verifier": "supported",
+   "verifier_reason": "Quote says information bottleneck is controlled by beta."
+  },
+  {
+   "source": "beta",
+   "relation": "depends_on",
+   "target": "model capability",
+   "quote": "an effective parameter beta that shifts with model capability",
+   "verifier": "supported",
+   "verifier_reason": "Quote says beta shifts with model capability."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

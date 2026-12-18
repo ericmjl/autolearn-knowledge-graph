@@ -1,0 +1,30 @@
+{
+ "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 892,
+ "completion_tokens": 269,
+ "reasoning_tokens": 178,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.5,
+ "completion_tokens_all": 269,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "multi-agent systems",
+   "relation": "uses",
+   "target": "bounded relays",
+   "verdict": "supported",
+   "reason": "Quote says multi-agent systems join isolated contexts via bounded relay messages."
+  },
+  {
+   "id": 1,
+   "source": "multi-agent systems",
+   "relation": "contrasts_with",
+   "target": "single-agent systems",
+   "verdict": "supported",
+   "reason": "Quote contrasts single-agent shared context with multi-agent isolated contexts."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 954,
+ "completion_tokens": 417,
+ "reasoning_tokens": 264,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.7,
+ "completion_tokens_all": 417,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "multi-agent system",
+   "relation": "contrasts_with",
+   "target": "single-agent system",
+   "verdict": "supported",
+   "reason": "Quote sets single-agent and multi-agent systems against each other."
+  },
+  {
+   "id": 1,
+   "source": "multi-agent system",
+   "relation": "uses",
+   "target": "bounded relay messages",
+   "verdict": "supported",
+   "reason": "Quote says multi-agent system uses contexts connected by bounded relay messages."
+  },
+  {
+   "id": 2,
+   "source": "information bottleneck",
+   "relation": "depends_on",
+   "target": "beta",
+   "verdict": "supported",
+   "reason": "Quote says information bottleneck is controlled by beta."
+  },
+  {
+   "id": 3,
+   "source": "beta",
+   "relation": "depends_on",
+   "target": "model capability",
+   "verdict": "supported",
+   "reason": "Quote says beta shifts with model capability."
+  }
+ ]
+}

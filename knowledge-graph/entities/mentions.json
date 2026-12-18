@@ -3669,7 +3669,7 @@
   "type": "Concept",
   "quote": "A judge whose review queue saturates is a routing problem, not a staffing problem.",
   "id": "review-queue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
@@ -3678,7 +3678,7 @@
   "type": "Concept",
   "quote": "A judge whose review queue saturates is a routing problem, not a staffing problem.",
   "id": "routing-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
@@ -3687,7 +3687,7 @@
   "type": "Concept",
   "quote": "A judge whose review queue saturates is a routing problem, not a staffing problem.",
   "id": "staffing-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
@@ -3696,7 +3696,7 @@
   "type": "Concept",
   "quote": "Backlog control adds four levers: reduce intake (tighter routing, fixed validators, raised thresholds), increase throughput (staffing, batching, templates), cut time per item (two-stage triage, time-boxed edits, reject-with-reason), and prevent spikes (release gates, a kill switch when defect rates jump).",
   "id": "backlog-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
@@ -3705,7 +3705,7 @@
   "type": "Method",
   "quote": "Backlog control adds four levers: reduce intake (tighter routing, fixed validators, raised thresholds), increase throughput (staffing, batching, templates), cut time per item (two-stage triage, time-boxed edits, reject-with-reason), and prevent spikes (release gates, a kill switch when defect rates jump).",
   "id": "two-stage-triage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
@@ -3723,7 +3723,7 @@
   "type": "Concept",
   "quote": "The interaction between loop and queue is the missing layer: the loop tightens only when the queue itself is governed, with a runbook for spikes rather than a list of records awaiting eyes.",
   "id": "queue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
@@ -3732,7 +3732,7 @@
   "type": "Concept",
   "quote": "The interaction between loop and queue is the missing layer: the loop tightens only when the queue itself is governed, with a runbook for spikes rather than a list of records awaiting eyes.",
   "id": "runbook",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
@@ -3741,7 +3741,7 @@
   "type": "Metric",
   "quote": "Track backlog, throughput, SLA compliance, escape rate, agreement rate, and cost per item; when the escape rate spikes, pause auto-approval before adding reviewers.",
   "id": "escape-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
@@ -3750,7 +3750,7 @@
   "type": "Concept",
   "quote": "Track backlog, throughput, SLA compliance, escape rate, agreement rate, and cost per item; when the escape rate spikes, pause auto-approval before adding reviewers.",
   "id": "auto-approval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
@@ -9736,6 +9736,60 @@
   "quote": "a scheduled refresh keeps the error-rate channel honest while the authorship channel survives",
   "id": "authorship-channel",
   "how": "alias"
+ },
+ {
+  "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+  "kind": "evergreen",
+  "surface": "bounded relays",
+  "type": "Concept",
+  "quote": "multi-agent systems keep isolated local contexts joined by bounded relay messages",
+  "id": "bounded-relays",
+  "how": "new"
+ },
+ {
+  "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+  "kind": "evergreen",
+  "surface": "multi-agent systems",
+  "type": "Concept",
+  "quote": "multi-agent systems keep isolated local contexts joined by bounded relay messages",
+  "id": "multi-agent-systems",
+  "how": "alias"
+ },
+ {
+  "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+  "kind": "evergreen",
+  "surface": "single-agent systems",
+  "type": "Concept",
+  "quote": "single-agent systems hold the full reasoning trace in one shared context while multi-agent systems keep isolated local contexts",
+  "id": "single-agent",
+  "how": "alias"
+ },
+ {
+  "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+  "kind": "evergreen",
+  "surface": "interdependent-detail loss",
+  "type": "Concept",
+  "quote": "the same bottleneck appears as interdependent-detail loss at the handoff",
+  "id": "interdependent-detail-loss",
+  "how": "new"
+ },
+ {
+  "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+  "kind": "evergreen",
+  "surface": "model capability",
+  "type": "Concept",
+  "quote": "treat model capability as the variable that sets when coordination pays off",
+  "id": "model-capability",
+  "how": "alias"
+ },
+ {
+  "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+  "kind": "evergreen",
+  "surface": "relay budget",
+  "type": "Concept",
+  "quote": "Use the relay budget where it preserves task-relevant state",
+  "id": "relay-budget",
+  "how": "new"
  },
  {
   "note": "budget-contracts-turn-sufficiency-gates-into-a-termination-condition",
@@ -61125,7 +61179,7 @@
   "type": "Paper",
   "quote": "Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops",
   "id": "human-in-the-loop-ai-review-queues",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61134,7 +61188,7 @@
   "type": "Organization",
   "quote": "Notes on: Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops | All Days Tech",
   "id": "all-days-tech",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61143,7 +61197,7 @@
   "type": "Concept",
   "quote": "The article frames human-in-the-loop review queues as an SRE practice for AI quality",
   "id": "human-in-the-loop-review-queues",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61152,7 +61206,7 @@
   "type": "Concept",
   "quote": "The queue design uses priority lanes (P0/P1/P2)",
   "id": "queue-design",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61161,7 +61215,7 @@
   "type": "Method",
   "quote": "The queue design uses priority lanes (P0/P1/P2)",
   "id": "priority-lanes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61179,7 +61233,7 @@
   "type": "Concept",
   "quote": "SLAs track time-to-first-review and time-to-resolution",
   "id": "slas",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61188,7 +61242,7 @@
   "type": "Metric",
   "quote": "SLAs track time-to-first-review and time-to-resolution",
   "id": "time-to-first-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61197,7 +61251,7 @@
   "type": "Metric",
   "quote": "SLAs track time-to-first-review and time-to-resolution",
   "id": "time-to-resolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61206,7 +61260,7 @@
   "type": "Method",
   "quote": "Decision codes and calibration sessions keep reviewer decisions consistent",
   "id": "calibration-sessions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61224,7 +61278,7 @@
   "type": "Concept",
   "quote": "reviewed cases feed an evaluation set that drives prompt, validator, and routing changes",
   "id": "reviewed-cases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61251,7 +61305,7 @@
   "type": "Concept",
   "quote": "HITL routes a targeted subset of outputs to humans, not everything.",
   "id": "hitl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61269,7 +61323,7 @@
   "type": "Concept",
   "quote": "Routing uses measurable triggers: risk signals, low confidence, policy flags, validator failures, and escalation triggers",
   "id": "low-confidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61278,7 +61332,7 @@
   "type": "Method",
   "quote": "two-stage review (triage then deep review)",
   "id": "two-stage-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61296,7 +61350,7 @@
   "type": "Method",
   "quote": "risk-based sampling oversamples sensitive domains and new features",
   "id": "risk-based-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61305,7 +61359,7 @@
   "type": "Concept",
   "quote": "Sampling and audits measure the escape rate.",
   "id": "sampling-and-audits",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61323,7 +61377,7 @@
   "type": "Metric",
   "quote": "if defect rates jump",
   "id": "defect-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61341,7 +61395,7 @@
   "type": "Concept",
   "quote": "The minimum viable loop routes decision + reason code into an evaluation set",
   "id": "minimum-viable-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61359,7 +61413,7 @@
   "type": "Tool",
   "quote": "into prompt, validator, and routing changes",
   "id": "validator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61368,7 +61422,7 @@
   "type": "Concept",
   "quote": "into prompt, validator, and routing changes",
   "id": "routing-changes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61377,7 +61431,7 @@
   "type": "Concept",
   "quote": "Structured decision codes and short notes are required",
   "id": "structured-decision-codes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -61386,7 +61440,7 @@
   "type": "Concept",
   "quote": "free-form essays slow throughput and lose consistency",
   "id": "free-form-essays",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast",
@@ -92967,6 +93021,69 @@
   "type": "Metric",
   "quote": "Conditional Cordon Rate confirms resistance after detection.",
   "id": "conditional-cordon-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+  "kind": "source-note",
+  "surface": "Wendi Yu",
+  "type": "Person",
+  "quote": "Wendi Yu and colleagues argue that LLM-powered multi-agent systems and single-agent systems differ in how much context each holds",
+  "id": "wendi-yu",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+  "kind": "source-note",
+  "surface": "multi-agent system",
+  "type": "Concept",
+  "quote": "a multi-agent system uses isolated local contexts connected by bounded relay messages",
+  "id": "multi-agent-systems",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+  "kind": "source-note",
+  "surface": "single-agent system",
+  "type": "Concept",
+  "quote": "a single-agent system accumulates its full reasoning trace in one shared context",
+  "id": "single-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+  "kind": "source-note",
+  "surface": "information bottleneck",
+  "type": "Concept",
+  "quote": "formalized as an information bottleneck controlled by beta",
+  "id": "information-bottleneck",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+  "kind": "source-note",
+  "surface": "bounded relay messages",
+  "type": "Concept",
+  "quote": "connected by bounded relay messages",
+  "id": "bounded-relay-messages",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+  "kind": "source-note",
+  "surface": "beta",
+  "type": "Concept",
+  "quote": "an effective parameter beta that shifts with model capability",
+  "id": "beta",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+  "kind": "source-note",
+  "surface": "model capability",
+  "type": "Concept",
+  "quote": "an effective parameter beta that shifts with model capability",
+  "id": "model-capability",
   "how": "alias"
  },
  {

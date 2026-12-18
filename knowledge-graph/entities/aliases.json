@@ -16217,7 +16217,9 @@
    "name": "single agent",
    "type": "Concept",
    "aliases": [
-    "single agents"
+    "single agents",
+    "single-agent systems",
+    "single-agent system"
    ],
    "status": "auto"
   },
@@ -48841,6 +48843,36 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "bounded-relays": {
+   "name": "bounded relays",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "interdependent-detail-loss": {
+   "name": "interdependent-detail loss",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "relay-budget": {
+   "name": "relay budget",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wendi-yu": {
+   "name": "Wendi Yu",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bounded-relay-messages": {
+   "name": "bounded relay messages",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -73126,6 +73158,36 @@
    "string": 0.75,
    "cosine": 0.773,
    "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bounded relays",
+   "b": "bounded retry",
+   "b_id": "bounded-retry",
+   "string": 0.846,
+   "cosine": 0.726,
+   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "relay budget",
+   "b": "retry budget",
+   "b_id": "retry-budget",
+   "string": 0.833,
+   "cosine": 0.713,
+   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bounded relay messages",
+   "b": "bounded relays",
+   "b_id": "bounded-relays",
+   "string": 0.765,
+   "cosine": 0.875,
+   "note": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
