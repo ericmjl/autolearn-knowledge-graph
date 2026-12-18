@@ -20538,6 +20538,114 @@
   "how": "alias"
  },
  {
+  "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+  "kind": "evergreen",
+  "surface": "frozen regression suites",
+  "type": "Concept",
+  "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits.",
+  "id": "frozen-regression-suites",
+  "how": "new"
+ },
+ {
+  "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+  "kind": "evergreen",
+  "surface": "held-out transfer tests",
+  "type": "Concept",
+  "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits.",
+  "id": "held-out-transfer-tests",
+  "how": "new"
+ },
+ {
+  "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+  "kind": "evergreen",
+  "surface": "headline benchmark gains",
+  "type": "Concept",
+  "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits.",
+  "id": "headline-benchmark-gains",
+  "how": "new"
+ },
+ {
+  "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+  "kind": "evergreen",
+  "surface": "self-evolved harness edits",
+  "type": "Concept",
+  "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits.",
+  "id": "self-evolved-harness-edits",
+  "how": "new"
+ },
+ {
+  "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+  "kind": "evergreen",
+  "surface": "coverage record",
+  "type": "Concept",
+  "quote": "In the coverage record, each of 16 evolved agents gained between one and 15 newly solved benchmark tasks while losing between two and ten tasks its earlier version had solved",
+  "id": "coverage-record",
+  "how": "new"
+ },
+ {
+  "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+  "kind": "evergreen",
+  "surface": "delayed-safety gate",
+  "type": "Concept",
+  "quote": "In the delayed-safety gate, later tasks stay fixed and delayed safety failures get recorded.",
+  "id": "delayed-safety-gate",
+  "how": "alias"
+ },
+ {
+  "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+  "kind": "evergreen",
+  "surface": "irreversible tool and authorization behaviors",
+  "type": "Concept",
+  "quote": "A task that passes the selected benchmark can still become a failure on previously passed work, especially irreversible tool and authorization behaviors",
+  "id": "irreversible-tool-and-authorization-behaviors",
+  "how": "new"
+ },
+ {
+  "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+  "kind": "evergreen",
+  "surface": "protected behavior",
+  "type": "Concept",
+  "quote": "reject any edit that loses protected behavior even when it improves the selected benchmark.",
+  "id": "protected-behavior",
+  "how": "new"
+ },
+ {
+  "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+  "kind": "evergreen",
+  "surface": "selected benchmark",
+  "type": "Concept",
+  "quote": "reject any edit that loses protected behavior even when it improves the selected benchmark.",
+  "id": "selected-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+  "kind": "evergreen",
+  "surface": "monotonic improvement",
+  "type": "Concept",
+  "quote": "so a leaderboard gain or best-parent choice never ensures monotonic improvement or safety.",
+  "id": "monotonic-improvement",
+  "how": "new"
+ },
+ {
+  "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+  "kind": "evergreen",
+  "surface": "quality gate",
+  "type": "Concept",
+  "quote": "Per-task losses arrive apart from the quality gate.",
+  "id": "quality-gate",
+  "how": "alias"
+ },
+ {
+  "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+  "kind": "evergreen",
+  "surface": "general-task transfer comparisons",
+  "type": "Concept",
+  "quote": "seven of the eight general-task transfer comparisons lost coverage.",
+  "id": "general-task-transfer-comparisons",
+  "how": "new"
+ },
+ {
   "note": "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see",
   "kind": "evergreen",
   "surface": "judge drift",
@@ -51597,6 +51705,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+  "kind": "source-note",
+  "surface": "self-evolving agent harnesses",
+  "type": "Concept",
+  "quote": "A controlled evaluation of self-evolving agent harnesses reports that every one of 16 evolved agents gained between one and 15 solved tasks",
+  "id": "self-evolving-agent-harnesses",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+  "kind": "source-note",
+  "surface": "task coverage",
+  "type": "Metric",
+  "quote": "The study treats task coverage as a changing set, not one scalar score",
+  "id": "task-coverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+  "kind": "source-note",
+  "surface": "held-out transfer",
+  "type": "Concept",
+  "quote": "The case uses task coverage and held-out transfer instead of a single aggregate score",
+  "id": "held-out-transfer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+  "kind": "source-note",
+  "surface": "single aggregate score",
+  "type": "Metric",
+  "quote": "The case uses task coverage and held-out transfer instead of a single aggregate score",
+  "id": "single-aggregate-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+  "kind": "source-note",
+  "surface": "Production admission",
+  "type": "Concept",
+  "quote": "Production admission needs a pinned regression suite and held-out transfer test",
+  "id": "production-admission",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+  "kind": "source-note",
+  "surface": "regression suite",
+  "type": "Concept",
+  "quote": "Production admission needs a pinned regression suite and held-out transfer test",
+  "id": "regression-suite",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+  "kind": "source-note",
+  "surface": "held-out transfer test",
+  "type": "Concept",
+  "quote": "Production admission needs a pinned regression suite and held-out transfer test",
+  "id": "held-out-transfer-tests",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+  "kind": "source-note",
+  "surface": "monotonic improvement",
+  "type": "Concept",
+  "quote": "A leaderboard gain or best-parent selection does not ensure monotonic improvement",
+  "id": "monotonic-improvement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+  "kind": "source-note",
+  "surface": "repeated-run reliability",
+  "type": "Concept",
+  "quote": "some agents improved repeated-run reliability while losing coverage in general tasks",
+  "id": "repeated-run-reliability",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+  "kind": "source-note",
+  "surface": "aggregate benchmark gain",
+  "type": "Concept",
+  "quote": "An aggregate benchmark gain conceals per-task losses",
+  "id": "aggregate-benchmark-gain",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+  "kind": "source-note",
+  "surface": "per-task losses",
+  "type": "Concept",
+  "quote": "An aggregate benchmark gain conceals per-task losses",
+  "id": "per-task-losses",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+  "kind": "source-note",
+  "surface": "leaderboard gain",
+  "type": "Concept",
+  "quote": "A leaderboard gain or best-parent selection does not ensure monotonic improvement",
+  "id": "leaderboard-gain",
+  "how": "new"
+ },
+ {
   "note": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
   "kind": "source-note",
   "surface": "gateway",
@@ -75993,7 +76209,7 @@
   "type": "Method",
   "quote": "The METEORA framework replaces opaque similarity-based re-ranking in sensitive-domain RAG with rationale-driven selection.",
   "id": "meteora",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
@@ -76002,7 +76218,7 @@
   "type": "Tool",
   "quote": "A DPO-tuned LLM generates query-aligned retrieval rationales",
   "id": "dpo-tuned-llm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
@@ -76011,7 +76227,7 @@
   "type": "Method",
   "quote": "an Evidence Chunk Selection Engine (ECSE) pairs rationales with evidence chunks and picks an adaptive cutoff",
   "id": "evidence-chunk-selection-engine",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
@@ -76020,7 +76236,7 @@
   "type": "Tool",
   "quote": "a Verifier LLM filters poisoned evidence using the same rationales",
   "id": "verifier-llm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
@@ -76029,7 +76245,7 @@
   "type": "Method",
   "quote": "Full METEORA takes 2.91s per query against SBERT re-ranking at 4.04s",
   "id": "sbert-re-ranking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
@@ -76038,7 +76254,7 @@
   "type": "Tool",
   "quote": "Full METEORA takes 2.91s per query against SBERT re-ranking at 4.04s and RankRAG at 4.61s",
   "id": "rankrag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
@@ -76047,7 +76263,7 @@
   "type": "Method",
   "quote": "picks an adaptive cutoff via statistical elbow detection",
   "id": "statistical-elbow-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
@@ -76074,7 +76290,7 @@
   "type": "Metric",
   "quote": "a 33.34% improvement in answer accuracy",
   "id": "answer-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains",
@@ -76083,7 +76299,7 @@
   "type": "Metric",
   "quote": "a 4.4x improvement in adversarial robustness",
   "id": "adversarial-robustness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023",
@@ -100320,7 +100536,7 @@
   "type": "Concept",
   "quote": "Rationale-driven evidence selection turns the grounding channel into a defense rather than an attack surface.",
   "id": "rationale-driven-evidence-selection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
@@ -100356,7 +100572,7 @@
   "type": "Concept",
   "quote": "one poisoned claim has to survive the rationale-consistency check",
   "id": "rationale-consistency-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",

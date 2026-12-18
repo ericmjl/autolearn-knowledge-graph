@@ -1,0 +1,136 @@
+{
+ "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "889a7017cd014761",
+ "extracted_at": "2026-12-17T20:23:39-05:00",
+ "prompt_tokens": 1454,
+ "completion_tokens": 6450,
+ "reasoning_tokens": 5552,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 325.6,
+ "completion_tokens_all": 6450,
+ "entities": [
+  {
+   "name": "self-evolving agent harnesses",
+   "type": "Concept",
+   "quote": "A controlled evaluation of self-evolving agent harnesses reports that every one of 16 evolved agents gained between one and 15 solved tasks"
+  },
+  {
+   "name": "task coverage",
+   "type": "Metric",
+   "quote": "The study treats task coverage as a changing set, not one scalar score"
+  },
+  {
+   "name": "held-out transfer",
+   "type": "Concept",
+   "quote": "The case uses task coverage and held-out transfer instead of a single aggregate score"
+  },
+  {
+   "name": "single aggregate score",
+   "type": "Metric",
+   "quote": "The case uses task coverage and held-out transfer instead of a single aggregate score"
+  },
+  {
+   "name": "Production admission",
+   "type": "Concept",
+   "quote": "Production admission needs a pinned regression suite and held-out transfer test"
+  },
+  {
+   "name": "regression suite",
+   "type": "Concept",
+   "quote": "Production admission needs a pinned regression suite and held-out transfer test"
+  },
+  {
+   "name": "held-out transfer test",
+   "type": "Concept",
+   "quote": "Production admission needs a pinned regression suite and held-out transfer test"
+  },
+  {
+   "name": "monotonic improvement",
+   "type": "Concept",
+   "quote": "A leaderboard gain or best-parent selection does not ensure monotonic improvement"
+  },
+  {
+   "name": "repeated-run reliability",
+   "type": "Concept",
+   "quote": "some agents improved repeated-run reliability while losing coverage in general tasks"
+  },
+  {
+   "name": "aggregate benchmark gain",
+   "type": "Concept",
+   "quote": "An aggregate benchmark gain conceals per-task losses"
+  },
+  {
+   "name": "per-task losses",
+   "type": "Concept",
+   "quote": "An aggregate benchmark gain conceals per-task losses"
+  },
+  {
+   "name": "leaderboard gain",
+   "type": "Concept",
+   "quote": "A leaderboard gain or best-parent selection does not ensure monotonic improvement"
+  }
+ ],
+ "relations": [
+  {
+   "source": "task coverage",
+   "relation": "contrasts_with",
+   "target": "single aggregate score",
+   "quote": "The case uses task coverage and held-out transfer instead of a single aggregate score",
+   "verifier": "supported",
+   "verifier_reason": "Quote says task coverage is used instead of a single aggregate score."
+  },
+  {
+   "source": "held-out transfer",
+   "relation": "contrasts_with",
+   "target": "single aggregate score",
+   "quote": "The case uses task coverage and held-out transfer instead of a single aggregate score",
+   "verifier": "supported",
+   "verifier_reason": "Quote says held-out transfer is used instead of a single aggregate score."
+  },
+  {
+   "source": "Production admission",
+   "relation": "depends_on",
+   "target": "regression suite",
+   "quote": "Production admission needs a pinned regression suite and held-out transfer test",
+   "verifier": "supported",
+   "verifier_reason": "Quote says production admission needs a pinned regression suite."
+  },
+  {
+   "source": "Production admission",
+   "relation": "depends_on",
+   "target": "held-out transfer test",
+   "quote": "Production admission needs a pinned regression suite and held-out transfer test",
+   "verifier": "supported",
+   "verifier_reason": "Quote says production admission needs a held-out transfer test."
+  },
+  {
+   "source": "aggregate benchmark gain",
+   "relation": "contrasts_with",
+   "target": "per-task losses",
+   "quote": "An aggregate benchmark gain conceals per-task losses",
+   "verifier": "supported",
+   "verifier_reason": "Quote says aggregate benchmark gain conceals per-task losses."
+  },
+  {
+   "source": "leaderboard gain",
+   "relation": "contrasts_with",
+   "target": "monotonic improvement",
+   "quote": "A leaderboard gain or best-parent selection does not ensure monotonic improvement",
+   "verifier": "supported",
+   "verifier_reason": "Quote says leaderboard gain does not ensure monotonic improvement."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

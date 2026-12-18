@@ -1,0 +1,38 @@
+{
+ "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 954,
+ "completion_tokens": 444,
+ "reasoning_tokens": 326,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.8,
+ "completion_tokens_all": 444,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "frozen regression suites",
+   "relation": "contrasts_with",
+   "target": "headline benchmark gains",
+   "verdict": "supported",
+   "reason": "Quote sets frozen regression suites against headline benchmark gains."
+  },
+  {
+   "id": 1,
+   "source": "held-out transfer tests",
+   "relation": "contrasts_with",
+   "target": "headline benchmark gains",
+   "verdict": "supported",
+   "reason": "Quote sets held-out transfer tests against headline benchmark gains."
+  },
+  {
+   "id": 2,
+   "source": "protected behavior",
+   "relation": "contrasts_with",
+   "target": "selected benchmark",
+   "verdict": "supported",
+   "reason": "Quote sets protected behavior against selected benchmark improvement."
+  }
+ ]
+}

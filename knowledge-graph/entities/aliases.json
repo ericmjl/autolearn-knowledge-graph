@@ -14606,7 +14606,9 @@
   "delayed-safety-gate": {
    "name": "delayed safety gate",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "delayed-safety gate"
+   ],
    "status": "auto"
   },
   "seabench": {
@@ -47615,6 +47617,122 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "frozen-regression-suites": {
+   "name": "frozen regression suites",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-transfer-tests": {
+   "name": "held-out transfer tests",
+   "type": "Concept",
+   "aliases": [
+    "held-out transfer test"
+   ],
+   "status": "auto"
+  },
+  "headline-benchmark-gains": {
+   "name": "headline benchmark gains",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-evolved-harness-edits": {
+   "name": "self-evolved harness edits",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coverage-record": {
+   "name": "coverage record",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "irreversible-tool-and-authorization-behaviors": {
+   "name": "irreversible tool and authorization behaviors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "protected-behavior": {
+   "name": "protected behavior",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selected-benchmark": {
+   "name": "selected benchmark",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monotonic-improvement": {
+   "name": "monotonic improvement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "general-task-transfer-comparisons": {
+   "name": "general-task transfer comparisons",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-evolving-agent-harnesses": {
+   "name": "self-evolving agent harnesses",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-coverage": {
+   "name": "task coverage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-transfer": {
+   "name": "held-out transfer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-aggregate-score": {
+   "name": "single aggregate score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-admission": {
+   "name": "Production admission",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "repeated-run-reliability": {
+   "name": "repeated-run reliability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggregate-benchmark-gain": {
+   "name": "aggregate benchmark gain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-task-losses": {
+   "name": "per-task losses",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leaderboard-gain": {
+   "name": "leaderboard gain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -71000,6 +71118,126 @@
    "string": 0.776,
    "cosine": 0.809,
    "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen regression suites",
+   "b": "regression suite",
+   "b_id": "regression-suite",
+   "string": 0.821,
+   "cosine": 0.834,
+   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out transfer tests",
+   "b": "held-out tests",
+   "b_id": "held-out-tests",
+   "string": 0.75,
+   "cosine": 0.939,
+   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "self-evolved harness edits",
+   "b": "self-evolving harnesses",
+   "b_id": "self-evolving-harnesses",
+   "string": 0.809,
+   "cosine": 0.896,
+   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "coverage record",
+   "b": "coverage report",
+   "b_id": "coverage-report",
+   "string": 0.867,
+   "cosine": 0.879,
+   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "protected behavior",
+   "b": "expected behavior",
+   "b_id": "expected-behavior",
+   "string": 0.857,
+   "cosine": 0.747,
+   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "selected benchmark",
+   "b": "expert-curated benchmarks",
+   "b_id": "expert-curated-benchmarks",
+   "string": 0.762,
+   "cosine": 0.806,
+   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "self-evolving agent harnesses",
+   "b": "self-evolving harnesses",
+   "b_id": "self-evolving-harnesses",
+   "string": 0.88,
+   "cosine": 0.923,
+   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task coverage",
+   "b": "actual coverage",
+   "b_id": "actual-coverage",
+   "string": 0.786,
+   "cosine": 0.784,
+   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out transfer",
+   "b": "held-out transfer tests",
+   "b_id": "held-out-transfer-tests",
+   "string": 0.872,
+   "cosine": 0.916,
+   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single aggregate score",
+   "b": "single average score",
+   "b_id": "single-average-score",
+   "string": 0.762,
+   "cosine": 0.886,
+   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Production admission",
+   "b": "production signals",
+   "b_id": "production-signals",
+   "string": 0.757,
+   "cosine": 0.723,
+   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "leaderboard gain",
+   "b": "leaderboard choice",
+   "b_id": "leaderboard-choice",
+   "string": 0.765,
+   "cosine": 0.798,
+   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

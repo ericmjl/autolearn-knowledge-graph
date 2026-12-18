@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1021,
+ "completion_tokens": 679,
+ "reasoning_tokens": 447,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.2,
+ "completion_tokens_all": 679,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "task coverage",
+   "relation": "contrasts_with",
+   "target": "single aggregate score",
+   "verdict": "supported",
+   "reason": "Quote says task coverage is used instead of a single aggregate score."
+  },
+  {
+   "id": 1,
+   "source": "held-out transfer",
+   "relation": "contrasts_with",
+   "target": "single aggregate score",
+   "verdict": "supported",
+   "reason": "Quote says held-out transfer is used instead of a single aggregate score."
+  },
+  {
+   "id": 2,
+   "source": "Production admission",
+   "relation": "depends_on",
+   "target": "regression suite",
+   "verdict": "supported",
+   "reason": "Quote says production admission needs a pinned regression suite."
+  },
+  {
+   "id": 3,
+   "source": "Production admission",
+   "relation": "depends_on",
+   "target": "held-out transfer test",
+   "verdict": "supported",
+   "reason": "Quote says production admission needs a held-out transfer test."
+  },
+  {
+   "id": 4,
+   "source": "aggregate benchmark gain",
+   "relation": "contrasts_with",
+   "target": "per-task losses",
+   "verdict": "supported",
+   "reason": "Quote says aggregate benchmark gain conceals per-task losses."
+  },
+  {
+   "id": 5,
+   "source": "leaderboard gain",
+   "relation": "contrasts_with",
+   "target": "monotonic improvement",
+   "verdict": "supported",
+   "reason": "Quote says leaderboard gain does not ensure monotonic improvement."
+  }
+ ]
+}

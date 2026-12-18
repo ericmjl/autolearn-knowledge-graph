@@ -1,0 +1,133 @@
+{
+ "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "80552006612b46ea",
+ "extracted_at": "2026-12-17T20:25:57-05:00",
+ "prompt_tokens": 1252,
+ "completion_tokens": 3550,
+ "reasoning_tokens": 2586,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 461.3,
+ "completion_tokens_all": 15550,
+ "entities": [
+  {
+   "name": "frozen regression suites",
+   "type": "Concept",
+   "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits."
+  },
+  {
+   "name": "held-out transfer tests",
+   "type": "Concept",
+   "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits."
+  },
+  {
+   "name": "headline benchmark gains",
+   "type": "Concept",
+   "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits."
+  },
+  {
+   "name": "self-evolved harness edits",
+   "type": "Concept",
+   "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits."
+  },
+  {
+   "name": "coverage record",
+   "type": "Concept",
+   "quote": "In the coverage record, each of 16 evolved agents gained between one and 15 newly solved benchmark tasks while losing between two and ten tasks its earlier version had solved"
+  },
+  {
+   "name": "delayed-safety gate",
+   "type": "Concept",
+   "quote": "In the delayed-safety gate, later tasks stay fixed and delayed safety failures get recorded."
+  },
+  {
+   "name": "irreversible tool and authorization behaviors",
+   "type": "Concept",
+   "quote": "A task that passes the selected benchmark can still become a failure on previously passed work, especially irreversible tool and authorization behaviors"
+  },
+  {
+   "name": "protected behavior",
+   "type": "Concept",
+   "quote": "reject any edit that loses protected behavior even when it improves the selected benchmark."
+  },
+  {
+   "name": "selected benchmark",
+   "type": "Concept",
+   "quote": "reject any edit that loses protected behavior even when it improves the selected benchmark."
+  },
+  {
+   "name": "monotonic improvement",
+   "type": "Concept",
+   "quote": "so a leaderboard gain or best-parent choice never ensures monotonic improvement or safety."
+  },
+  {
+   "name": "quality gate",
+   "type": "Concept",
+   "quote": "Per-task losses arrive apart from the quality gate."
+  },
+  {
+   "name": "general-task transfer comparisons",
+   "type": "Concept",
+   "quote": "seven of the eight general-task transfer comparisons lost coverage."
+  }
+ ],
+ "relations": [
+  {
+   "source": "frozen regression suites",
+   "relation": "contrasts_with",
+   "target": "headline benchmark gains",
+   "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets frozen regression suites against headline benchmark gains."
+  },
+  {
+   "source": "held-out transfer tests",
+   "relation": "contrasts_with",
+   "target": "headline benchmark gains",
+   "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets held-out transfer tests against headline benchmark gains."
+  },
+  {
+   "source": "protected behavior",
+   "relation": "contrasts_with",
+   "target": "selected benchmark",
+   "quote": "reject any edit that loses protected behavior even when it improves the selected benchmark.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets protected behavior against selected benchmark improvement."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "per-task losses",
+    "relation": "contrasts_with",
+    "target": "quality gate",
+    "quote": "Per-task losses arrive apart from the quality gate."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "general-task transfer comparisons",
+    "relation": "contrasts_with",
+    "target": "coverage record",
+    "quote": "seven of the eight general-task transfer comparisons lost coverage."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}
