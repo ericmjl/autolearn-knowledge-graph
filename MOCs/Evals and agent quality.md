@@ -277,6 +277,7 @@
 - [[notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia|Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA]]
 - [[notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes|When KPIs quietly erode: metric-drift detection patterns and investigator recipes]]
 - [[notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change|Change-Provenant Supervision: Governing Learned Artifacts Under Policy Change]]
+- [[notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right|Evaluating your evals: how to know the LLM judge is right]]
 
 ## Notes
 
@@ -576,6 +577,7 @@
 - [[drift-thresholds-route-the-shadow-set-intake|Drift thresholds route the shadow-set intake]]
 - [[rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion|Rate-of-change detection and staged response tiers catch quiet metric erosion]]
 - [[graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change|Graph-scoped invalidation cannot certify a learned artifact under authority change]]
+- [[alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving|Alert on kappa, re-validate on a cadence, never on the score moving]]
 
 ## Open questions
 

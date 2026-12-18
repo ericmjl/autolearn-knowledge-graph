@@ -34348,6 +34348,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/size-the-routing-split-from-traffic-samples-and-four-signals.md"
+    },
+    {
+      "id": "raw-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+      "type": "RawArticle",
+      "label": "Evaluating your evals: how to know the LLM judge is right",
+      "title": "Evaluating your evals: how to know the LLM judge is right",
+      "url": "https://loopandretry.github.io/posts/evaluating-your-evals/",
+      "hash_sha256": "f3ded3504159243e",
+      "fetched_at": "2026-12-18T09:02:43Z",
+      "fetch_status": "ok",
+      "domain": "loopandretry.github.io",
+      "path": "raw/evaluating-your-evals-how-to-know-the-llm-judge-is-right.md",
+      "created_at": "2026-12-18T09:19:36Z"
+    },
+    {
+      "id": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+      "type": "SourceNote",
+      "label": "Notes on: Evaluating your evals: how to know the LLM judge is right",
+      "title": "Notes on: Evaluating your evals: how to know the LLM judge is right",
+      "raw": "evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+      "url": "https://loopandretry.github.io/posts/evaluating-your-evals/",
+      "created_at": "2026-12-18T09:03:19Z",
+      "updated_at": "2026-12-18T09:03:19Z",
+      "path": "source-notes/notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right.md"
+    },
+    {
+      "id": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+      "type": "EvergreenNote",
+      "label": "Alert on kappa, re-validate on a cadence, never on the score moving",
+      "title": "Alert on kappa, re-validate on a cadence, never on the score moving",
+      "slug": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+      "inputs": [
+        "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+        "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict"
+      ],
+      "provenance_urls": [
+        "https://loopandretry.github.io/posts/evaluating-your-evals/",
+        "https://arize.com/guides/agent-as-a-judge/",
+        "https://inquiringlines.com/inquiring-lines/can-debugging-skills-be-validated-if-ai-training-degraded-them-first/",
+        "https://www.anthropic.com/research/AI-assistance-coding-skills",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-18T09:15:59Z",
+      "updated_at": "2026-12-18T09:15:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving.md"
     }
   ],
   "edges": [
@@ -52127,6 +52176,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-routing-as-a-cost-reduction-primitive",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-routing-as-a-cost-reduction-primitive",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-drift-detection-inverts-the-eval-budget",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "size-the-routing-split-from-traffic-samples-and-four-signals",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -53120,6 +53239,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
       "target": "raw-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+      "target": "raw-evaluating-your-evals-how-to-know-the-llm-judge-is-right"
     },
     {
       "type": "SUMMARIZES",
@@ -56299,6 +56423,16 @@
       "target": "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it",
       "why": "Note A builds on Note B's skill-atrophy/comprehension claim by adding the METR experienced-engineer trial, perception gaps, and benchmark overstatement.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+      "target": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+      "target": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict"
     },
     {
       "type": "SYNTHESIZES",
@@ -63391,71 +63525,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
-      "target": "p95-latency",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
-      "target": "p95-latency",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-model-routing-as-a-cost-reduction-primitive",
-      "target": "p95-latency",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-model-routing-as-a-cost-reduction-primitive",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
-      "target": "p95-latency",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
-      "target": "p95-latency",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-drift-detection-inverts-the-eval-budget",
-      "target": "p95-latency",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "size-the-routing-split-from-traffic-samples-and-four-signals",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
-      "target": "p95-latency",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
-      "target": "p95-latency",
+      "source": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+      "target": "eval-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
