@@ -125,6 +125,13 @@
   "publication": "ericmjl.github.io",
   "date": "2026-10-14"
  },
+ "agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia": {
+  "title": "Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA",
+  "url": "https://benchmarkingagents.com/for-production-monitoring/",
+  "authors": "Oliver Wakefield-Smith",
+  "publication": "benchmarkingagents.com",
+  "date": "2026-04-21"
+ },
  "agent-context-compaction-cost-measure-summary-drift-before-tokens-saved": {
   "title": "Agent Context Compaction Cost: Measure Summary Drift Before Tokens Saved",
   "url": "https://ai-cost-estimator.com/blog/agent-context-compaction-summary-drift-cost-guide",
