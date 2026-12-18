@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1096,
+ "completion_tokens": 738,
+ "reasoning_tokens": 543,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.0,
+ "completion_tokens_all": 738,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "overlapping windows",
+   "relation": "measured_by",
+   "target": "coefficient of variation",
+   "verdict": "supported",
+   "reason": "Quote says compute coefficient of variation of each overlapping window."
+  },
+  {
+   "id": 1,
+   "source": "weighted baseline",
+   "relation": "improves_on",
+   "target": "single snapshot",
+   "verdict": "supported",
+   "reason": "Quote says weighted baseline replaces a single snapshot."
+  },
+  {
+   "id": 2,
+   "source": "three-band variance sizing",
+   "relation": "part_of",
+   "target": "practical framework",
+   "verdict": "supported",
+   "reason": "Quote lists three-band variance sizing as part of the practical framework."
+  },
+  {
+   "id": 3,
+   "source": "progressive breach thresholds",
+   "relation": "part_of",
+   "target": "practical framework",
+   "verdict": "supported",
+   "reason": "Quote lists progressive breach thresholds within the practical framework."
+  },
+  {
+   "id": 4,
+   "source": "prioritized four-phase investigator checklist",
+   "relation": "part_of",
+   "target": "practical framework",
+   "verdict": "supported",
+   "reason": "Quote lists prioritized four-phase investigator checklist within the framework."
+  }
+ ]
+}

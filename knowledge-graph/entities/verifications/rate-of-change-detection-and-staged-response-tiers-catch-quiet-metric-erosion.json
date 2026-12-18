@@ -1,0 +1,54 @@
+{
+ "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1052,
+ "completion_tokens": 999,
+ "reasoning_tokens": 795,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.0,
+ "completion_tokens_all": 999,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "overlapping windows",
+   "relation": "measured_by",
+   "target": "coefficient of variation",
+   "verdict": "supported",
+   "reason": "Quote says each overlapping window yields a coefficient of variation."
+  },
+  {
+   "id": 1,
+   "source": "rate of change",
+   "relation": "depends_on",
+   "target": "rolling baseline",
+   "verdict": "supported",
+   "reason": "Rate of change is measured in a rolling baseline."
+  },
+  {
+   "id": 2,
+   "source": "progressive thresholds",
+   "relation": "measured_by",
+   "target": "false positives",
+   "verdict": "supported",
+   "reason": "Progressive thresholds are tied to dropping false positives 85%."
+  },
+  {
+   "id": 3,
+   "source": "CRITICAL page",
+   "relation": "depends_on",
+   "target": "rate-of-change trajectory",
+   "verdict": "supported",
+   "reason": "CRITICAL page is actionable only when it follows a rate-of-change trajectory."
+  },
+  {
+   "id": 4,
+   "source": "quiet metric erosion",
+   "relation": "depends_on",
+   "target": "rate of change",
+   "verdict": "co_mention",
+   "reason": "Both appear, but quote does not say erosion depends on rate of change."
+  }
+ ]
+}

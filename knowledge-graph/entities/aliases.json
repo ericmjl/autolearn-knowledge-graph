@@ -34227,7 +34227,9 @@
   "rate-of-change": {
    "name": "rate-of-change",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "rate of change"
+   ],
    "status": "auto"
   },
   "stale-number": {
@@ -47881,6 +47883,102 @@
   "cost-per-correct-answer": {
    "name": "cost-per-correct-answer",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "overlapping-windows": {
+   "name": "overlapping windows",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coefficient-of-variation": {
+   "name": "coefficient of variation",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weighted-baseline": {
+   "name": "weighted baseline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-snapshot": {
+   "name": "single snapshot",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "practical-framework": {
+   "name": "practical framework",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-band-variance-sizing": {
+   "name": "three-band variance sizing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "progressive-breach-thresholds": {
+   "name": "progressive breach thresholds",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prioritized-four-phase-investigator-checklist": {
+   "name": "prioritized four-phase investigator checklist",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "glasaly-article": {
+   "name": "Glasaly article",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quiet-metric-erosion": {
+   "name": "quiet metric erosion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "progressive-thresholds": {
+   "name": "progressive thresholds",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "critical-page": {
+   "name": "CRITICAL page",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rate-of-change-trajectory": {
+   "name": "rate-of-change trajectory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inner-1-sigma-band": {
+   "name": "inner 1-sigma band",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-phase-investigator-checklist": {
+   "name": "four-phase investigator checklist",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "correlation-confirmation": {
+   "name": "correlation confirmation",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -71528,6 +71626,56 @@
    "string": 0.703,
    "cosine": 0.863,
    "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "weighted baseline",
+   "b": "fixed baseline",
+   "b_id": "fixed-baseline",
+   "string": 0.774,
+   "cosine": 0.791,
+   "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single snapshot",
+   "b": "single-shot",
+   "b_id": "single-shot",
+   "string": 0.846,
+   "cosine": 0.854,
+   "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "progressive thresholds",
+   "b": "progressive breach thresholds",
+   "b_id": "progressive-breach-thresholds",
+   "string": 0.857,
+   "cosine": 0.881,
+   "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rate-of-change trajectory",
+   "b": "rate-of-change",
+   "b_id": "rate-of-change",
+   "string": 0.75,
+   "cosine": 0.888,
+   "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "four-phase investigator checklist",
+   "b": "prioritized four-phase investigator checklist",
+   "b_id": "prioritized-four-phase-investigator-checklist",
+   "string": 0.846,
+   "cosine": 0.943,
+   "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

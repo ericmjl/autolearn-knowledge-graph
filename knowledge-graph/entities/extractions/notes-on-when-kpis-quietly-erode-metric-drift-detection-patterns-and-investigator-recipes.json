@@ -1,0 +1,118 @@
+{
+ "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e4e2a4ecf7f9fed1",
+ "extracted_at": "2026-12-18T01:25:06-05:00",
+ "prompt_tokens": 1819,
+ "completion_tokens": 6138,
+ "reasoning_tokens": 5144,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 413.9,
+ "completion_tokens_all": 18138,
+ "entities": [
+  {
+   "name": "overlapping windows",
+   "type": "Method",
+   "quote": "Compare overlapping windows (days 1-30 baseline, days 8-37, days 15-44) and compute the coefficient of variation of each window"
+  },
+  {
+   "name": "coefficient of variation",
+   "type": "Metric",
+   "quote": "compute the coefficient of variation of each window"
+  },
+  {
+   "name": "weighted baseline",
+   "type": "Method",
+   "quote": "A weighted baseline replaces a single snapshot."
+  },
+  {
+   "name": "single snapshot",
+   "type": "Concept",
+   "quote": "A weighted baseline replaces a single snapshot."
+  },
+  {
+   "name": "practical framework",
+   "type": "Concept",
+   "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing, correlated-metric confirmation, tiered alert severities, per-day alert-frequency governance, progressive breach thresholds, and a prioritized four-phase investigator checklist."
+  },
+  {
+   "name": "three-band variance sizing",
+   "type": "Method",
+   "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing"
+  },
+  {
+   "name": "progressive breach thresholds",
+   "type": "Method",
+   "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing, correlated-metric confirmation, tiered alert severities, per-day alert-frequency governance, progressive breach thresholds, and a prioritized four-phase investigator checklist."
+  },
+  {
+   "name": "prioritized four-phase investigator checklist",
+   "type": "Method",
+   "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing, correlated-metric confirmation, tiered alert severities, per-day alert-frequency governance, progressive breach thresholds, and a prioritized four-phase investigator checklist."
+  },
+  {
+   "name": "Glasaly article",
+   "type": "Paper",
+   "quote": "The Glasaly article argues that gradual metric erosion hides between week-over-week alerts"
+  },
+  {
+   "name": "false positives",
+   "type": "Metric",
+   "quote": "cutting false positives 85%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "overlapping windows",
+   "relation": "measured_by",
+   "target": "coefficient of variation",
+   "quote": "Compare overlapping windows (days 1-30 baseline, days 8-37, days 15-44) and compute the coefficient of variation of each window",
+   "verifier": "supported",
+   "verifier_reason": "Quote says compute coefficient of variation of each overlapping window."
+  },
+  {
+   "source": "weighted baseline",
+   "relation": "improves_on",
+   "target": "single snapshot",
+   "quote": "A weighted baseline replaces a single snapshot.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says weighted baseline replaces a single snapshot."
+  },
+  {
+   "source": "three-band variance sizing",
+   "relation": "part_of",
+   "target": "practical framework",
+   "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists three-band variance sizing as part of the practical framework."
+  },
+  {
+   "source": "progressive breach thresholds",
+   "relation": "part_of",
+   "target": "practical framework",
+   "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing, correlated-metric confirmation, tiered alert severities, per-day alert-frequency governance, progressive breach thresholds, and a prioritized four-phase investigator checklist.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists progressive breach thresholds within the practical framework."
+  },
+  {
+   "source": "prioritized four-phase investigator checklist",
+   "relation": "part_of",
+   "target": "practical framework",
+   "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing, correlated-metric confirmation, tiered alert severities, per-day alert-frequency governance, progressive breach thresholds, and a prioritized four-phase investigator checklist.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists prioritized four-phase investigator checklist within the framework."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

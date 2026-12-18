@@ -1,0 +1,129 @@
+{
+ "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cd9a5fe6dc79fc3f",
+ "extracted_at": "2026-12-18T01:20:25-05:00",
+ "prompt_tokens": 1491,
+ "completion_tokens": 4742,
+ "reasoning_tokens": 3869,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 136.8,
+ "completion_tokens_all": 4742,
+ "entities": [
+  {
+   "name": "quiet metric erosion",
+   "type": "Concept",
+   "quote": "Quiet metric erosion survives every week-over-week check"
+  },
+  {
+   "name": "rate of change",
+   "type": "Method",
+   "quote": "detection must measure the rate of change in a rolling baseline"
+  },
+  {
+   "name": "rolling baseline",
+   "type": "Concept",
+   "quote": "detection must measure the rate of change in a rolling baseline"
+  },
+  {
+   "name": "coefficient of variation",
+   "type": "Metric",
+   "quote": "yield a coefficient of variation per window"
+  },
+  {
+   "name": "overlapping windows",
+   "type": "Method",
+   "quote": "overlapping windows (days 1-30 baseline, days 8-37, days 15-44)"
+  },
+  {
+   "name": "progressive thresholds",
+   "type": "Method",
+   "quote": "progressive thresholds (first breach logs internally, second notifies the team lead, third escalates to the operations manager)"
+  },
+  {
+   "name": "false positives",
+   "type": "Metric",
+   "quote": "dropped false positives 85%"
+  },
+  {
+   "name": "CRITICAL page",
+   "type": "Concept",
+   "quote": "a CRITICAL page is only actionable"
+  },
+  {
+   "name": "rate-of-change trajectory",
+   "type": "Concept",
+   "quote": "a rate-of-change trajectory"
+  },
+  {
+   "name": "inner 1-sigma band",
+   "type": "Concept",
+   "quote": "Three consecutive periods outside the inner 1-sigma band (68% of values)"
+  },
+  {
+   "name": "four-phase investigator checklist",
+   "type": "Method",
+   "quote": "a four-phase investigator checklist"
+  },
+  {
+   "name": "correlation confirmation",
+   "type": "Method",
+   "quote": "correlation confirmation (conversion rising alongside average order value"
+  }
+ ],
+ "relations": [
+  {
+   "source": "overlapping windows",
+   "relation": "measured_by",
+   "target": "coefficient of variation",
+   "quote": "overlapping windows (days 1-30 baseline, days 8-37, days 15-44) yield a coefficient of variation per window",
+   "verifier": "supported",
+   "verifier_reason": "Quote says each overlapping window yields a coefficient of variation."
+  },
+  {
+   "source": "rate of change",
+   "relation": "depends_on",
+   "target": "rolling baseline",
+   "quote": "detection must measure the rate of change in a rolling baseline",
+   "verifier": "supported",
+   "verifier_reason": "Rate of change is measured in a rolling baseline."
+  },
+  {
+   "source": "progressive thresholds",
+   "relation": "measured_by",
+   "target": "false positives",
+   "quote": "cut its daily alerts from 47 to 6 with progressive thresholds (first breach logs internally, second notifies the team lead, third escalates to the operations manager) dropped false positives 85%",
+   "verifier": "supported",
+   "verifier_reason": "Progressive thresholds are tied to dropping false positives 85%."
+  },
+  {
+   "source": "CRITICAL page",
+   "relation": "depends_on",
+   "target": "rate-of-change trajectory",
+   "quote": "a CRITICAL page is only actionable when it follows a rate-of-change trajectory, a correlation check, and a holdout validation",
+   "verifier": "supported",
+   "verifier_reason": "CRITICAL page is actionable only when it follows a rate-of-change trajectory."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "quiet metric erosion",
+   "relation": "depends_on",
+   "target": "rate of change",
+   "quote": "Quiet metric erosion survives every week-over-week check, so detection must measure the rate of change in a rolling baseline",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear, but quote does not say erosion depends on rate of change."
+  }
+ ]
+}

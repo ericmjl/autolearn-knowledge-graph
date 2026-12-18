@@ -16665,7 +16665,7 @@
   "type": "Concept",
   "quote": "Drift thresholds route the shadow-set intake",
   "id": "threshold-drift",
-  "how": "auto-merge string=1.00 cos=0.95"
+  "how": "alias"
  },
  {
   "note": "drift-thresholds-route-the-shadow-set-intake",
@@ -16674,7 +16674,7 @@
   "type": "Concept",
   "quote": "Drift thresholds route the shadow-set intake",
   "id": "shadow-set-intake",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-thresholds-route-the-shadow-set-intake",
@@ -16692,7 +16692,7 @@
   "type": "Concept",
   "quote": "output drift fires from 20-50 fixed canary prompts run weekly with response length, refusal rate, and LLM-judge score tracked",
   "id": "output-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-thresholds-route-the-shadow-set-intake",
@@ -16710,7 +16710,7 @@
   "type": "Metric",
   "quote": "input drift fires when the cosine distance between rolling 7-day embedding centroids exceeds 0.05-0.10",
   "id": "cosine-distance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-thresholds-route-the-shadow-set-intake",
@@ -16719,7 +16719,7 @@
   "type": "Metric",
   "quote": "output drift fires from 20-50 fixed canary prompts run weekly with response length, refusal rate, and LLM-judge score tracked",
   "id": "llm-judge-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-thresholds-route-the-shadow-set-intake",
@@ -16728,7 +16728,7 @@
   "type": "Metric",
   "quote": "quality regression fires on a 5% relative drop in mean faithfulness against the previous 7 days",
   "id": "mean-faithfulness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-thresholds-route-the-shadow-set-intake",
@@ -16746,7 +16746,7 @@
   "type": "Method",
   "quote": "Canary replay separates model-side change from input-side change, and centroid cosine separates the reverse",
   "id": "centroid-cosine",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-thresholds-route-the-shadow-set-intake",
@@ -16755,7 +16755,7 @@
   "type": "Method",
   "quote": "A well-weighted 2% sample out-signals a random 5% sample.",
   "id": "random-5-sample",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-thresholds-route-the-shadow-set-intake",
@@ -16764,7 +16764,7 @@
   "type": "Dataset",
   "quote": "Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA",
   "id": "agentbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-thresholds-route-the-shadow-set-intake",
@@ -32289,7 +32289,7 @@
   "type": "Method",
   "quote": "Maintain 20-50 fixed canary prompts from the golden dataset",
   "id": "canary-prompts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
@@ -32307,7 +32307,7 @@
   "type": "Metric",
   "quote": "Cost-per-correct-answer rewards cheap accuracy",
   "id": "cost-per-correct-answer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
@@ -90936,6 +90936,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+  "kind": "source-note",
+  "surface": "overlapping windows",
+  "type": "Method",
+  "quote": "Compare overlapping windows (days 1-30 baseline, days 8-37, days 15-44) and compute the coefficient of variation of each window",
+  "id": "overlapping-windows",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+  "kind": "source-note",
+  "surface": "coefficient of variation",
+  "type": "Metric",
+  "quote": "compute the coefficient of variation of each window",
+  "id": "coefficient-of-variation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+  "kind": "source-note",
+  "surface": "weighted baseline",
+  "type": "Method",
+  "quote": "A weighted baseline replaces a single snapshot.",
+  "id": "weighted-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+  "kind": "source-note",
+  "surface": "single snapshot",
+  "type": "Concept",
+  "quote": "A weighted baseline replaces a single snapshot.",
+  "id": "single-snapshot",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+  "kind": "source-note",
+  "surface": "practical framework",
+  "type": "Concept",
+  "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing, correlated-metric confirmation, tiered alert severities, per-day alert-frequency governance, progressive breach thresholds, and a prioritized four-phase investigator checklist.",
+  "id": "practical-framework",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+  "kind": "source-note",
+  "surface": "three-band variance sizing",
+  "type": "Method",
+  "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing",
+  "id": "three-band-variance-sizing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+  "kind": "source-note",
+  "surface": "progressive breach thresholds",
+  "type": "Method",
+  "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing, correlated-metric confirmation, tiered alert severities, per-day alert-frequency governance, progressive breach thresholds, and a prioritized four-phase investigator checklist.",
+  "id": "progressive-breach-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+  "kind": "source-note",
+  "surface": "prioritized four-phase investigator checklist",
+  "type": "Method",
+  "quote": "Its practical framework pairs rolling-window coefficient of variation with weighted baselines, three-band variance sizing, correlated-metric confirmation, tiered alert severities, per-day alert-frequency governance, progressive breach thresholds, and a prioritized four-phase investigator checklist.",
+  "id": "prioritized-four-phase-investigator-checklist",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+  "kind": "source-note",
+  "surface": "Glasaly article",
+  "type": "Paper",
+  "quote": "The Glasaly article argues that gradual metric erosion hides between week-over-week alerts",
+  "id": "glasaly-article",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+  "kind": "source-note",
+  "surface": "false positives",
+  "type": "Metric",
+  "quote": "cutting false positives 85%",
+  "id": "false-positives",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
   "kind": "source-note",
   "surface": "Reward hacking",
@@ -100969,6 +101059,114 @@
   "quote": "The junior-versus-experienced asymmetry in the sampled slowdown note survives in the RCT arm",
   "id": "rct-arm",
   "how": "alias"
+ },
+ {
+  "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+  "kind": "evergreen",
+  "surface": "quiet metric erosion",
+  "type": "Concept",
+  "quote": "Quiet metric erosion survives every week-over-week check",
+  "id": "quiet-metric-erosion",
+  "how": "new"
+ },
+ {
+  "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+  "kind": "evergreen",
+  "surface": "rate of change",
+  "type": "Method",
+  "quote": "detection must measure the rate of change in a rolling baseline",
+  "id": "rate-of-change",
+  "how": "alias"
+ },
+ {
+  "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+  "kind": "evergreen",
+  "surface": "rolling baseline",
+  "type": "Concept",
+  "quote": "detection must measure the rate of change in a rolling baseline",
+  "id": "rolling-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+  "kind": "evergreen",
+  "surface": "coefficient of variation",
+  "type": "Metric",
+  "quote": "yield a coefficient of variation per window",
+  "id": "coefficient-of-variation",
+  "how": "alias"
+ },
+ {
+  "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+  "kind": "evergreen",
+  "surface": "overlapping windows",
+  "type": "Method",
+  "quote": "overlapping windows (days 1-30 baseline, days 8-37, days 15-44)",
+  "id": "overlapping-windows",
+  "how": "alias"
+ },
+ {
+  "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+  "kind": "evergreen",
+  "surface": "progressive thresholds",
+  "type": "Method",
+  "quote": "progressive thresholds (first breach logs internally, second notifies the team lead, third escalates to the operations manager)",
+  "id": "progressive-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+  "kind": "evergreen",
+  "surface": "false positives",
+  "type": "Metric",
+  "quote": "dropped false positives 85%",
+  "id": "false-positives",
+  "how": "alias"
+ },
+ {
+  "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+  "kind": "evergreen",
+  "surface": "CRITICAL page",
+  "type": "Concept",
+  "quote": "a CRITICAL page is only actionable",
+  "id": "critical-page",
+  "how": "new"
+ },
+ {
+  "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+  "kind": "evergreen",
+  "surface": "rate-of-change trajectory",
+  "type": "Concept",
+  "quote": "a rate-of-change trajectory",
+  "id": "rate-of-change-trajectory",
+  "how": "new"
+ },
+ {
+  "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+  "kind": "evergreen",
+  "surface": "inner 1-sigma band",
+  "type": "Concept",
+  "quote": "Three consecutive periods outside the inner 1-sigma band (68% of values)",
+  "id": "inner-1-sigma-band",
+  "how": "new"
+ },
+ {
+  "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+  "kind": "evergreen",
+  "surface": "four-phase investigator checklist",
+  "type": "Method",
+  "quote": "a four-phase investigator checklist",
+  "id": "four-phase-investigator-checklist",
+  "how": "new"
+ },
+ {
+  "note": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+  "kind": "evergreen",
+  "surface": "correlation confirmation",
+  "type": "Method",
+  "quote": "correlation confirmation (conversion rising alongside average order value",
+  "id": "correlation-confirmation",
+  "how": "new"
  },
  {
   "note": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
