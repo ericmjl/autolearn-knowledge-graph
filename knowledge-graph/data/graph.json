@@ -34450,6 +34450,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking.md"
+    },
+    {
+      "id": "raw-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+      "type": "RawArticle",
+      "label": "Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
+      "title": "Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
+      "url": "https://www.techscience.com/cmc/online/detail/28681",
+      "hash_sha256": "4e783a6c72cab577",
+      "fetched_at": "2026-12-18T11:01:54Z",
+      "fetch_status": "ok",
+      "domain": "www.techscience.com",
+      "path": "raw/sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context.md",
+      "created_at": "2026-12-18T11:14:46Z"
+    },
+    {
+      "id": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+      "type": "SourceNote",
+      "label": "Notes on: Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
+      "title": "Notes on: Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
+      "raw": "sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+      "url": "https://www.techscience.com/cmc/online/detail/28681",
+      "created_at": "2026-12-18T11:02:30Z",
+      "updated_at": "2026-12-18T11:02:30Z",
+      "path": "source-notes/notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context.md"
+    },
+    {
+      "id": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+      "type": "EvergreenNote",
+      "label": "A calibrated set-level gate trades coverage for reliability",
+      "title": "A calibrated set-level gate trades coverage for reliability",
+      "slug": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+      "inputs": [
+        "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+        "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval"
+      ],
+      "provenance_urls": [
+        "https://www.techscience.com/cmc/online/detail/28681",
+        "https://en.wikipedia.org/wiki/Rag",
+        "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-18T11:11:09Z",
+      "updated_at": "2026-12-18T11:11:09Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-calibrated-set-level-gate-trades-coverage-for-reliability.md"
     }
   ],
   "edges": [
@@ -52306,6 +52354,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -54772,6 +54841,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+      "target": "raw-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval",
       "target": "raw-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval"
     },
@@ -55412,6 +55486,16 @@
       "target": "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
       "why": "Note A builds on Note B's calibration/re-calibration loop and adds the versioned golden-set refresh cycle, drift dashboard, and saturation/anchor/rolling/challenge-pool machinery.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+      "target": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+      "target": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval"
     },
     {
       "type": "SYNTHESIZES",
@@ -63600,22 +63684,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run",
-      "target": "chain-of-thought",
+      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run",
-      "target": "tool-use",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
-      "target": "tool-results",
+      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
+      "target": "retrieval-augmented-generation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

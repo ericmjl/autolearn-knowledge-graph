@@ -69,6 +69,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval|EvidentialRAG: Quantifying and Mitigating Information Conflict in Multi-Source Retrieval-Augmented Generation via Evidential Deep Learning]]
 - [[notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention|The Map of Misbelief: Tracing Intrinsic and Extrinsic Hallucinations Through Attention Patterns]]
 - [[notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains|Ranking Free RAG: Replacing Re-ranking with Selection in RAG for Sensitive Domains]]
+- [[notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context|Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation]]
 
 ## Notes
 

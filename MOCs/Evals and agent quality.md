@@ -578,6 +578,7 @@
 - [[rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion|Rate-of-change detection and staged response tiers catch quiet metric erosion]]
 - [[graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change|Graph-scoped invalidation cannot certify a learned artifact under authority change]]
 - [[alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving|Alert on kappa, re-validate on a cadence, never on the score moving]]
+- [[a-calibrated-set-level-gate-trades-coverage-for-reliability|A calibrated set-level gate trades coverage for reliability]]
 
 ## Open questions
 
