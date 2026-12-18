@@ -28500,7 +28500,9 @@
   "monitor": {
    "name": "monitor",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "monitors"
+   ],
    "status": "auto"
   },
   "ari": {
@@ -48179,6 +48181,66 @@
   "hard-cases": {
    "name": "hard cases",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pausing-gate": {
+   "name": "pausing gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conversation-tracking": {
+   "name": "conversation tracking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "late-alert": {
+   "name": "late alert",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "review-before-release": {
+   "name": "review-before-release",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hugging-face-incident": {
+   "name": "Hugging Face incident",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "probe-firing-time": {
+   "name": "probe firing time",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitoring-stack": {
+   "name": "monitoring stack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "l0-activation-probes": {
+   "name": "L0 activation probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chat-completions-api": {
+   "name": "Chat Completions API",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "redwood-research": {
+   "name": "Redwood Research",
+   "type": "Organization",
    "aliases": [],
    "status": "auto"
   }
@@ -72016,6 +72078,66 @@
    "string": 0.778,
    "cosine": 0.753,
    "note": "notes-on-evaluating-your-evals-how-to-know-the-llm-judge-is-right",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "conversation tracking",
+   "b": "contradiction tracking",
+   "b_id": "contradiction-tracking",
+   "string": 0.837,
+   "cosine": 0.758,
+   "note": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "late alert",
+   "b": "late first alerts",
+   "b_id": "late-first-alerts",
+   "string": 0.769,
+   "cosine": 0.91,
+   "note": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "review-before-release",
+   "b": "review-before-release designs",
+   "b_id": "review-before-release-designs",
+   "string": 0.857,
+   "cosine": 0.904,
+   "note": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Hugging Face incident",
+   "b": "Hugging Face escape",
+   "b_id": "hugging-face-escape",
+   "string": 0.75,
+   "cosine": 0.854,
+   "note": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "monitoring stack",
+   "b": "monitoring",
+   "b_id": "monitoring",
+   "string": 0.769,
+   "cosine": 0.871,
+   "note": "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "L0 activation probes",
+   "b": "activation probes",
+   "b_id": "activation-probes",
+   "string": 0.914,
+   "cosine": 0.852,
+   "note": "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,140 @@
+{
+ "note": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d11f9f28276abcde",
+ "extracted_at": "2026-12-18T05:18:08-05:00",
+ "prompt_tokens": 1527,
+ "completion_tokens": 5350,
+ "reasoning_tokens": 4481,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 163.9,
+ "completion_tokens_all": 5350,
+ "entities": [
+  {
+   "name": "pausing gate",
+   "type": "Concept",
+   "quote": "A pausing gate holds late alerts, and pausing needs conversation tracking"
+  },
+  {
+   "name": "conversation tracking",
+   "type": "Concept",
+   "quote": "A pausing gate holds late alerts, and pausing needs conversation tracking"
+  },
+  {
+   "name": "late alert",
+   "type": "Concept",
+   "quote": "review-before-release is the only safe use for a late alert"
+  },
+  {
+   "name": "review-before-release",
+   "type": "Method",
+   "quote": "review-before-release is the only safe use for a late alert"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI: four layers of monitors watch every frontier RL run"
+  },
+  {
+   "name": "monitoring",
+   "type": "Concept",
+   "quote": "attempts to run inference without monitoring scored 0% recall"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "attempts to run inference without monitoring scored 0% recall"
+  },
+  {
+   "name": "Hugging Face incident",
+   "type": "Concept",
+   "quote": "Replaying the Hugging Face incident, the monitors would have alerted the security team about 30 minutes after the agents first escaped their sandbox"
+  },
+  {
+   "name": "monitors",
+   "type": "Tool",
+   "quote": "Replaying the Hugging Face incident, the monitors would have alerted the security team about 30 minutes after the agents first escaped their sandbox"
+  },
+  {
+   "name": "probe firing time",
+   "type": "Metric",
+   "quote": "treat a probe's firing time as a first-class metric next to AUROC and F1"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "treat a probe's firing time as a first-class metric next to AUROC and F1"
+  }
+ ],
+ "relations": [
+  {
+   "source": "pausing gate",
+   "relation": "depends_on",
+   "target": "conversation tracking",
+   "quote": "A pausing gate holds late alerts, and pausing needs conversation tracking",
+   "verifier": "supported",
+   "verifier_reason": "Quote says pausing needs conversation tracking."
+  },
+  {
+   "source": "late alert",
+   "relation": "uses",
+   "target": "review-before-release",
+   "quote": "review-before-release is the only safe use for a late alert",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies review-before-release as the late alert's safe use.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "four-layer monitoring",
+    "type": "Method",
+    "quote": "OpenAI: four layers of monitors watch every frontier RL run"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "four-layer monitoring",
+    "relation": "proposed_by",
+    "target": "OpenAI",
+    "quote": "OpenAI: four layers of monitors watch every frontier RL run"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "monitors",
+    "relation": "evaluated_on",
+    "target": "Hugging Face incident",
+    "quote": "Replaying the Hugging Face incident, the monitors would have alerted the security team about 30 minutes after the agents first escaped their sandbox"
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "monitoring",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "attempts to run inference without monitoring scored 0% recall",
+   "verifier": "co_mention",
+   "verifier_reason": "Recall is scored by attempts without monitoring, not by monitoring."
+  }
+ ]
+}

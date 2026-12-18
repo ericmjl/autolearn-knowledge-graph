@@ -1,0 +1,38 @@
+{
+ "note": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 911,
+ "completion_tokens": 422,
+ "reasoning_tokens": 299,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.0,
+ "completion_tokens_all": 422,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "pausing gate",
+   "relation": "depends_on",
+   "target": "conversation tracking",
+   "verdict": "supported",
+   "reason": "Quote says pausing needs conversation tracking."
+  },
+  {
+   "id": 1,
+   "source": "late alert",
+   "relation": "uses",
+   "target": "review-before-release",
+   "verdict": "supported",
+   "reason": "Quote identifies review-before-release as the late alert's safe use."
+  },
+  {
+   "id": 2,
+   "source": "monitoring",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "co_mention",
+   "reason": "Recall is scored by attempts without monitoring, not by monitoring."
+  }
+ ]
+}

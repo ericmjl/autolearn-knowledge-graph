@@ -1,0 +1,117 @@
+{
+ "note": "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "36d32c3605f1edef",
+ "extracted_at": "2026-12-18T05:18:51-05:00",
+ "prompt_tokens": 1818,
+ "completion_tokens": 7215,
+ "reasoning_tokens": 6502,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 207.3,
+ "completion_tokens_all": 7215,
+ "entities": [
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI describes how it watches frontier models for misalignment in training, evaluation, and internal use"
+  },
+  {
+   "name": "monitoring stack",
+   "type": "Concept",
+   "quote": "The monitoring stack was independently red-teamed"
+  },
+  {
+   "name": "L0 activation probes",
+   "type": "Method",
+   "quote": "L0 activation probes are lightweight classifiers tuned for high recall"
+  },
+  {
+   "name": "model-based reviewer",
+   "type": "Method",
+   "quote": "L1 is a model-based reviewer reading the conversation, chain of thought, and tool use for deception"
+  },
+  {
+   "name": "investigative agents",
+   "type": "Method",
+   "quote": "L2 runs investigative agents, one for security and one for alignment"
+  },
+  {
+   "name": "Hugging Face incident",
+   "type": "Concept",
+   "quote": "The stack was prompted by the Hugging Face incident"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "all internal Codex traffic"
+  },
+  {
+   "name": "Responses API",
+   "type": "Tool",
+   "quote": "tool-using Responses API requests are monitored"
+  },
+  {
+   "name": "Chat Completions API",
+   "type": "Tool",
+   "quote": "Chat Completions API requests are not"
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR and Redwood Research red-teamed the monitoring stack"
+  },
+  {
+   "name": "Redwood Research",
+   "type": "Organization",
+   "quote": "METR and Redwood Research red-teamed the monitoring stack"
+  },
+  {
+   "name": "GPT-6 Astra",
+   "type": "Tool",
+   "quote": "Coverage applies to models at least as capable as GPT-6 Astra"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Responses API",
+   "relation": "contrasts_with",
+   "target": "Chat Completions API",
+   "quote": "Externally, tool-using Responses API requests are monitored while Chat Completions API requests are not",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two APIs against each other: one monitored, the other not."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "METR",
+    "relation": "evaluated_on",
+    "target": "monitoring stack",
+    "quote": "METR and Redwood Research red-teamed the monitoring stack for three weeks starting in July 2026"
+   },
+   "reason": "evaluated_on target is Concept"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Redwood Research",
+    "relation": "evaluated_on",
+    "target": "monitoring stack",
+    "quote": "METR and Redwood Research red-teamed the monitoring stack for three weeks starting in July 2026"
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

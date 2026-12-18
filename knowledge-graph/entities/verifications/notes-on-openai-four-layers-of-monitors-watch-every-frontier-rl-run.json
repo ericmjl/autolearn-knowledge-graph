@@ -1,0 +1,22 @@
+{
+ "note": "notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 858,
+ "completion_tokens": 161,
+ "reasoning_tokens": 107,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 4.9,
+ "completion_tokens_all": 161,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Responses API",
+   "relation": "contrasts_with",
+   "target": "Chat Completions API",
+   "verdict": "supported",
+   "reason": "Quote sets the two APIs against each other: one monitored, the other not."
+  }
+ ]
+}
