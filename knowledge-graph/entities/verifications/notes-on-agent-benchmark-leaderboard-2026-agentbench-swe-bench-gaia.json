@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 999,
+ "completion_tokens": 608,
+ "reasoning_tokens": 423,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.2,
+ "completion_tokens_all": 608,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "offline eval",
+   "relation": "contrasts_with",
+   "target": "online monitoring",
+   "verdict": "supported",
+   "reason": "Quote sets offline eval and online monitoring against each other."
+  },
+  {
+   "id": 1,
+   "source": "input drift",
+   "relation": "measured_by",
+   "target": "cosine distance",
+   "verdict": "supported",
+   "reason": "Alerts fire based on consecutive centroid cosine distance threshold."
+  },
+  {
+   "id": 2,
+   "source": "canary prompts",
+   "relation": "depends_on",
+   "target": "golden dataset",
+   "verdict": "supported",
+   "reason": "Canary prompts are maintained from the golden dataset."
+  },
+  {
+   "id": 3,
+   "source": "cost-per-correct-answer",
+   "relation": "depends_on",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Formula is accuracy divided by cost per call."
+  },
+  {
+   "id": 4,
+   "source": "output drift",
+   "relation": "uses",
+   "target": "canary prompts",
+   "verdict": "supported",
+   "reason": "Output drift is caught with fixed canary prompts."
+  }
+ ]
+}

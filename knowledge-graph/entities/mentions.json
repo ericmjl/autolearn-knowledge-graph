@@ -16659,6 +16659,132 @@
   "how": "alias"
  },
  {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "Drift thresholds",
+  "type": "Concept",
+  "quote": "Drift thresholds route the shadow-set intake",
+  "id": "threshold-drift",
+  "how": "auto-merge string=1.00 cos=0.95"
+ },
+ {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "shadow-set intake",
+  "type": "Concept",
+  "quote": "Drift thresholds route the shadow-set intake",
+  "id": "shadow-set-intake",
+  "how": "new"
+ },
+ {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "input drift",
+  "type": "Concept",
+  "quote": "input drift fires when the cosine distance between rolling 7-day embedding centroids exceeds 0.05-0.10",
+  "id": "input-drift",
+  "how": "alias"
+ },
+ {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "output drift",
+  "type": "Concept",
+  "quote": "output drift fires from 20-50 fixed canary prompts run weekly with response length, refusal rate, and LLM-judge score tracked",
+  "id": "output-drift",
+  "how": "new"
+ },
+ {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "quality regression",
+  "type": "Concept",
+  "quote": "quality regression fires on a 5% relative drop in mean faithfulness against the previous 7 days",
+  "id": "quality-regressions",
+  "how": "alias"
+ },
+ {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "cosine distance",
+  "type": "Metric",
+  "quote": "input drift fires when the cosine distance between rolling 7-day embedding centroids exceeds 0.05-0.10",
+  "id": "cosine-distance",
+  "how": "new"
+ },
+ {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "LLM-judge score",
+  "type": "Metric",
+  "quote": "output drift fires from 20-50 fixed canary prompts run weekly with response length, refusal rate, and LLM-judge score tracked",
+  "id": "llm-judge-score",
+  "how": "new"
+ },
+ {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "mean faithfulness",
+  "type": "Metric",
+  "quote": "quality regression fires on a 5% relative drop in mean faithfulness against the previous 7 days",
+  "id": "mean-faithfulness",
+  "how": "new"
+ },
+ {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "canary replay",
+  "type": "Method",
+  "quote": "Canary replay separates model-side change from input-side change, and centroid cosine separates the reverse",
+  "id": "canary-replay",
+  "how": "alias"
+ },
+ {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "centroid cosine",
+  "type": "Method",
+  "quote": "Canary replay separates model-side change from input-side change, and centroid cosine separates the reverse",
+  "id": "centroid-cosine",
+  "how": "new"
+ },
+ {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "random 5% sample",
+  "type": "Method",
+  "quote": "A well-weighted 2% sample out-signals a random 5% sample.",
+  "id": "random-5-sample",
+  "how": "new"
+ },
+ {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "AgentBench",
+  "type": "Dataset",
+  "quote": "Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA",
+  "id": "agentbench",
+  "how": "new"
+ },
+ {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "SWE-bench",
+  "type": "Dataset",
+  "quote": "Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "drift-thresholds-route-the-shadow-set-intake",
+  "kind": "evergreen",
+  "surface": "GAIA",
+  "type": "Dataset",
+  "quote": "Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA",
+  "id": "gaia",
+  "how": "alias"
+ },
+ {
   "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
   "kind": "evergreen",
   "surface": "fixed baseline",
@@ -30624,7 +30750,7 @@
   "type": "Tool",
   "quote": "FrontierHarness Eval v1.1 ran 22 harness configurations across 5 models on 62 terminal tasks, 4 attempts each, 27,280 runs and 83 billion tokens.",
   "id": "frontierharness-eval-v1.1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
@@ -30687,7 +30813,7 @@
   "type": "Concept",
   "quote": "steps did, at plus 0.51",
   "id": "steps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
@@ -30705,7 +30831,7 @@
   "type": "Metric",
   "quote": "the mean rank correlation is 0.71 within one model but only 0.26 across two models",
   "id": "mean-rank-correlation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
@@ -30714,7 +30840,7 @@
   "type": "Concept",
   "quote": "The authors argue for benchmarking harness-plus-model pairs on one's own tasks",
   "id": "harness-plus-model-pairs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-5-21-an-agent-transcript-is-not-a-log",
@@ -32100,6 +32226,114 @@
   "type": "Concept",
   "quote": "produced evaluations comparable to the human evaluation baseline",
   "id": "human-evaluation-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+  "kind": "source-note",
+  "surface": "offline eval",
+  "type": "Concept",
+  "quote": "Offline eval runs against a fixed, versioned dataset before shipping",
+  "id": "offline-evals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+  "kind": "source-note",
+  "surface": "online monitoring",
+  "type": "Concept",
+  "quote": "online monitoring runs continuously against a sample of live production traffic",
+  "id": "online-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "LLM-as-judge quality on sampled traces",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+  "kind": "source-note",
+  "surface": "faithfulness",
+  "type": "Concept",
+  "quote": "A 5% relative drop in mean faithfulness over 7 days is a regression signal",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+  "kind": "source-note",
+  "surface": "cosine distance",
+  "type": "Metric",
+  "quote": "cosine distance between consecutive centroids exceeds a threshold of 0.05-0.10",
+  "id": "cosine-distance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+  "kind": "source-note",
+  "surface": "input drift",
+  "type": "Concept",
+  "quote": "Input drift alerts fire when consecutive centroid cosine distance exceeds 0.05-0.10",
+  "id": "input-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+  "kind": "source-note",
+  "surface": "canary prompts",
+  "type": "Method",
+  "quote": "Maintain 20-50 fixed canary prompts from the golden dataset",
+  "id": "canary-prompts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+  "kind": "source-note",
+  "surface": "golden dataset",
+  "type": "Dataset",
+  "quote": "from the golden dataset",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+  "kind": "source-note",
+  "surface": "cost-per-correct-answer",
+  "type": "Metric",
+  "quote": "Cost-per-correct-answer rewards cheap accuracy",
+  "id": "cost-per-correct-answer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "The formula is accuracy divided by cost per call",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+  "kind": "source-note",
+  "surface": "p99",
+  "type": "Metric",
+  "quote": "an average 800ms model that hits 10s p99 is worse than it appears on the median",
+  "id": "p99",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+  "kind": "source-note",
+  "surface": "output drift",
+  "type": "Concept",
+  "quote": "Output drift is caught with fixed canary prompts run weekly",
+  "id": "output-drift",
   "how": "alias"
  },
  {
@@ -108825,7 +109059,7 @@
   "type": "Concept",
   "quote": "mini-SWE-agent, with the smallest first request at 882 tokens, still ranked seventeenth of twenty-two at 38 steps per pass.",
   "id": "steps-per-pass",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
@@ -108843,7 +109077,7 @@
   "type": "Metric",
   "quote": "count review minutes and rework rate per pull request",
   "id": "rework-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",

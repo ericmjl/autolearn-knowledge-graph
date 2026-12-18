@@ -1,0 +1,46 @@
+{
+ "note": "drift-thresholds-route-the-shadow-set-intake",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 994,
+ "completion_tokens": 822,
+ "reasoning_tokens": 663,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.9,
+ "completion_tokens_all": 822,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "input drift",
+   "relation": "depends_on",
+   "target": "cosine distance",
+   "verdict": "supported",
+   "reason": "Input drift fires based on cosine distance threshold."
+  },
+  {
+   "id": 1,
+   "source": "output drift",
+   "relation": "measured_by",
+   "target": "LLM-judge score",
+   "verdict": "supported",
+   "reason": "LLM-judge score is tracked as an output-drift signal."
+  },
+  {
+   "id": 2,
+   "source": "quality regression",
+   "relation": "measured_by",
+   "target": "mean faithfulness",
+   "verdict": "supported",
+   "reason": "Quality regression fires on a drop in mean faithfulness."
+  },
+  {
+   "id": 3,
+   "source": "canary replay",
+   "relation": "contrasts_with",
+   "target": "centroid cosine",
+   "verdict": "supported",
+   "reason": "Quote sets canary replay and centroid cosine as opposite separations."
+  }
+ ]
+}

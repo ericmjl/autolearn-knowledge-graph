@@ -1,0 +1,130 @@
+{
+ "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7736c1bdeaab5078",
+ "extracted_at": "2026-12-18T00:19:50-05:00",
+ "prompt_tokens": 1650,
+ "completion_tokens": 4647,
+ "reasoning_tokens": 3826,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 150.7,
+ "completion_tokens_all": 4647,
+ "entities": [
+  {
+   "name": "offline eval",
+   "type": "Concept",
+   "quote": "Offline eval runs against a fixed, versioned dataset before shipping"
+  },
+  {
+   "name": "online monitoring",
+   "type": "Concept",
+   "quote": "online monitoring runs continuously against a sample of live production traffic"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "LLM-as-judge quality on sampled traces"
+  },
+  {
+   "name": "faithfulness",
+   "type": "Concept",
+   "quote": "A 5% relative drop in mean faithfulness over 7 days is a regression signal"
+  },
+  {
+   "name": "cosine distance",
+   "type": "Metric",
+   "quote": "cosine distance between consecutive centroids exceeds a threshold of 0.05-0.10"
+  },
+  {
+   "name": "input drift",
+   "type": "Concept",
+   "quote": "Input drift alerts fire when consecutive centroid cosine distance exceeds 0.05-0.10"
+  },
+  {
+   "name": "canary prompts",
+   "type": "Method",
+   "quote": "Maintain 20-50 fixed canary prompts from the golden dataset"
+  },
+  {
+   "name": "golden dataset",
+   "type": "Dataset",
+   "quote": "from the golden dataset"
+  },
+  {
+   "name": "cost-per-correct-answer",
+   "type": "Metric",
+   "quote": "Cost-per-correct-answer rewards cheap accuracy"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "The formula is accuracy divided by cost per call"
+  },
+  {
+   "name": "p99",
+   "type": "Metric",
+   "quote": "an average 800ms model that hits 10s p99 is worse than it appears on the median"
+  },
+  {
+   "name": "output drift",
+   "type": "Concept",
+   "quote": "Output drift is caught with fixed canary prompts run weekly"
+  }
+ ],
+ "relations": [
+  {
+   "source": "offline eval",
+   "relation": "contrasts_with",
+   "target": "online monitoring",
+   "quote": "Offline eval runs against a fixed, versioned dataset before shipping; online monitoring runs continuously against a sample of live production traffic",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets offline eval and online monitoring against each other."
+  },
+  {
+   "source": "input drift",
+   "relation": "measured_by",
+   "target": "cosine distance",
+   "quote": "Input drift alerts fire when consecutive centroid cosine distance exceeds 0.05-0.10",
+   "verifier": "supported",
+   "verifier_reason": "Alerts fire based on consecutive centroid cosine distance threshold."
+  },
+  {
+   "source": "canary prompts",
+   "relation": "depends_on",
+   "target": "golden dataset",
+   "quote": "Maintain 20-50 fixed canary prompts from the golden dataset",
+   "verifier": "supported",
+   "verifier_reason": "Canary prompts are maintained from the golden dataset."
+  },
+  {
+   "source": "cost-per-correct-answer",
+   "relation": "depends_on",
+   "target": "accuracy",
+   "quote": "Cost-per-correct-answer rewards cheap accuracy. The formula is accuracy divided by cost per call",
+   "verifier": "supported",
+   "verifier_reason": "Formula is accuracy divided by cost per call."
+  },
+  {
+   "source": "output drift",
+   "relation": "uses",
+   "target": "canary prompts",
+   "quote": "Output drift is caught with fixed canary prompts run weekly",
+   "verifier": "supported",
+   "verifier_reason": "Output drift is caught with fixed canary prompts.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

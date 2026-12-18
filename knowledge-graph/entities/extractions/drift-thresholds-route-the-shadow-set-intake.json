@@ -1,0 +1,148 @@
+{
+ "note": "drift-thresholds-route-the-shadow-set-intake",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "d19f20e5b59c8032",
+ "extracted_at": "2026-12-18T00:26:41-05:00",
+ "seconds": 556.0,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5648,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Drift thresholds",
+   "type": "Concept",
+   "quote": "Drift thresholds route the shadow-set intake"
+  },
+  {
+   "name": "shadow-set intake",
+   "type": "Concept",
+   "quote": "Drift thresholds route the shadow-set intake"
+  },
+  {
+   "name": "input drift",
+   "type": "Concept",
+   "quote": "input drift fires when the cosine distance between rolling 7-day embedding centroids exceeds 0.05-0.10"
+  },
+  {
+   "name": "output drift",
+   "type": "Concept",
+   "quote": "output drift fires from 20-50 fixed canary prompts run weekly with response length, refusal rate, and LLM-judge score tracked"
+  },
+  {
+   "name": "quality regression",
+   "type": "Concept",
+   "quote": "quality regression fires on a 5% relative drop in mean faithfulness against the previous 7 days"
+  },
+  {
+   "name": "cosine distance",
+   "type": "Metric",
+   "quote": "input drift fires when the cosine distance between rolling 7-day embedding centroids exceeds 0.05-0.10"
+  },
+  {
+   "name": "LLM-judge score",
+   "type": "Metric",
+   "quote": "output drift fires from 20-50 fixed canary prompts run weekly with response length, refusal rate, and LLM-judge score tracked"
+  },
+  {
+   "name": "mean faithfulness",
+   "type": "Metric",
+   "quote": "quality regression fires on a 5% relative drop in mean faithfulness against the previous 7 days"
+  },
+  {
+   "name": "canary replay",
+   "type": "Method",
+   "quote": "Canary replay separates model-side change from input-side change, and centroid cosine separates the reverse"
+  },
+  {
+   "name": "centroid cosine",
+   "type": "Method",
+   "quote": "Canary replay separates model-side change from input-side change, and centroid cosine separates the reverse"
+  },
+  {
+   "name": "random 5% sample",
+   "type": "Method",
+   "quote": "A well-weighted 2% sample out-signals a random 5% sample."
+  },
+  {
+   "name": "AgentBench",
+   "type": "Dataset",
+   "quote": "Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA"
+  },
+  {
+   "name": "SWE-bench",
+   "type": "Dataset",
+   "quote": "Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA"
+  },
+  {
+   "name": "GAIA",
+   "type": "Dataset",
+   "quote": "Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA"
+  }
+ ],
+ "relations": [
+  {
+   "source": "input drift",
+   "relation": "depends_on",
+   "target": "cosine distance",
+   "quote": "input drift fires when the cosine distance between rolling 7-day embedding centroids exceeds 0.05-0.10",
+   "verifier": "supported",
+   "verifier_reason": "Input drift fires based on cosine distance threshold."
+  },
+  {
+   "source": "output drift",
+   "relation": "measured_by",
+   "target": "LLM-judge score",
+   "quote": "output drift fires from 20-50 fixed canary prompts run weekly with response length, refusal rate, and LLM-judge score tracked",
+   "verifier": "supported",
+   "verifier_reason": "LLM-judge score is tracked as an output-drift signal."
+  },
+  {
+   "source": "quality regression",
+   "relation": "measured_by",
+   "target": "mean faithfulness",
+   "quote": "quality regression fires on a 5% relative drop in mean faithfulness against the previous 7 days",
+   "verifier": "supported",
+   "verifier_reason": "Quality regression fires on a drop in mean faithfulness."
+  },
+  {
+   "source": "canary replay",
+   "relation": "contrasts_with",
+   "target": "centroid cosine",
+   "quote": "Canary replay separates model-side change from input-side change, and centroid cosine separates the reverse",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets canary replay and centroid cosine as opposite separations."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "weighted 2% sample",
+    "type": "Method",
+    "quote": "A well-weighted 2% sample out-signals a random 5% sample."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "weighted 2% sample",
+    "relation": "improves_on",
+    "target": "random 5% sample",
+    "quote": "A well-weighted 2% sample out-signals a random 5% sample."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 15,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

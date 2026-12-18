@@ -5402,7 +5402,9 @@
   "offline-evals": {
    "name": "offline evals",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "offline eval"
+   ],
    "status": "auto"
   },
   "online-evals": {
@@ -18516,7 +18518,9 @@
   "threshold-drift": {
    "name": "threshold drift",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Drift thresholds"
+   ],
    "status": "auto"
   },
   "accuracy-without-coverage": {
@@ -40145,7 +40149,9 @@
   "quality-regressions": {
    "name": "Quality Regressions",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "quality regression"
+   ],
    "status": "auto"
   },
   "judged-evaluation": {
@@ -47814,6 +47820,66 @@
   },
   "rework-rate": {
    "name": "rework rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shadow-set-intake": {
+   "name": "shadow-set intake",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-drift": {
+   "name": "output drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cosine-distance": {
+   "name": "cosine distance",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-judge-score": {
+   "name": "LLM-judge score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-faithfulness": {
+   "name": "mean faithfulness",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "centroid-cosine": {
+   "name": "centroid cosine",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "random-5-sample": {
+   "name": "random 5% sample",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentbench": {
+   "name": "AgentBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canary-prompts": {
+   "name": "canary prompts",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-per-correct-answer": {
+   "name": "cost-per-correct-answer",
    "type": "Metric",
    "aliases": [],
    "status": "auto"
@@ -71392,6 +71458,76 @@
    "string": 0.762,
    "cosine": 0.797,
    "note": "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "shadow-set intake",
+   "b": "Shadow set",
+   "b_id": "shadow-set",
+   "string": 0.741,
+   "cosine": 0.866,
+   "note": "drift-thresholds-route-the-shadow-set-intake",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "output drift",
+   "b": "input drift",
+   "b_id": "input-drift",
+   "string": 0.783,
+   "cosine": 0.841,
+   "note": "drift-thresholds-route-the-shadow-set-intake",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cosine distance",
+   "b": "centroid distance",
+   "b_id": "centroid-distance",
+   "string": 0.75,
+   "cosine": 0.783,
+   "note": "drift-thresholds-route-the-shadow-set-intake",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM-judge score",
+   "b": "judge score",
+   "b_id": "judge-score",
+   "string": 0.846,
+   "cosine": 0.838,
+   "note": "drift-thresholds-route-the-shadow-set-intake",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "random 5% sample",
+   "b": "Random samples",
+   "b_id": "random-samples",
+   "string": 0.929,
+   "cosine": 0.857,
+   "note": "drift-thresholds-route-the-shadow-set-intake",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AgentBench",
+   "b": "MedAgentBench",
+   "b_id": "medagentbench",
+   "string": 0.87,
+   "cosine": 0.825,
+   "note": "drift-thresholds-route-the-shadow-set-intake",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cost-per-correct-answer",
+   "b": "cost-per-score",
+   "b_id": "cost-per-score",
+   "string": 0.703,
+   "cosine": 0.863,
+   "note": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
