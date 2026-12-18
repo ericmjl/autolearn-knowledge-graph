@@ -283,6 +283,7 @@
 - [[notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards|Judging the Judges: Confidence and Disagreement in Rubrics as Rewards]]
 - [[notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals|Optimizing Agent-user Interactions With Monte Carlo's Evals]]
 - [[notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration|Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration]]
+- [[notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days|Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops | All Days Tech]]
 
 ## Notes
 
@@ -589,6 +590,7 @@
 - [[judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights|Judge ensembling beats a single judge only when it filters and reweights]]
 - [[whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss|Whole-conversation evals catch the frustration that span-level checks miss]]
 - [[long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse|Long-term multi-agent memory overstates evidence unless shared sources collapse]]
+- [[a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem|A saturated review queue is a routing problem, not a staffing problem]]
 
 ## Open questions
 

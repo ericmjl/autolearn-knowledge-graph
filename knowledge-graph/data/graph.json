@@ -34800,6 +34800,63 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse.md"
+    },
+    {
+      "id": "raw-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+      "type": "RawArticle",
+      "label": "Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops | All Days Tech",
+      "title": "Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops | All Days Tech",
+      "url": "https://alldaystech.com/guides/artificial-intelligence/human-in-the-loop-ai-review-queue-workflows",
+      "hash_sha256": "0a66a54f119b7014",
+      "fetched_at": "2026-12-18T18:02:53Z",
+      "fetch_status": "ok",
+      "domain": "alldaystech.com",
+      "path": "raw/human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days.md",
+      "created_at": "2026-12-18T18:16:12Z"
+    },
+    {
+      "id": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+      "type": "SourceNote",
+      "label": "Notes on: Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops | All Days Tech",
+      "title": "Notes on: Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops | All Days Tech",
+      "raw": "human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+      "url": "https://alldaystech.com/guides/artificial-intelligence/human-in-the-loop-ai-review-queue-workflows",
+      "created_at": "2026-12-18T18:03:56Z",
+      "updated_at": "2026-12-18T18:03:56Z",
+      "path": "source-notes/notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days.md"
+    },
+    {
+      "id": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+      "type": "EvergreenNote",
+      "label": "A saturated review queue is a routing problem, not a staffing problem",
+      "title": "A saturated review queue is a routing problem, not a staffing problem",
+      "slug": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+      "inputs": [
+        "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+        "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check"
+      ],
+      "provenance_urls": [
+        "https://alldaystech.com/guides/artificial-intelligence/human-in-the-loop-ai-review-queue-workflows",
+        "https://oh-bug.com/posts/llm-as-a-judge-production-rubric-bias-regression-testing/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-18T18:12:27Z",
+      "updated_at": "2026-12-18T18:12:27Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem.md"
     }
   ],
   "edges": [
@@ -52768,6 +52825,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+      "target": "agent-memory",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+      "target": "agent-memory",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -54141,6 +54219,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
       "target": "raw-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+      "target": "raw-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days"
     },
     {
       "type": "SUMMARIZES",
@@ -56453,6 +56536,16 @@
       "type": "SYNTHESIZES",
       "source": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
       "target": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+      "target": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+      "target": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check"
     },
     {
       "type": "SYNTHESIZES",
@@ -64177,22 +64270,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
-      "target": "agent-memory",
+      "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
-      "target": "multi-agent-systems",
+      "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+      "target": "feedback-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
-      "target": "agent-memory",
+      "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+      "target": "evaluation-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
