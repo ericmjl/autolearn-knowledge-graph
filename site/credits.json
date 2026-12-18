@@ -671,6 +671,13 @@
   "publication": "arXiv",
   "date": "2026-04-05"
  },
+ "beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration": {
+  "title": "Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration",
+  "url": "https://arxiv.org/html/2608.19701",
+  "authors": "Chenchen Lin Wenhao Yuan Xuehe Wang Edith Cheuk Han Ngai \\corresponding",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents": {
   "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
   "url": "https://arxiv.org/html/2603.29231v1",
