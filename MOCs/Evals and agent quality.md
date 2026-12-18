@@ -275,6 +275,7 @@
 - [[notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks|Every tested self-evolving agent gained tasks while regressing on solved tasks]]
 - [[notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers|Shrinking the Generation-Verification Gap with Weak Verifiers]]
 - [[notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia|Agent Benchmark Leaderboard 2026: AgentBench, SWE-bench, GAIA]]
+- [[notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes|When KPIs quietly erode: metric-drift detection patterns and investigator recipes]]
 
 ## Notes
 
@@ -572,6 +573,7 @@
 - [[frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion|Frozen regression suites and held-out transfer, not benchmark gains, gate harness promotion]]
 - [[weigh-verifier-votes-by-estimated-accuracy-not-by-per-question-verdict|Weigh verifier votes by estimated accuracy, not by per-question verdict]]
 - [[drift-thresholds-route-the-shadow-set-intake|Drift thresholds route the shadow-set intake]]
+- [[rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion|Rate-of-change detection and staged response tiers catch quiet metric erosion]]
 
 ## Open questions
 

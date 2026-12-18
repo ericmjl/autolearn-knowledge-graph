@@ -28,6 +28,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie|Source-Aware Verification for MCP Agents: Why Fact-Checking Isn't Enough When Tools Lie About Provenance]]
 - [[notes-on-online-platt-scaling-with-calibeating|Online Platt Scaling with Calibeating]]
 - [[notes-on-langgraph-after-the-crash-checkpoints-pending-writes-and-recovery|LangGraph After the Crash: Checkpoints, Pending Writes and Recovery]]
+- [[notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes|When KPIs quietly erode: metric-drift detection patterns and investigator recipes]]
 
 ## Notes
 

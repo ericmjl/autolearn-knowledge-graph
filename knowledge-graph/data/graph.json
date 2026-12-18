@@ -34166,6 +34166,72 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/drift-thresholds-route-the-shadow-set-intake.md"
+    },
+    {
+      "id": "raw-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+      "type": "RawArticle",
+      "label": "When KPIs quietly erode: metric-drift detection patterns and investigator recipes",
+      "title": "When KPIs quietly erode: metric-drift detection patterns and investigator recipes",
+      "url": "https://glasaly.com/blog/when-kpis-quietly-erode-metric-drift-detection-patterns",
+      "hash_sha256": "40c82e6ac457d0b2",
+      "fetched_at": "2026-12-18T06:03:51Z",
+      "fetch_status": "ok",
+      "domain": "glasaly.com",
+      "path": "raw/when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes.md",
+      "created_at": "2026-12-18T06:17:21Z"
+    },
+    {
+      "id": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+      "type": "SourceNote",
+      "label": "Notes on: When KPIs quietly erode: metric-drift detection patterns and investigator recipes",
+      "title": "Notes on: When KPIs quietly erode: metric-drift detection patterns and investigator recipes",
+      "raw": "when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+      "url": "https://glasaly.com/blog/when-kpis-quietly-erode-metric-drift-detection-patterns",
+      "created_at": "2026-12-18T06:05:06Z",
+      "updated_at": "2026-12-18T06:05:06Z",
+      "path": "source-notes/notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes.md"
+    },
+    {
+      "id": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+      "type": "EvergreenNote",
+      "label": "Rate-of-change detection and staged response tiers catch quiet metric erosion",
+      "title": "Rate-of-change detection and staged response tiers catch quiet metric erosion",
+      "slug": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+      "inputs": [
+        "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+        "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue"
+      ],
+      "provenance_urls": [
+        "https://glasaly.com/blog/when-kpis-quietly-erode-metric-drift-detection-patterns",
+        "https://thecodeforge.io/ml-ai/model-monitoring-drift-detection/",
+        "https://madhavrao.in/garden/drift-is-the-production-eval.html",
+        "https://iris-eval.com/blog/self-calibrating-eval",
+        "https://hamel.dev/blog/posts/decision-model-evals/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2401.07339",
+        "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-18T06:13:51Z",
+      "updated_at": "2026-12-18T06:13:51Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion.md"
     }
   ],
   "edges": [
@@ -51868,6 +51934,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-rag-quality-in-production-rag-eval",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -54681,6 +54817,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
       "target": "raw-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes",
+      "target": "raw-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes"
     },
     {
       "type": "SUMMARIZES",
@@ -60711,6 +60852,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+      "target": "notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "rate-of-change-detection-and-staged-response-tiers-catch-quiet-metric-erosion",
+      "target": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "rationale-driven-selection-turns-grounding-into-a-poison-defense",
       "target": "notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains"
     },
@@ -63084,76 +63235,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
-      "target": "offline-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
-      "target": "token-counts",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
-      "target": "offline-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
-      "target": "offline-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
-      "target": "offline-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-monitoring-rag-quality-in-production-rag-eval",
-      "target": "offline-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
-      "target": "offline-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",
-      "target": "offline-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
-      "target": "offline-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
