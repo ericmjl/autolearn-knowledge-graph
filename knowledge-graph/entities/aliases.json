@@ -28410,7 +28410,9 @@
   "sliding-windows": {
    "name": "sliding windows",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "sliding window"
+   ],
    "status": "auto"
   },
   "diagonal-inertia": {
@@ -34381,7 +34383,9 @@
   "70b-llama-3": {
    "name": "70B Llama-3",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Llama 3 70B"
+   ],
    "status": "auto"
   },
   "gpt-4-turbo": {
@@ -48926,6 +48930,66 @@
   },
   "fake-rationales": {
    "name": "fake rationales",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "in-turn-diversity-scoring": {
+   "name": "In-turn diversity scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-dimension-scorer": {
+   "name": "three-dimension scorer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unique-word-ratio": {
+   "name": "unique-word ratio",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "group-level-lexical-scoring": {
+   "name": "group-level lexical scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pink-elephant-effect": {
+   "name": "pink elephant effect",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "world-building": {
+   "name": "world-building",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "logit-bias": {
+   "name": "logit bias",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ontological-manipulation": {
+   "name": "ontological manipulation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "diversity-feedback-system": {
+   "name": "diversity feedback system",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vocabulary-diversity-collapse": {
+   "name": "vocabulary diversity collapse",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -73304,6 +73368,16 @@
    "string": 0.783,
    "cosine": 0.821,
    "note": "notes-on-reasoning-models-don-t-always-say-what-they-think",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "vocabulary diversity collapse",
+   "b": "diversity collapse",
+   "b_id": "diversity-collapse",
+   "string": 0.766,
+   "cosine": 0.864,
+   "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

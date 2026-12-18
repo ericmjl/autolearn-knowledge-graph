@@ -1,0 +1,138 @@
+{
+ "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3319ac17b11699c7",
+ "extracted_at": "2026-12-18T16:18:09-05:00",
+ "prompt_tokens": 1462,
+ "completion_tokens": 5940,
+ "reasoning_tokens": 4906,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 115.3,
+ "completion_tokens_all": 5940,
+ "entities": [
+  {
+   "name": "In-turn diversity scoring",
+   "type": "Method",
+   "quote": "In-turn diversity scoring catches multi-persona collapse before aggregates move"
+  },
+  {
+   "name": "three-dimension scorer",
+   "type": "Method",
+   "quote": "a three-dimension scorer (N-gram overlap 0.50, formulaic opener detection 0.25, structural similarity 0.25)"
+  },
+  {
+   "name": "N-gram overlap",
+   "type": "Metric",
+   "quote": "a three-dimension scorer (N-gram overlap 0.50, formulaic opener detection 0.25, structural similarity 0.25)"
+  },
+  {
+   "name": "unique-word ratio",
+   "type": "Metric",
+   "quote": "turn after turn the unique-word ratio is scored against the recent window"
+  },
+  {
+   "name": "group-level lexical scoring",
+   "type": "Method",
+   "quote": "Group-level lexical scoring in the loop, not per-agent probes, is the earlier signal"
+  },
+  {
+   "name": "per-agent probes",
+   "type": "Method",
+   "quote": "Group-level lexical scoring in the loop, not per-agent probes, is the earlier signal"
+  },
+  {
+   "name": "Llama 3 70B",
+   "type": "Tool",
+   "quote": "Llama 3 70B needed all five defense layers with a diversity system that triggered regularly"
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "type": "Tool",
+   "quote": "while Claude Opus 4.6 passed every response on first attempt"
+  },
+  {
+   "name": "vocabulary diversity",
+   "type": "Metric",
+   "quote": "with vocabulary diversity 4-6x higher and zero echoes"
+  },
+  {
+   "name": "pink elephant effect",
+   "type": "Concept",
+   "quote": "negative instructions backfire (the pink elephant effect)"
+  },
+  {
+   "name": "world-building",
+   "type": "Method",
+   "quote": "so world-building and logit bias cover the two capability ends"
+  },
+  {
+   "name": "logit bias",
+   "type": "Method",
+   "quote": "so world-building and logit bias cover the two capability ends"
+  }
+ ],
+ "relations": [
+  {
+   "source": "group-level lexical scoring",
+   "relation": "contrasts_with",
+   "target": "per-agent probes",
+   "quote": "Group-level lexical scoring in the loop, not per-agent probes, is the earlier signal",
+   "verifier": "supported",
+   "verifier_reason": "\"not per-agent probes\" sets the two against each other."
+  },
+  {
+   "source": "Llama 3 70B",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 4.6",
+   "quote": "Llama 3 70B needed all five defense layers with a diversity system that triggered regularly, while Claude Opus 4.6 passed every response on first attempt",
+   "verifier": "supported",
+   "verifier_reason": "\"while\" contrasts Llama 3 70B and Claude Opus 4.6."
+  },
+  {
+   "source": "Claude Opus 4.6",
+   "relation": "measured_by",
+   "target": "vocabulary diversity",
+   "quote": "Claude Opus 4.6 passed every response on first attempt, with vocabulary diversity 4-6x higher and zero echoes",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus 4.6 is described with vocabulary diversity as a reported measure."
+  },
+  {
+   "source": "world-building",
+   "relation": "contrasts_with",
+   "target": "logit bias",
+   "quote": "so world-building and logit bias cover the two capability ends",
+   "verifier": "supported",
+   "verifier_reason": "\"two capability ends\" sets world-building and logit bias as opposite poles."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "three-dimension scorer",
+   "relation": "uses",
+   "target": "N-gram overlap",
+   "quote": "a three-dimension scorer (N-gram overlap 0.50, formulaic opener detection 0.25, structural similarity 0.25)",
+   "verifier": "supported",
+   "verifier_reason": "Scorer explicitly includes N-gram overlap as a component.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "group-level lexical scoring",
+   "relation": "measured_by",
+   "target": "unique-word ratio",
+   "quote": "Group-level lexical scoring in the loop, not per-agent probes, is the earlier signal: turn after turn the unique-word ratio is scored against the recent window",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says unique-word ratio is scored, not that scoring is measured by it."
+  }
+ ]
+}

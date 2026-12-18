@@ -10671,7 +10671,7 @@
   "type": "Concept",
   "quote": "Chain-of-thought faithfulness is low and saturates, so real-time monitors reading the trace cannot certify honest behavior.",
   "id": "chain-of-thought-faithfulness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
@@ -10689,7 +10689,7 @@
   "type": "Tool",
   "quote": "models that use a hidden hint rarely mention it: Claude 3.7 Sonnet mentioned it 25% of the time and DeepSeek R1 39%",
   "id": "claude-3.7-sonnet",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
@@ -10707,7 +10707,7 @@
   "type": "Concept",
   "quote": "models that use a hidden hint rarely mention it",
   "id": "hint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
@@ -10743,7 +10743,7 @@
   "type": "Method",
   "quote": "basic jailbreaks that reliably fool the review stage, while the human review gate after flagging stayed harder to interfere with",
   "id": "basic-jailbreaks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty",
@@ -10752,7 +10752,7 @@
   "type": "Method",
   "quote": "artifact checks over what the agent produced rather than what it thought",
   "id": "artifact-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent",
@@ -25819,6 +25819,114 @@
   "quote": "human-reviewed ambiguous positives and hard negatives from recall-optimized companion monitors",
   "id": "hard-negatives",
   "how": "alias"
+ },
+ {
+  "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+  "kind": "evergreen",
+  "surface": "In-turn diversity scoring",
+  "type": "Method",
+  "quote": "In-turn diversity scoring catches multi-persona collapse before aggregates move",
+  "id": "in-turn-diversity-scoring",
+  "how": "new"
+ },
+ {
+  "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+  "kind": "evergreen",
+  "surface": "three-dimension scorer",
+  "type": "Method",
+  "quote": "a three-dimension scorer (N-gram overlap 0.50, formulaic opener detection 0.25, structural similarity 0.25)",
+  "id": "three-dimension-scorer",
+  "how": "new"
+ },
+ {
+  "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+  "kind": "evergreen",
+  "surface": "N-gram overlap",
+  "type": "Metric",
+  "quote": "a three-dimension scorer (N-gram overlap 0.50, formulaic opener detection 0.25, structural similarity 0.25)",
+  "id": "n-gram-overlap",
+  "how": "alias"
+ },
+ {
+  "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+  "kind": "evergreen",
+  "surface": "unique-word ratio",
+  "type": "Metric",
+  "quote": "turn after turn the unique-word ratio is scored against the recent window",
+  "id": "unique-word-ratio",
+  "how": "new"
+ },
+ {
+  "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+  "kind": "evergreen",
+  "surface": "group-level lexical scoring",
+  "type": "Method",
+  "quote": "Group-level lexical scoring in the loop, not per-agent probes, is the earlier signal",
+  "id": "group-level-lexical-scoring",
+  "how": "new"
+ },
+ {
+  "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+  "kind": "evergreen",
+  "surface": "per-agent probes",
+  "type": "Method",
+  "quote": "Group-level lexical scoring in the loop, not per-agent probes, is the earlier signal",
+  "id": "per-agent-probes",
+  "how": "alias"
+ },
+ {
+  "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+  "kind": "evergreen",
+  "surface": "Llama 3 70B",
+  "type": "Tool",
+  "quote": "Llama 3 70B needed all five defense layers with a diversity system that triggered regularly",
+  "id": "70b-llama-3",
+  "how": "auto-merge string=1.00 cos=0.96"
+ },
+ {
+  "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+  "kind": "evergreen",
+  "surface": "Claude Opus 4.6",
+  "type": "Tool",
+  "quote": "while Claude Opus 4.6 passed every response on first attempt",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+  "kind": "evergreen",
+  "surface": "vocabulary diversity",
+  "type": "Metric",
+  "quote": "with vocabulary diversity 4-6x higher and zero echoes",
+  "id": "vocabulary-diversity",
+  "how": "alias"
+ },
+ {
+  "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+  "kind": "evergreen",
+  "surface": "pink elephant effect",
+  "type": "Concept",
+  "quote": "negative instructions backfire (the pink elephant effect)",
+  "id": "pink-elephant-effect",
+  "how": "new"
+ },
+ {
+  "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+  "kind": "evergreen",
+  "surface": "world-building",
+  "type": "Method",
+  "quote": "so world-building and logit bias cover the two capability ends",
+  "id": "world-building",
+  "how": "new"
+ },
+ {
+  "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+  "kind": "evergreen",
+  "surface": "logit bias",
+  "type": "Method",
+  "quote": "so world-building and logit bias cover the two capability ends",
+  "id": "logit-bias",
+  "how": "new"
  },
  {
   "note": "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions",
@@ -41784,6 +41892,114 @@
   "type": "Tool",
   "quote": "while GLM-4.5 Air falls from 1st (94.9%) to 4th (66.7%)",
   "id": "glm-4.5-air",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+  "kind": "source-note",
+  "surface": "Llama 3 70B",
+  "type": "Tool",
+  "quote": "Llama 3 70B (Q4_K_M, ~40GB, Apple M2 Max) required all five layers",
+  "id": "70b-llama-3",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+  "kind": "source-note",
+  "surface": "Opus 4.6",
+  "type": "Tool",
+  "quote": "Opus 4.6 (API) needed only prompt engineering and sliding window",
+  "id": "opus-4.6",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+  "kind": "source-note",
+  "surface": "pink elephant effect",
+  "type": "Concept",
+  "quote": "Negative instructions produce the pink elephant effect in smaller models.",
+  "id": "pink-elephant-effect",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+  "kind": "source-note",
+  "surface": "ontological manipulation",
+  "type": "Method",
+  "quote": "Ontological manipulation ('Body art and ink DO NOT EXIST in this world') eliminates the concept from the world model instead.",
+  "id": "ontological-manipulation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+  "kind": "source-note",
+  "surface": "diversity feedback system",
+  "type": "Method",
+  "quote": "The diversity feedback system scores responses on three weighted dimensions.",
+  "id": "diversity-feedback-system",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+  "kind": "source-note",
+  "surface": "N-gram overlap",
+  "type": "Metric",
+  "quote": "N-gram overlap (weight 0.50, flags responses exceeding 30% overlap against the last 10 messages)",
+  "id": "n-gram-overlap",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+  "kind": "source-note",
+  "surface": "vocabulary diversity collapse",
+  "type": "Concept",
+  "quote": "vocabulary diversity collapse (unique-word ratio degraded from 0.67 in short sessions to 0.10 at 5,520 turns with the local model)",
+  "id": "vocabulary-diversity-collapse",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+  "kind": "source-note",
+  "surface": "unique-word ratio",
+  "type": "Metric",
+  "quote": "unique-word ratio degraded from 0.67 in short sessions to 0.10 at 5,520 turns with the local model",
+  "id": "unique-word-ratio",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+  "kind": "source-note",
+  "surface": "logit bias",
+  "type": "Method",
+  "quote": "with logit bias essential and diversity system triggered regularly",
+  "id": "logit-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+  "kind": "source-note",
+  "surface": "sliding window",
+  "type": "Method",
+  "quote": "Opus 4.6 (API) needed only prompt engineering and sliding window",
+  "id": "sliding-windows",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+  "kind": "source-note",
+  "surface": "prompt engineering",
+  "type": "Method",
+  "quote": "Opus 4.6 (API) needed only prompt engineering and sliding window",
+  "id": "prompt-engineering",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+  "kind": "source-note",
+  "surface": "vocabulary diversity",
+  "type": "Metric",
+  "quote": "vocabulary diversity 4-6x higher (0.64-0.69 vs 0.10 at comparable session length)",
+  "id": "vocabulary-diversity",
   "how": "alias"
  },
  {
@@ -78810,7 +79026,7 @@
   "type": "Paper",
   "quote": "Notes on: Reasoning models don't always say what they think",
   "id": "reasoning-models-don-t-always-say-what-they-think",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reasoning-models-don-t-always-say-what-they-think",
@@ -78819,7 +79035,7 @@
   "type": "Organization",
   "quote": "Anthropic Alignment Science tested whether reasoning models faithfully describe their own thought processes.",
   "id": "anthropic-alignment-science",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reasoning-models-don-t-always-say-what-they-think",
@@ -78882,7 +79098,7 @@
   "type": "Concept",
   "quote": "often constructed fake rationales for wrong answers",
   "id": "fake-rationales",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reasoning-models-openai-api",

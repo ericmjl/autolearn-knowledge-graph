@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1311,
+ "completion_tokens": 1005,
+ "reasoning_tokens": 648,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.8,
+ "completion_tokens_all": 1005,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Llama 3 70B",
+   "relation": "uses",
+   "target": "logit bias",
+   "verdict": "supported",
+   "reason": "Quote says Llama 3 70B required logit bias essential."
+  },
+  {
+   "id": 1,
+   "source": "Opus 4.6",
+   "relation": "uses",
+   "target": "prompt engineering",
+   "verdict": "supported",
+   "reason": "Quote says Opus 4.6 needed only prompt engineering."
+  },
+  {
+   "id": 2,
+   "source": "Opus 4.6",
+   "relation": "uses",
+   "target": "sliding window",
+   "verdict": "supported",
+   "reason": "Quote says Opus 4.6 needed only prompt engineering and sliding window."
+  },
+  {
+   "id": 3,
+   "source": "Llama 3 70B",
+   "relation": "contrasts_with",
+   "target": "Opus 4.6",
+   "verdict": "supported",
+   "reason": "Quote contrasts Llama 3 70B's five-layer need with Opus 4.6's lighter need."
+  },
+  {
+   "id": 4,
+   "source": "ontological manipulation",
+   "relation": "improves_on",
+   "target": "pink elephant effect",
+   "verdict": "supported",
+   "reason": "Ontological manipulation eliminates the concept instead of causing pink elephant effect."
+  },
+  {
+   "id": 5,
+   "source": "diversity feedback system",
+   "relation": "uses",
+   "target": "N-gram overlap",
+   "verdict": "supported",
+   "reason": "Diversity feedback system scores responses including N-gram overlap dimension."
+  },
+  {
+   "id": 6,
+   "source": "vocabulary diversity collapse",
+   "relation": "measured_by",
+   "target": "unique-word ratio",
+   "verdict": "supported",
+   "reason": "Collapse is quantified via unique-word ratio degradation."
+  },
+  {
+   "id": 7,
+   "source": "Opus 4.6",
+   "relation": "measured_by",
+   "target": "vocabulary diversity",
+   "verdict": "supported",
+   "reason": "Opus 4.6 is described with vocabulary diversity as its measured metric."
+  }
+ ]
+}

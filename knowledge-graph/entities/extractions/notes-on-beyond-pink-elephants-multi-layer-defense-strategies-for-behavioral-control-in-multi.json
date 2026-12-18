@@ -1,0 +1,160 @@
+{
+ "note": "notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f876d4ab7d3afd35",
+ "extracted_at": "2026-12-18T16:19:08-05:00",
+ "prompt_tokens": 1934,
+ "completion_tokens": 9517,
+ "reasoning_tokens": 8229,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 173.7,
+ "completion_tokens_all": 9517,
+ "entities": [
+  {
+   "name": "Llama 3 70B",
+   "type": "Tool",
+   "quote": "Llama 3 70B (Q4_K_M, ~40GB, Apple M2 Max) required all five layers"
+  },
+  {
+   "name": "Opus 4.6",
+   "type": "Tool",
+   "quote": "Opus 4.6 (API) needed only prompt engineering and sliding window"
+  },
+  {
+   "name": "pink elephant effect",
+   "type": "Concept",
+   "quote": "Negative instructions produce the pink elephant effect in smaller models."
+  },
+  {
+   "name": "ontological manipulation",
+   "type": "Method",
+   "quote": "Ontological manipulation ('Body art and ink DO NOT EXIST in this world') eliminates the concept from the world model instead."
+  },
+  {
+   "name": "diversity feedback system",
+   "type": "Method",
+   "quote": "The diversity feedback system scores responses on three weighted dimensions."
+  },
+  {
+   "name": "N-gram overlap",
+   "type": "Metric",
+   "quote": "N-gram overlap (weight 0.50, flags responses exceeding 30% overlap against the last 10 messages)"
+  },
+  {
+   "name": "vocabulary diversity collapse",
+   "type": "Concept",
+   "quote": "vocabulary diversity collapse (unique-word ratio degraded from 0.67 in short sessions to 0.10 at 5,520 turns with the local model)"
+  },
+  {
+   "name": "unique-word ratio",
+   "type": "Metric",
+   "quote": "unique-word ratio degraded from 0.67 in short sessions to 0.10 at 5,520 turns with the local model"
+  },
+  {
+   "name": "logit bias",
+   "type": "Method",
+   "quote": "with logit bias essential and diversity system triggered regularly"
+  },
+  {
+   "name": "sliding window",
+   "type": "Method",
+   "quote": "Opus 4.6 (API) needed only prompt engineering and sliding window"
+  },
+  {
+   "name": "prompt engineering",
+   "type": "Method",
+   "quote": "Opus 4.6 (API) needed only prompt engineering and sliding window"
+  },
+  {
+   "name": "vocabulary diversity",
+   "type": "Metric",
+   "quote": "vocabulary diversity 4-6x higher (0.64-0.69 vs 0.10 at comparable session length)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Llama 3 70B",
+   "relation": "uses",
+   "target": "logit bias",
+   "quote": "Llama 3 70B (Q4_K_M, ~40GB, Apple M2 Max) required all five layers, with logit bias essential and diversity system triggered regularly.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Llama 3 70B required logit bias essential.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Opus 4.6",
+   "relation": "uses",
+   "target": "prompt engineering",
+   "quote": "Opus 4.6 (API) needed only prompt engineering and sliding window",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Opus 4.6 needed only prompt engineering.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Opus 4.6",
+   "relation": "uses",
+   "target": "sliding window",
+   "quote": "Opus 4.6 (API) needed only prompt engineering and sliding window",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Opus 4.6 needed only prompt engineering and sliding window.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Llama 3 70B",
+   "relation": "contrasts_with",
+   "target": "Opus 4.6",
+   "quote": "Llama 3 70B (Q4_K_M, ~40GB, Apple M2 Max) required all five layers, with logit bias essential and diversity system triggered regularly. Opus 4.6 (API) needed only prompt engineering and sliding window",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Llama 3 70B's five-layer need with Opus 4.6's lighter need."
+  },
+  {
+   "source": "ontological manipulation",
+   "relation": "improves_on",
+   "target": "pink elephant effect",
+   "quote": "Negative instructions produce the pink elephant effect in smaller models. Negative instructions like 'NEVER bring up tattoos' paradoxically prime the model to produce the prohibited behavior; agents mention tattoos within 3-5 turns. Ontological manipulation ('Body art and ink DO NOT EXIST in this world') eliminates the concept from the world model instead.",
+   "verifier": "supported",
+   "verifier_reason": "Ontological manipulation eliminates the concept instead of causing pink elephant effect."
+  },
+  {
+   "source": "vocabulary diversity collapse",
+   "relation": "measured_by",
+   "target": "unique-word ratio",
+   "quote": "vocabulary diversity collapse (unique-word ratio degraded from 0.67 in short sessions to 0.10 at 5,520 turns with the local model)",
+   "verifier": "supported",
+   "verifier_reason": "Collapse is quantified via unique-word ratio degradation."
+  },
+  {
+   "source": "Opus 4.6",
+   "relation": "measured_by",
+   "target": "vocabulary diversity",
+   "quote": "Opus 4.6 (API) needed only prompt engineering and sliding window, with zero diversity activations, zero echoes, zero exact duplicates, and vocabulary diversity 4-6x higher (0.64-0.69 vs 0.10 at comparable session length).",
+   "verifier": "supported",
+   "verifier_reason": "Opus 4.6 is described with vocabulary diversity as its measured metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "diversity feedback system",
+   "relation": "uses",
+   "target": "N-gram overlap",
+   "quote": "The diversity feedback system scores responses on three weighted dimensions. N-gram overlap (weight 0.50, flags responses exceeding 30% overlap against the last 10 messages)",
+   "verifier": "supported",
+   "verifier_reason": "Diversity feedback system scores responses including N-gram overlap dimension.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

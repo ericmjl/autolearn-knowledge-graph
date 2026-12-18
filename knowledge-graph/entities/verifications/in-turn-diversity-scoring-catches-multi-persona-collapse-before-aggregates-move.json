@@ -1,0 +1,62 @@
+{
+ "note": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1114,
+ "completion_tokens": 1545,
+ "reasoning_tokens": 1281,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.4,
+ "completion_tokens_all": 1545,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "three-dimension scorer",
+   "relation": "uses",
+   "target": "N-gram overlap",
+   "verdict": "supported",
+   "reason": "Scorer explicitly includes N-gram overlap as a component."
+  },
+  {
+   "id": 1,
+   "source": "group-level lexical scoring",
+   "relation": "measured_by",
+   "target": "unique-word ratio",
+   "verdict": "wrong_type",
+   "reason": "Quote says unique-word ratio is scored, not that scoring is measured by it."
+  },
+  {
+   "id": 2,
+   "source": "group-level lexical scoring",
+   "relation": "contrasts_with",
+   "target": "per-agent probes",
+   "verdict": "supported",
+   "reason": "\"not per-agent probes\" sets the two against each other."
+  },
+  {
+   "id": 3,
+   "source": "Llama 3 70B",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 4.6",
+   "verdict": "supported",
+   "reason": "\"while\" contrasts Llama 3 70B and Claude Opus 4.6."
+  },
+  {
+   "id": 4,
+   "source": "Claude Opus 4.6",
+   "relation": "measured_by",
+   "target": "vocabulary diversity",
+   "verdict": "supported",
+   "reason": "Claude Opus 4.6 is described with vocabulary diversity as a reported measure."
+  },
+  {
+   "id": 5,
+   "source": "world-building",
+   "relation": "contrasts_with",
+   "target": "logit bias",
+   "verdict": "supported",
+   "reason": "\"two capability ends\" sets world-building and logit bias as opposite poles."
+  }
+ ]
+}
