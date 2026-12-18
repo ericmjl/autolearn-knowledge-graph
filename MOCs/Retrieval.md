@@ -70,6 +70,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention|The Map of Misbelief: Tracing Intrinsic and Extrinsic Hallucinations Through Attention Patterns]]
 - [[notes-on-ranking-free-rag-replacing-re-ranking-with-selection-in-rag-for-sensitive-domains|Ranking Free RAG: Replacing Re-ranking with Selection in RAG for Sensitive Domains]]
 - [[notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context|Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation]]
+- [[notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference|RAGSieve: Detecting Knowledge-Poisoned Documents in RAG Without a Trusted Reference]]
 
 ## Notes
 

@@ -34704,6 +34704,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss.md"
+    },
+    {
+      "id": "raw-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+      "type": "RawArticle",
+      "label": "RAGSieve: Detecting Knowledge-Poisoned Documents in RAG Without a Trusted Reference",
+      "title": "RAGSieve: Detecting Knowledge-Poisoned Documents in RAG Without a Trusted Reference",
+      "url": "https://arxiv.org/html/2608.13010",
+      "hash_sha256": "47a37708c06e7efa",
+      "fetched_at": "2026-12-18T16:02:45Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference.md",
+      "created_at": "2026-12-18T16:13:52Z"
+    },
+    {
+      "id": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+      "type": "SourceNote",
+      "label": "Notes on: RAGSieve: Detecting Knowledge-Poisoned Documents in RAG Without a Trusted Reference",
+      "title": "Notes on: RAGSieve: Detecting Knowledge-Poisoned Documents in RAG Without a Trusted Reference",
+      "raw": "ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+      "url": "https://arxiv.org/html/2608.13010",
+      "created_at": "2026-12-18T16:03:32Z",
+      "updated_at": "2026-12-18T16:03:32Z",
+      "path": "source-notes/notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference.md"
+    },
+    {
+      "id": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+      "type": "EvergreenNote",
+      "label": "Local contrast closes the gap that provenance signatures leave open",
+      "title": "Local contrast closes the gap that provenance signatures leave open",
+      "slug": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+      "inputs": [
+        "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+        "provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2608.13010",
+        "https://arxiv.org/html/2604.00387v1",
+        "https://arxiv.org/html/2505.11548v1",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-18T16:10:33Z",
+      "updated_at": "2026-12-18T16:10:33Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/local-contrast-closes-the-gap-that-provenance-signatures-leave-open.md"
     }
   ],
   "edges": [
@@ -52616,6 +52664,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+      "target": "agent-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+      "target": "public-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+      "target": "agent-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -54764,6 +54854,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in",
       "target": "raw-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+      "target": "raw-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference"
     },
     {
       "type": "SUMMARIZES",
@@ -60386,6 +60481,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+      "target": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+      "target": "provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
       "target": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length"
     },
@@ -63995,43 +64100,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
-      "target": "production-agents",
+      "source": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+      "target": "attack-success",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
-      "target": "agent-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
-      "target": "public-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
-      "target": "agent-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss",
-      "target": "guardrails",
+      "source": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+      "target": "attack-success",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
