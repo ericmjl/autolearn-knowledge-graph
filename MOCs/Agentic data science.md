@@ -45,6 +45,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[content-anchored-labels-keep-a-golden-set-true-across-re-chunks|Content-anchored labels keep a golden set true across re-chunks]]
 - [[lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls|Lint keeps an agent-kept wiki honest by separating defects from judgment calls]]
 - [[graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change|Graph-scoped invalidation cannot certify a learned artifact under authority change]]
+- [[long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse|Long-term multi-agent memory overstates evidence unless shared sources collapse]]
 
 ## Open questions
 

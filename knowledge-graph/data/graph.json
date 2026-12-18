@@ -34752,6 +34752,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/local-contrast-closes-the-gap-that-provenance-signatures-leave-open.md"
+    },
+    {
+      "id": "raw-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+      "type": "RawArticle",
+      "label": "Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration",
+      "title": "Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration",
+      "url": "https://arxiv.org/html/2608.19701",
+      "hash_sha256": "53a2744158792cf4",
+      "fetched_at": "2026-12-18T17:02:13Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration.md",
+      "created_at": "2026-12-18T17:15:07Z"
+    },
+    {
+      "id": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+      "type": "SourceNote",
+      "label": "Notes on: Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration",
+      "title": "Notes on: Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration",
+      "raw": "beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+      "url": "https://arxiv.org/html/2608.19701",
+      "created_at": "2026-12-18T17:03:11Z",
+      "updated_at": "2026-12-18T17:03:11Z",
+      "path": "source-notes/notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration.md"
+    },
+    {
+      "id": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+      "type": "EvergreenNote",
+      "label": "Long-term multi-agent memory overstates evidence unless shared sources collapse",
+      "title": "Long-term multi-agent memory overstates evidence unless shared sources collapse",
+      "slug": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+      "inputs": [
+        "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+        "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2608.19701",
+        "https://huggingface.co/papers/2606.02646",
+        "https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-system-failures.html",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-18T17:11:20Z",
+      "updated_at": "2026-12-18T17:11:20Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse.md"
     }
   ],
   "edges": [
@@ -52706,6 +52754,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -53184,6 +53246,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
       "target": "raw-benchmarks-are-surprisingly-compaction-friendly"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+      "target": "raw-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration"
     },
     {
       "type": "SUMMARIZES",
@@ -60565,6 +60632,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+      "target": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+      "target": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
       "target": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz"
     },
@@ -64100,15 +64177,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
-      "target": "attack-success",
+      "source": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+      "target": "agent-memory",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "local-contrast-closes-the-gap-that-provenance-signatures-leave-open",
-      "target": "attack-success",
+      "source": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse",
+      "target": "agent-memory",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

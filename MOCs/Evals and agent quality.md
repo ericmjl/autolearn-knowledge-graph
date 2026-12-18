@@ -282,6 +282,7 @@
 - [[notes-on-your-eval-set-is-a-frozen-photograph-of-traffic-your-users-already-left-tianpan-co|Your Eval Set Is a Frozen Photograph of Traffic Your Users Already Left - TianPan.co]]
 - [[notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards|Judging the Judges: Confidence and Disagreement in Rubrics as Rewards]]
 - [[notes-on-optimizing-agent-user-interactions-with-monte-carlo-s-evals|Optimizing Agent-user Interactions With Monte Carlo's Evals]]
+- [[notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration|Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration]]
 
 ## Notes
 
@@ -587,6 +588,7 @@
 - [[recency-sliced-scores-expose-the-drift-the-aggregate-hides|Recency-sliced scores expose the drift the aggregate hides]]
 - [[judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights|Judge ensembling beats a single judge only when it filters and reweights]]
 - [[whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss|Whole-conversation evals catch the frustration that span-level checks miss]]
+- [[long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse|Long-term multi-agent memory overstates evidence unless shared sources collapse]]
 
 ## Open questions
 
