@@ -3947,6 +3947,13 @@
   "publication": "Alphaxiv",
   "date": "2026-10-01"
  },
+ "vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and": {
+  "title": "VITAL: A framework for validating agentic AI in pharmaceutical drug development and clinical trial operations",
+  "url": "https://arxiv.org/html/2611.22973v1",
+  "authors": "",
+  "publication": "arXiv",
+  "date": "2025-02-28"
+ },
  "warm-sandbox-pool-openhands-docs": {
   "title": "Warm Sandbox Pool - OpenHands Docs",
   "url": "https://docs.openhands.dev/cookbook/warm-sandbox-pool",
