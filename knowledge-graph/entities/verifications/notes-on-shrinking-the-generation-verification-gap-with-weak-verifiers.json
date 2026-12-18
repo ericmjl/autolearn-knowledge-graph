@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1215,
+ "completion_tokens": 1271,
+ "reasoning_tokens": 922,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.1,
+ "completion_tokens_all": 1271,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Weaver",
+   "relation": "uses",
+   "target": "weak-supervision latent-variable model",
+   "verdict": "supported",
+   "reason": "Quote says Weaver estimates verifier accuracy with the weak-supervision latent-variable model."
+  },
+  {
+   "id": 1,
+   "source": "weighted ensembles",
+   "relation": "improves_on",
+   "target": "unweighted averaging",
+   "verdict": "supported",
+   "reason": "Quote says unweighted averaging underperforms weighted ensembles by up to 11.2 points."
+  },
+  {
+   "id": 2,
+   "source": "Weaver",
+   "relation": "improves_on",
+   "target": "unweighted averaging",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Weaver beats unweighted averaging by 17.1%."
+  },
+  {
+   "id": 3,
+   "source": "Weaver",
+   "relation": "improves_on",
+   "target": "majority voting",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Weaver beats majority voting by 13.5%."
+  },
+  {
+   "id": 4,
+   "source": "Weaver",
+   "relation": "improves_on",
+   "target": "Pass@1",
+   "verdict": "supported",
+   "reason": "Quote says Weaver improves over Pass@1 by 17.9% and 14.5%."
+  },
+  {
+   "id": 5,
+   "source": "Llama 3.3 70B",
+   "relation": "uses",
+   "target": "Weaver",
+   "verdict": "wrong_direction",
+   "reason": "Quote has Llama generating samples for Weaver, not Llama using Weaver."
+  },
+  {
+   "id": 6,
+   "source": "Weaver",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports Weaver reaching 87.7% average accuracy."
+  },
+  {
+   "id": 7,
+   "source": "400M cross-encoder",
+   "relation": "measured_by",
+   "target": "FLOPs",
+   "verdict": "supported",
+   "reason": "Quote reports the cross-encoder cutting inference FLOPs by 99.97%."
+  }
+ ]
+}

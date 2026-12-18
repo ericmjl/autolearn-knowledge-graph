@@ -1,0 +1,166 @@
+{
+ "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2c890bf2e180b514",
+ "extracted_at": "2026-12-17T22:21:22-05:00",
+ "prompt_tokens": 1709,
+ "completion_tokens": 5103,
+ "reasoning_tokens": 3828,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 177.0,
+ "completion_tokens_all": 5103,
+ "entities": [
+  {
+   "name": "Weaver",
+   "type": "Method",
+   "quote": "The Weaver framework binarizes verifier outputs, discards uninformative verifiers, estimates each verifier's accuracy with a weak-supervision latent-variable model, and combines the votes into a weighted score."
+  },
+  {
+   "name": "unweighted averaging",
+   "type": "Method",
+   "quote": "Weaver beats unweighted averaging by 17.1% and majority voting by 13.5%"
+  },
+  {
+   "name": "weighted ensembles",
+   "type": "Method",
+   "quote": "Weighted ensembles beat naive averaging by up to 11.2 points."
+  },
+  {
+   "name": "weak-supervision latent-variable model",
+   "type": "Method",
+   "quote": "estimates each verifier's accuracy with a weak-supervision latent-variable model"
+  },
+  {
+   "name": "Llama 3.3 70B",
+   "type": "Tool",
+   "quote": "With Llama 3.3 70B generating 100 samples per query, Weaver reaches 87.7% average accuracy"
+  },
+  {
+   "name": "o3-mini",
+   "type": "Tool",
+   "quote": "within 0.5% of o3-mini (88.2%)"
+  },
+  {
+   "name": "400M cross-encoder",
+   "type": "Tool",
+   "quote": "a distilled 400M cross-encoder keeps 98.2% of the gain while cutting inference FLOPs by 99.97%"
+  },
+  {
+   "name": "majority voting",
+   "type": "Method",
+   "quote": "majority voting by 13.5%"
+  },
+  {
+   "name": "Pass@1",
+   "type": "Metric",
+   "quote": "improves over Pass@1 by 17.9% for 8B models and 14.5% for 70B models"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Weaver reaches 87.7% average accuracy"
+  },
+  {
+   "name": "FLOPs",
+   "type": "Metric",
+   "quote": "cutting inference FLOPs by 99.97%"
+  },
+  {
+   "name": "Pass@100 oracle upper bound",
+   "type": "Metric",
+   "quote": "4.2% of the Pass@100 oracle upper bound"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Weaver",
+   "relation": "uses",
+   "target": "weak-supervision latent-variable model",
+   "quote": "The Weaver framework binarizes verifier outputs, discards uninformative verifiers, estimates each verifier's accuracy with a weak-supervision latent-variable model, and combines the votes into a weighted score.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Weaver estimates verifier accuracy with the weak-supervision latent-variable model.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "weighted ensembles",
+   "relation": "improves_on",
+   "target": "unweighted averaging",
+   "quote": "Naive unweighted averaging of verifier scores underperforms weighted ensembles by up to 11.2 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote says unweighted averaging underperforms weighted ensembles by up to 11.2 points."
+  },
+  {
+   "source": "Weaver",
+   "relation": "improves_on",
+   "target": "unweighted averaging",
+   "quote": "Weaver beats unweighted averaging by 17.1% and majority voting by 13.5%",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Weaver beats unweighted averaging by 17.1%."
+  },
+  {
+   "source": "Weaver",
+   "relation": "improves_on",
+   "target": "majority voting",
+   "quote": "Weaver beats unweighted averaging by 17.1% and majority voting by 13.5%",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Weaver beats majority voting by 13.5%."
+  },
+  {
+   "source": "Weaver",
+   "relation": "improves_on",
+   "target": "Pass@1",
+   "quote": "Weaver beats unweighted averaging by 17.1% and majority voting by 13.5% (15.5% in the results section), and improves over Pass@1 by 17.9% for 8B models and 14.5% for 70B models.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Weaver improves over Pass@1 by 17.9% and 14.5%."
+  },
+  {
+   "source": "Weaver",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Weaver reaches 87.7% average accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Weaver reaching 87.7% average accuracy."
+  },
+  {
+   "source": "400M cross-encoder",
+   "relation": "measured_by",
+   "target": "FLOPs",
+   "quote": "a distilled 400M cross-encoder keeps 98.2% of the gain while cutting inference FLOPs by 99.97%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the cross-encoder cutting inference FLOPs by 99.97%."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "400M cross-encoder",
+    "relation": "depends_on",
+    "target": "Weaver",
+    "quote": "A 400M-parameter cross-encoder trained on Weaver's pseudolabels retains 98.2% of the performance"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Llama 3.3 70B",
+   "relation": "uses",
+   "target": "Weaver",
+   "quote": "With Llama 3.3 70B generating 100 samples per query, Weaver reaches 87.7% average accuracy",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote has Llama generating samples for Weaver, not Llama using Weaver."
+  }
+ ]
+}

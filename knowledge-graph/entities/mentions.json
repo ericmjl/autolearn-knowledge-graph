@@ -20544,7 +20544,7 @@
   "type": "Concept",
   "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits.",
   "id": "frozen-regression-suites",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
@@ -20553,7 +20553,7 @@
   "type": "Concept",
   "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits.",
   "id": "held-out-transfer-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
@@ -20562,7 +20562,7 @@
   "type": "Concept",
   "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits.",
   "id": "headline-benchmark-gains",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
@@ -20571,7 +20571,7 @@
   "type": "Concept",
   "quote": "Frozen regression suites and held-out transfer tests, not headline benchmark gains, gate promotion of self-evolved harness edits.",
   "id": "self-evolved-harness-edits",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
@@ -20580,7 +20580,7 @@
   "type": "Concept",
   "quote": "In the coverage record, each of 16 evolved agents gained between one and 15 newly solved benchmark tasks while losing between two and ten tasks its earlier version had solved",
   "id": "coverage-record",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
@@ -20598,7 +20598,7 @@
   "type": "Concept",
   "quote": "A task that passes the selected benchmark can still become a failure on previously passed work, especially irreversible tool and authorization behaviors",
   "id": "irreversible-tool-and-authorization-behaviors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
@@ -20607,7 +20607,7 @@
   "type": "Concept",
   "quote": "reject any edit that loses protected behavior even when it improves the selected benchmark.",
   "id": "protected-behavior",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
@@ -20616,7 +20616,7 @@
   "type": "Concept",
   "quote": "reject any edit that loses protected behavior even when it improves the selected benchmark.",
   "id": "selected-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
@@ -20625,7 +20625,7 @@
   "type": "Concept",
   "quote": "so a leaderboard gain or best-parent choice never ensures monotonic improvement or safety.",
   "id": "monotonic-improvement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion",
@@ -20643,7 +20643,7 @@
   "type": "Concept",
   "quote": "seven of the eight general-task transfer comparisons lost coverage.",
   "id": "general-task-transfer-comparisons",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see",
@@ -51711,7 +51711,7 @@
   "type": "Concept",
   "quote": "A controlled evaluation of self-evolving agent harnesses reports that every one of 16 evolved agents gained between one and 15 solved tasks",
   "id": "self-evolving-agent-harnesses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
@@ -51720,7 +51720,7 @@
   "type": "Metric",
   "quote": "The study treats task coverage as a changing set, not one scalar score",
   "id": "task-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
@@ -51729,7 +51729,7 @@
   "type": "Concept",
   "quote": "The case uses task coverage and held-out transfer instead of a single aggregate score",
   "id": "held-out-transfer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
@@ -51738,7 +51738,7 @@
   "type": "Metric",
   "quote": "The case uses task coverage and held-out transfer instead of a single aggregate score",
   "id": "single-aggregate-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
@@ -51747,7 +51747,7 @@
   "type": "Concept",
   "quote": "Production admission needs a pinned regression suite and held-out transfer test",
   "id": "production-admission",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
@@ -51783,7 +51783,7 @@
   "type": "Concept",
   "quote": "some agents improved repeated-run reliability while losing coverage in general tasks",
   "id": "repeated-run-reliability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
@@ -51792,7 +51792,7 @@
   "type": "Concept",
   "quote": "An aggregate benchmark gain conceals per-task losses",
   "id": "aggregate-benchmark-gain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
@@ -51801,7 +51801,7 @@
   "type": "Concept",
   "quote": "An aggregate benchmark gain conceals per-task losses",
   "id": "per-task-losses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
@@ -51810,7 +51810,7 @@
   "type": "Concept",
   "quote": "A leaderboard gain or best-parent selection does not ensure monotonic improvement",
   "id": "leaderboard-gain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
@@ -80296,6 +80296,114 @@
   "quote": "SnapKV scores prefix positions from an observation window",
   "id": "observation-window",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+  "kind": "source-note",
+  "surface": "Weaver",
+  "type": "Method",
+  "quote": "The Weaver framework binarizes verifier outputs, discards uninformative verifiers, estimates each verifier's accuracy with a weak-supervision latent-variable model, and combines the votes into a weighted score.",
+  "id": "weaver",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+  "kind": "source-note",
+  "surface": "unweighted averaging",
+  "type": "Method",
+  "quote": "Weaver beats unweighted averaging by 17.1% and majority voting by 13.5%",
+  "id": "unweighted-averaging",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+  "kind": "source-note",
+  "surface": "weighted ensembles",
+  "type": "Method",
+  "quote": "Weighted ensembles beat naive averaging by up to 11.2 points.",
+  "id": "weighted-ensembles",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+  "kind": "source-note",
+  "surface": "weak-supervision latent-variable model",
+  "type": "Method",
+  "quote": "estimates each verifier's accuracy with a weak-supervision latent-variable model",
+  "id": "weak-supervision-latent-variable-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+  "kind": "source-note",
+  "surface": "Llama 3.3 70B",
+  "type": "Tool",
+  "quote": "With Llama 3.3 70B generating 100 samples per query, Weaver reaches 87.7% average accuracy",
+  "id": "llama-3.3-70b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+  "kind": "source-note",
+  "surface": "o3-mini",
+  "type": "Tool",
+  "quote": "within 0.5% of o3-mini (88.2%)",
+  "id": "o3-mini",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+  "kind": "source-note",
+  "surface": "400M cross-encoder",
+  "type": "Tool",
+  "quote": "a distilled 400M cross-encoder keeps 98.2% of the gain while cutting inference FLOPs by 99.97%",
+  "id": "400m-cross-encoder",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+  "kind": "source-note",
+  "surface": "majority voting",
+  "type": "Method",
+  "quote": "majority voting by 13.5%",
+  "id": "majority-voting",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+  "kind": "source-note",
+  "surface": "Pass@1",
+  "type": "Metric",
+  "quote": "improves over Pass@1 by 17.9% for 8B models and 14.5% for 70B models",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Weaver reaches 87.7% average accuracy",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+  "kind": "source-note",
+  "surface": "FLOPs",
+  "type": "Metric",
+  "quote": "cutting inference FLOPs by 99.97%",
+  "id": "flops",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+  "kind": "source-note",
+  "surface": "Pass@100 oracle upper bound",
+  "type": "Metric",
+  "quote": "4.2% of the Pass@100 oracle upper bound",
+  "id": "pass-100-oracle-upper-bound",
+  "how": "new"
  },
  {
   "note": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",

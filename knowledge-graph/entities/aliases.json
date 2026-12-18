@@ -47733,6 +47733,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "weaver": {
+   "name": "Weaver",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unweighted-averaging": {
+   "name": "unweighted averaging",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weighted-ensembles": {
+   "name": "weighted ensembles",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weak-supervision-latent-variable-model": {
+   "name": "weak-supervision latent-variable model",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "o3-mini": {
+   "name": "o3-mini",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "400m-cross-encoder": {
+   "name": "400M cross-encoder",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flops": {
+   "name": "FLOPs",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pass-100-oracle-upper-bound": {
+   "name": "Pass@100 oracle upper bound",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -71238,6 +71286,26 @@
    "string": 0.765,
    "cosine": 0.798,
    "note": "notes-on-every-tested-self-evolving-agent-gained-tasks-while-regressing-on-solved-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "weighted ensembles",
+   "b": "debate ensembles",
+   "b_id": "debate-ensembles",
+   "string": 0.75,
+   "cosine": 0.769,
+   "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "400M cross-encoder",
+   "b": "cross-encoder",
+   "b_id": "cross-encoder",
+   "string": 0.839,
+   "cosine": 0.849,
+   "note": "notes-on-shrinking-the-generation-verification-gap-with-weak-verifiers",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
