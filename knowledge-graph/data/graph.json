@@ -35847,6 +35847,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/automated-failure-attribution-narrows-the-suspect-list-not-the-verdict.md"
+    },
+    {
+      "id": "raw-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+      "type": "RawArticle",
+      "label": "Agentic AI Defense: Decode-Time Provenance Binding for MCP",
+      "title": "Agentic AI Defense: Decode-Time Provenance Binding for MCP",
+      "url": "https://arxiv.org/html/2610.31974",
+      "hash_sha256": "f4f4919a17738765",
+      "fetched_at": "2026-12-19T14:02:06Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/agentic-ai-defense-decode-time-provenance-binding-for-mcp.md",
+      "created_at": "2026-12-19T14:15:00Z"
+    },
+    {
+      "id": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+      "type": "SourceNote",
+      "label": "Notes on: Agentic AI Defense: Decode-Time Provenance Binding for MCP",
+      "title": "Notes on: Agentic AI Defense: Decode-Time Provenance Binding for MCP",
+      "raw": "agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+      "url": "https://arxiv.org/html/2610.31974",
+      "created_at": "2026-12-19T14:03:12Z",
+      "updated_at": "2026-12-19T14:03:12Z",
+      "path": "source-notes/notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp.md"
+    },
+    {
+      "id": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+      "type": "EvergreenNote",
+      "label": "Decode-time provenance binding contains what text-channel taint cannot",
+      "title": "Decode-time provenance binding contains what text-channel taint cannot",
+      "slug": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+      "inputs": [
+        "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+        "taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2610.31974",
+        "https://antigravitylab.net/en/articles/agents/antigravity-untrusted-input-taint-tracking-capability-downgrade",
+        "https://martinfowler.com/articles/agentic-ai-security.html",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-19T14:11:36Z",
+      "updated_at": "2026-12-19T14:11:36Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/decode-time-provenance-binding-contains-what-text-channel-taint-cannot.md"
     }
   ],
   "edges": [
@@ -54466,6 +54514,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+      "target": "reasoning-models",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -54694,6 +54770,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agentic-ai-and-security",
       "target": "raw-agentic-ai-and-security"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+      "target": "raw-agentic-ai-defense-decode-time-provenance-binding-for-mcp"
     },
     {
       "type": "SUMMARIZES",
@@ -60402,6 +60483,16 @@
       "target": "a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise",
       "why": "Note A builds on Note B\u2019s lifecycle/decay idea by adding concrete per-page-type half-lives and the access/reinforcement reset mechanism.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+      "target": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+      "target": "taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages"
     },
     {
       "type": "SYNTHESIZES",
@@ -66195,29 +66286,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
-      "target": "reasoning-models",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
-      "target": "multi-agent-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
-      "target": "multi-agent-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
-      "target": "full-context",
+      "source": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+      "target": "attack-success",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
