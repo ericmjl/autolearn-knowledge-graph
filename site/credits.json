@@ -4206,6 +4206,13 @@
   "publication": "John Young",
   "date": "2026-06-22"
  },
+ "which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi": {
+  "title": "Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems",
+  "url": "https://arxiv.org/abs/2505.00212",
+  "authors": "Zhang, Shaokun, Yin, Ming, Jieyu, Liu, Jiale, Han, Zhiguang, Jingyang, Beibin, Wang, Chi, Huazheng, Chen, Yiran, Wu, Qingyun",
+  "publication": "arXiv.org",
+  "date": "2025-04-30"
+ },
  "which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model": {
   "title": "Which Model Is Actually Serving You? IRIS: Budgeted Black-Box Auditing of Model Substitution and Routing Dilution in LLM Gateways",
   "url": "https://arxiv.org/abs/2607.20860",
