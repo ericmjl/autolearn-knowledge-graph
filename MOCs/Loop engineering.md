@@ -171,6 +171,7 @@
 - [[notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504|StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]]
 - [[notes-on-proact-agentic-lookahead-in-interactive-environments|ProAct: Agentic Lookahead in Interactive Environments]]
 - [[notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control|A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control]]
+- [[notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning|Think Again or Think Longer? Selective Verification for Budget-Aware Reasoning]]
 
 ## Notes
 

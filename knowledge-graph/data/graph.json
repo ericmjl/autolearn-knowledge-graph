@@ -36233,6 +36233,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/golden-set-ci-gates-and-production-sampling-keep-judges-honest.md"
+    },
+    {
+      "id": "raw-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+      "type": "RawArticle",
+      "label": "Think Again or Think Longer? Selective Verification for Budget-Aware Reasoning",
+      "title": "Think Again or Think Longer? Selective Verification for Budget-Aware Reasoning",
+      "url": "https://arxiv.org/html/2606.19808",
+      "hash_sha256": "81ffa6b0c0068e71",
+      "fetched_at": "2026-12-19T21:01:29Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/think-again-or-think-longer-selective-verification-for-budget-aware-reasoning.md",
+      "created_at": "2026-12-19T21:14:20Z"
+    },
+    {
+      "id": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+      "type": "SourceNote",
+      "label": "Notes on: Think Again or Think Longer? Selective Verification for Budget-Aware Reasoning",
+      "title": "Notes on: Think Again or Think Longer? Selective Verification for Budget-Aware Reasoning",
+      "raw": "think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+      "url": "https://arxiv.org/html/2606.19808",
+      "created_at": "2026-12-19T21:02:03Z",
+      "updated_at": "2026-12-19T21:02:03Z",
+      "path": "source-notes/notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning.md"
+    },
+    {
+      "id": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+      "type": "EvergreenNote",
+      "label": "Selective verification is a recovery tool, not the cheapest path",
+      "title": "Selective verification is a recovery tool, not the cheapest path",
+      "slug": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+      "inputs": [
+        "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+        "independent-verification-beats-shared-visibility-for-agent-quality",
+        "a-same-model-verifier-must-test-disagreement-and-consensus"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.19808",
+        "https://www.ai21.com/blog/you-need-a-verifier/",
+        "https://en.wikipedia.org/wiki/Oversight",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://www.alphaxiv.org/abs/2610.00972",
+        "https://ai.info/literacy/ai-agents/verifiers-tests-critics-outcomes",
+        "https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/"
+      ],
+      "created_at": "2026-12-19T21:10:36Z",
+      "updated_at": "2026-12-19T21:10:36Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/selective-verification-is-a-recovery-tool-not-the-cheapest-path.md"
     }
   ],
   "edges": [
@@ -55041,6 +55093,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stop-flaky-ai-agent-evals-from-gating-releases",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -57799,6 +57907,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
       "target": "raw-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+      "target": "raw-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning"
     },
     {
       "type": "SUMMARIZES",
@@ -65093,6 +65206,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+      "target": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+      "target": "independent-verification-beats-shared-visibility-for-agent-quality"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+      "target": "a-same-model-verifier-must-test-disagreement-and-consensus"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "self-and-other-labels-not-output-quality-drive-llm-judge-bias",
       "target": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges"
     },
@@ -66875,57 +67003,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
-      "target": "eval-run",
+      "source": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+      "target": "total-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
-      "target": "eval-run",
+      "source": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+      "target": "token-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
-      "target": "eval-run",
+      "source": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+      "target": "total-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
-      "target": "eval-run",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stop-flaky-ai-agent-evals-from-gating-releases",
-      "target": "eval-run",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
-      "target": "eval-run",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
-      "target": "eval-run",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
-      "target": "eval-run",
+      "source": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+      "target": "token-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
