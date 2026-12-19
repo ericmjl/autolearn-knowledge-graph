@@ -287,6 +287,7 @@
 - [[notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and|VITAL: A framework for validating agentic AI in pharmaceutical drug development and clinical trial operations]]
 - [[notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric|AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality]]
 - [[notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap|Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap]]
+- [[notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a|Don't Accept an Agent's Numbers and Citations As-Is — A Verification Gate Built on a Dedicated Auditor Subagent]]
 
 ## Notes
 
@@ -598,6 +599,7 @@
 - [[acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system|Acceptance specifications must be re-validated when any material part of the system changes]]
 - [[always-on-judges-age-through-drift-coverage-alignment-and-freshness|Always-on judges age through drift: coverage, alignment, and freshness]]
 - [[code-release-does-not-buy-verification-in-research-agents|Code release does not buy verification in research agents]]
+- [[an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides|An independent fail-closed verification gate catches the drift self-checking hides]]
 
 ## Open questions
 

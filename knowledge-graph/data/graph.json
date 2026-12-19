@@ -35212,6 +35212,59 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/code-release-does-not-buy-verification-in-research-agents.md"
+    },
+    {
+      "id": "raw-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+      "type": "RawArticle",
+      "label": "Don't Accept an Agent's Numbers and Citations As-Is \u2014 A Verification Gate Built on a Dedicated Auditor Subagent",
+      "title": "Don't Accept an Agent's Numbers and Citations As-Is \u2014 A Verification Gate Built on a Dedicated Auditor Subagent",
+      "url": "https://claudelab.net/en/articles/claude-code/claude-code-agent-output-claim-verification-gate",
+      "hash_sha256": "868549c723879b77",
+      "fetched_at": "2026-12-19T02:01:59Z",
+      "fetch_status": "ok",
+      "domain": "claudelab.net",
+      "path": "raw/don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a.md",
+      "created_at": "2026-12-19T02:11:39Z"
+    },
+    {
+      "id": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+      "type": "SourceNote",
+      "label": "Notes on: Don't Accept an Agent's Numbers and Citations As-Is \u2014 A Verification Gate Built on a Dedicated Auditor Subagent",
+      "title": "Notes on: Don't Accept an Agent's Numbers and Citations As-Is \u2014 A Verification Gate Built on a Dedicated Auditor Subagent",
+      "raw": "don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+      "url": "https://claudelab.net/en/articles/claude-code/claude-code-agent-output-claim-verification-gate",
+      "created_at": "2026-12-19T02:02:29Z",
+      "updated_at": "2026-12-19T02:02:29Z",
+      "path": "source-notes/notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a.md"
+    },
+    {
+      "id": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+      "type": "EvergreenNote",
+      "label": "An independent fail-closed verification gate catches the drift self-checking hides",
+      "title": "An independent fail-closed verification gate catches the drift self-checking hides",
+      "slug": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+      "inputs": [
+        "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+        "claim-ledger-auditing-extends-across-agents-through-the-subagent-report",
+        "subagent-reports-are-auditable-only-against-the-transcript"
+      ],
+      "provenance_urls": [
+        "https://claudelab.net/en/articles/claude-code/claude-code-agent-output-claim-verification-gate",
+        "https://arxiv.org/html/2611.17041",
+        "https://arxiv.org/html/2606.02060",
+        "https://arxiv.org/html/2609.17930v1",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://arxiv.org/html/2609.20812"
+      ],
+      "created_at": "2026-12-19T02:08:01Z",
+      "updated_at": "2026-12-19T02:08:01Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides.md"
     }
   ],
   "edges": [
@@ -53572,6 +53625,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "code-release-does-not-buy-verification-in-research-agents",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "code-release-does-not-buy-verification-in-research-agents",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -54490,6 +54557,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge",
       "target": "raw-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+      "target": "raw-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a"
     },
     {
       "type": "SUMMARIZES",
@@ -57987,6 +58059,21 @@
       "type": "SYNTHESIZES",
       "source": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
       "target": "eval-suites-stay-honest-when-production-failures-feed-back-into-them"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+      "target": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+      "target": "claim-ledger-auditing-extends-across-agents-through-the-subagent-report"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+      "target": "subagent-reports-are-auditable-only-against-the-transcript"
     },
     {
       "type": "SYNTHESIZES",
@@ -65101,15 +65188,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "code-release-does-not-buy-verification-in-research-agents",
-      "target": "research-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "code-release-does-not-buy-verification-in-research-agents",
-      "target": "agent-cannot",
+      "source": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
