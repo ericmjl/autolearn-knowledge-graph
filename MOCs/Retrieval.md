@@ -74,6 +74,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration|Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration]]
 - [[notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning|When should I search more: Adaptive Complex Query Optimization with Reinforcement Learning]]
 - [[notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag|The Semantic Illusion: Certified Limits of Embedding-Based Hallucination Detection in RAG Systems]]
+- [[notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates|The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co]]
 
 ## Notes
 
@@ -130,6 +131,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]]
 - [[sub-query-budgets-are-retriever-specific-not-fixed|Sub-query budgets are retriever-specific, not fixed]]
 - [[embedding-similarity-cannot-certify-rag-hallucination-detection|Embedding similarity cannot certify RAG hallucination detection]]
+- [[silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics|Silent ingestion-time dedup regressions hide inside clean retrieval metrics]]
 
 ## See also
 

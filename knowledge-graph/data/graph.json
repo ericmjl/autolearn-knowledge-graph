@@ -35946,6 +35946,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice.md"
+    },
+    {
+      "id": "raw-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+      "type": "RawArticle",
+      "label": "The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co",
+      "title": "The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/06/03/the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+      "hash_sha256": "92cfff09fe9463a4",
+      "fetched_at": "2026-12-19T16:01:32Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates.md",
+      "created_at": "2026-12-19T16:14:33Z"
+    },
+    {
+      "id": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+      "type": "SourceNote",
+      "label": "Notes on: The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co",
+      "title": "Notes on: The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co",
+      "raw": "the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+      "url": "https://tianpan.co/blog/2026/06/03/the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+      "created_at": "2026-12-19T16:01:59Z",
+      "updated_at": "2026-12-19T16:01:59Z",
+      "path": "source-notes/notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates.md"
+    },
+    {
+      "id": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+      "type": "EvergreenNote",
+      "label": "Silent ingestion-time dedup regressions hide inside clean retrieval metrics",
+      "title": "Silent ingestion-time dedup regressions hide inside clean retrieval metrics",
+      "slug": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+      "inputs": [
+        "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+        "repeated-poisoned-passages-flip-detection-direction-across-models"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026/06/03/the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+        "https://arxiv.org/html/2610.41012",
+        "https://aithinkerlab.com/rag-poisoning-attacks-risks-defenses/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-19T16:10:47Z",
+      "updated_at": "2026-12-19T16:10:47Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics.md"
     }
   ],
   "edges": [
@@ -54600,6 +54648,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+      "target": "every-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+      "target": "every-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -57308,6 +57391,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
       "target": "raw-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+      "target": "raw-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates"
     },
     {
       "type": "SUMMARIZES",
@@ -64877,6 +64965,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+      "target": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+      "target": "repeated-poisoned-passages-flip-detection-direction-across-models"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
       "target": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your"
     },
@@ -66359,36 +66457,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
-      "target": "eval-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
-      "target": "every-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
-      "target": "every-eval",
+      "source": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
