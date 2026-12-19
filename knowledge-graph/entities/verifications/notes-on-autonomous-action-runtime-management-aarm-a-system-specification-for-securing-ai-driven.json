@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1242,
+ "completion_tokens": 1063,
+ "reasoning_tokens": 689,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.2,
+ "completion_tokens_all": 1063,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "action layer",
+   "relation": "contrasts_with",
+   "target": "orchestration layer",
+   "verdict": "supported",
+   "reason": "Quote sets action layer against orchestration layer as the boundary."
+  },
+  {
+   "id": 1,
+   "source": "AARM",
+   "relation": "uses",
+   "target": "action boundary",
+   "verdict": "supported",
+   "reason": "Action boundary is the intervention point; AARM intervenes between decision and execution."
+  },
+  {
+   "id": 2,
+   "source": "semantic distance",
+   "relation": "uses",
+   "target": "embedding similarity",
+   "verdict": "supported",
+   "reason": "Explicitly measures drift \"using embedding similarity\"."
+  },
+  {
+   "id": 3,
+   "source": "context accumulation",
+   "relation": "uses",
+   "target": "data classification",
+   "verdict": "supported",
+   "reason": "Context accumulation \"tracks data classification\"."
+  },
+  {
+   "id": 4,
+   "source": "intent boundaries",
+   "relation": "uses",
+   "target": "data classification",
+   "verdict": "supported",
+   "reason": "Intent boundaries flag actions exceeding data classification levels."
+  },
+  {
+   "id": 5,
+   "source": "AARM",
+   "relation": "uses",
+   "target": "cross-agent context tracking",
+   "verdict": "supported",
+   "reason": "AARM mitigates \"with cross-agent context tracking\"."
+  },
+  {
+   "id": 6,
+   "source": "AARM",
+   "relation": "uses",
+   "target": "transitive trust limits",
+   "verdict": "supported",
+   "reason": "AARM mitigates \"with ... transitive trust limits\"."
+  },
+  {
+   "id": 7,
+   "source": "AARM",
+   "relation": "uses",
+   "target": "blast-radius containment",
+   "verdict": "supported",
+   "reason": "AARM mitigates \"with ... blast-radius containment\"."
+  },
+  {
+   "id": 8,
+   "source": "AARM",
+   "relation": "depends_on",
+   "target": "distributed tracing standards",
+   "verdict": "supported",
+   "reason": "Full mitigation requires distributed tracing standards."
+  },
+  {
+   "id": 9,
+   "source": "AARM",
+   "relation": "depends_on",
+   "target": "federated receipt verification",
+   "verdict": "supported",
+   "reason": "Full mitigation requires federated receipt verification."
+  }
+ ]
+}

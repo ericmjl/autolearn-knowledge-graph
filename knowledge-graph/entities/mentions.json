@@ -17298,6 +17298,114 @@
   "how": "alias"
  },
  {
+  "note": "delegation-breaks-the-single-chain-action-baseline",
+  "kind": "evergreen",
+  "surface": "Delegation",
+  "type": "Concept",
+  "quote": "under delegation the unit of detection is the full delegation graph, not the per-agent chain",
+  "id": "delegation",
+  "how": "new"
+ },
+ {
+  "note": "delegation-breaks-the-single-chain-action-baseline",
+  "kind": "evergreen",
+  "surface": "single-chain baseline",
+  "type": "Concept",
+  "quote": "Delegation breaks the single-chain baseline that runtime action-chain correlation assumes.",
+  "id": "single-chain-baseline",
+  "how": "new"
+ },
+ {
+  "note": "delegation-breaks-the-single-chain-action-baseline",
+  "kind": "evergreen",
+  "surface": "Cross-agent context tracking",
+  "type": "Method",
+  "quote": "Cross-agent context tracking lets the downstream agent be scored against the original user request rather than the delegating agent's instructions.",
+  "id": "cross-agent-context-tracking",
+  "how": "new"
+ },
+ {
+  "note": "delegation-breaks-the-single-chain-action-baseline",
+  "kind": "evergreen",
+  "surface": "Transitive trust limits",
+  "type": "Concept",
+  "quote": "Transitive trust limits and blast-radius containment stop a single compromised agent from escalating privileges across a delegation chain",
+  "id": "transitive-trust-limits",
+  "how": "new"
+ },
+ {
+  "note": "delegation-breaks-the-single-chain-action-baseline",
+  "kind": "evergreen",
+  "surface": "Blast-radius containment",
+  "type": "Concept",
+  "quote": "Transitive trust limits and blast-radius containment stop a single compromised agent from escalating privileges across a delegation chain",
+  "id": "blast-radius-containment",
+  "how": "new"
+ },
+ {
+  "note": "delegation-breaks-the-single-chain-action-baseline",
+  "kind": "evergreen",
+  "surface": "Distributed tracing standards",
+  "type": "Concept",
+  "quote": "full mitigation depends on distributed tracing standards and federated receipt verification that remain under active research",
+  "id": "distributed-tracing-standards",
+  "how": "new"
+ },
+ {
+  "note": "delegation-breaks-the-single-chain-action-baseline",
+  "kind": "evergreen",
+  "surface": "Federated receipt verification",
+  "type": "Concept",
+  "quote": "full mitigation depends on distributed tracing standards and federated receipt verification that remain under active research",
+  "id": "federated-receipt-verification",
+  "how": "new"
+ },
+ {
+  "note": "delegation-breaks-the-single-chain-action-baseline",
+  "kind": "evergreen",
+  "surface": "Full delegation graph",
+  "type": "Concept",
+  "quote": "under delegation the unit of detection is the full delegation graph, not the per-agent chain",
+  "id": "full-delegation-graph",
+  "how": "new"
+ },
+ {
+  "note": "delegation-breaks-the-single-chain-action-baseline",
+  "kind": "evergreen",
+  "surface": "Per-agent chain",
+  "type": "Concept",
+  "quote": "under delegation the unit of detection is the full delegation graph, not the per-agent chain",
+  "id": "per-agent-chain",
+  "how": "new"
+ },
+ {
+  "note": "delegation-breaks-the-single-chain-action-baseline",
+  "kind": "evergreen",
+  "surface": "AARM",
+  "type": "Paper",
+  "quote": "In the AARM source, a compromised agent A can invoke agent B with instructions that read as legitimate inside B's context while serving the attacker's goals.",
+  "id": "aarm",
+  "how": "new"
+ },
+ {
+  "note": "delegation-breaks-the-single-chain-action-baseline",
+  "kind": "evergreen",
+  "surface": "Original user request",
+  "type": "Concept",
+  "quote": "Score each receiving agent against the original user request and not against the delegating agent's instructions.",
+  "id": "original-user-request",
+  "how": "new"
+ },
+ {
+  "note": "delegation-breaks-the-single-chain-action-baseline",
+  "kind": "evergreen",
+  "surface": "Accumulated intent chain",
+  "type": "Concept",
+  "quote": "Keep the original request and the accumulated intent chain explicit across every hop of a delegation.",
+  "id": "accumulated-intent-chain",
+  "how": "new"
+ },
+ {
   "note": "deliberate-supervision-patterns-keep-manual-coding-skills-alive-while-delegating-to-agents",
   "kind": "evergreen",
   "surface": "cognitive offloading",
@@ -20580,7 +20688,7 @@
   "type": "Concept",
   "quote": "Bound the re-read by the fingerprint: check freshness per scope on every step",
   "id": "fingerprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
@@ -20589,7 +20697,7 @@
   "type": "Tool",
   "quote": "In the autocontext source, that loop gains an instrument: each context file carries a stat()-only fingerprint with fresh, stale, or missing state",
   "id": "autocontext",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
@@ -20598,7 +20706,7 @@
   "type": "Concept",
   "quote": "each context file carries a stat()-only fingerprint with fresh, stale, or missing state",
   "id": "stat--only-fingerprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
@@ -20607,7 +20715,7 @@
   "type": "Concept",
   "quote": "A semantic fingerprint over exports, imports, and policy facts separates cosmetic edits from API-surface changes",
   "id": "semantic-fingerprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
@@ -20616,7 +20724,7 @@
   "type": "Concept",
   "quote": "A legacy 3-state mode stays the default for compat; the 4-state semantic mode is opt-in.",
   "id": "legacy-3-state-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
@@ -20625,7 +20733,7 @@
   "type": "Concept",
   "quote": "A legacy 3-state mode stays the default for compat; the 4-state semantic mode is opt-in.",
   "id": "4-state-semantic-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
@@ -20634,7 +20742,7 @@
   "type": "Concept",
   "quote": "a lean file carries summary, decisions, constraints and subdirectory routing instead of file listings and interfaces, which live behind --full",
   "id": "lean-file",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
@@ -20643,7 +20751,7 @@
   "type": "Concept",
   "quote": "A stale scope triggers a regen of that scope, not a re-read of the whole tree",
   "id": "stale-scope",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
@@ -20652,7 +20760,7 @@
   "type": "Concept",
   "quote": "Bound the re-read by the fingerprint: check freshness per scope on every step",
   "id": "re-read",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
@@ -41130,6 +41238,240 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "AARM",
+  "type": "Concept",
+  "quote": "Autonomous Action Runtime Management (AARM): A System Specification for Securing AI-Driven Actions at Runtime",
+  "id": "aarm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "tamper-evident receipts",
+  "type": "Concept",
+  "quote": "enforces authorization decisions (allow, deny, modify, defer, step-up), and records tamper-evident receipts",
+  "id": "tamper-evident-receipts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "compositional risk",
+  "type": "Concept",
+  "quote": "The paper formalizes compositional risk (a read followed by an external send can be a breach though each action is permitted)",
+  "id": "compositional-risk",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "intent drift",
+  "type": "Concept",
+  "quote": "intent drift as gradual divergence through the agent's own reasoning",
+  "id": "intent-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "action layer",
+  "type": "Concept",
+  "quote": "The boundary is the action layer, not the model",
+  "id": "action-layer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "orchestration layer",
+  "type": "Concept",
+  "quote": "the orchestration layer is treated as potentially compromised",
+  "id": "orchestration-layers",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "protocol gateway",
+  "type": "Method",
+  "quote": "four implementation architectures (protocol gateway, SDK instrumentation, kernel eBPF, vendor integration)",
+  "id": "protocol-gateway",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "SDK instrumentation",
+  "type": "Method",
+  "quote": "four implementation architectures (protocol gateway, SDK instrumentation, kernel eBPF, vendor integration)",
+  "id": "sdk-instrumentation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "kernel eBPF",
+  "type": "Tool",
+  "quote": "four implementation architectures (protocol gateway, SDK instrumentation, kernel eBPF, vendor integration)",
+  "id": "kernel-ebpf",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "vendor integration",
+  "type": "Method",
+  "quote": "four implementation architectures (protocol gateway, SDK instrumentation, kernel eBPF, vendor integration)",
+  "id": "vendor-integration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "action boundary",
+  "type": "Concept",
+  "quote": "The action boundary is the only reliable intervention point.",
+  "id": "action-boundary",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "context accumulation",
+  "type": "Method",
+  "quote": "context accumulation tracks data classification so the later send is denied by context mismatch rather than by email being forbidden.",
+  "id": "context-accumulation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "semantic distance",
+  "type": "Metric",
+  "quote": "Semantic distance measures how far each action has drifted from the original request using embedding similarity",
+  "id": "semantic-distance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "embedding similarity",
+  "type": "Method",
+  "quote": "Semantic distance measures how far each action has drifted from the original request using embedding similarity",
+  "id": "embedding-similarity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "intent boundaries",
+  "type": "Concept",
+  "quote": "intent boundaries flag actions exceeding expected tool usage or data classification levels.",
+  "id": "intent-boundaries",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "data classification",
+  "type": "Concept",
+  "quote": "intent boundaries flag actions exceeding expected tool usage or data classification levels.",
+  "id": "data-classification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "cross-agent context tracking",
+  "type": "Method",
+  "quote": "AARM partially mitigates with cross-agent context tracking, transitive trust limits, and blast-radius containment",
+  "id": "cross-agent-context-tracking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "transitive trust limits",
+  "type": "Concept",
+  "quote": "AARM partially mitigates with cross-agent context tracking, transitive trust limits, and blast-radius containment",
+  "id": "transitive-trust-limits",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "blast-radius containment",
+  "type": "Concept",
+  "quote": "AARM partially mitigates with cross-agent context tracking, transitive trust limits, and blast-radius containment",
+  "id": "blast-radius-containment",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "distributed tracing standards",
+  "type": "Concept",
+  "quote": "full mitigation requires distributed tracing standards and federated receipt verification that remain under active research",
+  "id": "distributed-tracing-standards",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "federated receipt verification",
+  "type": "Concept",
+  "quote": "full mitigation requires distributed tracing standards and federated receipt verification that remain under active research",
+  "id": "federated-receipt-verification",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "Human-in-the-loop",
+  "type": "Concept",
+  "quote": "Human-in-the-loop approvals are implemented server-side per tool provider without standardization",
+  "id": "human-in-the-loop-loop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "cognitive overload",
+  "type": "Concept",
+  "quote": "human reviewers face cognitive overload and rubber-stamping",
+  "id": "cognitive-overload",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "rubber-stamping",
+  "type": "Concept",
+  "quote": "human reviewers face cognitive overload and rubber-stamping",
+  "id": "rubber-stamping",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "cross-agent delegation",
+  "type": "Concept",
+  "quote": "Cross-agent delegation propagates compromise across trust boundaries",
+  "id": "cross-agent-delegation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+  "kind": "source-note",
+  "surface": "trust boundaries",
+  "type": "Concept",
+  "quote": "Cross-agent delegation propagates compromise across trust boundaries",
+  "id": "trust-boundaries",
+  "how": "new"
+ },
+ {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
   "kind": "source-note",
   "surface": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
@@ -57336,7 +57678,7 @@
   "type": "Person",
   "quote": "Notes on: GitHub - salehsquared/autocontext",
   "id": "salehsquared",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-salehsquared-autocontext",
@@ -57345,7 +57687,7 @@
   "type": "Tool",
   "quote": "one .context.yaml file per directory carries a summary, key architectural decisions, constraints, and routing to child directories",
   "id": ".context.yaml",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-salehsquared-autocontext",
@@ -57372,7 +57714,7 @@
   "type": "Concept",
   "quote": "a 4-state semantic staleness mode distinguishes cosmetic edits from API-surface changes",
   "id": "4-state-semantic-staleness-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-salehsquared-autocontext",
@@ -57390,7 +57732,7 @@
   "type": "Method",
   "quote": "opt-in active verification (tests, typecheck, lint, coverage written back into each scope's evidence block)",
   "id": "active-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-salehsquared-autocontext",
@@ -57408,7 +57750,7 @@
   "type": "Concept",
   "quote": "A .context.yaml carries a content fingerprint",
   "id": "content-fingerprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-salehsquared-autocontext",
@@ -57417,7 +57759,7 @@
   "type": "Tool",
   "quote": "regen --all --stale regenerates only the files whose fingerprint changed",
   "id": "regen---all---stale",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-salehsquared-autocontext",
@@ -57426,7 +57768,7 @@
   "type": "Concept",
   "quote": "Legacy fingerprints use stat() only, never file content.",
   "id": "legacy-fingerprints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-salehsquared-autocontext",
@@ -57435,7 +57777,7 @@
   "type": "Method",
   "quote": "The documented design decision is that the fingerprint uses stat() only, not file content, for performance",
   "id": "stat",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-salehsquared-autocontext",
@@ -57453,7 +57795,7 @@
   "type": "Concept",
   "quote": "the legacy 3-state stays the default for compatibility",
   "id": "legacy-3-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-salehsquared-autocontext",
@@ -57462,7 +57804,7 @@
   "type": "Tool",
   "quote": "context verify runs the configured test/typecheck/lint/coverage commands, normalizes the output, and writes the result back into each scope's evidence block",
   "id": "context-verify",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-salehsquared-autocontext",
@@ -57471,7 +57813,7 @@
   "type": "Concept",
   "quote": "context verify runs the configured test/typecheck/lint/coverage commands, normalizes the output, and writes the result back into each scope's evidence block",
   "id": "evidence-block",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-salehsquared-autocontext",
@@ -57480,7 +57822,7 @@
   "type": "Concept",
   "quote": "Lean mode omits file listings, interfaces, and dependency graphs by default",
   "id": "lean-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",

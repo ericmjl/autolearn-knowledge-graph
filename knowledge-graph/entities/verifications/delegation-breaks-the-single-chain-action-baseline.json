@@ -1,0 +1,62 @@
+{
+ "note": "delegation-breaks-the-single-chain-action-baseline",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1108,
+ "completion_tokens": 898,
+ "reasoning_tokens": 676,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.9,
+ "completion_tokens_all": 898,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Delegation",
+   "relation": "contrasts_with",
+   "target": "single-chain baseline",
+   "verdict": "supported",
+   "reason": "Quote says delegation breaks the single-chain baseline."
+  },
+  {
+   "id": 1,
+   "source": "Delegation",
+   "relation": "depends_on",
+   "target": "Distributed tracing standards",
+   "verdict": "supported",
+   "reason": "Full mitigation depends on distributed tracing standards."
+  },
+  {
+   "id": 2,
+   "source": "Delegation",
+   "relation": "depends_on",
+   "target": "Federated receipt verification",
+   "verdict": "supported",
+   "reason": "Full mitigation depends on federated receipt verification."
+  },
+  {
+   "id": 3,
+   "source": "Cross-agent context tracking",
+   "relation": "uses",
+   "target": "Original user request",
+   "verdict": "supported",
+   "reason": "Downstream agent is scored against the original user request."
+  },
+  {
+   "id": 4,
+   "source": "Full delegation graph",
+   "relation": "contrasts_with",
+   "target": "Per-agent chain",
+   "verdict": "supported",
+   "reason": "Full delegation graph is contrasted with per-agent chain."
+  },
+  {
+   "id": 5,
+   "source": "Accumulated intent chain",
+   "relation": "part_of",
+   "target": "Delegation",
+   "verdict": "supported",
+   "reason": "Accumulated intent chain is kept explicit across delegation hops."
+  }
+ ]
+}

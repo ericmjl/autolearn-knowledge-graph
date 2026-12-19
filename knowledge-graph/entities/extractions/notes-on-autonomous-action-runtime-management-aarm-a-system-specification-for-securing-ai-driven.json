@@ -1,0 +1,279 @@
+{
+ "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "683be4f362c0439c",
+ "extracted_at": "2026-12-19T01:28:10-05:00",
+ "seconds": 760.3,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 9590,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "AARM",
+   "type": "Concept",
+   "quote": "Autonomous Action Runtime Management (AARM): A System Specification for Securing AI-Driven Actions at Runtime"
+  },
+  {
+   "name": "tamper-evident receipts",
+   "type": "Concept",
+   "quote": "enforces authorization decisions (allow, deny, modify, defer, step-up), and records tamper-evident receipts"
+  },
+  {
+   "name": "compositional risk",
+   "type": "Concept",
+   "quote": "The paper formalizes compositional risk (a read followed by an external send can be a breach though each action is permitted)"
+  },
+  {
+   "name": "intent drift",
+   "type": "Concept",
+   "quote": "intent drift as gradual divergence through the agent's own reasoning"
+  },
+  {
+   "name": "action layer",
+   "type": "Concept",
+   "quote": "The boundary is the action layer, not the model"
+  },
+  {
+   "name": "orchestration layer",
+   "type": "Concept",
+   "quote": "the orchestration layer is treated as potentially compromised"
+  },
+  {
+   "name": "protocol gateway",
+   "type": "Method",
+   "quote": "four implementation architectures (protocol gateway, SDK instrumentation, kernel eBPF, vendor integration)"
+  },
+  {
+   "name": "SDK instrumentation",
+   "type": "Method",
+   "quote": "four implementation architectures (protocol gateway, SDK instrumentation, kernel eBPF, vendor integration)"
+  },
+  {
+   "name": "kernel eBPF",
+   "type": "Tool",
+   "quote": "four implementation architectures (protocol gateway, SDK instrumentation, kernel eBPF, vendor integration)"
+  },
+  {
+   "name": "vendor integration",
+   "type": "Method",
+   "quote": "four implementation architectures (protocol gateway, SDK instrumentation, kernel eBPF, vendor integration)"
+  },
+  {
+   "name": "action boundary",
+   "type": "Concept",
+   "quote": "The action boundary is the only reliable intervention point."
+  },
+  {
+   "name": "context accumulation",
+   "type": "Method",
+   "quote": "context accumulation tracks data classification so the later send is denied by context mismatch rather than by email being forbidden."
+  },
+  {
+   "name": "semantic distance",
+   "type": "Metric",
+   "quote": "Semantic distance measures how far each action has drifted from the original request using embedding similarity"
+  },
+  {
+   "name": "embedding similarity",
+   "type": "Method",
+   "quote": "Semantic distance measures how far each action has drifted from the original request using embedding similarity"
+  },
+  {
+   "name": "intent boundaries",
+   "type": "Concept",
+   "quote": "intent boundaries flag actions exceeding expected tool usage or data classification levels."
+  },
+  {
+   "name": "data classification",
+   "type": "Concept",
+   "quote": "intent boundaries flag actions exceeding expected tool usage or data classification levels."
+  },
+  {
+   "name": "cross-agent context tracking",
+   "type": "Method",
+   "quote": "AARM partially mitigates with cross-agent context tracking, transitive trust limits, and blast-radius containment"
+  },
+  {
+   "name": "transitive trust limits",
+   "type": "Concept",
+   "quote": "AARM partially mitigates with cross-agent context tracking, transitive trust limits, and blast-radius containment"
+  },
+  {
+   "name": "blast-radius containment",
+   "type": "Concept",
+   "quote": "AARM partially mitigates with cross-agent context tracking, transitive trust limits, and blast-radius containment"
+  },
+  {
+   "name": "distributed tracing standards",
+   "type": "Concept",
+   "quote": "full mitigation requires distributed tracing standards and federated receipt verification that remain under active research"
+  },
+  {
+   "name": "federated receipt verification",
+   "type": "Concept",
+   "quote": "full mitigation requires distributed tracing standards and federated receipt verification that remain under active research"
+  },
+  {
+   "name": "Human-in-the-loop",
+   "type": "Concept",
+   "quote": "Human-in-the-loop approvals are implemented server-side per tool provider without standardization"
+  },
+  {
+   "name": "cognitive overload",
+   "type": "Concept",
+   "quote": "human reviewers face cognitive overload and rubber-stamping"
+  },
+  {
+   "name": "rubber-stamping",
+   "type": "Concept",
+   "quote": "human reviewers face cognitive overload and rubber-stamping"
+  },
+  {
+   "name": "cross-agent delegation",
+   "type": "Concept",
+   "quote": "Cross-agent delegation propagates compromise across trust boundaries"
+  },
+  {
+   "name": "trust boundaries",
+   "type": "Concept",
+   "quote": "Cross-agent delegation propagates compromise across trust boundaries"
+  }
+ ],
+ "relations": [
+  {
+   "source": "action layer",
+   "relation": "contrasts_with",
+   "target": "orchestration layer",
+   "quote": "The boundary is the action layer, not the model: agents act at machine speed and the orchestration layer is treated as potentially compromised",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets action layer against orchestration layer as the boundary."
+  },
+  {
+   "source": "AARM",
+   "relation": "uses",
+   "target": "action boundary",
+   "quote": "The action boundary is the only reliable intervention point.** Injection and hijacking happen inside opaque model reasoning, and impact happens in external systems; AARM intervenes between decision and execution",
+   "verifier": "supported",
+   "verifier_reason": "Action boundary is the intervention point; AARM intervenes between decision and execution.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "semantic distance",
+   "relation": "uses",
+   "target": "embedding similarity",
+   "quote": "Semantic distance measures how far each action has drifted from the original request using embedding similarity",
+   "verifier": "supported",
+   "verifier_reason": "Explicitly measures drift \"using embedding similarity\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "context accumulation",
+   "relation": "uses",
+   "target": "data classification",
+   "quote": "context accumulation tracks data classification so the later send is denied by context mismatch rather than by email being forbidden.",
+   "verifier": "supported",
+   "verifier_reason": "Context accumulation \"tracks data classification\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "intent boundaries",
+   "relation": "uses",
+   "target": "data classification",
+   "quote": "intent boundaries flag actions exceeding expected tool usage or data classification levels.",
+   "verifier": "supported",
+   "verifier_reason": "Intent boundaries flag actions exceeding data classification levels.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AARM",
+   "relation": "uses",
+   "target": "cross-agent context tracking",
+   "quote": "AARM partially mitigates with cross-agent context tracking, transitive trust limits, and blast-radius containment",
+   "verifier": "supported",
+   "verifier_reason": "AARM mitigates \"with cross-agent context tracking\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AARM",
+   "relation": "uses",
+   "target": "transitive trust limits",
+   "quote": "AARM partially mitigates with cross-agent context tracking, transitive trust limits, and blast-radius containment",
+   "verifier": "supported",
+   "verifier_reason": "AARM mitigates \"with ... transitive trust limits\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AARM",
+   "relation": "uses",
+   "target": "blast-radius containment",
+   "quote": "AARM partially mitigates with cross-agent context tracking, transitive trust limits, and blast-radius containment",
+   "verifier": "supported",
+   "verifier_reason": "AARM mitigates \"with ... blast-radius containment\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AARM",
+   "relation": "depends_on",
+   "target": "distributed tracing standards",
+   "quote": "AARM partially mitigates with cross-agent context tracking, transitive trust limits, and blast-radius containment, but full mitigation requires distributed tracing standards",
+   "verifier": "supported",
+   "verifier_reason": "Full mitigation requires distributed tracing standards."
+  },
+  {
+   "source": "AARM",
+   "relation": "depends_on",
+   "target": "federated receipt verification",
+   "quote": "AARM partially mitigates with cross-agent context tracking, transitive trust limits, and blast-radius containment, but full mitigation requires distributed tracing standards and federated receipt verification",
+   "verifier": "supported",
+   "verifier_reason": "Full mitigation requires federated receipt verification."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "AARM paper",
+    "type": "Paper",
+    "quote": "Notes on: Autonomous Action Runtime Management (AARM): A System Specification for Securing AI-Driven Actions at Runtime"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "action classification",
+    "type": "Concept",
+    "quote": "Actions classify into forbidden, context-dependent deny, allow, and defer."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "AARM",
+    "relation": "uses",
+    "target": "tamper-evident receipts",
+    "quote": "AARM specifies a runtime security system for AI-driven actions ... and records tamper-evident receipts"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 32,
+  "relations": 11
+ },
+ "rejected_by_verifier": []
+}

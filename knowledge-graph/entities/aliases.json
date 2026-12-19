@@ -7949,7 +7949,8 @@
    "type": "Method",
    "aliases": [
     "human in the loop",
-    "human-in-the-loop"
+    "human-in-the-loop",
+    "Human-in-the-loop"
    ],
    "status": "auto"
   },
@@ -46575,7 +46576,9 @@
   "orchestration-layers": {
    "name": "orchestration layers",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "orchestration layer"
+   ],
    "status": "auto"
   },
   "claim-decomposer": {
@@ -49780,6 +49783,168 @@
   },
   "lean-mode": {
    "name": "Lean mode",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delegation": {
+   "name": "Delegation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-chain-baseline": {
+   "name": "single-chain baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-agent-context-tracking": {
+   "name": "Cross-agent context tracking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transitive-trust-limits": {
+   "name": "Transitive trust limits",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blast-radius-containment": {
+   "name": "Blast-radius containment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distributed-tracing-standards": {
+   "name": "Distributed tracing standards",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "federated-receipt-verification": {
+   "name": "Federated receipt verification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-delegation-graph": {
+   "name": "Full delegation graph",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-agent-chain": {
+   "name": "Per-agent chain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aarm": {
+   "name": "AARM",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "original-user-request": {
+   "name": "Original user request",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "accumulated-intent-chain": {
+   "name": "Accumulated intent chain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tamper-evident-receipts": {
+   "name": "tamper-evident receipts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compositional-risk": {
+   "name": "compositional risk",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-layer": {
+   "name": "action layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "protocol-gateway": {
+   "name": "protocol gateway",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sdk-instrumentation": {
+   "name": "SDK instrumentation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kernel-ebpf": {
+   "name": "kernel eBPF",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vendor-integration": {
+   "name": "vendor integration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-boundary": {
+   "name": "action boundary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-distance": {
+   "name": "semantic distance",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "intent-boundaries": {
+   "name": "intent boundaries",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "data-classification": {
+   "name": "data classification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cognitive-overload": {
+   "name": "cognitive overload",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubber-stamping": {
+   "name": "rubber-stamping",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-agent-delegation": {
+   "name": "cross-agent delegation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trust-boundaries": {
+   "name": "trust boundaries",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -74758,6 +74923,176 @@
    "string": 0.889,
    "cosine": 0.788,
    "note": "notes-on-github-salehsquared-autocontext",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Delegation",
+   "b": "Deletion",
+   "b_id": "deletion",
+   "string": 0.889,
+   "cosine": 0.719,
+   "note": "delegation-breaks-the-single-chain-action-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single-chain baseline",
+   "b": "single-agent baseline",
+   "b_id": "single-agent-baseline",
+   "string": 0.857,
+   "cosine": 0.809,
+   "note": "delegation-breaks-the-single-chain-action-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Blast-radius containment",
+   "b": "blast radius",
+   "b_id": "blast-radius",
+   "string": 0.629,
+   "cosine": 0.885,
+   "note": "delegation-breaks-the-single-chain-action-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Distributed tracing standards",
+   "b": "Distributed tracing",
+   "b_id": "distributed-tracing",
+   "string": 0.809,
+   "cosine": 0.905,
+   "note": "delegation-breaks-the-single-chain-action-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Full delegation graph",
+   "b": "full delegation",
+   "b_id": "full-delegation",
+   "string": 0.833,
+   "cosine": 0.871,
+   "note": "delegation-breaks-the-single-chain-action-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Per-agent chain",
+   "b": "per-agent calibration",
+   "b_id": "per-agent-calibration",
+   "string": 0.778,
+   "cosine": 0.781,
+   "note": "delegation-breaks-the-single-chain-action-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tamper-evident receipts",
+   "b": "tamper-evident evidence receipt",
+   "b_id": "tamper-evident-evidence-receipt",
+   "string": 0.83,
+   "cosine": 0.921,
+   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compositional risk",
+   "b": "composition failure",
+   "b_id": "composition-failure",
+   "string": 0.757,
+   "cosine": 0.779,
+   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "action layer",
+   "b": "Abstraction layers",
+   "b_id": "abstraction-layers",
+   "string": 0.828,
+   "cosine": 0.8,
+   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SDK instrumentation",
+   "b": "instrumentation",
+   "b_id": "instrumentation",
+   "string": 0.882,
+   "cosine": 0.799,
+   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "action boundary",
+   "b": "compaction boundary",
+   "b_id": "compaction-boundary",
+   "string": 0.882,
+   "cosine": 0.748,
+   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic distance",
+   "b": "centroid distance",
+   "b_id": "centroid-distance",
+   "string": 0.765,
+   "cosine": 0.706,
+   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "intent boundaries",
+   "b": "tenant boundaries",
+   "b_id": "tenant-boundaries",
+   "string": 0.875,
+   "cosine": 0.739,
+   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "data classification",
+   "b": "task classification",
+   "b_id": "task-classification",
+   "string": 0.895,
+   "cosine": 0.804,
+   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cognitive overload",
+   "b": "cognitive offloading",
+   "b_id": "cognitive-offloading",
+   "string": 0.789,
+   "cosine": 0.838,
+   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cross-agent delegation",
+   "b": "Cross-agent execution",
+   "b_id": "cross-agent-execution",
+   "string": 0.837,
+   "cosine": 0.85,
+   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "trust boundaries",
+   "b": "trust boundary",
+   "b_id": "trust-boundary",
+   "string": 0.897,
+   "cosine": 0.956,
+   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
