@@ -296,6 +296,7 @@
 - [[notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment|Aggregate eval scores hid a 14-point regression in one user segment]]
 - [[notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk|Your Agent Eval Set Is Rotting: Build a Failure-Mining Loop for Google ADK]]
 - [[notes-on-calibrating-guardrail-thresholds-against-over-refusal|Calibrating Guardrail Thresholds Against Over-Refusal]]
+- [[notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime|LLM Evals Analytics: Metrics, Tools & Best Practices for AI Quality | dbt™ | Paradime]]
 
 ## Notes
 
@@ -615,6 +616,7 @@
 - [[segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice|Segment-stratified gating keeps the mean from hiding the failing slice]]
 - [[failure-mining-converts-observed-agent-failures-into-owned-regression-cases|Failure mining converts observed agent failures into owned regression cases]]
 - [[per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production|Per-slice constraints and a replayed canary keep guardrail thresholds honest in production]]
+- [[golden-set-ci-gates-and-production-sampling-keep-judges-honest|Golden-set CI gates and production sampling keep judges honest]]
 
 ## Open questions
 

@@ -36161,6 +36161,78 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production.md"
+    },
+    {
+      "id": "eval-run",
+      "type": "Concept",
+      "label": "Eval Run",
+      "created_at": "2026-12-19T20:16:05.208591Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+        "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+        "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+        "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
+        "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+        "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+        "notes-on-stop-flaky-ai-agent-evals-from-gating-releases",
+        "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks"
+      ]
+    },
+    {
+      "id": "raw-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+      "type": "RawArticle",
+      "label": "LLM Evals Analytics: Metrics, Tools & Best Practices for AI Quality | dbt\u2122 | Paradime",
+      "title": "LLM Evals Analytics: Metrics, Tools & Best Practices for AI Quality | dbt\u2122 | Paradime",
+      "url": "https://www.paradime.io/guides/llm-evals-analytics-guide",
+      "hash_sha256": "11e560feeb78ce22",
+      "fetched_at": "2026-12-19T20:02:33Z",
+      "fetch_status": "ok",
+      "domain": "www.paradime.io",
+      "path": "raw/llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime.md",
+      "created_at": "2026-12-19T20:16:05Z"
+    },
+    {
+      "id": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Evals Analytics: Metrics, Tools & Best Practices for AI Quality | dbt\u2122 | Paradime",
+      "title": "Notes on: LLM Evals Analytics: Metrics, Tools & Best Practices for AI Quality | dbt\u2122 | Paradime",
+      "raw": "llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+      "url": "https://www.paradime.io/guides/llm-evals-analytics-guide",
+      "created_at": "2026-12-19T20:04:36Z",
+      "updated_at": "2026-12-19T20:04:36Z",
+      "path": "source-notes/notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime.md"
+    },
+    {
+      "id": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
+      "type": "EvergreenNote",
+      "label": "Golden-set CI gates and production sampling keep judges honest",
+      "title": "Golden-set CI gates and production sampling keep judges honest",
+      "slug": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
+      "inputs": [
+        "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+        "calibrated-judges-not-trusted-ones-keep-evaluation-honest"
+      ],
+      "provenance_urls": [
+        "https://www.paradime.io/guides/llm-evals-analytics-guide",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-19T20:12:38Z",
+      "updated_at": "2026-12-19T20:12:38Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/golden-set-ci-gates-and-production-sampling-keep-judges-honest.md"
     }
   ],
   "edges": [
@@ -56665,6 +56737,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+      "target": "raw-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
       "target": "raw-llm-evals-course-lesson-7-interfaces-for-human-review"
     },
@@ -61955,6 +62032,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
+      "target": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
+      "target": "calibrated-judges-not-trusted-ones-keep-evaluation-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
       "target": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse"
     },
@@ -66785,6 +66872,62 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stop-flaky-ai-agent-evals-from-gating-releases",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+      "target": "eval-run",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
