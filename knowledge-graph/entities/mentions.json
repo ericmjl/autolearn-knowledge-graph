@@ -23397,7 +23397,7 @@
   "type": "Tool",
   "quote": "The build-time half lives in the Paradime evals guide",
   "id": "paradime-evals-guide",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
@@ -23424,7 +23424,7 @@
   "type": "Concept",
   "quote": "the judge needs a human-labels calibration before it sits on a gate",
   "id": "human-labels-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
@@ -92871,6 +92871,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+  "kind": "source-note",
+  "surface": "SeVRA",
+  "type": "Method",
+  "quote": "It introduces SeVRA, a serving-layer controller that decides whether to preserve a frozen solver's initial answer or invoke active verification",
+  "id": "sevra",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+  "kind": "source-note",
+  "surface": "Qwen3-4B",
+  "type": "Tool",
+  "quote": "using serving-visible attempt state to train recoverability-aware gates over a frozen Qwen3-4B solver",
+  "id": "qwen3-4b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+  "kind": "source-note",
+  "surface": "active verification",
+  "type": "Method",
+  "quote": "decides whether to preserve a frozen solver's initial answer or invoke active verification",
+  "id": "active-verification",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+  "kind": "source-note",
+  "surface": "MATH500",
+  "type": "Dataset",
+  "quote": "On MATH500, selective verification reaches 76.3% accuracy versus 75.5% for always verifying",
+  "id": "math500",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+  "kind": "source-note",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "In frozen transfer to GSM8K, the gate verifies only 3.0% of examples",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+  "kind": "source-note",
+  "surface": "CommonsenseQA",
+  "type": "Dataset",
+  "quote": "On CommonsenseQA validation (1,221 examples), active verification lowers accuracy by 4.17 points",
+  "id": "commonsenseqa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+  "kind": "source-note",
+  "surface": "Self-Consistency@5",
+  "type": "Method",
+  "quote": "while Self-Consistency@5 improves accuracy by 1.88 points",
+  "id": "self-consistency-5",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+  "kind": "source-note",
+  "surface": "QLoRA",
+  "type": "Method",
+  "quote": "The 0.6B and 1.7B QLoRA gates reach AUROC 0.9567 and 0.9570",
+  "id": "qlora",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "The 0.6B and 1.7B QLoRA gates reach AUROC 0.9567 and 0.9570",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "On MATH500, selective verification reaches 76.3% accuracy",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+  "kind": "source-note",
+  "surface": "harmful flips",
+  "type": "Metric",
+  "quote": "harmful flips cut from 2.2% to 1.0%",
+  "id": "harmful-flips",
+  "how": "new"
+ },
+ {
   "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
   "kind": "source-note",
   "surface": "Mohith G",
@@ -112938,6 +113037,60 @@
   "type": "Method",
   "quote": "Segment-stratified gating keeps the mean from hiding the failing slice",
   "id": "segment-stratified-gating",
+  "how": "alias"
+ },
+ {
+  "note": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+  "kind": "evergreen",
+  "surface": "Selective verification",
+  "type": "Method",
+  "quote": "Selective verification fixes the post-generation call where it pays, but it is not the cheapest path.",
+  "id": "selective-verification",
+  "how": "new"
+ },
+ {
+  "note": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+  "kind": "evergreen",
+  "surface": "Always-on verification",
+  "type": "Concept",
+  "quote": "Always-on verification is the failure mode.",
+  "id": "always-on-verification",
+  "how": "new"
+ },
+ {
+  "note": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+  "kind": "evergreen",
+  "surface": "Self-Consistency@5",
+  "type": "Method",
+  "quote": "while Self-Consistency@5 improves accuracy by 1.88 points at about five times the realized token cost.",
+  "id": "self-consistency-5",
+  "how": "alias"
+ },
+ {
+  "note": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+  "kind": "evergreen",
+  "surface": "MATH500",
+  "type": "Dataset",
+  "quote": "On MATH500 it verifies only attempts worth re-checking: 76.3% accuracy against 75.5% for always verifying",
+  "id": "math500",
+  "how": "alias"
+ },
+ {
+  "note": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+  "kind": "evergreen",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "In frozen transfer to GSM8K it checks only 3.0% of examples",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+  "kind": "evergreen",
+  "surface": "CommonsenseQA",
+  "type": "Dataset",
+  "quote": "On CommonsenseQA, it lowers accuracy by 4.17 points with a 5.94% harmful-flip rate",
+  "id": "commonsenseqa",
   "how": "alias"
  },
  {

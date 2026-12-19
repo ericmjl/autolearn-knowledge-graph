@@ -1,0 +1,82 @@
+{
+ "note": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3cd26d9515cd9b28",
+ "extracted_at": "2026-12-19T16:17:31-05:00",
+ "prompt_tokens": 1469,
+ "completion_tokens": 4259,
+ "reasoning_tokens": 3638,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 125.6,
+ "completion_tokens_all": 4259,
+ "entities": [
+  {
+   "name": "Selective verification",
+   "type": "Method",
+   "quote": "Selective verification fixes the post-generation call where it pays, but it is not the cheapest path."
+  },
+  {
+   "name": "Always-on verification",
+   "type": "Concept",
+   "quote": "Always-on verification is the failure mode."
+  },
+  {
+   "name": "Self-Consistency@5",
+   "type": "Method",
+   "quote": "while Self-Consistency@5 improves accuracy by 1.88 points at about five times the realized token cost."
+  },
+  {
+   "name": "MATH500",
+   "type": "Dataset",
+   "quote": "On MATH500 it verifies only attempts worth re-checking: 76.3% accuracy against 75.5% for always verifying"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "In frozen transfer to GSM8K it checks only 3.0% of examples"
+  },
+  {
+   "name": "CommonsenseQA",
+   "type": "Dataset",
+   "quote": "On CommonsenseQA, it lowers accuracy by 4.17 points with a 5.94% harmful-flip rate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Always-on verification",
+   "relation": "evaluated_on",
+   "target": "CommonsenseQA",
+   "quote": "Always-on verification is the failure mode. On CommonsenseQA, it lowers accuracy by 4.17 points with a 5.94% harmful-flip rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Always-on verification lowers accuracy on CommonsenseQA, i.e., tested there."
+  },
+  {
+   "source": "Self-Consistency@5",
+   "relation": "evaluated_on",
+   "target": "CommonsenseQA",
+   "quote": "On CommonsenseQA, it lowers accuracy by 4.17 points with a 5.94% harmful-flip rate, while Self-Consistency@5 improves accuracy by 1.88 points at about five times the realized token cost.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Self-Consistency@5 improves accuracy on CommonsenseQA."
+  },
+  {
+   "source": "Always-on verification",
+   "relation": "contrasts_with",
+   "target": "Self-Consistency@5",
+   "quote": "Always-on verification is the failure mode. On CommonsenseQA, it lowers accuracy by 4.17 points with a 5.94% harmful-flip rate, while Self-Consistency@5 improves accuracy by 1.88 points at about five times the realized token cost.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Always-on verification (failure mode) against Self-Consistency@5 (improves accuracy) with 'while'."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

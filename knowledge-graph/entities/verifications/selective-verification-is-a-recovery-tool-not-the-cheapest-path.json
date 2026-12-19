@@ -1,0 +1,38 @@
+{
+ "note": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1035,
+ "completion_tokens": 437,
+ "reasoning_tokens": 285,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.2,
+ "completion_tokens_all": 437,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Always-on verification",
+   "relation": "evaluated_on",
+   "target": "CommonsenseQA",
+   "verdict": "supported",
+   "reason": "Quote states Always-on verification lowers accuracy on CommonsenseQA, i.e., tested there."
+  },
+  {
+   "id": 1,
+   "source": "Self-Consistency@5",
+   "relation": "evaluated_on",
+   "target": "CommonsenseQA",
+   "verdict": "supported",
+   "reason": "Quote states Self-Consistency@5 improves accuracy on CommonsenseQA."
+  },
+  {
+   "id": 2,
+   "source": "Always-on verification",
+   "relation": "contrasts_with",
+   "target": "Self-Consistency@5",
+   "verdict": "supported",
+   "reason": "Quote sets Always-on verification (failure mode) against Self-Consistency@5 (improves accuracy) with 'while'."
+  }
+ ]
+}

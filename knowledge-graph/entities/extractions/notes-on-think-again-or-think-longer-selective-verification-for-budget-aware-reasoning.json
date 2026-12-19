@@ -1,0 +1,151 @@
+{
+ "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b31374709d161507",
+ "extracted_at": "2026-12-19T16:17:29-05:00",
+ "prompt_tokens": 2007,
+ "completion_tokens": 4786,
+ "reasoning_tokens": 3578,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 122.7,
+ "completion_tokens_all": 4786,
+ "entities": [
+  {
+   "name": "SeVRA",
+   "type": "Method",
+   "quote": "It introduces SeVRA, a serving-layer controller that decides whether to preserve a frozen solver's initial answer or invoke active verification"
+  },
+  {
+   "name": "Qwen3-4B",
+   "type": "Tool",
+   "quote": "using serving-visible attempt state to train recoverability-aware gates over a frozen Qwen3-4B solver"
+  },
+  {
+   "name": "active verification",
+   "type": "Method",
+   "quote": "decides whether to preserve a frozen solver's initial answer or invoke active verification"
+  },
+  {
+   "name": "MATH500",
+   "type": "Dataset",
+   "quote": "On MATH500, selective verification reaches 76.3% accuracy versus 75.5% for always verifying"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "In frozen transfer to GSM8K, the gate verifies only 3.0% of examples"
+  },
+  {
+   "name": "CommonsenseQA",
+   "type": "Dataset",
+   "quote": "On CommonsenseQA validation (1,221 examples), active verification lowers accuracy by 4.17 points"
+  },
+  {
+   "name": "Self-Consistency@5",
+   "type": "Method",
+   "quote": "while Self-Consistency@5 improves accuracy by 1.88 points"
+  },
+  {
+   "name": "QLoRA",
+   "type": "Method",
+   "quote": "The 0.6B and 1.7B QLoRA gates reach AUROC 0.9567 and 0.9570"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "The 0.6B and 1.7B QLoRA gates reach AUROC 0.9567 and 0.9570"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "On MATH500, selective verification reaches 76.3% accuracy"
+  },
+  {
+   "name": "harmful flips",
+   "type": "Metric",
+   "quote": "harmful flips cut from 2.2% to 1.0%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SeVRA",
+   "relation": "uses",
+   "target": "Qwen3-4B",
+   "quote": "It introduces SeVRA, a serving-layer controller that decides whether to preserve a frozen solver's initial answer or invoke active verification, using serving-visible attempt state to train recoverability-aware gates over a frozen Qwen3-4B solver",
+   "verifier": "supported",
+   "verifier_reason": "SeVRA trains gates over a frozen Qwen3-4B solver.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SeVRA",
+   "relation": "uses",
+   "target": "active verification",
+   "quote": "It introduces SeVRA, a serving-layer controller that decides whether to preserve a frozen solver's initial answer or invoke active verification",
+   "verifier": "supported",
+   "verifier_reason": "SeVRA decides whether to invoke active verification.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SeVRA",
+   "relation": "evaluated_on",
+   "target": "MATH500",
+   "quote": "On MATH500, SeVRA reaches 76.3% accuracy against 75.5% for always verifying",
+   "verifier": "supported",
+   "verifier_reason": "Quote states SeVRA reaches 76.3% on MATH500."
+  },
+  {
+   "source": "SeVRA",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "On MATH500, SeVRA reaches 76.3% accuracy against 75.5% for always verifying",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SeVRA accuracy of 76.3%."
+  },
+  {
+   "source": "SeVRA",
+   "relation": "measured_by",
+   "target": "harmful flips",
+   "quote": "On MATH500, SeVRA reaches 76.3% accuracy against 75.5% for always verifying, with 26.8% fewer post-generation tokens and harmful flips down from 2.2% to 1.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports harmful flips down from 2.2% to 1.0%."
+  },
+  {
+   "source": "active verification",
+   "relation": "evaluated_on",
+   "target": "CommonsenseQA",
+   "quote": "On CommonsenseQA validation (1,221 examples), active verification lowers accuracy by 4.17 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote evaluates active verification on CommonsenseQA validation."
+  },
+  {
+   "source": "Self-Consistency@5",
+   "relation": "contrasts_with",
+   "target": "active verification",
+   "quote": "active verification lowers accuracy by 4.17 points and produces a 5.94% harmful-flip rate with a 5.94% right-to-wrong rate; Self-Consistency@5 improves accuracy by 1.88 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts active verification with Self-Consistency@5."
+  },
+  {
+   "source": "QLoRA",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "The 0.6B and 1.7B QLoRA gates reach AUROC 0.9567 and 0.9570",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports QLoRA gates reaching AUROC values."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

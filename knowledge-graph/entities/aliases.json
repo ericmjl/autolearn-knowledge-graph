@@ -51007,6 +51007,48 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "sevra": {
+   "name": "SeVRA",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "commonsenseqa": {
+   "name": "CommonsenseQA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-consistency-5": {
+   "name": "Self-Consistency@5",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qlora": {
+   "name": "QLoRA",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harmful-flips": {
+   "name": "harmful flips",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selective-verification": {
+   "name": "Selective verification",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "always-on-verification": {
+   "name": "Always-on verification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -76772,6 +76814,46 @@
    "string": 0.829,
    "cosine": 0.881,
    "note": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Self-Consistency@5",
+   "b": "self-consistency checks",
+   "b_id": "self-consistency-checks",
+   "string": 0.85,
+   "cosine": 0.885,
+   "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "QLoRA",
+   "b": "LoRA",
+   "b_id": "lora",
+   "string": 0.889,
+   "cosine": 0.673,
+   "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Selective verification",
+   "b": "active verification",
+   "b_id": "active-verification",
+   "string": 0.878,
+   "cosine": 0.803,
+   "note": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Always-on verification",
+   "b": "TLS URL verification",
+   "b_id": "tls-url-verification",
+   "string": 0.762,
+   "cosine": 0.697,
+   "note": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

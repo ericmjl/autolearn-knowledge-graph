@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1256,
+ "completion_tokens": 1057,
+ "reasoning_tokens": 741,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.4,
+ "completion_tokens_all": 1057,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SeVRA",
+   "relation": "uses",
+   "target": "Qwen3-4B",
+   "verdict": "supported",
+   "reason": "SeVRA trains gates over a frozen Qwen3-4B solver."
+  },
+  {
+   "id": 1,
+   "source": "SeVRA",
+   "relation": "uses",
+   "target": "active verification",
+   "verdict": "supported",
+   "reason": "SeVRA decides whether to invoke active verification."
+  },
+  {
+   "id": 2,
+   "source": "SeVRA",
+   "relation": "evaluated_on",
+   "target": "MATH500",
+   "verdict": "supported",
+   "reason": "Quote states SeVRA reaches 76.3% on MATH500."
+  },
+  {
+   "id": 3,
+   "source": "SeVRA",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports SeVRA accuracy of 76.3%."
+  },
+  {
+   "id": 4,
+   "source": "SeVRA",
+   "relation": "measured_by",
+   "target": "harmful flips",
+   "verdict": "supported",
+   "reason": "Quote reports harmful flips down from 2.2% to 1.0%."
+  },
+  {
+   "id": 5,
+   "source": "active verification",
+   "relation": "evaluated_on",
+   "target": "CommonsenseQA",
+   "verdict": "supported",
+   "reason": "Quote evaluates active verification on CommonsenseQA validation."
+  },
+  {
+   "id": 6,
+   "source": "Self-Consistency@5",
+   "relation": "contrasts_with",
+   "target": "active verification",
+   "verdict": "supported",
+   "reason": "Quote contrasts active verification with Self-Consistency@5."
+  },
+  {
+   "id": 7,
+   "source": "QLoRA",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports QLoRA gates reaching AUROC values."
+  }
+ ]
+}
