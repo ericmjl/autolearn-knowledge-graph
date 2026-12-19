@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1152,
+ "completion_tokens": 841,
+ "reasoning_tokens": 607,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.3,
+ "completion_tokens_all": 841,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Three kinds of evals: continuous, deep, and shadow",
+   "relation": "proposed_by",
+   "target": "Mohith G",
+   "verdict": "supported",
+   "reason": "Title attributes the note to Mohith G, indicating he introduced it."
+  },
+  {
+   "id": 1,
+   "source": "CI bench",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "CI bench blocks merge based on pass rate drop."
+  },
+  {
+   "id": 2,
+   "source": "deep eval",
+   "relation": "uses",
+   "target": "LLM-as-judge",
+   "verdict": "supported",
+   "reason": "Deep eval includes LLM-as-judge among its cases."
+  },
+  {
+   "id": 3,
+   "source": "shadow eval",
+   "relation": "uses",
+   "target": "LLM-as-judge",
+   "verdict": "supported",
+   "reason": "Shadow eval explicitly uses LLM-as-judge against a rubric."
+  },
+  {
+   "id": 4,
+   "source": "shadow eval",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Shadow eval pages when rolling 1h pass rate drops."
+  },
+  {
+   "id": 5,
+   "source": "shadow eval",
+   "relation": "improves_on",
+   "target": "synthetic benches",
+   "verdict": "supported",
+   "reason": "Shadow eval flags cases synthetic benches missed."
+  }
+ ]
+}

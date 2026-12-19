@@ -1,0 +1,120 @@
+{
+ "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ded88048dfb2cd62",
+ "extracted_at": "2026-12-19T07:17:21-05:00",
+ "prompt_tokens": 1655,
+ "completion_tokens": 5428,
+ "reasoning_tokens": 4510,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 134.5,
+ "completion_tokens_all": 5428,
+ "entities": [
+  {
+   "name": "Mohith G",
+   "type": "Person",
+   "quote": "Mohith G argues that reliable LLM products run three eval loops at different cadences instead of one fixed bench"
+  },
+  {
+   "name": "Three kinds of evals: continuous, deep, and shadow",
+   "type": "Paper",
+   "quote": "Notes on: Three kinds of evals: continuous, deep, and shadow: Mohith G"
+  },
+  {
+   "name": "CI bench",
+   "type": "Concept",
+   "quote": "The CI bench must stay small and fast.** 50-100 fast structural checks, ~30s runtime, block merge if pass rate drops more than 2 points"
+  },
+  {
+   "name": "deep eval",
+   "type": "Concept",
+   "quote": "The deep eval is the broad full bench, run weekly and before releases.** 1000+ cases including LLM-as-judge"
+  },
+  {
+   "name": "shadow eval",
+   "type": "Concept",
+   "quote": "The shadow eval is the highest-leverage loop. Continuous, samples 1-10% of production traffic (5% in the concrete setup), LLM-as-judge against a production rubric, pages when the rolling 1h pass rate drops below threshold."
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "1000+ cases including LLM-as-judge"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "block merge if pass rate drops more than 2 points"
+  },
+  {
+   "name": "synthetic benches",
+   "type": "Concept",
+   "quote": "Shadow catches what synthetic benches miss."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Three kinds of evals: continuous, deep, and shadow",
+   "relation": "proposed_by",
+   "target": "Mohith G",
+   "quote": "Notes on: Three kinds of evals: continuous, deep, and shadow: Mohith G",
+   "verifier": "supported",
+   "verifier_reason": "Title attributes the note to Mohith G, indicating he introduced it."
+  },
+  {
+   "source": "CI bench",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "quote": "The CI bench must stay small and fast.** 50-100 fast structural checks, ~30s runtime, block merge if pass rate drops more than 2 points",
+   "verifier": "supported",
+   "verifier_reason": "CI bench blocks merge based on pass rate drop."
+  },
+  {
+   "source": "deep eval",
+   "relation": "uses",
+   "target": "LLM-as-judge",
+   "quote": "The deep eval is the broad full bench, run weekly and before releases.** 1000+ cases including LLM-as-judge",
+   "verifier": "supported",
+   "verifier_reason": "Deep eval includes LLM-as-judge among its cases.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "shadow eval",
+   "relation": "uses",
+   "target": "LLM-as-judge",
+   "quote": "The shadow eval is the highest-leverage loop. Continuous, samples 1-10% of production traffic (5% in the concrete setup), LLM-as-judge against a production rubric",
+   "verifier": "supported",
+   "verifier_reason": "Shadow eval explicitly uses LLM-as-judge against a rubric.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "shadow eval",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "quote": "The shadow eval is the highest-leverage loop. Continuous, samples 1-10% of production traffic (5% in the concrete setup), LLM-as-judge against a production rubric, pages when the rolling 1h pass rate drops below threshold.",
+   "verifier": "supported",
+   "verifier_reason": "Shadow eval pages when rolling 1h pass rate drops."
+  },
+  {
+   "source": "shadow eval",
+   "relation": "improves_on",
+   "target": "synthetic benches",
+   "quote": "When the shadow eval flags a failing real-traffic case, add it to the deep bench; if critical, also add it to CI with a fast check; investigate why the synthetic benches missed it.",
+   "verifier": "supported",
+   "verifier_reason": "Shadow eval flags cases synthetic benches missed."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

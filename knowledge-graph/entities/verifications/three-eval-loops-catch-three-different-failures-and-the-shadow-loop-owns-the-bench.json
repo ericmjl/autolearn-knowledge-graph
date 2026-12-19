@@ -1,0 +1,46 @@
+{
+ "note": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 971,
+ "completion_tokens": 662,
+ "reasoning_tokens": 476,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.9,
+ "completion_tokens_all": 662,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CI",
+   "relation": "measured_by",
+   "target": "pass-rate",
+   "verdict": "supported",
+   "reason": "CI blocks merge based on pass-rate drop, so it is gated/scored by pass-rate."
+  },
+  {
+   "id": 1,
+   "source": "cadence rule",
+   "relation": "proposed_by",
+   "target": "Mohith G",
+   "verdict": "supported",
+   "reason": "Cadence rule \"comes from\" Mohith G source, indicating introduction by him."
+  },
+  {
+   "id": 2,
+   "source": "CI",
+   "relation": "contrasts_with",
+   "target": "shadow eval",
+   "verdict": "supported",
+   "reason": "CI and shadow eval are set against each other; each exists because others cannot see its problem."
+  },
+  {
+   "id": 3,
+   "source": "deep bench",
+   "relation": "contrasts_with",
+   "target": "shadow eval",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned with different timing, but no contrast is asserted."
+  }
+ ]
+}

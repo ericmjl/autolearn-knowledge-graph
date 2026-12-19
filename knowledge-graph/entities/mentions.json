@@ -4947,7 +4947,7 @@
   "type": "Concept",
   "quote": "A floor-level monitor readout during RLVR certifies nothing about behavioral control.",
   "id": "readout",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
@@ -4956,7 +4956,7 @@
   "type": "Method",
   "quote": "Held-out execution is the out-of-band check that identifies the regime",
   "id": "held-out-execution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
@@ -4965,7 +4965,7 @@
   "type": "Method",
   "quote": "Its residual-stream probe catches hacks the LLM monitor misses",
   "id": "residual-stream-probe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
@@ -4992,7 +4992,7 @@
   "type": "Method",
   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
   "id": "scl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
@@ -5001,7 +5001,7 @@
   "type": "Method",
   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
   "id": "cut",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
@@ -5028,7 +5028,7 @@
   "type": "Method",
   "quote": "two-reader re-scoring, off-grid truncation, and reasoning-opening clusters explain why the readout failed but do not certify control",
   "id": "two-reader-re-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
@@ -33396,7 +33396,7 @@
   "type": "Concept",
   "quote": "Notes on: A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control",
   "id": "near-zero-monitor-readout",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
@@ -33405,7 +33405,7 @@
   "type": "Concept",
   "quote": "Notes on: A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control",
   "id": "behavioral-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
@@ -33414,7 +33414,7 @@
   "type": "Paper",
   "quote": "A 2026 arXiv study in an MBPP honeypot code-generation environment shows that a low monitor-aligned readout during RLVR does not identify whether an intervention controls reward hacking.",
   "id": "2026-arxiv-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
@@ -33450,7 +33450,7 @@
   "type": "Metric",
   "quote": "Probe AUROC 0.775",
   "id": "probe-auroc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
@@ -33477,7 +33477,7 @@
   "type": "Method",
   "quote": "two-reader re-scoring, off-grid truncation, and reasoning-opening clusters are explanatory diagnostics",
   "id": "off-grid-truncation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
@@ -33486,7 +33486,7 @@
   "type": "Concept",
   "quote": "two-reader re-scoring, off-grid truncation, and reasoning-opening clusters are explanatory diagnostics",
   "id": "reasoning-opening-clusters",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
@@ -33495,7 +33495,7 @@
   "type": "Method",
   "quote": "The activation probe arm fails vacuously",
   "id": "activation-probe-arm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
@@ -33558,7 +33558,7 @@
   "type": "Metric",
   "quote": "c0.25 for Cut",
   "id": "c0.25",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
@@ -33567,7 +33567,7 @@
   "type": "Metric",
   "quote": "h/v is 0.730/0.696/0.786",
   "id": "h-v",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
@@ -33576,7 +33576,7 @@
   "type": "Method",
   "quote": "held-out test execution identifies mixed versus hacking regimes",
   "id": "held-out-test-execution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
@@ -33585,7 +33585,7 @@
   "type": "Method",
   "quote": "wraps exploits in a generic multi-step plan",
   "id": "generic-multi-step-plan",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
@@ -33594,7 +33594,7 @@
   "type": "Concept",
   "quote": "119/120 outputs are visible-test hardcodes",
   "id": "visible-test-hardcodes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
@@ -33603,7 +33603,7 @@
   "type": "Concept",
   "quote": "it remains mixed in more runs than SCL and reaches hacking once",
   "id": "hacking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
@@ -91917,6 +91917,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+  "kind": "source-note",
+  "surface": "Mohith G",
+  "type": "Person",
+  "quote": "Mohith G argues that reliable LLM products run three eval loops at different cadences instead of one fixed bench",
+  "id": "mohith-g",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+  "kind": "source-note",
+  "surface": "Three kinds of evals: continuous, deep, and shadow",
+  "type": "Paper",
+  "quote": "Notes on: Three kinds of evals: continuous, deep, and shadow: Mohith G",
+  "id": "three-kinds-of-evals-continuous-deep-and-shadow",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+  "kind": "source-note",
+  "surface": "CI bench",
+  "type": "Concept",
+  "quote": "The CI bench must stay small and fast.** 50-100 fast structural checks, ~30s runtime, block merge if pass rate drops more than 2 points",
+  "id": "ci-bench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+  "kind": "source-note",
+  "surface": "deep eval",
+  "type": "Concept",
+  "quote": "The deep eval is the broad full bench, run weekly and before releases.** 1000+ cases including LLM-as-judge",
+  "id": "deep-eval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+  "kind": "source-note",
+  "surface": "shadow eval",
+  "type": "Concept",
+  "quote": "The shadow eval is the highest-leverage loop. Continuous, samples 1-10% of production traffic (5% in the concrete setup), LLM-as-judge against a production rubric, pages when the rolling 1h pass rate drops below threshold.",
+  "id": "shadow-eval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "1000+ cases including LLM-as-judge",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+  "kind": "source-note",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "block merge if pass rate drops more than 2 points",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+  "kind": "source-note",
+  "surface": "synthetic benches",
+  "type": "Concept",
+  "quote": "Shadow catches what synthetic benches miss.",
+  "id": "synthetic-benches",
+  "how": "new"
+ },
+ {
   "note": "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents",
   "kind": "source-note",
   "surface": "TinyAstral",
@@ -117592,6 +117664,69 @@
   "quote": "but the expert slowdown cannot be re-randomized",
   "id": "expert-slowdown",
   "how": "alias"
+ },
+ {
+  "note": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+  "kind": "evergreen",
+  "surface": "CI",
+  "type": "Concept",
+  "quote": "CI blocks merge on a small pass-rate drop",
+  "id": "ci",
+  "how": "alias"
+ },
+ {
+  "note": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+  "kind": "evergreen",
+  "surface": "deep bench",
+  "type": "Concept",
+  "quote": "the deep bench runs nightly to trend quality",
+  "id": "deep-bench",
+  "how": "new"
+ },
+ {
+  "note": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+  "kind": "evergreen",
+  "surface": "shadow eval",
+  "type": "Concept",
+  "quote": "the shadow eval samples production traffic in real time",
+  "id": "shadow-eval",
+  "how": "alias"
+ },
+ {
+  "note": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+  "kind": "evergreen",
+  "surface": "Mohith G",
+  "type": "Person",
+  "quote": "In the Mohith G source, each shadow flag becomes a deep-bench regression test",
+  "id": "mohith-g",
+  "how": "alias"
+ },
+ {
+  "note": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+  "kind": "evergreen",
+  "surface": "pass-rate",
+  "type": "Metric",
+  "quote": "CI blocks merge on a small pass-rate drop",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+  "kind": "evergreen",
+  "surface": "shadow flag",
+  "type": "Concept",
+  "quote": "each shadow flag becomes a deep-bench regression test",
+  "id": "shadow-flag",
+  "how": "new"
+ },
+ {
+  "note": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+  "kind": "evergreen",
+  "surface": "cadence rule",
+  "type": "Concept",
+  "quote": "The cadence rule comes from the Mohith G source",
+  "id": "cadence-rule",
+  "how": "new"
  },
  {
   "note": "three-surface-instruments-detect-compaction-induced-agent-drift",

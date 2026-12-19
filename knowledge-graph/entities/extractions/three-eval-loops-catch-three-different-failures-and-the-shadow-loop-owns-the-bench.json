@@ -1,0 +1,96 @@
+{
+ "note": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d8e761ddbbb6a036",
+ "extracted_at": "2026-12-19T07:16:22-05:00",
+ "prompt_tokens": 1277,
+ "completion_tokens": 2979,
+ "reasoning_tokens": 2437,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 75.4,
+ "completion_tokens_all": 2979,
+ "entities": [
+  {
+   "name": "CI",
+   "type": "Concept",
+   "quote": "CI blocks merge on a small pass-rate drop"
+  },
+  {
+   "name": "deep bench",
+   "type": "Concept",
+   "quote": "the deep bench runs nightly to trend quality"
+  },
+  {
+   "name": "shadow eval",
+   "type": "Concept",
+   "quote": "the shadow eval samples production traffic in real time"
+  },
+  {
+   "name": "Mohith G",
+   "type": "Person",
+   "quote": "In the Mohith G source, each shadow flag becomes a deep-bench regression test"
+  },
+  {
+   "name": "pass-rate",
+   "type": "Metric",
+   "quote": "CI blocks merge on a small pass-rate drop"
+  },
+  {
+   "name": "shadow flag",
+   "type": "Concept",
+   "quote": "each shadow flag becomes a deep-bench regression test"
+  },
+  {
+   "name": "cadence rule",
+   "type": "Concept",
+   "quote": "The cadence rule comes from the Mohith G source"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CI",
+   "relation": "measured_by",
+   "target": "pass-rate",
+   "quote": "CI blocks merge on a small pass-rate drop",
+   "verifier": "supported",
+   "verifier_reason": "CI blocks merge based on pass-rate drop, so it is gated/scored by pass-rate."
+  },
+  {
+   "source": "cadence rule",
+   "relation": "proposed_by",
+   "target": "Mohith G",
+   "quote": "The cadence rule comes from the Mohith G source",
+   "verifier": "supported",
+   "verifier_reason": "Cadence rule \"comes from\" Mohith G source, indicating introduction by him."
+  },
+  {
+   "source": "CI",
+   "relation": "contrasts_with",
+   "target": "shadow eval",
+   "quote": "CI blocks merge on a small pass-rate drop, the deep bench runs nightly to trend quality, and the shadow eval samples production traffic in real time; each loop exists because the others cannot see its problem",
+   "verifier": "supported",
+   "verifier_reason": "CI and shadow eval are set against each other; each exists because others cannot see its problem."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "deep bench",
+   "relation": "contrasts_with",
+   "target": "shadow eval",
+   "quote": "the deep bench runs nightly to trend quality, and the shadow eval samples production traffic in real time",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned with different timing, but no contrast is asserted."
+  }
+ ]
+}

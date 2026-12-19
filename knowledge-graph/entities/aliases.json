@@ -50312,6 +50312,48 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "three-kinds-of-evals-continuous-deep-and-shadow": {
+   "name": "Three kinds of evals: continuous, deep, and shadow",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-bench": {
+   "name": "CI bench",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deep-eval": {
+   "name": "deep eval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-benches": {
+   "name": "synthetic benches",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deep-bench": {
+   "name": "deep bench",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shadow-flag": {
+   "name": "shadow flag",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cadence-rule": {
+   "name": "cadence rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -75667,6 +75709,16 @@
    "string": 0.878,
    "cosine": 0.921,
    "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "synthetic benches",
+   "b": "synthetic checks",
+   "b_id": "synthetic-checks",
+   "string": 0.839,
+   "cosine": 0.784,
+   "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
