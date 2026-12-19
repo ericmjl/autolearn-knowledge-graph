@@ -321,6 +321,13 @@
   "publication": "martinfowler.com",
   "date": "2025-10-28"
  },
+ "agentic-ai-defense-decode-time-provenance-binding-for-mcp": {
+  "title": "Agentic AI Defense: Decode-Time Provenance Binding for MCP",
+  "url": "https://arxiv.org/html/2610.31974",
+  "authors": "Eric Yocam",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex": {
   "title": "Agentic Coding in the Wild: What 13.5 Million Production Sessions Reveal About Your Codex CLI Session Strategy",
   "url": "https://codex.danielvaughan.com/2026/08/07/agentic-coding-in-the-wild-github-copilot-production-traces-codex-cli-session-strategy/",
