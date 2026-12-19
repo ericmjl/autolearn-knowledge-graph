@@ -573,6 +573,13 @@
   "publication": "Divinci AI",
   "date": "2026-05-26"
  },
+ "autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap": {
+  "title": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+  "url": "https://arxiv.org/html/2608.05179",
+  "authors": "Tianyu Ding Aditya Nannapaneni Bingfan Liu Ling Zhang",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors": {
   "title": "AutoRefine: Auto-Calibrating Code Judges from Workflow OutcomesThanks: *These authors contributed equally to this work",
   "url": "https://arxiv.org/html/2611.09291v1",
