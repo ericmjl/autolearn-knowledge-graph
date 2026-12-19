@@ -73,6 +73,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference|RAGSieve: Detecting Knowledge-Poisoned Documents in RAG Without a Trusted Reference]]
 - [[notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration|Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration]]
 - [[notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning|When should I search more: Adaptive Complex Query Optimization with Reinforcement Learning]]
+- [[notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag|The Semantic Illusion: Certified Limits of Embedding-Based Hallucination Detection in RAG Systems]]
 
 ## Notes
 
@@ -128,6 +129,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls|Lint keeps an agent-kept wiki honest by separating defects from judgment calls]]
 - [[stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]]
 - [[sub-query-budgets-are-retriever-specific-not-fixed|Sub-query budgets are retriever-specific, not fixed]]
+- [[embedding-similarity-cannot-certify-rag-hallucination-detection|Embedding similarity cannot certify RAG hallucination detection]]
 
 ## See also
 

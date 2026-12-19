@@ -31,6 +31,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-when-kpis-quietly-erode-metric-drift-detection-patterns-and-investigator-recipes|When KPIs quietly erode: metric-drift detection patterns and investigator recipes]]
 - [[notes-on-reasoning-models-don-t-always-say-what-they-think|Reasoning models don't always say what they think]]
 - [[notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap|Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap]]
+- [[notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag|The Semantic Illusion: Certified Limits of Embedding-Based Hallucination Detection in RAG Systems]]
 
 ## Notes
 

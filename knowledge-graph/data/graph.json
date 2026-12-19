@@ -35648,6 +35648,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction.md"
+    },
+    {
+      "id": "raw-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+      "type": "RawArticle",
+      "label": "The Semantic Illusion: Certified Limits of Embedding-Based Hallucination Detection in RAG Systems",
+      "title": "The Semantic Illusion: Certified Limits of Embedding-Based Hallucination Detection in RAG Systems",
+      "url": "https://arxiv.org/html/2512.15068",
+      "hash_sha256": "0a6a07130e1dfb05",
+      "fetched_at": "2026-12-19T10:02:03Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag.md",
+      "created_at": "2026-12-19T10:15:05Z"
+    },
+    {
+      "id": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+      "type": "SourceNote",
+      "label": "Notes on: The Semantic Illusion: Certified Limits of Embedding-Based Hallucination Detection in RAG Systems",
+      "title": "Notes on: The Semantic Illusion: Certified Limits of Embedding-Based Hallucination Detection in RAG Systems",
+      "raw": "the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+      "url": "https://arxiv.org/html/2512.15068",
+      "created_at": "2026-12-19T10:02:57Z",
+      "updated_at": "2026-12-19T10:02:57Z",
+      "path": "source-notes/notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag.md"
+    },
+    {
+      "id": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+      "type": "EvergreenNote",
+      "label": "Embedding similarity cannot certify RAG hallucination detection",
+      "title": "Embedding similarity cannot certify RAG hallucination detection",
+      "slug": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+      "inputs": [
+        "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+        "rag-grounds-generation-but-does-not-eliminate-factual-errors",
+        "sentence-level-judgments-detect-when-grounded-agents-misread-context"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2512.15068",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://arxiv.org/abs/2005.11401",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-19T10:11:20Z",
+      "updated_at": "2026-12-19T10:11:20Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/embedding-similarity-cannot-certify-rag-hallucination-detection.md"
     }
   ],
   "edges": [
@@ -54232,6 +54281,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-at-a-token-threshold",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -56940,6 +57003,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
       "target": "raw-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+      "target": "raw-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag"
     },
     {
       "type": "SUMMARIZES",
@@ -60370,6 +60438,21 @@
       "type": "SYNTHESIZES",
       "source": "elicited-only-catch-rates-overstate-monitor-strength",
       "target": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+      "target": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+      "target": "rag-grounds-generation-but-does-not-eliminate-factual-errors"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+      "target": "sentence-level-judgments-detect-when-grounded-agents-misread-context"
     },
     {
       "type": "SYNTHESIZES",
@@ -65891,15 +65974,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-compaction-at-a-token-threshold",
-      "target": "input-tokens",
+      "source": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+      "target": "guardrails",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
-      "target": "input-tokens",
+      "source": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
