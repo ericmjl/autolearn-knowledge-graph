@@ -108,6 +108,7 @@
 - [[notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi|Beyond Pink Elephants: Multi-Layer Defense Strategies for Behavioral Control in Multi-Persona LLM Conversation Systems]]
 - [[notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven|Autonomous Action Runtime Management (AARM): A System Specification for Securing AI-Driven Actions at Runtime]]
 - [[notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp|Agentic AI Defense: Decode-Time Provenance Binding for MCP]]
+- [[notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems|The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems]]
 
 ## Notes
 
@@ -213,6 +214,7 @@
 - [[fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar|Fingerprints decide which scopes an agent re-reads, not the calendar]]
 - [[delegation-breaks-the-single-chain-action-baseline|Delegation breaks the single-chain action baseline]]
 - [[decode-time-provenance-binding-contains-what-text-channel-taint-cannot|Decode-time provenance binding contains what text-channel taint cannot]]
+- [[coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor|Coordinated sabotage evasion needs an attacker optimized against the monitor]]
 
 ## Open questions
 

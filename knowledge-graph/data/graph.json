@@ -35994,6 +35994,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics.md"
+    },
+    {
+      "id": "raw-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+      "type": "RawArticle",
+      "label": "The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems",
+      "title": "The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems",
+      "url": "https://arxiv.org/html/2605.29178",
+      "hash_sha256": "bb323415d136565e",
+      "fetched_at": "2026-12-19T17:01:56Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems.md",
+      "created_at": "2026-12-19T17:13:22Z"
+    },
+    {
+      "id": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+      "type": "SourceNote",
+      "label": "Notes on: The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems",
+      "title": "Notes on: The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems",
+      "raw": "the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+      "url": "https://arxiv.org/html/2605.29178",
+      "created_at": "2026-12-19T17:02:44Z",
+      "updated_at": "2026-12-19T17:02:44Z",
+      "path": "source-notes/notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems.md"
+    },
+    {
+      "id": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+      "type": "EvergreenNote",
+      "label": "Coordinated sabotage evasion needs an attacker optimized against the monitor",
+      "title": "Coordinated sabotage evasion needs an attacker optimized against the monitor",
+      "slug": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+      "inputs": [
+        "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+        "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2605.29178",
+        "https://arxiv.org/html/2604.15384v1",
+        "https://arxiv.org/html/2512.20798v1",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/"
+      ],
+      "created_at": "2026-12-19T17:09:55Z",
+      "updated_at": "2026-12-19T17:09:55Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor.md"
     }
   ],
   "edges": [
@@ -54683,6 +54733,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -57326,6 +57383,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
       "target": "raw-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+      "target": "raw-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems"
     },
     {
       "type": "SUMMARIZES",
@@ -60379,6 +60441,16 @@
       "target": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal",
       "why": "Note A builds on the focused-vs-full gap metric from Note B by adding a multi-turn mechanism (conversational inertia) and new interventions.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+      "target": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+      "target": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors"
     },
     {
       "type": "SYNTHESIZES",
@@ -66457,8 +66529,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
-      "target": "context-window",
+      "source": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+      "target": "output-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
