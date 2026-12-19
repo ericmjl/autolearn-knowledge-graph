@@ -1595,6 +1595,13 @@
   "publication": "GitHub",
   "date": "2026-10-26"
  },
+ "github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference": {
+  "title": "GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change.",
+  "url": "https://github.com/Kamanaka5502/elyria-ai-revalidation-engine",
+  "authors": "",
+  "publication": "GitHub",
+  "date": "2026-06-12"
+ },
  "github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt": {
   "title": "GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress",
   "url": "https://github.com/paradime-io/dbt-llm-evals",
