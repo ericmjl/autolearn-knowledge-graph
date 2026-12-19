@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8bc69919af4771bb",
+ "extracted_at": "2026-12-18T21:19:08-05:00",
+ "prompt_tokens": 1642,
+ "completion_tokens": 5542,
+ "reasoning_tokens": 4484,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 397.8,
+ "completion_tokens_all": 17542,
+ "entities": [
+  {
+   "name": "Masaki Hirokawa",
+   "type": "Person",
+   "quote": "Masaki Hirokawa of Claude Lab argues that agent-generated summaries must never be trusted because they are self-produced"
+  },
+  {
+   "name": "Claude Lab",
+   "type": "Organization",
+   "quote": "Masaki Hirokawa of Claude Lab argues that agent-generated summaries must never be trusted because they are self-produced"
+  },
+  {
+   "name": "verification gate",
+   "type": "Concept",
+   "quote": "a pre-acceptance verification gate separates generation from verification with a dedicated auditor subagent"
+  },
+  {
+   "name": "auditor",
+   "type": "Method",
+   "quote": "separates generation from verification with a dedicated auditor subagent"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "In Claude Code the auditor is placed under .claude/agents/ and invoked as an independent process that carries none of the generation context."
+  },
+  {
+   "name": "self-checking",
+   "type": "Concept",
+   "quote": "Self-checking defeats verification. Asking the generating model itself 'Is this correct?' leads it to treat its own numbers as a correct premise"
+  },
+  {
+   "name": "verifier",
+   "type": "Concept",
+   "quote": "the verifier must be an independent role, not a continuation of generation"
+  },
+  {
+   "name": "relative tolerance",
+   "type": "Metric",
+   "quote": "The default relative tolerance is narrow at 0.5% so meaningful drift fails"
+  },
+  {
+   "name": "citation quote matching",
+   "type": "Method",
+   "quote": "Citations are verified by quote matching. The verifier normalizes the quoted text and confirms it actually exists inside the designated source snippet."
+  },
+  {
+   "name": "fail-closed gate",
+   "type": "Concept",
+   "quote": "A fail-closed gate rejects the whole artifact on any single failure."
+  },
+  {
+   "name": "week-over-week",
+   "type": "Metric",
+   "quote": "Difference metrics like week-over-week were the most error-prone in the author's runs"
+  },
+  {
+   "name": "difference metrics",
+   "type": "Concept",
+   "quote": "Difference metrics like week-over-week were the most error-prone in the author's runs"
+  }
+ ],
+ "relations": [
+  {
+   "source": "verification gate",
+   "relation": "uses",
+   "target": "auditor",
+   "quote": "a pre-acceptance verification gate separates generation from verification with a dedicated auditor subagent",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the gate separates generation from verification with a dedicated auditor subagent.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "auditor",
+   "relation": "part_of",
+   "target": "Claude Code",
+   "quote": "In Claude Code the auditor is placed under .claude/agents/ and invoked as an independent process that carries none of the generation context.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places the auditor under Claude Code's .claude/agents/ as an independent process."
+  },
+  {
+   "source": "Masaki Hirokawa",
+   "relation": "part_of",
+   "target": "Claude Lab",
+   "quote": "Masaki Hirokawa of Claude Lab argues that agent-generated summaries must never be trusted because they are self-produced",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies Masaki Hirokawa as being of Claude Lab."
+  },
+  {
+   "source": "self-checking",
+   "relation": "contrasts_with",
+   "target": "verifier",
+   "quote": "Self-checking defeats verification. Asking the generating model itself 'Is this correct?' leads it to treat its own numbers as a correct premise, so it overlooks the drift; the verifier must be an independent role, not a continuation of generation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts self-checking with an independent verifier role."
+  },
+  {
+   "source": "week-over-week",
+   "relation": "part_of",
+   "target": "difference metrics",
+   "quote": "Difference metrics like week-over-week were the most error-prone in the author's runs",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls week-over-week a difference metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "verification gate",
+   "relation": "proposed_by",
+   "target": "Masaki Hirokawa",
+   "quote": "Masaki Hirokawa of Claude Lab argues that agent-generated summaries must never be trusted because they are self-produced: a pre-acceptance verification gate separates generation from verification with a dedicated auditor subagent",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions him arguing for the gate, not that he introduced it."
+  }
+ ]
+}

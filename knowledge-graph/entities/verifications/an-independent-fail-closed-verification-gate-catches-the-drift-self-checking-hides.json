@@ -1,0 +1,78 @@
+{
+ "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1110,
+ "completion_tokens": 1245,
+ "reasoning_tokens": 929,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 45.1,
+ "completion_tokens_all": 1245,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gate",
+   "relation": "depends_on",
+   "target": "context isolation",
+   "verdict": "supported",
+   "reason": "Quote says the gate rests on context isolation."
+  },
+  {
+   "id": 1,
+   "source": "gate",
+   "relation": "depends_on",
+   "target": "deterministic judgment",
+   "verdict": "supported",
+   "reason": "Quote says the gate rests on deterministic judgment."
+  },
+  {
+   "id": 2,
+   "source": "gate",
+   "relation": "depends_on",
+   "target": "fail-closed rejection",
+   "verdict": "supported",
+   "reason": "Quote says the gate rests on fail-closed rejection."
+  },
+  {
+   "id": 3,
+   "source": "gate",
+   "relation": "contrasts_with",
+   "target": "self-checking",
+   "verdict": "supported",
+   "reason": "Gate is set against self-checking as catching what it hides."
+  },
+  {
+   "id": 4,
+   "source": "leak check",
+   "relation": "uses",
+   "target": "claim ledger",
+   "verdict": "supported",
+   "reason": "Leak check checks against the claim ledger for unlisted numbers/sources."
+  },
+  {
+   "id": 5,
+   "source": "leak check",
+   "relation": "depends_on",
+   "target": "auditor subagent",
+   "verdict": "supported",
+   "reason": "Auditor subagent is reserved for the leak check."
+  },
+  {
+   "id": 6,
+   "source": "gate",
+   "relation": "uses",
+   "target": "rejection log",
+   "verdict": "co_mention",
+   "reason": "Gate and rejection log are mentioned together, but no use is asserted."
+  },
+  {
+   "id": 7,
+   "source": "week-over-week",
+   "relation": "part_of",
+   "target": "Difference metrics",
+   "verdict": "co_mention",
+   "reason": "Week-over-week is given as an example of Difference metrics, not a component."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1116,
+ "completion_tokens": 1341,
+ "reasoning_tokens": 1095,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 39.1,
+ "completion_tokens_all": 1341,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "verification gate",
+   "relation": "uses",
+   "target": "auditor",
+   "verdict": "supported",
+   "reason": "Quote says the gate separates generation from verification with a dedicated auditor subagent."
+  },
+  {
+   "id": 1,
+   "source": "auditor",
+   "relation": "part_of",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote places the auditor under Claude Code's .claude/agents/ as an independent process."
+  },
+  {
+   "id": 2,
+   "source": "Masaki Hirokawa",
+   "relation": "part_of",
+   "target": "Claude Lab",
+   "verdict": "supported",
+   "reason": "Quote identifies Masaki Hirokawa as being of Claude Lab."
+  },
+  {
+   "id": 3,
+   "source": "verification gate",
+   "relation": "proposed_by",
+   "target": "Masaki Hirokawa",
+   "verdict": "co_mention",
+   "reason": "Quote mentions him arguing for the gate, not that he introduced it."
+  },
+  {
+   "id": 4,
+   "source": "self-checking",
+   "relation": "contrasts_with",
+   "target": "verifier",
+   "verdict": "supported",
+   "reason": "Quote contrasts self-checking with an independent verifier role."
+  },
+  {
+   "id": 5,
+   "source": "week-over-week",
+   "relation": "part_of",
+   "target": "difference metrics",
+   "verdict": "supported",
+   "reason": "Quote calls week-over-week a difference metric."
+  }
+ ]
+}

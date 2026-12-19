@@ -19166,7 +19166,9 @@
   "auditor-agent": {
    "name": "auditor agent",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "auditor"
+   ],
    "status": "auto"
   },
   "opus-4.8-max": {
@@ -24970,7 +24972,9 @@
   "claim-ledger": {
    "name": "claim-ledger",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "claim ledger"
+   ],
    "status": "auto"
   },
   "authorization-transition-records": {
@@ -49402,6 +49406,90 @@
   "entropy": {
    "name": "Entropy",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-checking": {
+   "name": "self-checking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-judgment": {
+   "name": "deterministic judgment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fail-closed-rejection": {
+   "name": "fail-closed rejection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leak-check": {
+   "name": "leak check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auditor-subagent": {
+   "name": "auditor subagent",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rejection-log": {
+   "name": "rejection log",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "difference-metrics": {
+   "name": "Difference metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "week-over-week": {
+   "name": "week-over-week",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "masaki-hirokawa": {
+   "name": "Masaki Hirokawa",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claude-lab": {
+   "name": "Claude Lab",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verification-gate": {
+   "name": "verification gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "relative-tolerance": {
+   "name": "relative tolerance",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "citation-quote-matching": {
+   "name": "citation quote matching",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fail-closed-gate": {
+   "name": "fail-closed gate",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -74119,6 +74207,76 @@
    "string": 0.76,
    "cosine": 0.736,
    "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deterministic judgment",
+   "b": "deterministic gates",
+   "b_id": "deterministic-gates",
+   "string": 0.8,
+   "cosine": 0.77,
+   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fail-closed rejection",
+   "b": "swallowed rejection",
+   "b_id": "swallowed-rejection",
+   "string": 0.8,
+   "cosine": 0.778,
+   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "leak check",
+   "b": "re-check",
+   "b_id": "re-check",
+   "string": 0.778,
+   "cosine": 0.757,
+   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "auditor subagent",
+   "b": "writer subagent",
+   "b_id": "writer-subagent",
+   "string": 0.774,
+   "cosine": 0.775,
+   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Difference metrics",
+   "b": "influence metric",
+   "b_id": "influence-metric",
+   "string": 0.788,
+   "cosine": 0.796,
+   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "verification gate",
+   "b": "verification gap",
+   "b_id": "verification-gap",
+   "string": 0.909,
+   "cosine": 0.76,
+   "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fail-closed gate",
+   "b": "fail closed",
+   "b_id": "fail-closed",
+   "string": 0.815,
+   "cosine": 0.856,
+   "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

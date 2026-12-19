@@ -8001,6 +8001,105 @@
   "how": "alias"
  },
  {
+  "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+  "kind": "evergreen",
+  "surface": "gate",
+  "type": "Concept",
+  "quote": "An independent fail-closed verification gate catches the drift that self-checking hides",
+  "id": "gates",
+  "how": "alias"
+ },
+ {
+  "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+  "kind": "evergreen",
+  "surface": "self-checking",
+  "type": "Concept",
+  "quote": "An independent fail-closed verification gate catches the drift that self-checking hides",
+  "id": "self-checking",
+  "how": "new"
+ },
+ {
+  "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+  "kind": "evergreen",
+  "surface": "context isolation",
+  "type": "Concept",
+  "quote": "the gate rests on three properties: context isolation, deterministic judgment, and fail-closed rejection",
+  "id": "context-isolation",
+  "how": "alias"
+ },
+ {
+  "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+  "kind": "evergreen",
+  "surface": "deterministic judgment",
+  "type": "Concept",
+  "quote": "the gate rests on three properties: context isolation, deterministic judgment, and fail-closed rejection",
+  "id": "deterministic-judgment",
+  "how": "new"
+ },
+ {
+  "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+  "kind": "evergreen",
+  "surface": "fail-closed rejection",
+  "type": "Concept",
+  "quote": "the gate rests on three properties: context isolation, deterministic judgment, and fail-closed rejection",
+  "id": "fail-closed-rejection",
+  "how": "new"
+ },
+ {
+  "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+  "kind": "evergreen",
+  "surface": "leak check",
+  "type": "Method",
+  "quote": "Only the leak check goes to a model: whether the summary quietly slipped in a number or source that is not in the claim ledger.",
+  "id": "leak-check",
+  "how": "new"
+ },
+ {
+  "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+  "kind": "evergreen",
+  "surface": "claim ledger",
+  "type": "Concept",
+  "quote": "Only the leak check goes to a model: whether the summary quietly slipped in a number or source that is not in the claim ledger.",
+  "id": "claim-ledger",
+  "how": "alias"
+ },
+ {
+  "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+  "kind": "evergreen",
+  "surface": "auditor subagent",
+  "type": "Tool",
+  "quote": "A dedicated auditor subagent under .claude/agents/ runs as an independent process with none of the generation context",
+  "id": "auditor-subagent",
+  "how": "new"
+ },
+ {
+  "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+  "kind": "evergreen",
+  "surface": "rejection log",
+  "type": "Concept",
+  "quote": "Put the gate in the path to publish, and keep the rejection log close enough to tune the tolerance where the drift lives.",
+  "id": "rejection-log",
+  "how": "new"
+ },
+ {
+  "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+  "kind": "evergreen",
+  "surface": "Difference metrics",
+  "type": "Concept",
+  "quote": "Difference metrics like week-over-week fail most often",
+  "id": "difference-metrics",
+  "how": "new"
+ },
+ {
+  "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
+  "kind": "evergreen",
+  "surface": "week-over-week",
+  "type": "Metric",
+  "quote": "Difference metrics like week-over-week fail most often",
+  "id": "week-over-week",
+  "how": "new"
+ },
+ {
   "note": "an-llm-judge-advises-while-deterministic-checks-decide",
   "kind": "evergreen",
   "surface": "LLM judge",
@@ -12507,7 +12606,7 @@
   "type": "Concept",
   "quote": "Of nine systems reaching closed-loop (L4) autonomy, seven are mechanical re-runs",
   "id": "closed-loop-autonomy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-release-does-not-buy-verification-in-research-agents",
@@ -12516,7 +12615,7 @@
   "type": "Concept",
   "quote": "no LLM-era system yet closes its loop against an external oracle",
   "id": "external-oracle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-release-does-not-buy-verification-in-research-agents",
@@ -12525,7 +12624,7 @@
   "type": "Concept",
   "quote": "only 38% report any novelty-verification method",
   "id": "novelty-verification-method",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-release-does-not-buy-verification-in-research-agents",
@@ -12543,7 +12642,7 @@
   "type": "Concept",
   "quote": "chart validation inspects readability and plausibility rather than recomputing encoded values",
   "id": "chart-validation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-release-does-not-buy-verification-in-research-agents",
@@ -12552,7 +12651,7 @@
   "type": "Concept",
   "quote": "(see: verify the artifact with a checker the agent cannot edit)",
   "id": "checker-the-agent-cannot-edit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-release-does-not-buy-verification-in-research-agents",
@@ -12561,7 +12660,7 @@
   "type": "Concept",
   "quote": "a checker the agent cannot edit plus acceptance criteria under human control",
   "id": "acceptance-criteria-under-human-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-release-does-not-buy-verification-in-research-agents",
@@ -12570,7 +12669,7 @@
   "type": "Method",
   "quote": "seven are mechanical re-runs",
   "id": "mechanical-re-runs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-release-does-not-buy-verification-in-research-agents",
@@ -12579,7 +12678,7 @@
   "type": "Concept",
   "quote": "a per-idea novelty score cannot see a cross-run collapse of idea diversity",
   "id": "per-idea-novelty-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-release-does-not-buy-verification-in-research-agents",
@@ -12588,7 +12687,7 @@
   "type": "Tool",
   "quote": "the single externally validated case anchors a Bayesian-active-learning materials platform by physical measurement",
   "id": "bayesian-active-learning-materials-platform",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-release-does-not-buy-verification-in-research-agents",
@@ -12597,7 +12696,7 @@
   "type": "Method",
   "quote": "the single externally validated case anchors a Bayesian-active-learning materials platform by physical measurement",
   "id": "physical-measurement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
@@ -40749,7 +40848,7 @@
   "type": "Paper",
   "quote": "Notes on: Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
   "id": "autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40767,7 +40866,7 @@
   "type": "Concept",
   "quote": "autonomous research agents can now chain ideation, execution, and write-up into a single loop",
   "id": "autonomous-research-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40803,7 +40902,7 @@
   "type": "Method",
   "quote": "converts the result into a reviewer-facing reporting checklist",
   "id": "reviewer-facing-reporting-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40812,7 +40911,7 @@
   "type": "Concept",
   "quote": "codes audit artifacts per system",
   "id": "audit-artifacts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40839,7 +40938,7 @@
   "type": "Concept",
   "quote": "only 38% release seeds or execution traces",
   "id": "seeds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40848,7 +40947,7 @@
   "type": "Concept",
   "quote": "chain ideation, execution, and write-up into a single loop",
   "id": "ideation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40866,7 +40965,7 @@
   "type": "Paper",
   "quote": "In Si et al. 2024, LLM ideation agents were rated as more novel than expert ideas under blind review",
   "id": "si-et-al.-2024",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40875,7 +40974,7 @@
   "type": "Paper",
   "quote": "in Si et al. 2025, ideas rated highly novel at proposal time did not survive execution",
   "id": "si-et-al.-2024",
-  "how": "auto-merge string=0.93 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40893,7 +40992,7 @@
   "type": "Metric",
   "quote": "image-similarity metrics like SSIM and PSNR miss semantic data fidelity",
   "id": "ssim",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40902,7 +41001,7 @@
   "type": "Metric",
   "quote": "image-similarity metrics like SSIM and PSNR miss semantic data fidelity",
   "id": "psnr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40929,7 +41028,7 @@
   "type": "Concept",
   "quote": "LLM judges correlate poorly with expert judgment",
   "id": "expert-judgment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40938,7 +41037,7 @@
   "type": "Concept",
   "quote": "image-similarity metrics like SSIM and PSNR miss semantic data fidelity",
   "id": "semantic-data-fidelity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40947,7 +41046,7 @@
   "type": "Concept",
   "quote": "No LLM-era system shows an externally validated in-loop oracle",
   "id": "externally-validated-in-loop-oracle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40956,7 +41055,7 @@
   "type": "Concept",
   "quote": "Visual-artifact generation outpaces data-fidelity verification",
   "id": "visual-artifact-generation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40965,7 +41064,7 @@
   "type": "Concept",
   "quote": "Visual-artifact generation outpaces data-fidelity verification",
   "id": "data-fidelity-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -40983,7 +41082,7 @@
   "type": "Concept",
   "quote": "Per-idea novelty scores cannot see population-level collapse.",
   "id": "population-level-collapse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -41001,7 +41100,7 @@
   "type": "Metric",
   "quote": "detecting diversity collapse requires a population-level signal such as entropy or coverage over accepted proposals",
   "id": "entropy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -51855,6 +51954,114 @@
   "type": "Metric",
   "quote": "(64.1% sensitivity)",
   "id": "sensitivity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+  "kind": "source-note",
+  "surface": "Masaki Hirokawa",
+  "type": "Person",
+  "quote": "Masaki Hirokawa of Claude Lab argues that agent-generated summaries must never be trusted because they are self-produced",
+  "id": "masaki-hirokawa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+  "kind": "source-note",
+  "surface": "Claude Lab",
+  "type": "Organization",
+  "quote": "Masaki Hirokawa of Claude Lab argues that agent-generated summaries must never be trusted because they are self-produced",
+  "id": "claude-lab",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+  "kind": "source-note",
+  "surface": "verification gate",
+  "type": "Concept",
+  "quote": "a pre-acceptance verification gate separates generation from verification with a dedicated auditor subagent",
+  "id": "verification-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+  "kind": "source-note",
+  "surface": "auditor",
+  "type": "Method",
+  "quote": "separates generation from verification with a dedicated auditor subagent",
+  "id": "auditor-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "In Claude Code the auditor is placed under .claude/agents/ and invoked as an independent process that carries none of the generation context.",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+  "kind": "source-note",
+  "surface": "self-checking",
+  "type": "Concept",
+  "quote": "Self-checking defeats verification. Asking the generating model itself 'Is this correct?' leads it to treat its own numbers as a correct premise",
+  "id": "self-checking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+  "kind": "source-note",
+  "surface": "verifier",
+  "type": "Concept",
+  "quote": "the verifier must be an independent role, not a continuation of generation",
+  "id": "verifier",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+  "kind": "source-note",
+  "surface": "relative tolerance",
+  "type": "Metric",
+  "quote": "The default relative tolerance is narrow at 0.5% so meaningful drift fails",
+  "id": "relative-tolerance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+  "kind": "source-note",
+  "surface": "citation quote matching",
+  "type": "Method",
+  "quote": "Citations are verified by quote matching. The verifier normalizes the quoted text and confirms it actually exists inside the designated source snippet.",
+  "id": "citation-quote-matching",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+  "kind": "source-note",
+  "surface": "fail-closed gate",
+  "type": "Concept",
+  "quote": "A fail-closed gate rejects the whole artifact on any single failure.",
+  "id": "fail-closed-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+  "kind": "source-note",
+  "surface": "week-over-week",
+  "type": "Metric",
+  "quote": "Difference metrics like week-over-week were the most error-prone in the author's runs",
+  "id": "week-over-week",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+  "kind": "source-note",
+  "surface": "difference metrics",
+  "type": "Concept",
+  "quote": "Difference metrics like week-over-week were the most error-prone in the author's runs",
+  "id": "difference-metrics",
   "how": "alias"
  },
  {
