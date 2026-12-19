@@ -9909,6 +9909,87 @@
   "how": "alias"
  },
  {
+  "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+  "kind": "evergreen",
+  "surface": "Who&When benchmark",
+  "type": "Dataset",
+  "quote": "The best method on the Who&When benchmark reaches 53.5% accuracy",
+  "id": "who-when-benchmark",
+  "how": "alias"
+ },
+ {
+  "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "The best method on the Who&When benchmark reaches 53.5% accuracy",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+  "kind": "evergreen",
+  "surface": "OpenAI o1",
+  "type": "Tool",
+  "quote": "even OpenAI o1 and DeepSeek R1 fail to reach practical usability",
+  "id": "openai-o1",
+  "how": "alias"
+ },
+ {
+  "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+  "kind": "evergreen",
+  "surface": "DeepSeek R1",
+  "type": "Tool",
+  "quote": "even OpenAI o1 and DeepSeek R1 fail to reach practical usability",
+  "id": "deepseek-r1",
+  "how": "alias"
+ },
+ {
+  "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+  "kind": "evergreen",
+  "surface": "Automated failure attribution",
+  "type": "Concept",
+  "quote": "Automated failure attribution narrows the suspect list, not the verdict.",
+  "id": "automated-failure-attribution",
+  "how": "new"
+ },
+ {
+  "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+  "kind": "evergreen",
+  "surface": "observability",
+  "type": "Concept",
+  "quote": "The mechanism is observability with a steep ceiling.",
+  "id": "observability",
+  "how": "alias"
+ },
+ {
+  "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+  "kind": "evergreen",
+  "surface": "manual loop",
+  "type": "Concept",
+  "quote": "only the manual loop, paired with replayable traces, decides which agent to improve first.",
+  "id": "manual-loop",
+  "how": "new"
+ },
+ {
+  "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+  "kind": "evergreen",
+  "surface": "replayable traces",
+  "type": "Concept",
+  "quote": "only the manual loop, paired with replayable traces, decides which agent to improve first.",
+  "id": "replayable-traces",
+  "how": "new"
+ },
+ {
+  "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+  "kind": "evergreen",
+  "surface": "triage",
+  "type": "Concept",
+  "quote": "Agent-level scores of about half accuracy work as triage that routes flagged checkpoints toward full-trace and manual investigation",
+  "id": "triage",
+  "how": "alias"
+ },
+ {
   "note": "backdoor-awareness-surfaces-in-reasoning-traces-but-the-trigger-story-is-fuzzy",
   "kind": "evergreen",
   "surface": "backdoor awareness",
@@ -91932,7 +92013,7 @@
   "type": "Paper",
   "quote": "Notes on: Three kinds of evals: continuous, deep, and shadow: Mohith G",
   "id": "three-kinds-of-evals-continuous-deep-and-shadow",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
@@ -91941,7 +92022,7 @@
   "type": "Concept",
   "quote": "The CI bench must stay small and fast.** 50-100 fast structural checks, ~30s runtime, block merge if pass rate drops more than 2 points",
   "id": "ci-bench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
@@ -91950,7 +92031,7 @@
   "type": "Concept",
   "quote": "The deep eval is the broad full bench, run weekly and before releases.** 1000+ cases including LLM-as-judge",
   "id": "deep-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
@@ -91986,7 +92067,7 @@
   "type": "Concept",
   "quote": "Shadow catches what synthetic benches miss.",
   "id": "synthetic-benches",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents",
@@ -97413,6 +97494,51 @@
   "type": "Concept",
   "quote": "A single fallback path should cap, check for evidence, abstain honestly, and never re-inject the raw payload.",
   "id": "raw-payload",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+  "kind": "source-note",
+  "surface": "Who&When",
+  "type": "Dataset",
+  "quote": "The authors introduce the Who&When dataset, failure logs from 127 multi-agent systems annotated with the responsible agent and the decisive error step",
+  "id": "who-when",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+  "kind": "source-note",
+  "surface": "automated methods",
+  "type": "Method",
+  "quote": "The authors introduce the Who&When dataset, failure logs from 127 multi-agent systems annotated with the responsible agent and the decisive error step, and evaluate three automated methods on it.",
+  "id": "automated-methods",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+  "kind": "source-note",
+  "surface": "multi-agent systems",
+  "type": "Concept",
+  "quote": "Who&When spans failure logs from 127 multi-agent systems with fine-grained annotations.",
+  "id": "multi-agent-systems",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+  "kind": "source-note",
+  "surface": "OpenAI o1",
+  "type": "Tool",
+  "quote": "OpenAI o1 and DeepSeek R1 fail to achieve practical usability on the task.",
+  "id": "openai-o1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+  "kind": "source-note",
+  "surface": "DeepSeek R1",
+  "type": "Tool",
+  "quote": "OpenAI o1 and DeepSeek R1 fail to achieve practical usability on the task.",
+  "id": "deepseek-r1",
   "how": "alias"
  },
  {
@@ -117681,7 +117807,7 @@
   "type": "Concept",
   "quote": "the deep bench runs nightly to trend quality",
   "id": "deep-bench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
@@ -117717,7 +117843,7 @@
   "type": "Concept",
   "quote": "each shadow flag becomes a deep-bench regression test",
   "id": "shadow-flag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
@@ -117726,7 +117852,7 @@
   "type": "Concept",
   "quote": "The cadence rule comes from the Mohith G source",
   "id": "cadence-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "three-surface-instruments-detect-compaction-induced-agent-drift",

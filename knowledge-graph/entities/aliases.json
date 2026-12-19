@@ -50354,6 +50354,30 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "automated-failure-attribution": {
+   "name": "Automated failure attribution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "manual-loop": {
+   "name": "manual loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "replayable-traces": {
+   "name": "replayable traces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-methods": {
+   "name": "automated methods",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -75719,6 +75743,36 @@
    "string": 0.839,
    "cosine": 0.784,
    "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "manual loop",
+   "b": "manual ones",
+   "b_id": "manual-ones",
+   "string": 0.762,
+   "cosine": 0.794,
+   "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "replayable traces",
+   "b": "reliable oracle",
+   "b_id": "reliable-oracle",
+   "string": 0.774,
+   "cosine": 0.613,
+   "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "automated methods",
+   "b": "autorater",
+   "b_id": "autorater",
+   "string": 0.778,
+   "cosine": 0.717,
+   "note": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

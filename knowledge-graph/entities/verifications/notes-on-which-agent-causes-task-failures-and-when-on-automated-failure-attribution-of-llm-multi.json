@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 914,
+ "completion_tokens": 378,
+ "reasoning_tokens": 285,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.2,
+ "completion_tokens_all": 378,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "automated methods",
+   "relation": "evaluated_on",
+   "target": "Who&When",
+   "verdict": "supported",
+   "reason": "Quote explicitly says three automated methods are evaluated on Who&When."
+  },
+  {
+   "id": 1,
+   "source": "Who&When",
+   "relation": "uses",
+   "target": "multi-agent systems",
+   "verdict": "co_mention",
+   "reason": "Who&When spans logs from multi-agent systems; no active use asserted."
+  }
+ ]
+}

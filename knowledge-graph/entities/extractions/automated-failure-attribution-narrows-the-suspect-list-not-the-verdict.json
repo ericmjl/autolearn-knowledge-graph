@@ -1,0 +1,106 @@
+{
+ "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5ec7d7bb5e50889c",
+ "extracted_at": "2026-12-19T08:18:06-05:00",
+ "prompt_tokens": 1372,
+ "completion_tokens": 4473,
+ "reasoning_tokens": 3697,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 213.1,
+ "completion_tokens_all": 4473,
+ "entities": [
+  {
+   "name": "Who&When benchmark",
+   "type": "Dataset",
+   "quote": "The best method on the Who&When benchmark reaches 53.5% accuracy"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "The best method on the Who&When benchmark reaches 53.5% accuracy"
+  },
+  {
+   "name": "OpenAI o1",
+   "type": "Tool",
+   "quote": "even OpenAI o1 and DeepSeek R1 fail to reach practical usability"
+  },
+  {
+   "name": "DeepSeek R1",
+   "type": "Tool",
+   "quote": "even OpenAI o1 and DeepSeek R1 fail to reach practical usability"
+  },
+  {
+   "name": "Automated failure attribution",
+   "type": "Concept",
+   "quote": "Automated failure attribution narrows the suspect list, not the verdict."
+  },
+  {
+   "name": "observability",
+   "type": "Concept",
+   "quote": "The mechanism is observability with a steep ceiling."
+  },
+  {
+   "name": "manual loop",
+   "type": "Concept",
+   "quote": "only the manual loop, paired with replayable traces, decides which agent to improve first."
+  },
+  {
+   "name": "replayable traces",
+   "type": "Concept",
+   "quote": "only the manual loop, paired with replayable traces, decides which agent to improve first."
+  },
+  {
+   "name": "triage",
+   "type": "Concept",
+   "quote": "Agent-level scores of about half accuracy work as triage that routes flagged checkpoints toward full-trace and manual investigation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenAI o1",
+   "relation": "evaluated_on",
+   "target": "Who&When benchmark",
+   "quote": "According to the Who&When source, the benchmark spans failure logs from 127 LLM multi-agent systems annotated with the responsible agent and the decisive error step; of the three automated methods evaluated there, some perform below random, and even OpenAI o1 and DeepSeek R1 fail to reach practical usability.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says automated methods, including OpenAI o1, were evaluated on the benchmark."
+  },
+  {
+   "source": "DeepSeek R1",
+   "relation": "evaluated_on",
+   "target": "Who&When benchmark",
+   "quote": "According to the Who&When source, the benchmark spans failure logs from 127 LLM multi-agent systems annotated with the responsible agent and the decisive error step; of the three automated methods evaluated there, some perform below random, and even OpenAI o1 and DeepSeek R1 fail to reach practical usability.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says automated methods, including DeepSeek R1, were evaluated on the benchmark."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Who&When benchmark",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "The best method on the Who&When benchmark reaches 53.5% accuracy",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions benchmark and accuracy, but does not say benchmark is measured by accuracy."
+  },
+  {
+   "source": "manual loop",
+   "relation": "depends_on",
+   "target": "replayable traces",
+   "quote": "only the manual loop, paired with replayable traces, decides which agent to improve first.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says manual loop is paired with replayable traces, closer to uses than depends_on."
+  }
+ ]
+}

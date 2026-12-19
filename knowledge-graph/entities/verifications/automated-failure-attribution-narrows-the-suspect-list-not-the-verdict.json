@@ -1,0 +1,46 @@
+{
+ "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1064,
+ "completion_tokens": 1041,
+ "reasoning_tokens": 858,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 45.8,
+ "completion_tokens_all": 1041,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Who&When benchmark",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Quote mentions benchmark and accuracy, but does not say benchmark is measured by accuracy."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI o1",
+   "relation": "evaluated_on",
+   "target": "Who&When benchmark",
+   "verdict": "supported",
+   "reason": "Quote says automated methods, including OpenAI o1, were evaluated on the benchmark."
+  },
+  {
+   "id": 2,
+   "source": "DeepSeek R1",
+   "relation": "evaluated_on",
+   "target": "Who&When benchmark",
+   "verdict": "supported",
+   "reason": "Quote says automated methods, including DeepSeek R1, were evaluated on the benchmark."
+  },
+  {
+   "id": 3,
+   "source": "manual loop",
+   "relation": "depends_on",
+   "target": "replayable traces",
+   "verdict": "wrong_type",
+   "reason": "Quote says manual loop is paired with replayable traces, closer to uses than depends_on."
+  }
+ ]
+}
