@@ -69,6 +69,7 @@
 - [[notes-on-wiki-lint-dexio-clawhub|Wiki Lint (Dexio) — ClawHub]]
 - [[notes-on-lessons-from-building-claude-code|Lessons from Building Claude Code]]
 - [[notes-on-github-salehsquared-autocontext|GitHub - salehsquared/autocontext]]
+- [[notes-on-compaction-at-a-token-threshold|Compaction at a token threshold]]
 
 ## Notes
 
@@ -122,6 +123,7 @@
 - [[allowedtools-keeps-the-cache-activetools-breaks-it|allowedTools keeps the cache, activeTools breaks it]]
 - [[compaction-summaries-are-instruction-channels-the-runtime-must-grep|Compaction summaries are instruction channels the runtime must grep]]
 - [[kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding|KV-cache hit rate is the alertable signal that prefix discipline is holding]]
+- [[a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction|A cache breakpoint at the system prompt boundary holds the system prompt across compaction]]
 
 ## Open questions
 

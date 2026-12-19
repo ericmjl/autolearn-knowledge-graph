@@ -35598,6 +35598,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift.md"
+    },
+    {
+      "id": "raw-compaction-at-a-token-threshold",
+      "type": "RawArticle",
+      "label": "Compaction at a token threshold",
+      "title": "Compaction at a token threshold",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/compaction-threshold",
+      "hash_sha256": "3fb8422441085d6b",
+      "fetched_at": "2026-12-19T09:01:50Z",
+      "fetch_status": "ok",
+      "domain": "platform.claude.com",
+      "path": "raw/compaction-at-a-token-threshold.md",
+      "created_at": "2026-12-19T09:13:42Z"
+    },
+    {
+      "id": "notes-on-compaction-at-a-token-threshold",
+      "type": "SourceNote",
+      "label": "Notes on: Compaction at a token threshold",
+      "title": "Notes on: Compaction at a token threshold",
+      "raw": "compaction-at-a-token-threshold",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/compaction-threshold",
+      "created_at": "2026-12-19T09:02:51Z",
+      "updated_at": "2026-12-19T09:02:51Z",
+      "path": "source-notes/notes-on-compaction-at-a-token-threshold.md"
+    },
+    {
+      "id": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+      "type": "EvergreenNote",
+      "label": "A cache breakpoint at the system prompt boundary holds the system prompt across compaction",
+      "title": "A cache breakpoint at the system prompt boundary holds the system prompt across compaction",
+      "slug": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+      "inputs": [
+        "notes-on-compaction-at-a-token-threshold",
+        "cache-continuity-not-the-trigger-decides-compaction-payoff"
+      ],
+      "provenance_urls": [
+        "https://platform.claude.com/docs/en/build-with-claude/compaction-threshold",
+        "https://codex.danielvaughan.com/2026/04/10/context-compaction-showdown-coding-agents/",
+        "https://langwatch.ai/research/finding-the-optimal-context-window",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-19T09:10:21Z",
+      "updated_at": "2026-12-19T09:10:21Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction.md"
     }
   ],
   "edges": [
@@ -54133,6 +54183,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
+      "target": "a-b-testing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
+      "target": "retrieval-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -54831,6 +54930,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
       "target": "raw-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-compaction-at-a-token-threshold",
+      "target": "raw-compaction-at-a-token-threshold"
     },
     {
       "type": "SUMMARIZES",
@@ -57301,6 +57405,16 @@
       "type": "SYNTHESIZES",
       "source": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
       "target": "gates-automate-ending-the-run-but-semantics-need-an-external-check"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+      "target": "notes-on-compaction-at-a-token-threshold"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+      "target": "cache-continuity-not-the-trigger-decides-compaction-payoff"
     },
     {
       "type": "SYNTHESIZES",
@@ -65777,50 +65891,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
-      "target": "chain-of-thought",
+      "source": "notes-on-compaction-at-a-token-threshold",
+      "target": "input-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
-      "target": "human-in-the-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
-      "target": "a-b-testing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
-      "target": "retrieval-quality",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
-      "target": "feedback-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
-      "target": "token-counts",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
-      "target": "p95-latency",
+      "source": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+      "target": "input-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
