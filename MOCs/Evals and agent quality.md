@@ -286,6 +286,7 @@
 - [[notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days|Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops | All Days Tech]]
 - [[notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and|VITAL: A framework for validating agentic AI in pharmaceutical drug development and clinical trial operations]]
 - [[notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric|AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality]]
+- [[notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap|Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap]]
 
 ## Notes
 
@@ -596,6 +597,7 @@
 - [[chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty|Chain-of-thought faithfulness saturates low, so traces cannot certify honesty]]
 - [[acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system|Acceptance specifications must be re-validated when any material part of the system changes]]
 - [[always-on-judges-age-through-drift-coverage-alignment-and-freshness|Always-on judges age through drift: coverage, alignment, and freshness]]
+- [[code-release-does-not-buy-verification-in-research-agents|Code release does not buy verification in research agents]]
 
 ## Open questions
 

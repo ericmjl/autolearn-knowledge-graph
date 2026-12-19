@@ -35164,6 +35164,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/always-on-judges-age-through-drift-coverage-alignment-and-freshness.md"
+    },
+    {
+      "id": "raw-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+      "type": "RawArticle",
+      "label": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+      "title": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+      "url": "https://arxiv.org/html/2608.05179",
+      "hash_sha256": "2a08286e3fb270cb",
+      "fetched_at": "2026-12-19T01:02:10Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap.md",
+      "created_at": "2026-12-19T01:21:02Z"
+    },
+    {
+      "id": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+      "type": "SourceNote",
+      "label": "Notes on: Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+      "title": "Notes on: Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+      "raw": "autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+      "url": "https://arxiv.org/html/2608.05179",
+      "created_at": "2026-12-19T01:06:38Z",
+      "updated_at": "2026-12-19T01:06:38Z",
+      "path": "source-notes/notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap.md"
+    },
+    {
+      "id": "code-release-does-not-buy-verification-in-research-agents",
+      "type": "EvergreenNote",
+      "label": "Code release does not buy verification in research agents",
+      "title": "Code release does not buy verification in research agents",
+      "slug": "code-release-does-not-buy-verification-in-research-agents",
+      "inputs": [
+        "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+        "verify-the-artifact-with-a-checker-the-agent-cannot-edit"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2608.05179",
+        "https://sygentai.com/blog/2026-09-11-grade-the-artifact-a-checker-can-verify-not-the-agents-account-of-the-work",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-19T01:17:17Z",
+      "updated_at": "2026-12-19T01:17:17Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/code-release-does-not-buy-verification-in-research-agents.md"
     }
   ],
   "edges": [
@@ -53510,6 +53558,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+      "target": "generic-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -53918,6 +53980,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai",
       "target": "raw-automated-regression-testing-for-custom-llms-in-2026-divinci-ai"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+      "target": "raw-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap"
     },
     {
       "type": "SUMMARIZES",
@@ -58639,6 +58706,16 @@
       "target": "compaction-summaries-recycle-instructions-into-trusted-state",
       "why": "Note A builds on Note B's trusted-slot/harness-boundary framing and adds a code-level provenance mechanism and wider scope.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "code-release-does-not-buy-verification-in-research-agents",
+      "target": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "code-release-does-not-buy-verification-in-research-agents",
+      "target": "verify-the-artifact-with-a-checker-the-agent-cannot-edit"
     },
     {
       "type": "SYNTHESIZES",
@@ -65024,15 +65101,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
-      "target": "eval-suite",
+      "source": "code-release-does-not-buy-verification-in-research-agents",
+      "target": "research-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
-      "target": "generic-benchmarks",
+      "source": "code-release-does-not-buy-verification-in-research-agents",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
