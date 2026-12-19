@@ -1,0 +1,137 @@
+{
+ "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c6fbe05bd5993274",
+ "extracted_at": "2026-12-19T17:23:00-05:00",
+ "prompt_tokens": 1584,
+ "completion_tokens": 8268,
+ "reasoning_tokens": 7354,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 333.6,
+ "completion_tokens_all": 8268,
+ "entities": [
+  {
+   "name": "SEAL-RAG",
+   "type": "Method",
+   "quote": "In the SEAL-RAG source, the problem is framed as fixed-budget evidence assembly"
+  },
+  {
+   "name": "repair mechanism",
+   "type": "Method",
+   "quote": "The repair mechanism comes from the SEAL-RAG source"
+  },
+  {
+   "name": "fixed-budget evidence assembly",
+   "type": "Concept",
+   "quote": "the problem is framed as fixed-budget evidence assembly"
+  },
+  {
+   "name": "union gate",
+   "type": "Concept",
+   "quote": "Multi-hop context passes a union gate exactly when the gate certifies over the wrong object"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "on HotpotQA at k=3 it lifts answer correctness by 3 to 13 points"
+  },
+  {
+   "name": "2WikiMultiHopQA",
+   "type": "Dataset",
+   "quote": "on 2WikiMultiHopQA at k=5 it beats Adaptive-k by 8.0 points in accuracy"
+  },
+  {
+   "name": "Self-RAG",
+   "type": "Method",
+   "quote": "over Self-RAG (p<0.001)"
+  },
+  {
+   "name": "Adaptive-k",
+   "type": "Method",
+   "quote": "it beats Adaptive-k by 8.0 points in accuracy"
+  },
+  {
+   "name": "CRAG",
+   "type": "Method",
+   "quote": "against 22% for CRAG"
+  },
+  {
+   "name": "answer correctness",
+   "type": "Metric",
+   "quote": "lifts answer correctness by 3 to 13 points"
+  },
+  {
+   "name": "evidence precision",
+   "type": "Metric",
+   "quote": "evidence precision by 12 to 18 points"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "by 8.0 points in accuracy"
+  }
+ ],
+ "relations": [],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "repair mechanism",
+    "relation": "evaluated_on",
+    "target": "HotpotQA",
+    "quote": "Its results show the mechanism works: on HotpotQA at k=3 it lifts answer correctness by 3 to 13 points"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "repair mechanism",
+    "relation": "improves_on",
+    "target": "Self-RAG",
+    "quote": "Its results show the mechanism works: on HotpotQA at k=3 it lifts answer correctness by 3 to 13 points and evidence precision by 12 to 18 points over Self-RAG (p<0.001)"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "repair mechanism",
+    "relation": "measured_by",
+    "target": "answer correctness",
+    "quote": "Its results show the mechanism works: on HotpotQA at k=3 it lifts answer correctness by 3 to 13 points"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "repair mechanism",
+    "relation": "measured_by",
+    "target": "evidence precision",
+    "quote": "Its results show the mechanism works: on HotpotQA at k=3 it lifts answer correctness by 3 to 13 points and evidence precision by 12 to 18 points"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "SEAL-RAG",
+   "relation": "uses",
+   "target": "fixed-budget evidence assembly",
+   "quote": "In the SEAL-RAG source, the problem is framed as fixed-budget evidence assembly",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote frames the problem as fixed-budget evidence assembly; does not say SEAL-RAG uses it."
+  }
+ ]
+}

@@ -51049,6 +51049,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "seal-rag": {
+   "name": "SEAL-RAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "repair-mechanism": {
+   "name": "repair mechanism",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-budget-evidence-assembly": {
+   "name": "fixed-budget evidence assembly",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-k": {
+   "name": "Adaptive-k",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "crag": {
+   "name": "CRAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "answer-correctness": {
+   "name": "answer correctness",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-precision": {
+   "name": "evidence precision",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-em": {
+   "name": "Judge-EM",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -76854,6 +76902,46 @@
    "string": 0.762,
    "cosine": 0.697,
    "note": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SEAL-RAG",
+   "b": "SELF-RAG",
+   "b_id": "self-rag",
+   "string": 0.875,
+   "cosine": 0.778,
+   "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Adaptive-k",
+   "b": "adaptive RAG",
+   "b_id": "adaptive-rag",
+   "string": 0.818,
+   "cosine": 0.788,
+   "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CRAG",
+   "b": "CRG",
+   "b_id": "crg",
+   "string": 0.857,
+   "cosine": 0.809,
+   "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "answer correctness",
+   "b": "correctness",
+   "b_id": "correctness",
+   "string": 0.759,
+   "cosine": 0.92,
+   "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

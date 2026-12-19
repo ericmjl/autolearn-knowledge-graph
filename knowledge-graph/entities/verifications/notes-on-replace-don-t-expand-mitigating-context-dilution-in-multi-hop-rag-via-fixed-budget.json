@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1208,
+ "completion_tokens": 830,
+ "reasoning_tokens": 495,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 41.2,
+ "completion_tokens_all": 830,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SEAL-RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote places SEAL-RAG on HotpotQA and reports gains there."
+  },
+  {
+   "id": 1,
+   "source": "SEAL-RAG",
+   "relation": "evaluated_on",
+   "target": "2WikiMultiHopQA",
+   "verdict": "supported",
+   "reason": "Quote places SEAL-RAG on 2WikiMultiHopQA and reports accuracy gains."
+  },
+  {
+   "id": 2,
+   "source": "SEAL-RAG",
+   "relation": "improves_on",
+   "target": "Self-RAG",
+   "verdict": "supported",
+   "reason": "Quote explicitly says SEAL-RAG improves metrics over Self-RAG."
+  },
+  {
+   "id": 3,
+   "source": "SEAL-RAG",
+   "relation": "improves_on",
+   "target": "Adaptive-k",
+   "verdict": "supported",
+   "reason": "Quote explicitly says SEAL-RAG outperforms Adaptive-k."
+  },
+  {
+   "id": 4,
+   "source": "SEAL-RAG",
+   "relation": "contrasts_with",
+   "target": "CRAG",
+   "verdict": "supported",
+   "reason": "Quote contrasts SEAL-RAG's 96% evidence precision with CRAG's 22%."
+  },
+  {
+   "id": 5,
+   "source": "SEAL-RAG",
+   "relation": "measured_by",
+   "target": "Judge-EM",
+   "verdict": "supported",
+   "reason": "Quote reports SEAL-RAG improving Judge-EM."
+  },
+  {
+   "id": 6,
+   "source": "SEAL-RAG",
+   "relation": "measured_by",
+   "target": "evidence precision",
+   "verdict": "supported",
+   "reason": "Quote reports SEAL-RAG improving evidence precision."
+  },
+  {
+   "id": 7,
+   "source": "SEAL-RAG",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports SEAL-RAG's accuracy relative to Adaptive-k."
+  }
+ ]
+}

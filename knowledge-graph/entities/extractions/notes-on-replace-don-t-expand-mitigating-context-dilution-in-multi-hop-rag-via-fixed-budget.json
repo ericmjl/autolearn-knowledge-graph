@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0d5c9b6b4a1d09eb",
+ "extracted_at": "2026-12-19T17:18:57-05:00",
+ "prompt_tokens": 1807,
+ "completion_tokens": 2650,
+ "reasoning_tokens": 1651,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 90.5,
+ "completion_tokens_all": 2650,
+ "entities": [
+  {
+   "name": "SEAL-RAG",
+   "type": "Method",
+   "quote": "SEAL-RAG treats multi-hop retrieval as a fixed-k evidence-set optimization rather than an append-only log"
+  },
+  {
+   "name": "Self-RAG",
+   "type": "Method",
+   "quote": "over Self-RAG (p<0.001)"
+  },
+  {
+   "name": "Adaptive-k",
+   "type": "Method",
+   "quote": "it beats Adaptive-k by +8.0 points in accuracy"
+  },
+  {
+   "name": "CRAG",
+   "type": "Method",
+   "quote": "holding 96% evidence precision against 22% for CRAG"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "On HotpotQA at k=3 it lifts answer correctness"
+  },
+  {
+   "name": "2WikiMultiHopQA",
+   "type": "Dataset",
+   "quote": "on 2WikiMultiHopQA at k=5 it beats Adaptive-k"
+  },
+  {
+   "name": "Judge-EM",
+   "type": "Metric",
+   "quote": "SEAL-RAG improves Judge-EM by +3 to +13 percentage points"
+  },
+  {
+   "name": "evidence precision",
+   "type": "Metric",
+   "quote": "evidence precision by +12 to +18 points over Self-RAG"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "beats Adaptive-k by +8.0 points in accuracy"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SEAL-RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "On HotpotQA (k=3), SEAL-RAG improves Judge-EM by +3 to +13 percentage points",
+   "verifier": "supported",
+   "verifier_reason": "Quote places SEAL-RAG on HotpotQA and reports gains there."
+  },
+  {
+   "source": "SEAL-RAG",
+   "relation": "evaluated_on",
+   "target": "2WikiMultiHopQA",
+   "quote": "On 2WikiMultiHopQA (k=5), SEAL-RAG outperforms Adaptive-k by +8.0 percentage points in accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote places SEAL-RAG on 2WikiMultiHopQA and reports accuracy gains."
+  },
+  {
+   "source": "SEAL-RAG",
+   "relation": "improves_on",
+   "target": "Self-RAG",
+   "quote": "SEAL-RAG improves Judge-EM by +3 to +13 percentage points and evidence precision by +12 to +18 points over Self-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says SEAL-RAG improves metrics over Self-RAG."
+  },
+  {
+   "source": "SEAL-RAG",
+   "relation": "improves_on",
+   "target": "Adaptive-k",
+   "quote": "SEAL-RAG outperforms Adaptive-k by +8.0 percentage points in accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says SEAL-RAG outperforms Adaptive-k."
+  },
+  {
+   "source": "SEAL-RAG",
+   "relation": "contrasts_with",
+   "target": "CRAG",
+   "quote": "SEAL-RAG outperforms Adaptive-k by +8.0 percentage points in accuracy and maintains 96% evidence precision, compared to 22% for CRAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts SEAL-RAG's 96% evidence precision with CRAG's 22%."
+  },
+  {
+   "source": "SEAL-RAG",
+   "relation": "measured_by",
+   "target": "Judge-EM",
+   "quote": "SEAL-RAG improves Judge-EM by +3 to +13 percentage points",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SEAL-RAG improving Judge-EM."
+  },
+  {
+   "source": "SEAL-RAG",
+   "relation": "measured_by",
+   "target": "evidence precision",
+   "quote": "SEAL-RAG improves Judge-EM by +3 to +13 percentage points and evidence precision by +12 to +18 points over Self-RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SEAL-RAG improving evidence precision."
+  },
+  {
+   "source": "SEAL-RAG",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "SEAL-RAG outperforms Adaptive-k by +8.0 percentage points in accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SEAL-RAG's accuracy relative to Adaptive-k."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

@@ -21483,6 +21483,114 @@
   "how": "alias"
  },
  {
+  "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+  "kind": "evergreen",
+  "surface": "SEAL-RAG",
+  "type": "Method",
+  "quote": "In the SEAL-RAG source, the problem is framed as fixed-budget evidence assembly",
+  "id": "seal-rag",
+  "how": "new"
+ },
+ {
+  "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+  "kind": "evergreen",
+  "surface": "repair mechanism",
+  "type": "Method",
+  "quote": "The repair mechanism comes from the SEAL-RAG source",
+  "id": "repair-mechanism",
+  "how": "new"
+ },
+ {
+  "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+  "kind": "evergreen",
+  "surface": "fixed-budget evidence assembly",
+  "type": "Concept",
+  "quote": "the problem is framed as fixed-budget evidence assembly",
+  "id": "fixed-budget-evidence-assembly",
+  "how": "new"
+ },
+ {
+  "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+  "kind": "evergreen",
+  "surface": "union gate",
+  "type": "Concept",
+  "quote": "Multi-hop context passes a union gate exactly when the gate certifies over the wrong object",
+  "id": "union-gate",
+  "how": "alias"
+ },
+ {
+  "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+  "kind": "evergreen",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "on HotpotQA at k=3 it lifts answer correctness by 3 to 13 points",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+  "kind": "evergreen",
+  "surface": "2WikiMultiHopQA",
+  "type": "Dataset",
+  "quote": "on 2WikiMultiHopQA at k=5 it beats Adaptive-k by 8.0 points in accuracy",
+  "id": "2wikimultihopqa",
+  "how": "alias"
+ },
+ {
+  "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+  "kind": "evergreen",
+  "surface": "Self-RAG",
+  "type": "Method",
+  "quote": "over Self-RAG (p<0.001)",
+  "id": "self-rag",
+  "how": "alias"
+ },
+ {
+  "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+  "kind": "evergreen",
+  "surface": "Adaptive-k",
+  "type": "Method",
+  "quote": "it beats Adaptive-k by 8.0 points in accuracy",
+  "id": "adaptive-k",
+  "how": "new"
+ },
+ {
+  "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+  "kind": "evergreen",
+  "surface": "CRAG",
+  "type": "Method",
+  "quote": "against 22% for CRAG",
+  "id": "crag",
+  "how": "new"
+ },
+ {
+  "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+  "kind": "evergreen",
+  "surface": "answer correctness",
+  "type": "Metric",
+  "quote": "lifts answer correctness by 3 to 13 points",
+  "id": "answer-correctness",
+  "how": "new"
+ },
+ {
+  "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+  "kind": "evergreen",
+  "surface": "evidence precision",
+  "type": "Metric",
+  "quote": "evidence precision by 12 to 18 points",
+  "id": "evidence-precision",
+  "how": "new"
+ },
+ {
+  "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "by 8.0 points in accuracy",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
   "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
   "kind": "evergreen",
   "surface": "Claude Code",
@@ -82899,6 +83007,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+  "kind": "source-note",
+  "surface": "SEAL-RAG",
+  "type": "Method",
+  "quote": "SEAL-RAG treats multi-hop retrieval as a fixed-k evidence-set optimization rather than an append-only log",
+  "id": "seal-rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+  "kind": "source-note",
+  "surface": "Self-RAG",
+  "type": "Method",
+  "quote": "over Self-RAG (p<0.001)",
+  "id": "self-rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+  "kind": "source-note",
+  "surface": "Adaptive-k",
+  "type": "Method",
+  "quote": "it beats Adaptive-k by +8.0 points in accuracy",
+  "id": "adaptive-k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+  "kind": "source-note",
+  "surface": "CRAG",
+  "type": "Method",
+  "quote": "holding 96% evidence precision against 22% for CRAG",
+  "id": "crag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+  "kind": "source-note",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "On HotpotQA at k=3 it lifts answer correctness",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+  "kind": "source-note",
+  "surface": "2WikiMultiHopQA",
+  "type": "Dataset",
+  "quote": "on 2WikiMultiHopQA at k=5 it beats Adaptive-k",
+  "id": "2wikimultihopqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+  "kind": "source-note",
+  "surface": "Judge-EM",
+  "type": "Metric",
+  "quote": "SEAL-RAG improves Judge-EM by +3 to +13 percentage points",
+  "id": "judge-em",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+  "kind": "source-note",
+  "surface": "evidence precision",
+  "type": "Metric",
+  "quote": "evidence precision by +12 to +18 points over Self-RAG",
+  "id": "evidence-precision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "beats Adaptive-k by +8.0 points in accuracy",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning",
   "kind": "source-note",
   "surface": "Reward Hacking",
@@ -92877,7 +93066,7 @@
   "type": "Method",
   "quote": "It introduces SeVRA, a serving-layer controller that decides whether to preserve a frozen solver's initial answer or invoke active verification",
   "id": "sevra",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
@@ -92922,7 +93111,7 @@
   "type": "Dataset",
   "quote": "On CommonsenseQA validation (1,221 examples), active verification lowers accuracy by 4.17 points",
   "id": "commonsenseqa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
@@ -92931,7 +93120,7 @@
   "type": "Method",
   "quote": "while Self-Consistency@5 improves accuracy by 1.88 points",
   "id": "self-consistency-5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
@@ -92940,7 +93129,7 @@
   "type": "Method",
   "quote": "The 0.6B and 1.7B QLoRA gates reach AUROC 0.9567 and 0.9570",
   "id": "qlora",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
@@ -92967,7 +93156,7 @@
   "type": "Metric",
   "quote": "harmful flips cut from 2.2% to 1.0%",
   "id": "harmful-flips",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
@@ -113046,7 +113235,7 @@
   "type": "Method",
   "quote": "Selective verification fixes the post-generation call where it pays, but it is not the cheapest path.",
   "id": "selective-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
@@ -113055,7 +113244,7 @@
   "type": "Concept",
   "quote": "Always-on verification is the failure mode.",
   "id": "always-on-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",

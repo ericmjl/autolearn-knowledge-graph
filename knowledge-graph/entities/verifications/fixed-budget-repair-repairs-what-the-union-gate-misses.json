@@ -1,0 +1,22 @@
+{
+ "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 858,
+ "completion_tokens": 249,
+ "reasoning_tokens": 189,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.6,
+ "completion_tokens_all": 249,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SEAL-RAG",
+   "relation": "uses",
+   "target": "fixed-budget evidence assembly",
+   "verdict": "co_mention",
+   "reason": "Quote frames the problem as fixed-budget evidence assembly; does not say SEAL-RAG uses it."
+  }
+ ]
+}
