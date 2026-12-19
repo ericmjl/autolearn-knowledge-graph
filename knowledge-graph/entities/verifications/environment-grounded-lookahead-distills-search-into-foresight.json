@@ -1,0 +1,54 @@
+{
+ "note": "environment-grounded-lookahead-distills-search-into-foresight",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1141,
+ "completion_tokens": 441,
+ "reasoning_tokens": 212,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.5,
+ "completion_tokens_all": 441,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Tree of Thoughts",
+   "relation": "improves_on",
+   "target": "GPT-4",
+   "verdict": "supported",
+   "reason": "Quote contrasts 4% GPT-4 vs 74% Tree of Thoughts on Game of 24."
+  },
+  {
+   "id": 1,
+   "source": "GPT-4",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "verdict": "supported",
+   "reason": "Quote states GPT-4 solved 4% of Game of 24 tasks."
+  },
+  {
+   "id": 2,
+   "source": "Tree of Thoughts",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "verdict": "supported",
+   "reason": "Quote states Tree of Thoughts reached 74% on Game of 24 tasks."
+  },
+  {
+   "id": 3,
+   "source": "Qwen3-4B-Instruct",
+   "relation": "evaluated_on",
+   "target": "2048",
+   "verdict": "supported",
+   "reason": "Quote places Qwen3-4B-Instruct on 2048 (stochastic)."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3-4B-Instruct",
+   "relation": "evaluated_on",
+   "target": "Sokoban",
+   "verdict": "supported",
+   "reason": "Quote places Qwen3-4B-Instruct on Sokoban (deterministic)."
+  }
+ ]
+}

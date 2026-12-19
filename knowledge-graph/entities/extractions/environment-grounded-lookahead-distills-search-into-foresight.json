@@ -1,0 +1,128 @@
+{
+ "note": "environment-grounded-lookahead-distills-search-into-foresight",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "44bcb7a518535b9f",
+ "extracted_at": "2026-12-18T22:19:46-05:00",
+ "prompt_tokens": 1440,
+ "completion_tokens": 4066,
+ "reasoning_tokens": 2751,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.8,
+ "completion_tokens_all": 4066,
+ "entities": [
+  {
+   "name": "Environment-grounded lookahead",
+   "type": "Concept",
+   "quote": "Environment-grounded lookahead lets a small model imitate deliberate multi-path search without paying inference-time search costs."
+  },
+  {
+   "name": "Monte-Carlo Tree Search",
+   "type": "Method",
+   "quote": "In the ProAct source, Monte-Carlo Tree Search runs inside the environment at each decision point, producing ground-truth trajectories extending several steps into the future."
+  },
+  {
+   "name": "chain-of-thought",
+   "type": "Method",
+   "quote": "GPT-4 with chain-of-thought solved 4% of Game of 24 tasks, while Tree of Thoughts reached 74%."
+  },
+  {
+   "name": "Tree of Thoughts",
+   "type": "Method",
+   "quote": "GPT-4 with chain-of-thought solved 4% of Game of 24 tasks, while Tree of Thoughts reached 74%."
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "GPT-4 with chain-of-thought solved 4% of Game of 24 tasks, while Tree of Thoughts reached 74%."
+  },
+  {
+   "name": "Game of 24",
+   "type": "Dataset",
+   "quote": "GPT-4 with chain-of-thought solved 4% of Game of 24 tasks, while Tree of Thoughts reached 74%."
+  },
+  {
+   "name": "Qwen3-4B-Instruct",
+   "type": "Tool",
+   "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces."
+  },
+  {
+   "name": "Claude-4.5-Sonnet",
+   "type": "Tool",
+   "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces."
+  },
+  {
+   "name": "2048",
+   "type": "Dataset",
+   "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces."
+  },
+  {
+   "name": "Sokoban",
+   "type": "Dataset",
+   "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces."
+  },
+  {
+   "name": "MC-Critic",
+   "type": "Method",
+   "quote": "In the ProAct source, MC-Critic replaces the neural critic with parameter-free value estimates computed from Monte Carlo rollouts under a lightweight random policy."
+  },
+  {
+   "name": "PPO",
+   "type": "Method",
+   "quote": "The low-variance, environment-grounded signal integrates with PPO and GRPO, and helps most in long-horizon scenarios where accumulated variance breaks traditional critics."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Tree of Thoughts",
+   "relation": "improves_on",
+   "target": "GPT-4",
+   "quote": "GPT-4 with chain-of-thought solved 4% of Game of 24 tasks, while Tree of Thoughts reached 74%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts 4% GPT-4 vs 74% Tree of Thoughts on Game of 24."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "quote": "GPT-4 with chain-of-thought solved 4% of Game of 24 tasks, while Tree of Thoughts reached 74%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-4 solved 4% of Game of 24 tasks."
+  },
+  {
+   "source": "Tree of Thoughts",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "quote": "GPT-4 with chain-of-thought solved 4% of Game of 24 tasks, while Tree of Thoughts reached 74%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Tree of Thoughts reached 74% on Game of 24 tasks."
+  },
+  {
+   "source": "Qwen3-4B-Instruct",
+   "relation": "evaluated_on",
+   "target": "2048",
+   "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Qwen3-4B-Instruct on 2048 (stochastic)."
+  },
+  {
+   "source": "Qwen3-4B-Instruct",
+   "relation": "evaluated_on",
+   "target": "Sokoban",
+   "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Qwen3-4B-Instruct on Sokoban (deterministic)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

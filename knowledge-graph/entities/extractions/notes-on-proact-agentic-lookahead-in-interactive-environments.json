@@ -1,0 +1,124 @@
+{
+ "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3332e1e89a2e6bc8",
+ "extracted_at": "2026-12-18T22:23:10-05:00",
+ "prompt_tokens": 1475,
+ "completion_tokens": 4235,
+ "reasoning_tokens": 3163,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 321.2,
+ "completion_tokens_all": 16235,
+ "entities": [
+  {
+   "name": "ProAct",
+   "type": "Paper",
+   "quote": "ProAct is a two-stage training framework that teaches LLM agents accurate lookahead reasoning for long-horizon planning in interactive environments."
+  },
+  {
+   "name": "GLAD",
+   "type": "Method",
+   "quote": "GLAD compresses MCTS search trees into causal reasoning chains."
+  },
+  {
+   "name": "MCTS",
+   "type": "Method",
+   "quote": "GLAD compresses MCTS search trees into causal reasoning chains."
+  },
+  {
+   "name": "Qwen3-4B-Instruct",
+   "type": "Tool",
+   "quote": "the GLAD-trained Qwen3-4B-Instruct consistently outperformed larger open-source baselines"
+  },
+  {
+   "name": "Claude-4.5-Sonnet",
+   "type": "Tool",
+   "quote": "A 4B model trained with GLAD beats larger open-source baselines and rivals Claude-4.5-Sonnet."
+  },
+  {
+   "name": "2048",
+   "type": "Dataset",
+   "quote": "Evaluated on 2048 (stochastic) and Sokoban (deterministic)"
+  },
+  {
+   "name": "Sokoban",
+   "type": "Dataset",
+   "quote": "Evaluated on 2048 (stochastic) and Sokoban (deterministic)"
+  },
+  {
+   "name": "MC-Critic",
+   "type": "Method",
+   "quote": "MC-Critic provides parameter-free, plug-and-play value estimation."
+  },
+  {
+   "name": "PPO",
+   "type": "Method",
+   "quote": "integrate with PPO and GRPO without expensive neural critic networks"
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "integrate with PPO and GRPO without expensive neural critic networks"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GLAD",
+   "relation": "uses",
+   "target": "MCTS",
+   "quote": "GLAD compresses MCTS search trees into causal reasoning chains.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GLAD compresses MCTS search trees, actively using MCTS.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Qwen3-4B-Instruct",
+   "relation": "evaluated_on",
+   "target": "2048",
+   "quote": "Evaluated on 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained Qwen3-4B-Instruct consistently outperformed larger open-source baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Qwen3-4B-Instruct was evaluated on 2048."
+  },
+  {
+   "source": "Qwen3-4B-Instruct",
+   "relation": "evaluated_on",
+   "target": "Sokoban",
+   "quote": "Evaluated on 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained Qwen3-4B-Instruct consistently outperformed larger open-source baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Qwen3-4B-Instruct was evaluated on Sokoban."
+  },
+  {
+   "source": "MC-Critic",
+   "relation": "uses",
+   "target": "PPO",
+   "quote": "MC-Critic provides parameter-free, plug-and-play value estimation. A lightweight random policy runs Monte Carlo rollouts to calibrate value estimates, giving low-variance, environment-grounded signals that integrate with PPO and GRPO",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MC-Critic signals integrate with PPO.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MC-Critic",
+   "relation": "uses",
+   "target": "GRPO",
+   "quote": "MC-Critic provides parameter-free, plug-and-play value estimation. A lightweight random policy runs Monte Carlo rollouts to calibrate value estimates, giving low-variance, environment-grounded signals that integrate with PPO and GRPO",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MC-Critic signals integrate with GRPO.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

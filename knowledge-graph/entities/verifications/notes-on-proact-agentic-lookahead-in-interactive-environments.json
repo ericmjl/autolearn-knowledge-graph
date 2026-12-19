@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1105,
+ "completion_tokens": 601,
+ "reasoning_tokens": 388,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.0,
+ "completion_tokens_all": 601,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GLAD",
+   "relation": "uses",
+   "target": "MCTS",
+   "verdict": "supported",
+   "reason": "Quote says GLAD compresses MCTS search trees, actively using MCTS."
+  },
+  {
+   "id": 1,
+   "source": "Qwen3-4B-Instruct",
+   "relation": "evaluated_on",
+   "target": "2048",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Qwen3-4B-Instruct was evaluated on 2048."
+  },
+  {
+   "id": 2,
+   "source": "Qwen3-4B-Instruct",
+   "relation": "evaluated_on",
+   "target": "Sokoban",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Qwen3-4B-Instruct was evaluated on Sokoban."
+  },
+  {
+   "id": 3,
+   "source": "MC-Critic",
+   "relation": "uses",
+   "target": "PPO",
+   "verdict": "supported",
+   "reason": "Quote says MC-Critic signals integrate with PPO."
+  },
+  {
+   "id": 4,
+   "source": "MC-Critic",
+   "relation": "uses",
+   "target": "GRPO",
+   "verdict": "supported",
+   "reason": "Quote says MC-Critic signals integrate with GRPO."
+  }
+ ]
+}

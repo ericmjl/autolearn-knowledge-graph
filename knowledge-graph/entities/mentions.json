@@ -8016,7 +8016,7 @@
   "type": "Concept",
   "quote": "An independent fail-closed verification gate catches the drift that self-checking hides",
   "id": "self-checking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
@@ -8034,7 +8034,7 @@
   "type": "Concept",
   "quote": "the gate rests on three properties: context isolation, deterministic judgment, and fail-closed rejection",
   "id": "deterministic-judgment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
@@ -8043,7 +8043,7 @@
   "type": "Concept",
   "quote": "the gate rests on three properties: context isolation, deterministic judgment, and fail-closed rejection",
   "id": "fail-closed-rejection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
@@ -8052,7 +8052,7 @@
   "type": "Method",
   "quote": "Only the leak check goes to a model: whether the summary quietly slipped in a number or source that is not in the claim ledger.",
   "id": "leak-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
@@ -8070,7 +8070,7 @@
   "type": "Tool",
   "quote": "A dedicated auditor subagent under .claude/agents/ runs as an independent process with none of the generation context",
   "id": "auditor-subagent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
@@ -8079,7 +8079,7 @@
   "type": "Concept",
   "quote": "Put the gate in the path to publish, and keep the rejection log close enough to tune the tolerance where the drift lives.",
   "id": "rejection-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
@@ -8088,7 +8088,7 @@
   "type": "Concept",
   "quote": "Difference metrics like week-over-week fail most often",
   "id": "difference-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
@@ -8097,7 +8097,7 @@
   "type": "Metric",
   "quote": "Difference metrics like week-over-week fail most often",
   "id": "week-over-week",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-llm-judge-advises-while-deterministic-checks-decide",
@@ -18465,6 +18465,114 @@
   "type": "Concept",
   "quote": "abstention share stays the canary for that gap",
   "id": "abstention-share",
+  "how": "alias"
+ },
+ {
+  "note": "environment-grounded-lookahead-distills-search-into-foresight",
+  "kind": "evergreen",
+  "surface": "Environment-grounded lookahead",
+  "type": "Concept",
+  "quote": "Environment-grounded lookahead lets a small model imitate deliberate multi-path search without paying inference-time search costs.",
+  "id": "environment-grounded-lookahead",
+  "how": "new"
+ },
+ {
+  "note": "environment-grounded-lookahead-distills-search-into-foresight",
+  "kind": "evergreen",
+  "surface": "Monte-Carlo Tree Search",
+  "type": "Method",
+  "quote": "In the ProAct source, Monte-Carlo Tree Search runs inside the environment at each decision point, producing ground-truth trajectories extending several steps into the future.",
+  "id": "monte-carlo-tree-search",
+  "how": "alias"
+ },
+ {
+  "note": "environment-grounded-lookahead-distills-search-into-foresight",
+  "kind": "evergreen",
+  "surface": "chain-of-thought",
+  "type": "Method",
+  "quote": "GPT-4 with chain-of-thought solved 4% of Game of 24 tasks, while Tree of Thoughts reached 74%.",
+  "id": "chain-of-thought-2",
+  "how": "alias"
+ },
+ {
+  "note": "environment-grounded-lookahead-distills-search-into-foresight",
+  "kind": "evergreen",
+  "surface": "Tree of Thoughts",
+  "type": "Method",
+  "quote": "GPT-4 with chain-of-thought solved 4% of Game of 24 tasks, while Tree of Thoughts reached 74%.",
+  "id": "tree-of-thoughts",
+  "how": "alias"
+ },
+ {
+  "note": "environment-grounded-lookahead-distills-search-into-foresight",
+  "kind": "evergreen",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "GPT-4 with chain-of-thought solved 4% of Game of 24 tasks, while Tree of Thoughts reached 74%.",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "environment-grounded-lookahead-distills-search-into-foresight",
+  "kind": "evergreen",
+  "surface": "Game of 24",
+  "type": "Dataset",
+  "quote": "GPT-4 with chain-of-thought solved 4% of Game of 24 tasks, while Tree of Thoughts reached 74%.",
+  "id": "game-of-24",
+  "how": "alias"
+ },
+ {
+  "note": "environment-grounded-lookahead-distills-search-into-foresight",
+  "kind": "evergreen",
+  "surface": "Qwen3-4B-Instruct",
+  "type": "Tool",
+  "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces.",
+  "id": "qwen3-4b-instruct",
+  "how": "new"
+ },
+ {
+  "note": "environment-grounded-lookahead-distills-search-into-foresight",
+  "kind": "evergreen",
+  "surface": "Claude-4.5-Sonnet",
+  "type": "Tool",
+  "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces.",
+  "id": "claude-sonnet-4.5",
+  "how": "auto-merge string=1.00 cos=0.96"
+ },
+ {
+  "note": "environment-grounded-lookahead-distills-search-into-foresight",
+  "kind": "evergreen",
+  "surface": "2048",
+  "type": "Dataset",
+  "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces.",
+  "id": "2048",
+  "how": "new"
+ },
+ {
+  "note": "environment-grounded-lookahead-distills-search-into-foresight",
+  "kind": "evergreen",
+  "surface": "Sokoban",
+  "type": "Dataset",
+  "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces.",
+  "id": "sokoban",
+  "how": "new"
+ },
+ {
+  "note": "environment-grounded-lookahead-distills-search-into-foresight",
+  "kind": "evergreen",
+  "surface": "MC-Critic",
+  "type": "Method",
+  "quote": "In the ProAct source, MC-Critic replaces the neural critic with parameter-free value estimates computed from Monte Carlo rollouts under a lightweight random policy.",
+  "id": "mc-critic",
+  "how": "new"
+ },
+ {
+  "note": "environment-grounded-lookahead-distills-search-into-foresight",
+  "kind": "evergreen",
+  "surface": "PPO",
+  "type": "Method",
+  "quote": "The low-variance, environment-grounded signal integrates with PPO and GRPO, and helps most in long-horizon scenarios where accumulated variance breaks traditional critics.",
+  "id": "ppo",
   "how": "alias"
  },
  {
@@ -51963,7 +52071,7 @@
   "type": "Person",
   "quote": "Masaki Hirokawa of Claude Lab argues that agent-generated summaries must never be trusted because they are self-produced",
   "id": "masaki-hirokawa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
@@ -51972,7 +52080,7 @@
   "type": "Organization",
   "quote": "Masaki Hirokawa of Claude Lab argues that agent-generated summaries must never be trusted because they are self-produced",
   "id": "claude-lab",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
@@ -51981,7 +52089,7 @@
   "type": "Concept",
   "quote": "a pre-acceptance verification gate separates generation from verification with a dedicated auditor subagent",
   "id": "verification-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
@@ -52026,7 +52134,7 @@
   "type": "Metric",
   "quote": "The default relative tolerance is narrow at 0.5% so meaningful drift fails",
   "id": "relative-tolerance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
@@ -52035,7 +52143,7 @@
   "type": "Method",
   "quote": "Citations are verified by quote matching. The verifier normalizes the quoted text and confirms it actually exists inside the designated source snippet.",
   "id": "citation-quote-matching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
@@ -52044,7 +52152,7 @@
   "type": "Concept",
   "quote": "A fail-closed gate rejects the whole artifact on any single failure.",
   "id": "fail-closed-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
@@ -78090,6 +78198,96 @@
   "type": "Tool",
   "quote": "or simply the TEE receiving the commitment and opening.",
   "id": "tee",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",
+  "kind": "source-note",
+  "surface": "ProAct",
+  "type": "Paper",
+  "quote": "ProAct is a two-stage training framework that teaches LLM agents accurate lookahead reasoning for long-horizon planning in interactive environments.",
+  "id": "proact",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",
+  "kind": "source-note",
+  "surface": "GLAD",
+  "type": "Method",
+  "quote": "GLAD compresses MCTS search trees into causal reasoning chains.",
+  "id": "glad",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",
+  "kind": "source-note",
+  "surface": "MCTS",
+  "type": "Method",
+  "quote": "GLAD compresses MCTS search trees into causal reasoning chains.",
+  "id": "mcts",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",
+  "kind": "source-note",
+  "surface": "Qwen3-4B-Instruct",
+  "type": "Tool",
+  "quote": "the GLAD-trained Qwen3-4B-Instruct consistently outperformed larger open-source baselines",
+  "id": "qwen3-4b-instruct",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",
+  "kind": "source-note",
+  "surface": "Claude-4.5-Sonnet",
+  "type": "Tool",
+  "quote": "A 4B model trained with GLAD beats larger open-source baselines and rivals Claude-4.5-Sonnet.",
+  "id": "claude-sonnet-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",
+  "kind": "source-note",
+  "surface": "2048",
+  "type": "Dataset",
+  "quote": "Evaluated on 2048 (stochastic) and Sokoban (deterministic)",
+  "id": "2048",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",
+  "kind": "source-note",
+  "surface": "Sokoban",
+  "type": "Dataset",
+  "quote": "Evaluated on 2048 (stochastic) and Sokoban (deterministic)",
+  "id": "sokoban",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",
+  "kind": "source-note",
+  "surface": "MC-Critic",
+  "type": "Method",
+  "quote": "MC-Critic provides parameter-free, plug-and-play value estimation.",
+  "id": "mc-critic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",
+  "kind": "source-note",
+  "surface": "PPO",
+  "type": "Method",
+  "quote": "integrate with PPO and GRPO without expensive neural critic networks",
+  "id": "ppo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",
+  "kind": "source-note",
+  "surface": "GRPO",
+  "type": "Method",
+  "quote": "integrate with PPO and GRPO without expensive neural critic networks",
+  "id": "grpo",
   "how": "alias"
  },
  {

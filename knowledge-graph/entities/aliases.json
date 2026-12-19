@@ -172,7 +172,8 @@
     "Claude Sonnet 4.6",
     "Claude-Sonnet-4.6",
     "Claude Sonnet 3.5",
-    "Claude-Sonnet-4.5"
+    "Claude-Sonnet-4.5",
+    "Claude-4.5-Sonnet"
    ],
    "status": "reviewed",
    "review": "Eric approved merge 2026-12-04; canonical name is Claude Sonnet-4.5"
@@ -16381,7 +16382,9 @@
   "monte-carlo-tree-search": {
    "name": "Monte Carlo tree search",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Monte-Carlo Tree Search"
+   ],
    "status": "auto"
   },
   "few-shot-prompting": {
@@ -49492,6 +49495,48 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "environment-grounded-lookahead": {
+   "name": "Environment-grounded lookahead",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3-4b-instruct": {
+   "name": "Qwen3-4B-Instruct",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "2048": {
+   "name": "2048",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sokoban": {
+   "name": "Sokoban",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mc-critic": {
+   "name": "MC-Critic",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "proact": {
+   "name": "ProAct",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "glad": {
+   "name": "GLAD",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -74277,6 +74322,16 @@
    "string": 0.815,
    "cosine": 0.856,
    "note": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3-4B-Instruct",
+   "b": "Qwen2.5-1.5B-Instruct",
+   "b_id": "qwen2.5-1.5b-instruct",
+   "string": 0.789,
+   "cosine": 0.879,
+   "note": "environment-grounded-lookahead-distills-search-into-foresight",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
