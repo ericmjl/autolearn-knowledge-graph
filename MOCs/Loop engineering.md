@@ -338,6 +338,7 @@
 - [[a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem|A saturated review queue is a routing problem, not a staffing problem]]
 - [[environment-grounded-lookahead-distills-search-into-foresight|Environment-grounded lookahead distills search into foresight]]
 - [[a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime|A zero training-time monitor readout cannot identify the behavioral regime]]
+- [[three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench|Three eval loops catch three different failures, and the shadow loop owns the bench]]
 
 ## Open questions
 

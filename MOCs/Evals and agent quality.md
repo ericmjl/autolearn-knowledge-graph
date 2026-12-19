@@ -291,6 +291,7 @@
 - [[notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference|GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change.]]
 - [[notes-on-technical-implementation-of-llm-evaluation-systems|Technical Implementation of LLM Evaluation Systems]]
 - [[notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control|A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control]]
+- [[notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g|Three kinds of evals: continuous, deep, and shadow: Mohith G]]
 
 ## Notes
 
@@ -605,6 +606,7 @@
 - [[an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides|An independent fail-closed verification gate catches the drift self-checking hides]]
 - [[approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate|Approval decays silently, so change-after-approval routes through ADMIT, HOLD, REVALIDATE, and REFUSE]]
 - [[real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift|Real-time perplexity and coherence monitors catch silent production judge drift]]
+- [[three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench|Three eval loops catch three different failures, and the shadow loop owns the bench]]
 
 ## Open questions
 

@@ -35748,6 +35748,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime.md"
+    },
+    {
+      "id": "raw-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+      "type": "RawArticle",
+      "label": "Three kinds of evals: continuous, deep, and shadow: Mohith G",
+      "title": "Three kinds of evals: continuous, deep, and shadow: Mohith G",
+      "url": "https://mohithg.com/writing/continuous-vs-deep-vs-shadow-evals.html",
+      "hash_sha256": "fd580c0759ae94fa",
+      "fetched_at": "2026-12-19T12:01:48Z",
+      "fetch_status": "ok",
+      "domain": "mohithg.com",
+      "path": "raw/three-kinds-of-evals-continuous-deep-and-shadow-mohith-g.md",
+      "created_at": "2026-12-19T12:14:32Z"
+    },
+    {
+      "id": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+      "type": "SourceNote",
+      "label": "Notes on: Three kinds of evals: continuous, deep, and shadow: Mohith G",
+      "title": "Notes on: Three kinds of evals: continuous, deep, and shadow: Mohith G",
+      "raw": "three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+      "url": "https://mohithg.com/writing/continuous-vs-deep-vs-shadow-evals.html",
+      "created_at": "2026-12-19T12:02:11Z",
+      "updated_at": "2026-12-19T12:02:11Z",
+      "path": "source-notes/notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g.md"
+    },
+    {
+      "id": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+      "type": "EvergreenNote",
+      "label": "Three eval loops catch three different failures, and the shadow loop owns the bench",
+      "title": "Three eval loops catch three different failures, and the shadow loop owns the bench",
+      "slug": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+      "inputs": [
+        "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+        "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current"
+      ],
+      "provenance_urls": [
+        "https://mohithg.com/writing/continuous-vs-deep-vs-shadow-evals.html",
+        "https://mohithg.com/writing/eval-datasets-that-hold-up.html",
+        "https://tianpan.co/blog/2026/04/28/gold-eval-drift-shadow-eval-distribution-shift",
+        "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/",
+        "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-19T12:11:19Z",
+      "updated_at": "2026-12-19T12:11:19Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench.md"
     }
   ],
   "edges": [
@@ -57098,6 +57149,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g",
+      "target": "raw-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents",
       "target": "raw-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents"
     },
@@ -65288,6 +65344,16 @@
       "type": "SYNTHESIZES",
       "source": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
       "target": "ai-helps-juniors-on-familiar-work-slows-experienced-engineers"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+      "target": "notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench",
+      "target": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current"
     },
     {
       "type": "SYNTHESIZES",
