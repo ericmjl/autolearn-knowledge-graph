@@ -50566,6 +50566,80 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "ingestion-time-dedup": {
+   "name": "ingestion-time dedup",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coverage-only-test": {
+   "name": "coverage-only test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrieval-metrics": {
+   "name": "retrieval metrics",
+   "type": "Metric",
+   "aliases": [
+    "retrieval metric"
+   ],
+   "status": "auto"
+  },
+  "case-sensitive-embeddings": {
+   "name": "case-sensitive embeddings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retriever": {
+   "name": "retriever",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rag-accuracy-issues": {
+   "name": "RAG accuracy issues",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates": {
+   "name": "The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ingestion-time-dedup-regression": {
+   "name": "ingestion-time dedup regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dedup-step": {
+   "name": "dedup step",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "index-invariant": {
+   "name": "index invariant",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-document-chunk-count": {
+   "name": "per-document chunk count",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "top-k-concentration": {
+   "name": "top-K concentration",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -76011,6 +76085,36 @@
    "string": 0.774,
    "cosine": 0.827,
    "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "retriever",
+   "b": "fused retriever",
+   "b_id": "fused-retriever",
+   "string": 0.75,
+   "cosine": 0.85,
+   "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ingestion-time dedup regression",
+   "b": "ingestion-time dedup",
+   "b_id": "ingestion-time-dedup",
+   "string": 0.784,
+   "cosine": 0.928,
+   "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "index invariant",
+   "b": "Invariants",
+   "b_id": "invariants",
+   "string": 0.75,
+   "cosine": 0.869,
+   "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

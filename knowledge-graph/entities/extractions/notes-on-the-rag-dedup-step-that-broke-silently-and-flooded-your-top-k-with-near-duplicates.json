@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9f2f0a33c533b740",
+ "extracted_at": "2026-12-19T11:19:40-05:00",
+ "prompt_tokens": 1689,
+ "completion_tokens": 5087,
+ "reasoning_tokens": 4272,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 255.8,
+ "completion_tokens_all": 5087,
+ "entities": [
+  {
+   "name": "RAG pipeline",
+   "type": "Concept",
+   "quote": "The article walks through how a RAG pipeline degrades for weeks without a single metric noticing"
+  },
+  {
+   "name": "ingestion-time dedup",
+   "type": "Method",
+   "quote": "The ingestion-time dedup pass is the first line of defense and it can silently regress."
+  },
+  {
+   "name": "coverage-only test",
+   "type": "Method",
+   "quote": "A coverage-only test masks a dropped normalization step."
+  },
+  {
+   "name": "retrieval metrics",
+   "type": "Metric",
+   "quote": "Retrieval metrics cannot see ingestion-time dedup regressions."
+  },
+  {
+   "name": "cosine similarity",
+   "type": "Metric",
+   "quote": "The retriever ranks every copy correctly by cosine similarity"
+  },
+  {
+   "name": "case-sensitive embeddings",
+   "type": "Concept",
+   "quote": "Case-sensitive embeddings keep duplicate copies ranked next to each other."
+  },
+  {
+   "name": "retriever",
+   "type": "Tool",
+   "quote": "The retriever ranks every copy correctly by cosine similarity"
+  },
+  {
+   "name": "RAG accuracy issues",
+   "type": "Concept",
+   "quote": "Production teams trace roughly 80 percent of RAG accuracy issues to data-quality problems including duplication."
+  },
+  {
+   "name": "The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates",
+   "type": "Paper",
+   "quote": "Notes on: The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co"
+  },
+  {
+   "name": "TianPan.co",
+   "type": "Organization",
+   "quote": "Notes on: The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co"
+  }
+ ],
+ "relations": [
+  {
+   "source": "The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates",
+   "relation": "proposed_by",
+   "target": "TianPan.co",
+   "quote": "Notes on: The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co",
+   "verifier": "supported",
+   "verifier_reason": "Byline attributes the note to TianPan.co."
+  },
+  {
+   "source": "retrieval metrics",
+   "relation": "contrasts_with",
+   "target": "ingestion-time dedup",
+   "quote": "Retrieval metrics cannot see ingestion-time dedup regressions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets retrieval metrics against ingestion-time dedup regressions."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "coverage-only test",
+    "relation": "contrasts_with",
+    "target": "ingestion-time dedup",
+    "quote": "A coverage-only test masks a dropped normalization step."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "retriever",
+   "relation": "uses",
+   "target": "cosine similarity",
+   "quote": "The retriever ranks every copy correctly by cosine similarity, so relevance metrics stay clean",
+   "verifier": "supported",
+   "verifier_reason": "Quote says retriever ranks by cosine similarity.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

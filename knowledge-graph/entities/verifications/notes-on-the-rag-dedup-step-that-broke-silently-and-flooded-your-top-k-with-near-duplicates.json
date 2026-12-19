@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 965,
+ "completion_tokens": 653,
+ "reasoning_tokens": 533,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.4,
+ "completion_tokens_all": 653,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "retriever",
+   "relation": "uses",
+   "target": "cosine similarity",
+   "verdict": "supported",
+   "reason": "Quote says retriever ranks by cosine similarity."
+  },
+  {
+   "id": 1,
+   "source": "The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates",
+   "relation": "proposed_by",
+   "target": "TianPan.co",
+   "verdict": "supported",
+   "reason": "Byline attributes the note to TianPan.co."
+  },
+  {
+   "id": 2,
+   "source": "retrieval metrics",
+   "relation": "contrasts_with",
+   "target": "ingestion-time dedup",
+   "verdict": "supported",
+   "reason": "Quote sets retrieval metrics against ingestion-time dedup regressions."
+  }
+ ]
+}

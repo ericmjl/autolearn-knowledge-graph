@@ -1,0 +1,46 @@
+{
+ "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 990,
+ "completion_tokens": 584,
+ "reasoning_tokens": 424,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.3,
+ "completion_tokens_all": 584,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "index invariant",
+   "relation": "depends_on",
+   "target": "dedup step",
+   "verdict": "supported",
+   "reason": "Quote explicitly says index invariant depends on a dedup step."
+  },
+  {
+   "id": 1,
+   "source": "defense in depth",
+   "relation": "uses",
+   "target": "per-document chunk count",
+   "verdict": "supported",
+   "reason": "Defense in depth includes alerting on per-document chunk count."
+  },
+  {
+   "id": 2,
+   "source": "defense in depth",
+   "relation": "uses",
+   "target": "top-K concentration",
+   "verdict": "supported",
+   "reason": "Defense in depth includes alerting on top-K concentration."
+  },
+  {
+   "id": 3,
+   "source": "Apertus",
+   "relation": "contrasts_with",
+   "target": "Mistral-Nemo",
+   "verdict": "supported",
+   "reason": "Rising Apertus set against falling Mistral-Nemo."
+  }
+ ]
+}

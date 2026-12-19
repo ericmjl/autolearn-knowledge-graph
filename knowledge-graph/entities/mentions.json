@@ -38805,7 +38805,7 @@
   "type": "Person",
   "quote": "Marcus Chen of Nexus Labs describes an agent fine-tune",
   "id": "marcus-chen",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
@@ -38814,7 +38814,7 @@
   "type": "Organization",
   "quote": "Marcus Chen of Nexus Labs describes an agent fine-tune",
   "id": "nexus-labs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
@@ -38823,7 +38823,7 @@
   "type": "Method",
   "quote": "After a LoRA fine-tune on tool-calling traces, the 1,200-case suite went from 87.1% to 87.4%",
   "id": "lora-fine-tune",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
@@ -38832,7 +38832,7 @@
   "type": "Dataset",
   "quote": "After a LoRA fine-tune on tool-calling traces, the 1,200-case suite went from 87.1% to 87.4%",
   "id": "1-200-case-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
@@ -38841,7 +38841,7 @@
   "type": "Tool",
   "quote": "The eval_config gates on metric pass_rate with aggregate min_segment, threshold 0.85",
   "id": "eval_config",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
@@ -38850,7 +38850,7 @@
   "type": "Metric",
   "quote": "The eval_config gates on metric pass_rate with aggregate min_segment, threshold 0.85",
   "id": "pass_rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
@@ -38886,7 +38886,7 @@
   "type": "Concept",
   "quote": "An aggregate pass rate can hide a large per-segment regression.",
   "id": "per-segment-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
@@ -91494,6 +91494,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+  "kind": "source-note",
+  "surface": "RAG pipeline",
+  "type": "Concept",
+  "quote": "The article walks through how a RAG pipeline degrades for weeks without a single metric noticing",
+  "id": "rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+  "kind": "source-note",
+  "surface": "ingestion-time dedup",
+  "type": "Method",
+  "quote": "The ingestion-time dedup pass is the first line of defense and it can silently regress.",
+  "id": "ingestion-time-dedup",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+  "kind": "source-note",
+  "surface": "coverage-only test",
+  "type": "Method",
+  "quote": "A coverage-only test masks a dropped normalization step.",
+  "id": "coverage-only-test",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+  "kind": "source-note",
+  "surface": "retrieval metrics",
+  "type": "Metric",
+  "quote": "Retrieval metrics cannot see ingestion-time dedup regressions.",
+  "id": "retrieval-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+  "kind": "source-note",
+  "surface": "cosine similarity",
+  "type": "Metric",
+  "quote": "The retriever ranks every copy correctly by cosine similarity",
+  "id": "cosine-similarity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+  "kind": "source-note",
+  "surface": "case-sensitive embeddings",
+  "type": "Concept",
+  "quote": "Case-sensitive embeddings keep duplicate copies ranked next to each other.",
+  "id": "case-sensitive-embeddings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+  "kind": "source-note",
+  "surface": "retriever",
+  "type": "Tool",
+  "quote": "The retriever ranks every copy correctly by cosine similarity",
+  "id": "retriever",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+  "kind": "source-note",
+  "surface": "RAG accuracy issues",
+  "type": "Concept",
+  "quote": "Production teams trace roughly 80 percent of RAG accuracy issues to data-quality problems including duplication.",
+  "id": "rag-accuracy-issues",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+  "kind": "source-note",
+  "surface": "The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates",
+  "type": "Paper",
+  "quote": "Notes on: The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co",
+  "id": "rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+  "kind": "source-note",
+  "surface": "TianPan.co",
+  "type": "Organization",
+  "quote": "Notes on: The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co",
+  "id": "tianpan.co",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
   "kind": "source-note",
   "surface": "The RAG Eval Invalidation Paradox",
@@ -111930,7 +112020,7 @@
   "type": "Dataset",
   "quote": "a Qwen2.5-7B fine-tune moved the 1,200-case aggregate from 87.1% to 87.4%",
   "id": "1-200-case-aggregate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
@@ -111939,7 +112029,7 @@
   "type": "Dataset",
   "quote": "one customer's 47-case slice fell from 43/47 to 36/47",
   "id": "47-case-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
@@ -111948,7 +112038,7 @@
   "type": "Concept",
   "quote": "gate CI on the minimum slice over a 20-case confidence floor",
   "id": "20-case-confidence-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
@@ -111957,7 +112047,7 @@
   "type": "Concept",
   "quote": "gate CI on the minimum slice over a 20-case confidence floor",
   "id": "minimum-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
@@ -111966,7 +112056,7 @@
   "type": "Concept",
   "quote": "The blocked slice routes to a 10-minute human review rather than a flat stop",
   "id": "blocked-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
@@ -111975,7 +112065,7 @@
   "type": "Method",
   "quote": "The blocked slice routes to a 10-minute human review rather than a flat stop",
   "id": "10-minute-human-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
@@ -111984,7 +112074,7 @@
   "type": "Metric",
   "quote": "A blended pass rate is the wrong default for a multi-tenant agent suite",
   "id": "blended-pass-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
@@ -111993,7 +112083,7 @@
   "type": "Method",
   "quote": "Segment-stratified gating keeps the mean from hiding the failing slice",
   "id": "segment-stratified-gating",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-and-other-labels-not-output-quality-drive-llm-judge-bias",
@@ -113587,6 +113677,105 @@
   "quote": "The Task-Scoped Access Engine intersects the approved task template with the initiating principal's authority at dispatch",
   "id": "task-scoped-access-engine",
   "how": "alias"
+ },
+ {
+  "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+  "kind": "evergreen",
+  "surface": "ingestion-time dedup regression",
+  "type": "Concept",
+  "quote": "A silent ingestion-time dedup regression hides inside clean retrieval metrics",
+  "id": "ingestion-time-dedup-regression",
+  "how": "new"
+ },
+ {
+  "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+  "kind": "evergreen",
+  "surface": "retrieval metric",
+  "type": "Metric",
+  "quote": "Every retrieval metric computes on the index as if the index were already deduplicated",
+  "id": "retrieval-metrics",
+  "how": "alias"
+ },
+ {
+  "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+  "kind": "evergreen",
+  "surface": "vector store",
+  "type": "Tool",
+  "quote": "so the vector store fills with two entries for every paragraph that exists in mixed case",
+  "id": "vector-store",
+  "how": "alias"
+ },
+ {
+  "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+  "kind": "evergreen",
+  "surface": "cosine similarity",
+  "type": "Method",
+  "quote": "At retrieval time, cosine similarity ranks both copies near the top",
+  "id": "cosine-similarity",
+  "how": "alias"
+ },
+ {
+  "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+  "kind": "evergreen",
+  "surface": "Apertus",
+  "type": "Tool",
+  "quote": "from rising Apertus and Aya to falling Mistral-Nemo and Gemma",
+  "id": "apertus",
+  "how": "alias"
+ },
+ {
+  "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+  "kind": "evergreen",
+  "surface": "Mistral-Nemo",
+  "type": "Tool",
+  "quote": "from rising Apertus and Aya to falling Mistral-Nemo and Gemma",
+  "id": "mistral-nemo",
+  "how": "alias"
+ },
+ {
+  "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+  "kind": "evergreen",
+  "surface": "dedup step",
+  "type": "Method",
+  "quote": "both depend on a dedup step that is never verified",
+  "id": "dedup-step",
+  "how": "new"
+ },
+ {
+  "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+  "kind": "evergreen",
+  "surface": "index invariant",
+  "type": "Concept",
+  "quote": "the index invariant and the model's reading of it both depend on a dedup step",
+  "id": "index-invariant",
+  "how": "new"
+ },
+ {
+  "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+  "kind": "evergreen",
+  "surface": "defense in depth",
+  "type": "Method",
+  "quote": "defense in depth at the retrieval boundary",
+  "id": "defense-in-depth",
+  "how": "alias"
+ },
+ {
+  "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+  "kind": "evergreen",
+  "surface": "per-document chunk count",
+  "type": "Metric",
+  "quote": "alerting on the per-document chunk count and top-K concentration",
+  "id": "per-document-chunk-count",
+  "how": "new"
+ },
+ {
+  "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+  "kind": "evergreen",
+  "surface": "top-K concentration",
+  "type": "Metric",
+  "quote": "alerting on the per-document chunk count and top-K concentration",
+  "id": "top-k-concentration",
+  "how": "new"
  },
  {
   "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
