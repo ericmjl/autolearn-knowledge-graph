@@ -91,6 +91,7 @@
 - [[notes-on-proact-agentic-lookahead-in-interactive-environments|ProAct: Agentic Lookahead in Interactive Environments]]
 - [[notes-on-github-salehsquared-autocontext|GitHub - salehsquared/autocontext]]
 - [[notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi|Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems]]
+- [[notes-on-model-routing-sounds-simple-until-production-proves-otherwise|Model Routing Sounds Simple Until Production Proves Otherwise]]
 
 ## Notes
 
@@ -154,6 +155,7 @@
 - [[in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move|In-turn diversity scoring catches multi-persona collapse before aggregates move]]
 - [[environment-grounded-lookahead-distills-search-into-foresight|Environment-grounded lookahead distills search into foresight]]
 - [[delegation-breaks-the-single-chain-action-baseline|Delegation breaks the single-chain action baseline]]
+- [[escalation-rate-is-the-canary-that-exposes-a-stale-routing-split|Escalation rate is the canary that exposes a stale routing split]]
 
 ## Open questions
 

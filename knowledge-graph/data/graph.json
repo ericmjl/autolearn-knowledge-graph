@@ -36333,6 +36333,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/fixed-budget-repair-repairs-what-the-union-gate-misses.md"
+    },
+    {
+      "id": "raw-model-routing-sounds-simple-until-production-proves-otherwise",
+      "type": "RawArticle",
+      "label": "Model Routing Sounds Simple Until Production Proves Otherwise",
+      "title": "Model Routing Sounds Simple Until Production Proves Otherwise",
+      "url": "https://supergood.solutions/blog/model-routing-sounds-simple-until-production-proves-otherwise/",
+      "hash_sha256": "0da6d67b466fc875",
+      "fetched_at": "2026-12-19T23:01:50Z",
+      "fetch_status": "ok",
+      "domain": "supergood.solutions",
+      "path": "raw/model-routing-sounds-simple-until-production-proves-otherwise.md",
+      "created_at": "2026-12-19T23:15:21Z"
+    },
+    {
+      "id": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+      "type": "SourceNote",
+      "label": "Notes on: Model Routing Sounds Simple Until Production Proves Otherwise",
+      "title": "Notes on: Model Routing Sounds Simple Until Production Proves Otherwise",
+      "raw": "model-routing-sounds-simple-until-production-proves-otherwise",
+      "url": "https://supergood.solutions/blog/model-routing-sounds-simple-until-production-proves-otherwise/",
+      "created_at": "2026-12-19T23:02:24Z",
+      "updated_at": "2026-12-19T23:02:24Z",
+      "path": "source-notes/notes-on-model-routing-sounds-simple-until-production-proves-otherwise.md"
+    },
+    {
+      "id": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+      "type": "EvergreenNote",
+      "label": "Escalation rate is the canary that exposes a stale routing split",
+      "title": "Escalation rate is the canary that exposes a stale routing split",
+      "slug": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+      "inputs": [
+        "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+        "size-the-routing-split-from-traffic-samples-and-four-signals"
+      ],
+      "provenance_urls": [
+        "https://supergood.solutions/blog/model-routing-sounds-simple-until-production-proves-otherwise/",
+        "https://aiengineeringfromscratch.com/learn/infrastructure-and-production/model-routing",
+        "https://www.langchain.com/blog/switchyard-agent-routing-benchmark",
+        "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.orcarouter.ai/blog/auto-router",
+        "https://beforeyouship.dev/blog/model-routing-cost-optimization"
+      ],
+      "created_at": "2026-12-19T23:12:00Z",
+      "updated_at": "2026-12-19T23:12:00Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/escalation-rate-is-the-canary-that-exposes-a-stale-routing-split.md"
     }
   ],
   "edges": [
@@ -55225,6 +55276,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+      "target": "multi-hop-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -57118,6 +57197,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
       "target": "raw-model-routing-as-an-eval-problem-mercor-enterprise"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+      "target": "raw-model-routing-sounds-simple-until-production-proves-otherwise"
     },
     {
       "type": "SUMMARIZES",
@@ -61555,6 +61639,16 @@
       "type": "SYNTHESIZES",
       "source": "escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps",
       "target": "escalation-thresholds-come-from-measured-error-rates-per-score-band"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+      "target": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+      "target": "size-the-routing-split-from-traffic-samples-and-four-signals"
     },
     {
       "type": "SYNTHESIZES",
@@ -67094,29 +67188,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
-      "target": "multi-hop-retrieval",
+      "source": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
-      "target": "total-cost",
+      "source": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
-      "target": "inference-cost",
+      "source": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "fixed-budget-repair-repairs-what-the-union-gate-misses",
-      "target": "total-cost",
+      "source": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

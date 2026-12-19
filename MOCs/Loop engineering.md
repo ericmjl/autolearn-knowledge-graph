@@ -342,6 +342,7 @@
 - [[a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime|A zero training-time monitor readout cannot identify the behavioral regime]]
 - [[three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench|Three eval loops catch three different failures, and the shadow loop owns the bench]]
 - [[fixed-budget-repair-repairs-what-the-union-gate-misses|Fixed-budget repair repairs what the union gate misses]]
+- [[escalation-rate-is-the-canary-that-exposes-a-stale-routing-split|Escalation rate is the canary that exposes a stale routing split]]
 
 ## Open questions
 
