@@ -89,6 +89,7 @@
 - [[notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi|Beyond Pink Elephants: Multi-Layer Defense Strategies for Behavioral Control in Multi-Persona LLM Conversation Systems]]
 - [[notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504|StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]]
 - [[notes-on-proact-agentic-lookahead-in-interactive-environments|ProAct: Agentic Lookahead in Interactive Environments]]
+- [[notes-on-github-salehsquared-autocontext|GitHub - salehsquared/autocontext]]
 
 ## Notes
 

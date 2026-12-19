@@ -208,6 +208,7 @@
 - [[a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking|A pausing gate holds late alerts, and pausing needs conversation tracking]]
 - [[local-contrast-closes-the-gap-that-provenance-signatures-leave-open|Local contrast closes the gap that provenance signatures leave open]]
 - [[chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty|Chain-of-thought faithfulness saturates low, so traces cannot certify honesty]]
+- [[fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar|Fingerprints decide which scopes an agent re-reads, not the calendar]]
 
 ## Open questions
 

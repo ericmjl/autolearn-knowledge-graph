@@ -49,6 +49,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change|Graph-scoped invalidation cannot certify a learned artifact under authority change]]
 - [[long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse|Long-term multi-agent memory overstates evidence unless shared sources collapse]]
 - [[in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move|In-turn diversity scoring catches multi-persona collapse before aggregates move]]
+- [[fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar|Fingerprints decide which scopes an agent re-reads, not the calendar]]
 
 ## Open questions
 

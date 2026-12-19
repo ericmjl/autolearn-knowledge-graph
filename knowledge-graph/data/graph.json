@@ -35360,6 +35360,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate.md"
+    },
+    {
+      "id": "agent-reads",
+      "type": "Concept",
+      "label": "Agent Reads",
+      "created_at": "2026-12-19T05:20:07.916290Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+        "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity",
+        "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
+        "notes-on-harness-design-for-long-running-apps",
+        "notes-on-introducing-advanced-tool-use-for-claude",
+        "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+        "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+        "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection"
+      ]
+    },
+    {
+      "id": "raw-github-salehsquared-autocontext",
+      "type": "RawArticle",
+      "label": "GitHub - salehsquared/autocontext",
+      "title": "GitHub - salehsquared/autocontext",
+      "url": "https://github.com/salehsquared/autocontext",
+      "hash_sha256": "b81744c12dfb7a1b",
+      "fetched_at": "2026-12-19T05:03:01Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-salehsquared-autocontext.md",
+      "created_at": "2026-12-19T05:20:07Z"
+    },
+    {
+      "id": "notes-on-github-salehsquared-autocontext",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - salehsquared/autocontext",
+      "title": "Notes on: GitHub - salehsquared/autocontext",
+      "raw": "github-salehsquared-autocontext",
+      "url": "https://github.com/salehsquared/autocontext",
+      "created_at": "2026-12-19T05:03:51Z",
+      "updated_at": "2026-12-19T05:03:51Z",
+      "path": "source-notes/notes-on-github-salehsquared-autocontext.md"
+    },
+    {
+      "id": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+      "type": "EvergreenNote",
+      "label": "Fingerprints decide which scopes an agent re-reads, not the calendar",
+      "title": "Fingerprints decide which scopes an agent re-reads, not the calendar",
+      "slug": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+      "inputs": [
+        "notes-on-github-salehsquared-autocontext",
+        "software-agents-are-autonomous-goal-directed-entities-acting-on-their-environment"
+      ],
+      "provenance_urls": [
+        "https://github.com/salehsquared/autocontext",
+        "https://en.wikipedia.org/wiki/Agent",
+        "https://arxiv.org/abs/2210.03629",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-19T05:14:50Z",
+      "updated_at": "2026-12-19T05:14:50Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar.md"
     }
   ],
   "edges": [
@@ -53762,6 +53827,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -54910,6 +54989,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt",
       "target": "raw-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-salehsquared-autocontext",
+      "target": "raw-github-salehsquared-autocontext"
     },
     {
       "type": "SUMMARIZES",
@@ -60218,6 +60302,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+      "target": "notes-on-github-salehsquared-autocontext"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+      "target": "software-agents-are-autonomous-goal-directed-entities-acting-on-their-environment"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
       "target": "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable"
     },
@@ -65341,15 +65435,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
-      "target": "agent-tool",
+      "source": "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity",
+      "target": "agent-reads",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
-      "target": "agent-tool",
+      "source": "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-salehsquared-autocontext",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-salehsquared-autocontext",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-design-for-long-running-apps",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-advanced-tool-use-for-claude",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+      "target": "software-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

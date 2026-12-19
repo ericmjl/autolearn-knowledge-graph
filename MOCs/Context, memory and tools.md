@@ -68,6 +68,7 @@
 - [[notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run|GitHub - anilloutombam/mcp-failure-lab: Test how MCP clients handle failures and recover. Run repeatable scenarios against built-in faults or external MCP servers.]]
 - [[notes-on-wiki-lint-dexio-clawhub|Wiki Lint (Dexio) — ClawHub]]
 - [[notes-on-lessons-from-building-claude-code|Lessons from Building Claude Code]]
+- [[notes-on-github-salehsquared-autocontext|GitHub - salehsquared/autocontext]]
 
 ## Notes
 
