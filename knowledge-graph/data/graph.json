@@ -35799,6 +35799,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench.md"
+    },
+    {
+      "id": "raw-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+      "type": "RawArticle",
+      "label": "Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems",
+      "title": "Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2505.00212",
+      "hash_sha256": "9651271c4bdceb04",
+      "fetched_at": "2026-12-19T13:01:40Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi.md",
+      "created_at": "2026-12-19T13:13:45Z"
+    },
+    {
+      "id": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+      "type": "SourceNote",
+      "label": "Notes on: Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems",
+      "title": "Notes on: Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems",
+      "raw": "which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+      "url": "https://arxiv.org/abs/2505.00212",
+      "created_at": "2026-12-19T13:02:00Z",
+      "updated_at": "2026-12-19T13:02:00Z",
+      "path": "source-notes/notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi.md"
+    },
+    {
+      "id": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+      "type": "EvergreenNote",
+      "label": "Automated failure attribution narrows the suspect list, not the verdict",
+      "title": "Automated failure attribution narrows the suspect list, not the verdict",
+      "slug": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+      "inputs": [
+        "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+        "full-execution-traces-make-multi-agent-failure-attribution-work",
+        "focused-agents-outperform-tool-heavy-monoliths"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2505.00212",
+        "https://arxiv.org/html/2604.22708v1",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-19T13:10:14Z",
+      "updated_at": "2026-12-19T13:10:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/automated-failure-attribution-narrows-the-suspect-list-not-the-verdict.md"
     }
   ],
   "edges": [
@@ -57424,6 +57472,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+      "target": "raw-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model",
       "target": "raw-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model"
     },
@@ -59164,6 +59217,21 @@
       "target": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
       "why": "Note A gives independent evidence that headline scores hide major defects, supporting Note B's claim that a public headline is not a verdict.",
       "relation": "supports"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+      "target": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+      "target": "full-execution-traces-make-multi-agent-failure-attribution-work"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+      "target": "focused-agents-outperform-tool-heavy-monoliths"
     },
     {
       "type": "SYNTHESIZES",
@@ -66124,6 +66192,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+      "target": "reasoning-models",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

@@ -292,6 +292,7 @@
 - [[notes-on-technical-implementation-of-llm-evaluation-systems|Technical Implementation of LLM Evaluation Systems]]
 - [[notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control|A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control]]
 - [[notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g|Three kinds of evals: continuous, deep, and shadow: Mohith G]]
+- [[notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi|Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems]]
 
 ## Notes
 
@@ -607,6 +608,7 @@
 - [[approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate|Approval decays silently, so change-after-approval routes through ADMIT, HOLD, REVALIDATE, and REFUSE]]
 - [[real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift|Real-time perplexity and coherence monitors catch silent production judge drift]]
 - [[three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench|Three eval loops catch three different failures, and the shadow loop owns the bench]]
+- [[automated-failure-attribution-narrows-the-suspect-list-not-the-verdict|Automated failure attribution narrows the suspect list, not the verdict]]
 
 ## Open questions
 
