@@ -3793,6 +3793,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag": {
+  "title": "The Semantic Illusion: Certified Limits of Embedding-Based Hallucination Detection in RAG Systems",
+  "url": "https://arxiv.org/html/2512.15068",
+  "authors": "Debu Sinha Affiliation Independent Researcher Email debusinha",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool": {
   "title": "The Silent Failure Problem in Agentic AI: Why Your Success Metrics Are Hiding Broken Tool Calls",
   "url": "https://www.bigyan.dev/blog/silent-failure-agentic-ai-success-metrics/",
