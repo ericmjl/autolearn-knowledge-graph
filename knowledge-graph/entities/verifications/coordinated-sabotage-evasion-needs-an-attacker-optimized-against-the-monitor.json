@@ -1,0 +1,38 @@
+{
+ "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 990,
+ "completion_tokens": 725,
+ "reasoning_tokens": 570,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.8,
+ "completion_tokens_all": 725,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Coordination",
+   "relation": "depends_on",
+   "target": "Shared channel",
+   "verdict": "co_mention",
+   "reason": "Quote says coordination is relayed through the shared channel, not that it depends on it."
+  },
+  {
+   "id": 1,
+   "source": "Stealth-aware notice",
+   "relation": "contrasts_with",
+   "target": "Automated red-teaming attacker",
+   "verdict": "supported",
+   "reason": "Quote contrasts stealth-aware notice effect with automated red-teaming attacker effect using \"but\"."
+  },
+  {
+   "id": 2,
+   "source": "Claude Haiku 4.5",
+   "relation": "contrasts_with",
+   "target": "Gemini 3 Flash",
+   "verdict": "supported",
+   "reason": "Quote compares 32% against Claude Haiku 4.5 with only 2% against Gemini 3 Flash."
+  }
+ ]
+}

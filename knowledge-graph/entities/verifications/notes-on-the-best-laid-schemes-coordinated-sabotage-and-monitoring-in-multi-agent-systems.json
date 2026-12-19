@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1243,
+ "completion_tokens": 1673,
+ "reasoning_tokens": 1432,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 49.5,
+ "completion_tokens_all": 1673,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "joint-only task pairings",
+   "relation": "part_of",
+   "target": "SCHEME",
+   "verdict": "supported",
+   "reason": "Quote says SCHEME is a benchmark of 11 joint-only task pairings."
+  },
+  {
+   "id": 1,
+   "source": "Grok 4.5",
+   "relation": "improves_on",
+   "target": "GPT 5.1 Codex",
+   "verdict": "supported",
+   "reason": "Quote compares pass rates: 85% for Grok 4.5 vs 49% for GPT 5.1 Codex."
+  },
+  {
+   "id": 2,
+   "source": "Claude Haiku 4.5",
+   "relation": "improves_on",
+   "target": "GPT 5.1 Codex Mini",
+   "verdict": "supported",
+   "reason": "Haiku misses at most 5% vs Codex Mini's up to 32%."
+  },
+  {
+   "id": 3,
+   "source": "Automated red-teaming",
+   "relation": "contrasts_with",
+   "target": "Gemini 3 Flash",
+   "verdict": "supported",
+   "reason": "Quote contrasts red-teaming evasion: 2% against Gemini 3 Flash vs higher elsewhere."
+  },
+  {
+   "id": 4,
+   "source": "Stealth-aware notice",
+   "relation": "contrasts_with",
+   "target": "Notice plus hint",
+   "verdict": "supported",
+   "reason": "Quote contrasts stealth-aware notice (38%) with notice plus hint (65%)."
+  }
+ ]
+}

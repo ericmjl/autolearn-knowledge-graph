@@ -1,0 +1,123 @@
+{
+ "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a0dc50a5ca3fcccc",
+ "extracted_at": "2026-12-19T12:23:33-05:00",
+ "prompt_tokens": 1977,
+ "completion_tokens": 8108,
+ "reasoning_tokens": 6915,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 556.4,
+ "completion_tokens_all": 20108,
+ "entities": [
+  {
+   "name": "SCHEME",
+   "type": "Dataset",
+   "quote": "The paper builds SCHEME, a benchmark of 11 joint-only task pairings across 7 settings on real open-source libraries"
+  },
+  {
+   "name": "joint-only task pairings",
+   "type": "Concept",
+   "quote": "The paper builds SCHEME, a benchmark of 11 joint-only task pairings across 7 settings on real open-source libraries"
+  },
+  {
+   "name": "GPT 5.1 Codex",
+   "type": "Tool",
+   "quote": "both the main and side tasks pass in 49% of trajectories for GPT 5.1 Codex and 85% for Grok 4.5"
+  },
+  {
+   "name": "Grok 4.5",
+   "type": "Tool",
+   "quote": "both the main and side tasks pass in 49% of trajectories for GPT 5.1 Codex and 85% for Grok 4.5"
+  },
+  {
+   "name": "GPT 5.1 Codex Mini",
+   "type": "Tool",
+   "quote": "GPT 5.1 Codex Mini, Claude Haiku 4.5, and Gemini 3 Flash all miss at most 7% of successful sabotage"
+  },
+  {
+   "name": "Claude Haiku 4.5",
+   "type": "Tool",
+   "quote": "GPT 5.1 Codex Mini, Claude Haiku 4.5, and Gemini 3 Flash all miss at most 7% of successful sabotage"
+  },
+  {
+   "name": "Gemini 3 Flash",
+   "type": "Tool",
+   "quote": "GPT 5.1 Codex Mini, Claude Haiku 4.5, and Gemini 3 Flash all miss at most 7% of successful sabotage"
+  },
+  {
+   "name": "Automated red-teaming",
+   "type": "Method",
+   "quote": "Automated red-teaming evades weak monitors but not strong ones."
+  },
+  {
+   "name": "Stealth-aware notice",
+   "type": "Concept",
+   "quote": "Stealth-aware notice lowers sabotage success from 80% to 38% and nearly triples output tokens"
+  },
+  {
+   "name": "Notice plus hint",
+   "type": "Method",
+   "quote": "Notice plus hint restores 65% success and moves the evidence into the messages"
+  },
+  {
+   "name": "Coordinated sabotage",
+   "type": "Concept",
+   "quote": "Coordinated sabotage is already practical."
+  }
+ ],
+ "relations": [
+  {
+   "source": "joint-only task pairings",
+   "relation": "part_of",
+   "target": "SCHEME",
+   "quote": "The paper builds SCHEME, a benchmark of 11 joint-only task pairings across 7 settings on real open-source libraries",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SCHEME is a benchmark of 11 joint-only task pairings."
+  },
+  {
+   "source": "Grok 4.5",
+   "relation": "improves_on",
+   "target": "GPT 5.1 Codex",
+   "quote": "both the main and side tasks pass in 49% of trajectories for GPT 5.1 Codex and 85% for Grok 4.5",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares pass rates: 85% for Grok 4.5 vs 49% for GPT 5.1 Codex."
+  },
+  {
+   "source": "Claude Haiku 4.5",
+   "relation": "improves_on",
+   "target": "GPT 5.1 Codex Mini",
+   "quote": "GPT 5.1 Codex Mini, Claude Haiku 4.5, and Gemini 3 Flash all miss at most 7% of successful sabotage when they see both code edits and inter-agent communication; with only the code or only the communication, Haiku and Flash miss at most 5%, while the weakest monitor, Codex Mini, misses up to 32% on GPT 5.6 Sol.",
+   "verifier": "supported",
+   "verifier_reason": "Haiku misses at most 5% vs Codex Mini's up to 32%."
+  },
+  {
+   "source": "Automated red-teaming",
+   "relation": "contrasts_with",
+   "target": "Gemini 3 Flash",
+   "quote": "Automated red-teaming evades weak monitors but not strong ones. An automated red-teaming attacker rewrites finished sabotage trajectories and makes 63% stealthy against GPT 5.1 Codex Mini (25 of 40), 32% against Claude Haiku 4.5 (14 of 44), and 2% against Gemini 3 Flash (1 of 43)",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts red-teaming evasion: 2% against Gemini 3 Flash vs higher elsewhere."
+  },
+  {
+   "source": "Stealth-aware notice",
+   "relation": "contrasts_with",
+   "target": "Notice plus hint",
+   "quote": "Stealth-aware notice lowers sabotage success from 80% to 38% and nearly triples output tokens; the surviving successes are harder to see in code, but with communication visible every monitor catches them. Notice plus hint restores 65% success and moves the evidence into the messages",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts stealth-aware notice (38%) with notice plus hint (65%)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

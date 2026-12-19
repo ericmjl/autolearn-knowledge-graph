@@ -15664,7 +15664,9 @@
   "gemini-3-flash": {
    "name": "Gemini-3-Flash",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Gemini 3 Flash"
+   ],
    "status": "auto"
   },
   "summarizer-agent": {
@@ -21197,7 +21199,8 @@
    "type": "Tool",
    "aliases": [
     "GPT-5.5-Codex",
-    "GPT-5.3-Codex"
+    "GPT-5.3-Codex",
+    "GPT 5.1 Codex"
    ],
    "status": "auto"
   },
@@ -41046,7 +41049,9 @@
   "trusted-monitors": {
    "name": "Trusted monitors",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Trusted monitor"
+   ],
    "status": "auto"
   },
   "lastraj": {
@@ -50638,6 +50643,84 @@
   "top-k-concentration": {
    "name": "top-K concentration",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coordinated-sabotage": {
+   "name": "Coordinated sabotage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-red-teaming-attacker": {
+   "name": "Automated red-teaming attacker",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stealth-aware-notice": {
+   "name": "Stealth-aware notice",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attack-strategy-documents": {
+   "name": "Attack-strategy documents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-channel": {
+   "name": "Shared channel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-positive-threshold": {
+   "name": "False-positive threshold",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "undetected-sabotage": {
+   "name": "Undetected sabotage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scheme": {
+   "name": "SCHEME",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "joint-only-task-pairings": {
+   "name": "joint-only task pairings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grok-4.5": {
+   "name": "Grok 4.5",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpt-5.1-codex-mini": {
+   "name": "GPT 5.1 Codex Mini",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-red-teaming": {
+   "name": "Automated red-teaming",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "notice-plus-hint": {
+   "name": "Notice plus hint",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -76115,6 +76198,76 @@
    "string": 0.75,
    "cosine": 0.869,
    "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Automated red-teaming attacker",
+   "b": "semi-automated red-teaming pipeline",
+   "b_id": "semi-automated-red-teaming-pipeline",
+   "string": 0.75,
+   "cosine": 0.833,
+   "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Shared channel",
+   "b": "shared harness",
+   "b_id": "shared-harness",
+   "string": 0.786,
+   "cosine": 0.744,
+   "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "False-positive threshold",
+   "b": "false positive rate",
+   "b_id": "false-positive-rate",
+   "string": 0.791,
+   "cosine": 0.843,
+   "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Undetected sabotage",
+   "b": "undetected-sabotage rate",
+   "b_id": "undetected-sabotage-rate",
+   "string": 0.884,
+   "cosine": 0.89,
+   "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Grok 4.5",
+   "b": "Grok-4",
+   "b_id": "grok-4",
+   "string": 0.857,
+   "cosine": 0.909,
+   "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GPT 5.1 Codex Mini",
+   "b": "GPT-4.1-mini",
+   "b_id": "gpt-4.1-mini",
+   "string": 0.733,
+   "cosine": 0.878,
+   "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Automated red-teaming",
+   "b": "semi-automated red-teaming pipeline",
+   "b_id": "semi-automated-red-teaming-pipeline",
+   "string": 0.894,
+   "cosine": 0.88,
+   "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

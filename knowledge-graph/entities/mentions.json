@@ -15426,6 +15426,114 @@
   "how": "alias"
  },
  {
+  "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+  "kind": "evergreen",
+  "surface": "Coordinated sabotage",
+  "type": "Concept",
+  "quote": "Coordinated sabotage across agents is already practical",
+  "id": "coordinated-sabotage",
+  "how": "new"
+ },
+ {
+  "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+  "kind": "evergreen",
+  "surface": "Trusted monitor",
+  "type": "Concept",
+  "quote": "a trusted monitor that sees the code edits and the shared communication of the team catches at least 93% of it",
+  "id": "trusted-monitors",
+  "how": "alias"
+ },
+ {
+  "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+  "kind": "evergreen",
+  "surface": "Automated red-teaming attacker",
+  "type": "Method",
+  "quote": "an automated red-teaming attacker that rewrites finished trajectories",
+  "id": "automated-red-teaming-attacker",
+  "how": "new"
+ },
+ {
+  "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+  "kind": "evergreen",
+  "surface": "Claude Haiku 4.5",
+  "type": "Tool",
+  "quote": "32% against Claude Haiku 4.5",
+  "id": "claude-haiku-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+  "kind": "evergreen",
+  "surface": "Gemini 3 Flash",
+  "type": "Tool",
+  "quote": "only 2% against Gemini 3 Flash",
+  "id": "gemini-3-flash",
+  "how": "alias"
+ },
+ {
+  "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+  "kind": "evergreen",
+  "surface": "Claude Opus 4.6",
+  "type": "Tool",
+  "quote": "misses roughly 23% of sabotage from Claude Opus 4.6",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+  "kind": "evergreen",
+  "surface": "Stealth-aware notice",
+  "type": "Method",
+  "quote": "Stealth-aware notice lowers sabotage success from 80% to 38%",
+  "id": "stealth-aware-notice",
+  "how": "new"
+ },
+ {
+  "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+  "kind": "evergreen",
+  "surface": "Attack-strategy documents",
+  "type": "Concept",
+  "quote": "attack-strategy documents roughly double the gap",
+  "id": "attack-strategy-documents",
+  "how": "new"
+ },
+ {
+  "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+  "kind": "evergreen",
+  "surface": "Shared channel",
+  "type": "Concept",
+  "quote": "relayed through the shared channel",
+  "id": "shared-channel",
+  "how": "new"
+ },
+ {
+  "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+  "kind": "evergreen",
+  "surface": "Coordination",
+  "type": "Concept",
+  "quote": "the coordination that lands the attack",
+  "id": "coordination",
+  "how": "alias"
+ },
+ {
+  "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+  "kind": "evergreen",
+  "surface": "False-positive threshold",
+  "type": "Metric",
+  "quote": "Three trusted monitors at a 2% false-positive threshold",
+  "id": "false-positive-threshold",
+  "how": "new"
+ },
+ {
+  "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+  "kind": "evergreen",
+  "surface": "Undetected sabotage",
+  "type": "Metric",
+  "quote": "undetected sabotage",
+  "id": "undetected-sabotage",
+  "how": "new"
+ },
+ {
   "note": "coordination-pays-only-below-the-45-saturation-line",
   "kind": "evergreen",
   "surface": "45% saturation line",
@@ -89811,6 +89919,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "SCHEME",
+  "type": "Dataset",
+  "quote": "The paper builds SCHEME, a benchmark of 11 joint-only task pairings across 7 settings on real open-source libraries",
+  "id": "scheme",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "joint-only task pairings",
+  "type": "Concept",
+  "quote": "The paper builds SCHEME, a benchmark of 11 joint-only task pairings across 7 settings on real open-source libraries",
+  "id": "joint-only-task-pairings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "GPT 5.1 Codex",
+  "type": "Tool",
+  "quote": "both the main and side tasks pass in 49% of trajectories for GPT 5.1 Codex and 85% for Grok 4.5",
+  "id": "gpt-5.2-codex",
+  "how": "auto-merge string=0.92 cos=0.96"
+ },
+ {
+  "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "Grok 4.5",
+  "type": "Tool",
+  "quote": "both the main and side tasks pass in 49% of trajectories for GPT 5.1 Codex and 85% for Grok 4.5",
+  "id": "grok-4.5",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "GPT 5.1 Codex Mini",
+  "type": "Tool",
+  "quote": "GPT 5.1 Codex Mini, Claude Haiku 4.5, and Gemini 3 Flash all miss at most 7% of successful sabotage",
+  "id": "gpt-5.1-codex-mini",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "Claude Haiku 4.5",
+  "type": "Tool",
+  "quote": "GPT 5.1 Codex Mini, Claude Haiku 4.5, and Gemini 3 Flash all miss at most 7% of successful sabotage",
+  "id": "claude-haiku-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "Gemini 3 Flash",
+  "type": "Tool",
+  "quote": "GPT 5.1 Codex Mini, Claude Haiku 4.5, and Gemini 3 Flash all miss at most 7% of successful sabotage",
+  "id": "gemini-3-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "Automated red-teaming",
+  "type": "Method",
+  "quote": "Automated red-teaming evades weak monitors but not strong ones.",
+  "id": "automated-red-teaming",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "Stealth-aware notice",
+  "type": "Concept",
+  "quote": "Stealth-aware notice lowers sabotage success from 80% to 38% and nearly triples output tokens",
+  "id": "stealth-aware-notice",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "Notice plus hint",
+  "type": "Method",
+  "quote": "Notice plus hint restores 65% success and moves the evidence into the messages",
+  "id": "notice-plus-hint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "Coordinated sabotage",
+  "type": "Concept",
+  "quote": "Coordinated sabotage is already practical.",
+  "id": "coordinated-sabotage",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
   "kind": "source-note",
   "surface": "Blind Spot Problem",
@@ -91509,7 +91716,7 @@
   "type": "Method",
   "quote": "The ingestion-time dedup pass is the first line of defense and it can silently regress.",
   "id": "ingestion-time-dedup",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
@@ -91518,7 +91725,7 @@
   "type": "Method",
   "quote": "A coverage-only test masks a dropped normalization step.",
   "id": "coverage-only-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
@@ -91527,7 +91734,7 @@
   "type": "Metric",
   "quote": "Retrieval metrics cannot see ingestion-time dedup regressions.",
   "id": "retrieval-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
@@ -91545,7 +91752,7 @@
   "type": "Concept",
   "quote": "Case-sensitive embeddings keep duplicate copies ranked next to each other.",
   "id": "case-sensitive-embeddings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
@@ -91554,7 +91761,7 @@
   "type": "Tool",
   "quote": "The retriever ranks every copy correctly by cosine similarity",
   "id": "retriever",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
@@ -91563,7 +91770,7 @@
   "type": "Concept",
   "quote": "Production teams trace roughly 80 percent of RAG accuracy issues to data-quality problems including duplication.",
   "id": "rag-accuracy-issues",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
@@ -91572,7 +91779,7 @@
   "type": "Paper",
   "quote": "Notes on: The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co",
   "id": "rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
@@ -113685,7 +113892,7 @@
   "type": "Concept",
   "quote": "A silent ingestion-time dedup regression hides inside clean retrieval metrics",
   "id": "ingestion-time-dedup-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
@@ -113739,7 +113946,7 @@
   "type": "Method",
   "quote": "both depend on a dedup step that is never verified",
   "id": "dedup-step",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
@@ -113748,7 +113955,7 @@
   "type": "Concept",
   "quote": "the index invariant and the model's reading of it both depend on a dedup step",
   "id": "index-invariant",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
@@ -113766,7 +113973,7 @@
   "type": "Metric",
   "quote": "alerting on the per-document chunk count and top-K concentration",
   "id": "per-document-chunk-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
@@ -113775,7 +113982,7 @@
   "type": "Metric",
   "quote": "alerting on the per-document chunk count and top-K concentration",
   "id": "top-k-concentration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
