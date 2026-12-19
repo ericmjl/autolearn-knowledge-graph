@@ -35523,6 +35523,81 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/sub-query-budgets-are-retriever-specific-not-fixed.md"
+    },
+    {
+      "id": "source-evaluation",
+      "type": "Concept",
+      "label": "Source Evaluation",
+      "created_at": "2026-12-19T08:14:53.209224Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+        "notes-on-agent-observability-splunk",
+        "notes-on-agent-observability-splunk-6c47c1",
+        "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
+        "notes-on-evaluation-drift",
+        "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
+        "notes-on-technical-implementation-of-llm-evaluation-systems",
+        "release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run"
+      ]
+    },
+    {
+      "id": "raw-technical-implementation-of-llm-evaluation-systems",
+      "type": "RawArticle",
+      "label": "Technical Implementation of LLM Evaluation Systems",
+      "title": "Technical Implementation of LLM Evaluation Systems",
+      "url": "https://www.adaline.ai/blog/technical-implementation-of-llm-evaluation-systems",
+      "hash_sha256": "72b5895c728c05de",
+      "fetched_at": "2026-12-19T08:02:51Z",
+      "fetch_status": "ok",
+      "domain": "www.adaline.ai",
+      "path": "raw/technical-implementation-of-llm-evaluation-systems.md",
+      "created_at": "2026-12-19T08:14:53Z"
+    },
+    {
+      "id": "notes-on-technical-implementation-of-llm-evaluation-systems",
+      "type": "SourceNote",
+      "label": "Notes on: Technical Implementation of LLM Evaluation Systems",
+      "title": "Notes on: Technical Implementation of LLM Evaluation Systems",
+      "raw": "technical-implementation-of-llm-evaluation-systems",
+      "url": "https://www.adaline.ai/blog/technical-implementation-of-llm-evaluation-systems",
+      "created_at": "2026-12-19T08:03:40Z",
+      "updated_at": "2026-12-19T08:03:40Z",
+      "path": "source-notes/notes-on-technical-implementation-of-llm-evaluation-systems.md"
+    },
+    {
+      "id": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+      "type": "EvergreenNote",
+      "label": "Real-time perplexity and coherence monitors catch silent production judge drift",
+      "title": "Real-time perplexity and coherence monitors catch silent production judge drift",
+      "slug": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+      "inputs": [
+        "notes-on-technical-implementation-of-llm-evaluation-systems",
+        "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces"
+      ],
+      "provenance_urls": [
+        "https://www.adaline.ai/blog/technical-implementation-of-llm-evaluation-systems",
+        "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-19T08:11:13Z",
+      "updated_at": "2026-12-19T08:11:13Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift.md"
     }
   ],
   "edges": [
@@ -56634,6 +56709,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
+      "target": "raw-technical-implementation-of-llm-evaluation-systems"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors",
       "target": "raw-tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors"
     },
@@ -63301,6 +63381,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+      "target": "notes-on-technical-implementation-of-llm-evaluation-systems"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+      "target": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants",
       "target": "notes-on-reasoning-models-openai-api"
     },
@@ -65684,6 +65774,55 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
+      "target": "a-b-testing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
+      "target": "retrieval-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
