@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f8dd5086d0e1d16f",
+ "extracted_at": "2026-12-19T03:22:17-05:00",
+ "prompt_tokens": 1651,
+ "completion_tokens": 4915,
+ "reasoning_tokens": 4005,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 414.7,
+ "completion_tokens_all": 16915,
+ "entities": [
+  {
+   "name": "LLM evaluation stack",
+   "type": "Concept",
+   "quote": "The guide walks through building a production-grade LLM evaluation stack: a five-component architecture"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "LLM-as-judge needs validation against human ratings"
+  },
+  {
+   "name": "G-Eval",
+   "type": "Method",
+   "quote": "G-Eval and similar judge methods follow five steps"
+  },
+  {
+   "name": "QAG framework",
+   "type": "Method",
+   "quote": "The QAG framework extracts every claim from LLM output"
+  },
+  {
+   "name": "SelfCheckGPT",
+   "type": "Method",
+   "quote": "SelfCheckGPT is an alternative sampling-based method"
+  },
+  {
+   "name": "RAGAS framework",
+   "type": "Tool",
+   "quote": "The RAGAS framework standardizes these dimensions"
+  },
+  {
+   "name": "BLEU",
+   "type": "Metric",
+   "quote": "Statistical metrics (BLEU, ROUGE, METEOR) handle basic quality"
+  },
+  {
+   "name": "perplexity",
+   "type": "Metric",
+   "quote": "Production drift monitoring uses perplexity and coherence monitors with real-time alerting"
+  },
+  {
+   "name": "coherence",
+   "type": "Metric",
+   "quote": "Production drift monitoring uses perplexity and coherence monitors with real-time alerting"
+  },
+  {
+   "name": "faithfulness",
+   "type": "Concept",
+   "quote": "Faithfulness is measured claim-by-claim against source materials"
+  },
+  {
+   "name": "human ratings",
+   "type": "Concept",
+   "quote": "validate assessments against human ratings"
+  },
+  {
+   "name": "production drift monitoring",
+   "type": "Concept",
+   "quote": "Production drift monitoring uses perplexity and coherence monitors with real-time alerting"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM-as-judge",
+   "relation": "depends_on",
+   "target": "human ratings",
+   "quote": "LLM-as-judge needs validation against human ratings",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM-as-judge needs validation against human ratings."
+  },
+  {
+   "source": "G-Eval",
+   "relation": "depends_on",
+   "target": "human ratings",
+   "quote": "G-Eval and similar judge methods follow five steps: define clear criteria, write detailed judge prompts, generate scores or binary decisions, validate assessments against human ratings",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists validating assessments against human ratings as a step."
+  },
+  {
+   "source": "QAG framework",
+   "relation": "contrasts_with",
+   "target": "SelfCheckGPT",
+   "quote": "The QAG framework extracts every claim from LLM output, checks each against the source materials, and computes a faithfulness score as the proportion of supported claims; SelfCheckGPT is an alternative sampling-based method",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls SelfCheckGPT an alternative to the QAG framework."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "QAG framework",
+   "relation": "uses",
+   "target": "faithfulness",
+   "quote": "The QAG framework extracts every claim from LLM output, checks each against the source materials, and computes a faithfulness score as the proportion of supported claims",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote computes a faithfulness score; it does not use faithfulness as a tool."
+  },
+  {
+   "source": "production drift monitoring",
+   "relation": "uses",
+   "target": "perplexity",
+   "quote": "Production drift monitoring uses perplexity and coherence monitors with real-time alerting",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says production drift monitoring uses perplexity.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "production drift monitoring",
+   "relation": "uses",
+   "target": "coherence",
+   "quote": "Production drift monitoring uses perplexity and coherence monitors with real-time alerting",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says production drift monitoring uses coherence monitors.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c8126e95111d4fb9",
+ "extracted_at": "2026-12-19T03:19:51-05:00",
+ "prompt_tokens": 1436,
+ "completion_tokens": 8769,
+ "reasoning_tokens": 7841,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 271.4,
+ "completion_tokens_all": 8769,
+ "entities": [
+  {
+   "name": "silent production judge drift",
+   "type": "Concept",
+   "quote": "catch the silent production judge drift that flat aggregate scores miss"
+  },
+  {
+   "name": "flat aggregate scores",
+   "type": "Concept",
+   "quote": "catch the silent production judge drift that flat aggregate scores miss"
+  },
+  {
+   "name": "perplexity monitors",
+   "type": "Method",
+   "quote": "perplexity monitors track changes in the model's confidence patterns"
+  },
+  {
+   "name": "coherence evaluators",
+   "type": "Method",
+   "quote": "coherence evaluators score logical consistency"
+  },
+  {
+   "name": "automated fallback procedures",
+   "type": "Method",
+   "quote": "significant degradation triggers automated fallback procedures"
+  },
+  {
+   "name": "adaline",
+   "type": "Tool",
+   "quote": "In the adaline evaluation source"
+  },
+  {
+   "name": "judge validation",
+   "type": "Concept",
+   "quote": "Judge validation sits inside the loop"
+  },
+  {
+   "name": "human ratings",
+   "type": "Metric",
+   "quote": "validating judge scores against human ratings"
+  },
+  {
+   "name": "real-time alerts",
+   "type": "Tool",
+   "quote": "both feed real-time alerts when metrics cross predetermined thresholds"
+  }
+ ],
+ "relations": [
+  {
+   "source": "silent production judge drift",
+   "relation": "contrasts_with",
+   "target": "flat aggregate scores",
+   "quote": "catch the silent production judge drift that flat aggregate scores miss",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets drift against flat aggregate scores that miss it."
+  },
+  {
+   "source": "perplexity monitors",
+   "relation": "uses",
+   "target": "real-time alerts",
+   "quote": "perplexity monitors track changes in the model's confidence patterns, coherence evaluators score logical consistency, both feed real-time alerts",
+   "verifier": "supported",
+   "verifier_reason": "Quote says perplexity monitors feed real-time alerts.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "coherence evaluators",
+   "relation": "uses",
+   "target": "real-time alerts",
+   "quote": "coherence evaluators score logical consistency, both feed real-time alerts",
+   "verifier": "supported",
+   "verifier_reason": "Quote says coherence evaluators feed real-time alerts.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "G-Eval",
+    "type": "Method",
+    "quote": "G-Eval-style criteria keep the judge honest"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "judge validation",
+    "relation": "uses",
+    "target": "G-Eval",
+    "quote": "Judge validation sits inside the loop: G-Eval-style criteria keep the judge honest"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "G-Eval",
+    "relation": "measured_by",
+    "target": "human ratings",
+    "quote": "G-Eval-style criteria keep the judge honest by validating judge scores against human ratings"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "adaline",
+   "relation": "uses",
+   "target": "perplexity monitors",
+   "quote": "In the adaline evaluation source, perplexity monitors track changes in the model's confidence patterns",
+   "verifier": "co_mention",
+   "verifier_reason": "Monitors are mentioned in adaline evaluation source, not explicitly used by adaline."
+  },
+  {
+   "source": "adaline",
+   "relation": "uses",
+   "target": "coherence evaluators",
+   "quote": "In the adaline evaluation source, perplexity monitors track changes in the model's confidence patterns, coherence evaluators score logical consistency",
+   "verifier": "co_mention",
+   "verifier_reason": "Evaluators are mentioned in adaline evaluation source, not explicitly used by adaline."
+  },
+  {
+   "source": "adaline",
+   "relation": "uses",
+   "target": "automated fallback procedures",
+   "quote": "In the adaline evaluation source, perplexity monitors track changes in the model's confidence patterns, coherence evaluators score logical consistency, both feed real-time alerts when metrics cross predetermined thresholds, and significant degradation triggers automated fallback procedures.",
+   "verifier": "co_mention",
+   "verifier_reason": "Fallback procedures are mentioned in context, not explicitly used by adaline."
+  }
+ ]
+}

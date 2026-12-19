@@ -15304,7 +15304,9 @@
   "ragas": {
    "name": "Ragas",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "RAGAS framework"
+   ],
    "status": "auto"
   },
   "offline-experiment-runs": {
@@ -50020,6 +50022,78 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "llm-evaluation-stack": {
+   "name": "LLM evaluation stack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "g-eval": {
+   "name": "G-Eval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qag-framework": {
+   "name": "QAG framework",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coherence": {
+   "name": "coherence",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-drift-monitoring": {
+   "name": "production drift monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-production-judge-drift": {
+   "name": "silent production judge drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flat-aggregate-scores": {
+   "name": "flat aggregate scores",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "perplexity-monitors": {
+   "name": "perplexity monitors",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coherence-evaluators": {
+   "name": "coherence evaluators",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-fallback-procedures": {
+   "name": "automated fallback procedures",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaline": {
+   "name": "adaline",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "real-time-alerts": {
+   "name": "real-time alerts",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -75195,6 +75269,56 @@
    "string": 0.75,
    "cosine": 0.777,
    "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM evaluation stack",
+   "b": "LLM evaluation",
+   "b_id": "llm-evaluation",
+   "string": 0.824,
+   "cosine": 0.915,
+   "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "G-Eval",
+   "b": "cuga-eval",
+   "b_id": "cuga-eval",
+   "string": 0.8,
+   "cosine": 0.819,
+   "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "production drift monitoring",
+   "b": "production monitoring",
+   "b_id": "production-monitoring",
+   "string": 0.875,
+   "cosine": 0.837,
+   "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flat aggregate scores",
+   "b": "aggregate scores",
+   "b_id": "aggregate-scores",
+   "string": 0.857,
+   "cosine": 0.884,
+   "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "real-time alerts",
+   "b": "Real-time monitors",
+   "b_id": "real-time-monitors",
+   "string": 0.688,
+   "cosine": 0.861,
+   "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

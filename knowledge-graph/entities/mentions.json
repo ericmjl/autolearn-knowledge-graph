@@ -87921,6 +87921,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+  "kind": "source-note",
+  "surface": "LLM evaluation stack",
+  "type": "Concept",
+  "quote": "The guide walks through building a production-grade LLM evaluation stack: a five-component architecture",
+  "id": "llm-evaluation-stack",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "LLM-as-judge needs validation against human ratings",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+  "kind": "source-note",
+  "surface": "G-Eval",
+  "type": "Method",
+  "quote": "G-Eval and similar judge methods follow five steps",
+  "id": "g-eval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+  "kind": "source-note",
+  "surface": "QAG framework",
+  "type": "Method",
+  "quote": "The QAG framework extracts every claim from LLM output",
+  "id": "qag-framework",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+  "kind": "source-note",
+  "surface": "SelfCheckGPT",
+  "type": "Method",
+  "quote": "SelfCheckGPT is an alternative sampling-based method",
+  "id": "selfcheckgpt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+  "kind": "source-note",
+  "surface": "RAGAS framework",
+  "type": "Tool",
+  "quote": "The RAGAS framework standardizes these dimensions",
+  "id": "ragas",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+  "kind": "source-note",
+  "surface": "BLEU",
+  "type": "Metric",
+  "quote": "Statistical metrics (BLEU, ROUGE, METEOR) handle basic quality",
+  "id": "bleu",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+  "kind": "source-note",
+  "surface": "perplexity",
+  "type": "Metric",
+  "quote": "Production drift monitoring uses perplexity and coherence monitors with real-time alerting",
+  "id": "perplexity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+  "kind": "source-note",
+  "surface": "coherence",
+  "type": "Metric",
+  "quote": "Production drift monitoring uses perplexity and coherence monitors with real-time alerting",
+  "id": "coherence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+  "kind": "source-note",
+  "surface": "faithfulness",
+  "type": "Concept",
+  "quote": "Faithfulness is measured claim-by-claim against source materials",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+  "kind": "source-note",
+  "surface": "human ratings",
+  "type": "Concept",
+  "quote": "validate assessments against human ratings",
+  "id": "human-ratings",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+  "kind": "source-note",
+  "surface": "production drift monitoring",
+  "type": "Concept",
+  "quote": "Production drift monitoring uses perplexity and coherence monitors with real-time alerting",
+  "id": "production-drift-monitoring",
+  "how": "new"
+ },
+ {
   "note": "notes-on-tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors",
   "kind": "source-note",
   "surface": "Tell me about yourself: LLMs are aware of their learned behaviors",
@@ -95793,7 +95901,7 @@
   "type": "Method",
   "quote": "The paper proposes ACQO, a two-stage reinforcement learning framework for complex query optimization in RAG.",
   "id": "acqo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
@@ -95802,7 +95910,7 @@
   "type": "Method",
   "quote": "The AQR module dynamically decides when to decompose a query into multiple sub-queries",
   "id": "aqr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
@@ -95811,7 +95919,7 @@
   "type": "Method",
   "quote": "RSF combines rank positions and absolute retrieval scores with lexicographic sorting",
   "id": "rsf",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
@@ -95838,7 +95946,7 @@
   "type": "Dataset",
   "quote": "Across TopiOCQA, HotpotQA, and MultiHop-RAG, it beats strong baselines",
   "id": "topiocqa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
@@ -95847,7 +95955,7 @@
   "type": "Metric",
   "quote": "On HotpotQA the 3B ACQO reaches 86.9% R@4",
   "id": "r-4",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
@@ -95865,7 +95973,7 @@
   "type": "Tool",
   "quote": "models trained with ANCE generate multiple natural-language sub-queries",
   "id": "ance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-the-ai-agent-can-edit-the-evidence-workos",
@@ -106461,6 +106569,87 @@
   "how": "alias"
  },
  {
+  "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+  "kind": "evergreen",
+  "surface": "silent production judge drift",
+  "type": "Concept",
+  "quote": "catch the silent production judge drift that flat aggregate scores miss",
+  "id": "silent-production-judge-drift",
+  "how": "new"
+ },
+ {
+  "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+  "kind": "evergreen",
+  "surface": "flat aggregate scores",
+  "type": "Concept",
+  "quote": "catch the silent production judge drift that flat aggregate scores miss",
+  "id": "flat-aggregate-scores",
+  "how": "new"
+ },
+ {
+  "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+  "kind": "evergreen",
+  "surface": "perplexity monitors",
+  "type": "Method",
+  "quote": "perplexity monitors track changes in the model's confidence patterns",
+  "id": "perplexity-monitors",
+  "how": "new"
+ },
+ {
+  "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+  "kind": "evergreen",
+  "surface": "coherence evaluators",
+  "type": "Method",
+  "quote": "coherence evaluators score logical consistency",
+  "id": "coherence-evaluators",
+  "how": "new"
+ },
+ {
+  "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+  "kind": "evergreen",
+  "surface": "automated fallback procedures",
+  "type": "Method",
+  "quote": "significant degradation triggers automated fallback procedures",
+  "id": "automated-fallback-procedures",
+  "how": "new"
+ },
+ {
+  "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+  "kind": "evergreen",
+  "surface": "adaline",
+  "type": "Tool",
+  "quote": "In the adaline evaluation source",
+  "id": "adaline",
+  "how": "new"
+ },
+ {
+  "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+  "kind": "evergreen",
+  "surface": "judge validation",
+  "type": "Concept",
+  "quote": "Judge validation sits inside the loop",
+  "id": "judge-validation",
+  "how": "alias"
+ },
+ {
+  "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+  "kind": "evergreen",
+  "surface": "human ratings",
+  "type": "Metric",
+  "quote": "validating judge scores against human ratings",
+  "id": "human-ratings",
+  "how": "alias"
+ },
+ {
+  "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+  "kind": "evergreen",
+  "surface": "real-time alerts",
+  "type": "Tool",
+  "quote": "both feed real-time alerts when metrics cross predetermined thresholds",
+  "id": "real-time-alerts",
+  "how": "new"
+ },
+ {
   "note": "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants",
   "kind": "evergreen",
   "surface": "OpenAI",
@@ -114945,7 +115134,7 @@
   "type": "Concept",
   "quote": "Sub-query budgets should adapt to the retriever and the intent, not to a fixed five per question.",
   "id": "sub-query-budgets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sub-query-budgets-are-retriever-specific-not-fixed",
@@ -114954,7 +115143,7 @@
   "type": "Concept",
   "quote": "The precision filter from the precision-filter decomposition note belongs inside a learned budget controller",
   "id": "precision-filter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sub-query-budgets-are-retriever-specific-not-fixed",
@@ -114963,7 +115152,7 @@
   "type": "Concept",
   "quote": "The precision filter from the precision-filter decomposition note belongs inside a learned budget controller",
   "id": "learned-budget-controller",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sub-query-budgets-are-retriever-specific-not-fixed",
@@ -114981,7 +115170,7 @@
   "type": "Method",
   "quote": "The Adaptive Query Reformulation decides when to decompose at all",
   "id": "adaptive-query-reformulation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sub-query-budgets-are-retriever-specific-not-fixed",
@@ -114990,7 +115179,7 @@
   "type": "Method",
   "quote": "the Rank-Score Fusion aggregates the returned lists by rank consensus first, absolute score second",
   "id": "rank-score-fusion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sub-query-budgets-are-retriever-specific-not-fixed",
@@ -114999,7 +115188,7 @@
   "type": "Method",
   "quote": "the two-stage curriculum moves from broad exploration into the challenge zone of moderately difficult cases",
   "id": "two-stage-curriculum",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sub-query-budgets-are-retriever-specific-not-fixed",

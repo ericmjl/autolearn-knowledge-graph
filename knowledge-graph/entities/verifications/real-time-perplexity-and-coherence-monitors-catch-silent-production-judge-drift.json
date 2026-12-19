@@ -1,0 +1,62 @@
+{
+ "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1089,
+ "completion_tokens": 1327,
+ "reasoning_tokens": 1074,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 48.1,
+ "completion_tokens_all": 1327,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "silent production judge drift",
+   "relation": "contrasts_with",
+   "target": "flat aggregate scores",
+   "verdict": "supported",
+   "reason": "Quote sets drift against flat aggregate scores that miss it."
+  },
+  {
+   "id": 1,
+   "source": "adaline",
+   "relation": "uses",
+   "target": "perplexity monitors",
+   "verdict": "co_mention",
+   "reason": "Monitors are mentioned in adaline evaluation source, not explicitly used by adaline."
+  },
+  {
+   "id": 2,
+   "source": "adaline",
+   "relation": "uses",
+   "target": "coherence evaluators",
+   "verdict": "co_mention",
+   "reason": "Evaluators are mentioned in adaline evaluation source, not explicitly used by adaline."
+  },
+  {
+   "id": 3,
+   "source": "adaline",
+   "relation": "uses",
+   "target": "automated fallback procedures",
+   "verdict": "co_mention",
+   "reason": "Fallback procedures are mentioned in context, not explicitly used by adaline."
+  },
+  {
+   "id": 4,
+   "source": "perplexity monitors",
+   "relation": "uses",
+   "target": "real-time alerts",
+   "verdict": "supported",
+   "reason": "Quote says perplexity monitors feed real-time alerts."
+  },
+  {
+   "id": 5,
+   "source": "coherence evaluators",
+   "relation": "uses",
+   "target": "real-time alerts",
+   "verdict": "supported",
+   "reason": "Quote says coherence evaluators feed real-time alerts."
+  }
+ ]
+}

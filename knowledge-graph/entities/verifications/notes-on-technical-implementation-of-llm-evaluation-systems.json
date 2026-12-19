@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1072,
+ "completion_tokens": 742,
+ "reasoning_tokens": 506,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.5,
+ "completion_tokens_all": 742,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-as-judge",
+   "relation": "depends_on",
+   "target": "human ratings",
+   "verdict": "supported",
+   "reason": "Quote says LLM-as-judge needs validation against human ratings."
+  },
+  {
+   "id": 1,
+   "source": "G-Eval",
+   "relation": "depends_on",
+   "target": "human ratings",
+   "verdict": "supported",
+   "reason": "Quote lists validating assessments against human ratings as a step."
+  },
+  {
+   "id": 2,
+   "source": "QAG framework",
+   "relation": "contrasts_with",
+   "target": "SelfCheckGPT",
+   "verdict": "supported",
+   "reason": "Quote calls SelfCheckGPT an alternative to the QAG framework."
+  },
+  {
+   "id": 3,
+   "source": "QAG framework",
+   "relation": "uses",
+   "target": "faithfulness",
+   "verdict": "co_mention",
+   "reason": "Quote computes a faithfulness score; it does not use faithfulness as a tool."
+  },
+  {
+   "id": 4,
+   "source": "production drift monitoring",
+   "relation": "uses",
+   "target": "perplexity",
+   "verdict": "supported",
+   "reason": "Quote explicitly says production drift monitoring uses perplexity."
+  },
+  {
+   "id": 5,
+   "source": "production drift monitoring",
+   "relation": "uses",
+   "target": "coherence",
+   "verdict": "supported",
+   "reason": "Quote explicitly says production drift monitoring uses coherence monitors."
+  }
+ ]
+}
