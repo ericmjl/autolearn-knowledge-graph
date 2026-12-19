@@ -1,0 +1,54 @@
+{
+ "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1054,
+ "completion_tokens": 719,
+ "reasoning_tokens": 502,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.6,
+ "completion_tokens_all": 719,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "decode-time provenance binding",
+   "relation": "improves_on",
+   "target": "text-channel taint",
+   "verdict": "supported",
+   "reason": "Quote says decode-time provenance binding contains what text-channel taint cannot."
+  },
+  {
+   "id": 1,
+   "source": "MCP",
+   "relation": "uses",
+   "target": "provenance lineage",
+   "verdict": "co_mention",
+   "reason": "MCP layer keeps provenance lineage; no active use/call asserted."
+  },
+  {
+   "id": 2,
+   "source": "per-context taint set",
+   "relation": "part_of",
+   "target": "provenance lineage",
+   "verdict": "supported",
+   "reason": "Quote defines provenance lineage as binding store and per-context taint set."
+  },
+  {
+   "id": 3,
+   "source": "keyword scanner",
+   "relation": "evaluated_on",
+   "target": "MCP testbed",
+   "verdict": "supported",
+   "reason": "Keyword scanner scored 62.5% on the real MCP testbed."
+  },
+  {
+   "id": 4,
+   "source": "regex parser",
+   "relation": "evaluated_on",
+   "target": "MCP testbed",
+   "verdict": "supported",
+   "reason": "Regex parser scored 62.5% on the real MCP testbed."
+  }
+ ]
+}

@@ -50378,6 +50378,102 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "text-channel-taint": {
+   "name": "text-channel taint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decode-time-provenance-binding": {
+   "name": "decode-time provenance binding",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-lineage": {
+   "name": "provenance lineage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-context-taint-set": {
+   "name": "per-context taint set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "keyword-scanner": {
+   "name": "keyword scanner",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regex-parser": {
+   "name": "regex parser",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "side-channel": {
+   "name": "side channel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ocr": {
+   "name": "OCR",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcp-testbed": {
+   "name": "MCP testbed",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "concealment-reversal-boundary": {
+   "name": "concealment-reversal boundary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-modal-trust-laundering": {
+   "name": "Cross-modal trust laundering",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "in-process-taint-baseline": {
+   "name": "In-process taint baseline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "audited-trusted-promotion-path": {
+   "name": "Audited trusted-promotion path",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-taint": {
+   "name": "Context taint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decode-set-completeness": {
+   "name": "Decode-set completeness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "legitimate-task-completion": {
+   "name": "Legitimate-task completion",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -75773,6 +75869,26 @@
    "string": 0.778,
    "cosine": 0.717,
    "note": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provenance lineage",
+   "b": "provenance tags",
+   "b_id": "provenance-tags",
+   "string": 0.812,
+   "cosine": 0.83,
+   "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Context taint",
+   "b": "context API",
+   "b_id": "context-api",
+   "string": 0.833,
+   "cosine": 0.751,
+   "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,124 @@
+{
+ "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b114a6d7052e7909",
+ "extracted_at": "2026-12-19T09:17:49-05:00",
+ "prompt_tokens": 1538,
+ "completion_tokens": 3936,
+ "reasoning_tokens": 3064,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 118.7,
+ "completion_tokens_all": 3936,
+ "entities": [
+  {
+   "name": "text-channel taint",
+   "type": "Concept",
+   "quote": "Text-channel taint minted at ingestion cannot see the payload that decodes into instructions later."
+  },
+  {
+   "name": "decode-time provenance binding",
+   "type": "Method",
+   "quote": "Decode-time provenance binding mints an HMAC-signed Untrusted label at the concealment-reversal boundary"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "laundering into the trusted control flow of a multi-agent MCP pipeline"
+  },
+  {
+   "name": "provenance lineage",
+   "type": "Concept",
+   "quote": "the MCP layer keeps the provenance lineage itself: a binding store and a per-context taint set"
+  },
+  {
+   "name": "per-context taint set",
+   "type": "Concept",
+   "quote": "a binding store and a per-context taint set"
+  },
+  {
+   "name": "keyword scanner",
+   "type": "Method",
+   "quote": "a keyword scanner and a regex parser on 62.5% each"
+  },
+  {
+   "name": "regex parser",
+   "type": "Method",
+   "quote": "a keyword scanner and a regex parser on 62.5% each"
+  },
+  {
+   "name": "side channel",
+   "type": "Concept",
+   "quote": "an agent paraphrasing decoded text into free output on a side channel"
+  },
+  {
+   "name": "OCR",
+   "type": "Tool",
+   "quote": "becomes an instruction only when an OCR or extractor runs"
+  },
+  {
+   "name": "MCP testbed",
+   "type": "Dataset",
+   "quote": "On a real MCP testbed with three carriers and 24 adaptive payloads"
+  },
+  {
+   "name": "concealment-reversal boundary",
+   "type": "Concept",
+   "quote": "at the concealment-reversal boundary"
+  }
+ ],
+ "relations": [
+  {
+   "source": "decode-time provenance binding",
+   "relation": "improves_on",
+   "target": "text-channel taint",
+   "quote": "Decode-time provenance binding contains what text-channel taint cannot",
+   "verifier": "supported",
+   "verifier_reason": "Quote says decode-time provenance binding contains what text-channel taint cannot."
+  },
+  {
+   "source": "per-context taint set",
+   "relation": "part_of",
+   "target": "provenance lineage",
+   "quote": "the provenance lineage itself: a binding store and a per-context taint set",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines provenance lineage as binding store and per-context taint set."
+  },
+  {
+   "source": "keyword scanner",
+   "relation": "evaluated_on",
+   "target": "MCP testbed",
+   "quote": "On a real MCP testbed with three carriers and 24 adaptive payloads, the undefended pipeline leaks on 100% of attacks, a keyword scanner and a regex parser on 62.5% each",
+   "verifier": "supported",
+   "verifier_reason": "Keyword scanner scored 62.5% on the real MCP testbed."
+  },
+  {
+   "source": "regex parser",
+   "relation": "evaluated_on",
+   "target": "MCP testbed",
+   "quote": "On a real MCP testbed with three carriers and 24 adaptive payloads, the undefended pipeline leaks on 100% of attacks, a keyword scanner and a regex parser on 62.5% each",
+   "verifier": "supported",
+   "verifier_reason": "Regex parser scored 62.5% on the real MCP testbed."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MCP",
+   "relation": "uses",
+   "target": "provenance lineage",
+   "quote": "the MCP layer keeps the provenance lineage itself",
+   "verifier": "co_mention",
+   "verifier_reason": "MCP layer keeps provenance lineage; no active use/call asserted."
+  }
+ ]
+}

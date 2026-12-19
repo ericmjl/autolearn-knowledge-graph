@@ -9951,7 +9951,7 @@
   "type": "Concept",
   "quote": "Automated failure attribution narrows the suspect list, not the verdict.",
   "id": "automated-failure-attribution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
@@ -9969,7 +9969,7 @@
   "type": "Concept",
   "quote": "only the manual loop, paired with replayable traces, decides which agent to improve first.",
   "id": "manual-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
@@ -9978,7 +9978,7 @@
   "type": "Concept",
   "quote": "only the manual loop, paired with replayable traces, decides which agent to improve first.",
   "id": "replayable-traces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
@@ -17089,6 +17089,105 @@
   "quote": "decay is not punishment; it is a freshness sort key",
   "id": "freshness-sort-key",
   "how": "alias"
+ },
+ {
+  "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+  "kind": "evergreen",
+  "surface": "text-channel taint",
+  "type": "Concept",
+  "quote": "Text-channel taint minted at ingestion cannot see the payload that decodes into instructions later.",
+  "id": "text-channel-taint",
+  "how": "new"
+ },
+ {
+  "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+  "kind": "evergreen",
+  "surface": "decode-time provenance binding",
+  "type": "Method",
+  "quote": "Decode-time provenance binding mints an HMAC-signed Untrusted label at the concealment-reversal boundary",
+  "id": "decode-time-provenance-binding",
+  "how": "new"
+ },
+ {
+  "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+  "kind": "evergreen",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "laundering into the trusted control flow of a multi-agent MCP pipeline",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+  "kind": "evergreen",
+  "surface": "provenance lineage",
+  "type": "Concept",
+  "quote": "the MCP layer keeps the provenance lineage itself: a binding store and a per-context taint set",
+  "id": "provenance-lineage",
+  "how": "new"
+ },
+ {
+  "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+  "kind": "evergreen",
+  "surface": "per-context taint set",
+  "type": "Concept",
+  "quote": "a binding store and a per-context taint set",
+  "id": "per-context-taint-set",
+  "how": "new"
+ },
+ {
+  "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+  "kind": "evergreen",
+  "surface": "keyword scanner",
+  "type": "Method",
+  "quote": "a keyword scanner and a regex parser on 62.5% each",
+  "id": "keyword-scanner",
+  "how": "new"
+ },
+ {
+  "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+  "kind": "evergreen",
+  "surface": "regex parser",
+  "type": "Method",
+  "quote": "a keyword scanner and a regex parser on 62.5% each",
+  "id": "regex-parser",
+  "how": "new"
+ },
+ {
+  "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+  "kind": "evergreen",
+  "surface": "side channel",
+  "type": "Concept",
+  "quote": "an agent paraphrasing decoded text into free output on a side channel",
+  "id": "side-channel",
+  "how": "new"
+ },
+ {
+  "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+  "kind": "evergreen",
+  "surface": "OCR",
+  "type": "Tool",
+  "quote": "becomes an instruction only when an OCR or extractor runs",
+  "id": "ocr",
+  "how": "new"
+ },
+ {
+  "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+  "kind": "evergreen",
+  "surface": "MCP testbed",
+  "type": "Dataset",
+  "quote": "On a real MCP testbed with three carriers and 24 adaptive payloads",
+  "id": "mcp-testbed",
+  "how": "new"
+ },
+ {
+  "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
+  "kind": "evergreen",
+  "surface": "concealment-reversal boundary",
+  "type": "Concept",
+  "quote": "at the concealment-reversal boundary",
+  "id": "concealment-reversal-boundary",
+  "how": "new"
  },
  {
   "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
@@ -37545,6 +37644,105 @@
   "type": "Concept",
   "quote": "The risk concentrates in the lethal trifecta of sensitive data, untrusted content, and external communication.",
   "id": "external-communication",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+  "kind": "source-note",
+  "surface": "Cross-modal trust laundering",
+  "type": "Concept",
+  "quote": "The authors characterize cross-modal trust laundering: a steganographic instruction hidden in a benign-looking email-signature logo passes text content scanners that see only pixels",
+  "id": "cross-modal-trust-laundering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+  "kind": "source-note",
+  "surface": "Decode-time provenance binding",
+  "type": "Method",
+  "quote": "Decode-time provenance binding: the MCP layer mints an HMAC-signed Untrusted label at the concealment-reversal boundary.",
+  "id": "decode-time-provenance-binding",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "laundering into the trusted control flow of a multi-agent MCP pipeline",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+  "kind": "source-note",
+  "surface": "Keyword scanner",
+  "type": "Method",
+  "quote": "a keyword scanner and a regex parser each block only the payloads whose sensitive terms survive Unicode normalization",
+  "id": "keyword-scanner",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+  "kind": "source-note",
+  "surface": "Regex parser",
+  "type": "Method",
+  "quote": "a keyword scanner and a regex parser each block only the payloads whose sensitive terms survive Unicode normalization",
+  "id": "regex-parser",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+  "kind": "source-note",
+  "surface": "In-process taint baseline",
+  "type": "Method",
+  "quote": "an in-process taint baseline matches it within one trust domain but fails once a label crosses a compromised relay",
+  "id": "in-process-taint-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+  "kind": "source-note",
+  "surface": "Audited trusted-promotion path",
+  "type": "Method",
+  "quote": "An audited trusted-promotion path restores legitimate utility without reopening the vector.",
+  "id": "audited-trusted-promotion-path",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+  "kind": "source-note",
+  "surface": "Context taint",
+  "type": "Concept",
+  "quote": "Context taint propagates across mediated inter-agent boundaries but not out of band.",
+  "id": "context-taint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+  "kind": "source-note",
+  "surface": "Decode-set completeness",
+  "type": "Concept",
+  "quote": "Decode-set completeness is the single trade-off knob.",
+  "id": "decode-set-completeness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+  "kind": "source-note",
+  "surface": "Legitimate-task completion",
+  "type": "Metric",
+  "quote": "An audited trusted-promotion path raises legitimate-task completion from 67% to 100% without loss of protection.",
+  "id": "legitimate-task-completion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+  "kind": "source-note",
+  "surface": "ASR",
+  "type": "Metric",
+  "quote": "at 62.5% ASR each",
+  "id": "asr",
   "how": "alias"
  },
  {
@@ -97512,7 +97710,7 @@
   "type": "Method",
   "quote": "The authors introduce the Who&When dataset, failure logs from 127 multi-agent systems annotated with the responsible agent and the decisive error step, and evaluate three automated methods on it.",
   "id": "automated-methods",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",
