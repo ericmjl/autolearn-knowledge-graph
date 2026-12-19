@@ -1,0 +1,112 @@
+{
+ "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2662a20d5385d24b",
+ "extracted_at": "2026-12-19T00:24:08-05:00",
+ "prompt_tokens": 1422,
+ "completion_tokens": 5340,
+ "reasoning_tokens": 4529,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 170.0,
+ "completion_tokens_all": 5340,
+ "entities": [
+  {
+   "name": "fingerprint",
+   "type": "Concept",
+   "quote": "Bound the re-read by the fingerprint: check freshness per scope on every step"
+  },
+  {
+   "name": "autocontext",
+   "type": "Tool",
+   "quote": "In the autocontext source, that loop gains an instrument: each context file carries a stat()-only fingerprint with fresh, stale, or missing state"
+  },
+  {
+   "name": "stat()-only fingerprint",
+   "type": "Concept",
+   "quote": "each context file carries a stat()-only fingerprint with fresh, stale, or missing state"
+  },
+  {
+   "name": "semantic fingerprint",
+   "type": "Concept",
+   "quote": "A semantic fingerprint over exports, imports, and policy facts separates cosmetic edits from API-surface changes"
+  },
+  {
+   "name": "legacy 3-state mode",
+   "type": "Concept",
+   "quote": "A legacy 3-state mode stays the default for compat; the 4-state semantic mode is opt-in."
+  },
+  {
+   "name": "4-state semantic mode",
+   "type": "Concept",
+   "quote": "A legacy 3-state mode stays the default for compat; the 4-state semantic mode is opt-in."
+  },
+  {
+   "name": "lean file",
+   "type": "Concept",
+   "quote": "a lean file carries summary, decisions, constraints and subdirectory routing instead of file listings and interfaces, which live behind --full"
+  },
+  {
+   "name": "stale scope",
+   "type": "Concept",
+   "quote": "A stale scope triggers a regen of that scope, not a re-read of the whole tree"
+  },
+  {
+   "name": "re-read",
+   "type": "Concept",
+   "quote": "Bound the re-read by the fingerprint: check freshness per scope on every step"
+  },
+  {
+   "name": "freshness",
+   "type": "Concept",
+   "quote": "freshness must live in the loop"
+  }
+ ],
+ "relations": [
+  {
+   "source": "autocontext",
+   "relation": "uses",
+   "target": "stat()-only fingerprint",
+   "quote": "In the autocontext source, that loop gains an instrument: each context file carries a stat()-only fingerprint with fresh, stale, or missing state",
+   "verifier": "supported",
+   "verifier_reason": "Quote says autocontext loop gains an instrument: context files carry stat()-only fingerprint.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "freshness",
+   "relation": "depends_on",
+   "target": "fingerprint",
+   "quote": "Freshness for an agent's context rides per-scope fingerprints, so the re-read decision is narrow and evidence-driven rather than scheduled.",
+   "verifier": "supported",
+   "verifier_reason": "Freshness rides per-scope fingerprints, indicating dependence on fingerprints."
+  },
+  {
+   "source": "re-read",
+   "relation": "depends_on",
+   "target": "fingerprint",
+   "quote": "Bound the re-read by the fingerprint: check freshness per scope on every step",
+   "verifier": "supported",
+   "verifier_reason": "Re-read is explicitly bounded by the fingerprint."
+  },
+  {
+   "source": "legacy 3-state mode",
+   "relation": "contrasts_with",
+   "target": "4-state semantic mode",
+   "quote": "A legacy 3-state mode stays the default for compat; the 4-state semantic mode is opt-in.",
+   "verifier": "supported",
+   "verifier_reason": "Legacy 3-state default vs opt-in 4-state semantic mode are set as alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

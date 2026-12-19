@@ -1,0 +1,46 @@
+{
+ "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1005,
+ "completion_tokens": 599,
+ "reasoning_tokens": 417,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.6,
+ "completion_tokens_all": 599,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "autocontext",
+   "relation": "uses",
+   "target": "stat()-only fingerprint",
+   "verdict": "supported",
+   "reason": "Quote says autocontext loop gains an instrument: context files carry stat()-only fingerprint."
+  },
+  {
+   "id": 1,
+   "source": "freshness",
+   "relation": "depends_on",
+   "target": "fingerprint",
+   "verdict": "supported",
+   "reason": "Freshness rides per-scope fingerprints, indicating dependence on fingerprints."
+  },
+  {
+   "id": 2,
+   "source": "re-read",
+   "relation": "depends_on",
+   "target": "fingerprint",
+   "verdict": "supported",
+   "reason": "Re-read is explicitly bounded by the fingerprint."
+  },
+  {
+   "id": 3,
+   "source": "legacy 3-state mode",
+   "relation": "contrasts_with",
+   "target": "4-state semantic mode",
+   "verdict": "supported",
+   "reason": "Legacy 3-state default vs opt-in 4-state semantic mode are set as alternatives."
+  }
+ ]
+}

@@ -9033,7 +9033,7 @@
   "type": "Concept",
   "quote": "so the revalidation layer must turn every such change into an explicit decision instead of a silent green run",
   "id": "revalidation-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
@@ -9042,7 +9042,7 @@
   "type": "Tool",
   "quote": "According to the Elyria revalidation source, AI approval is not permanent",
   "id": "elyria",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
@@ -9051,7 +9051,7 @@
   "type": "Method",
   "quote": "a classified change with a freshness check and a routed decision, not a calendar",
   "id": "freshness-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
@@ -9069,7 +9069,7 @@
   "type": "Concept",
   "quote": "wire the revalidation triggers to the material-change sources",
   "id": "material-change-sources",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
@@ -9078,7 +9078,7 @@
   "type": "Concept",
   "quote": "not a calendar",
   "id": "calendar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
@@ -9087,7 +9087,7 @@
   "type": "Concept",
   "quote": "with an audit record preserved throughout",
   "id": "audit-record",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
@@ -9096,7 +9096,7 @@
   "type": "Concept",
   "quote": "because a critical control boundary changed",
   "id": "critical-control-boundary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
@@ -9105,7 +9105,7 @@
   "type": "Concept",
   "quote": "let the four-state decision decide what continues, stops, or gets renewed review",
   "id": "four-state-decision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
@@ -20571,6 +20571,96 @@
   "type": "Method",
   "quote": "small LoRA fine-tunes move one without moving the other",
   "id": "lora",
+  "how": "alias"
+ },
+ {
+  "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+  "kind": "evergreen",
+  "surface": "fingerprint",
+  "type": "Concept",
+  "quote": "Bound the re-read by the fingerprint: check freshness per scope on every step",
+  "id": "fingerprint",
+  "how": "new"
+ },
+ {
+  "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+  "kind": "evergreen",
+  "surface": "autocontext",
+  "type": "Tool",
+  "quote": "In the autocontext source, that loop gains an instrument: each context file carries a stat()-only fingerprint with fresh, stale, or missing state",
+  "id": "autocontext",
+  "how": "new"
+ },
+ {
+  "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+  "kind": "evergreen",
+  "surface": "stat()-only fingerprint",
+  "type": "Concept",
+  "quote": "each context file carries a stat()-only fingerprint with fresh, stale, or missing state",
+  "id": "stat--only-fingerprint",
+  "how": "new"
+ },
+ {
+  "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+  "kind": "evergreen",
+  "surface": "semantic fingerprint",
+  "type": "Concept",
+  "quote": "A semantic fingerprint over exports, imports, and policy facts separates cosmetic edits from API-surface changes",
+  "id": "semantic-fingerprint",
+  "how": "new"
+ },
+ {
+  "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+  "kind": "evergreen",
+  "surface": "legacy 3-state mode",
+  "type": "Concept",
+  "quote": "A legacy 3-state mode stays the default for compat; the 4-state semantic mode is opt-in.",
+  "id": "legacy-3-state-mode",
+  "how": "new"
+ },
+ {
+  "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+  "kind": "evergreen",
+  "surface": "4-state semantic mode",
+  "type": "Concept",
+  "quote": "A legacy 3-state mode stays the default for compat; the 4-state semantic mode is opt-in.",
+  "id": "4-state-semantic-mode",
+  "how": "new"
+ },
+ {
+  "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+  "kind": "evergreen",
+  "surface": "lean file",
+  "type": "Concept",
+  "quote": "a lean file carries summary, decisions, constraints and subdirectory routing instead of file listings and interfaces, which live behind --full",
+  "id": "lean-file",
+  "how": "new"
+ },
+ {
+  "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+  "kind": "evergreen",
+  "surface": "stale scope",
+  "type": "Concept",
+  "quote": "A stale scope triggers a regen of that scope, not a re-read of the whole tree",
+  "id": "stale-scope",
+  "how": "new"
+ },
+ {
+  "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+  "kind": "evergreen",
+  "surface": "re-read",
+  "type": "Concept",
+  "quote": "Bound the re-read by the fingerprint: check freshness per scope on every step",
+  "id": "re-read",
+  "how": "new"
+ },
+ {
+  "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+  "kind": "evergreen",
+  "surface": "freshness",
+  "type": "Concept",
+  "quote": "freshness must live in the loop",
+  "id": "freshness",
   "how": "alias"
  },
  {
@@ -57039,7 +57129,7 @@
   "type": "Tool",
   "quote": "Notes on: GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change.",
   "id": "elyria-ai-revalidation-engine",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
@@ -57048,7 +57138,7 @@
   "type": "Method",
   "quote": "GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change.",
   "id": "enterprise-ai-revalidation-reference-architecture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
@@ -57057,7 +57147,7 @@
   "type": "Concept",
   "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
   "id": "four-state-decision-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
@@ -57066,7 +57156,7 @@
   "type": "Concept",
   "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
   "id": "admit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
@@ -57084,7 +57174,7 @@
   "type": "Concept",
   "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
   "id": "revalidate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
@@ -57093,7 +57183,7 @@
   "type": "Concept",
   "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
   "id": "refuse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
@@ -57102,7 +57192,7 @@
   "type": "Method",
   "quote": "**Change-driven architecture flow.** The flow runs approved AI system, change event detected, change classified, approval freshness checked, evidence and owner review, risk and boundary evaluation, then the decision and continued use only if approval remains valid, with an audit record preserved.",
   "id": "change-driven-architecture-flow",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
@@ -57111,7 +57201,7 @@
   "type": "Concept",
   "quote": "**Eight change classes are watched.** The repository covers model, prompt, data, tool, policy, access, source, and environment changes as revalidation triggers.",
   "id": "eight-change-classes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
@@ -57120,7 +57210,7 @@
   "type": "Tool",
   "quote": "The engine sits beside the Elyria Enterprise AI Control Plane, the Agent Action Boundary, and the RAG Source Authority Gate as the change-after-approval layer.",
   "id": "elyria-enterprise-ai-control-plane",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
@@ -57129,7 +57219,7 @@
   "type": "Tool",
   "quote": "The engine sits beside the Elyria Enterprise AI Control Plane, the Agent Action Boundary, and the RAG Source Authority Gate as the change-after-approval layer.",
   "id": "agent-action-boundary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
@@ -57138,7 +57228,7 @@
   "type": "Tool",
   "quote": "The engine sits beside the Elyria Enterprise AI Control Plane, the Agent Action Boundary, and the RAG Source Authority Gate as the change-after-approval layer.",
   "id": "rag-source-authority-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt",
@@ -57229,6 +57319,168 @@
   "quote": "Default llm_evals_sampling_rate is 0.1 (10% of outputs)",
   "id": "llm_evals_sampling_rate",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "autocontext",
+  "type": "Tool",
+  "quote": "Notes on: GitHub - salehsquared/autocontext",
+  "id": "autocontext",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "salehsquared",
+  "type": "Person",
+  "quote": "Notes on: GitHub - salehsquared/autocontext",
+  "id": "salehsquared",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": ".context.yaml",
+  "type": "Tool",
+  "quote": "one .context.yaml file per directory carries a summary, key architectural decisions, constraints, and routing to child directories",
+  "id": ".context.yaml",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "coding agents",
+  "type": "Concept",
+  "quote": "a local, git-visible routing layer for coding agents",
+  "id": "coding-agents",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "fingerprints",
+  "type": "Concept",
+  "quote": "Staleness is tracked per directory with fingerprints (fresh/stale/missing)",
+  "id": "fingerprint",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "4-state semantic staleness mode",
+  "type": "Concept",
+  "quote": "a 4-state semantic staleness mode distinguishes cosmetic edits from API-surface changes",
+  "id": "4-state-semantic-staleness-mode",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "tree-sitter",
+  "type": "Tool",
+  "quote": "a tree-sitter symbol index",
+  "id": "tree-sitter",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "active verification",
+  "type": "Method",
+  "quote": "opt-in active verification (tests, typecheck, lint, coverage written back into each scope's evidence block)",
+  "id": "active-verification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "vector database",
+  "type": "Tool",
+  "quote": "rather than a framework or a vector database",
+  "id": "vector-databases",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "content fingerprint",
+  "type": "Concept",
+  "quote": "A .context.yaml carries a content fingerprint",
+  "id": "content-fingerprint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "regen --all --stale",
+  "type": "Tool",
+  "quote": "regen --all --stale regenerates only the files whose fingerprint changed",
+  "id": "regen---all---stale",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "legacy fingerprints",
+  "type": "Concept",
+  "quote": "Legacy fingerprints use stat() only, never file content.",
+  "id": "legacy-fingerprints",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "stat()",
+  "type": "Method",
+  "quote": "The documented design decision is that the fingerprint uses stat() only, not file content, for performance",
+  "id": "stat",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "semantic fingerprint",
+  "type": "Method",
+  "quote": "A semantic fingerprint over exports, imports, and policy facts distinguishes cosmetic edits from real interface changes",
+  "id": "semantic-fingerprint",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "legacy 3-state",
+  "type": "Concept",
+  "quote": "the legacy 3-state stays the default for compatibility",
+  "id": "legacy-3-state",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "context verify",
+  "type": "Tool",
+  "quote": "context verify runs the configured test/typecheck/lint/coverage commands, normalizes the output, and writes the result back into each scope's evidence block",
+  "id": "context-verify",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "evidence block",
+  "type": "Concept",
+  "quote": "context verify runs the configured test/typecheck/lint/coverage commands, normalizes the output, and writes the result back into each scope's evidence block",
+  "id": "evidence-block",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-salehsquared-autocontext",
+  "kind": "source-note",
+  "surface": "Lean mode",
+  "type": "Concept",
+  "quote": "Lean mode omits file listings, interfaces, and dependency graphs by default",
+  "id": "lean-mode",
+  "how": "new"
  },
  {
   "note": "notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts",

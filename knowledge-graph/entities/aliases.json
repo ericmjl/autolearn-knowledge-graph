@@ -19055,7 +19055,9 @@
   "vector-databases": {
    "name": "vector databases",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "vector database"
+   ],
    "status": "auto"
   },
   "prompt-stuffing": {
@@ -49653,6 +49655,134 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "fingerprint": {
+   "name": "fingerprint",
+   "type": "Concept",
+   "aliases": [
+    "fingerprints"
+   ],
+   "status": "auto"
+  },
+  "autocontext": {
+   "name": "autocontext",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stat--only-fingerprint": {
+   "name": "stat()-only fingerprint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-fingerprint": {
+   "name": "semantic fingerprint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "legacy-3-state-mode": {
+   "name": "legacy 3-state mode",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "4-state-semantic-mode": {
+   "name": "4-state semantic mode",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lean-file": {
+   "name": "lean file",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-scope": {
+   "name": "stale scope",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-read": {
+   "name": "re-read",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "salehsquared": {
+   "name": "salehsquared",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  ".context.yaml": {
+   "name": ".context.yaml",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "4-state-semantic-staleness-mode": {
+   "name": "4-state semantic staleness mode",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "active-verification": {
+   "name": "active verification",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "content-fingerprint": {
+   "name": "content fingerprint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regen---all---stale": {
+   "name": "regen --all --stale",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "legacy-fingerprints": {
+   "name": "legacy fingerprints",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stat": {
+   "name": "stat()",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "legacy-3-state": {
+   "name": "legacy 3-state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-verify": {
+   "name": "context verify",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-block": {
+   "name": "evidence block",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lean-mode": {
+   "name": "Lean mode",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -74518,6 +74648,116 @@
    "string": 0.818,
    "cosine": 0.913,
    "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fingerprint",
+   "b": "Fingerprinting",
+   "b_id": "fingerprinting",
+   "string": 0.88,
+   "cosine": 0.939,
+   "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic fingerprint",
+   "b": "theme fingerprint",
+   "b_id": "theme-fingerprint",
+   "string": 0.757,
+   "cosine": 0.787,
+   "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stale scope",
+   "b": "stale pages",
+   "b_id": "stale-pages",
+   "string": 0.762,
+   "cosine": 0.79,
+   "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-read",
+   "b": "true reward",
+   "b_id": "true-reward",
+   "string": 0.778,
+   "cosine": 0.581,
+   "note": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "4-state semantic staleness mode",
+   "b": "4-state semantic mode",
+   "b_id": "4-state-semantic-mode",
+   "string": 0.808,
+   "cosine": 0.884,
+   "note": "notes-on-github-salehsquared-autocontext",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "active verification",
+   "b": "Agentic Verification",
+   "b_id": "agentic-verification",
+   "string": 0.821,
+   "cosine": 0.794,
+   "note": "notes-on-github-salehsquared-autocontext",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "content fingerprint",
+   "b": "index fingerprint",
+   "b_id": "index-fingerprint",
+   "string": 0.778,
+   "cosine": 0.822,
+   "note": "notes-on-github-salehsquared-autocontext",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "legacy fingerprints",
+   "b": "semantic fingerprint",
+   "b_id": "semantic-fingerprint",
+   "string": 0.789,
+   "cosine": 0.73,
+   "note": "notes-on-github-salehsquared-autocontext",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stat()",
+   "b": "/status",
+   "b_id": "status",
+   "string": 0.889,
+   "cosine": 0.802,
+   "note": "notes-on-github-salehsquared-autocontext",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "legacy 3-state",
+   "b": "legacy 3-state mode",
+   "b_id": "legacy-3-state-mode",
+   "string": 0.848,
+   "cosine": 0.908,
+   "note": "notes-on-github-salehsquared-autocontext",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Lean mode",
+   "b": "plan mode",
+   "b_id": "plan-mode",
+   "string": 0.889,
+   "cosine": 0.788,
+   "note": "notes-on-github-salehsquared-autocontext",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

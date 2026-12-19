@@ -1,0 +1,189 @@
+{
+ "note": "notes-on-github-salehsquared-autocontext",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "bdf3b5d00364ccba",
+ "extracted_at": "2026-12-19T00:32:39-05:00",
+ "seconds": 674.4,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 9416,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "autocontext",
+   "type": "Tool",
+   "quote": "Notes on: GitHub - salehsquared/autocontext"
+  },
+  {
+   "name": "salehsquared",
+   "type": "Person",
+   "quote": "Notes on: GitHub - salehsquared/autocontext"
+  },
+  {
+   "name": ".context.yaml",
+   "type": "Tool",
+   "quote": "one .context.yaml file per directory carries a summary, key architectural decisions, constraints, and routing to child directories"
+  },
+  {
+   "name": "coding agents",
+   "type": "Concept",
+   "quote": "a local, git-visible routing layer for coding agents"
+  },
+  {
+   "name": "fingerprints",
+   "type": "Concept",
+   "quote": "Staleness is tracked per directory with fingerprints (fresh/stale/missing)"
+  },
+  {
+   "name": "4-state semantic staleness mode",
+   "type": "Concept",
+   "quote": "a 4-state semantic staleness mode distinguishes cosmetic edits from API-surface changes"
+  },
+  {
+   "name": "tree-sitter",
+   "type": "Tool",
+   "quote": "a tree-sitter symbol index"
+  },
+  {
+   "name": "active verification",
+   "type": "Method",
+   "quote": "opt-in active verification (tests, typecheck, lint, coverage written back into each scope's evidence block)"
+  },
+  {
+   "name": "vector database",
+   "type": "Tool",
+   "quote": "rather than a framework or a vector database"
+  },
+  {
+   "name": "content fingerprint",
+   "type": "Concept",
+   "quote": "A .context.yaml carries a content fingerprint"
+  },
+  {
+   "name": "regen --all --stale",
+   "type": "Tool",
+   "quote": "regen --all --stale regenerates only the files whose fingerprint changed"
+  },
+  {
+   "name": "legacy fingerprints",
+   "type": "Concept",
+   "quote": "Legacy fingerprints use stat() only, never file content."
+  },
+  {
+   "name": "stat()",
+   "type": "Method",
+   "quote": "The documented design decision is that the fingerprint uses stat() only, not file content, for performance"
+  },
+  {
+   "name": "semantic fingerprint",
+   "type": "Method",
+   "quote": "A semantic fingerprint over exports, imports, and policy facts distinguishes cosmetic edits from real interface changes"
+  },
+  {
+   "name": "legacy 3-state",
+   "type": "Concept",
+   "quote": "the legacy 3-state stays the default for compatibility"
+  },
+  {
+   "name": "context verify",
+   "type": "Tool",
+   "quote": "context verify runs the configured test/typecheck/lint/coverage commands, normalizes the output, and writes the result back into each scope's evidence block"
+  },
+  {
+   "name": "evidence block",
+   "type": "Concept",
+   "quote": "context verify runs the configured test/typecheck/lint/coverage commands, normalizes the output, and writes the result back into each scope's evidence block"
+  },
+  {
+   "name": "Lean mode",
+   "type": "Concept",
+   "quote": "Lean mode omits file listings, interfaces, and dependency graphs by default"
+  }
+ ],
+ "relations": [
+  {
+   "source": "autocontext",
+   "relation": "uses",
+   "target": ".context.yaml",
+   "quote": "This README for the autocontext tool describes a local, git-visible routing layer for coding agents: one .context.yaml file per directory carries a summary",
+   "verifier": "supported",
+   "verifier_reason": "README describes autocontext routing layer built around .context.yaml files.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": ".context.yaml",
+   "relation": "part_of",
+   "target": "autocontext",
+   "quote": "This README for the autocontext tool describes a local, git-visible routing layer for coding agents: one .context.yaml file per directory carries a summary",
+   "verifier": "supported",
+   "verifier_reason": "One .context.yaml per directory is part of autocontext's routing layer."
+  },
+  {
+   "source": "regen --all --stale",
+   "relation": "uses",
+   "target": "content fingerprint",
+   "quote": "A .context.yaml carries a content fingerprint; context status flags directories as fresh, stale (files changed), or missing, and regen --all --stale regenerates only the files whose fingerprint changed.",
+   "verifier": "supported",
+   "verifier_reason": "regen --all --stale regenerates files whose fingerprint changed.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "legacy fingerprints",
+   "relation": "uses",
+   "target": "stat()",
+   "quote": "Legacy fingerprints use stat() only, never file content.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says legacy fingerprints use stat() only.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "semantic fingerprint",
+   "relation": "contrasts_with",
+   "target": "legacy 3-state",
+   "quote": "A semantic fingerprint over exports, imports, and policy facts distinguishes cosmetic edits from real interface changes; the legacy 3-state stays the default for compatibility.",
+   "verifier": "supported",
+   "verifier_reason": "Semantic fingerprint contrasts with legacy 3-state default."
+  },
+  {
+   "source": "context verify",
+   "relation": "uses",
+   "target": "evidence block",
+   "quote": "context verify runs the configured test/typecheck/lint/coverage commands, normalizes the output, and writes the result back into each scope's evidence block",
+   "verifier": "supported",
+   "verifier_reason": "context verify writes results into each scope's evidence block.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 20,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "coding agents",
+   "relation": "uses",
+   "target": "autocontext",
+   "quote": "This README for the autocontext tool describes a local, git-visible routing layer for coding agents",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says autocontext is for coding agents, not that agents use it."
+  },
+  {
+   "source": ".context.yaml",
+   "relation": "uses",
+   "target": "content fingerprint",
+   "quote": "A .context.yaml carries a content fingerprint",
+   "verifier": "co_mention",
+   "verifier_reason": ".context.yaml carries a fingerprint; carrying is not using."
+  }
+ ]
+}

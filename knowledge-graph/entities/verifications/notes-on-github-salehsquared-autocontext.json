@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-github-salehsquared-autocontext",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1177,
+ "completion_tokens": 1051,
+ "reasoning_tokens": 732,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.0,
+ "completion_tokens_all": 1051,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "autocontext",
+   "relation": "uses",
+   "target": ".context.yaml",
+   "verdict": "supported",
+   "reason": "README describes autocontext routing layer built around .context.yaml files."
+  },
+  {
+   "id": 1,
+   "source": "coding agents",
+   "relation": "uses",
+   "target": "autocontext",
+   "verdict": "co_mention",
+   "reason": "Quote says autocontext is for coding agents, not that agents use it."
+  },
+  {
+   "id": 2,
+   "source": ".context.yaml",
+   "relation": "part_of",
+   "target": "autocontext",
+   "verdict": "supported",
+   "reason": "One .context.yaml per directory is part of autocontext's routing layer."
+  },
+  {
+   "id": 3,
+   "source": ".context.yaml",
+   "relation": "uses",
+   "target": "content fingerprint",
+   "verdict": "co_mention",
+   "reason": ".context.yaml carries a fingerprint; carrying is not using."
+  },
+  {
+   "id": 4,
+   "source": "regen --all --stale",
+   "relation": "uses",
+   "target": "content fingerprint",
+   "verdict": "supported",
+   "reason": "regen --all --stale regenerates files whose fingerprint changed."
+  },
+  {
+   "id": 5,
+   "source": "legacy fingerprints",
+   "relation": "uses",
+   "target": "stat()",
+   "verdict": "supported",
+   "reason": "Quote explicitly says legacy fingerprints use stat() only."
+  },
+  {
+   "id": 6,
+   "source": "semantic fingerprint",
+   "relation": "contrasts_with",
+   "target": "legacy 3-state",
+   "verdict": "supported",
+   "reason": "Semantic fingerprint contrasts with legacy 3-state default."
+  },
+  {
+   "id": 7,
+   "source": "context verify",
+   "relation": "uses",
+   "target": "evidence block",
+   "verdict": "supported",
+   "reason": "context verify writes results into each scope's evidence block."
+  }
+ ]
+}
