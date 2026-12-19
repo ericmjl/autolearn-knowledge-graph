@@ -1,0 +1,129 @@
+{
+ "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4241ab74cbe75ec9",
+ "extracted_at": "2026-12-18T23:18:46-05:00",
+ "prompt_tokens": 1510,
+ "completion_tokens": 6258,
+ "reasoning_tokens": 4809,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 202.7,
+ "completion_tokens_all": 6258,
+ "entities": [
+  {
+   "name": "elyria-ai-revalidation-engine",
+   "type": "Tool",
+   "quote": "Notes on: GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change."
+  },
+  {
+   "name": "Enterprise AI revalidation reference architecture",
+   "type": "Method",
+   "quote": "GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change."
+  },
+  {
+   "name": "four-state decision model",
+   "type": "Concept",
+   "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed."
+  },
+  {
+   "name": "ADMIT",
+   "type": "Concept",
+   "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed."
+  },
+  {
+   "name": "HOLD",
+   "type": "Concept",
+   "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed."
+  },
+  {
+   "name": "REVALIDATE",
+   "type": "Concept",
+   "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed."
+  },
+  {
+   "name": "REFUSE",
+   "type": "Concept",
+   "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed."
+  },
+  {
+   "name": "change-driven architecture flow",
+   "type": "Method",
+   "quote": "**Change-driven architecture flow.** The flow runs approved AI system, change event detected, change classified, approval freshness checked, evidence and owner review, risk and boundary evaluation, then the decision and continued use only if approval remains valid, with an audit record preserved."
+  },
+  {
+   "name": "eight change classes",
+   "type": "Concept",
+   "quote": "**Eight change classes are watched.** The repository covers model, prompt, data, tool, policy, access, source, and environment changes as revalidation triggers."
+  },
+  {
+   "name": "Elyria Enterprise AI Control Plane",
+   "type": "Tool",
+   "quote": "The engine sits beside the Elyria Enterprise AI Control Plane, the Agent Action Boundary, and the RAG Source Authority Gate as the change-after-approval layer."
+  },
+  {
+   "name": "Agent Action Boundary",
+   "type": "Tool",
+   "quote": "The engine sits beside the Elyria Enterprise AI Control Plane, the Agent Action Boundary, and the RAG Source Authority Gate as the change-after-approval layer."
+  },
+  {
+   "name": "RAG Source Authority Gate",
+   "type": "Tool",
+   "quote": "The engine sits beside the Elyria Enterprise AI Control Plane, the Agent Action Boundary, and the RAG Source Authority Gate as the change-after-approval layer."
+  }
+ ],
+ "relations": [
+  {
+   "source": "ADMIT",
+   "relation": "part_of",
+   "target": "four-state decision model",
+   "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists ADMIT as one of four states in the four-state decision model."
+  },
+  {
+   "source": "HOLD",
+   "relation": "part_of",
+   "target": "four-state decision model",
+   "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists HOLD as one of four states in the four-state decision model."
+  },
+  {
+   "source": "REVALIDATE",
+   "relation": "part_of",
+   "target": "four-state decision model",
+   "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists REVALIDATE as one of four states in the four-state decision model."
+  },
+  {
+   "source": "REFUSE",
+   "relation": "part_of",
+   "target": "four-state decision model",
+   "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists REFUSE as one of four states in the four-state decision model."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "elyria-ai-revalidation-engine",
+   "relation": "uses",
+   "target": "Enterprise AI revalidation reference architecture",
+   "quote": "GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote describes the repo as the reference architecture, not as using it."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1008,
+ "completion_tokens": 566,
+ "reasoning_tokens": 403,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.8,
+ "completion_tokens_all": 566,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "revalidation layer",
+   "relation": "uses",
+   "target": "material change",
+   "verdict": "supported",
+   "reason": "Quote says revalidation layer turns every material change into an explicit decision."
+  },
+  {
+   "id": 1,
+   "source": "Elyria",
+   "relation": "uses",
+   "target": "freshness check",
+   "verdict": "supported",
+   "reason": "Elyria source adds a classified change with a freshness check."
+  },
+  {
+   "id": 2,
+   "source": "revalidation triggers",
+   "relation": "depends_on",
+   "target": "material-change sources",
+   "verdict": "supported",
+   "reason": "Quote says wire revalidation triggers to material-change sources."
+  },
+  {
+   "id": 3,
+   "source": "Elyria",
+   "relation": "contrasts_with",
+   "target": "calendar",
+   "verdict": "supported",
+   "reason": "Quote contrasts Elyria mechanism with \"not a calendar.\""
+  }
+ ]
+}

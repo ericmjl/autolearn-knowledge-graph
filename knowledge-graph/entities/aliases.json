@@ -49105,7 +49105,9 @@
   "material-changes": {
    "name": "material changes",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "material change"
+   ],
    "status": "auto"
   },
   "evidence-packages": {
@@ -49535,6 +49537,120 @@
   "glad": {
    "name": "GLAD",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "revalidation-layer": {
+   "name": "revalidation layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "elyria": {
+   "name": "Elyria",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "freshness-check": {
+   "name": "freshness check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "material-change-sources": {
+   "name": "material-change sources",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calendar": {
+   "name": "calendar",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "audit-record": {
+   "name": "audit record",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "critical-control-boundary": {
+   "name": "critical control boundary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-state-decision": {
+   "name": "four-state decision",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "elyria-ai-revalidation-engine": {
+   "name": "elyria-ai-revalidation-engine",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "enterprise-ai-revalidation-reference-architecture": {
+   "name": "Enterprise AI revalidation reference architecture",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-state-decision-model": {
+   "name": "four-state decision model",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "admit": {
+   "name": "ADMIT",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "revalidate": {
+   "name": "REVALIDATE",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refuse": {
+   "name": "REFUSE",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "change-driven-architecture-flow": {
+   "name": "change-driven architecture flow",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eight-change-classes": {
+   "name": "eight change classes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "elyria-enterprise-ai-control-plane": {
+   "name": "Elyria Enterprise AI Control Plane",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-action-boundary": {
+   "name": "Agent Action Boundary",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rag-source-authority-gate": {
+   "name": "RAG Source Authority Gate",
+   "type": "Tool",
    "aliases": [],
    "status": "auto"
   }
@@ -74332,6 +74448,76 @@
    "string": 0.789,
    "cosine": 0.879,
    "note": "environment-grounded-lookahead-distills-search-into-foresight",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "revalidation layer",
+   "b": "revalidation",
+   "b_id": "revalidation",
+   "string": 0.8,
+   "cosine": 0.871,
+   "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "freshness check",
+   "b": "Freshness",
+   "b_id": "freshness",
+   "string": 0.75,
+   "cosine": 0.886,
+   "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "material-change sources",
+   "b": "material changes",
+   "b_id": "material-changes",
+   "string": 0.811,
+   "cosine": 0.885,
+   "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calendar",
+   "b": "calendar date",
+   "b_id": "calendar-date",
+   "string": 0.762,
+   "cosine": 0.935,
+   "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "four-state decision model",
+   "b": "four-state decision",
+   "b_id": "four-state-decision",
+   "string": 0.864,
+   "cosine": 0.897,
+   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ADMIT",
+   "b": "audit",
+   "b_id": "audit",
+   "string": 0.8,
+   "cosine": 0.767,
+   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "REVALIDATE",
+   "b": "revalidation",
+   "b_id": "revalidation",
+   "string": 0.818,
+   "cosine": 0.913,
+   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

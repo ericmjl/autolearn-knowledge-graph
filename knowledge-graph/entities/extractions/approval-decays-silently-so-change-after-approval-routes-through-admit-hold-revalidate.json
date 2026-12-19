@@ -1,0 +1,114 @@
+{
+ "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "448678975fd441bf",
+ "extracted_at": "2026-12-18T23:17:55-05:00",
+ "prompt_tokens": 1477,
+ "completion_tokens": 4316,
+ "reasoning_tokens": 3594,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 151.7,
+ "completion_tokens_all": 4316,
+ "entities": [
+  {
+   "name": "material change",
+   "type": "Concept",
+   "quote": "An approved AI system decays the moment a material change lands in the model, prompt, tool permissions, or environment"
+  },
+  {
+   "name": "revalidation layer",
+   "type": "Concept",
+   "quote": "so the revalidation layer must turn every such change into an explicit decision instead of a silent green run"
+  },
+  {
+   "name": "Elyria",
+   "type": "Tool",
+   "quote": "According to the Elyria revalidation source, AI approval is not permanent"
+  },
+  {
+   "name": "freshness check",
+   "type": "Method",
+   "quote": "a classified change with a freshness check and a routed decision, not a calendar"
+  },
+  {
+   "name": "revalidation triggers",
+   "type": "Method",
+   "quote": "wire the revalidation triggers to the material-change sources"
+  },
+  {
+   "name": "material-change sources",
+   "type": "Concept",
+   "quote": "wire the revalidation triggers to the material-change sources"
+  },
+  {
+   "name": "calendar",
+   "type": "Concept",
+   "quote": "not a calendar"
+  },
+  {
+   "name": "audit record",
+   "type": "Concept",
+   "quote": "with an audit record preserved throughout"
+  },
+  {
+   "name": "critical control boundary",
+   "type": "Concept",
+   "quote": "because a critical control boundary changed"
+  },
+  {
+   "name": "four-state decision",
+   "type": "Concept",
+   "quote": "let the four-state decision decide what continues, stops, or gets renewed review"
+  }
+ ],
+ "relations": [
+  {
+   "source": "revalidation layer",
+   "relation": "uses",
+   "target": "material change",
+   "quote": "An approved AI system decays the moment a material change lands in the model, prompt, tool permissions, or environment, so the revalidation layer must turn every such change into an explicit decision instead of a silent green run.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says revalidation layer turns every material change into an explicit decision.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Elyria",
+   "relation": "uses",
+   "target": "freshness check",
+   "quote": "The Elyria source adds the mechanism on the other side: a classified change with a freshness check and a routed decision, not a calendar.",
+   "verifier": "supported",
+   "verifier_reason": "Elyria source adds a classified change with a freshness check.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "revalidation triggers",
+   "relation": "depends_on",
+   "target": "material-change sources",
+   "quote": "wire the revalidation triggers to the material-change sources",
+   "verifier": "supported",
+   "verifier_reason": "Quote says wire revalidation triggers to material-change sources."
+  },
+  {
+   "source": "Elyria",
+   "relation": "contrasts_with",
+   "target": "calendar",
+   "quote": "The Elyria source adds the mechanism on the other side: a classified change with a freshness check and a routed decision, not a calendar.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Elyria mechanism with \"not a calendar.\""
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

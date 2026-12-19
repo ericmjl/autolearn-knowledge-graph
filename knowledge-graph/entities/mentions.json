@@ -9018,6 +9018,96 @@
   "how": "alias"
  },
  {
+  "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+  "kind": "evergreen",
+  "surface": "material change",
+  "type": "Concept",
+  "quote": "An approved AI system decays the moment a material change lands in the model, prompt, tool permissions, or environment",
+  "id": "material-changes",
+  "how": "alias"
+ },
+ {
+  "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+  "kind": "evergreen",
+  "surface": "revalidation layer",
+  "type": "Concept",
+  "quote": "so the revalidation layer must turn every such change into an explicit decision instead of a silent green run",
+  "id": "revalidation-layer",
+  "how": "new"
+ },
+ {
+  "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+  "kind": "evergreen",
+  "surface": "Elyria",
+  "type": "Tool",
+  "quote": "According to the Elyria revalidation source, AI approval is not permanent",
+  "id": "elyria",
+  "how": "new"
+ },
+ {
+  "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+  "kind": "evergreen",
+  "surface": "freshness check",
+  "type": "Method",
+  "quote": "a classified change with a freshness check and a routed decision, not a calendar",
+  "id": "freshness-check",
+  "how": "new"
+ },
+ {
+  "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+  "kind": "evergreen",
+  "surface": "revalidation triggers",
+  "type": "Method",
+  "quote": "wire the revalidation triggers to the material-change sources",
+  "id": "revalidation-triggers",
+  "how": "alias"
+ },
+ {
+  "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+  "kind": "evergreen",
+  "surface": "material-change sources",
+  "type": "Concept",
+  "quote": "wire the revalidation triggers to the material-change sources",
+  "id": "material-change-sources",
+  "how": "new"
+ },
+ {
+  "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+  "kind": "evergreen",
+  "surface": "calendar",
+  "type": "Concept",
+  "quote": "not a calendar",
+  "id": "calendar",
+  "how": "new"
+ },
+ {
+  "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+  "kind": "evergreen",
+  "surface": "audit record",
+  "type": "Concept",
+  "quote": "with an audit record preserved throughout",
+  "id": "audit-record",
+  "how": "new"
+ },
+ {
+  "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+  "kind": "evergreen",
+  "surface": "critical control boundary",
+  "type": "Concept",
+  "quote": "because a critical control boundary changed",
+  "id": "critical-control-boundary",
+  "how": "new"
+ },
+ {
+  "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+  "kind": "evergreen",
+  "surface": "four-state decision",
+  "type": "Concept",
+  "quote": "let the four-state decision decide what continues, stops, or gets renewed review",
+  "id": "four-state-decision",
+  "how": "new"
+ },
+ {
   "note": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
   "kind": "evergreen",
   "surface": "Agentic Misalignment",
@@ -18474,7 +18564,7 @@
   "type": "Concept",
   "quote": "Environment-grounded lookahead lets a small model imitate deliberate multi-path search without paying inference-time search costs.",
   "id": "environment-grounded-lookahead",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "environment-grounded-lookahead-distills-search-into-foresight",
@@ -18528,7 +18618,7 @@
   "type": "Tool",
   "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces.",
   "id": "qwen3-4b-instruct",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "environment-grounded-lookahead-distills-search-into-foresight",
@@ -18537,7 +18627,7 @@
   "type": "Tool",
   "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces.",
   "id": "claude-sonnet-4.5",
-  "how": "auto-merge string=1.00 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "environment-grounded-lookahead-distills-search-into-foresight",
@@ -18546,7 +18636,7 @@
   "type": "Dataset",
   "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces.",
   "id": "2048",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "environment-grounded-lookahead-distills-search-into-foresight",
@@ -18555,7 +18645,7 @@
   "type": "Dataset",
   "quote": "On 2048 (stochastic) and Sokoban (deterministic), the GLAD-trained 4B Qwen3-4B-Instruct beats larger open-source baselines, rivals Claude-4.5-Sonnet, and generalizes to unseen grid sizes and modified action spaces.",
   "id": "sokoban",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "environment-grounded-lookahead-distills-search-into-foresight",
@@ -18564,7 +18654,7 @@
   "type": "Method",
   "quote": "In the ProAct source, MC-Critic replaces the neural critic with parameter-free value estimates computed from Monte Carlo rollouts under a lightweight random policy.",
   "id": "mc-critic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "environment-grounded-lookahead-distills-search-into-foresight",
@@ -56943,6 +57033,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+  "kind": "source-note",
+  "surface": "elyria-ai-revalidation-engine",
+  "type": "Tool",
+  "quote": "Notes on: GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change.",
+  "id": "elyria-ai-revalidation-engine",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+  "kind": "source-note",
+  "surface": "Enterprise AI revalidation reference architecture",
+  "type": "Method",
+  "quote": "GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change.",
+  "id": "enterprise-ai-revalidation-reference-architecture",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+  "kind": "source-note",
+  "surface": "four-state decision model",
+  "type": "Concept",
+  "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
+  "id": "four-state-decision-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+  "kind": "source-note",
+  "surface": "ADMIT",
+  "type": "Concept",
+  "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
+  "id": "admit",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+  "kind": "source-note",
+  "surface": "HOLD",
+  "type": "Concept",
+  "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
+  "id": "hold",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+  "kind": "source-note",
+  "surface": "REVALIDATE",
+  "type": "Concept",
+  "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
+  "id": "revalidate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+  "kind": "source-note",
+  "surface": "REFUSE",
+  "type": "Concept",
+  "quote": "**Four-state decision model.** ADMIT means prior approval remains valid; HOLD means change evidence is incomplete; REVALIDATE means the change invalidates prior approval and requires renewed review; REFUSE means continued use must stop because a critical control boundary changed.",
+  "id": "refuse",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+  "kind": "source-note",
+  "surface": "change-driven architecture flow",
+  "type": "Method",
+  "quote": "**Change-driven architecture flow.** The flow runs approved AI system, change event detected, change classified, approval freshness checked, evidence and owner review, risk and boundary evaluation, then the decision and continued use only if approval remains valid, with an audit record preserved.",
+  "id": "change-driven-architecture-flow",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+  "kind": "source-note",
+  "surface": "eight change classes",
+  "type": "Concept",
+  "quote": "**Eight change classes are watched.** The repository covers model, prompt, data, tool, policy, access, source, and environment changes as revalidation triggers.",
+  "id": "eight-change-classes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+  "kind": "source-note",
+  "surface": "Elyria Enterprise AI Control Plane",
+  "type": "Tool",
+  "quote": "The engine sits beside the Elyria Enterprise AI Control Plane, the Agent Action Boundary, and the RAG Source Authority Gate as the change-after-approval layer.",
+  "id": "elyria-enterprise-ai-control-plane",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+  "kind": "source-note",
+  "surface": "Agent Action Boundary",
+  "type": "Tool",
+  "quote": "The engine sits beside the Elyria Enterprise AI Control Plane, the Agent Action Boundary, and the RAG Source Authority Gate as the change-after-approval layer.",
+  "id": "agent-action-boundary",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+  "kind": "source-note",
+  "surface": "RAG Source Authority Gate",
+  "type": "Tool",
+  "quote": "The engine sits beside the Elyria Enterprise AI Control Plane, the Agent Action Boundary, and the RAG Source Authority Gate as the change-after-approval layer.",
+  "id": "rag-source-authority-gate",
+  "how": "new"
+ },
+ {
   "note": "notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt",
   "kind": "source-note",
   "surface": "dbt-llm-evals",
@@ -78207,7 +78405,7 @@
   "type": "Paper",
   "quote": "ProAct is a two-stage training framework that teaches LLM agents accurate lookahead reasoning for long-horizon planning in interactive environments.",
   "id": "proact",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",
@@ -78216,7 +78414,7 @@
   "type": "Method",
   "quote": "GLAD compresses MCTS search trees into causal reasoning chains.",
   "id": "glad",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-proact-agentic-lookahead-in-interactive-environments",

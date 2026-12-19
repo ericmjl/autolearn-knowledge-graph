@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1193,
+ "completion_tokens": 574,
+ "reasoning_tokens": 357,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 574,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ADMIT",
+   "relation": "part_of",
+   "target": "four-state decision model",
+   "verdict": "supported",
+   "reason": "Quote lists ADMIT as one of four states in the four-state decision model."
+  },
+  {
+   "id": 1,
+   "source": "HOLD",
+   "relation": "part_of",
+   "target": "four-state decision model",
+   "verdict": "supported",
+   "reason": "Quote lists HOLD as one of four states in the four-state decision model."
+  },
+  {
+   "id": 2,
+   "source": "REVALIDATE",
+   "relation": "part_of",
+   "target": "four-state decision model",
+   "verdict": "supported",
+   "reason": "Quote lists REVALIDATE as one of four states in the four-state decision model."
+  },
+  {
+   "id": 3,
+   "source": "REFUSE",
+   "relation": "part_of",
+   "target": "four-state decision model",
+   "verdict": "supported",
+   "reason": "Quote lists REFUSE as one of four states in the four-state decision model."
+  },
+  {
+   "id": 4,
+   "source": "elyria-ai-revalidation-engine",
+   "relation": "uses",
+   "target": "Enterprise AI revalidation reference architecture",
+   "verdict": "co_mention",
+   "reason": "Quote describes the repo as the reference architecture, not as using it."
+  }
+ ]
+}
