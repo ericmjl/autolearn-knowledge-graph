@@ -573,6 +573,13 @@
   "publication": "Divinci AI",
   "date": "2026-05-26"
  },
+ "autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven": {
+  "title": "Autonomous Action Runtime Management (AARM): A System Specification for Securing AI-Driven Actions at Runtime",
+  "url": "https://arxiv.org/html/2602.09433",
+  "authors": "Herman Errico Affiliation Independent Researcher, IEEE Member San Francisco, CA, USA herman dev",
+  "publication": "arXiv",
+  "date": "2025-01-15"
+ },
  "autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap": {
   "title": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
   "url": "https://arxiv.org/html/2608.05179",
