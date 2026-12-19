@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1309,
+ "completion_tokens": 1203,
+ "reasoning_tokens": 791,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.6,
+ "completion_tokens_all": 1203,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CRG",
+   "relation": "evaluated_on",
+   "target": "Natural Questions",
+   "verdict": "supported",
+   "reason": "CRG ensemble reaches coverage/FPR on synthetic Natural Questions."
+  },
+  {
+   "id": 1,
+   "source": "CRG",
+   "relation": "evaluated_on",
+   "target": "HaluEval",
+   "verdict": "supported",
+   "reason": "CRG FPR rises to 100% on HaluEval, indicating evaluation there."
+  },
+  {
+   "id": 2,
+   "source": "DeBERTa-v3-large",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "DeBERTa-v3-large achieves inverted AUC 0.81."
+  },
+  {
+   "id": 3,
+   "source": "DeBERTa-v3-large",
+   "relation": "evaluated_on",
+   "target": "HaluEval",
+   "verdict": "supported",
+   "reason": "DeBERTa-v3-large result is reported on HaluEval."
+  },
+  {
+   "id": 4,
+   "source": "GPT-4o-mini",
+   "relation": "evaluated_on",
+   "target": "HaluEval",
+   "verdict": "supported",
+   "reason": "GPT-4o-mini judge tested on a 200-sample HaluEval subset."
+  },
+  {
+   "id": 5,
+   "source": "GPT-4o-mini",
+   "relation": "measured_by",
+   "target": "FPR",
+   "verdict": "supported",
+   "reason": "GPT-4o-mini judge reaches 7% FPR."
+  },
+  {
+   "id": 6,
+   "source": "CRG",
+   "relation": "measured_by",
+   "target": "FPR",
+   "verdict": "supported",
+   "reason": "CRG ensemble is reported with FPR values."
+  },
+  {
+   "id": 7,
+   "source": "Split Conformal Prediction",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "co_mention",
+   "reason": "Quote states coverage guarantees, not measurement by coverage."
+  },
+  {
+   "id": 8,
+   "source": "Embedding methods",
+   "relation": "contrasts_with",
+   "target": "GPT-4o-mini",
+   "verdict": "supported",
+   "reason": "Embedding methods are contrasted as faster/cheaper than GPT-4o-mini judges."
+  },
+  {
+   "id": 9,
+   "source": "Semantic Illusion",
+   "relation": "depends_on",
+   "target": "RLHF",
+   "verdict": "supported",
+   "reason": "RLHF creates the Semantic Illusion, implying dependence on RLHF."
+  }
+ ]
+}

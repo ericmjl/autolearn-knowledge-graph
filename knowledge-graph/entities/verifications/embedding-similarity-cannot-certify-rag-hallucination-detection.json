@@ -1,0 +1,54 @@
+{
+ "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1076,
+ "completion_tokens": 682,
+ "reasoning_tokens": 481,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.7,
+ "completion_tokens_all": 682,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "semantic similarity",
+   "relation": "contrasts_with",
+   "target": "GPT-4o-mini",
+   "verdict": "supported",
+   "reason": "Quote contrasts semantic similarity with a GPT-4o-mini judge."
+  },
+  {
+   "id": 1,
+   "source": "GPT-4o-mini",
+   "relation": "measured_by",
+   "target": "FPR",
+   "verdict": "supported",
+   "reason": "Quote says the judge reaches 7% FPR."
+  },
+  {
+   "id": 2,
+   "source": "learned combiner",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote says the combiner improves AUC from 0.81 to 0.83."
+  },
+  {
+   "id": 3,
+   "source": "two-tier discipline",
+   "relation": "uses",
+   "target": "Split Conformal Prediction",
+   "verdict": "supported",
+   "reason": "Quote says the discipline calibrates with Split Conformal Prediction."
+  },
+  {
+   "id": 4,
+   "source": "embedding and token-level check",
+   "relation": "part_of",
+   "target": "two-tier discipline",
+   "verdict": "supported",
+   "reason": "Quote makes the check a fast first pass within the discipline."
+  }
+ ]
+}

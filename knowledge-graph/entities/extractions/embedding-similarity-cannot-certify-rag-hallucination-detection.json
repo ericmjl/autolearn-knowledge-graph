@@ -1,0 +1,130 @@
+{
+ "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6644401998e112d5",
+ "extracted_at": "2026-12-19T05:23:16-05:00",
+ "prompt_tokens": 1515,
+ "completion_tokens": 5367,
+ "reasoning_tokens": 4455,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 437.1,
+ "completion_tokens_all": 17367,
+ "entities": [
+  {
+   "name": "RAG hallucination detection",
+   "type": "Concept",
+   "quote": "Embedding similarity cannot certify RAG hallucination detection"
+  },
+  {
+   "name": "semantic similarity",
+   "type": "Concept",
+   "quote": "semantic similarity, the cheap layer, cannot be trusted for safety"
+  },
+  {
+   "name": "embedding and token-level check",
+   "type": "Method",
+   "quote": "keep the embedding and token-level check as a fast first pass"
+  },
+  {
+   "name": "Split Conformal Prediction",
+   "type": "Method",
+   "quote": "Split Conformal Prediction converts any detector into decision sets with finite-sample coverage"
+  },
+  {
+   "name": "GPT-4o-mini",
+   "type": "Tool",
+   "quote": "a GPT-4o-mini judge reaches 7% FPR"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "A learned combiner improves AUC from 0.81 to 0.83"
+  },
+  {
+   "name": "FPR",
+   "type": "Metric",
+   "quote": "a GPT-4o-mini judge reaches 7% FPR"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "at 0.75 accuracy for one LLM call with BERT stochastic regeneration adding recall"
+  },
+  {
+   "name": "learned combiner",
+   "type": "Method",
+   "quote": "A learned combiner improves AUC from 0.81 to 0.83"
+  },
+  {
+   "name": "two-tier discipline",
+   "type": "Concept",
+   "quote": "The synthesis is a two-tier discipline"
+  },
+  {
+   "name": "conformal RAG Guardrails",
+   "type": "Paper",
+   "quote": "according to the conformal RAG Guardrails source"
+  },
+  {
+   "name": "BERT stochastic regeneration",
+   "type": "Method",
+   "quote": "with BERT stochastic regeneration adding recall"
+  }
+ ],
+ "relations": [
+  {
+   "source": "semantic similarity",
+   "relation": "contrasts_with",
+   "target": "GPT-4o-mini",
+   "quote": "semantic similarity, the cheap layer, cannot be trusted for safety, while a GPT-4o-mini judge reaches 7% FPR",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts semantic similarity with a GPT-4o-mini judge."
+  },
+  {
+   "source": "GPT-4o-mini",
+   "relation": "measured_by",
+   "target": "FPR",
+   "quote": "a GPT-4o-mini judge reaches 7% FPR",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the judge reaches 7% FPR."
+  },
+  {
+   "source": "learned combiner",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "A learned combiner improves AUC from 0.81 to 0.83",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the combiner improves AUC from 0.81 to 0.83."
+  },
+  {
+   "source": "two-tier discipline",
+   "relation": "uses",
+   "target": "Split Conformal Prediction",
+   "quote": "The synthesis is a two-tier discipline: keep the embedding and token-level check as a fast first pass that catches the Type 1 errors, escalate uncertain cases to a reasoning judge, and calibrate with Split Conformal Prediction",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the discipline calibrates with Split Conformal Prediction.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "embedding and token-level check",
+   "relation": "part_of",
+   "target": "two-tier discipline",
+   "quote": "The synthesis is a two-tier discipline: keep the embedding and token-level check as a fast first pass that catches the Type 1 errors, escalate uncertain cases to a reasoning judge, and calibrate with Split Conformal Prediction",
+   "verifier": "supported",
+   "verifier_reason": "Quote makes the check a fast first pass within the discipline."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

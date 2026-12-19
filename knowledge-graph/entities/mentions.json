@@ -141,7 +141,7 @@
   "type": "Concept",
   "quote": "A cache_control breakpoint at the end of the system prompt, not the compaction trigger, keeps long system prompts cached across compaction events.",
   "id": "cache_control-breakpoint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
@@ -168,7 +168,7 @@
   "type": "Method",
   "quote": "the compact_20260112 strategy summarizes older context once the input reaches the threshold you set (default 150,000 input tokens)",
   "id": "compact_20260112",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
@@ -177,7 +177,7 @@
   "type": "Concept",
   "quote": "the request's max_tokens caps that summary, so too low a limit cuts the summary off or drops it silently with no error",
   "id": "max_tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
@@ -18583,6 +18583,114 @@
   "quote": "Ordinary attacks leave the monitor an easy target, while refined attacks are tuned against it",
   "id": "refined-attacks",
   "how": "alias"
+ },
+ {
+  "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+  "kind": "evergreen",
+  "surface": "RAG hallucination detection",
+  "type": "Concept",
+  "quote": "Embedding similarity cannot certify RAG hallucination detection",
+  "id": "rag-hallucination-detection",
+  "how": "new"
+ },
+ {
+  "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+  "kind": "evergreen",
+  "surface": "semantic similarity",
+  "type": "Concept",
+  "quote": "semantic similarity, the cheap layer, cannot be trusted for safety",
+  "id": "semantic-similarity",
+  "how": "alias"
+ },
+ {
+  "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+  "kind": "evergreen",
+  "surface": "embedding and token-level check",
+  "type": "Method",
+  "quote": "keep the embedding and token-level check as a fast first pass",
+  "id": "embedding-and-token-level-check",
+  "how": "new"
+ },
+ {
+  "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+  "kind": "evergreen",
+  "surface": "Split Conformal Prediction",
+  "type": "Method",
+  "quote": "Split Conformal Prediction converts any detector into decision sets with finite-sample coverage",
+  "id": "split-conformal-prediction",
+  "how": "new"
+ },
+ {
+  "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+  "kind": "evergreen",
+  "surface": "GPT-4o-mini",
+  "type": "Tool",
+  "quote": "a GPT-4o-mini judge reaches 7% FPR",
+  "id": "gpt-4o-mini",
+  "how": "alias"
+ },
+ {
+  "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+  "kind": "evergreen",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "A learned combiner improves AUC from 0.81 to 0.83",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+  "kind": "evergreen",
+  "surface": "FPR",
+  "type": "Metric",
+  "quote": "a GPT-4o-mini judge reaches 7% FPR",
+  "id": "fpr",
+  "how": "alias"
+ },
+ {
+  "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "at 0.75 accuracy for one LLM call with BERT stochastic regeneration adding recall",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+  "kind": "evergreen",
+  "surface": "learned combiner",
+  "type": "Method",
+  "quote": "A learned combiner improves AUC from 0.81 to 0.83",
+  "id": "learned-combiner",
+  "how": "new"
+ },
+ {
+  "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+  "kind": "evergreen",
+  "surface": "two-tier discipline",
+  "type": "Concept",
+  "quote": "The synthesis is a two-tier discipline",
+  "id": "two-tier-discipline",
+  "how": "new"
+ },
+ {
+  "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+  "kind": "evergreen",
+  "surface": "conformal RAG Guardrails",
+  "type": "Paper",
+  "quote": "according to the conformal RAG Guardrails source",
+  "id": "conformal-rag-guardrails",
+  "how": "new"
+ },
+ {
+  "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+  "kind": "evergreen",
+  "surface": "BERT stochastic regeneration",
+  "type": "Method",
+  "quote": "with BERT stochastic regeneration adding recall",
+  "id": "bert-stochastic-regeneration",
+  "how": "new"
  },
  {
   "note": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions",
@@ -47571,7 +47679,7 @@
   "type": "Concept",
   "quote": "The request's max_tokens also caps the summary.",
   "id": "summary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-at-a-token-threshold",
@@ -47598,7 +47706,7 @@
   "type": "Tool",
   "quote": "Setting pause_after_compaction to true pauses the API after generating the compaction summary",
   "id": "pause_after_compaction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-at-a-token-threshold",
@@ -47607,7 +47715,7 @@
   "type": "Concept",
   "quote": "Thinking blocks before a compaction block are not carried forward.",
   "id": "thinking-blocks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
@@ -91194,6 +91302,114 @@
   "type": "Concept",
   "quote": "leaderboards should adopt harness-model pairs with tokens per solved task, average no-action turns, and the failure-category vector as first-class metrics alongside pass rate",
   "id": "harness-model-pair",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+  "kind": "source-note",
+  "surface": "Semantic Illusion",
+  "type": "Concept",
+  "quote": "RLHF creates the Semantic Illusion",
+  "id": "semantic-illusion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+  "kind": "source-note",
+  "surface": "Split Conformal Prediction",
+  "type": "Method",
+  "quote": "Split Conformal Prediction over calibration sets of n~600 (595 for NQ, 629 for HaluEval) provides finite-sample coverage guarantees",
+  "id": "split-conformal-prediction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+  "kind": "source-note",
+  "surface": "CRG",
+  "type": "Method",
+  "quote": "At a strict 95% coverage target, the CRG ensemble reaches 95.8% coverage with 0% FPR on synthetic Natural Questions (answer swapping)",
+  "id": "crg",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+  "kind": "source-note",
+  "surface": "DeBERTa-v3-large",
+  "type": "Tool",
+  "quote": "DeBERTa-v3-large achieves inverted AUC of 0.81 on HaluEval",
+  "id": "deberta-v3-large",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+  "kind": "source-note",
+  "surface": "GPT-4o-mini",
+  "type": "Tool",
+  "quote": "GPT-4o-mini as a judge on a 200-sample HaluEval subset reaches 7% FPR",
+  "id": "gpt-4o-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+  "kind": "source-note",
+  "surface": "Embedding methods",
+  "type": "Method",
+  "quote": "Embedding methods are 150x faster and 150x cheaper than GPT-4o-mini judges",
+  "id": "embeddings",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+  "kind": "source-note",
+  "surface": "Natural Questions",
+  "type": "Dataset",
+  "quote": "On Natural Questions (answer-swapping) the ensemble hits 95.8% coverage with 0% false positive rate",
+  "id": "natural-questions",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+  "kind": "source-note",
+  "surface": "HaluEval",
+  "type": "Dataset",
+  "quote": "on HaluEval (real ChatGPT outputs) the same thresholds yield 100% false positive rate at the 95% target",
+  "id": "halueval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+  "kind": "source-note",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "DeBERTa-v3-large achieves inverted AUC of 0.81 on HaluEval",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+  "kind": "source-note",
+  "surface": "FPR",
+  "type": "Metric",
+  "quote": "GPT-4o-mini as a judge on a 200-sample HaluEval subset reaches 7% FPR",
+  "id": "fpr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+  "kind": "source-note",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "Split Conformal Prediction over calibration sets of n~600 (595 for NQ, 629 for HaluEval) provides finite-sample coverage guarantees",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+  "kind": "source-note",
+  "surface": "RLHF",
+  "type": "Method",
+  "quote": "RLHF creates the Semantic Illusion",
+  "id": "rlhf",
   "how": "alias"
  },
  {

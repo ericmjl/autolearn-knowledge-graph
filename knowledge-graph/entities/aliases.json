@@ -19052,7 +19052,9 @@
   "embeddings": {
    "name": "embeddings",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Embedding methods"
+   ],
    "status": "auto"
   },
   "vector-databases": {
@@ -50130,6 +50132,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "rag-hallucination-detection": {
+   "name": "RAG hallucination detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-and-token-level-check": {
+   "name": "embedding and token-level check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "split-conformal-prediction": {
+   "name": "Split Conformal Prediction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "learned-combiner": {
+   "name": "learned combiner",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-tier-discipline": {
+   "name": "two-tier discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conformal-rag-guardrails": {
+   "name": "conformal RAG Guardrails",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bert-stochastic-regeneration": {
+   "name": "BERT stochastic regeneration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-illusion": {
+   "name": "Semantic Illusion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "crg": {
+   "name": "CRG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deberta-v3-large": {
+   "name": "DeBERTa-v3-large",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "halueval": {
+   "name": "HaluEval",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -75375,6 +75443,46 @@
    "string": 0.786,
    "cosine": 0.813,
    "note": "notes-on-compaction-at-a-token-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RAG hallucination detection",
+   "b": "Hallucination Detection",
+   "b_id": "hallucination-detection",
+   "string": 0.92,
+   "cosine": 0.85,
+   "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Split Conformal Prediction",
+   "b": "Conformal Prediction",
+   "b_id": "conformal-prediction",
+   "string": 0.87,
+   "cosine": 0.886,
+   "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "BERT stochastic regeneration",
+   "b": "stochastic-regeneration checkers",
+   "b_id": "stochastic-regeneration-checkers",
+   "string": 0.78,
+   "cosine": 0.863,
+   "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "DeBERTa-v3-large",
+   "b": "DeBERTa-large-MNLI",
+   "b_id": "deberta-large-mnli",
+   "string": 0.765,
+   "cosine": 0.834,
+   "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
