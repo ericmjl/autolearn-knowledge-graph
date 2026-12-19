@@ -170,6 +170,7 @@
 - [[notes-on-reasoning-models-don-t-always-say-what-they-think|Reasoning models don't always say what they think]]
 - [[notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504|StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]]
 - [[notes-on-proact-agentic-lookahead-in-interactive-environments|ProAct: Agentic Lookahead in Interactive Environments]]
+- [[notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control|A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control]]
 
 ## Notes
 
@@ -336,6 +337,7 @@
 - [[steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard|Steps set harness cost and model swaps reorder the leaderboard]]
 - [[a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem|A saturated review queue is a routing problem, not a staffing problem]]
 - [[environment-grounded-lookahead-distills-search-into-foresight|Environment-grounded lookahead distills search into foresight]]
+- [[a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime|A zero training-time monitor readout cannot identify the behavioral regime]]
 
 ## Open questions
 

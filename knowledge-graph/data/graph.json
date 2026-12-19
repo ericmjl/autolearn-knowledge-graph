@@ -35697,6 +35697,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/embedding-similarity-cannot-certify-rag-hallucination-detection.md"
+    },
+    {
+      "id": "raw-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+      "type": "RawArticle",
+      "label": "A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control",
+      "title": "A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control",
+      "url": "https://arxiv.org/html/2610.03458",
+      "hash_sha256": "20101ceedf2e1244",
+      "fetched_at": "2026-12-19T11:02:27Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control.md",
+      "created_at": "2026-12-19T11:14:47Z"
+    },
+    {
+      "id": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+      "type": "SourceNote",
+      "label": "Notes on: A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control",
+      "title": "Notes on: A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control",
+      "raw": "a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+      "url": "https://arxiv.org/html/2610.03458",
+      "created_at": "2026-12-19T11:03:23Z",
+      "updated_at": "2026-12-19T11:03:23Z",
+      "path": "source-notes/notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control.md"
+    },
+    {
+      "id": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+      "type": "EvergreenNote",
+      "label": "A zero training-time monitor readout cannot identify the behavioral regime",
+      "title": "A zero training-time monitor readout cannot identify the behavioral regime",
+      "slug": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+      "inputs": [
+        "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+        "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2610.03458",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+      ],
+      "created_at": "2026-12-19T11:11:11Z",
+      "updated_at": "2026-12-19T11:11:11Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime.md"
     }
   ],
   "edges": [
@@ -54295,6 +54346,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "embedding-similarity-cannot-certify-rag-hallucination-detection",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -54328,6 +54400,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened",
       "target": "raw-a-green-exit-code-is-not-evidence-that-the-work-happened"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+      "target": "raw-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control"
     },
     {
       "type": "SUMMARIZES",
@@ -58301,6 +58378,16 @@
       "target": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
       "why": "Note A builds on the judge/golden-set calibration concern in Note B and adds a new mechanism: a frozen calibration slice plus a written signal hierarchy.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+      "target": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+      "target": "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade"
     },
     {
       "type": "SYNTHESIZES",
@@ -65971,27 +66058,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "embedding-similarity-cannot-certify-rag-hallucination-detection",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "embedding-similarity-cannot-certify-rag-hallucination-detection",
-      "target": "retrieved-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
