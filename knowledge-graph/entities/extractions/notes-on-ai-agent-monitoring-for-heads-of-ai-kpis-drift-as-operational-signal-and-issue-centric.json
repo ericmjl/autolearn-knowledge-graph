@@ -1,0 +1,243 @@
+{
+ "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "294bf07c0e68ebbd",
+ "extracted_at": "2026-12-18T19:27:49-05:00",
+ "seconds": 742.9,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 10965,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "AI Agent Monitoring",
+   "type": "Concept",
+   "quote": "AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality"
+  },
+  {
+   "name": "KPIs",
+   "type": "Metric",
+   "quote": "AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality"
+  },
+  {
+   "name": "Drift",
+   "type": "Concept",
+   "quote": "AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality"
+  },
+  {
+   "name": "Issue-Centric Quality",
+   "type": "Concept",
+   "quote": "AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality"
+  },
+  {
+   "name": "scorable.ai",
+   "type": "Organization",
+   "quote": "Link: <https://scorable.ai/post/ai-agent-monitoring-for-heads-of-ai>"
+  },
+  {
+   "name": "Ari Heljakka",
+   "type": "Person",
+   "quote": "Ari Heljakka argues that agent monitoring is a quality-management discipline"
+  },
+  {
+   "name": "agent monitoring",
+   "type": "Concept",
+   "quote": "Ari Heljakka argues that agent monitoring is a quality-management discipline"
+  },
+  {
+   "name": "quality-management discipline",
+   "type": "Concept",
+   "quote": "agent monitoring is a quality-management discipline with four operational properties"
+  },
+  {
+   "name": "KPI stack",
+   "type": "Concept",
+   "quote": "The KPI stack centers on severity-weighted coverage"
+  },
+  {
+   "name": "severity-weighted coverage",
+   "type": "Metric",
+   "quote": "The KPI stack centers on severity-weighted coverage"
+  },
+  {
+   "name": "per-evaluator alignment",
+   "type": "Metric",
+   "quote": "per-evaluator alignment (Matthews correlation against human labels)"
+  },
+  {
+   "name": "Matthews correlation",
+   "type": "Metric",
+   "quote": "per-evaluator alignment (Matthews correlation against human labels)"
+  },
+  {
+   "name": "freshness",
+   "type": "Concept",
+   "quote": "and freshness (re-measured calibration within 30 days for critical, 90 for the rest)"
+  },
+  {
+   "name": "drift signals",
+   "type": "Concept",
+   "quote": "Four drift signals (per-dimension score drift, per-failure-mode rate drift, judge alignment drift on judge-model updates, dataset coverage drift)"
+  },
+  {
+   "name": "reactive firefighting",
+   "type": "Concept",
+   "quote": "turning reactive firefighting into compounding quality"
+  },
+  {
+   "name": "evaluator generation",
+   "type": "Method",
+   "quote": "Agent monitoring is a continuous loop of observation, annotation, evaluator generation, and gated deployment against named failure modes with per-dimension calibrated scoring."
+  },
+  {
+   "name": "real production traces",
+   "type": "Dataset",
+   "quote": "The source defines production-grade agent monitoring as that four-stage loop, with evaluators calibrated against labels from real production traces, not synthetic benchmarks."
+  },
+  {
+   "name": "Semantic failures",
+   "type": "Concept",
+   "quote": "Semantic failures do not throw errors."
+  },
+  {
+   "name": "HTTP-level monitoring",
+   "type": "Concept",
+   "quote": "A 200 OK with a hallucinated answer looks identical to a 200 OK with a correct answer in HTTP-level monitoring."
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "Severity-weighted coverage is the leadership KPI, not pass rate."
+  },
+  {
+   "name": "alignment",
+   "type": "Concept",
+   "quote": "Three eval-suite properties: coverage, alignment, freshness."
+  },
+  {
+   "name": "issue lifecycle",
+   "type": "Concept",
+   "quote": "The issue lifecycle is the engine."
+  },
+  {
+   "name": "SLOs",
+   "type": "Concept",
+   "quote": "SLOs per state transition keep it from devolving into a backlog"
+  },
+  {
+   "name": "before-and-after deltas",
+   "type": "Concept",
+   "quote": "Before-and-after deltas are the executive currency."
+  }
+ ],
+ "relations": [
+  {
+   "source": "severity-weighted coverage",
+   "relation": "part_of",
+   "target": "KPI stack",
+   "quote": "The KPI stack centers on severity-weighted coverage",
+   "verifier": "supported",
+   "verifier_reason": "KPI stack centers on severity-weighted coverage, making it a component."
+  },
+  {
+   "source": "per-evaluator alignment",
+   "relation": "part_of",
+   "target": "KPI stack",
+   "quote": "The KPI stack centers on severity-weighted coverage, per-evaluator alignment (Matthews correlation against human labels), and freshness",
+   "verifier": "supported",
+   "verifier_reason": "Listed as one of the KPI stack's components."
+  },
+  {
+   "source": "freshness",
+   "relation": "part_of",
+   "target": "KPI stack",
+   "quote": "The KPI stack centers on severity-weighted coverage, per-evaluator alignment (Matthews correlation against human labels), and freshness",
+   "verifier": "supported",
+   "verifier_reason": "Listed as one of the KPI stack's components."
+  },
+  {
+   "source": "per-evaluator alignment",
+   "relation": "measured_by",
+   "target": "Matthews correlation",
+   "quote": "per-evaluator alignment (Matthews correlation against human labels)",
+   "verifier": "supported",
+   "verifier_reason": "Per-evaluator alignment defined as Matthews correlation against human labels."
+  },
+  {
+   "source": "drift signals",
+   "relation": "improves_on",
+   "target": "reactive firefighting",
+   "quote": "Four drift signals (per-dimension score drift, per-failure-mode rate drift, judge alignment drift on judge-model updates, dataset coverage drift) each trigger alerts, runbooks, and gate downgrades, turning reactive firefighting into compounding quality",
+   "verifier": "supported",
+   "verifier_reason": "Drift signals turn reactive firefighting into compounding quality."
+  },
+  {
+   "source": "evaluator generation",
+   "relation": "part_of",
+   "target": "agent monitoring",
+   "quote": "Agent monitoring is a continuous loop of observation, annotation, evaluator generation, and gated deployment against named failure modes with per-dimension calibrated scoring.",
+   "verifier": "supported",
+   "verifier_reason": "Evaluator generation is one stage of the agent monitoring loop."
+  },
+  {
+   "source": "Semantic failures",
+   "relation": "contrasts_with",
+   "target": "HTTP-level monitoring",
+   "quote": "Semantic failures do not throw errors. A 200 OK with a hallucinated answer looks identical to a 200 OK with a correct answer in HTTP-level monitoring.",
+   "verifier": "supported",
+   "verifier_reason": "Semantic failures are contrasted with HTTP-level monitoring's blindness."
+  },
+  {
+   "source": "severity-weighted coverage",
+   "relation": "contrasts_with",
+   "target": "pass rate",
+   "quote": "Severity-weighted coverage is the leadership KPI, not pass rate.",
+   "verifier": "supported",
+   "verifier_reason": "Severity-weighted coverage is set against pass rate as the leadership KPI."
+  },
+  {
+   "source": "alignment",
+   "relation": "measured_by",
+   "target": "Matthews correlation",
+   "quote": "Alignment is Matthews correlation against a held-out slice with ~0.6 as a common gating floor (0.7+ preferred)",
+   "verifier": "supported",
+   "verifier_reason": "Alignment is defined as Matthews correlation against a held-out slice."
+  },
+  {
+   "source": "issue lifecycle",
+   "relation": "depends_on",
+   "target": "SLOs",
+   "quote": "The issue lifecycle is the engine. Every issue moves Open, Annotated, Tested, Fixed, Verified; SLOs per state transition keep it from devolving into a backlog",
+   "verifier": "supported",
+   "verifier_reason": "SLOs per state transition keep the issue lifecycle from devolving."
+  },
+  {
+   "source": "agent monitoring",
+   "relation": "depends_on",
+   "target": "real production traces",
+   "quote": "Agent monitoring is a continuous loop of observation, annotation, evaluator generation, and gated deployment against named failure modes with per-dimension calibrated scoring. The source defines production-grade agent monitoring as that four-stage loop, with evaluators calibrated against labels from real production traces, not synthetic benchmarks.",
+   "verifier": "supported",
+   "verifier_reason": "Agent monitoring's evaluators are calibrated against labels from real production traces."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 27,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "agent monitoring",
+   "relation": "proposed_by",
+   "target": "Ari Heljakka",
+   "quote": "Ari Heljakka argues that agent monitoring is a quality-management discipline",
+   "verifier": "co_mention",
+   "verifier_reason": "Heljakka argues a characterization; he does not propose agent monitoring."
+  }
+ ]
+}

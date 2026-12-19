@@ -5151,7 +5151,8 @@
    "aliases": [
     "Frontier judges",
     "frontier judges",
-    "frontier-judge"
+    "frontier-judge",
+    "Frontier-judge"
    ],
    "status": "auto"
   },
@@ -32560,7 +32561,9 @@
   "drift-signal": {
    "name": "Drift signal",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "drift signals"
+   ],
    "status": "auto"
   },
   "calibrated-llm-monitoring-conformal-prediction-with-drift-detection": {
@@ -49098,6 +49101,144 @@
   },
   "evidence-packages": {
    "name": "evidence packages",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "always-on-judges": {
+   "name": "Always-on judges",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alignment": {
+   "name": "Alignment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "purpose-built-small-models": {
+   "name": "Purpose-built small models",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression-catch": {
+   "name": "Regression-catch",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "time-to-catch": {
+   "name": "Time-to-catch",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "named-failure-modes": {
+   "name": "Named failure modes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-agent-monitoring": {
+   "name": "AI Agent Monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kpis": {
+   "name": "KPIs",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "issue-centric-quality": {
+   "name": "Issue-Centric Quality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scorable.ai": {
+   "name": "scorable.ai",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ari-heljakka": {
+   "name": "Ari Heljakka",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-monitoring": {
+   "name": "agent monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quality-management-discipline": {
+   "name": "quality-management discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kpi-stack": {
+   "name": "KPI stack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "severity-weighted-coverage": {
+   "name": "severity-weighted coverage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-evaluator-alignment": {
+   "name": "per-evaluator alignment",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reactive-firefighting": {
+   "name": "reactive firefighting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evaluator-generation": {
+   "name": "evaluator generation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "real-production-traces": {
+   "name": "real production traces",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-failures": {
+   "name": "Semantic failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "http-level-monitoring": {
+   "name": "HTTP-level monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "issue-lifecycle": {
+   "name": "issue lifecycle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "before-and-after-deltas": {
+   "name": "before-and-after deltas",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -73606,6 +73747,116 @@
    "string": 0.759,
    "cosine": 0.757,
    "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Alignment",
+   "b": "misalignment",
+   "b_id": "misalignment",
+   "string": 0.857,
+   "cosine": 0.801,
+   "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Purpose-built small models",
+   "b": "purpose-built small evaluator",
+   "b_id": "purpose-built-small-evaluator",
+   "string": 0.778,
+   "cosine": 0.833,
+   "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Regression-catch",
+   "b": "regression deltas",
+   "b_id": "regression-deltas",
+   "string": 0.75,
+   "cosine": 0.752,
+   "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Named failure modes",
+   "b": "failure modes",
+   "b_id": "failure-modes",
+   "string": 0.8,
+   "cosine": 0.933,
+   "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AI Agent Monitoring",
+   "b": "naive agent monitors",
+   "b_id": "naive-agent-monitors",
+   "string": 0.842,
+   "cosine": 0.77,
+   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent monitoring",
+   "b": "AI Agent Monitoring",
+   "b_id": "ai-agent-monitoring",
+   "string": 0.914,
+   "cosine": 0.917,
+   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "severity-weighted coverage",
+   "b": "severity-weighted error",
+   "b_id": "severity-weighted-error",
+   "string": 0.816,
+   "cosine": 0.84,
+   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Semantic failures",
+   "b": "systemic failures",
+   "b_id": "systemic-failures",
+   "string": 0.812,
+   "cosine": 0.748,
+   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "HTTP-level monitoring",
+   "b": "live monitoring",
+   "b_id": "live-monitoring",
+   "string": 0.778,
+   "cosine": 0.71,
+   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "issue lifecycle",
+   "b": "Lifecycle",
+   "b_id": "lifecycle",
+   "string": 0.75,
+   "cosine": 0.845,
+   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "before-and-after deltas",
+   "b": "before-and-after test set",
+   "b_id": "before-and-after-test-set",
+   "string": 0.809,
+   "cosine": 0.803,
+   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

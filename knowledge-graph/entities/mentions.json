@@ -4974,7 +4974,7 @@
   "type": "Concept",
   "quote": "Acceptance specifications are living contracts, not one-time gates.",
   "id": "acceptance-specifications",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
@@ -4983,7 +4983,7 @@
   "type": "Concept",
   "quote": "Acceptance specifications are living contracts, not one-time gates.",
   "id": "one-time-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
@@ -4992,7 +4992,7 @@
   "type": "Tool",
   "quote": "In the VITAL source, the context-of-use specification, versioned assumptions and weights, validation protocol and revalidation triggers are written down and tied to a risk classification",
   "id": "vital-source",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
@@ -5001,7 +5001,7 @@
   "type": "Concept",
   "quote": "In the VITAL source, the context-of-use specification, versioned assumptions and weights, validation protocol and revalidation triggers are written down and tied to a risk classification",
   "id": "risk-classification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
@@ -5010,7 +5010,7 @@
   "type": "Method",
   "quote": "The mechanism is revalidation on every material change.",
   "id": "revalidation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
@@ -5019,7 +5019,7 @@
   "type": "Concept",
   "quote": "That mirrors the verify-the-artifact note's checker discipline with one addition: the checker's acceptance criteria must be re-read after every configuration change",
   "id": "checker-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
@@ -5028,7 +5028,7 @@
   "type": "Concept",
   "quote": "VITAL: A framework for validating agentic AI in pharmaceutical drug development and clinical trial operations",
   "id": "vital",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
@@ -7324,6 +7324,114 @@
   "quote": "additionalTools rather than a re-declared tool list to inject tools mid-conversation",
   "id": "re-declared-tool-list",
   "how": "alias"
+ },
+ {
+  "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+  "kind": "evergreen",
+  "surface": "Always-on judges",
+  "type": "Concept",
+  "quote": "Always-on judges pay for coverage, and the drift discipline keeps that coverage honest",
+  "id": "always-on-judges",
+  "how": "new"
+ },
+ {
+  "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+  "kind": "evergreen",
+  "surface": "Coverage",
+  "type": "Concept",
+  "quote": "severity-weighted coverage of named failure modes",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+  "kind": "evergreen",
+  "surface": "Alignment",
+  "type": "Concept",
+  "quote": "per-evaluator alignment as Matthews correlation against human labels",
+  "id": "alignment",
+  "how": "new"
+ },
+ {
+  "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+  "kind": "evergreen",
+  "surface": "Freshness",
+  "type": "Concept",
+  "quote": "freshness, with calibration re-measured within 30 days for critical evaluators and 90 days for the rest",
+  "id": "freshness",
+  "how": "alias"
+ },
+ {
+  "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+  "kind": "evergreen",
+  "surface": "Matthews correlation",
+  "type": "Metric",
+  "quote": "per-evaluator alignment as Matthews correlation against human labels",
+  "id": "matthews-correlation",
+  "how": "alias"
+ },
+ {
+  "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+  "kind": "evergreen",
+  "surface": "Purpose-built small models",
+  "type": "Method",
+  "quote": "purpose-built small models score 100 percent of traffic at a fraction of frontier-judge cost",
+  "id": "purpose-built-small-models",
+  "how": "new"
+ },
+ {
+  "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+  "kind": "evergreen",
+  "surface": "Frontier-judge",
+  "type": "Concept",
+  "quote": "purpose-built small models score 100 percent of traffic at a fraction of frontier-judge cost",
+  "id": "frontier-judge",
+  "how": "alias"
+ },
+ {
+  "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+  "kind": "evergreen",
+  "surface": "Drift",
+  "type": "Concept",
+  "quote": "The aging comes from the drift source: per-dimension score drift, per-failure-mode rate drift",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+  "kind": "evergreen",
+  "surface": "Regression-catch",
+  "type": "Metric",
+  "quote": "regression-catch at CI rose from 60 percent to 91 percent",
+  "id": "regression-catch",
+  "how": "new"
+ },
+ {
+  "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+  "kind": "evergreen",
+  "surface": "Time-to-catch",
+  "type": "Metric",
+  "quote": "time-to-catch the median regression fell from 11 days to 18 hours",
+  "id": "time-to-catch",
+  "how": "new"
+ },
+ {
+  "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+  "kind": "evergreen",
+  "surface": "Calibration",
+  "type": "Concept",
+  "quote": "it stays plausible while its calibration quietly moves",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+  "kind": "evergreen",
+  "surface": "Named failure modes",
+  "type": "Concept",
+  "quote": "severity-weighted coverage of named failure modes",
+  "id": "named-failure-modes",
+  "how": "new"
  },
  {
   "note": "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say",
@@ -37960,6 +38068,222 @@
   "quote": "Google DeepMind's navigation example shows an agent",
   "id": "google-deepmind",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "AI Agent Monitoring",
+  "type": "Concept",
+  "quote": "AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality",
+  "id": "ai-agent-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "KPIs",
+  "type": "Metric",
+  "quote": "AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality",
+  "id": "kpis",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "Drift",
+  "type": "Concept",
+  "quote": "AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "Issue-Centric Quality",
+  "type": "Concept",
+  "quote": "AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality",
+  "id": "issue-centric-quality",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "scorable.ai",
+  "type": "Organization",
+  "quote": "Link: <https://scorable.ai/post/ai-agent-monitoring-for-heads-of-ai>",
+  "id": "scorable.ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "Ari Heljakka",
+  "type": "Person",
+  "quote": "Ari Heljakka argues that agent monitoring is a quality-management discipline",
+  "id": "ari-heljakka",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "agent monitoring",
+  "type": "Concept",
+  "quote": "Ari Heljakka argues that agent monitoring is a quality-management discipline",
+  "id": "agent-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "quality-management discipline",
+  "type": "Concept",
+  "quote": "agent monitoring is a quality-management discipline with four operational properties",
+  "id": "quality-management-discipline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "KPI stack",
+  "type": "Concept",
+  "quote": "The KPI stack centers on severity-weighted coverage",
+  "id": "kpi-stack",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "severity-weighted coverage",
+  "type": "Metric",
+  "quote": "The KPI stack centers on severity-weighted coverage",
+  "id": "severity-weighted-coverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "per-evaluator alignment",
+  "type": "Metric",
+  "quote": "per-evaluator alignment (Matthews correlation against human labels)",
+  "id": "per-evaluator-alignment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "Matthews correlation",
+  "type": "Metric",
+  "quote": "per-evaluator alignment (Matthews correlation against human labels)",
+  "id": "matthews-correlation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "freshness",
+  "type": "Concept",
+  "quote": "and freshness (re-measured calibration within 30 days for critical, 90 for the rest)",
+  "id": "freshness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "drift signals",
+  "type": "Concept",
+  "quote": "Four drift signals (per-dimension score drift, per-failure-mode rate drift, judge alignment drift on judge-model updates, dataset coverage drift)",
+  "id": "drift-signal",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "reactive firefighting",
+  "type": "Concept",
+  "quote": "turning reactive firefighting into compounding quality",
+  "id": "reactive-firefighting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "evaluator generation",
+  "type": "Method",
+  "quote": "Agent monitoring is a continuous loop of observation, annotation, evaluator generation, and gated deployment against named failure modes with per-dimension calibrated scoring.",
+  "id": "evaluator-generation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "real production traces",
+  "type": "Dataset",
+  "quote": "The source defines production-grade agent monitoring as that four-stage loop, with evaluators calibrated against labels from real production traces, not synthetic benchmarks.",
+  "id": "real-production-traces",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "Semantic failures",
+  "type": "Concept",
+  "quote": "Semantic failures do not throw errors.",
+  "id": "semantic-failures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "HTTP-level monitoring",
+  "type": "Concept",
+  "quote": "A 200 OK with a hallucinated answer looks identical to a 200 OK with a correct answer in HTTP-level monitoring.",
+  "id": "http-level-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "Severity-weighted coverage is the leadership KPI, not pass rate.",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "alignment",
+  "type": "Concept",
+  "quote": "Three eval-suite properties: coverage, alignment, freshness.",
+  "id": "alignment",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "issue lifecycle",
+  "type": "Concept",
+  "quote": "The issue lifecycle is the engine.",
+  "id": "issue-lifecycle",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "SLOs",
+  "type": "Concept",
+  "quote": "SLOs per state transition keep it from devolving into a backlog",
+  "id": "slos",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+  "kind": "source-note",
+  "surface": "before-and-after deltas",
+  "type": "Concept",
+  "quote": "Before-and-after deltas are the executive currency.",
+  "id": "before-and-after-deltas",
+  "how": "new"
  },
  {
   "note": "notes-on-ai-agent-regression-testing-from-production-failures",
@@ -92220,7 +92544,7 @@
   "type": "Concept",
   "quote": "The unit of validation is the trajectory, not the final output.",
   "id": "final-output",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
@@ -92229,7 +92553,7 @@
   "type": "Method",
   "quote": "Risk scoring multiplies a base agentic risk by reversibility, transparency and patient-impact multipliers.",
   "id": "risk-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
@@ -92238,7 +92562,7 @@
   "type": "Concept",
   "quote": "Risk scoring multiplies a base agentic risk by reversibility, transparency and patient-impact multipliers.",
   "id": "base-agentic-risk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
@@ -92247,7 +92571,7 @@
   "type": "Concept",
   "quote": "Acceptance criteria should be specified before testing.",
   "id": "acceptance-criteria",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
@@ -92256,7 +92580,7 @@
   "type": "Concept",
   "quote": "Revalidation triggers follow material changes.",
   "id": "revalidation-triggers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
@@ -92265,7 +92589,7 @@
   "type": "Concept",
   "quote": "Revalidation triggers follow material changes.",
   "id": "material-changes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
@@ -92274,7 +92598,7 @@
   "type": "Concept",
   "quote": "Evidence packages include context-of-use specifications, component versions, validation protocols, traces, deviations, monitoring plans and revalidation triggers.",
   "id": "evidence-packages",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-warm-sandbox-pool-openhands-docs",

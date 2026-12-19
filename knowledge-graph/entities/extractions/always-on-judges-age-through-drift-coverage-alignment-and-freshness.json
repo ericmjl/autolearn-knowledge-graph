@@ -1,0 +1,119 @@
+{
+ "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "251748528a358f6c",
+ "extracted_at": "2026-12-18T19:26:04-05:00",
+ "seconds": 637.7,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 3478,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Always-on judges",
+   "type": "Concept",
+   "quote": "Always-on judges pay for coverage, and the drift discipline keeps that coverage honest"
+  },
+  {
+   "name": "Coverage",
+   "type": "Concept",
+   "quote": "severity-weighted coverage of named failure modes"
+  },
+  {
+   "name": "Alignment",
+   "type": "Concept",
+   "quote": "per-evaluator alignment as Matthews correlation against human labels"
+  },
+  {
+   "name": "Freshness",
+   "type": "Concept",
+   "quote": "freshness, with calibration re-measured within 30 days for critical evaluators and 90 days for the rest"
+  },
+  {
+   "name": "Matthews correlation",
+   "type": "Metric",
+   "quote": "per-evaluator alignment as Matthews correlation against human labels"
+  },
+  {
+   "name": "Purpose-built small models",
+   "type": "Method",
+   "quote": "purpose-built small models score 100 percent of traffic at a fraction of frontier-judge cost"
+  },
+  {
+   "name": "Frontier-judge",
+   "type": "Concept",
+   "quote": "purpose-built small models score 100 percent of traffic at a fraction of frontier-judge cost"
+  },
+  {
+   "name": "Drift",
+   "type": "Concept",
+   "quote": "The aging comes from the drift source: per-dimension score drift, per-failure-mode rate drift"
+  },
+  {
+   "name": "Regression-catch",
+   "type": "Metric",
+   "quote": "regression-catch at CI rose from 60 percent to 91 percent"
+  },
+  {
+   "name": "Time-to-catch",
+   "type": "Metric",
+   "quote": "time-to-catch the median regression fell from 11 days to 18 hours"
+  },
+  {
+   "name": "Calibration",
+   "type": "Concept",
+   "quote": "it stays plausible while its calibration quietly moves"
+  },
+  {
+   "name": "Named failure modes",
+   "type": "Concept",
+   "quote": "severity-weighted coverage of named failure modes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Alignment",
+   "relation": "measured_by",
+   "target": "Matthews correlation",
+   "quote": "per-evaluator alignment as Matthews correlation against human labels",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines alignment as Matthews correlation against human labels."
+  },
+  {
+   "source": "Purpose-built small models",
+   "relation": "contrasts_with",
+   "target": "Frontier-judge",
+   "quote": "purpose-built small models score 100 percent of traffic at a fraction of frontier-judge cost",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts purpose-built small models with frontier-judge cost."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Freshness",
+   "relation": "depends_on",
+   "target": "Calibration",
+   "quote": "freshness, with calibration re-measured within 30 days for critical evaluators and 90 days for the rest",
+   "verifier": "co_mention",
+   "verifier_reason": "Freshness and calibration are mentioned together, but no dependency is asserted."
+  },
+  {
+   "source": "Coverage",
+   "relation": "depends_on",
+   "target": "Named failure modes",
+   "quote": "severity-weighted coverage of named failure modes",
+   "verifier": "co_mention",
+   "verifier_reason": "Coverage is described as severity-weighted over named failure modes, not dependent on them."
+  }
+ ]
+}

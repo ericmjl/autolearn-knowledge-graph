@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1404,
+ "completion_tokens": 1072,
+ "reasoning_tokens": 591,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.1,
+ "completion_tokens_all": 1072,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agent monitoring",
+   "relation": "proposed_by",
+   "target": "Ari Heljakka",
+   "verdict": "co_mention",
+   "reason": "Heljakka argues a characterization; he does not propose agent monitoring."
+  },
+  {
+   "id": 1,
+   "source": "severity-weighted coverage",
+   "relation": "part_of",
+   "target": "KPI stack",
+   "verdict": "supported",
+   "reason": "KPI stack centers on severity-weighted coverage, making it a component."
+  },
+  {
+   "id": 2,
+   "source": "per-evaluator alignment",
+   "relation": "part_of",
+   "target": "KPI stack",
+   "verdict": "supported",
+   "reason": "Listed as one of the KPI stack's components."
+  },
+  {
+   "id": 3,
+   "source": "freshness",
+   "relation": "part_of",
+   "target": "KPI stack",
+   "verdict": "supported",
+   "reason": "Listed as one of the KPI stack's components."
+  },
+  {
+   "id": 4,
+   "source": "per-evaluator alignment",
+   "relation": "measured_by",
+   "target": "Matthews correlation",
+   "verdict": "supported",
+   "reason": "Per-evaluator alignment defined as Matthews correlation against human labels."
+  },
+  {
+   "id": 5,
+   "source": "drift signals",
+   "relation": "improves_on",
+   "target": "reactive firefighting",
+   "verdict": "supported",
+   "reason": "Drift signals turn reactive firefighting into compounding quality."
+  },
+  {
+   "id": 6,
+   "source": "evaluator generation",
+   "relation": "part_of",
+   "target": "agent monitoring",
+   "verdict": "supported",
+   "reason": "Evaluator generation is one stage of the agent monitoring loop."
+  },
+  {
+   "id": 7,
+   "source": "Semantic failures",
+   "relation": "contrasts_with",
+   "target": "HTTP-level monitoring",
+   "verdict": "supported",
+   "reason": "Semantic failures are contrasted with HTTP-level monitoring's blindness."
+  },
+  {
+   "id": 8,
+   "source": "severity-weighted coverage",
+   "relation": "contrasts_with",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Severity-weighted coverage is set against pass rate as the leadership KPI."
+  },
+  {
+   "id": 9,
+   "source": "alignment",
+   "relation": "measured_by",
+   "target": "Matthews correlation",
+   "verdict": "supported",
+   "reason": "Alignment is defined as Matthews correlation against a held-out slice."
+  },
+  {
+   "id": 10,
+   "source": "issue lifecycle",
+   "relation": "depends_on",
+   "target": "SLOs",
+   "verdict": "supported",
+   "reason": "SLOs per state transition keep the issue lifecycle from devolving."
+  },
+  {
+   "id": 11,
+   "source": "agent monitoring",
+   "relation": "depends_on",
+   "target": "real production traces",
+   "verdict": "supported",
+   "reason": "Agent monitoring's evaluators are calibrated against labels from real production traces."
+  }
+ ]
+}

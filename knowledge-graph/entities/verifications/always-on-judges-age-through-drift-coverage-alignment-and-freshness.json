@@ -1,0 +1,46 @@
+{
+ "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 958,
+ "completion_tokens": 563,
+ "reasoning_tokens": 392,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.3,
+ "completion_tokens_all": 563,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Alignment",
+   "relation": "measured_by",
+   "target": "Matthews correlation",
+   "verdict": "supported",
+   "reason": "Quote defines alignment as Matthews correlation against human labels."
+  },
+  {
+   "id": 1,
+   "source": "Freshness",
+   "relation": "depends_on",
+   "target": "Calibration",
+   "verdict": "co_mention",
+   "reason": "Freshness and calibration are mentioned together, but no dependency is asserted."
+  },
+  {
+   "id": 2,
+   "source": "Purpose-built small models",
+   "relation": "contrasts_with",
+   "target": "Frontier-judge",
+   "verdict": "supported",
+   "reason": "Quote contrasts purpose-built small models with frontier-judge cost."
+  },
+  {
+   "id": 3,
+   "source": "Coverage",
+   "relation": "depends_on",
+   "target": "Named failure modes",
+   "verdict": "co_mention",
+   "reason": "Coverage is described as severity-weighted over named failure modes, not dependent on them."
+  }
+ ]
+}
