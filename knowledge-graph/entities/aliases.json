@@ -30566,7 +30566,9 @@
   "verification-gap": {
    "name": "verification gap",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "verification-gap"
+   ],
    "status": "auto"
   },
   "ms-teams-graph": {
@@ -49240,6 +49242,166 @@
   "before-and-after-deltas": {
    "name": "before-and-after deltas",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "closed-loop-autonomy": {
+   "name": "closed-loop (L4) autonomy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "external-oracle": {
+   "name": "external oracle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "novelty-verification-method": {
+   "name": "novelty-verification method",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chart-validation": {
+   "name": "chart validation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "checker-the-agent-cannot-edit": {
+   "name": "checker the agent cannot edit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "acceptance-criteria-under-human-control": {
+   "name": "acceptance criteria under human control",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mechanical-re-runs": {
+   "name": "mechanical re-runs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-idea-novelty-score": {
+   "name": "per-idea novelty score",
+   "type": "Concept",
+   "aliases": [
+    "Per-idea novelty scores"
+   ],
+   "status": "auto"
+  },
+  "bayesian-active-learning-materials-platform": {
+   "name": "Bayesian-active-learning materials platform",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "physical-measurement": {
+   "name": "physical measurement",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap": {
+   "name": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "autonomous-research-agents": {
+   "name": "autonomous research agents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reviewer-facing-reporting-checklist": {
+   "name": "reviewer-facing reporting checklist",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "audit-artifacts": {
+   "name": "audit artifacts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seeds": {
+   "name": "seeds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ideation": {
+   "name": "ideation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "si-et-al.-2024": {
+   "name": "Si et al. 2024",
+   "type": "Paper",
+   "aliases": [
+    "Si et al. 2025"
+   ],
+   "status": "auto"
+  },
+  "ssim": {
+   "name": "SSIM",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "psnr": {
+   "name": "PSNR",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expert-judgment": {
+   "name": "expert judgment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-data-fidelity": {
+   "name": "semantic data fidelity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "externally-validated-in-loop-oracle": {
+   "name": "externally validated in-loop oracle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "visual-artifact-generation": {
+   "name": "visual-artifact generation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "data-fidelity-verification": {
+   "name": "data-fidelity verification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "population-level-collapse": {
+   "name": "Population-level collapse",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "entropy": {
+   "name": "Entropy",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -73857,6 +74019,106 @@
    "string": 0.809,
    "cosine": 0.803,
    "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "closed-loop (L4) autonomy",
+   "b": "closed-loop control system",
+   "b_id": "closed-loop-control-system",
+   "string": 0.769,
+   "cosine": 0.818,
+   "note": "code-release-does-not-buy-verification-in-research-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "external oracle",
+   "b": "external source",
+   "b_id": "external-source",
+   "string": 0.867,
+   "cosine": 0.829,
+   "note": "code-release-does-not-buy-verification-in-research-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "novelty-verification method",
+   "b": "solvability verification",
+   "b_id": "solvability-verification",
+   "string": 0.818,
+   "cosine": 0.734,
+   "note": "code-release-does-not-buy-verification-in-research-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "chart validation",
+   "b": "schema validation",
+   "b_id": "schema-validation",
+   "string": 0.848,
+   "cosine": 0.801,
+   "note": "code-release-does-not-buy-verification-in-research-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "physical measurement",
+   "b": "measurement",
+   "b_id": "measurement",
+   "string": 0.71,
+   "cosine": 0.895,
+   "note": "code-release-does-not-buy-verification-in-research-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "seeds",
+   "b": "speed",
+   "b_id": "speed",
+   "string": 0.889,
+   "cosine": 0.719,
+   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ideation",
+   "b": "AI delegation",
+   "b_id": "ai-delegation",
+   "string": 0.762,
+   "cosine": 0.627,
+   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Si et al. 2024",
+   "b": "Wei et al., 2023",
+   "b_id": "wei-et-al.-2023",
+   "string": 0.828,
+   "cosine": 0.819,
+   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic data fidelity",
+   "b": "semantic diversity",
+   "b_id": "semantic-diversity",
+   "string": 0.75,
+   "cosine": 0.783,
+   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "data-fidelity verification",
+   "b": "solvability verification",
+   "b_id": "solvability-verification",
+   "string": 0.76,
+   "cosine": 0.736,
+   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,261 @@
+{
+ "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "9b3f2c6513e07fb4",
+ "extracted_at": "2026-12-18T20:31:39-05:00",
+ "seconds": 580.5,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 10305,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+   "type": "Paper",
+   "quote": "Notes on: Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap"
+  },
+  {
+   "name": "Verification Gap",
+   "type": "Concept",
+   "quote": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap"
+  },
+  {
+   "name": "autonomous research agents",
+   "type": "Concept",
+   "quote": "autonomous research agents can now chain ideation, execution, and write-up into a single loop"
+  },
+  {
+   "name": "verification",
+   "type": "Concept",
+   "quote": "It organizes the survey around verification rather than capability"
+  },
+  {
+   "name": "capability",
+   "type": "Concept",
+   "quote": "It organizes the survey around verification rather than capability"
+  },
+  {
+   "name": "external oracle",
+   "type": "Concept",
+   "quote": "no LLM-era system closes its loop against an external oracle"
+  },
+  {
+   "name": "reviewer-facing reporting checklist",
+   "type": "Method",
+   "quote": "converts the result into a reviewer-facing reporting checklist"
+  },
+  {
+   "name": "audit artifacts",
+   "type": "Concept",
+   "quote": "codes audit artifacts per system"
+  },
+  {
+   "name": "novelty-verification method",
+   "type": "Method",
+   "quote": "only 38% report a novelty-verification method"
+  },
+  {
+   "name": "execution traces",
+   "type": "Concept",
+   "quote": "only 38% release seeds or execution traces"
+  },
+  {
+   "name": "seeds",
+   "type": "Concept",
+   "quote": "only 38% release seeds or execution traces"
+  },
+  {
+   "name": "ideation",
+   "type": "Concept",
+   "quote": "chain ideation, execution, and write-up into a single loop"
+  },
+  {
+   "name": "execution",
+   "type": "Concept",
+   "quote": "chain ideation, execution, and write-up into a single loop"
+  },
+  {
+   "name": "Si et al. 2024",
+   "type": "Paper",
+   "quote": "In Si et al. 2024, LLM ideation agents were rated as more novel than expert ideas under blind review"
+  },
+  {
+   "name": "Si et al. 2025",
+   "type": "Paper",
+   "quote": "in Si et al. 2025, ideas rated highly novel at proposal time did not survive execution"
+  },
+  {
+   "name": "SWE-bench",
+   "type": "Dataset",
+   "quote": "A passing test in SWE-bench certifies behavioral equivalence to a held-out patch"
+  },
+  {
+   "name": "SSIM",
+   "type": "Metric",
+   "quote": "image-similarity metrics like SSIM and PSNR miss semantic data fidelity"
+  },
+  {
+   "name": "PSNR",
+   "type": "Metric",
+   "quote": "image-similarity metrics like SSIM and PSNR miss semantic data fidelity"
+  },
+  {
+   "name": "SWE-agent",
+   "type": "Tool",
+   "quote": "SWE-agent verification machinery transfers only partway to research"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Concept",
+   "quote": "LLM judges correlate poorly with expert judgment"
+  },
+  {
+   "name": "expert judgment",
+   "type": "Concept",
+   "quote": "LLM judges correlate poorly with expert judgment"
+  },
+  {
+   "name": "semantic data fidelity",
+   "type": "Concept",
+   "quote": "image-similarity metrics like SSIM and PSNR miss semantic data fidelity"
+  },
+  {
+   "name": "externally validated in-loop oracle",
+   "type": "Concept",
+   "quote": "No LLM-era system shows an externally validated in-loop oracle"
+  },
+  {
+   "name": "visual-artifact generation",
+   "type": "Concept",
+   "quote": "Visual-artifact generation outpaces data-fidelity verification"
+  },
+  {
+   "name": "data-fidelity verification",
+   "type": "Concept",
+   "quote": "Visual-artifact generation outpaces data-fidelity verification"
+  },
+  {
+   "name": "Per-idea novelty scores",
+   "type": "Concept",
+   "quote": "Per-idea novelty scores cannot see population-level collapse."
+  },
+  {
+   "name": "Population-level collapse",
+   "type": "Concept",
+   "quote": "Per-idea novelty scores cannot see population-level collapse."
+  },
+  {
+   "name": "Diversity collapse",
+   "type": "Concept",
+   "quote": "detecting diversity collapse requires a population-level signal such as entropy or coverage over accepted proposals"
+  },
+  {
+   "name": "Entropy",
+   "type": "Metric",
+   "quote": "detecting diversity collapse requires a population-level signal such as entropy or coverage over accepted proposals"
+  },
+  {
+   "name": "Coverage",
+   "type": "Metric",
+   "quote": "detecting diversity collapse requires a population-level signal such as entropy or coverage over accepted proposals"
+  }
+ ],
+ "relations": [
+  {
+   "source": "autonomous research agents",
+   "relation": "uses",
+   "target": "ideation",
+   "quote": "autonomous research agents can now chain ideation, execution, and write-up into a single loop",
+   "verifier": "supported",
+   "verifier_reason": "Agents chain ideation into a single loop, actively employing it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "autonomous research agents",
+   "relation": "uses",
+   "target": "execution",
+   "quote": "autonomous research agents can now chain ideation, execution, and write-up into a single loop",
+   "verifier": "supported",
+   "verifier_reason": "Agents chain execution into a single loop, actively employing it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "verification",
+   "relation": "contrasts_with",
+   "target": "capability",
+   "quote": "It organizes the survey around verification rather than capability",
+   "verifier": "supported",
+   "verifier_reason": "Survey organized around verification rather than capability."
+  },
+  {
+   "source": "visual-artifact generation",
+   "relation": "contrasts_with",
+   "target": "data-fidelity verification",
+   "quote": "Visual-artifact generation outpaces data-fidelity verification",
+   "verifier": "supported",
+   "verifier_reason": "Visual-artifact generation outpaces data-fidelity verification."
+  },
+  {
+   "source": "SSIM",
+   "relation": "contrasts_with",
+   "target": "semantic data fidelity",
+   "quote": "image-similarity metrics like SSIM and PSNR miss semantic data fidelity",
+   "verifier": "supported",
+   "verifier_reason": "SSIM misses semantic data fidelity."
+  },
+  {
+   "source": "PSNR",
+   "relation": "contrasts_with",
+   "target": "semantic data fidelity",
+   "quote": "image-similarity metrics like SSIM and PSNR miss semantic data fidelity",
+   "verifier": "supported",
+   "verifier_reason": "PSNR misses semantic data fidelity."
+  },
+  {
+   "source": "LLM judges",
+   "relation": "contrasts_with",
+   "target": "expert judgment",
+   "quote": "LLM judges correlate poorly with expert judgment",
+   "verifier": "supported",
+   "verifier_reason": "LLM judges correlate poorly with expert judgment."
+  },
+  {
+   "source": "Per-idea novelty scores",
+   "relation": "contrasts_with",
+   "target": "Population-level collapse",
+   "quote": "Per-idea novelty scores cannot see population-level collapse.",
+   "verifier": "supported",
+   "verifier_reason": "Per-idea novelty scores cannot see population-level collapse."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 31,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Diversity collapse",
+   "relation": "depends_on",
+   "target": "Entropy",
+   "quote": "detecting diversity collapse requires a population-level signal such as entropy or coverage over accepted proposals",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says detecting diversity collapse requires entropy, not that collapse depends on it."
+  },
+  {
+   "source": "Diversity collapse",
+   "relation": "depends_on",
+   "target": "Coverage",
+   "quote": "detecting diversity collapse requires a population-level signal such as entropy or coverage over accepted proposals",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says detecting diversity collapse requires coverage, not that collapse depends on it."
+  }
+ ]
+}

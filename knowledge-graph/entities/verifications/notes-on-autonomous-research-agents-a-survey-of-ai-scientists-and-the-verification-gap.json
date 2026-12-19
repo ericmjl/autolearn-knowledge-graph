@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1158,
+ "completion_tokens": 1107,
+ "reasoning_tokens": 731,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.3,
+ "completion_tokens_all": 1107,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "autonomous research agents",
+   "relation": "uses",
+   "target": "ideation",
+   "verdict": "supported",
+   "reason": "Agents chain ideation into a single loop, actively employing it."
+  },
+  {
+   "id": 1,
+   "source": "autonomous research agents",
+   "relation": "uses",
+   "target": "execution",
+   "verdict": "supported",
+   "reason": "Agents chain execution into a single loop, actively employing it."
+  },
+  {
+   "id": 2,
+   "source": "verification",
+   "relation": "contrasts_with",
+   "target": "capability",
+   "verdict": "supported",
+   "reason": "Survey organized around verification rather than capability."
+  },
+  {
+   "id": 3,
+   "source": "visual-artifact generation",
+   "relation": "contrasts_with",
+   "target": "data-fidelity verification",
+   "verdict": "supported",
+   "reason": "Visual-artifact generation outpaces data-fidelity verification."
+  },
+  {
+   "id": 4,
+   "source": "SSIM",
+   "relation": "contrasts_with",
+   "target": "semantic data fidelity",
+   "verdict": "supported",
+   "reason": "SSIM misses semantic data fidelity."
+  },
+  {
+   "id": 5,
+   "source": "PSNR",
+   "relation": "contrasts_with",
+   "target": "semantic data fidelity",
+   "verdict": "supported",
+   "reason": "PSNR misses semantic data fidelity."
+  },
+  {
+   "id": 6,
+   "source": "LLM judges",
+   "relation": "contrasts_with",
+   "target": "expert judgment",
+   "verdict": "supported",
+   "reason": "LLM judges correlate poorly with expert judgment."
+  },
+  {
+   "id": 7,
+   "source": "Per-idea novelty scores",
+   "relation": "contrasts_with",
+   "target": "Population-level collapse",
+   "verdict": "supported",
+   "reason": "Per-idea novelty scores cannot see population-level collapse."
+  },
+  {
+   "id": 8,
+   "source": "Diversity collapse",
+   "relation": "depends_on",
+   "target": "Entropy",
+   "verdict": "co_mention",
+   "reason": "Quote says detecting diversity collapse requires entropy, not that collapse depends on it."
+  },
+  {
+   "id": 9,
+   "source": "Diversity collapse",
+   "relation": "depends_on",
+   "target": "Coverage",
+   "verdict": "co_mention",
+   "reason": "Quote says detecting diversity collapse requires coverage, not that collapse depends on it."
+  }
+ ]
+}

@@ -7332,7 +7332,7 @@
   "type": "Concept",
   "quote": "Always-on judges pay for coverage, and the drift discipline keeps that coverage honest",
   "id": "always-on-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
@@ -7350,7 +7350,7 @@
   "type": "Concept",
   "quote": "per-evaluator alignment as Matthews correlation against human labels",
   "id": "alignment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
@@ -7377,7 +7377,7 @@
   "type": "Method",
   "quote": "purpose-built small models score 100 percent of traffic at a fraction of frontier-judge cost",
   "id": "purpose-built-small-models",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
@@ -7404,7 +7404,7 @@
   "type": "Metric",
   "quote": "regression-catch at CI rose from 60 percent to 91 percent",
   "id": "regression-catch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
@@ -7413,7 +7413,7 @@
   "type": "Metric",
   "quote": "time-to-catch the median regression fell from 11 days to 18 hours",
   "id": "time-to-catch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
@@ -7431,7 +7431,7 @@
   "type": "Concept",
   "quote": "severity-weighted coverage of named failure modes",
   "id": "named-failure-modes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say",
@@ -12490,6 +12490,114 @@
   "quote": "role-typed harnesses never launder at all",
   "id": "role-typed-harnesses",
   "how": "alias"
+ },
+ {
+  "note": "code-release-does-not-buy-verification-in-research-agents",
+  "kind": "evergreen",
+  "surface": "verification-gap",
+  "type": "Concept",
+  "quote": "In the verification-gap survey, 83% of the 24 runnable systems release code",
+  "id": "verification-gap",
+  "how": "alias"
+ },
+ {
+  "note": "code-release-does-not-buy-verification-in-research-agents",
+  "kind": "evergreen",
+  "surface": "closed-loop (L4) autonomy",
+  "type": "Concept",
+  "quote": "Of nine systems reaching closed-loop (L4) autonomy, seven are mechanical re-runs",
+  "id": "closed-loop-autonomy",
+  "how": "new"
+ },
+ {
+  "note": "code-release-does-not-buy-verification-in-research-agents",
+  "kind": "evergreen",
+  "surface": "external oracle",
+  "type": "Concept",
+  "quote": "no LLM-era system yet closes its loop against an external oracle",
+  "id": "external-oracle",
+  "how": "new"
+ },
+ {
+  "note": "code-release-does-not-buy-verification-in-research-agents",
+  "kind": "evergreen",
+  "surface": "novelty-verification method",
+  "type": "Concept",
+  "quote": "only 38% report any novelty-verification method",
+  "id": "novelty-verification-method",
+  "how": "new"
+ },
+ {
+  "note": "code-release-does-not-buy-verification-in-research-agents",
+  "kind": "evergreen",
+  "surface": "execution traces",
+  "type": "Concept",
+  "quote": "only 38% release the seeds or execution traces needed to reproduce a run",
+  "id": "execution-traces",
+  "how": "alias"
+ },
+ {
+  "note": "code-release-does-not-buy-verification-in-research-agents",
+  "kind": "evergreen",
+  "surface": "chart validation",
+  "type": "Concept",
+  "quote": "chart validation inspects readability and plausibility rather than recomputing encoded values",
+  "id": "chart-validation",
+  "how": "new"
+ },
+ {
+  "note": "code-release-does-not-buy-verification-in-research-agents",
+  "kind": "evergreen",
+  "surface": "checker the agent cannot edit",
+  "type": "Concept",
+  "quote": "(see: verify the artifact with a checker the agent cannot edit)",
+  "id": "checker-the-agent-cannot-edit",
+  "how": "new"
+ },
+ {
+  "note": "code-release-does-not-buy-verification-in-research-agents",
+  "kind": "evergreen",
+  "surface": "acceptance criteria under human control",
+  "type": "Concept",
+  "quote": "a checker the agent cannot edit plus acceptance criteria under human control",
+  "id": "acceptance-criteria-under-human-control",
+  "how": "new"
+ },
+ {
+  "note": "code-release-does-not-buy-verification-in-research-agents",
+  "kind": "evergreen",
+  "surface": "mechanical re-runs",
+  "type": "Method",
+  "quote": "seven are mechanical re-runs",
+  "id": "mechanical-re-runs",
+  "how": "new"
+ },
+ {
+  "note": "code-release-does-not-buy-verification-in-research-agents",
+  "kind": "evergreen",
+  "surface": "per-idea novelty score",
+  "type": "Concept",
+  "quote": "a per-idea novelty score cannot see a cross-run collapse of idea diversity",
+  "id": "per-idea-novelty-score",
+  "how": "new"
+ },
+ {
+  "note": "code-release-does-not-buy-verification-in-research-agents",
+  "kind": "evergreen",
+  "surface": "Bayesian-active-learning materials platform",
+  "type": "Tool",
+  "quote": "the single externally validated case anchors a Bayesian-active-learning materials platform by physical measurement",
+  "id": "bayesian-active-learning-materials-platform",
+  "how": "new"
+ },
+ {
+  "note": "code-release-does-not-buy-verification-in-research-agents",
+  "kind": "evergreen",
+  "surface": "physical measurement",
+  "type": "Method",
+  "quote": "the single externally validated case anchors a Bayesian-active-learning materials platform by physical measurement",
+  "id": "physical-measurement",
+  "how": "new"
  },
  {
   "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
@@ -38076,7 +38184,7 @@
   "type": "Concept",
   "quote": "AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality",
   "id": "ai-agent-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38085,7 +38193,7 @@
   "type": "Metric",
   "quote": "AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality",
   "id": "kpis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38103,7 +38211,7 @@
   "type": "Concept",
   "quote": "AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality",
   "id": "issue-centric-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38112,7 +38220,7 @@
   "type": "Organization",
   "quote": "Link: <https://scorable.ai/post/ai-agent-monitoring-for-heads-of-ai>",
   "id": "scorable.ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38121,7 +38229,7 @@
   "type": "Person",
   "quote": "Ari Heljakka argues that agent monitoring is a quality-management discipline",
   "id": "ari-heljakka",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38130,7 +38238,7 @@
   "type": "Concept",
   "quote": "Ari Heljakka argues that agent monitoring is a quality-management discipline",
   "id": "agent-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38139,7 +38247,7 @@
   "type": "Concept",
   "quote": "agent monitoring is a quality-management discipline with four operational properties",
   "id": "quality-management-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38148,7 +38256,7 @@
   "type": "Concept",
   "quote": "The KPI stack centers on severity-weighted coverage",
   "id": "kpi-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38157,7 +38265,7 @@
   "type": "Metric",
   "quote": "The KPI stack centers on severity-weighted coverage",
   "id": "severity-weighted-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38166,7 +38274,7 @@
   "type": "Metric",
   "quote": "per-evaluator alignment (Matthews correlation against human labels)",
   "id": "per-evaluator-alignment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38202,7 +38310,7 @@
   "type": "Concept",
   "quote": "turning reactive firefighting into compounding quality",
   "id": "reactive-firefighting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38211,7 +38319,7 @@
   "type": "Method",
   "quote": "Agent monitoring is a continuous loop of observation, annotation, evaluator generation, and gated deployment against named failure modes with per-dimension calibrated scoring.",
   "id": "evaluator-generation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38220,7 +38328,7 @@
   "type": "Dataset",
   "quote": "The source defines production-grade agent monitoring as that four-stage loop, with evaluators calibrated against labels from real production traces, not synthetic benchmarks.",
   "id": "real-production-traces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38229,7 +38337,7 @@
   "type": "Concept",
   "quote": "Semantic failures do not throw errors.",
   "id": "semantic-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38238,7 +38346,7 @@
   "type": "Concept",
   "quote": "A 200 OK with a hallucinated answer looks identical to a 200 OK with a correct answer in HTTP-level monitoring.",
   "id": "http-level-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38265,7 +38373,7 @@
   "type": "Concept",
   "quote": "The issue lifecycle is the engine.",
   "id": "issue-lifecycle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
@@ -38283,7 +38391,7 @@
   "type": "Concept",
   "quote": "Before-and-after deltas are the executive currency.",
   "id": "before-and-after-deltas",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-regression-testing-from-production-failures",
@@ -40632,6 +40740,276 @@
   "type": "Method",
   "quote": "complex grading such as LLM-as-a-judge and test rubrics",
   "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+  "type": "Paper",
+  "quote": "Notes on: Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+  "id": "autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "Verification Gap",
+  "type": "Concept",
+  "quote": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+  "id": "verification-gap",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "autonomous research agents",
+  "type": "Concept",
+  "quote": "autonomous research agents can now chain ideation, execution, and write-up into a single loop",
+  "id": "autonomous-research-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "verification",
+  "type": "Concept",
+  "quote": "It organizes the survey around verification rather than capability",
+  "id": "verification",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "capability",
+  "type": "Concept",
+  "quote": "It organizes the survey around verification rather than capability",
+  "id": "capability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "external oracle",
+  "type": "Concept",
+  "quote": "no LLM-era system closes its loop against an external oracle",
+  "id": "external-oracle",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "reviewer-facing reporting checklist",
+  "type": "Method",
+  "quote": "converts the result into a reviewer-facing reporting checklist",
+  "id": "reviewer-facing-reporting-checklist",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "audit artifacts",
+  "type": "Concept",
+  "quote": "codes audit artifacts per system",
+  "id": "audit-artifacts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "novelty-verification method",
+  "type": "Method",
+  "quote": "only 38% report a novelty-verification method",
+  "id": "novelty-verification-method",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "execution traces",
+  "type": "Concept",
+  "quote": "only 38% release seeds or execution traces",
+  "id": "execution-traces",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "seeds",
+  "type": "Concept",
+  "quote": "only 38% release seeds or execution traces",
+  "id": "seeds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "ideation",
+  "type": "Concept",
+  "quote": "chain ideation, execution, and write-up into a single loop",
+  "id": "ideation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "execution",
+  "type": "Concept",
+  "quote": "chain ideation, execution, and write-up into a single loop",
+  "id": "execution",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "Si et al. 2024",
+  "type": "Paper",
+  "quote": "In Si et al. 2024, LLM ideation agents were rated as more novel than expert ideas under blind review",
+  "id": "si-et-al.-2024",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "Si et al. 2025",
+  "type": "Paper",
+  "quote": "in Si et al. 2025, ideas rated highly novel at proposal time did not survive execution",
+  "id": "si-et-al.-2024",
+  "how": "auto-merge string=0.93 cos=0.96"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "SWE-bench",
+  "type": "Dataset",
+  "quote": "A passing test in SWE-bench certifies behavioral equivalence to a held-out patch",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "SSIM",
+  "type": "Metric",
+  "quote": "image-similarity metrics like SSIM and PSNR miss semantic data fidelity",
+  "id": "ssim",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "PSNR",
+  "type": "Metric",
+  "quote": "image-similarity metrics like SSIM and PSNR miss semantic data fidelity",
+  "id": "psnr",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "SWE-agent",
+  "type": "Tool",
+  "quote": "SWE-agent verification machinery transfers only partway to research",
+  "id": "swe-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "LLM judges",
+  "type": "Concept",
+  "quote": "LLM judges correlate poorly with expert judgment",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "expert judgment",
+  "type": "Concept",
+  "quote": "LLM judges correlate poorly with expert judgment",
+  "id": "expert-judgment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "semantic data fidelity",
+  "type": "Concept",
+  "quote": "image-similarity metrics like SSIM and PSNR miss semantic data fidelity",
+  "id": "semantic-data-fidelity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "externally validated in-loop oracle",
+  "type": "Concept",
+  "quote": "No LLM-era system shows an externally validated in-loop oracle",
+  "id": "externally-validated-in-loop-oracle",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "visual-artifact generation",
+  "type": "Concept",
+  "quote": "Visual-artifact generation outpaces data-fidelity verification",
+  "id": "visual-artifact-generation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "data-fidelity verification",
+  "type": "Concept",
+  "quote": "Visual-artifact generation outpaces data-fidelity verification",
+  "id": "data-fidelity-verification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "Per-idea novelty scores",
+  "type": "Concept",
+  "quote": "Per-idea novelty scores cannot see population-level collapse.",
+  "id": "per-idea-novelty-score",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "Population-level collapse",
+  "type": "Concept",
+  "quote": "Per-idea novelty scores cannot see population-level collapse.",
+  "id": "population-level-collapse",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "Diversity collapse",
+  "type": "Concept",
+  "quote": "detecting diversity collapse requires a population-level signal such as entropy or coverage over accepted proposals",
+  "id": "diversity-collapse",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "Entropy",
+  "type": "Metric",
+  "quote": "detecting diversity collapse requires a population-level signal such as entropy or coverage over accepted proposals",
+  "id": "entropy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
+  "kind": "source-note",
+  "surface": "Coverage",
+  "type": "Metric",
+  "quote": "detecting diversity collapse requires a population-level signal such as entropy or coverage over accepted proposals",
+  "id": "coverage",
   "how": "alias"
  },
  {

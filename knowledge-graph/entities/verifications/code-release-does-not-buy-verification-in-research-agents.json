@@ -1,0 +1,30 @@
+{
+ "note": "code-release-does-not-buy-verification-in-research-agents",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 900,
+ "completion_tokens": 838,
+ "reasoning_tokens": 728,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.1,
+ "completion_tokens_all": 838,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "mechanical re-runs",
+   "relation": "part_of",
+   "target": "closed-loop (L4) autonomy",
+   "verdict": "co_mention",
+   "reason": "Quote lists mechanical re-runs as a subset of systems reaching closed-loop autonomy, not as a component of it."
+  },
+  {
+   "id": 1,
+   "source": "Bayesian-active-learning materials platform",
+   "relation": "uses",
+   "target": "physical measurement",
+   "verdict": "co_mention",
+   "reason": "Quote says a case anchors the platform by physical measurement; does not say the platform itself uses physical measurement."
+  }
+ ]
+}
