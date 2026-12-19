@@ -1,0 +1,118 @@
+{
+ "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3291157fe9951bd8",
+ "extracted_at": "2026-12-18T18:18:53-05:00",
+ "prompt_tokens": 1791,
+ "completion_tokens": 3604,
+ "reasoning_tokens": 2877,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.6,
+ "completion_tokens_all": 3604,
+ "entities": [
+  {
+   "name": "VITAL",
+   "type": "Concept",
+   "quote": "The authors developed VITAL (Validation by Intended use, Traceability, Autonomy and Lifecycle evidence), a four-layer, risk-proportionate validation framework"
+  },
+  {
+   "name": "trajectory",
+   "type": "Concept",
+   "quote": "moving the unit of validation from final outputs alone to the execution trajectory and its lifecycle evidence"
+  },
+  {
+   "name": "final output",
+   "type": "Concept",
+   "quote": "The unit of validation is the trajectory, not the final output."
+  },
+  {
+   "name": "risk scoring",
+   "type": "Method",
+   "quote": "Risk scoring multiplies a base agentic risk by reversibility, transparency and patient-impact multipliers."
+  },
+  {
+   "name": "base agentic risk",
+   "type": "Concept",
+   "quote": "Risk scoring multiplies a base agentic risk by reversibility, transparency and patient-impact multipliers."
+  },
+  {
+   "name": "acceptance criteria",
+   "type": "Concept",
+   "quote": "Acceptance criteria should be specified before testing."
+  },
+  {
+   "name": "revalidation triggers",
+   "type": "Concept",
+   "quote": "Revalidation triggers follow material changes."
+  },
+  {
+   "name": "material changes",
+   "type": "Concept",
+   "quote": "Revalidation triggers follow material changes."
+  },
+  {
+   "name": "evidence packages",
+   "type": "Concept",
+   "quote": "Evidence packages include context-of-use specifications, component versions, validation protocols, traces, deviations, monitoring plans and revalidation triggers."
+  }
+ ],
+ "relations": [
+  {
+   "source": "trajectory",
+   "relation": "contrasts_with",
+   "target": "final output",
+   "quote": "The unit of validation is the trajectory, not the final output.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts trajectory with final output as validation unit."
+  },
+  {
+   "source": "risk scoring",
+   "relation": "uses",
+   "target": "base agentic risk",
+   "quote": "Risk scoring multiplies a base agentic risk by reversibility, transparency and patient-impact multipliers.",
+   "verifier": "supported",
+   "verifier_reason": "Risk scoring multiplies base agentic risk by other factors.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "revalidation triggers",
+   "relation": "depends_on",
+   "target": "material changes",
+   "quote": "Revalidation triggers follow material changes.",
+   "verifier": "supported",
+   "verifier_reason": "Triggers follow material changes, indicating dependence on them."
+  },
+  {
+   "source": "revalidation triggers",
+   "relation": "part_of",
+   "target": "evidence packages",
+   "quote": "Evidence packages include context-of-use specifications, component versions, validation protocols, traces, deviations, monitoring plans and revalidation triggers.",
+   "verifier": "supported",
+   "verifier_reason": "Evidence packages include revalidation triggers."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "VITAL",
+    "relation": "uses",
+    "target": "trajectory",
+    "quote": "moving the unit of validation from final outputs alone to the execution trajectory and its lifecycle evidence"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

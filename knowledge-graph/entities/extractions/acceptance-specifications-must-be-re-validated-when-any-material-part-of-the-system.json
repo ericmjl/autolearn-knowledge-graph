@@ -1,0 +1,88 @@
+{
+ "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "a38b749af362d209",
+ "extracted_at": "2026-12-18T18:26:15-05:00",
+ "seconds": 549.2,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5010,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Acceptance specifications",
+   "type": "Concept",
+   "quote": "Acceptance specifications are living contracts, not one-time gates."
+  },
+  {
+   "name": "one-time gates",
+   "type": "Concept",
+   "quote": "Acceptance specifications are living contracts, not one-time gates."
+  },
+  {
+   "name": "VITAL source",
+   "type": "Tool",
+   "quote": "In the VITAL source, the context-of-use specification, versioned assumptions and weights, validation protocol and revalidation triggers are written down and tied to a risk classification"
+  },
+  {
+   "name": "risk classification",
+   "type": "Concept",
+   "quote": "In the VITAL source, the context-of-use specification, versioned assumptions and weights, validation protocol and revalidation triggers are written down and tied to a risk classification"
+  },
+  {
+   "name": "revalidation",
+   "type": "Method",
+   "quote": "The mechanism is revalidation on every material change."
+  },
+  {
+   "name": "checker discipline",
+   "type": "Concept",
+   "quote": "That mirrors the verify-the-artifact note's checker discipline with one addition: the checker's acceptance criteria must be re-read after every configuration change"
+  },
+  {
+   "name": "VITAL",
+   "type": "Concept",
+   "quote": "VITAL: A framework for validating agentic AI in pharmaceutical drug development and clinical trial operations"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Acceptance specifications",
+   "relation": "contrasts_with",
+   "target": "one-time gates",
+   "quote": "Acceptance specifications are living contracts, not one-time gates.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets acceptance specifications against one-time gates."
+  },
+  {
+   "source": "VITAL source",
+   "relation": "uses",
+   "target": "risk classification",
+   "quote": "In the VITAL source, the context-of-use specification, versioned assumptions and weights, validation protocol and revalidation triggers are written down and tied to a risk classification",
+   "verifier": "supported",
+   "verifier_reason": "Quote says VITAL source items are tied to a risk classification.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "VITAL source",
+   "relation": "uses",
+   "target": "revalidation",
+   "quote": "in the VITAL source revalidation follows material changes to data sources, cohort logic, models, prompts, analytical tools, orchestration, access permissions or intended use",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions revalidation in VITAL source but does not say it is used."
+  }
+ ]
+}

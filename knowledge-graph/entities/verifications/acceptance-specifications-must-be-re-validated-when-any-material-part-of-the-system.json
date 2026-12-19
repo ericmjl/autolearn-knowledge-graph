@@ -1,0 +1,38 @@
+{
+ "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 954,
+ "completion_tokens": 567,
+ "reasoning_tokens": 439,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.4,
+ "completion_tokens_all": 567,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Acceptance specifications",
+   "relation": "contrasts_with",
+   "target": "one-time gates",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets acceptance specifications against one-time gates."
+  },
+  {
+   "id": 1,
+   "source": "VITAL source",
+   "relation": "uses",
+   "target": "risk classification",
+   "verdict": "supported",
+   "reason": "Quote says VITAL source items are tied to a risk classification."
+  },
+  {
+   "id": 2,
+   "source": "VITAL source",
+   "relation": "uses",
+   "target": "revalidation",
+   "verdict": "co_mention",
+   "reason": "Quote mentions revalidation in VITAL source but does not say it is used."
+  }
+ ]
+}

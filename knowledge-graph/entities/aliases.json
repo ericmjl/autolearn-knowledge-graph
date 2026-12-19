@@ -49017,6 +49017,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "acceptance-specifications": {
+   "name": "Acceptance specifications",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "one-time-gates": {
+   "name": "one-time gates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vital-source": {
+   "name": "VITAL source",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "risk-classification": {
+   "name": "risk classification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "revalidation": {
+   "name": "revalidation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "checker-discipline": {
+   "name": "checker discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vital": {
+   "name": "VITAL",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "final-output": {
+   "name": "final output",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "risk-scoring": {
+   "name": "risk scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "base-agentic-risk": {
+   "name": "base agentic risk",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "acceptance-criteria": {
+   "name": "acceptance criteria",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "revalidation-triggers": {
+   "name": "revalidation triggers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "material-changes": {
+   "name": "material changes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-packages": {
+   "name": "evidence packages",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -73442,6 +73526,86 @@
    "string": 0.8,
    "cosine": 0.769,
    "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "one-time gates",
+   "b": "one-time fixes",
+   "b_id": "one-time-fixes",
+   "string": 0.769,
+   "cosine": 0.763,
+   "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "risk classification",
+   "b": "task classification",
+   "b_id": "task-classification",
+   "string": 0.895,
+   "cosine": 0.776,
+   "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "revalidation",
+   "b": "re-validation",
+   "b_id": "re-validation",
+   "string": 0.96,
+   "cosine": 0.692,
+   "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "final output",
+   "b": "Blind outputs",
+   "b_id": "blind-outputs",
+   "string": 0.75,
+   "cosine": 0.718,
+   "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "risk scoring",
+   "b": "re-scoring",
+   "b_id": "re-scoring",
+   "string": 0.818,
+   "cosine": 0.723,
+   "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "revalidation triggers",
+   "b": "re-audit on triggers",
+   "b_id": "re-audit-on-triggers",
+   "string": 0.769,
+   "cosine": 0.741,
+   "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "material changes",
+   "b": "Material harm",
+   "b_id": "material-harm",
+   "string": 0.786,
+   "cosine": 0.786,
+   "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evidence packages",
+   "b": "Evidence gates",
+   "b_id": "evidence-gates",
+   "string": 0.759,
+   "cosine": 0.757,
+   "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

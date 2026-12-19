@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 959,
+ "completion_tokens": 408,
+ "reasoning_tokens": 258,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.2,
+ "completion_tokens_all": 408,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "trajectory",
+   "relation": "contrasts_with",
+   "target": "final output",
+   "verdict": "supported",
+   "reason": "Quote contrasts trajectory with final output as validation unit."
+  },
+  {
+   "id": 1,
+   "source": "risk scoring",
+   "relation": "uses",
+   "target": "base agentic risk",
+   "verdict": "supported",
+   "reason": "Risk scoring multiplies base agentic risk by other factors."
+  },
+  {
+   "id": 2,
+   "source": "revalidation triggers",
+   "relation": "depends_on",
+   "target": "material changes",
+   "verdict": "supported",
+   "reason": "Triggers follow material changes, indicating dependence on them."
+  },
+  {
+   "id": 3,
+   "source": "revalidation triggers",
+   "relation": "part_of",
+   "target": "evidence packages",
+   "verdict": "supported",
+   "reason": "Evidence packages include revalidation triggers."
+  }
+ ]
+}

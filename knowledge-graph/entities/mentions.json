@@ -4968,6 +4968,69 @@
   "how": "alias"
  },
  {
+  "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+  "kind": "evergreen",
+  "surface": "Acceptance specifications",
+  "type": "Concept",
+  "quote": "Acceptance specifications are living contracts, not one-time gates.",
+  "id": "acceptance-specifications",
+  "how": "new"
+ },
+ {
+  "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+  "kind": "evergreen",
+  "surface": "one-time gates",
+  "type": "Concept",
+  "quote": "Acceptance specifications are living contracts, not one-time gates.",
+  "id": "one-time-gates",
+  "how": "new"
+ },
+ {
+  "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+  "kind": "evergreen",
+  "surface": "VITAL source",
+  "type": "Tool",
+  "quote": "In the VITAL source, the context-of-use specification, versioned assumptions and weights, validation protocol and revalidation triggers are written down and tied to a risk classification",
+  "id": "vital-source",
+  "how": "new"
+ },
+ {
+  "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+  "kind": "evergreen",
+  "surface": "risk classification",
+  "type": "Concept",
+  "quote": "In the VITAL source, the context-of-use specification, versioned assumptions and weights, validation protocol and revalidation triggers are written down and tied to a risk classification",
+  "id": "risk-classification",
+  "how": "new"
+ },
+ {
+  "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+  "kind": "evergreen",
+  "surface": "revalidation",
+  "type": "Method",
+  "quote": "The mechanism is revalidation on every material change.",
+  "id": "revalidation",
+  "how": "new"
+ },
+ {
+  "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+  "kind": "evergreen",
+  "surface": "checker discipline",
+  "type": "Concept",
+  "quote": "That mirrors the verify-the-artifact note's checker discipline with one addition: the checker's acceptance criteria must be re-read after every configuration change",
+  "id": "checker-discipline",
+  "how": "new"
+ },
+ {
+  "note": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+  "kind": "evergreen",
+  "surface": "VITAL",
+  "type": "Concept",
+  "quote": "VITAL: A framework for validating agentic AI in pharmaceutical drug development and clinical trial operations",
+  "id": "vital",
+  "how": "new"
+ },
+ {
   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
   "kind": "evergreen",
   "surface": "trifecta circuit",
@@ -84057,7 +84120,7 @@
   "type": "Concept",
   "quote": "evolves the external scaffold around a frozen LLM",
   "id": "scaffold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
@@ -84075,7 +84138,7 @@
   "type": "Dataset",
   "quote": "On ITBench SRE the evolved Stirrup harness reaches 75.0% task score vs a 40.0% baseline",
   "id": "itbench-sre",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
@@ -84129,7 +84192,7 @@
   "type": "Metric",
   "quote": "reaches 75.0% task score vs a 40.0% baseline",
   "id": "task-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504",
@@ -84147,7 +84210,7 @@
   "type": "Concept",
   "quote": "Accepted patches cluster into interface repair",
   "id": "interface-repair",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments",
@@ -92131,6 +92194,87 @@
   "quote": "it does not provide a calibrated scalar score or a guarantee of correctness",
   "id": "calibrated-scalar-score",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+  "kind": "source-note",
+  "surface": "VITAL",
+  "type": "Concept",
+  "quote": "The authors developed VITAL (Validation by Intended use, Traceability, Autonomy and Lifecycle evidence), a four-layer, risk-proportionate validation framework",
+  "id": "vital",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+  "kind": "source-note",
+  "surface": "trajectory",
+  "type": "Concept",
+  "quote": "moving the unit of validation from final outputs alone to the execution trajectory and its lifecycle evidence",
+  "id": "trajectory",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+  "kind": "source-note",
+  "surface": "final output",
+  "type": "Concept",
+  "quote": "The unit of validation is the trajectory, not the final output.",
+  "id": "final-output",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+  "kind": "source-note",
+  "surface": "risk scoring",
+  "type": "Method",
+  "quote": "Risk scoring multiplies a base agentic risk by reversibility, transparency and patient-impact multipliers.",
+  "id": "risk-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+  "kind": "source-note",
+  "surface": "base agentic risk",
+  "type": "Concept",
+  "quote": "Risk scoring multiplies a base agentic risk by reversibility, transparency and patient-impact multipliers.",
+  "id": "base-agentic-risk",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+  "kind": "source-note",
+  "surface": "acceptance criteria",
+  "type": "Concept",
+  "quote": "Acceptance criteria should be specified before testing.",
+  "id": "acceptance-criteria",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+  "kind": "source-note",
+  "surface": "revalidation triggers",
+  "type": "Concept",
+  "quote": "Revalidation triggers follow material changes.",
+  "id": "revalidation-triggers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+  "kind": "source-note",
+  "surface": "material changes",
+  "type": "Concept",
+  "quote": "Revalidation triggers follow material changes.",
+  "id": "material-changes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+  "kind": "source-note",
+  "surface": "evidence packages",
+  "type": "Concept",
+  "quote": "Evidence packages include context-of-use specifications, component versions, validation protocols, traces, deviations, monitoring plans and revalidation triggers.",
+  "id": "evidence-packages",
+  "how": "new"
  },
  {
   "note": "notes-on-warm-sandbox-pool-openhands-docs",
@@ -112479,7 +112623,7 @@
   "type": "Metric",
   "quote": "score on turns-per-task and cost per task as well as accuracy",
   "id": "turns-per-task",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
@@ -112515,7 +112659,7 @@
   "type": "Concept",
   "quote": "Accepted patches cluster into three learned specializations, interface repair, environment-convention encoding, and search compression",
   "id": "environment-convention-encoding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
@@ -112524,7 +112668,7 @@
   "type": "Concept",
   "quote": "Accepted patches cluster into three learned specializations, interface repair, environment-convention encoding, and search compression",
   "id": "search-compression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
