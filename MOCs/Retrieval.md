@@ -75,6 +75,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning|When should I search more: Adaptive Complex Query Optimization with Reinforcement Learning]]
 - [[notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag|The Semantic Illusion: Certified Limits of Embedding-Based Hallucination Detection in RAG Systems]]
 - [[notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates|The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co]]
+- [[notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget|Replace, Don’t Expand: Mitigating Context Dilution in Multi-Hop RAG via Fixed-Budget Evidence Assembly]]
 
 ## Notes
 

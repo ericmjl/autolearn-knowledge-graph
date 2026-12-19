@@ -172,6 +172,7 @@
 - [[notes-on-proact-agentic-lookahead-in-interactive-environments|ProAct: Agentic Lookahead in Interactive Environments]]
 - [[notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control|A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control]]
 - [[notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning|Think Again or Think Longer? Selective Verification for Budget-Aware Reasoning]]
+- [[notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget|Replace, Don’t Expand: Mitigating Context Dilution in Multi-Hop RAG via Fixed-Budget Evidence Assembly]]
 
 ## Notes
 
@@ -340,6 +341,7 @@
 - [[environment-grounded-lookahead-distills-search-into-foresight|Environment-grounded lookahead distills search into foresight]]
 - [[a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime|A zero training-time monitor readout cannot identify the behavioral regime]]
 - [[three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench|Three eval loops catch three different failures, and the shadow loop owns the bench]]
+- [[fixed-budget-repair-repairs-what-the-union-gate-misses|Fixed-budget repair repairs what the union gate misses]]
 
 ## Open questions
 

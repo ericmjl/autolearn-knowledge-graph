@@ -124,6 +124,7 @@
 - [[compaction-summaries-are-instruction-channels-the-runtime-must-grep|Compaction summaries are instruction channels the runtime must grep]]
 - [[kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding|KV-cache hit rate is the alertable signal that prefix discipline is holding]]
 - [[a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction|A cache breakpoint at the system prompt boundary holds the system prompt across compaction]]
+- [[fixed-budget-repair-repairs-what-the-union-gate-misses|Fixed-budget repair repairs what the union gate misses]]
 
 ## Open questions
 

@@ -36285,6 +36285,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/selective-verification-is-a-recovery-tool-not-the-cheapest-path.md"
+    },
+    {
+      "id": "raw-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+      "type": "RawArticle",
+      "label": "Replace, Don\u2019t Expand: Mitigating Context Dilution in Multi-Hop RAG via Fixed-Budget Evidence Assembly",
+      "title": "Replace, Don\u2019t Expand: Mitigating Context Dilution in Multi-Hop RAG via Fixed-Budget Evidence Assembly",
+      "url": "https://arxiv.org/html/2512.10787v2",
+      "hash_sha256": "f5bd09d8043c9f77",
+      "fetched_at": "2026-12-19T22:01:55Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget.md",
+      "created_at": "2026-12-19T22:16:35Z"
+    },
+    {
+      "id": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+      "type": "SourceNote",
+      "label": "Notes on: Replace, Don\u2019t Expand: Mitigating Context Dilution in Multi-Hop RAG via Fixed-Budget Evidence Assembly",
+      "title": "Notes on: Replace, Don\u2019t Expand: Mitigating Context Dilution in Multi-Hop RAG via Fixed-Budget Evidence Assembly",
+      "raw": "replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+      "url": "https://arxiv.org/html/2512.10787v2",
+      "created_at": "2026-12-19T22:03:06Z",
+      "updated_at": "2026-12-19T22:03:06Z",
+      "path": "source-notes/notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget.md"
+    },
+    {
+      "id": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+      "type": "EvergreenNote",
+      "label": "Fixed-budget repair repairs what the union gate misses",
+      "title": "Fixed-budget repair repairs what the union gate misses",
+      "slug": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+      "inputs": [
+        "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+        "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2512.10787v2",
+        "https://en.wikipedia.org/wiki/Rag",
+        "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-19T22:13:04Z",
+      "updated_at": "2026-12-19T22:13:04Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/fixed-budget-repair-repairs-what-the-union-gate-misses.md"
     }
   ],
   "edges": [
@@ -55149,6 +55197,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+      "target": "total-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+      "target": "total-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -57427,6 +57503,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",
       "target": "raw-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+      "target": "raw-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget"
     },
     {
       "type": "SUMMARIZES",
@@ -61809,6 +61890,16 @@
       "target": "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes",
       "why": "A builds on B by adding first-mistake localization and verifier-based gating beyond pass^k/end-state scoring.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+      "target": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+      "target": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval"
     },
     {
       "type": "SYNTHESIZES",
@@ -67003,29 +67094,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
-      "target": "total-tokens",
+      "source": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+      "target": "multi-hop-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
-      "target": "token-cost",
+      "source": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+      "target": "total-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
-      "target": "total-tokens",
+      "source": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
+      "target": "inference-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "selective-verification-is-a-recovery-tool-not-the-cheapest-path",
-      "target": "token-cost",
+      "source": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+      "target": "total-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
