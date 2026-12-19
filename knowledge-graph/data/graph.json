@@ -35114,6 +35114,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system.md"
+    },
+    {
+      "id": "raw-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+      "type": "RawArticle",
+      "label": "AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality",
+      "title": "AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality",
+      "url": "https://scorable.ai/post/ai-agent-monitoring-for-heads-of-ai",
+      "hash_sha256": "ca26cdd4c9cd0079",
+      "fetched_at": "2026-12-19T00:02:09Z",
+      "fetch_status": "ok",
+      "domain": "scorable.ai",
+      "path": "raw/ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric.md",
+      "created_at": "2026-12-19T00:14:54Z"
+    },
+    {
+      "id": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+      "type": "SourceNote",
+      "label": "Notes on: AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality",
+      "title": "Notes on: AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality",
+      "raw": "ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+      "url": "https://scorable.ai/post/ai-agent-monitoring-for-heads-of-ai",
+      "created_at": "2026-12-19T00:02:44Z",
+      "updated_at": "2026-12-19T00:02:44Z",
+      "path": "source-notes/notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric.md"
+    },
+    {
+      "id": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+      "type": "EvergreenNote",
+      "label": "Always-on judges age through drift: coverage, alignment, and freshness",
+      "title": "Always-on judges age through drift: coverage, alignment, and freshness",
+      "slug": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+      "inputs": [
+        "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+        "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction"
+      ],
+      "provenance_urls": [
+        "https://scorable.ai/post/ai-agent-monitoring-for-heads-of-ai",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://galileo.ai/blog/multi-agent-ai-system-failure-recovery",
+        "https://en.wikipedia.org/wiki/Test",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-19T00:11:14Z",
+      "updated_at": "2026-12-19T00:11:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/always-on-judges-age-through-drift-coverage-alignment-and-freshness.md"
     }
   ],
   "edges": [
@@ -53404,6 +53454,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "target": "non-determinism",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "target": "generic-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "target": "retrieval-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
+      "target": "agent-starts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -53707,6 +53813,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters",
       "target": "raw-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+      "target": "raw-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric"
     },
     {
       "type": "SUMMARIZES",
@@ -57711,6 +57822,16 @@
       "type": "SYNTHESIZES",
       "source": "allowedtools-keeps-the-cache-activetools-breaks-it",
       "target": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+      "target": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+      "target": "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction"
     },
     {
       "type": "SYNTHESIZES",
@@ -64903,57 +65024,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
-      "target": "non-determinism",
+      "source": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+      "target": "eval-suite",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
+      "source": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
       "target": "generic-benchmarks",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
-      "target": "agentic-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and",
-      "target": "retrieval-quality",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system",
-      "target": "agent-starts",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

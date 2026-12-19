@@ -285,6 +285,7 @@
 - [[notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration|Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration]]
 - [[notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days|Human-in-the-Loop AI Review Queues (2026): Scalable Workflows, SLAs & Feedback Loops | All Days Tech]]
 - [[notes-on-vital-a-framework-for-validating-agentic-ai-in-pharmaceutical-drug-development-and|VITAL: A framework for validating agentic AI in pharmaceutical drug development and clinical trial operations]]
+- [[notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric|AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality]]
 
 ## Notes
 
@@ -594,6 +595,7 @@
 - [[a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem|A saturated review queue is a routing problem, not a staffing problem]]
 - [[chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty|Chain-of-thought faithfulness saturates low, so traces cannot certify honesty]]
 - [[acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system|Acceptance specifications must be re-validated when any material part of the system changes]]
+- [[always-on-judges-age-through-drift-coverage-alignment-and-freshness|Always-on judges age through drift: coverage, alignment, and freshness]]
 
 ## Open questions
 
