@@ -3793,6 +3793,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates": {
+  "title": "The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co",
+  "url": "https://tianpan.co/blog/2026/06/03/the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-06-03"
+ },
  "the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks": {
   "title": "The RAG Eval Invalidation Paradox: Why Updating Your Knowledge Base Breaks Your Benchmarks - TianPan.co",
   "url": "https://tianpan.co/blog/2026/05/07/rag-eval-invalidation-corpus-update-paradox",
