@@ -215,6 +215,7 @@
 - [[delegation-breaks-the-single-chain-action-baseline|Delegation breaks the single-chain action baseline]]
 - [[decode-time-provenance-binding-contains-what-text-channel-taint-cannot|Decode-time provenance binding contains what text-channel taint cannot]]
 - [[coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor|Coordinated sabotage evasion needs an attacker optimized against the monitor]]
+- [[per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production|Per-slice constraints and a replayed canary keep guardrail thresholds honest in production]]
 
 ## Open questions
 

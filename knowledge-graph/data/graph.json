@@ -36112,6 +36112,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/failure-mining-converts-observed-agent-failures-into-owned-regression-cases.md"
+    },
+    {
+      "id": "raw-calibrating-guardrail-thresholds-against-over-refusal",
+      "type": "RawArticle",
+      "label": "Calibrating Guardrail Thresholds Against Over-Refusal",
+      "title": "Calibrating Guardrail Thresholds Against Over-Refusal",
+      "url": "https://qabattle.com/blog/calibrating-guardrail-thresholds-over-refusal",
+      "hash_sha256": "81dd9b8e2f0c2364",
+      "fetched_at": "2026-12-19T19:02:15Z",
+      "fetch_status": "ok",
+      "domain": "qabattle.com",
+      "path": "raw/calibrating-guardrail-thresholds-against-over-refusal.md",
+      "created_at": "2026-12-19T19:15:09Z"
+    },
+    {
+      "id": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+      "type": "SourceNote",
+      "label": "Notes on: Calibrating Guardrail Thresholds Against Over-Refusal",
+      "title": "Notes on: Calibrating Guardrail Thresholds Against Over-Refusal",
+      "raw": "calibrating-guardrail-thresholds-against-over-refusal",
+      "url": "https://qabattle.com/blog/calibrating-guardrail-thresholds-over-refusal",
+      "created_at": "2026-12-19T19:03:24Z",
+      "updated_at": "2026-12-19T19:03:24Z",
+      "path": "source-notes/notes-on-calibrating-guardrail-thresholds-against-over-refusal.md"
+    },
+    {
+      "id": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+      "type": "EvergreenNote",
+      "label": "Per-slice constraints and a replayed canary keep guardrail thresholds honest in production",
+      "title": "Per-slice constraints and a replayed canary keep guardrail thresholds honest in production",
+      "slug": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+      "inputs": [
+        "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+        "per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production"
+      ],
+      "provenance_urls": [
+        "https://qabattle.com/blog/calibrating-guardrail-thresholds-over-refusal",
+        "https://www.uber.com/re/en/blog/securing-ai-agents/",
+        "https://eugeneyan.com/writing/evals/",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-19T19:11:39Z",
+      "updated_at": "2026-12-19T19:11:39Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production.md"
     }
   ],
   "edges": [
@@ -54836,6 +54885,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-rag-quality-in-production-rag-eval",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -55439,6 +55572,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
       "target": "raw-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+      "target": "raw-calibrating-guardrail-thresholds-against-over-refusal"
     },
     {
       "type": "SUMMARIZES",
@@ -63619,6 +63757,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+      "target": "notes-on-calibrating-guardrail-thresholds-against-over-refusal"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+      "target": "per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
       "target": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
     },
@@ -66637,90 +66785,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
-      "target": "eval-cases",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
-      "target": "eval-cases",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
-      "target": "eval-cases",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
-      "target": "eval-cases",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-monitoring-rag-quality-in-production-rag-eval",
-      "target": "eval-cases",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better",
-      "target": "eval-cases",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
-      "target": "your-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
-      "target": "tool-use",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
-      "target": "eval-cases",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
-      "target": "eval-cases",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
