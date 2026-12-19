@@ -294,6 +294,7 @@
 - [[notes-on-three-kinds-of-evals-continuous-deep-and-shadow-mohith-g|Three kinds of evals: continuous, deep, and shadow: Mohith G]]
 - [[notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi|Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems]]
 - [[notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment|Aggregate eval scores hid a 14-point regression in one user segment]]
+- [[notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk|Your Agent Eval Set Is Rotting: Build a Failure-Mining Loop for Google ADK]]
 
 ## Notes
 
@@ -611,6 +612,7 @@
 - [[three-eval-loops-catch-three-different-failures-and-the-shadow-loop-owns-the-bench|Three eval loops catch three different failures, and the shadow loop owns the bench]]
 - [[automated-failure-attribution-narrows-the-suspect-list-not-the-verdict|Automated failure attribution narrows the suspect list, not the verdict]]
 - [[segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice|Segment-stratified gating keeps the mean from hiding the failing slice]]
+- [[failure-mining-converts-observed-agent-failures-into-owned-regression-cases|Failure mining converts observed agent failures into owned regression cases]]
 
 ## Open questions
 

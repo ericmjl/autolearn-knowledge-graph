@@ -36044,6 +36044,74 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor.md"
+    },
+    {
+      "id": "eval-cases",
+      "type": "Concept",
+      "label": "Eval Cases",
+      "created_at": "2026-12-19T18:13:03.273880Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+        "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+        "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+        "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+        "notes-on-monitoring-rag-quality-in-production-rag-eval",
+        "notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better",
+        "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+        "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+      ]
+    },
+    {
+      "id": "raw-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "type": "RawArticle",
+      "label": "Your Agent Eval Set Is Rotting: Build a Failure-Mining Loop for Google ADK",
+      "title": "Your Agent Eval Set Is Rotting: Build a Failure-Mining Loop for Google ADK",
+      "url": "https://dev.to/raju_dandigam/your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk-1moc",
+      "hash_sha256": "3b2a2f417f26c67e",
+      "fetched_at": "2026-12-19T18:01:31Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk.md",
+      "created_at": "2026-12-19T18:13:03Z"
+    },
+    {
+      "id": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "type": "SourceNote",
+      "label": "Notes on: Your Agent Eval Set Is Rotting: Build a Failure-Mining Loop for Google ADK",
+      "title": "Notes on: Your Agent Eval Set Is Rotting: Build a Failure-Mining Loop for Google ADK",
+      "raw": "your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "url": "https://dev.to/raju_dandigam/your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk-1moc",
+      "created_at": "2026-12-19T18:02:01Z",
+      "updated_at": "2026-12-19T18:02:01Z",
+      "path": "source-notes/notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk.md"
+    },
+    {
+      "id": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+      "type": "EvergreenNote",
+      "label": "Failure mining converts observed agent failures into owned regression cases",
+      "title": "Failure mining converts observed agent failures into owned regression cases",
+      "slug": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+      "inputs": [
+        "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+        "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+      ],
+      "provenance_urls": [
+        "https://dev.to/raju_dandigam/your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk-1moc",
+        "https://latitude.so/blog/evaluating-multi-turn-agent-conversations",
+        "https://www.langchain.com/articles/llm-evaluation-framework",
+        "https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/faithfulness_evaluator/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-19T18:09:33Z",
+      "updated_at": "2026-12-19T18:09:33Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/failure-mining-converts-observed-agent-failures-into-owned-regression-cases.md"
     }
   ],
   "edges": [
@@ -54740,6 +54808,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -57838,6 +57934,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-agent-aced-the-task-will-it-do-it-again",
       "target": "raw-your-agent-aced-the-task-will-it-do-it-again"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "target": "raw-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk"
     },
     {
       "type": "SUMMARIZES",
@@ -61255,6 +61356,16 @@
       "type": "SYNTHESIZES",
       "source": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
       "target": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+      "target": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+      "target": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
     },
     {
       "type": "SYNTHESIZES",
@@ -66529,29 +66640,85 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
-      "target": "single-agent",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "eval-cases",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
-      "target": "multi-agent-systems",
+      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "target": "eval-cases",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
-      "target": "output-tokens",
+      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "target": "eval-cases",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
-      "target": "output-tokens",
+      "source": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-rag-quality-in-production-rag-eval",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+      "target": "eval-cases",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
