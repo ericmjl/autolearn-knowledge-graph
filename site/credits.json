@@ -3191,6 +3191,13 @@
   "publication": "arXiv",
   "date": "2025-05-14"
  },
+ "replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget": {
+  "title": "Replace, Don’t Expand: Mitigating Context Dilution in Multi-Hop RAG via Fixed-Budget Evidence Assembly",
+  "url": "https://arxiv.org/html/2512.10787v2",
+  "authors": "Affiliation Department, Ariel University, Israel",
+  "publication": "arXiv",
+  "date": "2025-01-01"
+ },
  "reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning": {
   "title": "Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning",
   "url": "https://arxiv.org/html/2606.04923v3",
