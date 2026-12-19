@@ -72,6 +72,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context|Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation]]
 - [[notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference|RAGSieve: Detecting Knowledge-Poisoned Documents in RAG Without a Trusted Reference]]
 - [[notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration|Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration]]
+- [[notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning|When should I search more: Adaptive Complex Query Optimization with Reinforcement Learning]]
 
 ## Notes
 
@@ -126,6 +127,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[content-anchored-labels-keep-a-golden-set-true-across-re-chunks|Content-anchored labels keep a golden set true across re-chunks]]
 - [[lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls|Lint keeps an agent-kept wiki honest by separating defects from judgment calls]]
 - [[stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest|Stratified search plus proposer-hidden selection tasks keep harness evolution honest]]
+- [[sub-query-budgets-are-retriever-specific-not-fixed|Sub-query budgets are retriever-specific, not fixed]]
 
 ## See also
 

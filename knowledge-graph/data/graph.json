@@ -35475,6 +35475,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/delegation-breaks-the-single-chain-action-baseline.md"
+    },
+    {
+      "id": "raw-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+      "type": "RawArticle",
+      "label": "When should I search more: Adaptive Complex Query Optimization with Reinforcement Learning",
+      "title": "When should I search more: Adaptive Complex Query Optimization with Reinforcement Learning",
+      "url": "https://arxiv.org/html/2601.21208",
+      "hash_sha256": "b758c749ad7716e0",
+      "fetched_at": "2026-12-19T07:02:18Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning.md",
+      "created_at": "2026-12-19T07:15:32Z"
+    },
+    {
+      "id": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+      "type": "SourceNote",
+      "label": "Notes on: When should I search more: Adaptive Complex Query Optimization with Reinforcement Learning",
+      "title": "Notes on: When should I search more: Adaptive Complex Query Optimization with Reinforcement Learning",
+      "raw": "when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+      "url": "https://arxiv.org/html/2601.21208",
+      "created_at": "2026-12-19T07:03:18Z",
+      "updated_at": "2026-12-19T07:03:18Z",
+      "path": "source-notes/notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning.md"
+    },
+    {
+      "id": "sub-query-budgets-are-retriever-specific-not-fixed",
+      "type": "EvergreenNote",
+      "label": "Sub-query budgets are retriever-specific, not fixed",
+      "title": "Sub-query budgets are retriever-specific, not fixed",
+      "slug": "sub-query-budgets-are-retriever-specific-not-fixed",
+      "inputs": [
+        "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+        "decomposition-transfers-to-real-rag-only-with-a-precision-filter"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2601.21208",
+        "https://arxiv.org/html/2507.00355v1",
+        "https://arxiv.org/html/2605.14473v4",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-19T07:12:08Z",
+      "updated_at": "2026-12-19T07:12:08Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/sub-query-budgets-are-retriever-specific-not-fixed.md"
     }
   ],
   "edges": [
@@ -53968,6 +54016,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+      "target": "exfiltration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "delegation-breaks-the-single-chain-action-baseline",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "delegation-breaks-the-single-chain-action-baseline",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "delegation-breaks-the-single-chain-action-baseline",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -56906,6 +56996,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
       "target": "raw-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+      "target": "raw-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning"
     },
     {
       "type": "SUMMARIZES",
@@ -64529,6 +64624,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "sub-query-budgets-are-retriever-specific-not-fixed",
+      "target": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "sub-query-budgets-are-retriever-specific-not-fixed",
+      "target": "decomposition-transfers-to-real-rag-only-with-a-precision-filter"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
       "target": "notes-on-how-to-build-multi-agent-systems-with-claude-code"
     },
@@ -65579,48 +65684,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
-      "target": "exfiltration",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
-      "target": "agent-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
-      "target": "human-in-the-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "delegation-breaks-the-single-chain-action-baseline",
-      "target": "agent-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "delegation-breaks-the-single-chain-action-baseline",
-      "target": "agent-cannot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "delegation-breaks-the-single-chain-action-baseline",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
