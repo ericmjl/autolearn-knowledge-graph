@@ -1,0 +1,96 @@
+{
+ "note": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ee359aff6f18284a",
+ "extracted_at": "2026-12-19T15:24:06-05:00",
+ "prompt_tokens": 1580,
+ "completion_tokens": 3718,
+ "reasoning_tokens": 3154,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 419.9,
+ "completion_tokens_all": 15718,
+ "entities": [
+  {
+   "name": "dbt-llm-evals",
+   "type": "Tool",
+   "quote": "warehouse-native evaluation via dbt-llm-evals: golden datasets of 200-500 examples"
+  },
+  {
+   "name": "golden dataset",
+   "type": "Concept",
+   "quote": "Golden datasets use 200-500 examples with version control."
+  },
+  {
+   "name": "LLM-as-a-Judge",
+   "type": "Method",
+   "quote": "LLM-as-a-Judge is the dominant production approach."
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "agreement measured with Cohen's kappa or simple correlation"
+  },
+  {
+   "name": "human-agreement",
+   "type": "Concept",
+   "quote": "Judge recalibration is measured by human-agreement."
+  },
+  {
+   "name": "CI/CD",
+   "type": "Method",
+   "quote": "pre-production CI/CD evaluates the golden dataset plus a sample of representative inputs"
+  },
+  {
+   "name": "production monitoring",
+   "type": "Concept",
+   "quote": "production monitoring samples 10-20% of outputs"
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "Drift is caught by alerting on thresholds and deviation patterns."
+  }
+ ],
+ "relations": [
+  {
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "golden dataset",
+   "quote": "warehouse-native evaluation via dbt-llm-evals: golden datasets of 200-500 examples",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties dbt-llm-evals to golden datasets of 200-500 examples for evaluation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CI/CD",
+   "relation": "uses",
+   "target": "golden dataset",
+   "quote": "pre-production CI/CD evaluates the golden dataset plus a sample of representative inputs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says pre-production CI/CD evaluates the golden dataset plus representative inputs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "human-agreement",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "**Judge recalibration is measured by human-agreement.** Scores are compared against human experts' scores and agreement measured with Cohen's kappa or simple correlation",
+   "verifier": "supported",
+   "verifier_reason": "Quote states agreement is measured with Cohen's kappa or simple correlation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

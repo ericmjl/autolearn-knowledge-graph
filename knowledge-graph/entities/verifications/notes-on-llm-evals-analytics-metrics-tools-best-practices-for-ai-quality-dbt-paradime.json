@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 945,
+ "completion_tokens": 805,
+ "reasoning_tokens": 669,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.8,
+ "completion_tokens_all": 805,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "dbt-llm-evals",
+   "relation": "uses",
+   "target": "golden dataset",
+   "verdict": "supported",
+   "reason": "Quote ties dbt-llm-evals to golden datasets of 200-500 examples for evaluation."
+  },
+  {
+   "id": 1,
+   "source": "CI/CD",
+   "relation": "uses",
+   "target": "golden dataset",
+   "verdict": "supported",
+   "reason": "Quote says pre-production CI/CD evaluates the golden dataset plus representative inputs."
+  },
+  {
+   "id": 2,
+   "source": "human-agreement",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Quote states agreement is measured with Cohen's kappa or simple correlation."
+  }
+ ]
+}

@@ -4387,7 +4387,9 @@
   "human-agreement": {
    "name": "human agreement",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "human-agreement"
+   ],
    "status": "auto"
   },
   "trueiq": {
@@ -50993,6 +50995,18 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "paradime-evals-guide": {
+   "name": "Paradime evals guide",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-labels-calibration": {
+   "name": "human-labels calibration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -76748,6 +76762,16 @@
    "string": 0.769,
    "cosine": 0.781,
    "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human-labels calibration",
+   "b": "human calibration",
+   "b_id": "human-calibration",
+   "string": 0.829,
+   "cosine": 0.881,
+   "note": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

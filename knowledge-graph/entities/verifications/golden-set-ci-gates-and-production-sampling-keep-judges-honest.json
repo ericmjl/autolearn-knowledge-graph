@@ -1,0 +1,46 @@
+{
+ "note": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 978,
+ "completion_tokens": 606,
+ "reasoning_tokens": 435,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.8,
+ "completion_tokens_all": 606,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Paradime evals guide",
+   "relation": "uses",
+   "target": "golden dataset",
+   "verdict": "co_mention",
+   "reason": "Guide describes CI/CD running the golden dataset; it does not itself use it."
+  },
+  {
+   "id": 1,
+   "source": "golden set",
+   "relation": "part_of",
+   "target": "baseline",
+   "verdict": "supported",
+   "reason": "Quote states the golden set is the unit of the baseline."
+  },
+  {
+   "id": 2,
+   "source": "drift alert",
+   "relation": "uses",
+   "target": "baseline",
+   "verdict": "supported",
+   "reason": "Quote says to wire the drift alert to the same baseline."
+  },
+  {
+   "id": 3,
+   "source": "human-labels calibration",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned, but no calibration-uses-golden-set relation is asserted."
+  }
+ ]
+}

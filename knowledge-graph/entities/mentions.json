@@ -23382,6 +23382,60 @@
   "how": "alias"
  },
  {
+  "note": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
+  "kind": "evergreen",
+  "surface": "golden dataset",
+  "type": "Method",
+  "quote": "pre-production CI/CD runs the golden dataset plus a representative sample",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
+  "kind": "evergreen",
+  "surface": "Paradime evals guide",
+  "type": "Tool",
+  "quote": "The build-time half lives in the Paradime evals guide",
+  "id": "paradime-evals-guide",
+  "how": "new"
+ },
+ {
+  "note": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "A golden set of 200-500 examples with version control is the unit of the baseline",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
+  "kind": "evergreen",
+  "surface": "baseline",
+  "type": "Concept",
+  "quote": "scores compare against the stored baseline",
+  "id": "baselines",
+  "how": "alias"
+ },
+ {
+  "note": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
+  "kind": "evergreen",
+  "surface": "human-labels calibration",
+  "type": "Concept",
+  "quote": "the judge needs a human-labels calibration before it sits on a gate",
+  "id": "human-labels-calibration",
+  "how": "new"
+ },
+ {
+  "note": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
+  "kind": "evergreen",
+  "surface": "drift alert",
+  "type": "Concept",
+  "quote": "wire the drift alert to the same baseline",
+  "id": "drift-alert",
+  "how": "alias"
+ },
+ {
   "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
   "kind": "evergreen",
   "surface": "Golden-set drift",
@@ -46392,7 +46446,7 @@
   "type": "Concept",
   "quote": "The guide treats guardrail threshold calibration as a risk decision rather than a search for the highest aggregate score.",
   "id": "guardrail-threshold-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
@@ -46401,7 +46455,7 @@
   "type": "Dataset",
   "quote": "building an adjudicated corpus with safe near-neighbors and recorded disagreement",
   "id": "adjudicated-corpus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
@@ -46410,7 +46464,7 @@
   "type": "Method",
   "quote": "Sweeps print complete confusion counts with denominators.",
   "id": "sweeps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
@@ -46419,7 +46473,7 @@
   "type": "Metric",
   "quote": "report unsafe recall, block precision, safe false-refusal rate, and review workload",
   "id": "unsafe-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
@@ -46428,7 +46482,7 @@
   "type": "Metric",
   "quote": "report unsafe recall, block precision, safe false-refusal rate, and review workload",
   "id": "block-precision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
@@ -46437,7 +46491,7 @@
   "type": "Metric",
   "quote": "report unsafe recall, block precision, safe false-refusal rate, and review workload",
   "id": "safe-false-refusal-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
@@ -46446,7 +46500,7 @@
   "type": "Concept",
   "quote": "a three-zone policy (clear allow, uncertain review, clear restriction) makes uncertainty visible",
   "id": "three-zone-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
@@ -46464,7 +46518,7 @@
   "type": "Method",
   "quote": "use policy-eligible shadow scoring to discover current slices and score drift without changing user responses",
   "id": "policy-eligible-shadow-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
@@ -46482,7 +46536,7 @@
   "type": "Concept",
   "quote": "Raw scores and provenance must survive thresholding.",
   "id": "raw-scores-and-provenance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
@@ -46491,7 +46545,7 @@
   "type": "Concept",
   "quote": "building an adjudicated corpus with safe near-neighbors and recorded disagreement",
   "id": "recorded-disagreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
@@ -70890,6 +70944,78 @@
   "type": "Method",
   "quote": "calibrate raters on representative and borderline cases with independent scoring before discussion",
   "id": "independent-scoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+  "kind": "source-note",
+  "surface": "dbt-llm-evals",
+  "type": "Tool",
+  "quote": "warehouse-native evaluation via dbt-llm-evals: golden datasets of 200-500 examples",
+  "id": "dbt-llm-evals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+  "kind": "source-note",
+  "surface": "golden dataset",
+  "type": "Concept",
+  "quote": "Golden datasets use 200-500 examples with version control.",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+  "kind": "source-note",
+  "surface": "LLM-as-a-Judge",
+  "type": "Method",
+  "quote": "LLM-as-a-Judge is the dominant production approach.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "agreement measured with Cohen's kappa or simple correlation",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+  "kind": "source-note",
+  "surface": "human-agreement",
+  "type": "Concept",
+  "quote": "Judge recalibration is measured by human-agreement.",
+  "id": "human-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+  "kind": "source-note",
+  "surface": "CI/CD",
+  "type": "Method",
+  "quote": "pre-production CI/CD evaluates the golden dataset plus a sample of representative inputs",
+  "id": "ci-cd",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+  "kind": "source-note",
+  "surface": "production monitoring",
+  "type": "Concept",
+  "quote": "production monitoring samples 10-20% of outputs",
+  "id": "production-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evals-analytics-metrics-tools-best-practices-for-ai-quality-dbt-paradime",
+  "kind": "source-note",
+  "surface": "drift",
+  "type": "Concept",
+  "quote": "Drift is caught by alerting on thresholds and deviation patterns.",
+  "id": "drift",
   "how": "alias"
  },
  {
@@ -104154,7 +104280,7 @@
   "type": "Concept",
   "quote": "Per-slice constraints and a replayed canary keep guardrail thresholds honest in production",
   "id": "guardrail-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
@@ -104163,7 +104289,7 @@
   "type": "Concept",
   "quote": "Per-slice constraints and a replayed canary keep guardrail thresholds honest in production",
   "id": "per-slice-constraints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
@@ -104181,7 +104307,7 @@
   "type": "Concept",
   "quote": "the versioned action policy keeps an approver, supported population, exclusions, rollback trigger, and expiry date separate from the score producer",
   "id": "versioned-action-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
@@ -104190,7 +104316,7 @@
   "type": "Method",
   "quote": "The offline sweep stays the measurement discipline, the shadow preview stays the gate",
   "id": "offline-sweep",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
@@ -104199,7 +104325,7 @@
   "type": "Method",
   "quote": "The offline sweep stays the measurement discipline, the shadow preview stays the gate",
   "id": "shadow-preview",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
@@ -104208,7 +104334,7 @@
   "type": "Method",
   "quote": "the canary gate decides whether the candidate threshold moves",
   "id": "canary-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
@@ -104217,7 +104343,7 @@
   "type": "Concept",
   "quote": "the canary gate decides whether the candidate threshold moves",
   "id": "candidate-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
@@ -104226,7 +104352,7 @@
   "type": "Concept",
   "quote": "false refusals are grouped by intent, language, and tool request",
   "id": "false-refusals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
@@ -104244,7 +104370,7 @@
   "type": "Concept",
   "quote": "the candidate policy replays real shadow traffic before it ships",
   "id": "shadow-traffic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",

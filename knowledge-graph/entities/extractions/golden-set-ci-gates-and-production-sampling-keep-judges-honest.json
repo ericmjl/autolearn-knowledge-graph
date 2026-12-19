@@ -1,0 +1,93 @@
+{
+ "note": "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7effb55d16838c71",
+ "extracted_at": "2026-12-19T15:19:17-05:00",
+ "prompt_tokens": 1298,
+ "completion_tokens": 3150,
+ "reasoning_tokens": 2629,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.5,
+ "completion_tokens_all": 3150,
+ "entities": [
+  {
+   "name": "golden dataset",
+   "type": "Method",
+   "quote": "pre-production CI/CD runs the golden dataset plus a representative sample"
+  },
+  {
+   "name": "Paradime evals guide",
+   "type": "Tool",
+   "quote": "The build-time half lives in the Paradime evals guide"
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "A golden set of 200-500 examples with version control is the unit of the baseline"
+  },
+  {
+   "name": "baseline",
+   "type": "Concept",
+   "quote": "scores compare against the stored baseline"
+  },
+  {
+   "name": "human-labels calibration",
+   "type": "Concept",
+   "quote": "the judge needs a human-labels calibration before it sits on a gate"
+  },
+  {
+   "name": "drift alert",
+   "type": "Concept",
+   "quote": "wire the drift alert to the same baseline"
+  }
+ ],
+ "relations": [
+  {
+   "source": "golden set",
+   "relation": "part_of",
+   "target": "baseline",
+   "quote": "A golden set of 200-500 examples with version control is the unit of the baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the golden set is the unit of the baseline."
+  },
+  {
+   "source": "drift alert",
+   "relation": "uses",
+   "target": "baseline",
+   "quote": "wire the drift alert to the same baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to wire the drift alert to the same baseline.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Paradime evals guide",
+   "relation": "uses",
+   "target": "golden dataset",
+   "quote": "The build-time half lives in the Paradime evals guide: development samples 100% of outputs, pre-production CI/CD runs the golden dataset plus a representative sample",
+   "verifier": "co_mention",
+   "verifier_reason": "Guide describes CI/CD running the golden dataset; it does not itself use it."
+  },
+  {
+   "source": "human-labels calibration",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "the judge needs a human-labels calibration before it sits on a gate and a re-check after every upgrade, with the golden set refreshed from real production failures",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned, but no calibration-uses-golden-set relation is asserted."
+  }
+ ]
+}
