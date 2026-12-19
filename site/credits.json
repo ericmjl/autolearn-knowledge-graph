@@ -986,6 +986,13 @@
   "publication": "Codex Knowledge Base",
   "date": "2026-07-16"
  },
+ "compaction-at-a-token-threshold": {
+  "title": "Compaction at a token threshold",
+  "url": "https://platform.claude.com/docs/en/build-with-claude/compaction-threshold",
+  "authors": "",
+  "publication": "Claude Platform Docs",
+  "date": "2026-01-12"
+ },
  "compaction-laundering-provenance-destruction-in-context-compacting-coding-agents": {
   "title": "Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents",
   "url": "https://arxiv.org/html/2610.29869v1",
