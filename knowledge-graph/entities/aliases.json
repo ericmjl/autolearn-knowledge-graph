@@ -49948,6 +49948,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "acqo": {
+   "name": "ACQO",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aqr": {
+   "name": "AQR",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rsf": {
+   "name": "RSF",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "topiocqa": {
+   "name": "TopiOCQA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "r-4": {
+   "name": "R@4",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ance": {
+   "name": "ANCE",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sub-query-budgets": {
+   "name": "sub-query budgets",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "precision-filter": {
+   "name": "precision filter",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "learned-budget-controller": {
+   "name": "learned budget controller",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-query-reformulation": {
+   "name": "Adaptive Query Reformulation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rank-score-fusion": {
+   "name": "Rank-Score Fusion",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-stage-curriculum": {
+   "name": "two-stage curriculum",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -75093,6 +75165,36 @@
    "string": 0.897,
    "cosine": 0.956,
    "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RSF",
+   "b": "RRF",
+   "b_id": "rrf",
+   "string": 0.667,
+   "cosine": 0.863,
+   "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ANCE",
+   "b": "ACE",
+   "b_id": "ace",
+   "string": 0.857,
+   "cosine": 0.723,
+   "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "precision filter",
+   "b": "detection filters",
+   "b_id": "detection-filters",
+   "string": 0.75,
+   "cosine": 0.777,
+   "note": "sub-query-budgets-are-retriever-specific-not-fixed",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

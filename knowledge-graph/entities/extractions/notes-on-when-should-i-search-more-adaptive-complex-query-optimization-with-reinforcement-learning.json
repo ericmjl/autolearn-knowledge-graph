@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "be1b64926ca223e5",
+ "extracted_at": "2026-12-19T02:18:33-05:00",
+ "prompt_tokens": 1876,
+ "completion_tokens": 5198,
+ "reasoning_tokens": 4276,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 146.5,
+ "completion_tokens_all": 5198,
+ "entities": [
+  {
+   "name": "ACQO",
+   "type": "Method",
+   "quote": "The paper proposes ACQO, a two-stage reinforcement learning framework for complex query optimization in RAG."
+  },
+  {
+   "name": "AQR",
+   "type": "Method",
+   "quote": "The AQR module dynamically decides when to decompose a query into multiple sub-queries"
+  },
+  {
+   "name": "RSF",
+   "type": "Method",
+   "quote": "RSF combines rank positions and absolute retrieval scores with lexicographic sorting"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "On HotpotQA the 3B ACQO reaches 86.9% R@4"
+  },
+  {
+   "name": "MultiHop-RAG",
+   "type": "Dataset",
+   "quote": "Evaluated on MultiHop-RAG without any fine-tuning, ACQO reaches 49.7% R@4"
+  },
+  {
+   "name": "TopiOCQA",
+   "type": "Dataset",
+   "quote": "Across TopiOCQA, HotpotQA, and MultiHop-RAG, it beats strong baselines"
+  },
+  {
+   "name": "R@4",
+   "type": "Metric",
+   "quote": "On HotpotQA the 3B ACQO reaches 86.9% R@4"
+  },
+  {
+   "name": "BM25",
+   "type": "Tool",
+   "quote": "Models trained with BM25 generate single queries enumerating all relevant keywords"
+  },
+  {
+   "name": "ANCE",
+   "type": "Tool",
+   "quote": "models trained with ANCE generate multiple natural-language sub-queries"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AQR",
+   "relation": "part_of",
+   "target": "ACQO",
+   "quote": "The paper proposes ACQO, a two-stage reinforcement learning framework for complex query optimization in RAG. It lets an LLM decide when to decompose a query into sub-queries (AQR)",
+   "verifier": "supported",
+   "verifier_reason": "ACQO decomposes queries into sub-queries (AQR), indicating AQR is a component."
+  },
+  {
+   "source": "RSF",
+   "relation": "part_of",
+   "target": "ACQO",
+   "quote": "The paper proposes ACQO, a two-stage reinforcement learning framework for complex query optimization in RAG. It lets an LLM decide when to decompose a query into sub-queries (AQR), fuses heterogeneous retriever lists with a rank-score fusion re-ranker (RSF)",
+   "verifier": "supported",
+   "verifier_reason": "ACQO fuses retriever lists with rank-score fusion re-ranker (RSF), a component."
+  },
+  {
+   "source": "ACQO",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "On HotpotQA the 3B ACQO reaches 86.9% R@4 and 91.6% R@10 in sparse retrieval",
+   "verifier": "supported",
+   "verifier_reason": "Quote states ACQO reaches scores on HotpotQA."
+  },
+  {
+   "source": "ACQO",
+   "relation": "evaluated_on",
+   "target": "MultiHop-RAG",
+   "quote": "Evaluated on MultiHop-RAG without any fine-tuning, ACQO reaches 49.7% R@4 versus 45.7% for the raw query",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says ACQO evaluated on MultiHop-RAG."
+  },
+  {
+   "source": "ACQO",
+   "relation": "measured_by",
+   "target": "R@4",
+   "quote": "On HotpotQA the 3B ACQO reaches 86.9% R@4",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ACQO's R@4 score, indicating measurement by R@4."
+  },
+  {
+   "source": "BM25",
+   "relation": "contrasts_with",
+   "target": "ANCE",
+   "quote": "Models trained with BM25 generate single queries enumerating all relevant keywords; models trained with ANCE generate multiple natural-language sub-queries",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts BM25-trained and ANCE-trained models' query generation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

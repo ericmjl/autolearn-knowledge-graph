@@ -17304,7 +17304,7 @@
   "type": "Concept",
   "quote": "under delegation the unit of detection is the full delegation graph, not the per-agent chain",
   "id": "delegation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "delegation-breaks-the-single-chain-action-baseline",
@@ -17313,7 +17313,7 @@
   "type": "Concept",
   "quote": "Delegation breaks the single-chain baseline that runtime action-chain correlation assumes.",
   "id": "single-chain-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "delegation-breaks-the-single-chain-action-baseline",
@@ -17322,7 +17322,7 @@
   "type": "Method",
   "quote": "Cross-agent context tracking lets the downstream agent be scored against the original user request rather than the delegating agent's instructions.",
   "id": "cross-agent-context-tracking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "delegation-breaks-the-single-chain-action-baseline",
@@ -17331,7 +17331,7 @@
   "type": "Concept",
   "quote": "Transitive trust limits and blast-radius containment stop a single compromised agent from escalating privileges across a delegation chain",
   "id": "transitive-trust-limits",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "delegation-breaks-the-single-chain-action-baseline",
@@ -17340,7 +17340,7 @@
   "type": "Concept",
   "quote": "Transitive trust limits and blast-radius containment stop a single compromised agent from escalating privileges across a delegation chain",
   "id": "blast-radius-containment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "delegation-breaks-the-single-chain-action-baseline",
@@ -17349,7 +17349,7 @@
   "type": "Concept",
   "quote": "full mitigation depends on distributed tracing standards and federated receipt verification that remain under active research",
   "id": "distributed-tracing-standards",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "delegation-breaks-the-single-chain-action-baseline",
@@ -17358,7 +17358,7 @@
   "type": "Concept",
   "quote": "full mitigation depends on distributed tracing standards and federated receipt verification that remain under active research",
   "id": "federated-receipt-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "delegation-breaks-the-single-chain-action-baseline",
@@ -17367,7 +17367,7 @@
   "type": "Concept",
   "quote": "under delegation the unit of detection is the full delegation graph, not the per-agent chain",
   "id": "full-delegation-graph",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "delegation-breaks-the-single-chain-action-baseline",
@@ -17376,7 +17376,7 @@
   "type": "Concept",
   "quote": "under delegation the unit of detection is the full delegation graph, not the per-agent chain",
   "id": "per-agent-chain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "delegation-breaks-the-single-chain-action-baseline",
@@ -17385,7 +17385,7 @@
   "type": "Paper",
   "quote": "In the AARM source, a compromised agent A can invoke agent B with instructions that read as legitimate inside B's context while serving the attacker's goals.",
   "id": "aarm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "delegation-breaks-the-single-chain-action-baseline",
@@ -17394,7 +17394,7 @@
   "type": "Concept",
   "quote": "Score each receiving agent against the original user request and not against the delegating agent's instructions.",
   "id": "original-user-request",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "delegation-breaks-the-single-chain-action-baseline",
@@ -17403,7 +17403,7 @@
   "type": "Concept",
   "quote": "Keep the original request and the accumulated intent chain explicit across every hop of a delegation.",
   "id": "accumulated-intent-chain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deliberate-supervision-patterns-keep-manual-coding-skills-alive-while-delegating-to-agents",
@@ -41253,7 +41253,7 @@
   "type": "Concept",
   "quote": "enforces authorization decisions (allow, deny, modify, defer, step-up), and records tamper-evident receipts",
   "id": "tamper-evident-receipts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41262,7 +41262,7 @@
   "type": "Concept",
   "quote": "The paper formalizes compositional risk (a read followed by an external send can be a breach though each action is permitted)",
   "id": "compositional-risk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41280,7 +41280,7 @@
   "type": "Concept",
   "quote": "The boundary is the action layer, not the model",
   "id": "action-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41298,7 +41298,7 @@
   "type": "Method",
   "quote": "four implementation architectures (protocol gateway, SDK instrumentation, kernel eBPF, vendor integration)",
   "id": "protocol-gateway",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41307,7 +41307,7 @@
   "type": "Method",
   "quote": "four implementation architectures (protocol gateway, SDK instrumentation, kernel eBPF, vendor integration)",
   "id": "sdk-instrumentation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41316,7 +41316,7 @@
   "type": "Tool",
   "quote": "four implementation architectures (protocol gateway, SDK instrumentation, kernel eBPF, vendor integration)",
   "id": "kernel-ebpf",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41325,7 +41325,7 @@
   "type": "Method",
   "quote": "four implementation architectures (protocol gateway, SDK instrumentation, kernel eBPF, vendor integration)",
   "id": "vendor-integration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41334,7 +41334,7 @@
   "type": "Concept",
   "quote": "The action boundary is the only reliable intervention point.",
   "id": "action-boundary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41352,7 +41352,7 @@
   "type": "Metric",
   "quote": "Semantic distance measures how far each action has drifted from the original request using embedding similarity",
   "id": "semantic-distance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41370,7 +41370,7 @@
   "type": "Concept",
   "quote": "intent boundaries flag actions exceeding expected tool usage or data classification levels.",
   "id": "intent-boundaries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41379,7 +41379,7 @@
   "type": "Concept",
   "quote": "intent boundaries flag actions exceeding expected tool usage or data classification levels.",
   "id": "data-classification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41442,7 +41442,7 @@
   "type": "Concept",
   "quote": "human reviewers face cognitive overload and rubber-stamping",
   "id": "cognitive-overload",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41451,7 +41451,7 @@
   "type": "Concept",
   "quote": "human reviewers face cognitive overload and rubber-stamping",
   "id": "rubber-stamping",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41460,7 +41460,7 @@
   "type": "Concept",
   "quote": "Cross-agent delegation propagates compromise across trust boundaries",
   "id": "cross-agent-delegation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
@@ -41469,7 +41469,7 @@
   "type": "Concept",
   "quote": "Cross-agent delegation propagates compromise across trust boundaries",
   "id": "trust-boundaries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -95787,6 +95787,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+  "kind": "source-note",
+  "surface": "ACQO",
+  "type": "Method",
+  "quote": "The paper proposes ACQO, a two-stage reinforcement learning framework for complex query optimization in RAG.",
+  "id": "acqo",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+  "kind": "source-note",
+  "surface": "AQR",
+  "type": "Method",
+  "quote": "The AQR module dynamically decides when to decompose a query into multiple sub-queries",
+  "id": "aqr",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+  "kind": "source-note",
+  "surface": "RSF",
+  "type": "Method",
+  "quote": "RSF combines rank positions and absolute retrieval scores with lexicographic sorting",
+  "id": "rsf",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+  "kind": "source-note",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "On HotpotQA the 3B ACQO reaches 86.9% R@4",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+  "kind": "source-note",
+  "surface": "MultiHop-RAG",
+  "type": "Dataset",
+  "quote": "Evaluated on MultiHop-RAG without any fine-tuning, ACQO reaches 49.7% R@4",
+  "id": "multihop-rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+  "kind": "source-note",
+  "surface": "TopiOCQA",
+  "type": "Dataset",
+  "quote": "Across TopiOCQA, HotpotQA, and MultiHop-RAG, it beats strong baselines",
+  "id": "topiocqa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+  "kind": "source-note",
+  "surface": "R@4",
+  "type": "Metric",
+  "quote": "On HotpotQA the 3B ACQO reaches 86.9% R@4",
+  "id": "r-4",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+  "kind": "source-note",
+  "surface": "BM25",
+  "type": "Tool",
+  "quote": "Models trained with BM25 generate single queries enumerating all relevant keywords",
+  "id": "bm25",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-should-i-search-more-adaptive-complex-query-optimization-with-reinforcement-learning",
+  "kind": "source-note",
+  "surface": "ANCE",
+  "type": "Tool",
+  "quote": "models trained with ANCE generate multiple natural-language sub-queries",
+  "id": "ance",
+  "how": "new"
+ },
+ {
   "note": "notes-on-when-the-ai-agent-can-edit-the-evidence-workos",
   "kind": "source-note",
   "surface": "trace deletion",
@@ -114855,6 +114936,114 @@
   "type": "Concept",
   "quote": "(see: runtime budget caps, not self-prediction)",
   "id": "self-prediction",
+  "how": "alias"
+ },
+ {
+  "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+  "kind": "evergreen",
+  "surface": "sub-query budgets",
+  "type": "Concept",
+  "quote": "Sub-query budgets should adapt to the retriever and the intent, not to a fixed five per question.",
+  "id": "sub-query-budgets",
+  "how": "new"
+ },
+ {
+  "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+  "kind": "evergreen",
+  "surface": "precision filter",
+  "type": "Concept",
+  "quote": "The precision filter from the precision-filter decomposition note belongs inside a learned budget controller",
+  "id": "precision-filter",
+  "how": "new"
+ },
+ {
+  "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+  "kind": "evergreen",
+  "surface": "learned budget controller",
+  "type": "Concept",
+  "quote": "The precision filter from the precision-filter decomposition note belongs inside a learned budget controller",
+  "id": "learned-budget-controller",
+  "how": "new"
+ },
+ {
+  "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+  "kind": "evergreen",
+  "surface": "ACQO",
+  "type": "Paper",
+  "quote": "According to the ACQO source, the failure starts one step earlier, at the budget itself.",
+  "id": "acqo",
+  "how": "alias"
+ },
+ {
+  "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+  "kind": "evergreen",
+  "surface": "Adaptive Query Reformulation",
+  "type": "Method",
+  "quote": "The Adaptive Query Reformulation decides when to decompose at all",
+  "id": "adaptive-query-reformulation",
+  "how": "new"
+ },
+ {
+  "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+  "kind": "evergreen",
+  "surface": "Rank-Score Fusion",
+  "type": "Method",
+  "quote": "the Rank-Score Fusion aggregates the returned lists by rank consensus first, absolute score second",
+  "id": "rank-score-fusion",
+  "how": "new"
+ },
+ {
+  "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+  "kind": "evergreen",
+  "surface": "two-stage curriculum",
+  "type": "Method",
+  "quote": "the two-stage curriculum moves from broad exploration into the challenge zone of moderately difficult cases",
+  "id": "two-stage-curriculum",
+  "how": "new"
+ },
+ {
+  "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+  "kind": "evergreen",
+  "surface": "BM25",
+  "type": "Method",
+  "quote": "Models trained with BM25 write one keyword-dense query",
+  "id": "bm25",
+  "how": "alias"
+ },
+ {
+  "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+  "kind": "evergreen",
+  "surface": "ANCE",
+  "type": "Method",
+  "quote": "models trained with ANCE write several natural-language sub-queries",
+  "id": "ance",
+  "how": "alias"
+ },
+ {
+  "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+  "kind": "evergreen",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "A 3B backbone reaches 86.9% R@4 and 91.6% R@10 on HotpotQA in sparse retrieval",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+  "kind": "evergreen",
+  "surface": "MultiHop-RAG",
+  "type": "Dataset",
+  "quote": "holds 49.7% R@4 on unseen MultiHop-RAG without fine-tuning",
+  "id": "multihop-rag",
+  "how": "alias"
+ },
+ {
+  "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+  "kind": "evergreen",
+  "surface": "R@4",
+  "type": "Metric",
+  "quote": "A 3B backbone reaches 86.9% R@4 and 91.6% R@10 on HotpotQA",
+  "id": "r-4",
   "how": "alias"
  },
  {

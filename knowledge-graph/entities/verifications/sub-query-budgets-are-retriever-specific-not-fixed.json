@@ -1,0 +1,38 @@
+{
+ "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 971,
+ "completion_tokens": 744,
+ "reasoning_tokens": 612,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.4,
+ "completion_tokens_all": 744,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "precision filter",
+   "relation": "part_of",
+   "target": "learned budget controller",
+   "verdict": "supported",
+   "reason": "Quote says precision filter belongs inside learned budget controller."
+  },
+  {
+   "id": 1,
+   "source": "BM25",
+   "relation": "contrasts_with",
+   "target": "ANCE",
+   "verdict": "supported",
+   "reason": "Quote sets BM25-trained and ANCE-trained models against each other."
+  },
+  {
+   "id": 2,
+   "source": "ACQO",
+   "relation": "uses",
+   "target": "Adaptive Query Reformulation",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned, but ACQO is not explicitly said to use Adaptive Query Reformulation."
+  }
+ ]
+}

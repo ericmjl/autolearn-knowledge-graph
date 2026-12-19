@@ -1,0 +1,113 @@
+{
+ "note": "sub-query-budgets-are-retriever-specific-not-fixed",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "974744a42fd2528e",
+ "extracted_at": "2026-12-19T02:19:10-05:00",
+ "prompt_tokens": 1426,
+ "completion_tokens": 6196,
+ "reasoning_tokens": 5370,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 183.2,
+ "completion_tokens_all": 6196,
+ "entities": [
+  {
+   "name": "sub-query budgets",
+   "type": "Concept",
+   "quote": "Sub-query budgets should adapt to the retriever and the intent, not to a fixed five per question."
+  },
+  {
+   "name": "precision filter",
+   "type": "Concept",
+   "quote": "The precision filter from the precision-filter decomposition note belongs inside a learned budget controller"
+  },
+  {
+   "name": "learned budget controller",
+   "type": "Concept",
+   "quote": "The precision filter from the precision-filter decomposition note belongs inside a learned budget controller"
+  },
+  {
+   "name": "ACQO",
+   "type": "Paper",
+   "quote": "According to the ACQO source, the failure starts one step earlier, at the budget itself."
+  },
+  {
+   "name": "Adaptive Query Reformulation",
+   "type": "Method",
+   "quote": "The Adaptive Query Reformulation decides when to decompose at all"
+  },
+  {
+   "name": "Rank-Score Fusion",
+   "type": "Method",
+   "quote": "the Rank-Score Fusion aggregates the returned lists by rank consensus first, absolute score second"
+  },
+  {
+   "name": "two-stage curriculum",
+   "type": "Method",
+   "quote": "the two-stage curriculum moves from broad exploration into the challenge zone of moderately difficult cases"
+  },
+  {
+   "name": "BM25",
+   "type": "Method",
+   "quote": "Models trained with BM25 write one keyword-dense query"
+  },
+  {
+   "name": "ANCE",
+   "type": "Method",
+   "quote": "models trained with ANCE write several natural-language sub-queries"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "A 3B backbone reaches 86.9% R@4 and 91.6% R@10 on HotpotQA in sparse retrieval"
+  },
+  {
+   "name": "MultiHop-RAG",
+   "type": "Dataset",
+   "quote": "holds 49.7% R@4 on unseen MultiHop-RAG without fine-tuning"
+  },
+  {
+   "name": "R@4",
+   "type": "Metric",
+   "quote": "A 3B backbone reaches 86.9% R@4 and 91.6% R@10 on HotpotQA"
+  }
+ ],
+ "relations": [
+  {
+   "source": "precision filter",
+   "relation": "part_of",
+   "target": "learned budget controller",
+   "quote": "The precision filter from the precision-filter decomposition note belongs inside a learned budget controller, not behind a fixed split.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says precision filter belongs inside learned budget controller."
+  },
+  {
+   "source": "BM25",
+   "relation": "contrasts_with",
+   "target": "ANCE",
+   "quote": "Models trained with BM25 write one keyword-dense query; models trained with ANCE write several natural-language sub-queries",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets BM25-trained and ANCE-trained models against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ACQO",
+   "relation": "uses",
+   "target": "Adaptive Query Reformulation",
+   "quote": "In the ACQO source, 48.3% of queries require decomposition and the optimal budget varies from 1.2 to 2.5 sub-queries across domains. The Adaptive Query Reformulation decides when to decompose at all",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned, but ACQO is not explicitly said to use Adaptive Query Reformulation."
+  }
+ ]
+}
