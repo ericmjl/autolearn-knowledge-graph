@@ -106,6 +106,7 @@
 - [[notes-on-ai-agent-guardrails-vs-runtime-controls-what-s-the-difference-and-why-it-matters|AI Agent Guardrails vs. Runtime Controls: What's the Difference (and Why It Matters)]]
 - [[notes-on-openai-four-layers-of-monitors-watch-every-frontier-rl-run|OpenAI: four layers of monitors watch every frontier RL run]]
 - [[notes-on-beyond-pink-elephants-multi-layer-defense-strategies-for-behavioral-control-in-multi|Beyond Pink Elephants: Multi-Layer Defense Strategies for Behavioral Control in Multi-Persona LLM Conversation Systems]]
+- [[notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven|Autonomous Action Runtime Management (AARM): A System Specification for Securing AI-Driven Actions at Runtime]]
 
 ## Notes
 
@@ -209,6 +210,7 @@
 - [[local-contrast-closes-the-gap-that-provenance-signatures-leave-open|Local contrast closes the gap that provenance signatures leave open]]
 - [[chain-of-thought-faithfulness-saturates-low-so-traces-cannot-certify-honesty|Chain-of-thought faithfulness saturates low, so traces cannot certify honesty]]
 - [[fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar|Fingerprints decide which scopes an agent re-reads, not the calendar]]
+- [[delegation-breaks-the-single-chain-action-baseline|Delegation breaks the single-chain action baseline]]
 
 ## Open questions
 

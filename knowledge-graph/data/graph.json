@@ -35425,6 +35425,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar.md"
+    },
+    {
+      "id": "raw-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+      "type": "RawArticle",
+      "label": "Autonomous Action Runtime Management (AARM): A System Specification for Securing AI-Driven Actions at Runtime",
+      "title": "Autonomous Action Runtime Management (AARM): A System Specification for Securing AI-Driven Actions at Runtime",
+      "url": "https://arxiv.org/html/2602.09433",
+      "hash_sha256": "da592060326167a4",
+      "fetched_at": "2026-12-19T06:02:12Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven.md",
+      "created_at": "2026-12-19T06:14:57Z"
+    },
+    {
+      "id": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+      "type": "SourceNote",
+      "label": "Notes on: Autonomous Action Runtime Management (AARM): A System Specification for Securing AI-Driven Actions at Runtime",
+      "title": "Notes on: Autonomous Action Runtime Management (AARM): A System Specification for Securing AI-Driven Actions at Runtime",
+      "raw": "autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+      "url": "https://arxiv.org/html/2602.09433",
+      "created_at": "2026-12-19T06:03:55Z",
+      "updated_at": "2026-12-19T06:03:55Z",
+      "path": "source-notes/notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven.md"
+    },
+    {
+      "id": "delegation-breaks-the-single-chain-action-baseline",
+      "type": "EvergreenNote",
+      "label": "Delegation breaks the single-chain action baseline",
+      "title": "Delegation breaks the single-chain action baseline",
+      "slug": "delegation-breaks-the-single-chain-action-baseline",
+      "inputs": [
+        "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+        "runtime-action-chain-correlation-catches-intent-drift-per-event-scoring-misses",
+        "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2602.09433",
+        "https://www.armosec.io/blog/detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data/",
+        "https://arxiv.org/abs/2601.04170",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://arxiv.org/html/2505.24201v1"
+      ],
+      "created_at": "2026-12-19T06:11:25Z",
+      "updated_at": "2026-12-19T06:11:25Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/delegation-breaks-the-single-chain-action-baseline.md"
     }
   ],
   "edges": [
@@ -53841,6 +53891,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-salehsquared-autocontext",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-salehsquared-autocontext",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-design-for-long-running-apps",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-advanced-tool-use-for-claude",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+      "target": "software-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -54249,6 +54376,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai",
       "target": "raw-automated-regression-testing-for-custom-llms-in-2026-divinci-ai"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+      "target": "raw-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven"
     },
     {
       "type": "SUMMARIZES",
@@ -59776,6 +59908,21 @@
       "type": "SYNTHESIZES",
       "source": "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits",
       "target": "non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "delegation-breaks-the-single-chain-action-baseline",
+      "target": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "delegation-breaks-the-single-chain-action-baseline",
+      "target": "runtime-action-chain-correlation-catches-intent-drift-per-event-scoring-misses"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "delegation-breaks-the-single-chain-action-baseline",
+      "target": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation"
     },
     {
       "type": "SYNTHESIZES",
@@ -65435,78 +65582,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity",
-      "target": "agent-reads",
+      "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+      "target": "exfiltration",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
-      "target": "agent-reads",
+      "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+      "target": "agent-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-salehsquared-autocontext",
-      "target": "coding-agents",
+      "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
+      "target": "human-in-the-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-salehsquared-autocontext",
-      "target": "routing",
+      "source": "delegation-breaks-the-single-chain-action-baseline",
+      "target": "agent-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-design-for-long-running-apps",
-      "target": "agent-reads",
+      "source": "delegation-breaks-the-single-chain-action-baseline",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-introducing-advanced-tool-use-for-claude",
-      "target": "agent-reads",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
-      "target": "agent-reads",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
-      "target": "agent-reads",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
-      "target": "agent-reads",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
-      "target": "software-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
-      "target": "routing",
+      "source": "delegation-breaks-the-single-chain-action-baseline",
+      "target": "single-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -152,6 +152,7 @@
 - [[bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off|Bounded relays turn multi-agent gains into an information-bottleneck trade-off]]
 - [[in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move|In-turn diversity scoring catches multi-persona collapse before aggregates move]]
 - [[environment-grounded-lookahead-distills-search-into-foresight|Environment-grounded lookahead distills search into foresight]]
+- [[delegation-breaks-the-single-chain-action-baseline|Delegation breaks the single-chain action baseline]]
 
 ## Open questions
 
