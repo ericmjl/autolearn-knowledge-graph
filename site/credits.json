@@ -1287,6 +1287,13 @@
   "publication": "arXiv",
   "date": "2025-10-01"
  },
+ "don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a": {
+  "title": "Don't Accept an Agent's Numbers and Citations As-Is — A Verification Gate Built on a Dedicated Auditor Subagent",
+  "url": "https://claudelab.net/en/articles/claude-code/claude-code-agent-output-claim-verification-gate",
+  "authors": "Masaki Hirokawa, Claude Lab",
+  "publication": "Claude Lab",
+  "date": "2026-07-01"
+ },
  "draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training": {
   "title": "DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training",
   "url": "https://arxiv.org/html/2609.04094",
