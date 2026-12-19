@@ -35895,6 +35895,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/decode-time-provenance-binding-contains-what-text-channel-taint-cannot.md"
+    },
+    {
+      "id": "raw-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+      "type": "RawArticle",
+      "label": "Aggregate eval scores hid a 14-point regression in one user segment",
+      "title": "Aggregate eval scores hid a 14-point regression in one user segment",
+      "url": "https://dev.to/marcuswwchen/aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment-3oe0",
+      "hash_sha256": "5ffa9f95b2b93f15",
+      "fetched_at": "2026-12-19T15:01:35Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment.md",
+      "created_at": "2026-12-19T15:14:40Z"
+    },
+    {
+      "id": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+      "type": "SourceNote",
+      "label": "Notes on: Aggregate eval scores hid a 14-point regression in one user segment",
+      "title": "Notes on: Aggregate eval scores hid a 14-point regression in one user segment",
+      "raw": "aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+      "url": "https://dev.to/marcuswwchen/aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment-3oe0",
+      "created_at": "2026-12-19T15:01:57Z",
+      "updated_at": "2026-12-19T15:01:57Z",
+      "path": "source-notes/notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment.md"
+    },
+    {
+      "id": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+      "type": "EvergreenNote",
+      "label": "Segment-stratified gating keeps the mean from hiding the failing slice",
+      "title": "Segment-stratified gating keeps the mean from hiding the failing slice",
+      "slug": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+      "inputs": [
+        "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+        "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks"
+      ],
+      "provenance_urls": [
+        "https://dev.to/marcuswwchen/aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment-3oe0",
+        "https://genalphai.com/llm-as-judge-evaluation-close-the-human-review-gap/",
+        "https://selfship.ai/blog/llm-as-a-judge/",
+        "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-19T15:11:12Z",
+      "updated_at": "2026-12-19T15:11:12Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice.md"
     }
   ],
   "edges": [
@@ -54542,6 +54593,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -54820,6 +54878,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier",
       "target": "raw-agentv-rl-scaling-reward-modeling-with-agentic-verifier"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+      "target": "raw-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment"
     },
     {
       "type": "SUMMARIZES",
@@ -64514,6 +64577,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+      "target": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+      "target": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "self-and-other-labels-not-output-quality-drive-llm-judge-bias",
       "target": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges"
     },
@@ -66286,8 +66359,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
-      "target": "attack-success",
+      "source": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+      "target": "every-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+      "target": "every-eval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
