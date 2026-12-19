@@ -35311,6 +35311,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/environment-grounded-lookahead-distills-search-into-foresight.md"
+    },
+    {
+      "id": "raw-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+      "type": "RawArticle",
+      "label": "GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change.",
+      "title": "GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change.",
+      "url": "https://github.com/Kamanaka5502/elyria-ai-revalidation-engine",
+      "hash_sha256": "d1cf728d48284455",
+      "fetched_at": "2026-12-19T04:02:23Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference.md",
+      "created_at": "2026-12-19T04:13:31Z"
+    },
+    {
+      "id": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change.",
+      "title": "Notes on: GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change.",
+      "raw": "github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+      "url": "https://github.com/Kamanaka5502/elyria-ai-revalidation-engine",
+      "created_at": "2026-12-19T04:03:08Z",
+      "updated_at": "2026-12-19T04:03:08Z",
+      "path": "source-notes/notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference.md"
+    },
+    {
+      "id": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+      "type": "EvergreenNote",
+      "label": "Approval decays silently, so change-after-approval routes through ADMIT, HOLD, REVALIDATE, and REFUSE",
+      "title": "Approval decays silently, so change-after-approval routes through ADMIT, HOLD, REVALIDATE, and REFUSE",
+      "slug": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+      "inputs": [
+        "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+        "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system"
+      ],
+      "provenance_urls": [
+        "https://github.com/Kamanaka5502/elyria-ai-revalidation-engine",
+        "https://arxiv.org/html/2611.22973v1",
+        "https://sygentai.com/blog/2026-09-11-grade-the-artifact-a-checker-can-verify-not-the-agents-account-of-the-work",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-19T04:09:59Z",
+      "updated_at": "2026-12-19T04:09:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate.md"
     }
   ],
   "edges": [
@@ -53692,6 +53741,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-proact-agentic-lookahead-in-interactive-environments",
+      "target": "tree-of-thoughts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "environment-grounded-lookahead-distills-search-into-foresight",
+      "target": "tree-of-thoughts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "environment-grounded-lookahead-distills-search-into-foresight",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -54830,6 +54900,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
       "target": "raw-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+      "target": "raw-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference"
     },
     {
       "type": "SUMMARIZES",
@@ -58241,6 +58316,16 @@
       "type": "SYNTHESIZES",
       "source": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
       "target": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+      "target": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+      "target": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system"
     },
     {
       "type": "SYNTHESIZES",
@@ -65256,22 +65341,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-proact-agentic-lookahead-in-interactive-environments",
-      "target": "tree-of-thoughts",
+      "source": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+      "target": "agent-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "environment-grounded-lookahead-distills-search-into-foresight",
-      "target": "tree-of-thoughts",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "environment-grounded-lookahead-distills-search-into-foresight",
-      "target": "chain-of-thought",
+      "source": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+      "target": "agent-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

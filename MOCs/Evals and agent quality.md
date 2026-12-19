@@ -288,6 +288,7 @@
 - [[notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric|AI Agent Monitoring for Heads of AI: KPIs, Drift as Operational Signal, and Issue-Centric Quality]]
 - [[notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap|Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap]]
 - [[notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a|Don't Accept an Agent's Numbers and Citations As-Is — A Verification Gate Built on a Dedicated Auditor Subagent]]
+- [[notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference|GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change.]]
 
 ## Notes
 
@@ -600,6 +601,7 @@
 - [[always-on-judges-age-through-drift-coverage-alignment-and-freshness|Always-on judges age through drift: coverage, alignment, and freshness]]
 - [[code-release-does-not-buy-verification-in-research-agents|Code release does not buy verification in research agents]]
 - [[an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides|An independent fail-closed verification gate catches the drift self-checking hides]]
+- [[approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate|Approval decays silently, so change-after-approval routes through ADMIT, HOLD, REVALIDATE, and REFUSE]]
 
 ## Open questions
 
