@@ -2939,6 +2939,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "proact-agentic-lookahead-in-interactive-environments": {
+  "title": "ProAct: Agentic Lookahead in Interactive Environments",
+  "url": "https://www.alphaxiv.org/abs/2602.05327",
+  "authors": "Yangbin Yu, Mingyu Yang, Junyou Li, Yiming Gao, Feiyu Liu, Yijun Yang, Zichuan Lin, Jiafei Lyu, Yicheng Liu, Zhicong Lu, Deheng Ye, Jie Jiang",
+  "publication": "Alphaxiv",
+  "date": "2026-02-05"
+ },
  "proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via": {
   "title": "Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory",
   "url": "https://arxiv.org/html/2611.37159v1",
