@@ -3604,6 +3604,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "technical-implementation-of-llm-evaluation-systems": {
+  "title": "Technical Implementation of LLM Evaluation Systems",
+  "url": "https://www.adaline.ai/blog/technical-implementation-of-llm-evaluation-systems",
+  "authors": "Nilesh Barla, Adaline",
+  "publication": "Adaline",
+  "date": "2025-03-12"
+ },
  "tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors": {
   "title": "Tell me about yourself: LLMs are aware of their learned behaviors",
   "url": "https://arxiv.org/html/2501.11120v1",
