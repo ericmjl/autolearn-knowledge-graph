@@ -391,6 +391,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment": {
+  "title": "Aggregate eval scores hid a 14-point regression in one user segment",
+  "url": "https://dev.to/marcuswwchen/aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment-3oe0",
+  "authors": "Marcus Chen",
+  "publication": "DEV Community",
+  "date": "2026-06-01"
+ },
  "agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why": {
   "title": "Agreement Measurement for Rubric-based LLM Judges: What to Report and Why",
   "url": "https://arxiv.org/html/2606.00093",
