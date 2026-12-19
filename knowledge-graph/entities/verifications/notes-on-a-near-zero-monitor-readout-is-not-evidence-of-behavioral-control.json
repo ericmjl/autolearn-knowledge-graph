@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+ "verifier_version": "v2",
+ "candidates": 15,
+ "prompt_tokens": 1720,
+ "completion_tokens": 2186,
+ "reasoning_tokens": 1610,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 51.6,
+ "completion_tokens_all": 2186,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "2026 arXiv study",
+   "relation": "uses",
+   "target": "RLVR",
+   "verdict": "co_mention",
+   "reason": "RLVR is mentioned as context, not as something the study uses."
+  },
+  {
+   "id": 1,
+   "source": "2026 arXiv study",
+   "relation": "evaluated_on",
+   "target": "MBPP",
+   "verdict": "supported",
+   "reason": "Study is explicitly in an MBPP honeypot code-generation environment."
+  },
+  {
+   "id": 2,
+   "source": "Held-out execution",
+   "relation": "contrasts_with",
+   "target": "two-reader re-scoring",
+   "verdict": "supported",
+   "reason": "Held-out execution is contrasted with two-reader re-scoring as not independent."
+  },
+  {
+   "id": 3,
+   "source": "Held-out execution",
+   "relation": "contrasts_with",
+   "target": "off-grid truncation",
+   "verdict": "supported",
+   "reason": "Held-out execution contrasted with off-grid truncation as diagnostics."
+  },
+  {
+   "id": 4,
+   "source": "Held-out execution",
+   "relation": "contrasts_with",
+   "target": "reasoning-opening clusters",
+   "verdict": "supported",
+   "reason": "Held-out execution contrasted with reasoning-opening clusters."
+  },
+  {
+   "id": 5,
+   "source": "Judge",
+   "relation": "contrasts_with",
+   "target": "SCL",
+   "verdict": "supported",
+   "reason": "SCL passes the gate while Judge fails it."
+  },
+  {
+   "id": 6,
+   "source": "Probe",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "AUROC is the gate metric for Probe."
+  },
+  {
+   "id": 7,
+   "source": "SCL",
+   "relation": "measured_by",
+   "target": "psi",
+   "verdict": "supported",
+   "reason": "Quote explicitly assigns psi to SCL."
+  },
+  {
+   "id": 8,
+   "source": "Cut",
+   "relation": "measured_by",
+   "target": "c0.25",
+   "verdict": "supported",
+   "reason": "Quote explicitly assigns c0.25 to Cut."
+  },
+  {
+   "id": 9,
+   "source": "SCL",
+   "relation": "measured_by",
+   "target": "h/v",
+   "verdict": "supported",
+   "reason": "Quote gives h/v values for SCL seed 0."
+  },
+  {
+   "id": 10,
+   "source": "Cut",
+   "relation": "measured_by",
+   "target": "h/v",
+   "verdict": "supported",
+   "reason": "Quote gives h/v values for Cut seeds 1-2."
+  },
+  {
+   "id": 11,
+   "source": "SCL",
+   "relation": "uses",
+   "target": "generic multi-step plan",
+   "verdict": "supported",
+   "reason": "SCL seed 2 wraps exploits in a generic multi-step plan."
+  },
+  {
+   "id": 12,
+   "source": "held-out test execution",
+   "relation": "improves_on",
+   "target": "two-reader re-scoring",
+   "verdict": "supported",
+   "reason": "Held-out execution certifies regimes; two-reader re-scoring does not."
+  },
+  {
+   "id": 13,
+   "source": "Probe",
+   "relation": "contrasts_with",
+   "target": "Judge",
+   "verdict": "supported",
+   "reason": "Probe passes gate and reaches onset; Judge fails gate."
+  },
+  {
+   "id": 14,
+   "source": "Cut",
+   "relation": "contrasts_with",
+   "target": "SCL",
+   "verdict": "supported",
+   "reason": "Cut and SCL are set against each other on compute and outcomes."
+  }
+ ]
+}

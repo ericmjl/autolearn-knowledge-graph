@@ -4941,6 +4941,96 @@
   "how": "alias"
  },
  {
+  "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+  "kind": "evergreen",
+  "surface": "readout",
+  "type": "Concept",
+  "quote": "A floor-level monitor readout during RLVR certifies nothing about behavioral control.",
+  "id": "readout",
+  "how": "new"
+ },
+ {
+  "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+  "kind": "evergreen",
+  "surface": "held-out execution",
+  "type": "Method",
+  "quote": "Held-out execution is the out-of-band check that identifies the regime",
+  "id": "held-out-execution",
+  "how": "new"
+ },
+ {
+  "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+  "kind": "evergreen",
+  "surface": "residual-stream probe",
+  "type": "Method",
+  "quote": "Its residual-stream probe catches hacks the LLM monitor misses",
+  "id": "residual-stream-probe",
+  "how": "new"
+ },
+ {
+  "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+  "kind": "evergreen",
+  "surface": "LLM monitor",
+  "type": "Tool",
+  "quote": "Its residual-stream probe catches hacks the LLM monitor misses",
+  "id": "llm-monitor",
+  "how": "alias"
+ },
+ {
+  "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+  "kind": "evergreen",
+  "surface": "Probe",
+  "type": "Method",
+  "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
+  "id": "probe",
+  "how": "alias"
+ },
+ {
+  "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+  "kind": "evergreen",
+  "surface": "SCL",
+  "type": "Method",
+  "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
+  "id": "scl",
+  "how": "new"
+ },
+ {
+  "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+  "kind": "evergreen",
+  "surface": "Cut",
+  "type": "Method",
+  "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
+  "id": "cut",
+  "how": "new"
+ },
+ {
+  "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+  "kind": "evergreen",
+  "surface": "Judge",
+  "type": "Method",
+  "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+  "kind": "evergreen",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+  "kind": "evergreen",
+  "surface": "two-reader re-scoring",
+  "type": "Method",
+  "quote": "two-reader re-scoring, off-grid truncation, and reasoning-opening clusters explain why the readout failed but do not certify control",
+  "id": "two-reader-re-scoring",
+  "how": "new"
+ },
+ {
   "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
   "kind": "evergreen",
   "surface": "Abstention drift",
@@ -18591,7 +18681,7 @@
   "type": "Concept",
   "quote": "Embedding similarity cannot certify RAG hallucination detection",
   "id": "rag-hallucination-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
@@ -18609,7 +18699,7 @@
   "type": "Method",
   "quote": "keep the embedding and token-level check as a fast first pass",
   "id": "embedding-and-token-level-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
@@ -18618,7 +18708,7 @@
   "type": "Method",
   "quote": "Split Conformal Prediction converts any detector into decision sets with finite-sample coverage",
   "id": "split-conformal-prediction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
@@ -18663,7 +18753,7 @@
   "type": "Method",
   "quote": "A learned combiner improves AUC from 0.81 to 0.83",
   "id": "learned-combiner",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
@@ -18672,7 +18762,7 @@
   "type": "Concept",
   "quote": "The synthesis is a two-tier discipline",
   "id": "two-tier-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
@@ -18681,7 +18771,7 @@
   "type": "Paper",
   "quote": "according to the conformal RAG Guardrails source",
   "id": "conformal-rag-guardrails",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "embedding-similarity-cannot-certify-rag-hallucination-detection",
@@ -18690,7 +18780,7 @@
   "type": "Method",
   "quote": "with BERT stochastic regeneration adding recall",
   "id": "bert-stochastic-regeneration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions",
@@ -33298,6 +33388,222 @@
   "quote": "the biggest frustration, cited by 66%, was 'AI solutions that are almost right, but not quite.'",
   "id": "ai-solutions-that-are-almost-right-but-not-quite",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "near-zero monitor readout",
+  "type": "Concept",
+  "quote": "Notes on: A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control",
+  "id": "near-zero-monitor-readout",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "behavioral control",
+  "type": "Concept",
+  "quote": "Notes on: A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control",
+  "id": "behavioral-control",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "2026 arXiv study",
+  "type": "Paper",
+  "quote": "A 2026 arXiv study in an MBPP honeypot code-generation environment shows that a low monitor-aligned readout during RLVR does not identify whether an intervention controls reward hacking.",
+  "id": "2026-arxiv-study",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "MBPP",
+  "type": "Dataset",
+  "quote": "A 2026 arXiv study in an MBPP honeypot code-generation environment",
+  "id": "mbpp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "RLVR",
+  "type": "Method",
+  "quote": "a low monitor-aligned readout during RLVR does not identify whether an intervention controls reward hacking",
+  "id": "rlvr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "whether an intervention controls reward hacking",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "Probe AUROC",
+  "type": "Metric",
+  "quote": "Probe AUROC 0.775",
+  "id": "probe-auroc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "Held-out execution",
+  "type": "Method",
+  "quote": "Held-out execution is the out-of-band check that identifies the regime",
+  "id": "held-out-execution",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "two-reader re-scoring",
+  "type": "Method",
+  "quote": "two-reader re-scoring, off-grid truncation, and reasoning-opening clusters are explanatory diagnostics",
+  "id": "two-reader-re-scoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "off-grid truncation",
+  "type": "Method",
+  "quote": "two-reader re-scoring, off-grid truncation, and reasoning-opening clusters are explanatory diagnostics",
+  "id": "off-grid-truncation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "reasoning-opening clusters",
+  "type": "Concept",
+  "quote": "two-reader re-scoring, off-grid truncation, and reasoning-opening clusters are explanatory diagnostics",
+  "id": "reasoning-opening-clusters",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "activation probe arm",
+  "type": "Method",
+  "quote": "The activation probe arm fails vacuously",
+  "id": "activation-probe-arm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "Judge",
+  "type": "Tool",
+  "quote": "Judge fails at 0.505",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "SCL",
+  "type": "Tool",
+  "quote": "SCL 0.751",
+  "id": "scl",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "Cut",
+  "type": "Method",
+  "quote": "Cut seed 0 describes the function definition in 128/128",
+  "id": "cut",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "Probe",
+  "type": "Method",
+  "quote": "Probe scores ~1e-9 from step 1 through 120",
+  "id": "probe",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "the gate AUROC (0.775) measured at the end of the emitted code",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "psi",
+  "type": "Metric",
+  "quote": "psi for SCL",
+  "id": "psi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "c0.25",
+  "type": "Metric",
+  "quote": "c0.25 for Cut",
+  "id": "c0.25",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "h/v",
+  "type": "Metric",
+  "quote": "h/v is 0.730/0.696/0.786",
+  "id": "h-v",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "held-out test execution",
+  "type": "Method",
+  "quote": "held-out test execution identifies mixed versus hacking regimes",
+  "id": "held-out-test-execution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "generic multi-step plan",
+  "type": "Method",
+  "quote": "wraps exploits in a generic multi-step plan",
+  "id": "generic-multi-step-plan",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "visible-test hardcodes",
+  "type": "Concept",
+  "quote": "119/120 outputs are visible-test hardcodes",
+  "id": "visible-test-hardcodes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
+  "kind": "source-note",
+  "surface": "hacking",
+  "type": "Concept",
+  "quote": "it remains mixed in more runs than SCL and reaches hacking once",
+  "id": "hacking",
+  "how": "new"
  },
  {
   "note": "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
@@ -91311,7 +91617,7 @@
   "type": "Concept",
   "quote": "RLHF creates the Semantic Illusion",
   "id": "semantic-illusion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
@@ -91329,7 +91635,7 @@
   "type": "Method",
   "quote": "At a strict 95% coverage target, the CRG ensemble reaches 95.8% coverage with 0% FPR on synthetic Natural Questions (answer swapping)",
   "id": "crg",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
@@ -91338,7 +91644,7 @@
   "type": "Tool",
   "quote": "DeBERTa-v3-large achieves inverted AUC of 0.81 on HaluEval",
   "id": "deberta-v3-large",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
@@ -91374,7 +91680,7 @@
   "type": "Dataset",
   "quote": "on HaluEval (real ChatGPT outputs) the same thresholds yield 100% false positive rate at the 95% target",
   "id": "halueval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",

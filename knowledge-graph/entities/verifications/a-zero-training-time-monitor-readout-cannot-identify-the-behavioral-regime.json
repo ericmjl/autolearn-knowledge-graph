@@ -1,0 +1,110 @@
+{
+ "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1510,
+ "completion_tokens": 1889,
+ "reasoning_tokens": 1406,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 67.8,
+ "completion_tokens_all": 1889,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "readout",
+   "relation": "contrasts_with",
+   "target": "held-out execution",
+   "verdict": "supported",
+   "reason": "Held-out execution identifies the regime while the readout failed."
+  },
+  {
+   "id": 1,
+   "source": "residual-stream probe",
+   "relation": "improves_on",
+   "target": "LLM monitor",
+   "verdict": "supported",
+   "reason": "Probe catches hacks the LLM monitor misses."
+  },
+  {
+   "id": 2,
+   "source": "Probe",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Probe is reported with AUROC 0.775."
+  },
+  {
+   "id": 3,
+   "source": "SCL",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "SCL is reported with AUROC 0.751."
+  },
+  {
+   "id": 4,
+   "source": "Cut",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Cut is reported with AUROC 0.732."
+  },
+  {
+   "id": 5,
+   "source": "Judge",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Judge is reported failing at AUROC 0.505."
+  },
+  {
+   "id": 6,
+   "source": "Probe",
+   "relation": "improves_on",
+   "target": "SCL",
+   "verdict": "supported",
+   "reason": "Probe AUROC 0.775 is above SCL's 0.751."
+  },
+  {
+   "id": 7,
+   "source": "Probe",
+   "relation": "improves_on",
+   "target": "Cut",
+   "verdict": "supported",
+   "reason": "Probe AUROC 0.775 is above Cut's 0.732."
+  },
+  {
+   "id": 8,
+   "source": "Probe",
+   "relation": "improves_on",
+   "target": "Judge",
+   "verdict": "supported",
+   "reason": "Probe AUROC 0.775 is above Judge's 0.505."
+  },
+  {
+   "id": 9,
+   "source": "Cut",
+   "relation": "contrasts_with",
+   "target": "SCL",
+   "verdict": "supported",
+   "reason": "Cut is compared against SCL on compute, mixed runs, and hacks."
+  },
+  {
+   "id": 10,
+   "source": "two-reader re-scoring",
+   "relation": "contrasts_with",
+   "target": "held-out execution",
+   "verdict": "supported",
+   "reason": "Two-reader re-scoring does not certify control; held-out execution does."
+  },
+  {
+   "id": 11,
+   "source": "SCL",
+   "relation": "improves_on",
+   "target": "Judge",
+   "verdict": "supported",
+   "reason": "SCL AUROC 0.751 is above Judge's failing 0.505."
+  }
+ ]
+}

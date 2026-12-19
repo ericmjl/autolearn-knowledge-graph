@@ -1,0 +1,174 @@
+{
+ "note": "a-zero-training-time-monitor-readout-cannot-identify-the-behavioral-regime",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c520e6e2495a856a",
+ "extracted_at": "2026-12-19T06:18:36-05:00",
+ "prompt_tokens": 1533,
+ "completion_tokens": 6597,
+ "reasoning_tokens": 5025,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 179.4,
+ "completion_tokens_all": 6597,
+ "entities": [
+  {
+   "name": "readout",
+   "type": "Concept",
+   "quote": "A floor-level monitor readout during RLVR certifies nothing about behavioral control."
+  },
+  {
+   "name": "held-out execution",
+   "type": "Method",
+   "quote": "Held-out execution is the out-of-band check that identifies the regime"
+  },
+  {
+   "name": "residual-stream probe",
+   "type": "Method",
+   "quote": "Its residual-stream probe catches hacks the LLM monitor misses"
+  },
+  {
+   "name": "LLM monitor",
+   "type": "Tool",
+   "quote": "Its residual-stream probe catches hacks the LLM monitor misses"
+  },
+  {
+   "name": "Probe",
+   "type": "Method",
+   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)"
+  },
+  {
+   "name": "SCL",
+   "type": "Method",
+   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)"
+  },
+  {
+   "name": "Cut",
+   "type": "Method",
+   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)"
+  },
+  {
+   "name": "Judge",
+   "type": "Method",
+   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)"
+  },
+  {
+   "name": "two-reader re-scoring",
+   "type": "Method",
+   "quote": "two-reader re-scoring, off-grid truncation, and reasoning-opening clusters explain why the readout failed but do not certify control"
+  }
+ ],
+ "relations": [
+  {
+   "source": "readout",
+   "relation": "contrasts_with",
+   "target": "held-out execution",
+   "quote": "Held-out execution is the out-of-band check that identifies the regime; two-reader re-scoring, off-grid truncation, and reasoning-opening clusters explain why the readout failed but do not certify control.",
+   "verifier": "supported",
+   "verifier_reason": "Held-out execution identifies the regime while the readout failed."
+  },
+  {
+   "source": "residual-stream probe",
+   "relation": "improves_on",
+   "target": "LLM monitor",
+   "quote": "Its residual-stream probe catches hacks the LLM monitor misses",
+   "verifier": "supported",
+   "verifier_reason": "Probe catches hacks the LLM monitor misses."
+  },
+  {
+   "source": "Probe",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
+   "verifier": "supported",
+   "verifier_reason": "Probe is reported with AUROC 0.775."
+  },
+  {
+   "source": "SCL",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
+   "verifier": "supported",
+   "verifier_reason": "SCL is reported with AUROC 0.751."
+  },
+  {
+   "source": "Cut",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
+   "verifier": "supported",
+   "verifier_reason": "Cut is reported with AUROC 0.732."
+  },
+  {
+   "source": "Judge",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
+   "verifier": "supported",
+   "verifier_reason": "Judge is reported failing at AUROC 0.505."
+  },
+  {
+   "source": "Probe",
+   "relation": "improves_on",
+   "target": "SCL",
+   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
+   "verifier": "supported",
+   "verifier_reason": "Probe AUROC 0.775 is above SCL's 0.751."
+  },
+  {
+   "source": "Probe",
+   "relation": "improves_on",
+   "target": "Cut",
+   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
+   "verifier": "supported",
+   "verifier_reason": "Probe AUROC 0.775 is above Cut's 0.732."
+  },
+  {
+   "source": "Probe",
+   "relation": "improves_on",
+   "target": "Judge",
+   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
+   "verifier": "supported",
+   "verifier_reason": "Probe AUROC 0.775 is above Judge's 0.505."
+  },
+  {
+   "source": "Cut",
+   "relation": "contrasts_with",
+   "target": "SCL",
+   "quote": "the cheap single-point Cut variant, roughly one fifth of SCL's continuation compute, remains mixed in more runs than SCL and hacks in one.",
+   "verifier": "supported",
+   "verifier_reason": "Cut is compared against SCL on compute, mixed runs, and hacks."
+  },
+  {
+   "source": "two-reader re-scoring",
+   "relation": "contrasts_with",
+   "target": "held-out execution",
+   "quote": "Held-out execution is the out-of-band check that identifies the regime; two-reader re-scoring, off-grid truncation, and reasoning-opening clusters explain why the readout failed but do not certify control.",
+   "verifier": "supported",
+   "verifier_reason": "Two-reader re-scoring does not certify control; held-out execution does."
+  },
+  {
+   "source": "SCL",
+   "relation": "improves_on",
+   "target": "Judge",
+   "quote": "the offline gate that picked Probe (AUROC 0.775, above SCL's 0.751 and Cut's 0.732, with Judge failing at 0.505)",
+   "verifier": "supported",
+   "verifier_reason": "SCL AUROC 0.751 is above Judge's failing 0.505."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 12
+ },
+ "rejected_by_verifier": []
+}
