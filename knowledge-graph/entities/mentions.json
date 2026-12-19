@@ -15432,7 +15432,7 @@
   "type": "Concept",
   "quote": "Coordinated sabotage across agents is already practical",
   "id": "coordinated-sabotage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
@@ -15450,7 +15450,7 @@
   "type": "Method",
   "quote": "an automated red-teaming attacker that rewrites finished trajectories",
   "id": "automated-red-teaming-attacker",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
@@ -15486,7 +15486,7 @@
   "type": "Method",
   "quote": "Stealth-aware notice lowers sabotage success from 80% to 38%",
   "id": "stealth-aware-notice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
@@ -15495,7 +15495,7 @@
   "type": "Concept",
   "quote": "attack-strategy documents roughly double the gap",
   "id": "attack-strategy-documents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
@@ -15504,7 +15504,7 @@
   "type": "Concept",
   "quote": "relayed through the shared channel",
   "id": "shared-channel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
@@ -15522,7 +15522,7 @@
   "type": "Metric",
   "quote": "Three trusted monitors at a 2% false-positive threshold",
   "id": "false-positive-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
@@ -15531,7 +15531,7 @@
   "type": "Metric",
   "quote": "undetected sabotage",
   "id": "undetected-sabotage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordination-pays-only-below-the-45-saturation-line",
@@ -20734,6 +20734,60 @@
   "quote": "oversized_response takes a sizeBytes from 0 through 262,144",
   "id": "sizebytes",
   "how": "alias"
+ },
+ {
+  "note": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+  "kind": "evergreen",
+  "surface": "Failure mining",
+  "type": "Method",
+  "quote": "Failure mining converts observed agent failures into owned regression cases through a bounded review boundary, not an automatic data pipe.",
+  "id": "failure-mining",
+  "how": "new"
+ },
+ {
+  "note": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+  "kind": "evergreen",
+  "surface": "automatic data pipe",
+  "type": "Concept",
+  "quote": "Failure mining converts observed agent failures into owned regression cases through a bounded review boundary, not an automatic data pipe.",
+  "id": "automatic-data-pipe",
+  "how": "new"
+ },
+ {
+  "note": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+  "kind": "evergreen",
+  "surface": "scenario-replay rhythm",
+  "type": "Method",
+  "quote": "The scenario-replay rhythm (run the same starting scenario 20 or more times and score across paths) supplies the per-scenario evidence",
+  "id": "scenario-replay-rhythm",
+  "how": "new"
+ },
+ {
+  "note": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+  "kind": "evergreen",
+  "surface": "EvalCaseMetadata",
+  "type": "Concept",
+  "quote": "cases carry provenance and a review clock in EvalCaseMetadata (promotedFrom, owner, addedAt, reviewAfter, intent, firstFailureRole)",
+  "id": "evalcasemetadata",
+  "how": "new"
+ },
+ {
+  "note": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+  "kind": "evergreen",
+  "surface": "sha256 trajectory signature",
+  "type": "Concept",
+  "quote": "a sha256 trajectory signature groups repeated symptoms for human review without proving shared cause",
+  "id": "sha256-trajectory-signature",
+  "how": "new"
+ },
+ {
+  "note": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+  "kind": "evergreen",
+  "surface": "funnel metric",
+  "type": "Metric",
+  "quote": "A funnel metric closes the loop: candidates detected, candidates reviewed, cases accepted, duplicates rejected, cases retired.",
+  "id": "funnel-metric",
+  "how": "new"
  },
  {
   "note": "faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them",
@@ -89925,7 +89979,7 @@
   "type": "Dataset",
   "quote": "The paper builds SCHEME, a benchmark of 11 joint-only task pairings across 7 settings on real open-source libraries",
   "id": "scheme",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
@@ -89934,7 +89988,7 @@
   "type": "Concept",
   "quote": "The paper builds SCHEME, a benchmark of 11 joint-only task pairings across 7 settings on real open-source libraries",
   "id": "joint-only-task-pairings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
@@ -89943,7 +89997,7 @@
   "type": "Tool",
   "quote": "both the main and side tasks pass in 49% of trajectories for GPT 5.1 Codex and 85% for Grok 4.5",
   "id": "gpt-5.2-codex",
-  "how": "auto-merge string=0.92 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
@@ -89952,7 +90006,7 @@
   "type": "Tool",
   "quote": "both the main and side tasks pass in 49% of trajectories for GPT 5.1 Codex and 85% for Grok 4.5",
   "id": "grok-4.5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
@@ -89961,7 +90015,7 @@
   "type": "Tool",
   "quote": "GPT 5.1 Codex Mini, Claude Haiku 4.5, and Gemini 3 Flash all miss at most 7% of successful sabotage",
   "id": "gpt-5.1-codex-mini",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
@@ -89988,7 +90042,7 @@
   "type": "Method",
   "quote": "Automated red-teaming evades weak monitors but not strong ones.",
   "id": "automated-red-teaming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
@@ -90006,7 +90060,7 @@
   "type": "Method",
   "quote": "Notice plus hint restores 65% success and moves the evidence into the messages",
   "id": "notice-plus-hint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
@@ -99664,6 +99718,267 @@
   "quote": "The post advises reporting Pass^k next to Mean@k",
   "id": "pass-k",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "Google ADK",
+  "type": "Tool",
+  "quote": "Build a Failure-Mining Loop for Google ADK",
+  "id": "google-adk",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "Failure-Mining Loop",
+  "type": "Method",
+  "quote": "Build a Failure-Mining Loop for Google ADK",
+  "id": "failure-mining-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "Agent Eval Set",
+  "type": "Concept",
+  "quote": "Your Agent Eval Set Is Rotting",
+  "id": "agent-eval-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "static eval set",
+  "type": "Concept",
+  "quote": "The author argues that a static eval set rots silently: six months in, new tools, rephrased requests and a 30%-of-traffic fallback leave CI green on twelve stale examples.",
+  "id": "static-eval-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "controlled loop",
+  "type": "Method",
+  "quote": "The fix is a controlled loop, not an automatic data pipe: observed run becomes a bounded FailureCandidate",
+  "id": "controlled-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "FailureCandidate",
+  "type": "Concept",
+  "quote": "observed run becomes a bounded FailureCandidate (intent, terminal outcome, first failure role, tool sequence, reason code)",
+  "id": "failurecandidate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "trajectory-signature hash",
+  "type": "Method",
+  "quote": "deduplicated with a trajectory-signature hash (a grouping candidate for human review, never a proof of shared cause)",
+  "id": "trajectory-signature-hash",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "synthetic regression cases",
+  "type": "Concept",
+  "quote": "converted after human review into sanitized synthetic regression cases with provenance and a review clock",
+  "id": "synthetic-regression-cases",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "promotion funnel",
+  "type": "Concept",
+  "quote": "a tracked promotion funnel (detected, reviewed, accepted, rejected, retired)",
+  "id": "promotion-funnel",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "eval case",
+  "type": "Concept",
+  "quote": "A FailureCandidate carries candidateId, detectedAt, intent, terminalOutcome, firstFailureRole, toolSequence, reasonCode and a restricted sourceReference, and is not automatically an eval case.",
+  "id": "eval-case",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "EvalCaseMetadata",
+  "type": "Concept",
+  "quote": "EvalCaseMetadata stores caseId, promotedFrom, owner, addedAt, reviewAfter, intent and firstFailureRole, so a dashboard can expose coverage by intent, age, failure role and last meaningful failure.",
+  "id": "evalcasemetadata",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "dashboard",
+  "type": "Tool",
+  "quote": "so a dashboard can expose coverage by intent, age, failure role and last meaningful failure.",
+  "id": "dashboard",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "promotion checklist",
+  "type": "Method",
+  "quote": "The promotion checklist confirms the failure is real rather than an instrumentation defect, finds the smallest reproducible input and state, removes personal and transient data, labels expected tool behavior and outcome, records the long-term coverage reason, and assigns an owner and review date.",
+  "id": "promotion-checklist",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "promotion-funnel metric",
+  "type": "Metric",
+  "quote": "Suites need retirement rules and a promotion-funnel metric.",
+  "id": "promotion-funnel-metric",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "retirement rules",
+  "type": "Concept",
+  "quote": "Suites need retirement rules and a promotion-funnel metric.",
+  "id": "retirement-rule",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "suites",
+  "type": "Concept",
+  "quote": "Suites need retirement rules and a promotion-funnel metric.",
+  "id": "suite",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "sha256 trajectory signature",
+  "type": "Concept",
+  "quote": "with a sha256 trajectory signature for dedup that stays a grouping candidate for review, not proof of shared cause.",
+  "id": "sha256-trajectory-signature",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "CI",
+  "type": "Tool",
+  "quote": "yet CI still runs the same twelve examples and reports green.",
+  "id": "ci",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "controlled review boundary",
+  "type": "Concept",
+  "quote": "Failures enter the suite through a controlled review boundary.",
+  "id": "controlled-review-boundary",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "Google's Agents CLI",
+  "type": "Tool",
+  "quote": "Google's Agents CLI distinguishes tool-use quality, multi-turn tool use, trajectory quality, task success and final-response quality",
+  "id": "google-s-agents-cli",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "trajectory quality",
+  "type": "Concept",
+  "quote": "trajectory quality, task success and final-response quality",
+  "id": "trajectory-quality",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "final-response quality",
+  "type": "Concept",
+  "quote": "task success and final-response quality",
+  "id": "final-response-quality",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "deterministic checks",
+  "type": "Method",
+  "quote": "deterministic checks cover stable facts such as absent protected tools",
+  "id": "deterministic-checks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "semantic graders",
+  "type": "Method",
+  "quote": "semantic graders handle helpfulness or groundedness",
+  "id": "semantic-graders",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "helpfulness",
+  "type": "Concept",
+  "quote": "semantic graders handle helpfulness or groundedness",
+  "id": "helpfulness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "groundedness",
+  "type": "Concept",
+  "quote": "semantic graders handle helpfulness or groundedness",
+  "id": "groundedness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "absent protected tools",
+  "type": "Concept",
+  "quote": "absent protected tools, authorization-before-execution",
+  "id": "absent-protected-tools",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "authorization-before-execution",
+  "type": "Concept",
+  "quote": "absent protected tools, authorization-before-execution and controlled call budgets",
+  "id": "authorization-before-execution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+  "kind": "source-note",
+  "surface": "controlled call budgets",
+  "type": "Concept",
+  "quote": "authorization-before-execution and controlled call budgets",
+  "id": "controlled-call-budgets",
+  "how": "new"
  },
  {
   "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",

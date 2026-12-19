@@ -10530,7 +10530,9 @@
   "suite": {
    "name": "suite",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "suites"
+   ],
    "status": "auto"
   },
   "development-set": {
@@ -35673,7 +35675,9 @@
   "retirement-rule": {
    "name": "retirement rule",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "retirement rules"
+   ],
    "status": "auto"
   },
   "agentic-evaluation": {
@@ -50721,6 +50725,156 @@
   "notice-plus-hint": {
    "name": "Notice plus hint",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-mining": {
+   "name": "Failure mining",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automatic-data-pipe": {
+   "name": "automatic data pipe",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scenario-replay-rhythm": {
+   "name": "scenario-replay rhythm",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evalcasemetadata": {
+   "name": "EvalCaseMetadata",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sha256-trajectory-signature": {
+   "name": "sha256 trajectory signature",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "funnel-metric": {
+   "name": "funnel metric",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "google-adk": {
+   "name": "Google ADK",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-mining-loop": {
+   "name": "Failure-Mining Loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-eval-set": {
+   "name": "Agent Eval Set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-eval-set": {
+   "name": "static eval set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "controlled-loop": {
+   "name": "controlled loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failurecandidate": {
+   "name": "FailureCandidate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trajectory-signature-hash": {
+   "name": "trajectory-signature hash",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-regression-cases": {
+   "name": "synthetic regression cases",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "promotion-funnel": {
+   "name": "promotion funnel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "promotion-checklist": {
+   "name": "promotion checklist",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "promotion-funnel-metric": {
+   "name": "promotion-funnel metric",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "controlled-review-boundary": {
+   "name": "controlled review boundary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "google-s-agents-cli": {
+   "name": "Google's Agents CLI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trajectory-quality": {
+   "name": "trajectory quality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "final-response-quality": {
+   "name": "final-response quality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-graders": {
+   "name": "semantic graders",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "absent-protected-tools": {
+   "name": "absent protected tools",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authorization-before-execution": {
+   "name": "authorization-before-execution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "controlled-call-budgets": {
+   "name": "controlled call budgets",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -76268,6 +76422,126 @@
    "string": 0.894,
    "cosine": 0.88,
    "note": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Google ADK",
+   "b": "Google A2A",
+   "b_id": "google-a2a",
+   "string": 0.8,
+   "cosine": 0.725,
+   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Failure-Mining Loop",
+   "b": "Failure mining",
+   "b_id": "failure-mining",
+   "string": 0.848,
+   "cosine": 0.887,
+   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Agent Eval Set",
+   "b": "agent evals",
+   "b_id": "agent-evals",
+   "string": 0.833,
+   "cosine": 0.915,
+   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "static eval set",
+   "b": "Static evals",
+   "b_id": "static-evals",
+   "string": 0.846,
+   "cosine": 0.907,
+   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "controlled loop",
+   "b": "Controlled replay",
+   "b_id": "controlled-replay",
+   "string": 0.75,
+   "cosine": 0.8,
+   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "trajectory-signature hash",
+   "b": "sha256 trajectory signature",
+   "b_id": "sha256-trajectory-signature",
+   "string": 0.769,
+   "cosine": 0.83,
+   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "synthetic regression cases",
+   "b": "synthetic edge cases",
+   "b_id": "synthetic-edge-cases",
+   "string": 0.818,
+   "cosine": 0.779,
+   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "promotion checklist",
+   "b": "Preservation checklist",
+   "b_id": "preservation-checklist",
+   "string": 0.78,
+   "cosine": 0.756,
+   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "promotion-funnel metric",
+   "b": "funnel metric",
+   "b_id": "funnel-metric",
+   "string": 0.722,
+   "cosine": 0.885,
+   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "trajectory quality",
+   "b": "trajectory auditor",
+   "b_id": "trajectory-auditor",
+   "string": 0.778,
+   "cosine": 0.807,
+   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic graders",
+   "b": "Semantic gates",
+   "b_id": "semantic-gates",
+   "string": 0.857,
+   "cosine": 0.722,
+   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "controlled call budgets",
+   "b": "controlled search budget",
+   "b_id": "controlled-search-budget",
+   "string": 0.826,
+   "cosine": 0.85,
+   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

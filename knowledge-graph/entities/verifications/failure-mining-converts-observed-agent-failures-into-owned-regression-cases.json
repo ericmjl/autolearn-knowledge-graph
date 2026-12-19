@@ -1,0 +1,22 @@
+{
+ "note": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 859,
+ "completion_tokens": 183,
+ "reasoning_tokens": 130,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.7,
+ "completion_tokens_all": 183,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Failure mining",
+   "relation": "contrasts_with",
+   "target": "automatic data pipe",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets failure mining against \"not an automatic data pipe\"."
+  }
+ ]
+}

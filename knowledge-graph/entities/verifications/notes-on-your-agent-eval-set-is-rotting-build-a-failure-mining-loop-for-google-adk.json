@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1282,
+ "completion_tokens": 1335,
+ "reasoning_tokens": 1003,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.2,
+ "completion_tokens_all": 1335,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "static eval set",
+   "relation": "contrasts_with",
+   "target": "controlled loop",
+   "verdict": "supported",
+   "reason": "Quote contrasts stale static eval set with controlled loop fix."
+  },
+  {
+   "id": 1,
+   "source": "FailureCandidate",
+   "relation": "part_of",
+   "target": "controlled loop",
+   "verdict": "co_mention",
+   "reason": "Quote links controlled loop to FailureCandidate as output, not explicit part_of."
+  },
+  {
+   "id": 2,
+   "source": "FailureCandidate",
+   "relation": "contrasts_with",
+   "target": "eval case",
+   "verdict": "supported",
+   "reason": "Quote explicitly says FailureCandidate is not automatically an eval case."
+  },
+  {
+   "id": 3,
+   "source": "EvalCaseMetadata",
+   "relation": "part_of",
+   "target": "eval case",
+   "verdict": "supported",
+   "reason": "EvalCaseMetadata stores provenance/review fields for eval cases."
+  },
+  {
+   "id": 4,
+   "source": "dashboard",
+   "relation": "uses",
+   "target": "EvalCaseMetadata",
+   "verdict": "supported",
+   "reason": "Dashboard uses EvalCaseMetadata to expose coverage."
+  },
+  {
+   "id": 5,
+   "source": "suites",
+   "relation": "depends_on",
+   "target": "retirement rules",
+   "verdict": "supported",
+   "reason": "Suites need retirement rules."
+  },
+  {
+   "id": 6,
+   "source": "suites",
+   "relation": "depends_on",
+   "target": "promotion-funnel metric",
+   "verdict": "supported",
+   "reason": "Suites need a promotion-funnel metric."
+  },
+  {
+   "id": 7,
+   "source": "trajectory quality",
+   "relation": "contrasts_with",
+   "target": "final-response quality",
+   "verdict": "supported",
+   "reason": "Quote distinguishes trajectory quality from final-response quality."
+  },
+  {
+   "id": 8,
+   "source": "deterministic checks",
+   "relation": "contrasts_with",
+   "target": "semantic graders",
+   "verdict": "supported",
+   "reason": "Quote contrasts deterministic checks with semantic graders via while."
+  }
+ ]
+}

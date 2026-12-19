@@ -1,0 +1,66 @@
+{
+ "note": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9cf6a18ea2ed0cc1",
+ "extracted_at": "2026-12-19T13:16:08-05:00",
+ "prompt_tokens": 1562,
+ "completion_tokens": 4588,
+ "reasoning_tokens": 4174,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 147.9,
+ "completion_tokens_all": 4588,
+ "entities": [
+  {
+   "name": "Failure mining",
+   "type": "Method",
+   "quote": "Failure mining converts observed agent failures into owned regression cases through a bounded review boundary, not an automatic data pipe."
+  },
+  {
+   "name": "automatic data pipe",
+   "type": "Concept",
+   "quote": "Failure mining converts observed agent failures into owned regression cases through a bounded review boundary, not an automatic data pipe."
+  },
+  {
+   "name": "scenario-replay rhythm",
+   "type": "Method",
+   "quote": "The scenario-replay rhythm (run the same starting scenario 20 or more times and score across paths) supplies the per-scenario evidence"
+  },
+  {
+   "name": "EvalCaseMetadata",
+   "type": "Concept",
+   "quote": "cases carry provenance and a review clock in EvalCaseMetadata (promotedFrom, owner, addedAt, reviewAfter, intent, firstFailureRole)"
+  },
+  {
+   "name": "sha256 trajectory signature",
+   "type": "Concept",
+   "quote": "a sha256 trajectory signature groups repeated symptoms for human review without proving shared cause"
+  },
+  {
+   "name": "funnel metric",
+   "type": "Metric",
+   "quote": "A funnel metric closes the loop: candidates detected, candidates reviewed, cases accepted, duplicates rejected, cases retired."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Failure mining",
+   "relation": "contrasts_with",
+   "target": "automatic data pipe",
+   "quote": "Failure mining converts observed agent failures into owned regression cases through a bounded review boundary, not an automatic data pipe.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets failure mining against \"not an automatic data pipe\"."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 1
+ },
+ "rejected_by_verifier": []
+}
