@@ -169,6 +169,7 @@
 - [[notes-on-github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts|GitHub - verifyrun/verify-run: Deterministic runtime gating and replayable decision receipts for consequential software.]]
 - [[notes-on-reasoning-models-don-t-always-say-what-they-think|Reasoning models don't always say what they think]]
 - [[notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments-73e504|StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments]]
+- [[notes-on-proact-agentic-lookahead-in-interactive-environments|ProAct: Agentic Lookahead in Interactive Environments]]
 
 ## Notes
 
@@ -334,6 +335,7 @@
 - [[frozen-regression-suites-and-held-out-transfer-not-benchmark-gains-gate-harness-promotion|Frozen regression suites and held-out transfer, not benchmark gains, gate harness promotion]]
 - [[steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard|Steps set harness cost and model swaps reorder the leaderboard]]
 - [[a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem|A saturated review queue is a routing problem, not a staffing problem]]
+- [[environment-grounded-lookahead-distills-search-into-foresight|Environment-grounded lookahead distills search into foresight]]
 
 ## Open questions
 
