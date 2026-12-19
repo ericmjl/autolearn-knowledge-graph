@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-compaction-at-a-token-threshold",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1108,
+ "completion_tokens": 1160,
+ "reasoning_tokens": 900,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.3,
+ "completion_tokens_all": 1160,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compaction",
+   "relation": "uses",
+   "target": "compact_20260112",
+   "verdict": "wrong_direction",
+   "reason": "Quote says compact_20260112 edit enables compaction behavior, not that compaction uses it."
+  },
+  {
+   "id": 1,
+   "source": "compaction",
+   "relation": "uses",
+   "target": "summary",
+   "verdict": "supported",
+   "reason": "Compaction flow generates a summary and continues with compacted context."
+  },
+  {
+   "id": 2,
+   "source": "compaction",
+   "relation": "uses",
+   "target": "cache_control",
+   "verdict": "co_mention",
+   "reason": "cache_control keeps system prompt cache valid during compaction; no use relation asserted."
+  },
+  {
+   "id": 3,
+   "source": "compaction",
+   "relation": "uses",
+   "target": "pause_after_compaction",
+   "verdict": "co_mention",
+   "reason": "pause_after_compaction pauses API after summary; not asserted as used by compaction."
+  },
+  {
+   "id": 4,
+   "source": "summary",
+   "relation": "depends_on",
+   "target": "max_tokens",
+   "verdict": "supported",
+   "reason": "Quote explicitly says max_tokens caps the summary."
+  },
+  {
+   "id": 5,
+   "source": "Thinking blocks",
+   "relation": "contrasts_with",
+   "target": "summary",
+   "verdict": "supported",
+   "reason": "Thinking blocks are not carried forward; summary is all that remains."
+  }
+ ]
+}

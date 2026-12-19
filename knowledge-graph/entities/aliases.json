@@ -50094,6 +50094,42 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "cache_control-breakpoint": {
+   "name": "cache_control breakpoint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compact_20260112": {
+   "name": "compact_20260112",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "max_tokens": {
+   "name": "max_tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "summary": {
+   "name": "summary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pause_after_compaction": {
+   "name": "pause_after_compaction",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thinking-blocks": {
+   "name": "Thinking blocks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -75319,6 +75355,26 @@
    "string": 0.688,
    "cosine": 0.861,
    "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "summary",
+   "b": "summaries",
+   "b_id": "summaries",
+   "string": 0.8,
+   "cosine": 0.843,
+   "note": "notes-on-compaction-at-a-token-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Thinking blocks",
+   "b": "thinking tokens",
+   "b_id": "thinking-tokens",
+   "string": 0.786,
+   "cosine": 0.813,
+   "note": "notes-on-compaction-at-a-token-threshold",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

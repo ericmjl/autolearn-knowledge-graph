@@ -1,0 +1,108 @@
+{
+ "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "00c207eefb4890a8",
+ "extracted_at": "2026-12-19T04:17:07-05:00",
+ "prompt_tokens": 1379,
+ "completion_tokens": 4322,
+ "reasoning_tokens": 3469,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 144.3,
+ "completion_tokens_all": 4322,
+ "entities": [
+  {
+   "name": "cache_control breakpoint",
+   "type": "Concept",
+   "quote": "A cache_control breakpoint at the end of the system prompt, not the compaction trigger, keeps long system prompts cached across compaction events."
+  },
+  {
+   "name": "system prompt",
+   "type": "Concept",
+   "quote": "With a breakpoint at the end of the system prompt, the system prompt cache stays valid and only the compaction summary is written as a new cache entry"
+  },
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "A cache_control breakpoint at the end of the system prompt, not the compaction trigger, keeps long system prompts cached across compaction events."
+  },
+  {
+   "name": "compact_20260112",
+   "type": "Method",
+   "quote": "the compact_20260112 strategy summarizes older context once the input reaches the threshold you set (default 150,000 input tokens)"
+  },
+  {
+   "name": "max_tokens",
+   "type": "Concept",
+   "quote": "the request's max_tokens caps that summary, so too low a limit cuts the summary off or drops it silently with no error"
+  },
+  {
+   "name": "post-compaction hit rate",
+   "type": "Metric",
+   "quote": "Read the post-compaction hit rate and the summary's actual content before crediting the compaction"
+  },
+  {
+   "name": "compaction trigger",
+   "type": "Concept",
+   "quote": "A cache_control breakpoint at the end of the system prompt, not the compaction trigger, keeps long system prompts cached across compaction events."
+  },
+  {
+   "name": "cache continuity",
+   "type": "Concept",
+   "quote": "payoff comes from cache continuity and the preservation checklist, not the trigger alone"
+  }
+ ],
+ "relations": [
+  {
+   "source": "cache_control breakpoint",
+   "relation": "contrasts_with",
+   "target": "compaction trigger",
+   "quote": "A cache_control breakpoint at the end of the system prompt, not the compaction trigger, keeps long system prompts cached across compaction events.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts cache_control breakpoint with compaction trigger."
+  },
+  {
+   "source": "system prompt",
+   "relation": "depends_on",
+   "target": "cache_control breakpoint",
+   "quote": "A cache_control breakpoint at the end of the system prompt, not the compaction trigger, keeps long system prompts cached across compaction events.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says breakpoint keeps long system prompts cached across compaction events."
+  },
+  {
+   "source": "compact_20260112",
+   "relation": "part_of",
+   "target": "compaction",
+   "quote": "In the compaction docs, the compact_20260112 strategy summarizes older context once the input reaches the threshold you set (default 150,000 input tokens)",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies compact_20260112 as a strategy within compaction docs."
+  },
+  {
+   "source": "compact_20260112",
+   "relation": "depends_on",
+   "target": "max_tokens",
+   "quote": "the compact_20260112 strategy summarizes older context once the input reaches the threshold you set (default 150,000 input tokens), and the request's max_tokens caps that summary",
+   "verifier": "supported",
+   "verifier_reason": "Quote says request max_tokens caps the compact_20260112 summary."
+  },
+  {
+   "source": "compaction",
+   "relation": "measured_by",
+   "target": "post-compaction hit rate",
+   "quote": "Read the post-compaction hit rate and the summary's actual content before crediting the compaction",
+   "verifier": "supported",
+   "verifier_reason": "Quote says read post-compaction hit rate before crediting compaction."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

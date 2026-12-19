@@ -1,0 +1,114 @@
+{
+ "note": "notes-on-compaction-at-a-token-threshold",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2dfcbdc6889d6ea1",
+ "extracted_at": "2026-12-19T04:17:34-05:00",
+ "prompt_tokens": 1578,
+ "completion_tokens": 5052,
+ "reasoning_tokens": 4238,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 170.6,
+ "completion_tokens_all": 5052,
+ "entities": [
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "The Claude Platform Docs describes compaction as an automatic mechanism: when the input reaches a threshold you set, the API summarizes older context inside the ordinary request."
+  },
+  {
+   "name": "compact_20260112",
+   "type": "Tool",
+   "quote": "The compact_20260112 edit (with beta header compact-2026-01-12) makes the API detect the trigger threshold, generate a summary, create a compaction block, and continue the response with the compacted context."
+  },
+  {
+   "name": "summary",
+   "type": "Concept",
+   "quote": "The request's max_tokens also caps the summary."
+  },
+  {
+   "name": "max_tokens",
+   "type": "Tool",
+   "quote": "The request's max_tokens also caps the summary."
+  },
+  {
+   "name": "cache_control",
+   "type": "Tool",
+   "quote": "Adding a cache_control breakpoint at the end of the system prompt keeps the system prompt cached separately"
+  },
+  {
+   "name": "pause_after_compaction",
+   "type": "Tool",
+   "quote": "Setting pause_after_compaction to true pauses the API after generating the compaction summary"
+  },
+  {
+   "name": "Thinking blocks",
+   "type": "Concept",
+   "quote": "Thinking blocks before a compaction block are not carried forward."
+  }
+ ],
+ "relations": [
+  {
+   "source": "compaction",
+   "relation": "uses",
+   "target": "summary",
+   "quote": "The compact_20260112 edit (with beta header compact-2026-01-12) makes the API detect the trigger threshold, generate a summary, create a compaction block, and continue the response with the compacted context.",
+   "verifier": "supported",
+   "verifier_reason": "Compaction flow generates a summary and continues with compacted context.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "summary",
+   "relation": "depends_on",
+   "target": "max_tokens",
+   "quote": "The request's max_tokens also caps the summary.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says max_tokens caps the summary."
+  },
+  {
+   "source": "Thinking blocks",
+   "relation": "contrasts_with",
+   "target": "summary",
+   "quote": "Thinking blocks before a compaction block are not carried forward. After a compaction block, the summary is all the model has of the earlier work",
+   "verifier": "supported",
+   "verifier_reason": "Thinking blocks are not carried forward; summary is all that remains."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "compaction",
+   "relation": "uses",
+   "target": "compact_20260112",
+   "quote": "The compact_20260112 edit (with beta header compact-2026-01-12) makes the API detect the trigger threshold, generate a summary, create a compaction block, and continue the response with the compacted context.",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote says compact_20260112 edit enables compaction behavior, not that compaction uses it."
+  },
+  {
+   "source": "compaction",
+   "relation": "uses",
+   "target": "cache_control",
+   "quote": "Adding a cache_control breakpoint at the end of the system prompt keeps the system prompt cached separately, so when compaction occurs the system prompt cache remains valid",
+   "verifier": "co_mention",
+   "verifier_reason": "cache_control keeps system prompt cache valid during compaction; no use relation asserted."
+  },
+  {
+   "source": "compaction",
+   "relation": "uses",
+   "target": "pause_after_compaction",
+   "quote": "Setting pause_after_compaction to true pauses the API after generating the compaction summary",
+   "verifier": "co_mention",
+   "verifier_reason": "pause_after_compaction pauses API after summary; not asserted as used by compaction."
+  }
+ ]
+}

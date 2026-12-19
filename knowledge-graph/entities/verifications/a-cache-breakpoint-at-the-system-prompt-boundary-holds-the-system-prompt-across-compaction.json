@@ -1,0 +1,54 @@
+{
+ "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1079,
+ "completion_tokens": 1392,
+ "reasoning_tokens": 1185,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 53.5,
+ "completion_tokens_all": 1392,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "cache_control breakpoint",
+   "relation": "contrasts_with",
+   "target": "compaction trigger",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts cache_control breakpoint with compaction trigger."
+  },
+  {
+   "id": 1,
+   "source": "system prompt",
+   "relation": "depends_on",
+   "target": "cache_control breakpoint",
+   "verdict": "supported",
+   "reason": "Quote says breakpoint keeps long system prompts cached across compaction events."
+  },
+  {
+   "id": 2,
+   "source": "compact_20260112",
+   "relation": "part_of",
+   "target": "compaction",
+   "verdict": "supported",
+   "reason": "Quote identifies compact_20260112 as a strategy within compaction docs."
+  },
+  {
+   "id": 3,
+   "source": "compact_20260112",
+   "relation": "depends_on",
+   "target": "max_tokens",
+   "verdict": "supported",
+   "reason": "Quote says request max_tokens caps the compact_20260112 summary."
+  },
+  {
+   "id": 4,
+   "source": "compaction",
+   "relation": "measured_by",
+   "target": "post-compaction hit rate",
+   "verdict": "supported",
+   "reason": "Quote says read post-compaction hit rate before crediting compaction."
+  }
+ ]
+}

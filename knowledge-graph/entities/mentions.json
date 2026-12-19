@@ -135,6 +135,78 @@
   "how": "alias"
  },
  {
+  "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+  "kind": "evergreen",
+  "surface": "cache_control breakpoint",
+  "type": "Concept",
+  "quote": "A cache_control breakpoint at the end of the system prompt, not the compaction trigger, keeps long system prompts cached across compaction events.",
+  "id": "cache_control-breakpoint",
+  "how": "new"
+ },
+ {
+  "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+  "kind": "evergreen",
+  "surface": "system prompt",
+  "type": "Concept",
+  "quote": "With a breakpoint at the end of the system prompt, the system prompt cache stays valid and only the compaction summary is written as a new cache entry",
+  "id": "system-prompt",
+  "how": "alias"
+ },
+ {
+  "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+  "kind": "evergreen",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "A cache_control breakpoint at the end of the system prompt, not the compaction trigger, keeps long system prompts cached across compaction events.",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+  "kind": "evergreen",
+  "surface": "compact_20260112",
+  "type": "Method",
+  "quote": "the compact_20260112 strategy summarizes older context once the input reaches the threshold you set (default 150,000 input tokens)",
+  "id": "compact_20260112",
+  "how": "new"
+ },
+ {
+  "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+  "kind": "evergreen",
+  "surface": "max_tokens",
+  "type": "Concept",
+  "quote": "the request's max_tokens caps that summary, so too low a limit cuts the summary off or drops it silently with no error",
+  "id": "max_tokens",
+  "how": "new"
+ },
+ {
+  "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+  "kind": "evergreen",
+  "surface": "post-compaction hit rate",
+  "type": "Metric",
+  "quote": "Read the post-compaction hit rate and the summary's actual content before crediting the compaction",
+  "id": "post-compaction-hit-rate",
+  "how": "alias"
+ },
+ {
+  "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+  "kind": "evergreen",
+  "surface": "compaction trigger",
+  "type": "Concept",
+  "quote": "A cache_control breakpoint at the end of the system prompt, not the compaction trigger, keeps long system prompts cached across compaction events.",
+  "id": "compaction_trigger",
+  "how": "alias"
+ },
+ {
+  "note": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
+  "kind": "evergreen",
+  "surface": "cache continuity",
+  "type": "Concept",
+  "quote": "payoff comes from cache continuity and the preservation checklist, not the trigger alone",
+  "id": "cache-continuity",
+  "how": "alias"
+ },
+ {
   "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
   "kind": "evergreen",
   "surface": "calibrated judge",
@@ -47475,6 +47547,69 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-compaction-at-a-token-threshold",
+  "kind": "source-note",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "The Claude Platform Docs describes compaction as an automatic mechanism: when the input reaches a threshold you set, the API summarizes older context inside the ordinary request.",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-at-a-token-threshold",
+  "kind": "source-note",
+  "surface": "compact_20260112",
+  "type": "Tool",
+  "quote": "The compact_20260112 edit (with beta header compact-2026-01-12) makes the API detect the trigger threshold, generate a summary, create a compaction block, and continue the response with the compacted context.",
+  "id": "compact_20260112",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-at-a-token-threshold",
+  "kind": "source-note",
+  "surface": "summary",
+  "type": "Concept",
+  "quote": "The request's max_tokens also caps the summary.",
+  "id": "summary",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-at-a-token-threshold",
+  "kind": "source-note",
+  "surface": "max_tokens",
+  "type": "Tool",
+  "quote": "The request's max_tokens also caps the summary.",
+  "id": "max_tokens",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-at-a-token-threshold",
+  "kind": "source-note",
+  "surface": "cache_control",
+  "type": "Tool",
+  "quote": "Adding a cache_control breakpoint at the end of the system prompt keeps the system prompt cached separately",
+  "id": "cache_control",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-at-a-token-threshold",
+  "kind": "source-note",
+  "surface": "pause_after_compaction",
+  "type": "Tool",
+  "quote": "Setting pause_after_compaction to true pauses the API after generating the compaction summary",
+  "id": "pause_after_compaction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-at-a-token-threshold",
+  "kind": "source-note",
+  "surface": "Thinking blocks",
+  "type": "Concept",
+  "quote": "Thinking blocks before a compaction block are not carried forward.",
+  "id": "thinking-blocks",
+  "how": "new"
+ },
+ {
   "note": "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
   "kind": "source-note",
   "surface": "Compaction Laundering",
@@ -87927,7 +88062,7 @@
   "type": "Concept",
   "quote": "The guide walks through building a production-grade LLM evaluation stack: a five-component architecture",
   "id": "llm-evaluation-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
@@ -87945,7 +88080,7 @@
   "type": "Method",
   "quote": "G-Eval and similar judge methods follow five steps",
   "id": "g-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
@@ -87954,7 +88089,7 @@
   "type": "Method",
   "quote": "The QAG framework extracts every claim from LLM output",
   "id": "qag-framework",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
@@ -87999,7 +88134,7 @@
   "type": "Metric",
   "quote": "Production drift monitoring uses perplexity and coherence monitors with real-time alerting",
   "id": "coherence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-technical-implementation-of-llm-evaluation-systems",
@@ -88026,7 +88161,7 @@
   "type": "Concept",
   "quote": "Production drift monitoring uses perplexity and coherence monitors with real-time alerting",
   "id": "production-drift-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors",
@@ -106575,7 +106710,7 @@
   "type": "Concept",
   "quote": "catch the silent production judge drift that flat aggregate scores miss",
   "id": "silent-production-judge-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
@@ -106584,7 +106719,7 @@
   "type": "Concept",
   "quote": "catch the silent production judge drift that flat aggregate scores miss",
   "id": "flat-aggregate-scores",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
@@ -106593,7 +106728,7 @@
   "type": "Method",
   "quote": "perplexity monitors track changes in the model's confidence patterns",
   "id": "perplexity-monitors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
@@ -106602,7 +106737,7 @@
   "type": "Method",
   "quote": "coherence evaluators score logical consistency",
   "id": "coherence-evaluators",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
@@ -106611,7 +106746,7 @@
   "type": "Method",
   "quote": "significant degradation triggers automated fallback procedures",
   "id": "automated-fallback-procedures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
@@ -106620,7 +106755,7 @@
   "type": "Tool",
   "quote": "In the adaline evaluation source",
   "id": "adaline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
@@ -106647,7 +106782,7 @@
   "type": "Tool",
   "quote": "both feed real-time alerts when metrics cross predetermined thresholds",
   "id": "real-time-alerts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants",
