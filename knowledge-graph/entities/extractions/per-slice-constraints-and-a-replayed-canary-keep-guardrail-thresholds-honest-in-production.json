@@ -1,0 +1,110 @@
+{
+ "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "70bae6a8f6218f94",
+ "extracted_at": "2026-12-19T14:22:10-05:00",
+ "prompt_tokens": 1418,
+ "completion_tokens": 3959,
+ "reasoning_tokens": 3274,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 366.2,
+ "completion_tokens_all": 15959,
+ "entities": [
+  {
+   "name": "guardrail thresholds",
+   "type": "Concept",
+   "quote": "Per-slice constraints and a replayed canary keep guardrail thresholds honest in production"
+  },
+  {
+   "name": "Per-slice constraints",
+   "type": "Concept",
+   "quote": "Per-slice constraints and a replayed canary keep guardrail thresholds honest in production"
+  },
+  {
+   "name": "three-zone policy",
+   "type": "Method",
+   "quote": "A three-zone policy (clear allow, uncertain review, clear restriction) makes uncertainty visible"
+  },
+  {
+   "name": "versioned action policy",
+   "type": "Concept",
+   "quote": "the versioned action policy keeps an approver, supported population, exclusions, rollback trigger, and expiry date separate from the score producer"
+  },
+  {
+   "name": "offline sweep",
+   "type": "Method",
+   "quote": "The offline sweep stays the measurement discipline, the shadow preview stays the gate"
+  },
+  {
+   "name": "shadow preview",
+   "type": "Method",
+   "quote": "The offline sweep stays the measurement discipline, the shadow preview stays the gate"
+  },
+  {
+   "name": "canary gate",
+   "type": "Method",
+   "quote": "the canary gate decides whether the candidate threshold moves"
+  },
+  {
+   "name": "candidate threshold",
+   "type": "Concept",
+   "quote": "the canary gate decides whether the candidate threshold moves"
+  },
+  {
+   "name": "false refusals",
+   "type": "Concept",
+   "quote": "false refusals are grouped by intent, language, and tool request"
+  },
+  {
+   "name": "traffic replay",
+   "type": "Method",
+   "quote": "shadow deployment and traffic replay measure false blocks and false allows per agent"
+  },
+  {
+   "name": "shadow traffic",
+   "type": "Concept",
+   "quote": "the candidate policy replays real shadow traffic before it ships"
+  }
+ ],
+ "relations": [
+  {
+   "source": "offline sweep",
+   "relation": "contrasts_with",
+   "target": "shadow preview",
+   "quote": "The offline sweep stays the measurement discipline, the shadow preview stays the gate",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets offline sweep and shadow preview against distinct roles."
+  },
+  {
+   "source": "canary gate",
+   "relation": "uses",
+   "target": "candidate threshold",
+   "quote": "the canary gate decides whether the candidate threshold moves",
+   "verifier": "supported",
+   "verifier_reason": "Canary gate decides whether candidate threshold moves, using it as input.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "guardrail thresholds",
+   "relation": "depends_on",
+   "target": "Per-slice constraints",
+   "quote": "Per-slice constraints and a replayed canary keep guardrail thresholds honest in production",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear together, but quote only says constraints keep thresholds honest, not dependency."
+  }
+ ]
+}

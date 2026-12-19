@@ -44503,7 +44503,9 @@
   "offline-set": {
    "name": "offline set",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Offline sets"
+   ],
    "status": "auto"
   },
   "amortized-synthesis-compaction": {
@@ -50874,6 +50876,120 @@
   },
   "controlled-call-budgets": {
    "name": "controlled call budgets",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "guardrail-threshold-calibration": {
+   "name": "Guardrail threshold calibration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adjudicated-corpus": {
+   "name": "Adjudicated corpus",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sweeps": {
+   "name": "Sweeps",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unsafe-recall": {
+   "name": "Unsafe recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "block-precision": {
+   "name": "Block precision",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "safe-false-refusal-rate": {
+   "name": "Safe false-refusal rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-zone-policy": {
+   "name": "Three-zone policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "policy-eligible-shadow-scoring": {
+   "name": "Policy-eligible shadow scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "raw-scores-and-provenance": {
+   "name": "Raw scores and provenance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recorded-disagreement": {
+   "name": "Recorded disagreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "guardrail-thresholds": {
+   "name": "guardrail thresholds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-slice-constraints": {
+   "name": "Per-slice constraints",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "versioned-action-policy": {
+   "name": "versioned action policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "offline-sweep": {
+   "name": "offline sweep",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shadow-preview": {
+   "name": "shadow preview",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canary-gate": {
+   "name": "canary gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "candidate-threshold": {
+   "name": "candidate threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-refusals": {
+   "name": "false refusals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shadow-traffic": {
+   "name": "shadow traffic",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -76542,6 +76658,96 @@
    "string": 0.826,
    "cosine": 0.85,
    "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Guardrail threshold calibration",
+   "b": "threshold recalibration",
+   "b_id": "threshold-recalibration",
+   "string": 0.778,
+   "cosine": 0.752,
+   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Sweeps",
+   "b": "SWE-Agent",
+   "b_id": "swe-agent",
+   "string": 0.75,
+   "cosine": 0.585,
+   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Block precision",
+   "b": "fail precision",
+   "b_id": "fail-precision",
+   "string": 0.759,
+   "cosine": 0.794,
+   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Safe false-refusal rate",
+   "b": "False-refusal rate",
+   "b_id": "false-refusal-rate",
+   "string": 0.878,
+   "cosine": 0.917,
+   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Recorded disagreement",
+   "b": "resolved disagreement",
+   "b_id": "resolved-disagreement",
+   "string": 0.857,
+   "cosine": 0.847,
+   "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "guardrail thresholds",
+   "b": "threshold drift",
+   "b_id": "threshold-drift",
+   "string": 0.765,
+   "cosine": 0.766,
+   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "offline sweep",
+   "b": "offline set",
+   "b_id": "offline-set",
+   "string": 0.833,
+   "cosine": 0.795,
+   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "canary gate",
+   "b": "canary cases",
+   "b_id": "canary-cases",
+   "string": 0.818,
+   "cosine": 0.743,
+   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "candidate threshold",
+   "b": "confidence threshold",
+   "b_id": "confidence-threshold",
+   "string": 0.769,
+   "cosine": 0.781,
+   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

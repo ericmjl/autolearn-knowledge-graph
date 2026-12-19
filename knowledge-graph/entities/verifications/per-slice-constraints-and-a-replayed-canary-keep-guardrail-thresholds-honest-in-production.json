@@ -1,0 +1,38 @@
+{
+ "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 917,
+ "completion_tokens": 515,
+ "reasoning_tokens": 387,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.3,
+ "completion_tokens_all": 515,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "guardrail thresholds",
+   "relation": "depends_on",
+   "target": "Per-slice constraints",
+   "verdict": "co_mention",
+   "reason": "Both appear together, but quote only says constraints keep thresholds honest, not dependency."
+  },
+  {
+   "id": 1,
+   "source": "offline sweep",
+   "relation": "contrasts_with",
+   "target": "shadow preview",
+   "verdict": "supported",
+   "reason": "Quote sets offline sweep and shadow preview against distinct roles."
+  },
+  {
+   "id": 2,
+   "source": "canary gate",
+   "relation": "uses",
+   "target": "candidate threshold",
+   "verdict": "supported",
+   "reason": "Canary gate decides whether candidate threshold moves, using it as input."
+  }
+ ]
+}

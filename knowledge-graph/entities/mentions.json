@@ -20742,7 +20742,7 @@
   "type": "Method",
   "quote": "Failure mining converts observed agent failures into owned regression cases through a bounded review boundary, not an automatic data pipe.",
   "id": "failure-mining",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
@@ -20751,7 +20751,7 @@
   "type": "Concept",
   "quote": "Failure mining converts observed agent failures into owned regression cases through a bounded review boundary, not an automatic data pipe.",
   "id": "automatic-data-pipe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
@@ -20760,7 +20760,7 @@
   "type": "Method",
   "quote": "The scenario-replay rhythm (run the same starting scenario 20 or more times and score across paths) supplies the per-scenario evidence",
   "id": "scenario-replay-rhythm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
@@ -20769,7 +20769,7 @@
   "type": "Concept",
   "quote": "cases carry provenance and a review clock in EvalCaseMetadata (promotedFrom, owner, addedAt, reviewAfter, intent, firstFailureRole)",
   "id": "evalcasemetadata",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
@@ -20778,7 +20778,7 @@
   "type": "Concept",
   "quote": "a sha256 trajectory signature groups repeated symptoms for human review without proving shared cause",
   "id": "sha256-trajectory-signature",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
@@ -20787,7 +20787,7 @@
   "type": "Metric",
   "quote": "A funnel metric closes the loop: candidates detected, candidates reviewed, cases accepted, duplicates rejected, cases retired.",
   "id": "funnel-metric",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them",
@@ -46384,6 +46384,114 @@
   "quote": "Conformal coverage rests on exchangeability",
   "id": "conformal-coverage",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+  "kind": "source-note",
+  "surface": "Guardrail threshold calibration",
+  "type": "Concept",
+  "quote": "The guide treats guardrail threshold calibration as a risk decision rather than a search for the highest aggregate score.",
+  "id": "guardrail-threshold-calibration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+  "kind": "source-note",
+  "surface": "Adjudicated corpus",
+  "type": "Dataset",
+  "quote": "building an adjudicated corpus with safe near-neighbors and recorded disagreement",
+  "id": "adjudicated-corpus",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+  "kind": "source-note",
+  "surface": "Sweeps",
+  "type": "Method",
+  "quote": "Sweeps print complete confusion counts with denominators.",
+  "id": "sweeps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+  "kind": "source-note",
+  "surface": "Unsafe recall",
+  "type": "Metric",
+  "quote": "report unsafe recall, block precision, safe false-refusal rate, and review workload",
+  "id": "unsafe-recall",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+  "kind": "source-note",
+  "surface": "Block precision",
+  "type": "Metric",
+  "quote": "report unsafe recall, block precision, safe false-refusal rate, and review workload",
+  "id": "block-precision",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+  "kind": "source-note",
+  "surface": "Safe false-refusal rate",
+  "type": "Metric",
+  "quote": "report unsafe recall, block precision, safe false-refusal rate, and review workload",
+  "id": "safe-false-refusal-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+  "kind": "source-note",
+  "surface": "Three-zone policy",
+  "type": "Concept",
+  "quote": "a three-zone policy (clear allow, uncertain review, clear restriction) makes uncertainty visible",
+  "id": "three-zone-policy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+  "kind": "source-note",
+  "surface": "Critical slices",
+  "type": "Concept",
+  "quote": "Critical slices need their own constraints, not one global cutoff.",
+  "id": "critical-slices",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+  "kind": "source-note",
+  "surface": "Policy-eligible shadow scoring",
+  "type": "Method",
+  "quote": "use policy-eligible shadow scoring to discover current slices and score drift without changing user responses",
+  "id": "policy-eligible-shadow-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+  "kind": "source-note",
+  "surface": "Offline sets",
+  "type": "Dataset",
+  "quote": "Use offline sets for controlled threshold sweeps and locked regression cases",
+  "id": "offline-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+  "kind": "source-note",
+  "surface": "Raw scores and provenance",
+  "type": "Concept",
+  "quote": "Raw scores and provenance must survive thresholding.",
+  "id": "raw-scores-and-provenance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+  "kind": "source-note",
+  "surface": "Recorded disagreement",
+  "type": "Concept",
+  "quote": "building an adjudicated corpus with safe near-neighbors and recorded disagreement",
+  "id": "recorded-disagreement",
+  "how": "new"
  },
  {
   "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
@@ -99726,7 +99834,7 @@
   "type": "Tool",
   "quote": "Build a Failure-Mining Loop for Google ADK",
   "id": "google-adk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99735,7 +99843,7 @@
   "type": "Method",
   "quote": "Build a Failure-Mining Loop for Google ADK",
   "id": "failure-mining-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99744,7 +99852,7 @@
   "type": "Concept",
   "quote": "Your Agent Eval Set Is Rotting",
   "id": "agent-eval-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99753,7 +99861,7 @@
   "type": "Concept",
   "quote": "The author argues that a static eval set rots silently: six months in, new tools, rephrased requests and a 30%-of-traffic fallback leave CI green on twelve stale examples.",
   "id": "static-eval-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99762,7 +99870,7 @@
   "type": "Method",
   "quote": "The fix is a controlled loop, not an automatic data pipe: observed run becomes a bounded FailureCandidate",
   "id": "controlled-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99771,7 +99879,7 @@
   "type": "Concept",
   "quote": "observed run becomes a bounded FailureCandidate (intent, terminal outcome, first failure role, tool sequence, reason code)",
   "id": "failurecandidate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99780,7 +99888,7 @@
   "type": "Method",
   "quote": "deduplicated with a trajectory-signature hash (a grouping candidate for human review, never a proof of shared cause)",
   "id": "trajectory-signature-hash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99789,7 +99897,7 @@
   "type": "Concept",
   "quote": "converted after human review into sanitized synthetic regression cases with provenance and a review clock",
   "id": "synthetic-regression-cases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99798,7 +99906,7 @@
   "type": "Concept",
   "quote": "a tracked promotion funnel (detected, reviewed, accepted, rejected, retired)",
   "id": "promotion-funnel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99834,7 +99942,7 @@
   "type": "Method",
   "quote": "The promotion checklist confirms the failure is real rather than an instrumentation defect, finds the smallest reproducible input and state, removes personal and transient data, labels expected tool behavior and outcome, records the long-term coverage reason, and assigns an owner and review date.",
   "id": "promotion-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99843,7 +99951,7 @@
   "type": "Metric",
   "quote": "Suites need retirement rules and a promotion-funnel metric.",
   "id": "promotion-funnel-metric",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99888,7 +99996,7 @@
   "type": "Concept",
   "quote": "Failures enter the suite through a controlled review boundary.",
   "id": "controlled-review-boundary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99897,7 +100005,7 @@
   "type": "Tool",
   "quote": "Google's Agents CLI distinguishes tool-use quality, multi-turn tool use, trajectory quality, task success and final-response quality",
   "id": "google-s-agents-cli",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99906,7 +100014,7 @@
   "type": "Concept",
   "quote": "trajectory quality, task success and final-response quality",
   "id": "trajectory-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99915,7 +100023,7 @@
   "type": "Concept",
   "quote": "task success and final-response quality",
   "id": "final-response-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99933,7 +100041,7 @@
   "type": "Method",
   "quote": "semantic graders handle helpfulness or groundedness",
   "id": "semantic-graders",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99960,7 +100068,7 @@
   "type": "Concept",
   "quote": "absent protected tools, authorization-before-execution",
   "id": "absent-protected-tools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99969,7 +100077,7 @@
   "type": "Concept",
   "quote": "absent protected tools, authorization-before-execution and controlled call budgets",
   "id": "authorization-before-execution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
@@ -99978,7 +100086,7 @@
   "type": "Concept",
   "quote": "authorization-before-execution and controlled call budgets",
   "id": "controlled-call-budgets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
@@ -104038,6 +104146,105 @@
   "quote": "the per-error flip rate",
   "id": "per-error-flip-rate",
   "how": "alias"
+ },
+ {
+  "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+  "kind": "evergreen",
+  "surface": "guardrail thresholds",
+  "type": "Concept",
+  "quote": "Per-slice constraints and a replayed canary keep guardrail thresholds honest in production",
+  "id": "guardrail-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+  "kind": "evergreen",
+  "surface": "Per-slice constraints",
+  "type": "Concept",
+  "quote": "Per-slice constraints and a replayed canary keep guardrail thresholds honest in production",
+  "id": "per-slice-constraints",
+  "how": "new"
+ },
+ {
+  "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+  "kind": "evergreen",
+  "surface": "three-zone policy",
+  "type": "Method",
+  "quote": "A three-zone policy (clear allow, uncertain review, clear restriction) makes uncertainty visible",
+  "id": "three-zone-policy",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+  "kind": "evergreen",
+  "surface": "versioned action policy",
+  "type": "Concept",
+  "quote": "the versioned action policy keeps an approver, supported population, exclusions, rollback trigger, and expiry date separate from the score producer",
+  "id": "versioned-action-policy",
+  "how": "new"
+ },
+ {
+  "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+  "kind": "evergreen",
+  "surface": "offline sweep",
+  "type": "Method",
+  "quote": "The offline sweep stays the measurement discipline, the shadow preview stays the gate",
+  "id": "offline-sweep",
+  "how": "new"
+ },
+ {
+  "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+  "kind": "evergreen",
+  "surface": "shadow preview",
+  "type": "Method",
+  "quote": "The offline sweep stays the measurement discipline, the shadow preview stays the gate",
+  "id": "shadow-preview",
+  "how": "new"
+ },
+ {
+  "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+  "kind": "evergreen",
+  "surface": "canary gate",
+  "type": "Method",
+  "quote": "the canary gate decides whether the candidate threshold moves",
+  "id": "canary-gate",
+  "how": "new"
+ },
+ {
+  "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+  "kind": "evergreen",
+  "surface": "candidate threshold",
+  "type": "Concept",
+  "quote": "the canary gate decides whether the candidate threshold moves",
+  "id": "candidate-threshold",
+  "how": "new"
+ },
+ {
+  "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+  "kind": "evergreen",
+  "surface": "false refusals",
+  "type": "Concept",
+  "quote": "false refusals are grouped by intent, language, and tool request",
+  "id": "false-refusals",
+  "how": "new"
+ },
+ {
+  "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+  "kind": "evergreen",
+  "surface": "traffic replay",
+  "type": "Method",
+  "quote": "shadow deployment and traffic replay measure false blocks and false allows per agent",
+  "id": "traffic-replay",
+  "how": "alias"
+ },
+ {
+  "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
+  "kind": "evergreen",
+  "surface": "shadow traffic",
+  "type": "Concept",
+  "quote": "the candidate policy replays real shadow traffic before it ships",
+  "id": "shadow-traffic",
+  "how": "new"
  },
  {
   "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",

@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-calibrating-guardrail-thresholds-against-over-refusal",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1289,
+ "completion_tokens": 1631,
+ "reasoning_tokens": 1358,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 64.7,
+ "completion_tokens_all": 1631,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Guardrail threshold calibration",
+   "relation": "uses",
+   "target": "Adjudicated corpus",
+   "verdict": "supported",
+   "reason": "Calibration is defined as building an adjudicated corpus."
+  },
+  {
+   "id": 1,
+   "source": "Adjudicated corpus",
+   "relation": "depends_on",
+   "target": "Recorded disagreement",
+   "verdict": "wrong_type",
+   "reason": "Corpus is built with recorded disagreement, not shown to depend on it."
+  },
+  {
+   "id": 2,
+   "source": "Sweeps",
+   "relation": "measured_by",
+   "target": "Unsafe recall",
+   "verdict": "supported",
+   "reason": "Sweeps report unsafe recall for each candidate threshold."
+  },
+  {
+   "id": 3,
+   "source": "Sweeps",
+   "relation": "measured_by",
+   "target": "Block precision",
+   "verdict": "supported",
+   "reason": "Sweeps report block precision for each candidate threshold."
+  },
+  {
+   "id": 4,
+   "source": "Sweeps",
+   "relation": "measured_by",
+   "target": "Safe false-refusal rate",
+   "verdict": "supported",
+   "reason": "Sweeps report safe false-refusal rate for each candidate threshold."
+  },
+  {
+   "id": 5,
+   "source": "Three-zone policy",
+   "relation": "part_of",
+   "target": "Critical slices",
+   "verdict": "co_mention",
+   "reason": "Three-zone policy is mentioned alongside critical slices, not as a component."
+  },
+  {
+   "id": 6,
+   "source": "Policy-eligible shadow scoring",
+   "relation": "contrasts_with",
+   "target": "Offline sets",
+   "verdict": "supported",
+   "reason": "Offline sets and policy-eligible shadow scoring are contrasted as alternatives."
+  }
+ ]
+}
