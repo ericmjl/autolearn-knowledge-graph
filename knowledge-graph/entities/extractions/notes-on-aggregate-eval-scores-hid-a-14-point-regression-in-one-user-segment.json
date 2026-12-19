@@ -1,0 +1,120 @@
+{
+ "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5cef6fe66bd2d001",
+ "extracted_at": "2026-12-19T10:16:43-05:00",
+ "prompt_tokens": 1742,
+ "completion_tokens": 3833,
+ "reasoning_tokens": 3019,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 87.2,
+ "completion_tokens_all": 3833,
+ "entities": [
+  {
+   "name": "Marcus Chen",
+   "type": "Person",
+   "quote": "Marcus Chen of Nexus Labs describes an agent fine-tune"
+  },
+  {
+   "name": "Nexus Labs",
+   "type": "Organization",
+   "quote": "Marcus Chen of Nexus Labs describes an agent fine-tune"
+  },
+  {
+   "name": "LoRA fine-tune",
+   "type": "Method",
+   "quote": "After a LoRA fine-tune on tool-calling traces, the 1,200-case suite went from 87.1% to 87.4%"
+  },
+  {
+   "name": "1,200-case suite",
+   "type": "Dataset",
+   "quote": "After a LoRA fine-tune on tool-calling traces, the 1,200-case suite went from 87.1% to 87.4%"
+  },
+  {
+   "name": "eval_config",
+   "type": "Tool",
+   "quote": "The eval_config gates on metric pass_rate with aggregate min_segment, threshold 0.85"
+  },
+  {
+   "name": "pass_rate",
+   "type": "Metric",
+   "quote": "The eval_config gates on metric pass_rate with aggregate min_segment, threshold 0.85"
+  },
+  {
+   "name": "stratified sampling",
+   "type": "Method",
+   "quote": "uniform sampling is replaced by stratified sampling with a floor per segment"
+  },
+  {
+   "name": "uniform sampling",
+   "type": "Method",
+   "quote": "uniform sampling is replaced by stratified sampling with a floor per segment"
+  },
+  {
+   "name": "aggregate pass rate",
+   "type": "Concept",
+   "quote": "An aggregate pass rate can hide a large per-segment regression."
+  },
+  {
+   "name": "per-segment regression",
+   "type": "Concept",
+   "quote": "An aggregate pass rate can hide a large per-segment regression."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Marcus Chen",
+   "relation": "part_of",
+   "target": "Nexus Labs",
+   "quote": "Marcus Chen of Nexus Labs describes an agent fine-tune",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies Marcus Chen as being of Nexus Labs."
+  },
+  {
+   "source": "LoRA fine-tune",
+   "relation": "evaluated_on",
+   "target": "1,200-case suite",
+   "quote": "After a LoRA fine-tune on tool-calling traces, the 1,200-case suite went from 87.1% to 87.4%",
+   "verifier": "supported",
+   "verifier_reason": "Suite results are reported after the LoRA fine-tune."
+  },
+  {
+   "source": "stratified sampling",
+   "relation": "contrasts_with",
+   "target": "uniform sampling",
+   "quote": "uniform sampling is replaced by stratified sampling with a floor per segment",
+   "verifier": "supported",
+   "verifier_reason": "Stratified sampling replaces uniform sampling."
+  },
+  {
+   "source": "aggregate pass rate",
+   "relation": "contrasts_with",
+   "target": "per-segment regression",
+   "quote": "An aggregate pass rate can hide a large per-segment regression.",
+   "verifier": "supported",
+   "verifier_reason": "Aggregate pass rate is set against per-segment regression."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "eval_config",
+   "relation": "uses",
+   "target": "pass_rate",
+   "quote": "The eval_config gates on metric pass_rate with aggregate min_segment, threshold 0.85",
+   "verifier": "supported",
+   "verifier_reason": "eval_config gates on metric pass_rate.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

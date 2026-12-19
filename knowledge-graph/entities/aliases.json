@@ -42506,7 +42506,9 @@
   "aggregate-pass-rates": {
    "name": "aggregate pass rates",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "aggregate pass rate"
+   ],
    "status": "auto"
   },
   "synthetic-cases": {
@@ -50472,6 +50474,96 @@
   "legitimate-task-completion": {
    "name": "Legitimate-task completion",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "marcus-chen": {
+   "name": "Marcus Chen",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nexus-labs": {
+   "name": "Nexus Labs",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lora-fine-tune": {
+   "name": "LoRA fine-tune",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "1-200-case-suite": {
+   "name": "1,200-case suite",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval_config": {
+   "name": "eval_config",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pass_rate": {
+   "name": "pass_rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-segment-regression": {
+   "name": "per-segment regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "1-200-case-aggregate": {
+   "name": "1,200-case aggregate",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "47-case-slice": {
+   "name": "47-case slice",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "20-case-confidence-floor": {
+   "name": "20-case confidence floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minimum-slice": {
+   "name": "minimum slice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blocked-slice": {
+   "name": "blocked slice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "10-minute-human-review": {
+   "name": "10-minute human review",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blended-pass-rate": {
+   "name": "blended pass rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "segment-stratified-gating": {
+   "name": "segment-stratified gating",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -75889,6 +75981,36 @@
    "string": 0.833,
    "cosine": 0.751,
    "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LoRA fine-tune",
+   "b": "LoRA fine-tuning",
+   "b_id": "lora-fine-tuning",
+   "string": 0.867,
+   "cosine": 0.929,
+   "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pass_rate",
+   "b": "pass rate",
+   "b_id": "pass-rate",
+   "string": 0.889,
+   "cosine": 0.962,
+   "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "blended pass rate",
+   "b": "mean pass rate",
+   "b_id": "mean-pass-rate",
+   "string": 0.774,
+   "cosine": 0.827,
+   "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

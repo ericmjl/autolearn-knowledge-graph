@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1013,
+ "completion_tokens": 874,
+ "reasoning_tokens": 687,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.7,
+ "completion_tokens_all": 874,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Marcus Chen",
+   "relation": "part_of",
+   "target": "Nexus Labs",
+   "verdict": "supported",
+   "reason": "Quote identifies Marcus Chen as being of Nexus Labs."
+  },
+  {
+   "id": 1,
+   "source": "LoRA fine-tune",
+   "relation": "evaluated_on",
+   "target": "1,200-case suite",
+   "verdict": "supported",
+   "reason": "Suite results are reported after the LoRA fine-tune."
+  },
+  {
+   "id": 2,
+   "source": "eval_config",
+   "relation": "uses",
+   "target": "pass_rate",
+   "verdict": "supported",
+   "reason": "eval_config gates on metric pass_rate."
+  },
+  {
+   "id": 3,
+   "source": "stratified sampling",
+   "relation": "contrasts_with",
+   "target": "uniform sampling",
+   "verdict": "supported",
+   "reason": "Stratified sampling replaces uniform sampling."
+  },
+  {
+   "id": 4,
+   "source": "aggregate pass rate",
+   "relation": "contrasts_with",
+   "target": "per-segment regression",
+   "verdict": "supported",
+   "reason": "Aggregate pass rate is set against per-segment regression."
+  }
+ ]
+}

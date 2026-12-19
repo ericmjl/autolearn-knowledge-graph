@@ -1,0 +1,107 @@
+{
+ "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6a2a4e2354453048",
+ "extracted_at": "2026-12-19T10:17:42-05:00",
+ "prompt_tokens": 1450,
+ "completion_tokens": 5851,
+ "reasoning_tokens": 5074,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 146.4,
+ "completion_tokens_all": 5851,
+ "entities": [
+  {
+   "name": "Qwen2.5-7B",
+   "type": "Tool",
+   "quote": "a Qwen2.5-7B fine-tune moved the 1,200-case aggregate from 87.1% to 87.4%"
+  },
+  {
+   "name": "1,200-case aggregate",
+   "type": "Dataset",
+   "quote": "a Qwen2.5-7B fine-tune moved the 1,200-case aggregate from 87.1% to 87.4%"
+  },
+  {
+   "name": "47-case slice",
+   "type": "Dataset",
+   "quote": "one customer's 47-case slice fell from 43/47 to 36/47"
+  },
+  {
+   "name": "20-case confidence floor",
+   "type": "Concept",
+   "quote": "gate CI on the minimum slice over a 20-case confidence floor"
+  },
+  {
+   "name": "minimum slice",
+   "type": "Concept",
+   "quote": "gate CI on the minimum slice over a 20-case confidence floor"
+  },
+  {
+   "name": "blocked slice",
+   "type": "Concept",
+   "quote": "The blocked slice routes to a 10-minute human review rather than a flat stop"
+  },
+  {
+   "name": "10-minute human review",
+   "type": "Method",
+   "quote": "The blocked slice routes to a 10-minute human review rather than a flat stop"
+  },
+  {
+   "name": "blended pass rate",
+   "type": "Metric",
+   "quote": "A blended pass rate is the wrong default for a multi-tenant agent suite"
+  },
+  {
+   "name": "segment-stratified gating",
+   "type": "Method",
+   "quote": "Segment-stratified gating keeps the mean from hiding the failing slice"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qwen2.5-7B",
+   "relation": "evaluated_on",
+   "target": "1,200-case aggregate",
+   "quote": "a Qwen2.5-7B fine-tune moved the 1,200-case aggregate from 87.1% to 87.4%",
+   "verifier": "supported",
+   "verifier_reason": "Fine-tune moved the 1,200-case aggregate score, indicating measurement on it."
+  },
+  {
+   "source": "Qwen2.5-7B",
+   "relation": "evaluated_on",
+   "target": "47-case slice",
+   "quote": "a Qwen2.5-7B fine-tune moved the 1,200-case aggregate from 87.1% to 87.4% while one customer's 47-case slice fell from 43/47 to 36/47",
+   "verifier": "supported",
+   "verifier_reason": "Fine-tune changed the 47-case slice result (43/47 to 36/47), indicating evaluation on it."
+  },
+  {
+   "source": "minimum slice",
+   "relation": "depends_on",
+   "target": "20-case confidence floor",
+   "quote": "gate CI on the minimum slice over a 20-case confidence floor",
+   "verifier": "supported",
+   "verifier_reason": "CI is gated on the minimum slice over a 20-case confidence floor, tying it to the floor."
+  },
+  {
+   "source": "blocked slice",
+   "relation": "uses",
+   "target": "10-minute human review",
+   "quote": "The blocked slice routes to a 10-minute human review rather than a flat stop",
+   "verifier": "supported",
+   "verifier_reason": "Blocked slice routes to a 10-minute human review, actively using it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

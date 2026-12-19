@@ -17097,7 +17097,7 @@
   "type": "Concept",
   "quote": "Text-channel taint minted at ingestion cannot see the payload that decodes into instructions later.",
   "id": "text-channel-taint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
@@ -17106,7 +17106,7 @@
   "type": "Method",
   "quote": "Decode-time provenance binding mints an HMAC-signed Untrusted label at the concealment-reversal boundary",
   "id": "decode-time-provenance-binding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
@@ -17124,7 +17124,7 @@
   "type": "Concept",
   "quote": "the MCP layer keeps the provenance lineage itself: a binding store and a per-context taint set",
   "id": "provenance-lineage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
@@ -17133,7 +17133,7 @@
   "type": "Concept",
   "quote": "a binding store and a per-context taint set",
   "id": "per-context-taint-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
@@ -17142,7 +17142,7 @@
   "type": "Method",
   "quote": "a keyword scanner and a regex parser on 62.5% each",
   "id": "keyword-scanner",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
@@ -17151,7 +17151,7 @@
   "type": "Method",
   "quote": "a keyword scanner and a regex parser on 62.5% each",
   "id": "regex-parser",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
@@ -17160,7 +17160,7 @@
   "type": "Concept",
   "quote": "an agent paraphrasing decoded text into free output on a side channel",
   "id": "side-channel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
@@ -17169,7 +17169,7 @@
   "type": "Tool",
   "quote": "becomes an instruction only when an OCR or extractor runs",
   "id": "ocr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
@@ -17178,7 +17178,7 @@
   "type": "Dataset",
   "quote": "On a real MCP testbed with three carriers and 24 adaptive payloads",
   "id": "mcp-testbed",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decode-time-provenance-binding-contains-what-text-channel-taint-cannot",
@@ -17187,7 +17187,7 @@
   "type": "Concept",
   "quote": "at the concealment-reversal boundary",
   "id": "concealment-reversal-boundary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
@@ -37653,7 +37653,7 @@
   "type": "Concept",
   "quote": "The authors characterize cross-modal trust laundering: a steganographic instruction hidden in a benign-looking email-signature logo passes text content scanners that see only pixels",
   "id": "cross-modal-trust-laundering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
@@ -37698,7 +37698,7 @@
   "type": "Method",
   "quote": "an in-process taint baseline matches it within one trust domain but fails once a label crosses a compromised relay",
   "id": "in-process-taint-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
@@ -37707,7 +37707,7 @@
   "type": "Method",
   "quote": "An audited trusted-promotion path restores legitimate utility without reopening the vector.",
   "id": "audited-trusted-promotion-path",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
@@ -37716,7 +37716,7 @@
   "type": "Concept",
   "quote": "Context taint propagates across mediated inter-agent boundaries but not out of band.",
   "id": "context-taint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
@@ -37725,7 +37725,7 @@
   "type": "Concept",
   "quote": "Decode-set completeness is the single trade-off knob.",
   "id": "decode-set-completeness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
@@ -37734,7 +37734,7 @@
   "type": "Metric",
   "quote": "An audited trusted-promotion path raises legitimate-task completion from 67% to 100% without loss of protection.",
   "id": "legitimate-task-completion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp",
@@ -38797,6 +38797,96 @@
   "quote": "then Group Relative Policy Optimization (GRPO)",
   "id": "grpo",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+  "kind": "source-note",
+  "surface": "Marcus Chen",
+  "type": "Person",
+  "quote": "Marcus Chen of Nexus Labs describes an agent fine-tune",
+  "id": "marcus-chen",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+  "kind": "source-note",
+  "surface": "Nexus Labs",
+  "type": "Organization",
+  "quote": "Marcus Chen of Nexus Labs describes an agent fine-tune",
+  "id": "nexus-labs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+  "kind": "source-note",
+  "surface": "LoRA fine-tune",
+  "type": "Method",
+  "quote": "After a LoRA fine-tune on tool-calling traces, the 1,200-case suite went from 87.1% to 87.4%",
+  "id": "lora-fine-tune",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+  "kind": "source-note",
+  "surface": "1,200-case suite",
+  "type": "Dataset",
+  "quote": "After a LoRA fine-tune on tool-calling traces, the 1,200-case suite went from 87.1% to 87.4%",
+  "id": "1-200-case-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+  "kind": "source-note",
+  "surface": "eval_config",
+  "type": "Tool",
+  "quote": "The eval_config gates on metric pass_rate with aggregate min_segment, threshold 0.85",
+  "id": "eval_config",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+  "kind": "source-note",
+  "surface": "pass_rate",
+  "type": "Metric",
+  "quote": "The eval_config gates on metric pass_rate with aggregate min_segment, threshold 0.85",
+  "id": "pass_rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+  "kind": "source-note",
+  "surface": "stratified sampling",
+  "type": "Method",
+  "quote": "uniform sampling is replaced by stratified sampling with a floor per segment",
+  "id": "stratified-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+  "kind": "source-note",
+  "surface": "uniform sampling",
+  "type": "Method",
+  "quote": "uniform sampling is replaced by stratified sampling with a floor per segment",
+  "id": "uniform-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+  "kind": "source-note",
+  "surface": "aggregate pass rate",
+  "type": "Concept",
+  "quote": "An aggregate pass rate can hide a large per-segment regression.",
+  "id": "aggregate-pass-rates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-aggregate-eval-scores-hid-a-14-point-regression-in-one-user-segment",
+  "kind": "source-note",
+  "surface": "per-segment regression",
+  "type": "Concept",
+  "quote": "An aggregate pass rate can hide a large per-segment regression.",
+  "id": "per-segment-regression",
+  "how": "new"
  },
  {
   "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
@@ -111823,6 +111913,87 @@
   "quote": "Together, sealed holdouts and real-case suites are not two instruments but one system",
   "id": "sealed-holdout",
   "how": "alias"
+ },
+ {
+  "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+  "kind": "evergreen",
+  "surface": "Qwen2.5-7B",
+  "type": "Tool",
+  "quote": "a Qwen2.5-7B fine-tune moved the 1,200-case aggregate from 87.1% to 87.4%",
+  "id": "qwen2.5-7b",
+  "how": "alias"
+ },
+ {
+  "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+  "kind": "evergreen",
+  "surface": "1,200-case aggregate",
+  "type": "Dataset",
+  "quote": "a Qwen2.5-7B fine-tune moved the 1,200-case aggregate from 87.1% to 87.4%",
+  "id": "1-200-case-aggregate",
+  "how": "new"
+ },
+ {
+  "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+  "kind": "evergreen",
+  "surface": "47-case slice",
+  "type": "Dataset",
+  "quote": "one customer's 47-case slice fell from 43/47 to 36/47",
+  "id": "47-case-slice",
+  "how": "new"
+ },
+ {
+  "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+  "kind": "evergreen",
+  "surface": "20-case confidence floor",
+  "type": "Concept",
+  "quote": "gate CI on the minimum slice over a 20-case confidence floor",
+  "id": "20-case-confidence-floor",
+  "how": "new"
+ },
+ {
+  "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+  "kind": "evergreen",
+  "surface": "minimum slice",
+  "type": "Concept",
+  "quote": "gate CI on the minimum slice over a 20-case confidence floor",
+  "id": "minimum-slice",
+  "how": "new"
+ },
+ {
+  "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+  "kind": "evergreen",
+  "surface": "blocked slice",
+  "type": "Concept",
+  "quote": "The blocked slice routes to a 10-minute human review rather than a flat stop",
+  "id": "blocked-slice",
+  "how": "new"
+ },
+ {
+  "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+  "kind": "evergreen",
+  "surface": "10-minute human review",
+  "type": "Method",
+  "quote": "The blocked slice routes to a 10-minute human review rather than a flat stop",
+  "id": "10-minute-human-review",
+  "how": "new"
+ },
+ {
+  "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+  "kind": "evergreen",
+  "surface": "blended pass rate",
+  "type": "Metric",
+  "quote": "A blended pass rate is the wrong default for a multi-tenant agent suite",
+  "id": "blended-pass-rate",
+  "how": "new"
+ },
+ {
+  "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+  "kind": "evergreen",
+  "surface": "segment-stratified gating",
+  "type": "Method",
+  "quote": "Segment-stratified gating keeps the mean from hiding the failing slice",
+  "id": "segment-stratified-gating",
+  "how": "new"
  },
  {
   "note": "self-and-other-labels-not-output-quality-drive-llm-judge-bias",

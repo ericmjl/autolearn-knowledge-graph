@@ -1,0 +1,46 @@
+{
+ "note": "segment-stratified-gating-keeps-the-mean-from-hiding-the-failing-slice",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1029,
+ "completion_tokens": 1262,
+ "reasoning_tokens": 1067,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.1,
+ "completion_tokens_all": 1262,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen2.5-7B",
+   "relation": "evaluated_on",
+   "target": "1,200-case aggregate",
+   "verdict": "supported",
+   "reason": "Fine-tune moved the 1,200-case aggregate score, indicating measurement on it."
+  },
+  {
+   "id": 1,
+   "source": "Qwen2.5-7B",
+   "relation": "evaluated_on",
+   "target": "47-case slice",
+   "verdict": "supported",
+   "reason": "Fine-tune changed the 47-case slice result (43/47 to 36/47), indicating evaluation on it."
+  },
+  {
+   "id": 2,
+   "source": "minimum slice",
+   "relation": "depends_on",
+   "target": "20-case confidence floor",
+   "verdict": "supported",
+   "reason": "CI is gated on the minimum slice over a 20-case confidence floor, tying it to the floor."
+  },
+  {
+   "id": 3,
+   "source": "blocked slice",
+   "relation": "uses",
+   "target": "10-minute human review",
+   "verdict": "supported",
+   "reason": "Blocked slice routes to a 10-minute human review, actively using it."
+  }
+ ]
+}
