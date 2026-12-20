@@ -51,6 +51,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[long-term-multi-agent-memory-overstates-evidence-unless-shared-sources-collapse|Long-term multi-agent memory overstates evidence unless shared sources collapse]]
 - [[in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move|In-turn diversity scoring catches multi-persona collapse before aggregates move]]
 - [[fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar|Fingerprints decide which scopes an agent re-reads, not the calendar]]
+- [[drift-evidence-not-the-calendar-triggers-the-gold-set-refresh|Drift evidence, not the calendar, triggers the gold set refresh]]
 
 ## Open questions
 

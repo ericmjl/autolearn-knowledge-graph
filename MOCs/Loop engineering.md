@@ -351,6 +351,7 @@
 - [[headline-pass-k-hides-timeouts-false-finishes-and-near-misses|Headline pass^k hides timeouts, false finishes, and near-misses]]
 - [[linear-probes-read-the-plan-before-the-suppress|Linear probes read the plan before the suppress]]
 - [[shared-harness-evolution-buys-less-than-matched-test-time-compute|Shared-harness evolution buys less than matched test-time compute]]
+- [[drift-evidence-not-the-calendar-triggers-the-gold-set-refresh|Drift evidence, not the calendar, triggers the gold set refresh]]
 
 ## Open questions
 

@@ -305,6 +305,7 @@
 - [[notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the|Madrigal's "Failures as Eval Suites" Pattern and How Flow Already Provides the Infrastructure]]
 - [[notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test|AI Evaluation for ML Engineers: Calibration, Judges as Code, and Failure-Mode Driven Test Design]]
 - [[notes-on-llm-evaluation-infrastructure-the-complete-guide|LLM Evaluation Infrastructure: The Complete Guide]]
+- [[notes-on-how-to-catch-prompt-regressions-after-a-model-update|How to catch prompt regressions after a model update]]
 
 ## Notes
 

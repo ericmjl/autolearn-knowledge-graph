@@ -37162,6 +37162,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite.md"
+    },
+    {
+      "id": "raw-how-to-catch-prompt-regressions-after-a-model-update",
+      "type": "RawArticle",
+      "label": "How to catch prompt regressions after a model update",
+      "title": "How to catch prompt regressions after a model update",
+      "url": "https://latitude.so/blog/catch-prompt-regressions-after-model-updates",
+      "hash_sha256": "419fc2de16368aba",
+      "fetched_at": "2026-12-20T14:02:08Z",
+      "fetch_status": "ok",
+      "domain": "latitude.so",
+      "path": "raw/how-to-catch-prompt-regressions-after-a-model-update.md",
+      "created_at": "2026-12-20T14:13:24Z"
+    },
+    {
+      "id": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
+      "type": "SourceNote",
+      "label": "Notes on: How to catch prompt regressions after a model update",
+      "title": "Notes on: How to catch prompt regressions after a model update",
+      "raw": "how-to-catch-prompt-regressions-after-a-model-update",
+      "url": "https://latitude.so/blog/catch-prompt-regressions-after-model-updates",
+      "created_at": "2026-12-20T14:02:53Z",
+      "updated_at": "2026-12-20T14:02:53Z",
+      "path": "source-notes/notes-on-how-to-catch-prompt-regressions-after-a-model-update.md"
+    },
+    {
+      "id": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
+      "type": "EvergreenNote",
+      "label": "Drift evidence, not the calendar, triggers the gold set refresh",
+      "title": "Drift evidence, not the calendar, triggers the gold set refresh",
+      "slug": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
+      "inputs": [
+        "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
+        "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth"
+      ],
+      "provenance_urls": [
+        "https://latitude.so/blog/catch-prompt-regressions-after-model-updates",
+        "https://aitestingreviews.com/how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless/",
+        "https://www.arthur.ai/column/regression-test-datasets-ai-agents-production-failures",
+        "https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-20T14:10:02Z",
+      "updated_at": "2026-12-20T14:10:02Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/drift-evidence-not-the-calendar-triggers-the-gold-set-refresh.md"
     }
   ],
   "edges": [
@@ -56712,6 +56761,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -58105,6 +58182,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
       "target": "raw-how-to-build-multi-agent-systems-with-claude-code"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
+      "target": "raw-how-to-catch-prompt-regressions-after-a-model-update"
     },
     {
       "type": "SUMMARIZES",
@@ -62981,6 +63063,16 @@
       "type": "SYNTHESIZES",
       "source": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
       "target": "eval-suites-stay-honest-when-production-failures-feed-back-into-them"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
+      "target": "notes-on-how-to-catch-prompt-regressions-after-a-model-update"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
+      "target": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth"
     },
     {
       "type": "SYNTHESIZES",
@@ -68801,29 +68893,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
-      "target": "long-context",
+      "source": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
+      "target": "offline-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
-      "target": "agent-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
-      "target": "agent-evals",
+      "source": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
+      "target": "feedback-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
