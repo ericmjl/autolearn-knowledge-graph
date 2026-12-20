@@ -306,6 +306,7 @@
 - [[notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test|AI Evaluation for ML Engineers: Calibration, Judges as Code, and Failure-Mode Driven Test Design]]
 - [[notes-on-llm-evaluation-infrastructure-the-complete-guide|LLM Evaluation Infrastructure: The Complete Guide]]
 - [[notes-on-how-to-catch-prompt-regressions-after-a-model-update|How to catch prompt regressions after a model update]]
+- [[notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co|The Golden Dataset Decay Problem: When Your Eval Set Becomes a Liability - TianPan.co]]
 
 ## Notes
 
@@ -634,6 +635,7 @@
 - [[structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases|Structured gate rejections turn production failures into calibrated eval cases]]
 - [[a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line|A provider refresh re-opens the severity-scaled MCC pass line]]
 - [[subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite|Subsampling stays honest when budgets are cut per-stratum, not per-suite]]
+- [[a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared|A decayed golden set must be re-baselined before any score can be compared]]
 
 ## Open questions
 

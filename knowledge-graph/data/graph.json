@@ -37278,6 +37278,83 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/provenance-aware-graph-promotion-closes-the-connectivity-support-gap.md"
+    },
+    {
+      "id": "frozen-eval",
+      "type": "Concept",
+      "label": "Frozen Eval",
+      "created_at": "2026-12-20T16:16:47.138887Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+        "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+        "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+        "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+        "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+        "recency-sliced-scores-expose-the-drift-the-aggregate-hides",
+        "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+        "user-drift-not-system-drift-ages-the-eval-set"
+      ]
+    },
+    {
+      "id": "raw-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+      "type": "RawArticle",
+      "label": "The Golden Dataset Decay Problem: When Your Eval Set Becomes a Liability - TianPan.co",
+      "title": "The Golden Dataset Decay Problem: When Your Eval Set Becomes a Liability - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/04/20/golden-dataset-decay-eval-liability",
+      "hash_sha256": "925188d6ab70cbac",
+      "fetched_at": "2026-12-20T16:02:38Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co.md",
+      "created_at": "2026-12-20T16:16:47Z"
+    },
+    {
+      "id": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+      "type": "SourceNote",
+      "label": "Notes on: The Golden Dataset Decay Problem: When Your Eval Set Becomes a Liability - TianPan.co",
+      "title": "Notes on: The Golden Dataset Decay Problem: When Your Eval Set Becomes a Liability - TianPan.co",
+      "raw": "the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+      "url": "https://tianpan.co/blog/2026/04/20/golden-dataset-decay-eval-liability",
+      "created_at": "2026-12-20T16:04:17Z",
+      "updated_at": "2026-12-20T16:04:17Z",
+      "path": "source-notes/notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co.md"
+    },
+    {
+      "id": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+      "type": "EvergreenNote",
+      "label": "A decayed golden set must be re-baselined before any score can be compared",
+      "title": "A decayed golden set must be re-baselined before any score can be compared",
+      "slug": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+      "inputs": [
+        "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+        "content-anchored-labels-keep-a-golden-set-true-across-re-chunks"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026/04/20/golden-dataset-decay-eval-liability",
+        "https://github.com/aton-of-data/retrieval-eval",
+        "https://tianpan.co/blog/2026/05/07/rag-eval-invalidation-corpus-update-paradox",
+        "https://wj.pro/en-US/knowledge/ai-model-version-drift-evaluation",
+        "https://tianpan.co/blog/2026-04-23-llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://pnakhat.com/writing/llm-judge-calibration-ci.html",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-20T16:13:13Z",
+      "updated_at": "2026-12-20T16:13:13Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared.md"
     }
   ],
   "edges": [
@@ -56870,6 +56947,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+      "target": "multi-hop-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+      "target": "retrieval-augmented-generation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -59636,6 +59727,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+      "target": "raw-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
       "target": "raw-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f"
     },
@@ -60335,6 +60431,16 @@
       "type": "SYNTHESIZES",
       "source": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
       "target": "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+      "target": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+      "target": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks"
     },
     {
       "type": "SYNTHESIZES",
@@ -68989,15 +69095,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
-      "target": "multi-hop-retrieval",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "frozen-eval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
-      "target": "retrieval-augmented-generation",
+      "source": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "recency-sliced-scores-expose-the-drift-the-aggregate-hides",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "user-drift-not-system-drift-ages-the-eval-set",
+      "target": "frozen-eval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
