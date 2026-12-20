@@ -1672,6 +1672,13 @@
   "publication": "GitHub",
   "date": "2026-10-26"
  },
+ "github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions": {
+  "title": "GitHub - jdanzig/model-regression-detection: CI gate that catches LLM quality regressions. Judge validated against human labels, bootstrap significance so it doesn't fire on noise. Caught a real prompt change making answers worse and blocked the merge.",
+  "url": "https://github.com/jdanzig/model-regression-detection",
+  "authors": "",
+  "publication": "GitHub",
+  "date": "2026-07-06"
+ },
  "github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference": {
   "title": "GitHub - Kamanaka5502/elyria-ai-revalidation-engine: Enterprise AI revalidation reference architecture for detecting when prior AI approval becomes stale after model, prompt, data, tool, policy, access, source, or environment change.",
   "url": "https://github.com/Kamanaka5502/elyria-ai-revalidation-engine",
