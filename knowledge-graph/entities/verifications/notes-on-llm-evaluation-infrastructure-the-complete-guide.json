@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1159,
+ "completion_tokens": 1113,
+ "reasoning_tokens": 837,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.9,
+ "completion_tokens_all": 1113,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "workload sample",
+   "relation": "uses",
+   "target": "stratified sample",
+   "verdict": "co_mention",
+   "reason": "Quote defines workload sample as a stratified sample, not uses it."
+  },
+  {
+   "id": 1,
+   "source": "Tiered eval",
+   "relation": "uses",
+   "target": "stratified sampling",
+   "verdict": "supported",
+   "reason": "Tiered eval explicitly uses stratified sampling for PR runs."
+  },
+  {
+   "id": 2,
+   "source": "paired bootstrap confidence intervals",
+   "relation": "contrasts_with",
+   "target": "aggregate means",
+   "verdict": "supported",
+   "reason": "Paired bootstrap CIs are set against aggregate means as an alternative."
+  },
+  {
+   "id": 3,
+   "source": "Flaky tests",
+   "relation": "uses",
+   "target": "majority-pass evidence",
+   "verdict": "co_mention",
+   "reason": "Evidence is used to quarantine flaky tests, not by flaky tests."
+  },
+  {
+   "id": 4,
+   "source": "smoke tests",
+   "relation": "part_of",
+   "target": "Tiered eval",
+   "verdict": "supported",
+   "reason": "Smoke tests are listed as a Tiered eval stage."
+  },
+  {
+   "id": 5,
+   "source": "full eval",
+   "relation": "part_of",
+   "target": "Tiered eval",
+   "verdict": "supported",
+   "reason": "Full eval is listed as a Tiered eval stage."
+  },
+  {
+   "id": 6,
+   "source": "comprehensive eval",
+   "relation": "part_of",
+   "target": "Tiered eval",
+   "verdict": "supported",
+   "reason": "Comprehensive eval is listed as a Tiered eval stage."
+  }
+ ]
+}

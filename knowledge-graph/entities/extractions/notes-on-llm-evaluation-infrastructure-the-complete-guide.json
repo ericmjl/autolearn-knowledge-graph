@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b3623c2ab291b266",
+ "extracted_at": "2026-12-20T08:20:55-05:00",
+ "prompt_tokens": 1730,
+ "completion_tokens": 6161,
+ "reasoning_tokens": 5016,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 264.1,
+ "completion_tokens_all": 6161,
+ "entities": [
+  {
+   "name": "workload sample",
+   "type": "Dataset",
+   "quote": "A workload sample is a stratified sample of 500-5000 production-trace items, refreshed monthly"
+  },
+  {
+   "name": "stratified sample",
+   "type": "Method",
+   "quote": "A workload sample is a stratified sample of 500-5000 production-trace items, refreshed monthly"
+  },
+  {
+   "name": "Tiered eval",
+   "type": "Method",
+   "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs."
+  },
+  {
+   "name": "stratified sampling",
+   "type": "Method",
+   "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs."
+  },
+  {
+   "name": "paired bootstrap confidence intervals",
+   "type": "Method",
+   "quote": "gate on paired bootstrap confidence intervals against a frozen baseline instead of aggregate means"
+  },
+  {
+   "name": "aggregate means",
+   "type": "Metric",
+   "quote": "gate on paired bootstrap confidence intervals against a frozen baseline instead of aggregate means"
+  },
+  {
+   "name": "Flaky tests",
+   "type": "Concept",
+   "quote": "Flaky tests get quarantined with majority-pass evidence."
+  },
+  {
+   "name": "majority-pass evidence",
+   "type": "Concept",
+   "quote": "Flaky tests get quarantined with majority-pass evidence."
+  },
+  {
+   "name": "smoke tests",
+   "type": "Method",
+   "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs."
+  },
+  {
+   "name": "full eval",
+   "type": "Method",
+   "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs."
+  },
+  {
+   "name": "comprehensive eval",
+   "type": "Method",
+   "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Tiered eval",
+   "relation": "uses",
+   "target": "stratified sampling",
+   "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs.",
+   "verifier": "supported",
+   "verifier_reason": "Tiered eval explicitly uses stratified sampling for PR runs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "paired bootstrap confidence intervals",
+   "relation": "contrasts_with",
+   "target": "aggregate means",
+   "quote": "gate on paired bootstrap confidence intervals against a frozen baseline instead of aggregate means",
+   "verifier": "supported",
+   "verifier_reason": "Paired bootstrap CIs are set against aggregate means as an alternative."
+  },
+  {
+   "source": "smoke tests",
+   "relation": "part_of",
+   "target": "Tiered eval",
+   "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs.",
+   "verifier": "supported",
+   "verifier_reason": "Smoke tests are listed as a Tiered eval stage."
+  },
+  {
+   "source": "full eval",
+   "relation": "part_of",
+   "target": "Tiered eval",
+   "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs.",
+   "verifier": "supported",
+   "verifier_reason": "Full eval is listed as a Tiered eval stage."
+  },
+  {
+   "source": "comprehensive eval",
+   "relation": "part_of",
+   "target": "Tiered eval",
+   "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs.",
+   "verifier": "supported",
+   "verifier_reason": "Comprehensive eval is listed as a Tiered eval stage."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "workload sample",
+   "relation": "uses",
+   "target": "stratified sample",
+   "quote": "A workload sample is a stratified sample of 500-5000 production-trace items, refreshed monthly",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote defines workload sample as a stratified sample, not uses it."
+  },
+  {
+   "source": "Flaky tests",
+   "relation": "uses",
+   "target": "majority-pass evidence",
+   "quote": "Flaky tests get quarantined with majority-pass evidence.",
+   "verifier": "co_mention",
+   "verifier_reason": "Evidence is used to quarantine flaky tests, not by flaky tests."
+  }
+ ]
+}

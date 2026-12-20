@@ -3507,7 +3507,7 @@
   "type": "Concept",
   "quote": "A provider refresh re-opens the severity-scaled MCC pass line",
   "id": "severity-scaled-mcc-pass-line",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
@@ -3516,7 +3516,7 @@
   "type": "Metric",
   "quote": "re-measure MCC on every judge-model change",
   "id": "mcc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
@@ -3525,7 +3525,7 @@
   "type": "Concept",
   "quote": "re-measure MCC on every judge-model change",
   "id": "judge-model-change",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
@@ -3561,7 +3561,7 @@
   "type": "Concept",
   "quote": "The slice is sized by statistical power, not vibes",
   "id": "statistical-power",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
@@ -3570,7 +3570,7 @@
   "type": "Concept",
   "quote": "a power-sized calibration slice",
   "id": "calibration-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
@@ -3579,7 +3579,7 @@
   "type": "Concept",
   "quote": "an advisory downgrade on drift",
   "id": "advisory-downgrade",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
@@ -41226,7 +41226,7 @@
   "type": "Paper",
   "quote": "Ari Heljakka's Scorable essay argues for a production-grounded eval suite",
   "id": "scorable-essay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
@@ -41262,7 +41262,7 @@
   "type": "Concept",
   "quote": "Judge calibration drifts with judge-model changes.",
   "id": "judge-calibration-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
@@ -41271,7 +41271,7 @@
   "type": "Concept",
   "quote": "Gate on significance and effect size, not raw deltas.",
   "id": "gate-on-significance-and-effect-size",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
@@ -41280,7 +41280,7 @@
   "type": "Method",
   "quote": "A Welch's t-test on per-trace scores plus Cohen's d above the per-dimension floor",
   "id": "welch-s-t-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
@@ -72898,6 +72898,105 @@
   "quote": "thread-level outcomes that show whether complete conversations achieved their goals",
   "id": "thread-level-outcomes",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+  "kind": "source-note",
+  "surface": "workload sample",
+  "type": "Dataset",
+  "quote": "A workload sample is a stratified sample of 500-5000 production-trace items, refreshed monthly",
+  "id": "workload-sample",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+  "kind": "source-note",
+  "surface": "stratified sample",
+  "type": "Method",
+  "quote": "A workload sample is a stratified sample of 500-5000 production-trace items, refreshed monthly",
+  "id": "stratified-sample",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+  "kind": "source-note",
+  "surface": "Tiered eval",
+  "type": "Method",
+  "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs.",
+  "id": "tiered-eval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+  "kind": "source-note",
+  "surface": "stratified sampling",
+  "type": "Method",
+  "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs.",
+  "id": "stratified-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+  "kind": "source-note",
+  "surface": "paired bootstrap confidence intervals",
+  "type": "Method",
+  "quote": "gate on paired bootstrap confidence intervals against a frozen baseline instead of aggregate means",
+  "id": "paired-bootstrap-confidence-intervals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+  "kind": "source-note",
+  "surface": "aggregate means",
+  "type": "Metric",
+  "quote": "gate on paired bootstrap confidence intervals against a frozen baseline instead of aggregate means",
+  "id": "aggregate-means",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+  "kind": "source-note",
+  "surface": "Flaky tests",
+  "type": "Concept",
+  "quote": "Flaky tests get quarantined with majority-pass evidence.",
+  "id": "flaky-tests",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+  "kind": "source-note",
+  "surface": "majority-pass evidence",
+  "type": "Concept",
+  "quote": "Flaky tests get quarantined with majority-pass evidence.",
+  "id": "majority-pass-evidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+  "kind": "source-note",
+  "surface": "smoke tests",
+  "type": "Method",
+  "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs.",
+  "id": "smoke-tests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+  "kind": "source-note",
+  "surface": "full eval",
+  "type": "Method",
+  "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs.",
+  "id": "full-eval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+  "kind": "source-note",
+  "surface": "comprehensive eval",
+  "type": "Method",
+  "quote": "Tiered eval is the fix: smoke tests on each PR, full eval on merge to main, comprehensive eval pre-release, with stratified sampling for PR runs and the full set for release runs.",
+  "id": "comprehensive-eval",
+  "how": "new"
  },
  {
   "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
@@ -120759,6 +120858,96 @@
   "type": "Concept",
   "quote": "a coverage claim from a delegating agent is not evidence that coverage happened",
   "id": "claim-coverage",
+  "how": "alias"
+ },
+ {
+  "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+  "kind": "evergreen",
+  "surface": "stratification",
+  "type": "Method",
+  "quote": "The mechanism is stratification with a frozen core",
+  "id": "stratification",
+  "how": "new"
+ },
+ {
+  "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+  "kind": "evergreen",
+  "surface": "frozen core",
+  "type": "Concept",
+  "quote": "The mechanism is stratification with a frozen core",
+  "id": "frozen-core",
+  "how": "new"
+ },
+ {
+  "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+  "kind": "evergreen",
+  "surface": "regression core",
+  "type": "Concept",
+  "quote": "the hand-curated regression core (100-500 prompts that previously revealed bugs) never gets cut",
+  "id": "regression-core",
+  "how": "new"
+ },
+ {
+  "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+  "kind": "evergreen",
+  "surface": "nightly gate",
+  "type": "Concept",
+  "quote": "The synthesis is a nightly gate whose reduced suite is planned, not assumed",
+  "id": "nightly-gate",
+  "how": "new"
+ },
+ {
+  "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+  "kind": "evergreen",
+  "surface": "CI noise",
+  "type": "Concept",
+  "quote": "Borderline verdicts inside CI noise go to a human, not to a quiet pass.",
+  "id": "ci-noise",
+  "how": "new"
+ },
+ {
+  "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+  "kind": "evergreen",
+  "surface": "pass^k",
+  "type": "Metric",
+  "quote": "the paired pass^k nightly gate spends what the reduced suite buys",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+  "kind": "evergreen",
+  "surface": "paired bootstrap confidence intervals",
+  "type": "Method",
+  "quote": "$30-250 per release with multi-seed re-runs and paired bootstrap confidence intervals",
+  "id": "paired-bootstrap-confidence-intervals",
+  "how": "alias"
+ },
+ {
+  "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+  "kind": "evergreen",
+  "surface": "release gate",
+  "type": "Concept",
+  "quote": "a serious release gate covers 1000-5000 items across strata",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+  "kind": "evergreen",
+  "surface": "quiet pass",
+  "type": "Concept",
+  "quote": "Borderline verdicts inside CI noise go to a human, not to a quiet pass.",
+  "id": "quiet-pass",
+  "how": "new"
+ },
+ {
+  "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+  "kind": "evergreen",
+  "surface": "majority-pass",
+  "type": "Metric",
+  "quote": "Flaky tests get quarantined with N=10 majority-pass evidence",
+  "id": "majority-pass",
   "how": "alias"
  },
  {

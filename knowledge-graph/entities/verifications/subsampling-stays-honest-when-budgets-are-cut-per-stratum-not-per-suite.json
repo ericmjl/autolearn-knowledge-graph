@@ -1,0 +1,54 @@
+{
+ "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1021,
+ "completion_tokens": 974,
+ "reasoning_tokens": 781,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.2,
+ "completion_tokens_all": 974,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "stratification",
+   "relation": "uses",
+   "target": "frozen core",
+   "verdict": "supported",
+   "reason": "Quote says mechanism is stratification with a frozen core."
+  },
+  {
+   "id": 1,
+   "source": "regression core",
+   "relation": "part_of",
+   "target": "nightly gate",
+   "verdict": "supported",
+   "reason": "Nightly gate procedure includes holding the regression core."
+  },
+  {
+   "id": 2,
+   "source": "nightly gate",
+   "relation": "uses",
+   "target": "pass^k",
+   "verdict": "co_mention",
+   "reason": "pass^k is a metric named with the gate, not clearly used by it."
+  },
+  {
+   "id": 3,
+   "source": "release gate",
+   "relation": "uses",
+   "target": "paired bootstrap confidence intervals",
+   "verdict": "supported",
+   "reason": "Release gate uses paired bootstrap confidence intervals."
+  },
+  {
+   "id": 4,
+   "source": "CI noise",
+   "relation": "contrasts_with",
+   "target": "quiet pass",
+   "verdict": "supported",
+   "reason": "CI noise verdicts go to human, not quiet pass."
+  }
+ ]
+}

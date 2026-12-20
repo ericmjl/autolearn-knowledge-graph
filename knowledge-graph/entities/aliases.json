@@ -35886,7 +35886,9 @@
   "majority-pass": {
    "name": "majority pass",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "majority-pass"
+   ],
    "status": "auto"
   },
   "judge-output": {
@@ -51954,6 +51956,90 @@
   "welch-s-t-test": {
    "name": "Welch's t-test",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "workload-sample": {
+   "name": "workload sample",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tiered-eval": {
+   "name": "Tiered eval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paired-bootstrap-confidence-intervals": {
+   "name": "paired bootstrap confidence intervals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggregate-means": {
+   "name": "aggregate means",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "majority-pass-evidence": {
+   "name": "majority-pass evidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "smoke-tests": {
+   "name": "smoke tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-eval": {
+   "name": "full eval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "comprehensive-eval": {
+   "name": "comprehensive eval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stratification": {
+   "name": "stratification",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-core": {
+   "name": "frozen core",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression-core": {
+   "name": "regression core",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nightly-gate": {
+   "name": "nightly gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-noise": {
+   "name": "CI noise",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quiet-pass": {
+   "name": "quiet pass",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -78401,6 +78487,96 @@
    "string": 0.85,
    "cosine": 0.901,
    "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Tiered eval",
+   "b": "layered evals",
+   "b_id": "layered-evals",
+   "string": 0.783,
+   "cosine": 0.849,
+   "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "paired bootstrap confidence intervals",
+   "b": "bootstrap confidence intervals",
+   "b_id": "bootstrap-confidence-intervals",
+   "string": 0.892,
+   "cosine": 0.935,
+   "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "aggregate means",
+   "b": "aggregate span F1",
+   "b_id": "aggregate-span-f1",
+   "string": 0.774,
+   "cosine": 0.737,
+   "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "smoke tests",
+   "b": "Smoke suite",
+   "b_id": "smoke-suite",
+   "string": 0.762,
+   "cosine": 0.754,
+   "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "full eval",
+   "b": "LLM evals",
+   "b_id": "llm-evals",
+   "string": 0.824,
+   "cosine": 0.76,
+   "note": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stratification",
+   "b": "corpus stratification",
+   "b_id": "corpus-stratification",
+   "string": 0.8,
+   "cosine": 0.853,
+   "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen core",
+   "b": "frozen anchor set",
+   "b_id": "frozen-anchor-set",
+   "string": 0.786,
+   "cosine": 0.734,
+   "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "regression core",
+   "b": "regression coverage",
+   "b_id": "regression-coverage",
+   "string": 0.882,
+   "cosine": 0.766,
+   "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "nightly gate",
+   "b": "nightly suites",
+   "b_id": "nightly-suites",
+   "string": 0.8,
+   "cosine": 0.799,
+   "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

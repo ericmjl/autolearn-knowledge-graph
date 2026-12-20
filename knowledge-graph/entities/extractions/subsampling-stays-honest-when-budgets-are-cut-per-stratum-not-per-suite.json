@@ -1,0 +1,134 @@
+{
+ "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3f08303bdeb84ad3",
+ "extracted_at": "2026-12-20T08:19:59-05:00",
+ "prompt_tokens": 1480,
+ "completion_tokens": 4056,
+ "reasoning_tokens": 3232,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 208.3,
+ "completion_tokens_all": 4056,
+ "entities": [
+  {
+   "name": "stratification",
+   "type": "Method",
+   "quote": "The mechanism is stratification with a frozen core"
+  },
+  {
+   "name": "frozen core",
+   "type": "Concept",
+   "quote": "The mechanism is stratification with a frozen core"
+  },
+  {
+   "name": "regression core",
+   "type": "Concept",
+   "quote": "the hand-curated regression core (100-500 prompts that previously revealed bugs) never gets cut"
+  },
+  {
+   "name": "nightly gate",
+   "type": "Concept",
+   "quote": "The synthesis is a nightly gate whose reduced suite is planned, not assumed"
+  },
+  {
+   "name": "CI noise",
+   "type": "Concept",
+   "quote": "Borderline verdicts inside CI noise go to a human, not to a quiet pass."
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "the paired pass^k nightly gate spends what the reduced suite buys"
+  },
+  {
+   "name": "paired bootstrap confidence intervals",
+   "type": "Method",
+   "quote": "$30-250 per release with multi-seed re-runs and paired bootstrap confidence intervals"
+  },
+  {
+   "name": "release gate",
+   "type": "Concept",
+   "quote": "a serious release gate covers 1000-5000 items across strata"
+  },
+  {
+   "name": "quiet pass",
+   "type": "Concept",
+   "quote": "Borderline verdicts inside CI noise go to a human, not to a quiet pass."
+  },
+  {
+   "name": "majority-pass",
+   "type": "Metric",
+   "quote": "Flaky tests get quarantined with N=10 majority-pass evidence"
+  }
+ ],
+ "relations": [
+  {
+   "source": "stratification",
+   "relation": "uses",
+   "target": "frozen core",
+   "quote": "The mechanism is stratification with a frozen core",
+   "verifier": "supported",
+   "verifier_reason": "Quote says mechanism is stratification with a frozen core.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "regression core",
+   "relation": "part_of",
+   "target": "nightly gate",
+   "quote": "The synthesis is a nightly gate whose reduced suite is planned, not assumed: stratify the sample, hold the regression core, gate per-stratum with confidence intervals",
+   "verifier": "supported",
+   "verifier_reason": "Nightly gate procedure includes holding the regression core."
+  },
+  {
+   "source": "release gate",
+   "relation": "uses",
+   "target": "paired bootstrap confidence intervals",
+   "quote": "a serious release gate covers 1000-5000 items across strata at about $0.01 per item with a judge, $30-250 per release with multi-seed re-runs and paired bootstrap confidence intervals",
+   "verifier": "supported",
+   "verifier_reason": "Release gate uses paired bootstrap confidence intervals.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CI noise",
+   "relation": "contrasts_with",
+   "target": "quiet pass",
+   "quote": "Borderline verdicts inside CI noise go to a human, not to a quiet pass.",
+   "verifier": "supported",
+   "verifier_reason": "CI noise verdicts go to human, not quiet pass."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "per-stratum budgeting",
+    "type": "Concept",
+    "quote": "so budgets get planned per-stratum, not in aggregate"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "nightly gate",
+   "relation": "uses",
+   "target": "pass^k",
+   "quote": "the paired pass^k nightly gate spends what the reduced suite buys",
+   "verifier": "co_mention",
+   "verifier_reason": "pass^k is a metric named with the gate, not clearly used by it.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}
