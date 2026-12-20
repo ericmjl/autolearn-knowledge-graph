@@ -76,6 +76,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag|The Semantic Illusion: Certified Limits of Embedding-Based Hallucination Detection in RAG Systems]]
 - [[notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates|The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co]]
 - [[notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget|Replace, Don’t Expand: Mitigating Context Dilution in Multi-Hop RAG via Fixed-Budget Evidence Assembly]]
+- [[notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval|PAGE-RAG: Provenance-Aware Graph Evidence Promotion for Fixed-Budget Multi-hop Retrieval-Augmented Generation]]
 
 ## Notes
 
@@ -134,6 +135,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[embedding-similarity-cannot-certify-rag-hallucination-detection|Embedding similarity cannot certify RAG hallucination detection]]
 - [[silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics|Silent ingestion-time dedup regressions hide inside clean retrieval metrics]]
 - [[a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design|A held-out partition inside a fixed benchmark measures search depth, not design]]
+- [[provenance-aware-graph-promotion-closes-the-connectivity-support-gap|Provenance-aware graph promotion closes the connectivity-support gap]]
 
 ## See also
 

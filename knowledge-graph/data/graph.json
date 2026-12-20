@@ -37211,6 +37211,73 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/drift-evidence-not-the-calendar-triggers-the-gold-set-refresh.md"
+    },
+    {
+      "id": "generation-notes",
+      "type": "Concept",
+      "label": "Generation Notes",
+      "created_at": "2026-12-20T15:18:04.682833Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation",
+        "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+        "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
+        "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+        "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+        "notes-on-question-decomposition-for-retrieval-augmented-generation",
+        "notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval",
+        "notes-on-verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code"
+      ]
+    },
+    {
+      "id": "raw-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+      "type": "RawArticle",
+      "label": "PAGE-RAG: Provenance-Aware Graph Evidence Promotion for Fixed-Budget Multi-hop Retrieval-Augmented Generation",
+      "title": "PAGE-RAG: Provenance-Aware Graph Evidence Promotion for Fixed-Budget Multi-hop Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2608.29753v1",
+      "hash_sha256": "3d129d5b39901e0e",
+      "fetched_at": "2026-12-20T15:03:01Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval.md",
+      "created_at": "2026-12-20T15:18:04Z"
+    },
+    {
+      "id": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+      "type": "SourceNote",
+      "label": "Notes on: PAGE-RAG: Provenance-Aware Graph Evidence Promotion for Fixed-Budget Multi-hop Retrieval-Augmented Generation",
+      "title": "Notes on: PAGE-RAG: Provenance-Aware Graph Evidence Promotion for Fixed-Budget Multi-hop Retrieval-Augmented Generation",
+      "raw": "page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+      "url": "https://arxiv.org/abs/2608.29753v1",
+      "created_at": "2026-12-20T15:03:28Z",
+      "updated_at": "2026-12-20T15:03:28Z",
+      "path": "source-notes/notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval.md"
+    },
+    {
+      "id": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+      "type": "EvergreenNote",
+      "label": "Provenance-aware graph promotion closes the connectivity-support gap",
+      "title": "Provenance-aware graph promotion closes the connectivity-support gap",
+      "slug": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+      "inputs": [
+        "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+        "fixed-budget-repair-repairs-what-the-union-gate-misses"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2608.29753v1",
+        "https://arxiv.org/html/2512.10787v2",
+        "https://en.wikipedia.org/wiki/Rag",
+        "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-20T15:14:48Z",
+      "updated_at": "2026-12-20T15:14:48Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/provenance-aware-graph-promotion-closes-the-connectivity-support-gap.md"
     }
   ],
   "edges": [
@@ -56789,6 +56856,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -58922,6 +59003,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-oversight-wikipedia",
       "target": "raw-oversight-wikipedia"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+      "target": "raw-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval"
     },
     {
       "type": "SUMMARIZES",
@@ -66148,6 +66234,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+      "target": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+      "target": "fixed-budget-repair-repairs-what-the-union-gate-misses"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses",
       "target": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection"
     },
@@ -68893,15 +68989,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
-      "target": "offline-evaluation",
+      "source": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+      "target": "multi-hop-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
-      "target": "feedback-loop",
+      "source": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+      "target": "retrieval-augmented-generation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
