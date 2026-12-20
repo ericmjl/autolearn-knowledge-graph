@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 971,
+ "completion_tokens": 518,
+ "reasoning_tokens": 384,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.6,
+ "completion_tokens_all": 518,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-as-a-judge",
+   "relation": "depends_on",
+   "target": "trained human raters",
+   "verdict": "supported",
+   "reason": "Quote says LLM-as-a-judge is calibrated against trained human raters."
+  },
+  {
+   "id": 1,
+   "source": "human-human agreement",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Agreement is reported as percent agreement plus Cohen's kappa."
+  },
+  {
+   "id": 2,
+   "source": "human-human agreement",
+   "relation": "measured_by",
+   "target": "Krippendorff's alpha",
+   "verdict": "supported",
+   "reason": "Agreement is reported with Cohen's kappa and Krippendorff's alpha."
+  }
+ ]
+}

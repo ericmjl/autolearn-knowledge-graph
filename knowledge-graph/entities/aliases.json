@@ -5565,7 +5565,8 @@
    "name": "Same-family judge",
    "type": "Concept",
    "aliases": [
-    "same-family judges"
+    "same-family judges",
+    "Same-family judges"
    ],
    "status": "auto"
   },
@@ -52392,6 +52393,36 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "human-ceiling": {
+   "name": "human ceiling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trained-human-raters": {
+   "name": "trained human raters",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-human-agreement": {
+   "name": "human-human agreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "position-and-length-biases": {
+   "name": "Position and length biases",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mchugh": {
+   "name": "McHugh (2012)",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -79087,6 +79118,26 @@
    "string": 0.816,
    "cosine": 0.8,
    "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human ceiling",
+   "b": "hard ceiling",
+   "b_id": "hard-ceiling",
+   "string": 0.8,
+   "cosine": 0.834,
+   "note": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Position and length biases",
+   "b": "position and style bias",
+   "b_id": "position-and-style-bias",
+   "string": 0.809,
+   "cosine": 0.86,
+   "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

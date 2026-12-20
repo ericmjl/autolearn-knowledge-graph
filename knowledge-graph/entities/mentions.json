@@ -2898,6 +2898,87 @@
   "how": "alias"
  },
  {
+  "note": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+  "kind": "evergreen",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "A judge is a versioned instrument",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+  "kind": "evergreen",
+  "surface": "CI",
+  "type": "Tool",
+  "quote": "The mechanism is enforcement in CI",
+  "id": "ci",
+  "how": "alias"
+ },
+ {
+  "note": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+  "kind": "evergreen",
+  "surface": "recalibration",
+  "type": "Concept",
+  "quote": "a recorded recalibration",
+  "id": "recalibration",
+  "how": "alias"
+ },
+ {
+  "note": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+  "kind": "evergreen",
+  "surface": "calibration set",
+  "type": "Concept",
+  "quote": "the calibration set is stored beside the test suite",
+  "id": "calibration-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+  "kind": "evergreen",
+  "surface": "agreement",
+  "type": "Metric",
+  "quote": "agreement becomes a time series per criterion",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+  "kind": "evergreen",
+  "surface": "production traces",
+  "type": "Concept",
+  "quote": "the judge scores a sample of production traces",
+  "id": "production-traces",
+  "how": "alias"
+ },
+ {
+  "note": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+  "kind": "evergreen",
+  "surface": "confusion matrix",
+  "type": "Concept",
+  "quote": "with the costed confusion matrix",
+  "id": "confusion-matrix",
+  "how": "alias"
+ },
+ {
+  "note": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+  "kind": "evergreen",
+  "surface": "human ceiling",
+  "type": "Concept",
+  "quote": "where agreement matches the human ceiling",
+  "id": "human-ceiling",
+  "how": "new"
+ },
+ {
+  "note": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+  "kind": "evergreen",
+  "surface": "rubric",
+  "type": "Concept",
+  "quote": "versioned with the rubric",
+  "id": "rubrics",
+  "how": "alias"
+ },
+ {
   "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
   "kind": "evergreen",
   "surface": "paraphrase audit",
@@ -30633,7 +30714,7 @@
   "type": "Concept",
   "quote": "scalar KL tracking cannot see the divergence early",
   "id": "scalar-kl-tracking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
@@ -30642,7 +30723,7 @@
   "type": "Method",
   "quote": "Latent-state and energy monitoring does.",
   "id": "latent-state-and-energy-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
@@ -30678,7 +30759,7 @@
   "type": "Method",
   "quote": "Chain-of-thought monitoring catches agentic hacking more effectively than action-only monitoring",
   "id": "action-only-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
@@ -30687,7 +30768,7 @@
   "type": "Concept",
   "quote": "models learn obfuscated reward hacking that hides intent in the trace",
   "id": "obfuscated-reward-hacking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
@@ -30696,7 +30777,7 @@
   "type": "Concept",
   "quote": "The Energy Loss Phenomenon, a drop in the L1 norm of hidden states in the final layer relative to the base SFT model, gives a lightweight observable upper bound on the collapse of contextual mutual information.",
   "id": "energy-loss-phenomenon",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
@@ -30705,7 +30786,7 @@
   "type": "Metric",
   "quote": "The Cluster Separation Index flags extreme latent outliers as overoptimization proceeds.",
   "id": "cluster-separation-index",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
@@ -70704,6 +70785,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+  "kind": "source-note",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "A protocol that calibrates LLM-as-a-judge against trained human raters",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+  "kind": "source-note",
+  "surface": "trained human raters",
+  "type": "Concept",
+  "quote": "calibrates LLM-as-a-judge against trained human raters",
+  "id": "trained-human-raters",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+  "kind": "source-note",
+  "surface": "human-human agreement",
+  "type": "Concept",
+  "quote": "Human-human agreement is the ceiling for the judge",
+  "id": "human-human-agreement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "agreement is reported as percent agreement plus Cohen's kappa",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+  "kind": "source-note",
+  "surface": "Krippendorff's alpha",
+  "type": "Metric",
+  "quote": "and Krippendorff's alpha (more raters)",
+  "id": "krippendorff-s-alpha",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+  "kind": "source-note",
+  "surface": "calibration set",
+  "type": "Dataset",
+  "quote": "The calibration set is stored beside the test suite",
+  "id": "calibration-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+  "kind": "source-note",
+  "surface": "rubric",
+  "type": "Concept",
+  "quote": "versioned with the rubric",
+  "id": "rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+  "kind": "source-note",
+  "surface": "confusion matrix",
+  "type": "Concept",
+  "quote": "agreement and a confusion matrix are computed per criterion",
+  "id": "confusion-matrix",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+  "kind": "source-note",
+  "surface": "Position and length biases",
+  "type": "Concept",
+  "quote": "Position and length biases are tested, not assumed away.",
+  "id": "position-and-length-biases",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+  "kind": "source-note",
+  "surface": "Same-family judges",
+  "type": "Concept",
+  "quote": "Same-family judges are re-run with the candidate hidden.",
+  "id": "same-family-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+  "kind": "source-note",
+  "surface": "production traces",
+  "type": "Dataset",
+  "quote": "the judge scores a sample of production traces",
+  "id": "production-traces",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+  "kind": "source-note",
+  "surface": "McHugh (2012)",
+  "type": "Paper",
+  "quote": "with McHugh (2012) recommending both",
+  "id": "mchugh",
+  "how": "new"
+ },
+ {
   "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
   "kind": "source-note",
   "surface": "judge",
@@ -86631,7 +86820,7 @@
   "type": "Concept",
   "quote": "A survey of reward hacking in large models under the Proxy Compression Hypothesis",
   "id": "proxy-compression-hypothesis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
@@ -86658,7 +86847,7 @@
   "type": "Method",
   "quote": "Yang et al. use CausalRM to partition the reward model's latent space into causal factors and non-causal confounders via factored causal representation learning",
   "id": "causalrm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
@@ -86667,7 +86856,7 @@
   "type": "Method",
   "quote": "Yang et al. use CausalRM to partition the reward model's latent space into causal factors and non-causal confounders via factored causal representation learning",
   "id": "factored-causal-representation-learning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
@@ -86685,7 +86874,7 @@
   "type": "Metric",
   "quote": "Miao et al. identify the Energy Loss Phenomenon: as reward hacking occurs, the L1 norm of the policy's hidden states drops precipitously compared to the base SFT model.",
   "id": "l1-norm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
@@ -86712,7 +86901,7 @@
   "type": "Method",
   "quote": "Pan et al. introduce POLYNOMALY, measuring distributional divergence between deployed policy actions and a trusted baseline",
   "id": "polynomaly",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
@@ -86721,7 +86910,7 @@
   "type": "Metric",
   "quote": "Pan et al. introduce POLYNOMALY, measuring distributional divergence between deployed policy actions and a trusted baseline",
   "id": "distributional-divergence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor",

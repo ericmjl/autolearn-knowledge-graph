@@ -1,0 +1,46 @@
+{
+ "note": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 956,
+ "completion_tokens": 744,
+ "reasoning_tokens": 582,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.6,
+ "completion_tokens_all": 744,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge",
+   "relation": "uses",
+   "target": "CI",
+   "verdict": "co_mention",
+   "reason": "CI is mentioned as enforcement mechanism; judge is pinned to identifier, not shown to use CI."
+  },
+  {
+   "id": 1,
+   "source": "recalibration",
+   "relation": "uses",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Calibration set is reused on every recalibration."
+  },
+  {
+   "id": 2,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "Judge scores traces; agreement becomes a per-criterion time series."
+  },
+  {
+   "id": 3,
+   "source": "judge",
+   "relation": "uses",
+   "target": "production traces",
+   "verdict": "supported",
+   "reason": "Judge scores a sample of production traces."
+  }
+ ]
+}
