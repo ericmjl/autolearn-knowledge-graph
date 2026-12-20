@@ -37430,6 +37430,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/latent-and-energy-monitoring-catches-proxy-reward-divergence-early.md"
+    },
+    {
+      "id": "raw-llm-as-a-judge-calibration-against-human-ratings-23minds",
+      "type": "RawArticle",
+      "label": "LLM-as-a-judge calibration against human ratings - 23Minds",
+      "title": "LLM-as-a-judge calibration against human ratings - 23Minds",
+      "url": "https://dfzoo.ai/guides/llm-judge-calibration-against-human-ratings",
+      "hash_sha256": "b98e34aa5b214992",
+      "fetched_at": "2026-12-20T19:03:18Z",
+      "fetch_status": "ok",
+      "domain": "dfzoo.ai",
+      "path": "raw/llm-as-a-judge-calibration-against-human-ratings-23minds.md",
+      "created_at": "2026-12-20T19:18:43Z"
+    },
+    {
+      "id": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+      "type": "SourceNote",
+      "label": "Notes on: LLM-as-a-judge calibration against human ratings - 23Minds",
+      "title": "Notes on: LLM-as-a-judge calibration against human ratings - 23Minds",
+      "raw": "llm-as-a-judge-calibration-against-human-ratings-23minds",
+      "url": "https://dfzoo.ai/guides/llm-judge-calibration-against-human-ratings",
+      "created_at": "2026-12-20T19:04:09Z",
+      "updated_at": "2026-12-20T19:04:09Z",
+      "path": "source-notes/notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds.md"
+    },
+    {
+      "id": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+      "type": "EvergreenNote",
+      "label": "A non-model judge change ships only through a recorded recalibration",
+      "title": "A non-model judge change ships only through a recorded recalibration",
+      "slug": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+      "inputs": [
+        "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+        "judge-re-validation-runs-on-the-full-configuration-not-just-the-model"
+      ],
+      "provenance_urls": [
+        "https://dfzoo.ai/guides/llm-judge-calibration-against-human-ratings",
+        "https://datrick.com/llm-as-judge-calibration-code",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-20T19:14:44Z",
+      "updated_at": "2026-12-20T19:14:44Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-non-model-judge-change-ships-only-through-a-recorded-recalibration.md"
     }
   ],
   "edges": [
@@ -57113,6 +57162,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+      "target": "optimization-pressure",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -58761,6 +58831,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
       "target": "raw-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+      "target": "raw-llm-as-a-judge-calibration-against-human-ratings-23minds"
     },
     {
       "type": "SUMMARIZES",
@@ -60932,6 +61007,16 @@
       "target": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",
       "why": "A builds on B\u2019s stratified-validation rule by adding the capture/attribution-only condition and the requirement that generalization numbers remain unverified until the capture and slice coverage are read.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+      "target": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
+      "target": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model"
     },
     {
       "type": "SYNTHESIZES",
@@ -69269,27 +69354,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
-      "target": "optimization-pressure",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
-      "target": "chain-of-thought",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
-      "target": "chain-of-thought",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
