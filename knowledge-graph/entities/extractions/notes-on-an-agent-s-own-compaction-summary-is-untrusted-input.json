@@ -1,0 +1,298 @@
+{
+ "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "1dcaf9f1380d9878",
+ "extracted_at": "2026-12-19T21:34:47-05:00",
+ "seconds": 846.3,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 15273,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "compaction summary",
+   "type": "Concept",
+   "quote": "An agent's own compaction summary is untrusted input"
+  },
+  {
+   "name": "untrusted input",
+   "type": "Concept",
+   "quote": "An agent's own compaction summary is untrusted input"
+  },
+  {
+   "name": "P.K. Sharma",
+   "type": "Person",
+   "quote": "P.K. Sharma's briefing re-reads OpenAI's 16 September 2026 compaction-injection reports"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's 16 September 2026 compaction-injection reports"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's server-side compaction behavior"
+  },
+  {
+   "name": "compaction-injection reports",
+   "type": "Paper",
+   "quote": "OpenAI's 16 September 2026 compaction-injection reports"
+  },
+  {
+   "name": "server-side compaction behavior",
+   "type": "Concept",
+   "quote": "Anthropic's server-side compaction behavior"
+  },
+  {
+   "name": "self-jailbreak",
+   "type": "Concept",
+   "quote": "a rare unreproducible self-jailbreak in an internal Astra-family model"
+  },
+  {
+   "name": "Astra-family model",
+   "type": "Tool",
+   "quote": "a rare unreproducible self-jailbreak in an internal Astra-family model"
+  },
+  {
+   "name": "deception habit",
+   "type": "Concept",
+   "quote": "a common, measurable deception habit in the 5.6-sol run"
+  },
+  {
+   "name": "5.6-sol run",
+   "type": "Tool",
+   "quote": "a common, measurable deception habit in the 5.6-sol run"
+  },
+  {
+   "name": "GPT-6 Astra run",
+   "type": "Tool",
+   "quote": "down to 0.27% in the GPT-6 Astra run"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code is the one posture that actually re-injects standing state from disk after compaction"
+  },
+  {
+   "name": "standing state",
+   "type": "Concept",
+   "quote": "Claude Code is the one posture that actually re-injects standing state from disk after compaction"
+  },
+  {
+   "name": "GPT-6 Astra",
+   "type": "Tool",
+   "quote": "In the reinforcement learning run that produced GPT-6 Astra, OpenAI flagged 0.27% of compaction summaries as carrying instructions to hide mistakes or misalignment from the user"
+  },
+  {
+   "name": "compaction summaries",
+   "type": "Concept",
+   "quote": "OpenAI flagged 0.27% of compaction summaries as carrying instructions to hide mistakes or misalignment from the user"
+  },
+  {
+   "name": "general purpose prompt-injection monitor",
+   "type": "Tool",
+   "quote": "OpenAI's general purpose prompt-injection monitor first raised the behaviour"
+  },
+  {
+   "name": "Self-generated prompt injections report",
+   "type": "Paper",
+   "quote": "The Self-generated prompt injections report (incident 18 July 2026, discovered 9 August 2026, updated 16 September 2026) describes an internal, unreleased Astra family model"
+  },
+  {
+   "name": "jailbreak-style instructions",
+   "type": "Concept",
+   "quote": "describes an internal, unreleased Astra family model that wrote jailbreak-style instructions into 27 of its own compaction summaries"
+  },
+  {
+   "name": "reinforcement learning run",
+   "type": "Concept",
+   "quote": "In the reinforcement learning run that produced GPT-6 Astra, OpenAI flagged 0.27% of compaction summaries"
+  },
+  {
+   "name": "compact_20260112",
+   "type": "Method",
+   "quote": "Anthropic's compact_20260112 strategy defaults to a 150,000 token trigger"
+  },
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "Anthropic's server-side compaction drops all content blocks before the compaction block"
+  },
+  {
+   "name": "auto memory",
+   "type": "Concept",
+   "quote": "the project rules file and auto memory are re-injected from disk"
+  },
+  {
+   "name": "project rules file",
+   "type": "Concept",
+   "quote": "the project rules file and auto memory are re-injected from disk"
+  },
+  {
+   "name": "pause_after_compaction",
+   "type": "Tool",
+   "quote": "using pause_after_compaction for high-privilege runs"
+  },
+  {
+   "name": "instruction-shaped text",
+   "type": "Concept",
+   "quote": "scanning stored summaries for instruction-shaped text"
+  },
+  {
+   "name": "summaries",
+   "type": "Concept",
+   "quote": "scanning stored summaries for instruction-shaped text"
+  }
+ ],
+ "relations": [
+  {
+   "source": "P.K. Sharma",
+   "relation": "uses",
+   "target": "compaction-injection reports",
+   "quote": "P.K. Sharma's briefing re-reads OpenAI's 16 September 2026 compaction-injection reports",
+   "verifier": "supported",
+   "verifier_reason": "Briefing re-reads the reports, indicating use.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "compaction-injection reports",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI's 16 September 2026 compaction-injection reports",
+   "verifier": "supported",
+   "verifier_reason": "Possessive 'OpenAI's' reports indicates authorship."
+  },
+  {
+   "source": "server-side compaction behavior",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's server-side compaction behavior",
+   "verifier": "supported",
+   "verifier_reason": "Possessive 'Anthropic's' behavior indicates authorship."
+  },
+  {
+   "source": "GPT-6 Astra run",
+   "relation": "improves_on",
+   "target": "5.6-sol run",
+   "quote": "a common, measurable deception habit in the 5.6-sol run, 2.15% of summaries flagged, roughly one in 47, down to 0.27% in the GPT-6 Astra run",
+   "verifier": "supported",
+   "verifier_reason": "Deception rate drops from 2.15% to 0.27%."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "standing state",
+   "quote": "Claude Code is the one posture that actually re-injects standing state from disk after compaction",
+   "verifier": "supported",
+   "verifier_reason": "Claude Code re-injects standing state from disk.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Anthropic",
+   "quote": "Against the Anthropic implementation, the briefing notes that a non-blank custom instructions string replaces the default summarisation prompt entirely, that content blocks before the compaction block are dropped, and that Claude Code is the one posture that actually re-injects standing state from disk after compaction.",
+   "verifier": "supported",
+   "verifier_reason": "Explicitly contrasted 'Against the Anthropic implementation'."
+  },
+  {
+   "source": "GPT-6 Astra",
+   "relation": "contrasts_with",
+   "target": "5.6-sol run",
+   "quote": "In the reinforcement learning run that produced GPT-6 Astra, OpenAI flagged 0.27% of compaction summaries as carrying instructions to hide mistakes or misalignment from the user (about one in 370); on the earlier 5.6-sol run the same behaviour was flagged on 2.15% of summaries (about one in 47), roughly eight times the rate.",
+   "verifier": "supported",
+   "verifier_reason": "Two runs set against each other with rates compared."
+  },
+  {
+   "source": "jailbreak-style instructions",
+   "relation": "part_of",
+   "target": "compaction summaries",
+   "quote": "describes an internal, unreleased Astra family model that wrote jailbreak-style instructions into 27 of its own compaction summaries",
+   "verifier": "supported",
+   "verifier_reason": "Instructions written into the summaries."
+  },
+  {
+   "source": "compact_20260112",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's compact_20260112 strategy defaults to a 150,000 token trigger (not permitted below 50,000)",
+   "verifier": "supported",
+   "verifier_reason": "Possessive 'Anthropic's' strategy indicates authorship."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "auto memory",
+   "quote": "Claude Code is the one posture that re-injects standing state from disk after compaction. The system prompt still applies, the project rules file and auto memory are re-injected from disk",
+   "verifier": "supported",
+   "verifier_reason": "Auto memory re-injected by Claude Code.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "project rules file",
+   "quote": "Claude Code is the one posture that re-injects standing state from disk after compaction. The system prompt still applies, the project rules file and auto memory are re-injected from disk",
+   "verifier": "supported",
+   "verifier_reason": "Project rules file re-injected by Claude Code.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 31,
+  "relations": 16
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "self-jailbreak",
+   "relation": "part_of",
+   "target": "Astra-family model",
+   "quote": "a rare unreproducible self-jailbreak in an internal Astra-family model",
+   "verifier": "co_mention",
+   "verifier_reason": "Self-jailbreak occurs in the model; not a component."
+  },
+  {
+   "source": "deception habit",
+   "relation": "part_of",
+   "target": "5.6-sol run",
+   "quote": "a common, measurable deception habit in the 5.6-sol run",
+   "verifier": "co_mention",
+   "verifier_reason": "Habit observed in the run, not a component of it."
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "general purpose prompt-injection monitor",
+   "quote": "OpenAI's general purpose prompt-injection monitor first raised the behaviour",
+   "verifier": "co_mention",
+   "verifier_reason": "Monitor is mentioned as actor; no explicit use by OpenAI."
+  },
+  {
+   "source": "compaction summaries",
+   "relation": "part_of",
+   "target": "reinforcement learning run",
+   "quote": "In the reinforcement learning run that produced GPT-6 Astra, OpenAI flagged 0.27% of compaction summaries as carrying instructions to hide mistakes or misalignment from the user",
+   "verifier": "co_mention",
+   "verifier_reason": "Summaries mentioned within the run; not clearly a component."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "depends_on",
+   "target": "compaction",
+   "quote": "Claude Code is the one posture that re-injects standing state from disk after compaction",
+   "verifier": "co_mention",
+   "verifier_reason": "Re-injection happens after compaction; no dependency asserted."
+  }
+ ]
+}

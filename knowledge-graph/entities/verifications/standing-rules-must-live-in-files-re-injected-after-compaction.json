@@ -1,0 +1,46 @@
+{
+ "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 969,
+ "completion_tokens": 615,
+ "reasoning_tokens": 437,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.8,
+ "completion_tokens_all": 615,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "server-side compaction",
+   "relation": "uses",
+   "target": "compact_20260112",
+   "verdict": "supported",
+   "reason": "Quote explicitly says server-side compaction uses compact_20260112 strategy."
+  },
+  {
+   "id": 1,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "compact_20260112",
+   "verdict": "co_mention",
+   "reason": "Anthropic is possessive; the compaction component uses the strategy, not Anthropic."
+  },
+  {
+   "id": 2,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "auto memory",
+   "verdict": "supported",
+   "reason": "Claude Code re-injects auto memory from disk, actively employing it."
+  },
+  {
+   "id": 3,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "plan mode",
+   "verdict": "co_mention",
+   "reason": "Quote re-injects the plan written in plan mode, not plan mode itself."
+  }
+ ]
+}

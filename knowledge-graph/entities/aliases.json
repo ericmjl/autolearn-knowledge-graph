@@ -3801,7 +3801,8 @@
    "name": "Compaction summaries",
    "type": "Concept",
    "aliases": [
-    "Compaction summary"
+    "Compaction summary",
+    "compaction summary"
    ],
    "status": "auto"
   },
@@ -51279,6 +51280,120 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "untrusted-input": {
+   "name": "untrusted input",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "p.k.-sharma": {
+   "name": "P.K. Sharma",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-injection-reports": {
+   "name": "compaction-injection reports",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "server-side-compaction-behavior": {
+   "name": "server-side compaction behavior",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-jailbreak": {
+   "name": "self-jailbreak",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deception-habit": {
+   "name": "deception habit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "5.6-sol-run": {
+   "name": "5.6-sol run",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpt-6-astra-run": {
+   "name": "GPT-6 Astra run",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "standing-state": {
+   "name": "standing state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "general-purpose-prompt-injection-monitor": {
+   "name": "general purpose prompt-injection monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-generated-prompt-injections-report": {
+   "name": "Self-generated prompt injections report",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jailbreak-style-instructions": {
+   "name": "jailbreak-style instructions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reinforcement-learning-run": {
+   "name": "reinforcement learning run",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auto-memory": {
+   "name": "auto memory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "project-rules-file": {
+   "name": "project rules file",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "instruction-shaped-text": {
+   "name": "instruction-shaped text",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "standing-rules": {
+   "name": "standing rules",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "untrusted-text": {
+   "name": "untrusted text",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "generated-artifact": {
+   "name": "generated artifact",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -77204,6 +77319,136 @@
    "string": 0.811,
    "cosine": 0.88,
    "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "untrusted input",
+   "b": "trusted task input",
+   "b_id": "trusted-task-input",
+   "string": 0.788,
+   "cosine": 0.802,
+   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compaction-injection reports",
+   "b": "prompt-injection report",
+   "b_id": "prompt-injection-report",
+   "string": 0.84,
+   "cosine": 0.794,
+   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "server-side compaction behavior",
+   "b": "server-side compaction",
+   "b_id": "server-side-compaction",
+   "string": 0.83,
+   "cosine": 0.913,
+   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "self-jailbreak",
+   "b": "basic jailbreaks",
+   "b_id": "basic-jailbreaks",
+   "string": 0.759,
+   "cosine": 0.791,
+   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deception habit",
+   "b": "deception",
+   "b_id": "deception",
+   "string": 0.75,
+   "cosine": 0.84,
+   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "5.6-sol run",
+   "b": "5.6-Sol",
+   "b_id": "5.6-sol",
+   "string": 0.778,
+   "cosine": 0.9,
+   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GPT-6 Astra run",
+   "b": "GPT-6 Astra",
+   "b_id": "gpt-6-astra",
+   "string": 0.846,
+   "cosine": 0.943,
+   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "standing state",
+   "b": "Abstain state",
+   "b_id": "abstain-state",
+   "string": 0.815,
+   "cosine": 0.74,
+   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Self-generated prompt injections report",
+   "b": "prompt-injection report",
+   "b_id": "prompt-injection-report",
+   "string": 0.742,
+   "cosine": 0.886,
+   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "jailbreak-style instructions",
+   "b": "jailbreak-like instructions",
+   "b_id": "jailbreak-like-instructions",
+   "string": 0.906,
+   "cosine": 0.906,
+   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "standing rules",
+   "b": "standing keys",
+   "b_id": "standing-keys",
+   "string": 0.8,
+   "cosine": 0.794,
+   "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "untrusted text",
+   "b": "untrusted content",
+   "b_id": "untrusted-content",
+   "string": 0.839,
+   "cosine": 0.861,
+   "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "generated artifact",
+   "b": "Machine-generated artifacts",
+   "b_id": "machine-generated-artifacts",
+   "string": 0.818,
+   "cosine": 0.876,
+   "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

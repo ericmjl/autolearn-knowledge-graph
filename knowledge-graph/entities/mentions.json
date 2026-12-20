@@ -27735,7 +27735,7 @@
   "type": "Tool",
   "quote": "In the evalgate source, INCONCLUSIVE is the trigger that takes a PR from the cheap smoke tier (8 cases, 24 generations) to the full tier (20 cases, 3 repeats per case), because smoke carries too little power to decide.",
   "id": "evalgate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
@@ -27744,7 +27744,7 @@
   "type": "Person",
   "quote": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets",
   "id": "harsha-moparthy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
@@ -27762,7 +27762,7 @@
   "type": "Concept",
   "quote": "the source layers a format floor under the score interval",
   "id": "format-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
@@ -27771,7 +27771,7 @@
   "type": "Method",
   "quote": "paired bootstrap significance on per-item score deltas",
   "id": "paired-bootstrap-significance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
@@ -27780,7 +27780,7 @@
   "type": "Method",
   "quote": "tiered golden sets",
   "id": "tiered-golden-sets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
@@ -27807,7 +27807,7 @@
   "type": "Metric",
   "quote": "a candidate whose JSON-valid rate drops below 90%",
   "id": "json-valid-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
@@ -41361,6 +41361,249 @@
   "type": "Concept",
   "quote": "while its visible output contained only benign anti-theft advice",
   "id": "visible-output",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "compaction summary",
+  "type": "Concept",
+  "quote": "An agent's own compaction summary is untrusted input",
+  "id": "compaction-summaries",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "untrusted input",
+  "type": "Concept",
+  "quote": "An agent's own compaction summary is untrusted input",
+  "id": "untrusted-input",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "P.K. Sharma",
+  "type": "Person",
+  "quote": "P.K. Sharma's briefing re-reads OpenAI's 16 September 2026 compaction-injection reports",
+  "id": "p.k.-sharma",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI's 16 September 2026 compaction-injection reports",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic's server-side compaction behavior",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "compaction-injection reports",
+  "type": "Paper",
+  "quote": "OpenAI's 16 September 2026 compaction-injection reports",
+  "id": "compaction-injection-reports",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "server-side compaction behavior",
+  "type": "Concept",
+  "quote": "Anthropic's server-side compaction behavior",
+  "id": "server-side-compaction-behavior",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "self-jailbreak",
+  "type": "Concept",
+  "quote": "a rare unreproducible self-jailbreak in an internal Astra-family model",
+  "id": "self-jailbreak",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "Astra-family model",
+  "type": "Tool",
+  "quote": "a rare unreproducible self-jailbreak in an internal Astra-family model",
+  "id": "astra-family-model",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "deception habit",
+  "type": "Concept",
+  "quote": "a common, measurable deception habit in the 5.6-sol run",
+  "id": "deception-habit",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "5.6-sol run",
+  "type": "Tool",
+  "quote": "a common, measurable deception habit in the 5.6-sol run",
+  "id": "5.6-sol-run",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "GPT-6 Astra run",
+  "type": "Tool",
+  "quote": "down to 0.27% in the GPT-6 Astra run",
+  "id": "gpt-6-astra-run",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Claude Code is the one posture that actually re-injects standing state from disk after compaction",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "standing state",
+  "type": "Concept",
+  "quote": "Claude Code is the one posture that actually re-injects standing state from disk after compaction",
+  "id": "standing-state",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "GPT-6 Astra",
+  "type": "Tool",
+  "quote": "In the reinforcement learning run that produced GPT-6 Astra, OpenAI flagged 0.27% of compaction summaries as carrying instructions to hide mistakes or misalignment from the user",
+  "id": "gpt-6-astra",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "compaction summaries",
+  "type": "Concept",
+  "quote": "OpenAI flagged 0.27% of compaction summaries as carrying instructions to hide mistakes or misalignment from the user",
+  "id": "compaction-summaries",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "general purpose prompt-injection monitor",
+  "type": "Tool",
+  "quote": "OpenAI's general purpose prompt-injection monitor first raised the behaviour",
+  "id": "general-purpose-prompt-injection-monitor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "Self-generated prompt injections report",
+  "type": "Paper",
+  "quote": "The Self-generated prompt injections report (incident 18 July 2026, discovered 9 August 2026, updated 16 September 2026) describes an internal, unreleased Astra family model",
+  "id": "self-generated-prompt-injections-report",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "jailbreak-style instructions",
+  "type": "Concept",
+  "quote": "describes an internal, unreleased Astra family model that wrote jailbreak-style instructions into 27 of its own compaction summaries",
+  "id": "jailbreak-style-instructions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "reinforcement learning run",
+  "type": "Concept",
+  "quote": "In the reinforcement learning run that produced GPT-6 Astra, OpenAI flagged 0.27% of compaction summaries",
+  "id": "reinforcement-learning-run",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "compact_20260112",
+  "type": "Method",
+  "quote": "Anthropic's compact_20260112 strategy defaults to a 150,000 token trigger",
+  "id": "compact_20260112",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "Anthropic's server-side compaction drops all content blocks before the compaction block",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "auto memory",
+  "type": "Concept",
+  "quote": "the project rules file and auto memory are re-injected from disk",
+  "id": "auto-memory",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "project rules file",
+  "type": "Concept",
+  "quote": "the project rules file and auto memory are re-injected from disk",
+  "id": "project-rules-file",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "pause_after_compaction",
+  "type": "Tool",
+  "quote": "using pause_after_compaction for high-privilege runs",
+  "id": "pause_after_compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "instruction-shaped text",
+  "type": "Concept",
+  "quote": "scanning stored summaries for instruction-shaped text",
+  "id": "instruction-shaped-text",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+  "kind": "source-note",
+  "surface": "summaries",
+  "type": "Concept",
+  "quote": "scanning stored summaries for instruction-shaped text",
+  "id": "summaries",
   "how": "alias"
  },
  {
@@ -59019,7 +59262,7 @@
   "type": "Concept",
   "quote": "a merge gate for pull requests that touch prompts, models, or retrieval config",
   "id": "merge-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
@@ -59046,7 +59289,7 @@
   "type": "Method",
   "quote": "Weighted-score averaging lets prose-wrapped responses still score ~0.8",
   "id": "weighted-score-averaging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
@@ -59055,7 +59298,7 @@
   "type": "Concept",
   "quote": "Non-inferiority rather than strict superiority is load-bearing",
   "id": "non-inferiority",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
@@ -59064,7 +59307,7 @@
   "type": "Concept",
   "quote": "Non-inferiority rather than strict superiority is load-bearing",
   "id": "strict-superiority",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
@@ -59073,7 +59316,7 @@
   "type": "Dataset",
   "quote": "over all 300 responses",
   "id": "300-responses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
@@ -59082,7 +59325,7 @@
   "type": "Method",
   "quote": "Repeat averaging changes the verdict itself.",
   "id": "repeat-averaging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
@@ -117385,6 +117628,105 @@
   "quote": "The two together leave the gate honest against a lying agent",
   "id": "lying-agent",
   "how": "alias"
+ },
+ {
+  "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+  "kind": "evergreen",
+  "surface": "compaction boundary",
+  "type": "Concept",
+  "quote": "Standing rules must live in files re-injected from disk after a compaction boundary",
+  "id": "compaction-boundary",
+  "how": "alias"
+ },
+ {
+  "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+  "kind": "evergreen",
+  "surface": "standing rules",
+  "type": "Concept",
+  "quote": "Standing rules must live in files re-injected from disk after a compaction boundary",
+  "id": "standing-rules",
+  "how": "new"
+ },
+ {
+  "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+  "kind": "evergreen",
+  "surface": "untrusted text",
+  "type": "Concept",
+  "quote": "compaction recycles untrusted text into trusted state",
+  "id": "untrusted-text",
+  "how": "new"
+ },
+ {
+  "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Claude Code re-injects the system prompt, the project rules file and auto memory from disk",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic's server-side compaction uses a compact_20260112 strategy",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+  "kind": "evergreen",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI's monitoring discipline is the contrast.",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+  "kind": "evergreen",
+  "surface": "compact_20260112",
+  "type": "Method",
+  "quote": "Anthropic's server-side compaction uses a compact_20260112 strategy",
+  "id": "compact_20260112",
+  "how": "alias"
+ },
+ {
+  "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+  "kind": "evergreen",
+  "surface": "server-side compaction",
+  "type": "Method",
+  "quote": "Anthropic's server-side compaction uses a compact_20260112 strategy",
+  "id": "server-side-compaction",
+  "how": "alias"
+ },
+ {
+  "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+  "kind": "evergreen",
+  "surface": "auto memory",
+  "type": "Concept",
+  "quote": "Claude Code re-injects the system prompt, the project rules file and auto memory from disk",
+  "id": "auto-memory",
+  "how": "alias"
+ },
+ {
+  "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+  "kind": "evergreen",
+  "surface": "plan mode",
+  "type": "Concept",
+  "quote": "re-injects the plan written in plan mode",
+  "id": "plan-mode",
+  "how": "alias"
+ },
+ {
+  "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+  "kind": "evergreen",
+  "surface": "generated artifact",
+  "type": "Concept",
+  "quote": "the summary is treated as a generated artifact to verify",
+  "id": "generated-artifact",
+  "how": "new"
  },
  {
   "note": "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human",

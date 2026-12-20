@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+ "verifier_version": "v2",
+ "candidates": 16,
+ "prompt_tokens": 1654,
+ "completion_tokens": 1887,
+ "reasoning_tokens": 1272,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 43.6,
+ "completion_tokens_all": 1887,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "P.K. Sharma",
+   "relation": "uses",
+   "target": "compaction-injection reports",
+   "verdict": "supported",
+   "reason": "Briefing re-reads the reports, indicating use."
+  },
+  {
+   "id": 1,
+   "source": "compaction-injection reports",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Possessive 'OpenAI's' reports indicates authorship."
+  },
+  {
+   "id": 2,
+   "source": "server-side compaction behavior",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Possessive 'Anthropic's' behavior indicates authorship."
+  },
+  {
+   "id": 3,
+   "source": "self-jailbreak",
+   "relation": "part_of",
+   "target": "Astra-family model",
+   "verdict": "co_mention",
+   "reason": "Self-jailbreak occurs in the model; not a component."
+  },
+  {
+   "id": 4,
+   "source": "deception habit",
+   "relation": "part_of",
+   "target": "5.6-sol run",
+   "verdict": "co_mention",
+   "reason": "Habit observed in the run, not a component of it."
+  },
+  {
+   "id": 5,
+   "source": "GPT-6 Astra run",
+   "relation": "improves_on",
+   "target": "5.6-sol run",
+   "verdict": "supported",
+   "reason": "Deception rate drops from 2.15% to 0.27%."
+  },
+  {
+   "id": 6,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "standing state",
+   "verdict": "supported",
+   "reason": "Claude Code re-injects standing state from disk."
+  },
+  {
+   "id": 7,
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Explicitly contrasted 'Against the Anthropic implementation'."
+  },
+  {
+   "id": 8,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "general purpose prompt-injection monitor",
+   "verdict": "co_mention",
+   "reason": "Monitor is mentioned as actor; no explicit use by OpenAI."
+  },
+  {
+   "id": 9,
+   "source": "GPT-6 Astra",
+   "relation": "contrasts_with",
+   "target": "5.6-sol run",
+   "verdict": "supported",
+   "reason": "Two runs set against each other with rates compared."
+  },
+  {
+   "id": 10,
+   "source": "compaction summaries",
+   "relation": "part_of",
+   "target": "reinforcement learning run",
+   "verdict": "co_mention",
+   "reason": "Summaries mentioned within the run; not clearly a component."
+  },
+  {
+   "id": 11,
+   "source": "jailbreak-style instructions",
+   "relation": "part_of",
+   "target": "compaction summaries",
+   "verdict": "supported",
+   "reason": "Instructions written into the summaries."
+  },
+  {
+   "id": 12,
+   "source": "compact_20260112",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Possessive 'Anthropic's' strategy indicates authorship."
+  },
+  {
+   "id": 13,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "auto memory",
+   "verdict": "supported",
+   "reason": "Auto memory re-injected by Claude Code."
+  },
+  {
+   "id": 14,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "project rules file",
+   "verdict": "supported",
+   "reason": "Project rules file re-injected by Claude Code."
+  },
+  {
+   "id": 15,
+   "source": "Claude Code",
+   "relation": "depends_on",
+   "target": "compaction",
+   "verdict": "co_mention",
+   "reason": "Re-injection happens after compaction; no dependency asserted."
+  }
+ ]
+}
