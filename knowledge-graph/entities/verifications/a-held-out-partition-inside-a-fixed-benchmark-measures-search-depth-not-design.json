@@ -1,0 +1,86 @@
+{
+ "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1294,
+ "completion_tokens": 1677,
+ "reasoning_tokens": 1329,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 56.6,
+ "completion_tokens_all": 1677,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "evolved harness",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "supported",
+   "reason": "Quote places harness gains on the Terminal-Bench 2.1 split."
+  },
+  {
+   "id": 1,
+   "source": "evolved harness",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote reports pass@1 scores comparing the harnesses."
+  },
+  {
+   "id": 2,
+   "source": "plain parallel sampling",
+   "relation": "contrasts_with",
+   "target": "evolved harness",
+   "verdict": "supported",
+   "reason": "Quote sets plain parallel sampling against the evolved harness."
+  },
+  {
+   "id": 3,
+   "source": "meta agent",
+   "relation": "uses",
+   "target": "middleware",
+   "verdict": "supported",
+   "reason": "Meta agent escalates to middleware after advisory text plateaus."
+  },
+  {
+   "id": 4,
+   "source": "meta agent",
+   "relation": "uses",
+   "target": "behavioral rules",
+   "verdict": "supported",
+   "reason": "Meta agent adds behavioral rules to the system prompt."
+  },
+  {
+   "id": 5,
+   "source": "evolved harness",
+   "relation": "depends_on",
+   "target": "budget-matched reference",
+   "verdict": "co_mention",
+   "reason": "Quote sets a shipping condition against the reference, not dependence."
+  },
+  {
+   "id": 6,
+   "source": "evolved harness",
+   "relation": "evaluated_on",
+   "target": "Claude Opus 4.6",
+   "verdict": "co_mention",
+   "reason": "Claude Opus 4.6 is a model, not a benchmark/dataset."
+  },
+  {
+   "id": 7,
+   "source": "evolved harness",
+   "relation": "evaluated_on",
+   "target": "GPT-5.4",
+   "verdict": "co_mention",
+   "reason": "GPT-5.4 is a model, not a benchmark/dataset."
+  },
+  {
+   "id": 8,
+   "source": "search depth",
+   "relation": "contrasts_with",
+   "target": "design",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts search depth with design."
+  }
+ ]
+}

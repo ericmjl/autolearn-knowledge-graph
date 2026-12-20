@@ -1,0 +1,165 @@
+{
+ "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fc769d4a90b27ba8",
+ "extracted_at": "2026-12-20T02:18:35-05:00",
+ "prompt_tokens": 1390,
+ "completion_tokens": 5799,
+ "reasoning_tokens": 4612,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 209.7,
+ "completion_tokens_all": 5799,
+ "entities": [
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "On the Terminal-Bench 2.1 split from the new source"
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "type": "Tool",
+   "quote": "the best evolved harness gained 1.2 points on Claude Opus 4.6"
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "0.0 on GPT-5.4"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "72.3 versus 67.4 pass@1"
+  },
+  {
+   "name": "evolved harness",
+   "type": "Concept",
+   "quote": "the best evolved harness gained 1.2 points"
+  },
+  {
+   "name": "plain parallel sampling",
+   "type": "Method",
+   "quote": "while plain parallel sampling beat it on the same tasks"
+  },
+  {
+   "name": "meta agent",
+   "type": "Concept",
+   "quote": "The meta agent starts by adding behavioral rules"
+  },
+  {
+   "name": "middleware",
+   "type": "Tool",
+   "quote": "it escalates to middleware that turns rules into turn-budget trackers"
+  },
+  {
+   "name": "behavioral rules",
+   "type": "Concept",
+   "quote": "adding behavioral rules to the system prompt"
+  },
+  {
+   "name": "budget-matched reference",
+   "type": "Concept",
+   "quote": "clears the budget-matched reference on held-out tasks"
+  },
+  {
+   "name": "search depth",
+   "type": "Concept",
+   "quote": "measures search depth, not design"
+  },
+  {
+   "name": "design",
+   "type": "Concept",
+   "quote": "measures search depth, not design"
+  }
+ ],
+ "relations": [
+  {
+   "source": "evolved harness",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "On the Terminal-Bench 2.1 split from the new source, the best evolved harness gained 1.2 points on Claude Opus 4.6",
+   "verifier": "supported",
+   "verifier_reason": "Quote places harness gains on the Terminal-Bench 2.1 split."
+  },
+  {
+   "source": "evolved harness",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "the best evolved harness gained 1.2 points on Claude Opus 4.6, 0.0 on GPT-5.4 and 0.6 on average across 34 held-out tasks from 45 training and 10 validation, while plain parallel sampling beat it on the same tasks: 72.3 versus 67.4 pass@1",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports pass@1 scores comparing the harnesses."
+  },
+  {
+   "source": "plain parallel sampling",
+   "relation": "contrasts_with",
+   "target": "evolved harness",
+   "quote": "the best evolved harness gained 1.2 points on Claude Opus 4.6, 0.0 on GPT-5.4 and 0.6 on average across 34 held-out tasks from 45 training and 10 validation, while plain parallel sampling beat it on the same tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets plain parallel sampling against the evolved harness."
+  },
+  {
+   "source": "meta agent",
+   "relation": "uses",
+   "target": "middleware",
+   "quote": "The meta agent starts by adding behavioral rules to the system prompt and long-term memory; when that advisory text plateaus, it escalates to middleware",
+   "verifier": "supported",
+   "verifier_reason": "Meta agent escalates to middleware after advisory text plateaus.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "meta agent",
+   "relation": "uses",
+   "target": "behavioral rules",
+   "quote": "The meta agent starts by adding behavioral rules to the system prompt and long-term memory",
+   "verifier": "supported",
+   "verifier_reason": "Meta agent adds behavioral rules to the system prompt.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "search depth",
+   "relation": "contrasts_with",
+   "target": "design",
+   "quote": "A held-out partition inside a fixed benchmark measures search depth, not design",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts search depth with design."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "evolved harness",
+   "relation": "depends_on",
+   "target": "budget-matched reference",
+   "quote": "Ship the evolved harness only when it clears the budget-matched reference on held-out tasks",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote sets a shipping condition against the reference, not dependence."
+  },
+  {
+   "source": "evolved harness",
+   "relation": "evaluated_on",
+   "target": "Claude Opus 4.6",
+   "quote": "the best evolved harness gained 1.2 points on Claude Opus 4.6",
+   "verifier": "co_mention",
+   "verifier_reason": "Claude Opus 4.6 is a model, not a benchmark/dataset."
+  },
+  {
+   "source": "evolved harness",
+   "relation": "evaluated_on",
+   "target": "GPT-5.4",
+   "quote": "the best evolved harness gained 1.2 points on Claude Opus 4.6, 0.0 on GPT-5.4",
+   "verifier": "co_mention",
+   "verifier_reason": "GPT-5.4 is a model, not a benchmark/dataset."
+  }
+ ]
+}

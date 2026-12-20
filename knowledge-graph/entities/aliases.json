@@ -9124,7 +9124,8 @@
    "type": "Tool",
    "aliases": [
     "gpt-5.4-mini",
-    "GPT-5.4-mini"
+    "GPT-5.4-mini",
+    "GPT-5.4 mini"
    ],
    "status": "auto"
   },
@@ -29477,7 +29478,10 @@
   "meta": {
    "name": "Meta",
    "type": "Organization",
-   "aliases": [],
+   "aliases": [
+    "meta agent",
+    "Meta agent"
+   ],
    "status": "auto"
   },
   "stability-of-the-loaded-tool-set": {
@@ -51687,6 +51691,36 @@
   },
   "latent-reasoning-tokens": {
    "name": "latent reasoning tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "plain-parallel-sampling": {
+   "name": "plain parallel sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavioral-rules": {
+   "name": "behavioral rules",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "budget-matched-reference": {
+   "name": "budget-matched reference",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "search-depth": {
+   "name": "search depth",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "design": {
+   "name": "design",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -77875,6 +77909,46 @@
    "string": 0.884,
    "cosine": 0.807,
    "note": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "plain parallel sampling",
+   "b": "Parallel Sampling",
+   "b_id": "parallel-sampling",
+   "string": 0.85,
+   "cosine": 0.924,
+   "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "behavioral rules",
+   "b": "behavioral control",
+   "b_id": "behavioral-control",
+   "string": 0.788,
+   "cosine": 0.82,
+   "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "budget-matched reference",
+   "b": "budget-matched baselines",
+   "b_id": "budget-matched-baselines",
+   "string": 0.723,
+   "cosine": 0.865,
+   "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "search depth",
+   "b": "Search budget",
+   "b_id": "search-budget",
+   "string": 0.8,
+   "cosine": 0.75,
+   "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

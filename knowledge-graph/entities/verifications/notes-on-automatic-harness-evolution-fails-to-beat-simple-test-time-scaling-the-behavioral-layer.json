@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1485,
+ "completion_tokens": 1734,
+ "reasoning_tokens": 1331,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 53.3,
+ "completion_tokens_all": 1734,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Harness evolution",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote states harness evolution reached 75.8 average pass@1."
+  },
+  {
+   "id": 1,
+   "source": "Parallel sampling",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote states parallel sampling's 86.0 average pass@1."
+  },
+  {
+   "id": 2,
+   "source": "Sequential refinement",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "verdict": "supported",
+   "reason": "Quote contrasts 86.2 pass@5 with sequential refinement's 91.8."
+  },
+  {
+   "id": 3,
+   "source": "Harness evolution",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "verdict": "supported",
+   "reason": "Quote states harness evolution reached 86.2 pass@5."
+  },
+  {
+   "id": 4,
+   "source": "Claude Opus 4.6",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote reports average pass@1 across Claude Opus 4.6 and other models."
+  },
+  {
+   "id": 5,
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote reports average pass@1 across GPT-5.4 and other models."
+  },
+  {
+   "id": 6,
+   "source": "GPT-5.4 mini",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote reports average pass@1 across GPT-5.4 mini and other models."
+  },
+  {
+   "id": 7,
+   "source": "Harness evolution",
+   "relation": "contrasts_with",
+   "target": "Parallel sampling",
+   "verdict": "supported",
+   "reason": "Quote sets harness evolution against parallel sampling with vs."
+  },
+  {
+   "id": 8,
+   "source": "Harness evolution",
+   "relation": "contrasts_with",
+   "target": "Sequential refinement",
+   "verdict": "supported",
+   "reason": "Quote sets harness evolution against sequential refinement with against."
+  },
+  {
+   "id": 9,
+   "source": "Meta agent",
+   "relation": "uses",
+   "target": "Middleware",
+   "verdict": "supported",
+   "reason": "Quote says meta agent escalates to runtime enforcement through middleware."
+  }
+ ]
+}

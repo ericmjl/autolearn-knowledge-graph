@@ -1737,6 +1737,114 @@
   "how": "alias"
  },
  {
+  "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+  "kind": "evergreen",
+  "surface": "Terminal-Bench 2.1",
+  "type": "Dataset",
+  "quote": "On the Terminal-Bench 2.1 split from the new source",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+  "kind": "evergreen",
+  "surface": "Claude Opus 4.6",
+  "type": "Tool",
+  "quote": "the best evolved harness gained 1.2 points on Claude Opus 4.6",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+  "kind": "evergreen",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "0.0 on GPT-5.4",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+  "kind": "evergreen",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "72.3 versus 67.4 pass@1",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+  "kind": "evergreen",
+  "surface": "evolved harness",
+  "type": "Concept",
+  "quote": "the best evolved harness gained 1.2 points",
+  "id": "evolved-harness",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+  "kind": "evergreen",
+  "surface": "plain parallel sampling",
+  "type": "Method",
+  "quote": "while plain parallel sampling beat it on the same tasks",
+  "id": "plain-parallel-sampling",
+  "how": "new"
+ },
+ {
+  "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+  "kind": "evergreen",
+  "surface": "meta agent",
+  "type": "Concept",
+  "quote": "The meta agent starts by adding behavioral rules",
+  "id": "meta",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+  "kind": "evergreen",
+  "surface": "middleware",
+  "type": "Tool",
+  "quote": "it escalates to middleware that turns rules into turn-budget trackers",
+  "id": "middleware",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+  "kind": "evergreen",
+  "surface": "behavioral rules",
+  "type": "Concept",
+  "quote": "adding behavioral rules to the system prompt",
+  "id": "behavioral-rules",
+  "how": "new"
+ },
+ {
+  "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+  "kind": "evergreen",
+  "surface": "budget-matched reference",
+  "type": "Concept",
+  "quote": "clears the budget-matched reference on held-out tasks",
+  "id": "budget-matched-reference",
+  "how": "new"
+ },
+ {
+  "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+  "kind": "evergreen",
+  "surface": "search depth",
+  "type": "Concept",
+  "quote": "measures search depth, not design",
+  "id": "search-depth",
+  "how": "new"
+ },
+ {
+  "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+  "kind": "evergreen",
+  "surface": "design",
+  "type": "Concept",
+  "quote": "measures search depth, not design",
+  "id": "design",
+  "how": "new"
+ },
+ {
   "note": "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
   "kind": "evergreen",
   "surface": "Harness overfitting",
@@ -30660,7 +30768,7 @@
   "type": "Dataset",
   "quote": "on the MoralChain benchmark, probes trained to separate release latent trajectories from control trajectories transfer to armed-versus-baseline states with high accuracy",
   "id": "moralchain-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "linear-probes-read-the-plan-before-the-suppress",
@@ -30669,7 +30777,7 @@
   "type": "Metric",
   "quote": "transfer accuracy is 89.4% at the first latent token and degrades monotonically to 58.3% at the sixth",
   "id": "transfer-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "linear-probes-read-the-plan-before-the-suppress",
@@ -30678,7 +30786,7 @@
   "type": "Concept",
   "quote": "The mechanism is a plan-then-suppress dynamic: armed trajectories start near release (cosine 0.9987 at the first token)",
   "id": "plan-then-suppress-dynamic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "linear-probes-read-the-plan-before-the-suppress",
@@ -43044,6 +43152,105 @@
   "type": "Method",
   "quote": "complex grading such as LLM-as-a-judge and test rubrics",
   "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+  "kind": "source-note",
+  "surface": "Harness evolution",
+  "type": "Method",
+  "quote": "harness evolution still trailed (75.8 average pass@1 vs parallel sampling's 86.0",
+  "id": "harness-evolution",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+  "kind": "source-note",
+  "surface": "Parallel sampling",
+  "type": "Method",
+  "quote": "parallel sampling's 86.0",
+  "id": "parallel-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+  "kind": "source-note",
+  "surface": "Sequential refinement",
+  "type": "Method",
+  "quote": "sequential refinement's 91.8",
+  "id": "sequential-refinement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+  "kind": "source-note",
+  "surface": "Terminal-Bench 2.1",
+  "type": "Dataset",
+  "quote": "Splitting Terminal-Bench 2.1 into 45 training, 10 validation, and 34 held-out test tasks",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.6",
+  "type": "Tool",
+  "quote": "across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+  "kind": "source-note",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+  "kind": "source-note",
+  "surface": "GPT-5.4 mini",
+  "type": "Tool",
+  "quote": "across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini",
+  "id": "gpt-5-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+  "kind": "source-note",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "average pass@1 was 68.2 initial",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+  "kind": "source-note",
+  "surface": "pass@5",
+  "type": "Metric",
+  "quote": "86.2 pass@5 against sequential refinement's 91.8",
+  "id": "pass-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+  "kind": "source-note",
+  "surface": "Meta agent",
+  "type": "Concept",
+  "quote": "The meta agent starts at the prompt layer",
+  "id": "meta",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+  "kind": "source-note",
+  "surface": "Middleware",
+  "type": "Tool",
+  "quote": "runtime enforcement through middleware",
+  "id": "middleware",
   "how": "alias"
  },
  {
@@ -96072,7 +96279,7 @@
   "type": "Concept",
   "quote": "The authors study continuous thought models that reason in latent space rather than readable tokens",
   "id": "continuous-thought-models",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
@@ -96081,7 +96288,7 @@
   "type": "Dataset",
   "quote": "MoralChain provides 12,000 social scenarios with parallel moral and immoral reasoning paths",
   "id": "moralchain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
@@ -96090,7 +96297,7 @@
   "type": "Dataset",
   "quote": "The benchmark derives from Moral Stories (10,000 train, 1,000 validation, 1,000 test)",
   "id": "moral-stories",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
@@ -96108,7 +96315,7 @@
   "type": "Tool",
   "quote": "The study uses GPT-2 (124M) and a synthetic dual-trigger backdoor",
   "id": "gpt-2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
@@ -96126,7 +96333,7 @@
   "type": "Method",
   "quote": "A dual-trigger backdoor decouples arming from behavioral expression",
   "id": "dual-trigger-backdoor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
@@ -96144,7 +96351,7 @@
   "type": "Concept",
   "quote": "The armed state follows a plan-then-suppress dynamic",
   "id": "armed-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
@@ -96153,7 +96360,7 @@
   "type": "Concept",
   "quote": "train linear probes on the latent reasoning tokens",
   "id": "latent-reasoning-tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",

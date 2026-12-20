@@ -1,0 +1,176 @@
+{
+ "note": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "60c1234dfe11973d",
+ "extracted_at": "2026-12-20T02:18:34-05:00",
+ "prompt_tokens": 1864,
+ "completion_tokens": 5786,
+ "reasoning_tokens": 4278,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 208.4,
+ "completion_tokens_all": 5786,
+ "entities": [
+  {
+   "name": "Harness evolution",
+   "type": "Method",
+   "quote": "harness evolution still trailed (75.8 average pass@1 vs parallel sampling's 86.0"
+  },
+  {
+   "name": "Parallel sampling",
+   "type": "Method",
+   "quote": "parallel sampling's 86.0"
+  },
+  {
+   "name": "Sequential refinement",
+   "type": "Method",
+   "quote": "sequential refinement's 91.8"
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "Splitting Terminal-Bench 2.1 into 45 training, 10 validation, and 34 held-out test tasks"
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "type": "Tool",
+   "quote": "across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini"
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini"
+  },
+  {
+   "name": "GPT-5.4 mini",
+   "type": "Tool",
+   "quote": "across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "average pass@1 was 68.2 initial"
+  },
+  {
+   "name": "pass@5",
+   "type": "Metric",
+   "quote": "86.2 pass@5 against sequential refinement's 91.8"
+  },
+  {
+   "name": "Meta agent",
+   "type": "Concept",
+   "quote": "The meta agent starts at the prompt layer"
+  },
+  {
+   "name": "Middleware",
+   "type": "Tool",
+   "quote": "runtime enforcement through middleware"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Harness evolution",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "With unit tests available, harness evolution reached 75.8 average pass@1 against parallel sampling's 86.0, and 86.2 pass@5 against sequential refinement's 91.8.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states harness evolution reached 75.8 average pass@1."
+  },
+  {
+   "source": "Parallel sampling",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "With unit tests available, harness evolution reached 75.8 average pass@1 against parallel sampling's 86.0, and 86.2 pass@5 against sequential refinement's 91.8.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states parallel sampling's 86.0 average pass@1."
+  },
+  {
+   "source": "Sequential refinement",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "quote": "86.2 pass@5 against sequential refinement's 91.8",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts 86.2 pass@5 with sequential refinement's 91.8."
+  },
+  {
+   "source": "Harness evolution",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "quote": "With unit tests available, harness evolution reached 75.8 average pass@1 against parallel sampling's 86.0, and 86.2 pass@5 against sequential refinement's 91.8.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states harness evolution reached 86.2 pass@5."
+  },
+  {
+   "source": "Claude Opus 4.6",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "Without unit-test feedback, average pass@1 was 68.2 initial, 72.3 parallel sampling, 69.3 sequential refinement, and 67.4 harness evolution across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports average pass@1 across Claude Opus 4.6 and other models."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "Without unit-test feedback, average pass@1 was 68.2 initial, 72.3 parallel sampling, 69.3 sequential refinement, and 67.4 harness evolution across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports average pass@1 across GPT-5.4 and other models."
+  },
+  {
+   "source": "GPT-5.4 mini",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "Without unit-test feedback, average pass@1 was 68.2 initial, 72.3 parallel sampling, 69.3 sequential refinement, and 67.4 harness evolution across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports average pass@1 across GPT-5.4 mini and other models."
+  },
+  {
+   "source": "Harness evolution",
+   "relation": "contrasts_with",
+   "target": "Parallel sampling",
+   "quote": "harness evolution still trailed (75.8 average pass@1 vs parallel sampling's 86.0",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets harness evolution against parallel sampling with vs."
+  },
+  {
+   "source": "Harness evolution",
+   "relation": "contrasts_with",
+   "target": "Sequential refinement",
+   "quote": "With unit tests available, harness evolution reached 75.8 average pass@1 against parallel sampling's 86.0, and 86.2 pass@5 against sequential refinement's 91.8.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets harness evolution against sequential refinement with against."
+  },
+  {
+   "source": "Meta agent",
+   "relation": "uses",
+   "target": "Middleware",
+   "quote": "The meta agent starts at the prompt layer, adding behavioral rules to the system prompt and long-term memory; when such advisory text plateaus, it escalates to runtime enforcement through middleware, including turn-budget trackers and finalization gates that block completion when deliverables are missing or unverified.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says meta agent escalates to runtime enforcement through middleware.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Harness evolution",
+    "relation": "evaluated_on",
+    "target": "Terminal-Bench 2.1",
+    "quote": "A 2026 arXiv preprint rebuilds the evaluation protocol for automatic agent-harness evolution under matched budgets and held-out tasks, and reports that on Terminal-Bench 2.1 the evolved harnesses do not consistently beat plain test-time scaling and barely transfer."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 11
+ },
+ "rejected_by_verifier": []
+}
