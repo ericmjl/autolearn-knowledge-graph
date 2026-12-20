@@ -510,6 +510,13 @@
   "publication": "NSFOCUS",
   "date": "2026-08-20"
  },
+ "an-agent-s-own-compaction-summary-is-untrusted-input": {
+  "title": "An agent's own compaction summary is untrusted input",
+  "url": "https://www.pk-sharma.com/briefing/compaction-summaries-are-untrusted-input",
+  "authors": "Parminder Kumar Sharma",
+  "publication": "P.K. Sharma",
+  "date": "2026-09-18"
+ },
  "an-architecture-for-auditing-agent-delegation-and-interactions": {
   "title": "An Architecture for Auditing Agent Delegation and Interactions",
   "url": "https://datatracker.ietf.org/doc/draft-kuehlewind-audit-architecture/01/",
