@@ -36813,6 +36813,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design.md"
+    },
+    {
+      "id": "raw-cheap-reward-hacking-detection",
+      "type": "RawArticle",
+      "label": "Cheap Reward Hacking Detection",
+      "title": "Cheap Reward Hacking Detection",
+      "url": "https://arxiv.org/html/2606.08893",
+      "hash_sha256": "b1e163c1a6f69b67",
+      "fetched_at": "2026-12-20T08:01:32Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/cheap-reward-hacking-detection.md",
+      "created_at": "2026-12-20T08:06:30Z"
+    },
+    {
+      "id": "notes-on-cheap-reward-hacking-detection",
+      "type": "SourceNote",
+      "label": "Notes on: Cheap Reward Hacking Detection",
+      "title": "Notes on: Cheap Reward Hacking Detection",
+      "raw": "cheap-reward-hacking-detection",
+      "url": "https://arxiv.org/html/2606.08893",
+      "created_at": "2026-12-20T08:02:00Z",
+      "updated_at": "2026-12-20T08:02:00Z",
+      "path": "source-notes/notes-on-cheap-reward-hacking-detection.md"
     }
   ],
   "edges": [
@@ -55957,6 +55981,132 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "agent-starts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-built-our-multi-agent-research-system",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-performance-drift-in-agent-systems",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-scaling-test-time-compute-for-llm-agents",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+      "target": "agent-starts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "false-success-needs-a-witness-the-agent-cannot-author",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "green-exit-codes-certify-nothing-so-verify-the-artifact",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -56640,6 +56790,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents",
       "target": "raw-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-cheap-reward-hacking-detection",
+      "target": "raw-cheap-reward-hacking-detection"
     },
     {
       "type": "SUMMARIZES",
@@ -67958,132 +68113,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
-      "target": "evolved-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
-      "target": "overfitting",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
-      "target": "harness-evolution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
-      "target": "agent-starts",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
-      "target": "agent-performance",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
-      "target": "test-time-scaling",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
-      "target": "unit-tests",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
-      "target": "agent-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-we-built-our-multi-agent-research-system",
-      "target": "agent-performance",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-performance-drift-in-agent-systems",
-      "target": "agent-performance",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-scaling-test-time-compute-for-llm-agents",
-      "target": "agent-performance",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
-      "target": "agent-performance",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
-      "target": "evolved-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
-      "target": "agent-starts",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
-      "target": "unit-tests",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
-      "target": "agent-performance",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "false-success-needs-a-witness-the-agent-cannot-author",
-      "target": "agent-performance",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "green-exit-codes-certify-nothing-so-verify-the-artifact",
-      "target": "agent-performance",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

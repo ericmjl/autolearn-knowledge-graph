@@ -176,6 +176,7 @@
 - [[notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks|Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading]]
 - [[notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models|Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models]]
 - [[notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer|Automatic Harness Evolution Fails to Beat Simple Test-Time Scaling · The Behavioral Layer]]
+- [[notes-on-cheap-reward-hacking-detection|Cheap Reward Hacking Detection]]
 
 ## Notes
 
