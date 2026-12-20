@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1050,
+ "completion_tokens": 585,
+ "reasoning_tokens": 393,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.3,
+ "completion_tokens_all": 585,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Scorable essay",
+   "relation": "proposed_by",
+   "target": "Ari Heljakka",
+   "verdict": "supported",
+   "reason": "Quote attributes the Scorable essay to Ari Heljakka."
+  },
+  {
+   "id": 1,
+   "source": "failure modes",
+   "relation": "depends_on",
+   "target": "production traces",
+   "verdict": "supported",
+   "reason": "Failure modes are derived from production traces."
+  },
+  {
+   "id": 2,
+   "source": "judge calibration drift",
+   "relation": "measured_by",
+   "target": "MCC",
+   "verdict": "supported",
+   "reason": "MCC is re-measured to track judge calibration drift."
+  },
+  {
+   "id": 3,
+   "source": "gate on significance and effect size",
+   "relation": "uses",
+   "target": "Welch's t-test",
+   "verdict": "supported",
+   "reason": "Gate uses a Welch's t-test on per-trace scores."
+  },
+  {
+   "id": 4,
+   "source": "gate on significance and effect size",
+   "relation": "uses",
+   "target": "Cohen's d",
+   "verdict": "supported",
+   "reason": "Gate also uses Cohen's d above the floor."
+  }
+ ]
+}

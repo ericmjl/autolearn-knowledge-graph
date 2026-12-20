@@ -1,0 +1,96 @@
+{
+ "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b9d15c33d5394e5b",
+ "extracted_at": "2026-12-20T07:16:44-05:00",
+ "prompt_tokens": 1476,
+ "completion_tokens": 3360,
+ "reasoning_tokens": 2856,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 100.2,
+ "completion_tokens_all": 3360,
+ "entities": [
+  {
+   "name": "provider refresh",
+   "type": "Concept",
+   "quote": "A provider refresh re-opens the severity-scaled MCC pass line"
+  },
+  {
+   "name": "severity-scaled MCC pass line",
+   "type": "Concept",
+   "quote": "A provider refresh re-opens the severity-scaled MCC pass line"
+  },
+  {
+   "name": "MCC",
+   "type": "Metric",
+   "quote": "re-measure MCC on every judge-model change"
+  },
+  {
+   "name": "judge-model change",
+   "type": "Concept",
+   "quote": "re-measure MCC on every judge-model change"
+  },
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "pin the judge by snapshot ID"
+  },
+  {
+   "name": "snapshot ID",
+   "type": "Concept",
+   "quote": "pin the judge by snapshot ID"
+  },
+  {
+   "name": "judge calibration",
+   "type": "Concept",
+   "quote": "judge calibration drifts with model updates"
+  },
+  {
+   "name": "statistical power",
+   "type": "Concept",
+   "quote": "The slice is sized by statistical power, not vibes"
+  },
+  {
+   "name": "calibration slice",
+   "type": "Concept",
+   "quote": "a power-sized calibration slice"
+  },
+  {
+   "name": "advisory downgrade",
+   "type": "Concept",
+   "quote": "an advisory downgrade on drift"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge-model change",
+   "relation": "measured_by",
+   "target": "MCC",
+   "quote": "re-measure MCC on every judge-model change",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to re-measure MCC on every judge-model change."
+  },
+  {
+   "source": "judge",
+   "relation": "uses",
+   "target": "snapshot ID",
+   "quote": "pin the judge by snapshot ID",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to pin the judge by snapshot ID.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

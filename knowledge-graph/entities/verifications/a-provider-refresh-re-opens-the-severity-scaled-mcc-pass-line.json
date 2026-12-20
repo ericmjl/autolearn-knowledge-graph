@@ -1,0 +1,30 @@
+{
+ "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 867,
+ "completion_tokens": 602,
+ "reasoning_tokens": 517,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.0,
+ "completion_tokens_all": 602,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge-model change",
+   "relation": "measured_by",
+   "target": "MCC",
+   "verdict": "supported",
+   "reason": "Quote says to re-measure MCC on every judge-model change."
+  },
+  {
+   "id": 1,
+   "source": "judge",
+   "relation": "uses",
+   "target": "snapshot ID",
+   "verdict": "supported",
+   "reason": "Quote says to pin the judge by snapshot ID."
+  }
+ ]
+}

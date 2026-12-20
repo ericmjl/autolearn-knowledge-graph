@@ -3492,6 +3492,96 @@
   "how": "alias"
  },
  {
+  "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+  "kind": "evergreen",
+  "surface": "provider refresh",
+  "type": "Concept",
+  "quote": "A provider refresh re-opens the severity-scaled MCC pass line",
+  "id": "provider-refresh",
+  "how": "alias"
+ },
+ {
+  "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+  "kind": "evergreen",
+  "surface": "severity-scaled MCC pass line",
+  "type": "Concept",
+  "quote": "A provider refresh re-opens the severity-scaled MCC pass line",
+  "id": "severity-scaled-mcc-pass-line",
+  "how": "new"
+ },
+ {
+  "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+  "kind": "evergreen",
+  "surface": "MCC",
+  "type": "Metric",
+  "quote": "re-measure MCC on every judge-model change",
+  "id": "mcc",
+  "how": "new"
+ },
+ {
+  "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+  "kind": "evergreen",
+  "surface": "judge-model change",
+  "type": "Concept",
+  "quote": "re-measure MCC on every judge-model change",
+  "id": "judge-model-change",
+  "how": "new"
+ },
+ {
+  "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+  "kind": "evergreen",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "pin the judge by snapshot ID",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+  "kind": "evergreen",
+  "surface": "snapshot ID",
+  "type": "Concept",
+  "quote": "pin the judge by snapshot ID",
+  "id": "snapshot-id",
+  "how": "alias"
+ },
+ {
+  "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+  "kind": "evergreen",
+  "surface": "judge calibration",
+  "type": "Concept",
+  "quote": "judge calibration drifts with model updates",
+  "id": "judge-calibration",
+  "how": "alias"
+ },
+ {
+  "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+  "kind": "evergreen",
+  "surface": "statistical power",
+  "type": "Concept",
+  "quote": "The slice is sized by statistical power, not vibes",
+  "id": "statistical-power",
+  "how": "new"
+ },
+ {
+  "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+  "kind": "evergreen",
+  "surface": "calibration slice",
+  "type": "Concept",
+  "quote": "a power-sized calibration slice",
+  "id": "calibration-slice",
+  "how": "new"
+ },
+ {
+  "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+  "kind": "evergreen",
+  "surface": "advisory downgrade",
+  "type": "Concept",
+  "quote": "an advisory downgrade on drift",
+  "id": "advisory-downgrade",
+  "how": "new"
+ },
+ {
   "note": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
   "kind": "evergreen",
   "surface": "public benchmark headline",
@@ -41121,6 +41211,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+  "kind": "source-note",
+  "surface": "Ari Heljakka",
+  "type": "Person",
+  "quote": "Ari Heljakka's Scorable essay argues for a production-grounded eval suite",
+  "id": "ari-heljakka",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+  "kind": "source-note",
+  "surface": "Scorable essay",
+  "type": "Paper",
+  "quote": "Ari Heljakka's Scorable essay argues for a production-grounded eval suite",
+  "id": "scorable-essay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+  "kind": "source-note",
+  "surface": "failure modes",
+  "type": "Concept",
+  "quote": "Derive failure modes from production traces first.",
+  "id": "failure-modes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+  "kind": "source-note",
+  "surface": "production traces",
+  "type": "Concept",
+  "quote": "Sample 50-100 production traces, tag every observable failure with two reviewers",
+  "id": "production-traces",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+  "kind": "source-note",
+  "surface": "MCC",
+  "type": "Metric",
+  "quote": "Calibrate every judge against human labels with MCC.",
+  "id": "mcc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+  "kind": "source-note",
+  "surface": "judge calibration drift",
+  "type": "Concept",
+  "quote": "Judge calibration drifts with judge-model changes.",
+  "id": "judge-calibration-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+  "kind": "source-note",
+  "surface": "gate on significance and effect size",
+  "type": "Concept",
+  "quote": "Gate on significance and effect size, not raw deltas.",
+  "id": "gate-on-significance-and-effect-size",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+  "kind": "source-note",
+  "surface": "Welch's t-test",
+  "type": "Method",
+  "quote": "A Welch's t-test on per-trace scores plus Cohen's d above the per-dimension floor",
+  "id": "welch-s-t-test",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+  "kind": "source-note",
+  "surface": "Cohen's d",
+  "type": "Metric",
+  "quote": "A Welch's t-test on per-trace scores plus Cohen's d above the per-dimension floor",
+  "id": "cohen-s-d",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
   "kind": "source-note",
   "surface": "AI R&D-relevant model capabilities",
@@ -74706,7 +74877,7 @@
   "type": "Organization",
   "quote": "Madrigal's quote: production failures feed back into LangSmith datasets automatically",
   "id": "madrigal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
@@ -120021,7 +120192,7 @@
   "type": "Concept",
   "quote": "A validation gate, not a trace read, is what turns a production failure into a calibrated eval case with a grading rubric attached.",
   "id": "validation-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
@@ -120057,7 +120228,7 @@
   "type": "Concept",
   "quote": "A validation gate, not a trace read, is what turns a production failure into a calibrated eval case with a grading rubric attached.",
   "id": "calibrated-eval-case",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
@@ -120075,7 +120246,7 @@
   "type": "Metric",
   "quote": "the rejection rate per gate can be tracked across sprint cycles",
   "id": "rejection-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
@@ -120084,7 +120255,7 @@
   "type": "Metric",
   "quote": "watch the override rate against the judge verdict",
   "id": "override-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
@@ -120102,7 +120273,7 @@
   "type": "Concept",
   "quote": "Madrigal's \"Failures as Eval Suites\" Pattern and How Flow Already Provides the Infrastructure",
   "id": "failures-as-eval-suites",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
@@ -120111,7 +120282,7 @@
   "type": "Concept",
   "quote": "Human overrides carry a third signal: a person who accepts something the AI rejected shows that a criterion is wrong or too strict.",
   "id": "human-overrides",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
@@ -120120,7 +120291,7 @@
   "type": "Concept",
   "quote": "In the Flow source, a rejection arrives as structured JSON: the failing rule or schema, the field name, the computed totals, and, when AI Judge is enabled, per-criterion verdicts with confidence scores and reasoning.",
   "id": "structured-json",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",

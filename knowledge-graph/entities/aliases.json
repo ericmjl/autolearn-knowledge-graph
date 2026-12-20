@@ -51896,6 +51896,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "severity-scaled-mcc-pass-line": {
+   "name": "severity-scaled MCC pass line",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcc": {
+   "name": "MCC",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-model-change": {
+   "name": "judge-model change",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "statistical-power": {
+   "name": "statistical power",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-slice": {
+   "name": "calibration slice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "advisory-downgrade": {
+   "name": "advisory downgrade",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scorable-essay": {
+   "name": "Scorable essay",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-calibration-drift": {
+   "name": "judge calibration drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gate-on-significance-and-effect-size": {
+   "name": "gate on significance and effect size",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "welch-s-t-test": {
+   "name": "Welch's t-test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -78301,6 +78361,46 @@
    "string": 0.811,
    "cosine": 0.918,
    "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge-model change",
+   "b": "judge-side change",
+   "b_id": "judge-side-change",
+   "string": 0.857,
+   "cosine": 0.832,
+   "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "statistical power",
+   "b": "statistical trial",
+   "b_id": "statistical-trial",
+   "string": 0.765,
+   "cosine": 0.757,
+   "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibration slice",
+   "b": "calibration samples",
+   "b_id": "calibration-samples",
+   "string": 0.857,
+   "cosine": 0.845,
+   "note": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge calibration drift",
+   "b": "Calibration drift",
+   "b_id": "calibration-drift",
+   "string": 0.85,
+   "cosine": 0.901,
+   "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "64320f0565f6690c",
+ "extracted_at": "2026-12-20T07:17:14-05:00",
+ "prompt_tokens": 1751,
+ "completion_tokens": 4763,
+ "reasoning_tokens": 3884,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 129.7,
+ "completion_tokens_all": 4763,
+ "entities": [
+  {
+   "name": "Ari Heljakka",
+   "type": "Person",
+   "quote": "Ari Heljakka's Scorable essay argues for a production-grounded eval suite"
+  },
+  {
+   "name": "Scorable essay",
+   "type": "Paper",
+   "quote": "Ari Heljakka's Scorable essay argues for a production-grounded eval suite"
+  },
+  {
+   "name": "failure modes",
+   "type": "Concept",
+   "quote": "Derive failure modes from production traces first."
+  },
+  {
+   "name": "production traces",
+   "type": "Concept",
+   "quote": "Sample 50-100 production traces, tag every observable failure with two reviewers"
+  },
+  {
+   "name": "MCC",
+   "type": "Metric",
+   "quote": "Calibrate every judge against human labels with MCC."
+  },
+  {
+   "name": "judge calibration drift",
+   "type": "Concept",
+   "quote": "Judge calibration drifts with judge-model changes."
+  },
+  {
+   "name": "gate on significance and effect size",
+   "type": "Concept",
+   "quote": "Gate on significance and effect size, not raw deltas."
+  },
+  {
+   "name": "Welch's t-test",
+   "type": "Method",
+   "quote": "A Welch's t-test on per-trace scores plus Cohen's d above the per-dimension floor"
+  },
+  {
+   "name": "Cohen's d",
+   "type": "Metric",
+   "quote": "A Welch's t-test on per-trace scores plus Cohen's d above the per-dimension floor"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Scorable essay",
+   "relation": "proposed_by",
+   "target": "Ari Heljakka",
+   "quote": "Ari Heljakka's Scorable essay argues for a production-grounded eval suite",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the Scorable essay to Ari Heljakka."
+  },
+  {
+   "source": "failure modes",
+   "relation": "depends_on",
+   "target": "production traces",
+   "quote": "Derive failure modes from production traces first.",
+   "verifier": "supported",
+   "verifier_reason": "Failure modes are derived from production traces."
+  },
+  {
+   "source": "judge calibration drift",
+   "relation": "measured_by",
+   "target": "MCC",
+   "quote": "Judge calibration drifts with judge-model changes. A new checkpoint from the judge provider can shift alignment overnight. Re-measure MCC on every judge-model change",
+   "verifier": "supported",
+   "verifier_reason": "MCC is re-measured to track judge calibration drift."
+  },
+  {
+   "source": "gate on significance and effect size",
+   "relation": "uses",
+   "target": "Welch's t-test",
+   "quote": "Gate on significance and effect size, not raw deltas. A Welch's t-test on per-trace scores plus Cohen's d above the per-dimension floor",
+   "verifier": "supported",
+   "verifier_reason": "Gate uses a Welch's t-test on per-trace scores.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Scorable essay",
+    "relation": "uses",
+    "target": "MCC",
+    "quote": "Ari Heljakka's Scorable essay argues for a production-grounded eval suite with five invariants: failure-mode taxonomy from production traces, the lightest evaluator that clears the gate, MCC-calibrated judges, versioned artifacts, and offline/online execution sharing one evaluator set."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "gate on significance and effect size",
+   "relation": "uses",
+   "target": "Cohen's d",
+   "quote": "Gate on significance and effect size, not raw deltas. A Welch's t-test on per-trace scores plus Cohen's d above the per-dimension floor",
+   "verifier": "supported",
+   "verifier_reason": "Gate also uses Cohen's d above the floor.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}
