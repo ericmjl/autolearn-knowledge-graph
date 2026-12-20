@@ -38036,7 +38036,9 @@
   "contamination-check": {
    "name": "contamination check",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "contamination checks"
+   ],
    "status": "auto"
   },
   "cleanliness-certificate": {
@@ -51482,7 +51484,9 @@
   "golden-eval-set": {
    "name": "golden eval set",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "golden eval sets"
+   ],
    "status": "auto"
   },
   "anti-goodhart-purge": {
@@ -52228,6 +52232,84 @@
   "reader-context": {
    "name": "reader context",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-baselining": {
+   "name": "re-baselining",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "erosion": {
+   "name": "erosion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-leakage": {
+   "name": "prompt leakage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cherry-picked-composition": {
+   "name": "cherry-picked composition",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "label-schema-ossification": {
+   "name": "label schema ossification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "score-ceiling-creep": {
+   "name": "score ceiling creep",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-holdout": {
+   "name": "fixed holdout",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-distribution-divergence": {
+   "name": "embedding distribution divergence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-mode-coverage-gaps": {
+   "name": "failure mode coverage gaps",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expiry-tagging": {
+   "name": "expiry tagging",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-sampling": {
+   "name": "production sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "versioned-splits": {
+   "name": "versioned splits",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trigger-based-maintenance": {
+   "name": "trigger-based maintenance",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -78875,6 +78957,36 @@
    "string": 0.8,
    "cosine": 0.753,
    "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-baselining",
+   "b": "auto re-baselining",
+   "b_id": "auto-re-baselining",
+   "string": 0.839,
+   "cosine": 0.918,
+   "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "production sampling",
+   "b": "production logs",
+   "b_id": "production-logs",
+   "string": 0.788,
+   "cosine": 0.771,
+   "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "versioned splits",
+   "b": "versioned suite",
+   "b_id": "versioned-suite",
+   "string": 0.867,
+   "cosine": 0.803,
+   "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,136 @@
+{
+ "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "37c96c7a5b084e7f",
+ "extracted_at": "2026-12-20T11:24:00-05:00",
+ "prompt_tokens": 1581,
+ "completion_tokens": 8652,
+ "reasoning_tokens": 7765,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 400.2,
+ "completion_tokens_all": 20652,
+ "entities": [
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "A decayed golden set answers the wrong question."
+  },
+  {
+   "name": "eval set",
+   "type": "Concept",
+   "quote": "nothing can be compared until the eval set is re-basedlined and re-scored against the current distribution"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "A pass rate that climbs toward 90% while users complain says the eval has stopped measuring reality"
+  },
+  {
+   "name": "re-baselining",
+   "type": "Method",
+   "quote": "The fix is re-baselining, not more examples."
+  },
+  {
+   "name": "erosion",
+   "type": "Concept",
+   "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification"
+  },
+  {
+   "name": "prompt leakage",
+   "type": "Concept",
+   "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification"
+  },
+  {
+   "name": "cherry-picked composition",
+   "type": "Concept",
+   "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification"
+  },
+  {
+   "name": "label schema ossification",
+   "type": "Concept",
+   "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification"
+  },
+  {
+   "name": "score ceiling creep",
+   "type": "Concept",
+   "quote": "score ceiling creep is the earliest visible signal of the three"
+  },
+  {
+   "name": "drift gate",
+   "type": "Concept",
+   "quote": "the drift gate exits non-zero before scoring"
+  },
+  {
+   "name": "fixed holdout",
+   "type": "Concept",
+   "quote": "A fixed holdout never touched for iteration, refreshed from the rotation pool on a scheduled cadence"
+  }
+ ],
+ "relations": [
+  {
+   "source": "prompt leakage",
+   "relation": "part_of",
+   "target": "erosion",
+   "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification",
+   "verifier": "supported",
+   "verifier_reason": "Quote says erosion runs through prompt leakage."
+  },
+  {
+   "source": "cherry-picked composition",
+   "relation": "part_of",
+   "target": "erosion",
+   "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification",
+   "verifier": "supported",
+   "verifier_reason": "Quote says erosion runs through cherry-picked composition."
+  },
+  {
+   "source": "label schema ossification",
+   "relation": "part_of",
+   "target": "erosion",
+   "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification",
+   "verifier": "supported",
+   "verifier_reason": "Quote says erosion runs through label schema ossification."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "embedding divergence",
+    "type": "Metric",
+    "quote": "a weekly embedding-divergence check against the prior week's production sample"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "eval set",
+    "relation": "depends_on",
+    "target": "re-baselining",
+    "quote": "nothing can be compared until the eval set is re-basedlined and re-scored against the current distribution"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "golden set",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "quote": "A decayed golden set answers the wrong question. A pass rate that climbs toward 90% while users complain says the eval has stopped measuring reality",
+   "verifier": "co_mention",
+   "verifier_reason": "Pass rate is mentioned as an eval signal, not as measuring the golden set."
+  }
+ ]
+}

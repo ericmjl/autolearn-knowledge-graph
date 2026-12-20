@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 977,
+ "completion_tokens": 432,
+ "reasoning_tokens": 302,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.2,
+ "completion_tokens_all": 432,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "embedding distribution divergence",
+   "relation": "uses",
+   "target": "Jensen-Shannon divergence",
+   "verdict": "supported",
+   "reason": "Quote says to compute Jensen-Shannon divergence as the staleness check."
+  },
+  {
+   "id": 1,
+   "source": "production sampling",
+   "relation": "uses",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Quote says the sampling job scores queries with the LLM judge."
+  },
+  {
+   "id": 2,
+   "source": "score ceiling creep",
+   "relation": "part_of",
+   "target": "golden eval sets",
+   "verdict": "co_mention",
+   "reason": "Score ceiling creep is a staleness signal, not a component of golden eval sets."
+  }
+ ]
+}

@@ -945,6 +945,105 @@
   "how": "alias"
  },
  {
+  "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "A decayed golden set answers the wrong question.",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+  "kind": "evergreen",
+  "surface": "eval set",
+  "type": "Concept",
+  "quote": "nothing can be compared until the eval set is re-basedlined and re-scored against the current distribution",
+  "id": "eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+  "kind": "evergreen",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "A pass rate that climbs toward 90% while users complain says the eval has stopped measuring reality",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+  "kind": "evergreen",
+  "surface": "re-baselining",
+  "type": "Method",
+  "quote": "The fix is re-baselining, not more examples.",
+  "id": "re-baselining",
+  "how": "new"
+ },
+ {
+  "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+  "kind": "evergreen",
+  "surface": "erosion",
+  "type": "Concept",
+  "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification",
+  "id": "erosion",
+  "how": "new"
+ },
+ {
+  "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+  "kind": "evergreen",
+  "surface": "prompt leakage",
+  "type": "Concept",
+  "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification",
+  "id": "prompt-leakage",
+  "how": "new"
+ },
+ {
+  "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+  "kind": "evergreen",
+  "surface": "cherry-picked composition",
+  "type": "Concept",
+  "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification",
+  "id": "cherry-picked-composition",
+  "how": "new"
+ },
+ {
+  "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+  "kind": "evergreen",
+  "surface": "label schema ossification",
+  "type": "Concept",
+  "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification",
+  "id": "label-schema-ossification",
+  "how": "new"
+ },
+ {
+  "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+  "kind": "evergreen",
+  "surface": "score ceiling creep",
+  "type": "Concept",
+  "quote": "score ceiling creep is the earliest visible signal of the three",
+  "id": "score-ceiling-creep",
+  "how": "new"
+ },
+ {
+  "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+  "kind": "evergreen",
+  "surface": "drift gate",
+  "type": "Concept",
+  "quote": "the drift gate exits non-zero before scoring",
+  "id": "drift-gate",
+  "how": "alias"
+ },
+ {
+  "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+  "kind": "evergreen",
+  "surface": "fixed holdout",
+  "type": "Concept",
+  "quote": "A fixed holdout never touched for iteration, refreshed from the rotation pool on a scheduled cadence",
+  "id": "fixed-holdout",
+  "how": "new"
+ },
+ {
   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
   "kind": "evergreen",
   "surface": "reward hacking",
@@ -80988,7 +81087,7 @@
   "type": "Method",
   "quote": "PAGE-RAG is a provenance-aware evidence promotion method for multi-hop RAG.",
   "id": "page-rag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
@@ -81006,7 +81105,7 @@
   "type": "Concept",
   "quote": "It builds a query-local graph over retrieved candidates",
   "id": "query-local-graph",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
@@ -81015,7 +81114,7 @@
   "type": "Concept",
   "quote": "treats each connection as a support hypothesis rather than support itself",
   "id": "support-hypothesis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
@@ -81024,7 +81123,7 @@
   "type": "Method",
   "quote": "then applies minimal sufficient selection to promote supporting facts into a compact reader context",
   "id": "minimal-sufficient-selection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
@@ -81033,7 +81132,7 @@
   "type": "Concept",
   "quote": "promote supporting facts into a compact reader context",
   "id": "compact-reader-context",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
@@ -81042,7 +81141,7 @@
   "type": "Concept",
   "quote": "identifying the failure mode as a connectivity-support gap",
   "id": "connectivity-support-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
@@ -81051,7 +81150,7 @@
   "type": "Metric",
   "quote": "PAGE-RAG improves support F1 and answer F1 by 10.4 and 3.3 points",
   "id": "support-f1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
@@ -81069,7 +81168,7 @@
   "type": "Tool",
   "quote": "on a weighted average over a strong retriever",
   "id": "strong-retriever",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
@@ -93768,6 +93867,114 @@
   "type": "Paper",
   "quote": "The article cites Hamel Husain's 2025 survey, Braintrust report, and practitioner interviews",
   "id": "braintrust-report",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+  "kind": "source-note",
+  "surface": "golden eval sets",
+  "type": "Concept",
+  "quote": "The source argues that golden eval sets decay quietly rather than failing loudly",
+  "id": "golden-eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+  "kind": "source-note",
+  "surface": "score ceiling creep",
+  "type": "Concept",
+  "quote": "Score ceiling creep is the earliest warning signal.",
+  "id": "score-ceiling-creep",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+  "kind": "source-note",
+  "surface": "embedding distribution divergence",
+  "type": "Concept",
+  "quote": "Embedding distribution divergence is the more rigorous staleness check.",
+  "id": "embedding-distribution-divergence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+  "kind": "source-note",
+  "surface": "judge calibration drift",
+  "type": "Concept",
+  "quote": "Judge calibration drift is detected by re-scoring 50 cases with a domain expert.",
+  "id": "judge-calibration-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+  "kind": "source-note",
+  "surface": "failure mode coverage gaps",
+  "type": "Concept",
+  "quote": "Failure mode coverage gaps are the most actionable signal.",
+  "id": "failure-mode-coverage-gaps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+  "kind": "source-note",
+  "surface": "expiry tagging",
+  "type": "Method",
+  "quote": "Expiry tagging and production sampling keep the set honest.",
+  "id": "expiry-tagging",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+  "kind": "source-note",
+  "surface": "production sampling",
+  "type": "Method",
+  "quote": "A daily production sampling job pulls 50 random queries, scores them with the LLM judge",
+  "id": "production-sampling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+  "kind": "source-note",
+  "surface": "contamination checks",
+  "type": "Method",
+  "quote": "Contamination checks and versioned splits prevent silent corruption.",
+  "id": "contamination-check",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+  "kind": "source-note",
+  "surface": "versioned splits",
+  "type": "Method",
+  "quote": "Contamination checks and versioned splits prevent silent corruption.",
+  "id": "versioned-splits",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+  "kind": "source-note",
+  "surface": "trigger-based maintenance",
+  "type": "Method",
+  "quote": "Trigger-based maintenance beats fixed schedules.",
+  "id": "trigger-based-maintenance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+  "kind": "source-note",
+  "surface": "Jensen-Shannon divergence",
+  "type": "Metric",
+  "quote": "then compute Jensen-Shannon divergence or plot clusters",
+  "id": "jensen-shannon-divergence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Tool",
+  "quote": "scores them with the LLM judge",
+  "id": "llm-as-a-judge",
   "how": "alias"
  },
  {
@@ -110076,7 +110283,7 @@
   "type": "Method",
   "quote": "Provenance-aware graph promotion closes the connectivity-support gap that fixed-budget assembly leaves open.",
   "id": "provenance-aware-graph-promotion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
@@ -110085,7 +110292,7 @@
   "type": "Concept",
   "quote": "that fixed-budget assembly leaves open",
   "id": "fixed-budget-assembly",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
@@ -110112,7 +110319,7 @@
   "type": "Method",
   "quote": "the promotion pass lifts support F1 by 10.4 points and answer F1 by 3.3 points on a weighted average over a strong retriever across three multi-hop QA benchmarks",
   "id": "promotion-pass",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
@@ -110139,7 +110346,7 @@
   "type": "Dataset",
   "quote": "across three multi-hop QA benchmarks",
   "id": "multi-hop-qa-benchmarks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
@@ -110148,7 +110355,7 @@
   "type": "Concept",
   "quote": "the promotion pass shrinks the reader context by keeping only provenance-backed paths",
   "id": "provenance-backed-paths",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
@@ -110157,7 +110364,7 @@
   "type": "Concept",
   "quote": "promotes the supporting facts into a compact reader context",
   "id": "reader-context",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",

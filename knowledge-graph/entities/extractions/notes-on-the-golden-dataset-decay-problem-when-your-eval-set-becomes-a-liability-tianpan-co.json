@@ -1,0 +1,116 @@
+{
+ "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b606d3fde626549c",
+ "extracted_at": "2026-12-20T11:22:33-05:00",
+ "prompt_tokens": 1790,
+ "completion_tokens": 4762,
+ "reasoning_tokens": 4013,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 312.6,
+ "completion_tokens_all": 16762,
+ "entities": [
+  {
+   "name": "golden eval sets",
+   "type": "Concept",
+   "quote": "The source argues that golden eval sets decay quietly rather than failing loudly"
+  },
+  {
+   "name": "score ceiling creep",
+   "type": "Concept",
+   "quote": "Score ceiling creep is the earliest warning signal."
+  },
+  {
+   "name": "embedding distribution divergence",
+   "type": "Concept",
+   "quote": "Embedding distribution divergence is the more rigorous staleness check."
+  },
+  {
+   "name": "judge calibration drift",
+   "type": "Concept",
+   "quote": "Judge calibration drift is detected by re-scoring 50 cases with a domain expert."
+  },
+  {
+   "name": "failure mode coverage gaps",
+   "type": "Concept",
+   "quote": "Failure mode coverage gaps are the most actionable signal."
+  },
+  {
+   "name": "expiry tagging",
+   "type": "Method",
+   "quote": "Expiry tagging and production sampling keep the set honest."
+  },
+  {
+   "name": "production sampling",
+   "type": "Method",
+   "quote": "A daily production sampling job pulls 50 random queries, scores them with the LLM judge"
+  },
+  {
+   "name": "contamination checks",
+   "type": "Method",
+   "quote": "Contamination checks and versioned splits prevent silent corruption."
+  },
+  {
+   "name": "versioned splits",
+   "type": "Method",
+   "quote": "Contamination checks and versioned splits prevent silent corruption."
+  },
+  {
+   "name": "trigger-based maintenance",
+   "type": "Method",
+   "quote": "Trigger-based maintenance beats fixed schedules."
+  },
+  {
+   "name": "Jensen-Shannon divergence",
+   "type": "Metric",
+   "quote": "then compute Jensen-Shannon divergence or plot clusters"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Tool",
+   "quote": "scores them with the LLM judge"
+  }
+ ],
+ "relations": [
+  {
+   "source": "production sampling",
+   "relation": "uses",
+   "target": "LLM judge",
+   "quote": "A daily production sampling job pulls 50 random queries, scores them with the LLM judge, and flags uncertain cases to a review queue.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the sampling job scores queries with the LLM judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "embedding distribution divergence",
+   "relation": "uses",
+   "target": "Jensen-Shannon divergence",
+   "quote": "Embedding distribution divergence is the more rigorous staleness check. Embed the golden eval examples and embed a random sample of recent production queries, then compute Jensen-Shannon divergence or plot clusters.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to compute Jensen-Shannon divergence as the staleness check.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "score ceiling creep",
+   "relation": "part_of",
+   "target": "golden eval sets",
+   "quote": "golden eval sets decay quietly rather than failing loudly, through prompt leakage, cherry-picked composition, and label schema ossification. It describes the signals that surface staleness (score ceiling creep",
+   "verifier": "co_mention",
+   "verifier_reason": "Score ceiling creep is a staleness signal, not a component of golden eval sets."
+  }
+ ]
+}

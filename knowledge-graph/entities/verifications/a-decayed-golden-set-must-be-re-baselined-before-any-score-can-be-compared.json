@@ -1,0 +1,46 @@
+{
+ "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 979,
+ "completion_tokens": 538,
+ "reasoning_tokens": 381,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.8,
+ "completion_tokens_all": 538,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "golden set",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "co_mention",
+   "reason": "Pass rate is mentioned as an eval signal, not as measuring the golden set."
+  },
+  {
+   "id": 1,
+   "source": "prompt leakage",
+   "relation": "part_of",
+   "target": "erosion",
+   "verdict": "supported",
+   "reason": "Quote says erosion runs through prompt leakage."
+  },
+  {
+   "id": 2,
+   "source": "cherry-picked composition",
+   "relation": "part_of",
+   "target": "erosion",
+   "verdict": "supported",
+   "reason": "Quote says erosion runs through cherry-picked composition."
+  },
+  {
+   "id": 3,
+   "source": "label schema ossification",
+   "relation": "part_of",
+   "target": "erosion",
+   "verdict": "supported",
+   "reason": "Quote says erosion runs through label schema ossification."
+  }
+ ]
+}
