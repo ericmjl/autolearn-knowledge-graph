@@ -93,6 +93,7 @@
 - [[notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi|Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems]]
 - [[notes-on-model-routing-sounds-simple-until-production-proves-otherwise|Model Routing Sounds Simple Until Production Proves Otherwise]]
 - [[notes-on-gorilla-large-language-model-connected-with-massive-apis|🦍 Gorilla: Large Language Model Connected with Massive APIs]]
+- [[notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks|When Coordination Is Avoidable: A Monotonicity Analysis of Organizational Tasks]]
 
 ## Notes
 
@@ -157,6 +158,7 @@
 - [[environment-grounded-lookahead-distills-search-into-foresight|Environment-grounded lookahead distills search into foresight]]
 - [[delegation-breaks-the-single-chain-action-baseline|Delegation breaks the single-chain action baseline]]
 - [[escalation-rate-is-the-canary-that-exposes-a-stale-routing-split|Escalation rate is the canary that exposes a stale routing split]]
+- [[a-task-s-monotonicity-decides-whether-coordination-is-needed|A task's monotonicity decides whether coordination is needed]]
 
 ## Open questions
 

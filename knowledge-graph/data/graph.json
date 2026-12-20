@@ -36633,6 +36633,54 @@
       "created_at": "2026-12-20T04:02:12Z",
       "updated_at": "2026-12-20T04:02:12Z",
       "path": "source-notes/notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f.md"
+    },
+    {
+      "id": "raw-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+      "type": "RawArticle",
+      "label": "When Coordination Is Avoidable: A Monotonicity Analysis of Organizational Tasks",
+      "title": "When Coordination Is Avoidable: A Monotonicity Analysis of Organizational Tasks",
+      "url": "https://arxiv.org/html/2602.18673",
+      "hash_sha256": "06d98acbbecc0d0b",
+      "fetched_at": "2026-12-20T05:01:33Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks.md",
+      "created_at": "2026-12-20T05:13:51Z"
+    },
+    {
+      "id": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+      "type": "SourceNote",
+      "label": "Notes on: When Coordination Is Avoidable: A Monotonicity Analysis of Organizational Tasks",
+      "title": "Notes on: When Coordination Is Avoidable: A Monotonicity Analysis of Organizational Tasks",
+      "raw": "when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+      "url": "https://arxiv.org/html/2602.18673",
+      "created_at": "2026-12-20T05:02:30Z",
+      "updated_at": "2026-12-20T05:02:30Z",
+      "path": "source-notes/notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks.md"
+    },
+    {
+      "id": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+      "type": "EvergreenNote",
+      "label": "A task's monotonicity decides whether coordination is needed",
+      "title": "A task's monotonicity decides whether coordination is needed",
+      "slug": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+      "inputs": [
+        "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+        "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2602.18673",
+        "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2407.01502",
+        "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/"
+      ],
+      "created_at": "2026-12-20T05:10:34Z",
+      "updated_at": "2026-12-20T05:10:34Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-task-s-monotonicity-decides-whether-coordination-is-needed.md"
     }
   ],
   "edges": [
@@ -55651,6 +55699,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "four-rot-modes-hide-underneath-the-green",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -58662,6 +58787,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+      "target": "raw-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-when-debate-amplifies-risk-social-bias-vulnerabilities-in-multi-agent-safety",
       "target": "raw-when-debate-amplifies-risk-social-bias-vulnerabilities-in-multi-agent-safety"
     },
@@ -59629,6 +59759,16 @@
       "type": "SYNTHESIZES",
       "source": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
       "target": "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+      "target": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+      "target": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays"
     },
     {
       "type": "SYNTHESIZES",
@@ -67610,78 +67750,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
-      "target": "like-code",
+      "source": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+      "target": "multi-agent-coordination",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
-      "target": "like-code",
+      "source": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+      "target": "coordination-helps",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
-      "target": "like-code",
+      "source": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+      "target": "single-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
-      "target": "like-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
-      "target": "like-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
-      "target": "overfitting",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co",
-      "target": "like-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
-      "target": "like-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
-      "target": "like-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "four-rot-modes-hide-underneath-the-green",
-      "target": "like-code",
+      "source": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+      "target": "agent-count",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
