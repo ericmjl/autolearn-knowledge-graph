@@ -37531,6 +37531,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/golden-sets-age-through-three-drifts-the-re-measured-tolerance-must-refresh.md"
+    },
+    {
+      "id": "raw-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+      "type": "RawArticle",
+      "label": "GitHub - jdanzig/model-regression-detection: CI gate that catches LLM quality regressions. Judge validated against human labels, bootstrap significance so it doesn't fire on noise. Caught a real prompt change making answers worse and blocked the merge.",
+      "title": "GitHub - jdanzig/model-regression-detection: CI gate that catches LLM quality regressions. Judge validated against human labels, bootstrap significance so it doesn't fire on noise. Caught a real prompt change making answers worse and blocked the merge.",
+      "url": "https://github.com/jdanzig/model-regression-detection",
+      "hash_sha256": "488cdb61d416d0b9",
+      "fetched_at": "2026-12-20T21:02:28Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions.md",
+      "created_at": "2026-12-20T21:12:55Z"
+    },
+    {
+      "id": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - jdanzig/model-regression-detection: CI gate that catches LLM quality regressions. Judge validated against human labels, bootstrap significance so it doesn't fire on noise. Caught a real prompt change making answers worse and blocked the merge.",
+      "title": "Notes on: GitHub - jdanzig/model-regression-detection: CI gate that catches LLM quality regressions. Judge validated against human labels, bootstrap significance so it doesn't fire on noise. Caught a real prompt change making answers worse and blocked the merge.",
+      "raw": "github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+      "url": "https://github.com/jdanzig/model-regression-detection",
+      "created_at": "2026-12-20T21:03:01Z",
+      "updated_at": "2026-12-20T21:03:01Z",
+      "path": "source-notes/notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions.md"
+    },
+    {
+      "id": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+      "type": "EvergreenNote",
+      "label": "A regression gate blocks an LLM change only when the paired drop clears a bootstrap bound",
+      "title": "A regression gate blocks an LLM change only when the paired drop clears a bootstrap bound",
+      "slug": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+      "inputs": [
+        "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+        "claim-level-judges-need-repeated-re-validation-not-one-time-calibration"
+      ],
+      "provenance_urls": [
+        "https://github.com/jdanzig/model-regression-detection",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-20T21:09:29Z",
+      "updated_at": "2026-12-20T21:09:29Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound.md"
     }
   ],
   "edges": [
@@ -58431,6 +58479,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+      "target": "raw-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
       "target": "raw-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference"
     },
@@ -61178,6 +61231,16 @@
       "target": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
       "why": "A builds on B\u2019s shortlist-not-verdict point by adding the internal gate machinery, grader design, error analysis, and operational metrics.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+      "target": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+      "target": "claim-level-judges-need-repeated-re-validation-not-one-time-calibration"
     },
     {
       "type": "SYNTHESIZES",
@@ -69421,6 +69484,13 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
