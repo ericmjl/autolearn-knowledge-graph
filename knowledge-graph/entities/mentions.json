@@ -2274,7 +2274,7 @@
   "type": "Concept",
   "quote": "a held-out golden set scored monthly with the same judge version isolates judge drift from application drift",
   "id": "application-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
@@ -2292,7 +2292,7 @@
   "type": "Method",
   "quote": "a hand re-check of 100 to 200 examples quarterly re-verifies judge-vs-human agreement against the human-labeled standard",
   "id": "hand-re-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
@@ -2301,7 +2301,7 @@
   "type": "Method",
   "quote": "a weekly sample of 20 production outputs catches failure modes the scorecard never shows",
   "id": "weekly-sample",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
@@ -2319,7 +2319,7 @@
   "type": "Method",
   "quote": "Run the monthly 50-example rescore, the quarterly hand re-check, and the weekly production sample as standing jobs",
   "id": "monthly-50-example-rescore",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
@@ -64869,7 +64869,7 @@
   "type": "Concept",
   "quote": "classical LLM metrics vs. LLM-judge metrics",
   "id": "classical-llm-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
@@ -64878,7 +64878,7 @@
   "type": "Concept",
   "quote": "classical LLM metrics vs. LLM-judge metrics",
   "id": "llm-judge-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
@@ -64896,7 +64896,7 @@
   "type": "Organization",
   "quote": "Scorable's Ari Heljakka lays out the case for treating a calibrated LLM-as-judge as the production gate",
   "id": "scorable",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
@@ -64914,7 +64914,7 @@
   "type": "Concept",
   "quote": "classical metrics (ROUGE, BERTScore, F1) only measure surface form, while only a judge reads the output the way a reviewer would",
   "id": "classical-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
@@ -64977,7 +64977,7 @@
   "type": "Metric",
   "quote": "Lexical metrics (BLEU, ROUGE) penalise valid paraphrases",
   "id": "rouge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
@@ -65031,7 +65031,7 @@
   "type": "Method",
   "quote": "Let an automated calibration loop tune the judge prompt, few-shot examples, and threshold until agreement clears a floor you set (e.g. kappa > 0.8 or 0.85).",
   "id": "automated-calibration-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
@@ -65058,7 +65058,7 @@
   "type": "Concept",
   "quote": "(malformed JSON, missing citations, banned phrases)",
   "id": "malformed-json",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
@@ -65067,7 +65067,7 @@
   "type": "Concept",
   "quote": "(malformed JSON, missing citations, banned phrases)",
   "id": "missing-citations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
@@ -65076,7 +65076,7 @@
   "type": "Concept",
   "quote": "(malformed JSON, missing citations, banned phrases)",
   "id": "banned-phrases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-regression-test-self-evolving-ai-agent-edits",
@@ -74697,6 +74697,60 @@
   "type": "Organization",
   "quote": "A Writer, Inc. white paper defines an Autonomy Index as the proportion of task steps completed without human intervention",
   "id": "writer-inc.",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+  "kind": "source-note",
+  "surface": "Madrigal",
+  "type": "Organization",
+  "quote": "Madrigal's quote: production failures feed back into LangSmith datasets automatically",
+  "id": "madrigal",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+  "kind": "source-note",
+  "surface": "Flow",
+  "type": "Tool",
+  "quote": "Flow complements the trace-based approach with deterministic schema and business-rule validation before the LLM judge runs",
+  "id": "flow-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+  "kind": "source-note",
+  "surface": "LangSmith",
+  "type": "Tool",
+  "quote": "production failures feed back into LangSmith datasets automatically",
+  "id": "langsmith",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+  "kind": "source-note",
+  "surface": "AI Judge",
+  "type": "Tool",
+  "quote": "Flow runs schema and business-rule checks (e.g. amount > 0, total must equal the sum of line item amounts) before AI Judge fires",
+  "id": "ai-judges",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+  "kind": "source-note",
+  "surface": "eval datasets",
+  "type": "Concept",
+  "quote": "failures feeding back into eval datasets",
+  "id": "eval-datasets",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+  "kind": "source-note",
+  "surface": "traces",
+  "type": "Concept",
+  "quote": "LangSmith traces show the reasoning chain",
+  "id": "trace",
   "how": "alias"
  },
  {
@@ -119959,6 +120013,114 @@
   "quote": "the reference-free judge caught only 5 of 13",
   "id": "reference-free-judge",
   "how": "alias"
+ },
+ {
+  "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+  "kind": "evergreen",
+  "surface": "validation gate",
+  "type": "Concept",
+  "quote": "A validation gate, not a trace read, is what turns a production failure into a calibrated eval case with a grading rubric attached.",
+  "id": "validation-gate",
+  "how": "new"
+ },
+ {
+  "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+  "kind": "evergreen",
+  "surface": "Flow",
+  "type": "Tool",
+  "quote": "In the Flow source, a rejection arrives as structured JSON: the failing rule or schema, the field name, the computed totals, and, when AI Judge is enabled, per-criterion verdicts with confidence scores and reasoning.",
+  "id": "flow-agent",
+  "how": "alias"
+ },
+ {
+  "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+  "kind": "evergreen",
+  "surface": "AI Judge",
+  "type": "Tool",
+  "quote": "when AI Judge is enabled, per-criterion verdicts with confidence scores and reasoning",
+  "id": "ai-judges",
+  "how": "alias"
+ },
+ {
+  "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+  "kind": "evergreen",
+  "surface": "deterministic layer",
+  "type": "Concept",
+  "quote": "In the Flow source, the deterministic layer is the instrument: schema and business-rule checks run before the LLM judge fires",
+  "id": "deterministic-layer",
+  "how": "alias"
+ },
+ {
+  "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+  "kind": "evergreen",
+  "surface": "calibrated eval case",
+  "type": "Concept",
+  "quote": "A validation gate, not a trace read, is what turns a production failure into a calibrated eval case with a grading rubric attached.",
+  "id": "calibrated-eval-case",
+  "how": "new"
+ },
+ {
+  "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+  "kind": "evergreen",
+  "surface": "feedback loop",
+  "type": "Concept",
+  "quote": "That structure fills the gap the feedback loop leaves open.",
+  "id": "feedback-loop",
+  "how": "alias"
+ },
+ {
+  "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+  "kind": "evergreen",
+  "surface": "rejection rate",
+  "type": "Metric",
+  "quote": "the rejection rate per gate can be tracked across sprint cycles",
+  "id": "rejection-rate",
+  "how": "new"
+ },
+ {
+  "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+  "kind": "evergreen",
+  "surface": "override rate",
+  "type": "Metric",
+  "quote": "watch the override rate against the judge verdict",
+  "id": "override-rate",
+  "how": "new"
+ },
+ {
+  "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+  "kind": "evergreen",
+  "surface": "Madrigal",
+  "type": "Person",
+  "quote": "Madrigal's \"Failures as Eval Suites\" Pattern and How Flow Already Provides the Infrastructure",
+  "id": "madrigal",
+  "how": "alias"
+ },
+ {
+  "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+  "kind": "evergreen",
+  "surface": "Failures as Eval Suites",
+  "type": "Concept",
+  "quote": "Madrigal's \"Failures as Eval Suites\" Pattern and How Flow Already Provides the Infrastructure",
+  "id": "failures-as-eval-suites",
+  "how": "new"
+ },
+ {
+  "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+  "kind": "evergreen",
+  "surface": "human overrides",
+  "type": "Concept",
+  "quote": "Human overrides carry a third signal: a person who accepts something the AI rejected shows that a criterion is wrong or too strict.",
+  "id": "human-overrides",
+  "how": "new"
+ },
+ {
+  "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+  "kind": "evergreen",
+  "surface": "structured JSON",
+  "type": "Concept",
+  "quote": "In the Flow source, a rejection arrives as structured JSON: the failing rule or schema, the field name, the computed totals, and, when AI Judge is enabled, per-criterion verdicts with confidence scores and reasoning.",
+  "id": "structured-json",
+  "how": "new"
  },
  {
   "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1014,
+ "completion_tokens": 993,
+ "reasoning_tokens": 753,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.0,
+ "completion_tokens_all": 993,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Madrigal",
+   "relation": "uses",
+   "target": "eval datasets",
+   "verdict": "co_mention",
+   "reason": "Failures feed into eval datasets; no active use by Madrigal asserted."
+  },
+  {
+   "id": 1,
+   "source": "Madrigal",
+   "relation": "uses",
+   "target": "LangSmith",
+   "verdict": "supported",
+   "reason": "Production failures feed back into LangSmith datasets automatically."
+  },
+  {
+   "id": 2,
+   "source": "Flow",
+   "relation": "uses",
+   "target": "LangSmith",
+   "verdict": "supported",
+   "reason": "Flow rejections are piped into LangSmith datasets."
+  },
+  {
+   "id": 3,
+   "source": "Flow",
+   "relation": "uses",
+   "target": "AI Judge",
+   "verdict": "co_mention",
+   "reason": "Flow runs checks before AI Judge fires; no use asserted."
+  },
+  {
+   "id": 4,
+   "source": "Madrigal",
+   "relation": "contrasts_with",
+   "target": "Flow",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts Madrigal's pattern with Flow."
+  },
+  {
+   "id": 5,
+   "source": "traces",
+   "relation": "part_of",
+   "target": "LangSmith",
+   "verdict": "co_mention",
+   "reason": "LangSmith traces are mentioned, but part_of is not asserted."
+  }
+ ]
+}

@@ -43225,7 +43225,9 @@
   "flow-agent": {
    "name": "Flow agent",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Flow"
+   ],
    "status": "auto"
   },
   "300-example-benchmark": {
@@ -47518,7 +47520,9 @@
   "ai-judges": {
    "name": "AI judges",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "AI Judge"
+   ],
    "status": "auto"
   },
   "high-lifecycle-cost-tasks": {
@@ -51841,6 +51845,54 @@
   },
   "banned-phrases": {
    "name": "banned phrases",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "madrigal": {
+   "name": "Madrigal",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "validation-gate": {
+   "name": "validation gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibrated-eval-case": {
+   "name": "calibrated eval case",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rejection-rate": {
+   "name": "rejection rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "override-rate": {
+   "name": "override rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failures-as-eval-suites": {
+   "name": "Failures as Eval Suites",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-overrides": {
+   "name": "human overrides",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-json": {
+   "name": "structured JSON",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -78189,6 +78241,66 @@
    "string": 0.75,
    "cosine": 0.577,
    "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "validation gate",
+   "b": "evaluation gate",
+   "b_id": "evaluation-gate",
+   "string": 0.867,
+   "cosine": 0.854,
+   "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibrated eval case",
+   "b": "v1-calibrated eval",
+   "b_id": "v1-calibrated-eval",
+   "string": 0.789,
+   "cosine": 0.865,
+   "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rejection rate",
+   "b": "detection rate",
+   "b_id": "detection-rate",
+   "string": 0.857,
+   "cosine": 0.818,
+   "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "override rate",
+   "b": "human override rate",
+   "b_id": "human-override-rate",
+   "string": 0.812,
+   "cosine": 0.907,
+   "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human overrides",
+   "b": "human oversight",
+   "b_id": "human-oversight",
+   "string": 0.759,
+   "cosine": 0.786,
+   "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structured JSON",
+   "b": "structured JSON output",
+   "b_id": "structured-json-output",
+   "string": 0.811,
+   "cosine": 0.918,
+   "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

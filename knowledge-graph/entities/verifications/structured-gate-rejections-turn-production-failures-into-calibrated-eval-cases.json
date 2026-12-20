@@ -1,0 +1,38 @@
+{
+ "note": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 982,
+ "completion_tokens": 670,
+ "reasoning_tokens": 532,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.0,
+ "completion_tokens_all": 670,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Flow",
+   "relation": "uses",
+   "target": "structured JSON",
+   "verdict": "co_mention",
+   "reason": "Quote says rejection arrives as structured JSON; JSON is carried/returned, not actively used."
+  },
+  {
+   "id": 1,
+   "source": "Flow",
+   "relation": "uses",
+   "target": "AI Judge",
+   "verdict": "supported",
+   "reason": "Quote states AI Judge is enabled and produces per-criterion verdicts in Flow."
+  },
+  {
+   "id": 2,
+   "source": "deterministic layer",
+   "relation": "part_of",
+   "target": "Flow",
+   "verdict": "supported",
+   "reason": "Quote places the deterministic layer within the Flow source as its instrument."
+  }
+ ]
+}

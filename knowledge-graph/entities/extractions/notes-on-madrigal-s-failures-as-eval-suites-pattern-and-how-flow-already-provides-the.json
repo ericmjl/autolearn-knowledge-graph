@@ -1,0 +1,111 @@
+{
+ "note": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2a0c481195939c9a",
+ "extracted_at": "2026-12-20T06:20:50-05:00",
+ "prompt_tokens": 1861,
+ "completion_tokens": 5235,
+ "reasoning_tokens": 4620,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 265.2,
+ "completion_tokens_all": 5235,
+ "entities": [
+  {
+   "name": "Madrigal",
+   "type": "Organization",
+   "quote": "Madrigal's quote: production failures feed back into LangSmith datasets automatically"
+  },
+  {
+   "name": "Flow",
+   "type": "Tool",
+   "quote": "Flow complements the trace-based approach with deterministic schema and business-rule validation before the LLM judge runs"
+  },
+  {
+   "name": "LangSmith",
+   "type": "Tool",
+   "quote": "production failures feed back into LangSmith datasets automatically"
+  },
+  {
+   "name": "AI Judge",
+   "type": "Tool",
+   "quote": "Flow runs schema and business-rule checks (e.g. amount > 0, total must equal the sum of line item amounts) before AI Judge fires"
+  },
+  {
+   "name": "eval datasets",
+   "type": "Concept",
+   "quote": "failures feeding back into eval datasets"
+  },
+  {
+   "name": "traces",
+   "type": "Concept",
+   "quote": "LangSmith traces show the reasoning chain"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Madrigal",
+   "relation": "uses",
+   "target": "LangSmith",
+   "quote": "Madrigal's quote: production failures feed back into LangSmith datasets automatically",
+   "verifier": "supported",
+   "verifier_reason": "Production failures feed back into LangSmith datasets automatically.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Flow",
+   "relation": "uses",
+   "target": "LangSmith",
+   "quote": "the ideal setup pipes Flow rejections into LangSmith datasets",
+   "verifier": "supported",
+   "verifier_reason": "Flow rejections are piped into LangSmith datasets.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Madrigal",
+   "relation": "contrasts_with",
+   "target": "Flow",
+   "quote": "describes how Madrigal Pharmaceuticals built production AI with failures feeding back into eval datasets, and contrasts that pattern with Flow",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts Madrigal's pattern with Flow."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Madrigal",
+   "relation": "uses",
+   "target": "eval datasets",
+   "quote": "Madrigal Pharmaceuticals built production AI with failures feeding back into eval datasets",
+   "verifier": "co_mention",
+   "verifier_reason": "Failures feed into eval datasets; no active use by Madrigal asserted."
+  },
+  {
+   "source": "Flow",
+   "relation": "uses",
+   "target": "AI Judge",
+   "quote": "Flow runs schema and business-rule checks (e.g. amount > 0, total must equal the sum of line item amounts) before AI Judge fires",
+   "verifier": "co_mention",
+   "verifier_reason": "Flow runs checks before AI Judge fires; no use asserted."
+  },
+  {
+   "source": "traces",
+   "relation": "part_of",
+   "target": "LangSmith",
+   "quote": "LangSmith traces show the reasoning chain",
+   "verifier": "co_mention",
+   "verifier_reason": "LangSmith traces are mentioned, but part_of is not asserted."
+  }
+ ]
+}
