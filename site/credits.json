@@ -1714,6 +1714,13 @@
   "publication": "USQRD",
   "date": "2026-06-29"
  },
+ "google-researchers-improve-rag-with-sufficient-context-signal": {
+  "title": "Google Researchers Improve RAG With \\\"Sufficient Context\\\" Signal",
+  "url": "https://www.searchenginejournal.com/google-researchers-improve-rag-with-sufficient-context-signal/542320/",
+  "authors": "Roger Montti",
+  "publication": "Search Engine Journal",
+  "date": "2025-03-17"
+ },
  "gorilla-large-language-model-connected-with-massive-apis": {
   "title": "🦍 Gorilla: Large Language Model Connected with Massive APIs",
   "url": "https://gorilla.cs.berkeley.edu/blogs/17_bfcl_v4_prompt_variation.html",
