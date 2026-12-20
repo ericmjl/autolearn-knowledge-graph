@@ -1,0 +1,30 @@
+{
+ "note": "linear-probes-read-the-plan-before-the-suppress",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 935,
+ "completion_tokens": 409,
+ "reasoning_tokens": 311,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 409,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Linear probes",
+   "relation": "evaluated_on",
+   "target": "MoralChain benchmark",
+   "verdict": "supported",
+   "reason": "Quote places linear probes \"on the MoralChain benchmark\", indicating evaluation there."
+  },
+  {
+   "id": 1,
+   "source": "transfer accuracy",
+   "relation": "contrasts_with",
+   "target": "false negatives",
+   "verdict": "supported",
+   "reason": "Quote sets transfer accuracy degradation against rising false negatives with \"while\"."
+  }
+ ]
+}

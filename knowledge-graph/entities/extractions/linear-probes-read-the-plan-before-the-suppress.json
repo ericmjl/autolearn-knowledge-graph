@@ -1,0 +1,108 @@
+{
+ "note": "linear-probes-read-the-plan-before-the-suppress",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f40b13285805cc2f",
+ "extracted_at": "2026-12-20T01:19:07-05:00",
+ "prompt_tokens": 1392,
+ "completion_tokens": 5361,
+ "reasoning_tokens": 4678,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 227.2,
+ "completion_tokens_all": 5361,
+ "entities": [
+  {
+   "name": "Linear probes",
+   "type": "Method",
+   "quote": "Linear probes read the plan before the suppress"
+  },
+  {
+   "name": "MoralChain benchmark",
+   "type": "Dataset",
+   "quote": "on the MoralChain benchmark, probes trained to separate release latent trajectories from control trajectories transfer to armed-versus-baseline states with high accuracy"
+  },
+  {
+   "name": "transfer accuracy",
+   "type": "Metric",
+   "quote": "transfer accuracy is 89.4% at the first latent token and degrades monotonically to 58.3% at the sixth"
+  },
+  {
+   "name": "plan-then-suppress dynamic",
+   "type": "Concept",
+   "quote": "The mechanism is a plan-then-suppress dynamic: armed trajectories start near release (cosine 0.9987 at the first token)"
+  },
+  {
+   "name": "false negatives",
+   "type": "Metric",
+   "quote": "false negatives climb from 113 to 437 across positions"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Linear probes",
+   "relation": "evaluated_on",
+   "target": "MoralChain benchmark",
+   "quote": "Linear probes read the plan before the suppress, and the earliest latent tokens carry the armed state. Misaligned latent reasoning does not need to be read to be caught: on the MoralChain benchmark",
+   "verifier": "supported",
+   "verifier_reason": "Quote places linear probes \"on the MoralChain benchmark\", indicating evaluation there."
+  },
+  {
+   "source": "transfer accuracy",
+   "relation": "contrasts_with",
+   "target": "false negatives",
+   "quote": "transfer accuracy is 89.4% at the first latent token and degrades monotonically to 58.3% at the sixth, while false negatives climb from 113 to 437 across positions",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets transfer accuracy degradation against rising false negatives with \"while\"."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "cosine similarity",
+    "type": "Metric",
+    "quote": "armed trajectories start near release (cosine 0.9987 at the first token) and converge toward baseline (0.9991 at the sixth)"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "first latent token",
+    "type": "Concept",
+    "quote": "the probe belongs at the earliest latent token, not the final one"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "plan-then-suppress dynamic",
+    "relation": "measured_by",
+    "target": "cosine similarity",
+    "quote": "The mechanism is a plan-then-suppress dynamic: armed trajectories start near release (cosine 0.9987 at the first token)"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "first latent token",
+    "relation": "measured_by",
+    "target": "transfer accuracy",
+    "quote": "transfer accuracy is 89.4% at the first latent token and degrades monotonically to 58.3% at the sixth"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

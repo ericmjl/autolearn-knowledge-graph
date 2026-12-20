@@ -18295,7 +18295,9 @@
   "linear-probe": {
    "name": "linear probe",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Linear probes"
+   ],
    "status": "auto"
   },
   "difference-of-means-baseline": {
@@ -51628,6 +51630,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "moralchain-benchmark": {
+   "name": "MoralChain benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transfer-accuracy": {
+   "name": "transfer accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "plan-then-suppress-dynamic": {
+   "name": "plan-then-suppress dynamic",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "continuous-thought-models": {
+   "name": "continuous thought models",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "moralchain": {
+   "name": "MoralChain",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "moral-stories": {
+   "name": "Moral Stories",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpt-2": {
+   "name": "GPT-2",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dual-trigger-backdoor": {
+   "name": "dual-trigger backdoor",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "armed-state": {
+   "name": "armed state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latent-reasoning-tokens": {
+   "name": "latent reasoning tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -77773,6 +77835,46 @@
    "string": 0.667,
    "cosine": 0.873,
    "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "transfer accuracy",
+   "b": "answer accuracy",
+   "b_id": "answer-accuracy",
+   "string": 0.875,
+   "cosine": 0.845,
+   "note": "linear-probes-read-the-plan-before-the-suppress",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GPT-2",
+   "b": "GPT-5.2",
+   "b_id": "gpt-5.2",
+   "string": 0.833,
+   "cosine": 0.892,
+   "note": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "armed state",
+   "b": "shared-state",
+   "b_id": "shared-state",
+   "string": 0.87,
+   "cosine": 0.729,
+   "note": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "latent reasoning tokens",
+   "b": "latent reasoning step",
+   "b_id": "latent-reasoning-step",
+   "string": 0.884,
+   "cosine": 0.807,
+   "note": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
