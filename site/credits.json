@@ -2428,6 +2428,13 @@
   "publication": "Itechguides",
   "date": "2026-10-05"
  },
+ "llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set": {
+  "title": "LLM Eval Data Drift Detection: Three Drifts That Age Your Golden Set",
+  "url": "https://futureagi.com/blog/llm-eval-data-drift-detection-2026/",
+  "authors": "NVJK Kartik",
+  "publication": "Future AGI",
+  "date": "2026-03-03"
+ },
  "llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh": {
   "title": "LLM Eval Judge Model Drift Detection: Build a Control System You Can Trust | QASkills.sh",
   "url": "https://qaskills.sh/blog/llm-eval-judge-model-drift-detection",
