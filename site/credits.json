@@ -1980,6 +1980,13 @@
   "publication": "AgentHive Inc",
   "date": "2026-11-10"
  },
+ "how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics": {
+  "title": "How to read and interpret classical LLM metrics vs. LLM-judge metrics?",
+  "url": "https://scorable.ai/post/llm-metrics-how-to-interpret-results",
+  "authors": "Scorable, Ari Heljakka",
+  "publication": "Scorable",
+  "date": "2026-03-07"
+ },
  "how-to-regression-test-self-evolving-ai-agent-edits": {
   "title": "How to regression-test self-evolving AI agent edits",
   "url": "https://bonfiresystems.com/blog/regression-test-self-evolving-ai-agent-edits",
