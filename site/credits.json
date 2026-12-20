@@ -958,6 +958,13 @@
   "publication": "arXiv",
   "date": "2026-10-01"
  },
+ "cheap-reward-hacking-detection": {
+  "title": "Cheap Reward Hacking Detection",
+  "url": "https://arxiv.org/html/2606.08893",
+  "authors": "Iván Belenky Affiliation Tamarillo Email ivan ai",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield": {
   "title": "Cheapest coding agent per solved issue: ten harnesses compared | AgentField",
   "url": "https://agentfield.ai/benchmarks/coding-agent-cost-per-solved-issue",
@@ -3246,6 +3253,13 @@
   "authors": "Xuekang Wang † † thanks Equal contribution Affiliation Tsinghua University Email xzwang tsinghua edu cn",
   "publication": "arXiv",
   "date": "2026-01-31"
+ },
+ "rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design": {
+  "title": "Rethinking Harness Evolution: Why Test-Time Scaling Still Beats Automatic Harness Design",
+  "url": "https://octagono.org/blog/rethinking-harness-evolution/",
+  "authors": "Octagono",
+  "publication": "Octagono",
+  "date": "2026-07-14"
  },
  "rethinking-the-evaluation-of-harness-evolution-for-agents": {
   "title": "Rethinking the Evaluation of Harness Evolution for Agents",
