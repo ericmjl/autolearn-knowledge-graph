@@ -36986,6 +36986,76 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event.md"
+    },
+    {
+      "id": "code-review",
+      "type": "Concept",
+      "label": "Code Review",
+      "created_at": "2026-12-20T11:15:33.706378Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+        "four-rot-modes-hide-underneath-the-green",
+        "notes-on-adversarial-code-review-what-the-term-leaves-out",
+        "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+        "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+        "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+        "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+        "notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms"
+      ]
+    },
+    {
+      "id": "raw-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+      "type": "RawArticle",
+      "label": "Madrigal's \"Failures as Eval Suites\" Pattern and How Flow Already Provides the Infrastructure",
+      "title": "Madrigal's \"Failures as Eval Suites\" Pattern and How Flow Already Provides the Infrastructure",
+      "url": "https://dev.to/srijith/madrigals-failures-as-eval-suites-pattern-and-how-flow-already-provides-the-infrastructure-2oid",
+      "hash_sha256": "4ca818893d3292d9",
+      "fetched_at": "2026-12-20T11:01:49Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the.md",
+      "created_at": "2026-12-20T11:15:33Z"
+    },
+    {
+      "id": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+      "type": "SourceNote",
+      "label": "Notes on: Madrigal's \"Failures as Eval Suites\" Pattern and How Flow Already Provides the Infrastructure",
+      "title": "Notes on: Madrigal's \"Failures as Eval Suites\" Pattern and How Flow Already Provides the Infrastructure",
+      "raw": "madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+      "url": "https://dev.to/srijith/madrigals-failures-as-eval-suites-pattern-and-how-flow-already-provides-the-infrastructure-2oid",
+      "created_at": "2026-12-20T11:02:20Z",
+      "updated_at": "2026-12-20T11:02:20Z",
+      "path": "source-notes/notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the.md"
+    },
+    {
+      "id": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+      "type": "EvergreenNote",
+      "label": "Structured gate rejections turn production failures into calibrated eval cases",
+      "title": "Structured gate rejections turn production failures into calibrated eval cases",
+      "slug": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+      "inputs": [
+        "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+        "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
+        "full-fidelity-tracing-turns-production-failures-into-their-cause"
+      ],
+      "provenance_urls": [
+        "https://dev.to/srijith/madrigals-failures-as-eval-suites-pattern-and-how-flow-already-provides-the-infrastructure-2oid",
+        "https://www.braintrust.dev/articles/agent-observability-complete-guide-2026",
+        "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.honeyhive.ai/learn/online-vs-offline-evaluation",
+        "https://arize.com/resources/agent-evals-from-traces/",
+        "https://galileo.ai/blog/calibrate-llm-judge-human-annotations"
+      ],
+      "created_at": "2026-12-20T11:11:52Z",
+      "updated_at": "2026-12-20T11:11:52Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases.md"
     }
   ],
   "edges": [
@@ -58260,6 +58330,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+      "target": "raw-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-managing-context-compaction",
       "target": "raw-managing-context-compaction"
     },
@@ -67370,6 +67445,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+      "target": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+      "target": "eval-suites-stay-honest-when-production-failures-feed-back-into-them"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+      "target": "full-fidelity-tracing-turns-production-failures-into-their-cause"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
       "target": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents"
     },
@@ -68460,6 +68550,97 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "four-rot-modes-hide-underneath-the-green",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+      "target": "eval-cases",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

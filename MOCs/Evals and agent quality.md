@@ -302,6 +302,7 @@
 - [[notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f|The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co]]
 - [[notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models|Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models]]
 - [[notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics|How to read and interpret classical LLM metrics vs. LLM-judge metrics?]]
+- [[notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the|Madrigal's "Failures as Eval Suites" Pattern and How Flow Already Provides the Infrastructure]]
 
 ## Notes
 
@@ -627,6 +628,7 @@
 - [[inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human|Inconclusive gate verdicts escalate to the expensive tier or a human]]
 - [[vary-the-wrapper-not-the-task-to-audit-format-sensitivity|Vary the wrapper, not the task, to audit format sensitivity]]
 - [[a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event|A judge's honesty is a standing measurement, not a launch-day event]]
+- [[structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases|Structured gate rejections turn production failures into calibrated eval cases]]
 
 ## Open questions
 
