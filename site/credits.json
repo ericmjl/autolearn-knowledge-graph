@@ -2568,6 +2568,13 @@
   "publication": "IntuitionLabs",
   "date": "2026-09-05"
  },
+ "madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the": {
+  "title": "Madrigal's \\\"Failures as Eval Suites\\\" Pattern and How Flow Already Provides the Infrastructure",
+  "url": "https://dev.to/srijith/madrigals-failures-as-eval-suites-pattern-and-how-flow-already-provides-the-infrastructure-2oid",
+  "authors": "Srijith Kartha",
+  "publication": "DEV Community",
+  "date": "2026-05-06"
+ },
  "managing-context-compaction": {
   "title": "Managing Context & Compaction",
   "url": "https://docs.docker.com/ai/docker-agent/guides/compaction",
