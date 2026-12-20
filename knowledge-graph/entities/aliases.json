@@ -51205,6 +51205,80 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "evalgate": {
+   "name": "evalgate",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harsha-moparthy": {
+   "name": "harsha-moparthy",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "format-floor": {
+   "name": "format floor",
+   "type": "Concept",
+   "aliases": [
+    "format-floor"
+   ],
+   "status": "auto"
+  },
+  "paired-bootstrap-significance": {
+   "name": "paired bootstrap significance",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tiered-golden-sets": {
+   "name": "tiered golden sets",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "json-valid-rate": {
+   "name": "JSON-valid rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "merge-gate": {
+   "name": "merge gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weighted-score-averaging": {
+   "name": "weighted-score averaging",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "non-inferiority": {
+   "name": "Non-inferiority",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "strict-superiority": {
+   "name": "strict superiority",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "300-responses": {
+   "name": "300 responses",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "repeat-averaging": {
+   "name": "Repeat averaging",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -77090,6 +77164,46 @@
    "string": 0.865,
    "cosine": 0.886,
    "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evalgate",
+   "b": "HaluGate",
+   "b_id": "halugate",
+   "string": 0.75,
+   "cosine": 0.729,
+   "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tiered golden sets",
+   "b": "static golden sets",
+   "b_id": "static-golden-sets",
+   "string": 0.765,
+   "cosine": 0.767,
+   "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "weighted-score averaging",
+   "b": "unweighted averaging",
+   "b_id": "unweighted-averaging",
+   "string": 0.818,
+   "cosine": 0.829,
+   "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Non-inferiority",
+   "b": "non-inferiority margin",
+   "b_id": "non-inferiority-margin",
+   "string": 0.811,
+   "cosine": 0.88,
+   "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

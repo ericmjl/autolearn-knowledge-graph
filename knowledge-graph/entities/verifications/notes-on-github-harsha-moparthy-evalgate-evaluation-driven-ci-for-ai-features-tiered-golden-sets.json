@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1215,
+ "completion_tokens": 1178,
+ "reasoning_tokens": 870,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.6,
+ "completion_tokens_all": 1178,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "tiered golden sets",
+   "verdict": "supported",
+   "reason": "Quote explicitly says evalgate uses tiered golden sets."
+  },
+  {
+   "id": 1,
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "paired bootstrap significance",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists paired bootstrap significance as used."
+  },
+  {
+   "id": 2,
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "judges",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists judges as used by evalgate."
+  },
+  {
+   "id": 3,
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "merge gate",
+   "verdict": "co_mention",
+   "reason": "Quote says evalgate describes a merge gate, not that it uses one."
+  },
+  {
+   "id": 4,
+   "source": "judges",
+   "relation": "measured_by",
+   "target": "false-pass rate",
+   "verdict": "co_mention",
+   "reason": "False-pass rate is reported separately; judges are scored against programmatic truth."
+  },
+  {
+   "id": 5,
+   "source": "judges",
+   "relation": "evaluated_on",
+   "target": "300 responses",
+   "verdict": "supported",
+   "reason": "Quote says judges are scored over all 300 responses."
+  },
+  {
+   "id": 6,
+   "source": "format-floor",
+   "relation": "contrasts_with",
+   "target": "weighted-score averaging",
+   "verdict": "supported",
+   "reason": "Quote contrasts weighted-score averaging with format-floor blocking."
+  },
+  {
+   "id": 7,
+   "source": "Non-inferiority",
+   "relation": "contrasts_with",
+   "target": "strict superiority",
+   "verdict": "supported",
+   "reason": "Quote sets non-inferiority against strict superiority."
+  }
+ ]
+}

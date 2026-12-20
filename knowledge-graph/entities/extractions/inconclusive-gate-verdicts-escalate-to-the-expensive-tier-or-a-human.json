@@ -1,0 +1,137 @@
+{
+ "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b40ecd81c924cdc4",
+ "extracted_at": "2026-12-19T20:26:20-05:00",
+ "prompt_tokens": 1599,
+ "completion_tokens": 7798,
+ "reasoning_tokens": 6838,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 589.3,
+ "completion_tokens_all": 19798,
+ "entities": [
+  {
+   "name": "evalgate",
+   "type": "Tool",
+   "quote": "In the evalgate source, INCONCLUSIVE is the trigger that takes a PR from the cheap smoke tier (8 cases, 24 generations) to the full tier (20 cases, 3 repeats per case), because smoke carries too little power to decide."
+  },
+  {
+   "name": "harsha-moparthy",
+   "type": "Person",
+   "quote": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets"
+  },
+  {
+   "name": "INCONCLUSIVE",
+   "type": "Concept",
+   "quote": "In the evalgate source, INCONCLUSIVE is the trigger that takes a PR from the cheap smoke tier"
+  },
+  {
+   "name": "format floor",
+   "type": "Concept",
+   "quote": "the source layers a format floor under the score interval"
+  },
+  {
+   "name": "paired bootstrap significance",
+   "type": "Method",
+   "quote": "paired bootstrap significance on per-item score deltas"
+  },
+  {
+   "name": "tiered golden sets",
+   "type": "Method",
+   "quote": "tiered golden sets"
+  },
+  {
+   "name": "judges",
+   "type": "Method",
+   "quote": "Judges get validated against programmatic truth"
+  },
+  {
+   "name": "false-pass rate",
+   "type": "Metric",
+   "quote": "the number that decides trust is the false-pass rate, not agreement"
+  },
+  {
+   "name": "JSON-valid rate",
+   "type": "Metric",
+   "quote": "a candidate whose JSON-valid rate drops below 90%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "evalgate",
+   "relation": "proposed_by",
+   "target": "harsha-moparthy",
+   "quote": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets",
+   "verifier": "supported",
+   "verifier_reason": "Repo path names harsha-moparthy as evalgate owner/introducer."
+  },
+  {
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "paired bootstrap significance",
+   "quote": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets, paired bootstrap significance on per-item score deltas",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists paired bootstrap significance as an evalgate feature.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "tiered golden sets",
+   "quote": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly names tiered golden sets as part of evalgate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "INCONCLUSIVE",
+   "quote": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets, paired bootstrap significance on per-item score deltas, validated judges, and a PASS/BLOCK/INCONCLUSIVE merge gate",
+   "verifier": "supported",
+   "verifier_reason": "Quote includes INCONCLUSIVE in the PASS/BLOCK/INCONCLUSIVE merge gate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "judges",
+   "quote": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets, paired bootstrap significance on per-item score deltas, validated judges",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists validated judges as part of evalgate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "format floor",
+   "relation": "measured_by",
+   "target": "JSON-valid rate",
+   "quote": "the source layers a format floor under the score interval: a candidate whose JSON-valid rate drops below 90% is blocked regardless of score.",
+   "verifier": "supported",
+   "verifier_reason": "Format floor blocks candidates when JSON-valid rate drops below 90%."
+  },
+  {
+   "source": "judges",
+   "relation": "measured_by",
+   "target": "false-pass rate",
+   "quote": "Judges get validated against programmatic truth over all 300 responses, and the number that decides trust is the false-pass rate, not agreement",
+   "verifier": "supported",
+   "verifier_reason": "False-pass rate is the number that decides judge trust."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

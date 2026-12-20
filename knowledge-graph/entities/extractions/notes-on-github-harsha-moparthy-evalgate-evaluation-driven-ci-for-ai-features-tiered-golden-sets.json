@@ -1,0 +1,159 @@
+{
+ "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ab8c6c15efc96e3d",
+ "extracted_at": "2026-12-19T20:27:23-05:00",
+ "prompt_tokens": 2085,
+ "completion_tokens": 9853,
+ "reasoning_tokens": 8730,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 651.8,
+ "completion_tokens_all": 21853,
+ "entities": [
+  {
+   "name": "evalgate",
+   "type": "Tool",
+   "quote": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features"
+  },
+  {
+   "name": "tiered golden sets",
+   "type": "Concept",
+   "quote": "It uses tiered golden sets, paired bootstrap significance on per-item score deltas"
+  },
+  {
+   "name": "paired bootstrap significance",
+   "type": "Method",
+   "quote": "It uses tiered golden sets, paired bootstrap significance on per-item score deltas"
+  },
+  {
+   "name": "judges",
+   "type": "Concept",
+   "quote": "judges validated against programmatic truth"
+  },
+  {
+   "name": "merge gate",
+   "type": "Concept",
+   "quote": "a merge gate for pull requests that touch prompts, models, or retrieval config"
+  },
+  {
+   "name": "false-pass rate",
+   "type": "Metric",
+   "quote": "The false-pass rate is reported separately because that is the error that ships regressions."
+  },
+  {
+   "name": "format-floor",
+   "type": "Concept",
+   "quote": "a format-floor check blocks a candidate whose JSON-valid rate drops below 90%, regardless of score."
+  },
+  {
+   "name": "weighted-score averaging",
+   "type": "Method",
+   "quote": "Weighted-score averaging lets prose-wrapped responses still score ~0.8"
+  },
+  {
+   "name": "Non-inferiority",
+   "type": "Concept",
+   "quote": "Non-inferiority rather than strict superiority is load-bearing"
+  },
+  {
+   "name": "strict superiority",
+   "type": "Concept",
+   "quote": "Non-inferiority rather than strict superiority is load-bearing"
+  },
+  {
+   "name": "300 responses",
+   "type": "Dataset",
+   "quote": "over all 300 responses"
+  },
+  {
+   "name": "Repeat averaging",
+   "type": "Method",
+   "quote": "Repeat averaging changes the verdict itself."
+  }
+ ],
+ "relations": [
+  {
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "tiered golden sets",
+   "quote": "The evalgate README describes a merge gate for pull requests that touch prompts, models, or retrieval config. It uses tiered golden sets",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says evalgate uses tiered golden sets.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "paired bootstrap significance",
+   "quote": "The evalgate README describes a merge gate for pull requests that touch prompts, models, or retrieval config. It uses tiered golden sets, paired bootstrap significance on per-item score deltas",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists paired bootstrap significance as used.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "judges",
+   "quote": "The evalgate README describes a merge gate for pull requests that touch prompts, models, or retrieval config. It uses tiered golden sets, paired bootstrap significance on per-item score deltas, and judges validated against programmatic truth",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists judges as used by evalgate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "judges",
+   "relation": "evaluated_on",
+   "target": "300 responses",
+   "quote": "The judges are scored against programmatic truth over all 300 responses",
+   "verifier": "supported",
+   "verifier_reason": "Quote says judges are scored over all 300 responses."
+  },
+  {
+   "source": "format-floor",
+   "relation": "contrasts_with",
+   "target": "weighted-score averaging",
+   "quote": "Weighted-score averaging lets prose-wrapped responses still score ~0.8; a format-floor check blocks a candidate whose JSON-valid rate drops below 90%, regardless of score.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts weighted-score averaging with format-floor blocking."
+  },
+  {
+   "source": "Non-inferiority",
+   "relation": "contrasts_with",
+   "target": "strict superiority",
+   "quote": "Non-inferiority rather than strict superiority is load-bearing",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets non-inferiority against strict superiority."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "merge gate",
+   "quote": "The evalgate README describes a merge gate for pull requests that touch prompts, models, or retrieval config.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says evalgate describes a merge gate, not that it uses one."
+  },
+  {
+   "source": "judges",
+   "relation": "measured_by",
+   "target": "false-pass rate",
+   "quote": "The judges are scored against programmatic truth over all 300 responses: an 80% agreement rate sounds respectable, but the same judge certifies 87% of the responses truth rejects. The false-pass rate is reported separately",
+   "verifier": "co_mention",
+   "verifier_reason": "False-pass rate is reported separately; judges are scored against programmatic truth."
+  }
+ ]
+}

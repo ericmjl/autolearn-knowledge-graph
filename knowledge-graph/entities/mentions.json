@@ -25998,7 +25998,7 @@
   "type": "Metric",
   "quote": "Pass rate and mean reward rank models differently (Spearman rho=0.74)",
   "id": "mean-reward",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
@@ -26016,7 +26016,7 @@
   "type": "Concept",
   "quote": "The hidden structure shows up in the near-miss band, which occurs nearly twice as often as full passes (90 vs 50).",
   "id": "near-miss-band",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
@@ -26025,7 +26025,7 @@
   "type": "Concept",
   "quote": "Report pass^k per duration bucket next to mean subtask reward, near-miss count, and false-finish flags, and gate the release on the very-long bucket plus the false-finish rate, not on headline pass@1 alone.",
   "id": "false-finish",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
@@ -26034,7 +26034,7 @@
   "type": "Dataset",
   "quote": "In the subtask-grading benchmark, each of 46 terminal tasks decomposes into semantically meaningful subtasks scored within [0,1] by a deterministic, environment-grounded grader",
   "id": "subtask-grading-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
@@ -26052,7 +26052,7 @@
   "type": "Tool",
   "quote": "A model with zero passes at 0.95, Kimi K2.6, still holds five near-misses and a mean reward of 0.25.",
   "id": "kimi-2.6",
-  "how": "auto-merge string=0.94 cos=0.93"
+  "how": "alias"
  },
  {
   "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
@@ -27727,6 +27727,87 @@
   "quote": "the SDK's automatic compaction",
   "id": "sdk",
   "how": "alias"
+ },
+ {
+  "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+  "kind": "evergreen",
+  "surface": "evalgate",
+  "type": "Tool",
+  "quote": "In the evalgate source, INCONCLUSIVE is the trigger that takes a PR from the cheap smoke tier (8 cases, 24 generations) to the full tier (20 cases, 3 repeats per case), because smoke carries too little power to decide.",
+  "id": "evalgate",
+  "how": "new"
+ },
+ {
+  "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+  "kind": "evergreen",
+  "surface": "harsha-moparthy",
+  "type": "Person",
+  "quote": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets",
+  "id": "harsha-moparthy",
+  "how": "new"
+ },
+ {
+  "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+  "kind": "evergreen",
+  "surface": "INCONCLUSIVE",
+  "type": "Concept",
+  "quote": "In the evalgate source, INCONCLUSIVE is the trigger that takes a PR from the cheap smoke tier",
+  "id": "inconclusive",
+  "how": "alias"
+ },
+ {
+  "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+  "kind": "evergreen",
+  "surface": "format floor",
+  "type": "Concept",
+  "quote": "the source layers a format floor under the score interval",
+  "id": "format-floor",
+  "how": "new"
+ },
+ {
+  "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+  "kind": "evergreen",
+  "surface": "paired bootstrap significance",
+  "type": "Method",
+  "quote": "paired bootstrap significance on per-item score deltas",
+  "id": "paired-bootstrap-significance",
+  "how": "new"
+ },
+ {
+  "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+  "kind": "evergreen",
+  "surface": "tiered golden sets",
+  "type": "Method",
+  "quote": "tiered golden sets",
+  "id": "tiered-golden-sets",
+  "how": "new"
+ },
+ {
+  "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+  "kind": "evergreen",
+  "surface": "judges",
+  "type": "Method",
+  "quote": "Judges get validated against programmatic truth",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+  "kind": "evergreen",
+  "surface": "false-pass rate",
+  "type": "Metric",
+  "quote": "the number that decides trust is the false-pass rate, not agreement",
+  "id": "false-pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+  "kind": "evergreen",
+  "surface": "JSON-valid rate",
+  "type": "Metric",
+  "quote": "a candidate whose JSON-valid rate drops below 90%",
+  "id": "json-valid-rate",
+  "how": "new"
  },
  {
   "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
@@ -58896,6 +58977,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+  "kind": "source-note",
+  "surface": "evalgate",
+  "type": "Tool",
+  "quote": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features",
+  "id": "evalgate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+  "kind": "source-note",
+  "surface": "tiered golden sets",
+  "type": "Concept",
+  "quote": "It uses tiered golden sets, paired bootstrap significance on per-item score deltas",
+  "id": "tiered-golden-sets",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+  "kind": "source-note",
+  "surface": "paired bootstrap significance",
+  "type": "Method",
+  "quote": "It uses tiered golden sets, paired bootstrap significance on per-item score deltas",
+  "id": "paired-bootstrap-significance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+  "kind": "source-note",
+  "surface": "judges",
+  "type": "Concept",
+  "quote": "judges validated against programmatic truth",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+  "kind": "source-note",
+  "surface": "merge gate",
+  "type": "Concept",
+  "quote": "a merge gate for pull requests that touch prompts, models, or retrieval config",
+  "id": "merge-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+  "kind": "source-note",
+  "surface": "false-pass rate",
+  "type": "Metric",
+  "quote": "The false-pass rate is reported separately because that is the error that ships regressions.",
+  "id": "false-pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+  "kind": "source-note",
+  "surface": "format-floor",
+  "type": "Concept",
+  "quote": "a format-floor check blocks a candidate whose JSON-valid rate drops below 90%, regardless of score.",
+  "id": "format-floor",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+  "kind": "source-note",
+  "surface": "weighted-score averaging",
+  "type": "Method",
+  "quote": "Weighted-score averaging lets prose-wrapped responses still score ~0.8",
+  "id": "weighted-score-averaging",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+  "kind": "source-note",
+  "surface": "Non-inferiority",
+  "type": "Concept",
+  "quote": "Non-inferiority rather than strict superiority is load-bearing",
+  "id": "non-inferiority",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+  "kind": "source-note",
+  "surface": "strict superiority",
+  "type": "Concept",
+  "quote": "Non-inferiority rather than strict superiority is load-bearing",
+  "id": "strict-superiority",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+  "kind": "source-note",
+  "surface": "300 responses",
+  "type": "Dataset",
+  "quote": "over all 300 responses",
+  "id": "300-responses",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+  "kind": "source-note",
+  "surface": "Repeat averaging",
+  "type": "Method",
+  "quote": "Repeat averaging changes the verdict itself.",
+  "id": "repeat-averaging",
+  "how": "new"
+ },
+ {
   "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
   "kind": "source-note",
   "surface": "Mistrial",
@@ -73347,7 +73536,7 @@
   "type": "Dataset",
   "quote": "Long-Horizon-Terminal-Bench evaluates 17 frontier models on 46 containerized long-horizon terminal tasks",
   "id": "long-horizon-terminal-bench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
@@ -73374,7 +73563,7 @@
   "type": "Tool",
   "quote": "Kimi K2.7 Code at R=0.92 on duckdb-optimizer-closure",
   "id": "kimi-k2.7-code",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
@@ -73428,7 +73617,7 @@
   "type": "Concept",
   "quote": "Dense rewards expose failure patterns binary pass/fail hides",
   "id": "dense-rewards",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
@@ -73437,7 +73626,7 @@
   "type": "Concept",
   "quote": "Dense rewards expose failure patterns binary pass/fail hides",
   "id": "binary-pass-fail",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",

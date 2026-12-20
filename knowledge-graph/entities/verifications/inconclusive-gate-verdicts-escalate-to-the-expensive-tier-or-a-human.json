@@ -1,0 +1,70 @@
+{
+ "note": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1173,
+ "completion_tokens": 1121,
+ "reasoning_tokens": 842,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.4,
+ "completion_tokens_all": 1121,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "evalgate",
+   "relation": "proposed_by",
+   "target": "harsha-moparthy",
+   "verdict": "supported",
+   "reason": "Repo path names harsha-moparthy as evalgate owner/introducer."
+  },
+  {
+   "id": 1,
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "paired bootstrap significance",
+   "verdict": "supported",
+   "reason": "Quote lists paired bootstrap significance as an evalgate feature."
+  },
+  {
+   "id": 2,
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "tiered golden sets",
+   "verdict": "supported",
+   "reason": "Quote explicitly names tiered golden sets as part of evalgate."
+  },
+  {
+   "id": 3,
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "INCONCLUSIVE",
+   "verdict": "supported",
+   "reason": "Quote includes INCONCLUSIVE in the PASS/BLOCK/INCONCLUSIVE merge gate."
+  },
+  {
+   "id": 4,
+   "source": "evalgate",
+   "relation": "uses",
+   "target": "judges",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists validated judges as part of evalgate."
+  },
+  {
+   "id": 5,
+   "source": "format floor",
+   "relation": "measured_by",
+   "target": "JSON-valid rate",
+   "verdict": "supported",
+   "reason": "Format floor blocks candidates when JSON-valid rate drops below 90%."
+  },
+  {
+   "id": 6,
+   "source": "judges",
+   "relation": "measured_by",
+   "target": "false-pass rate",
+   "verdict": "supported",
+   "reason": "False-pass rate is the number that decides judge trust."
+  }
+ ]
+}
