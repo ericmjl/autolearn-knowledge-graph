@@ -2988,6 +2988,13 @@
   "publication": "Wikipedia",
   "date": "2005-11-09"
  },
+ "page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval": {
+  "title": "PAGE-RAG: Provenance-Aware Graph Evidence Promotion for Fixed-Budget Multi-hop Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2608.29753v1",
+  "authors": "Deng, Haokun, Li, Xunkai, Qin, Hongchao, Rong-Hua",
+  "publication": "arXiv.org",
+  "date": "2026-08-30"
+ },
  "paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents": {
   "title": "Paper page - Rethinking the Evaluation of Harness Evolution for Agents",
   "url": "https://huggingface.co/papers/2607.12227",
