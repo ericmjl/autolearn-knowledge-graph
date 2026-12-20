@@ -36435,6 +36435,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/headline-pass-k-hides-timeouts-false-finishes-and-near-misses.md"
+    },
+    {
+      "id": "raw-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+      "type": "RawArticle",
+      "label": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets, paired bootstrap significance on per-item score deltas, validated judges, and a PASS/BLOCK/INCONCLUSIVE merge gate that escalates tiers only when it cannot decide. 300 real gemma4 responses, reproducible offline.",
+      "title": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets, paired bootstrap significance on per-item score deltas, validated judges, and a PASS/BLOCK/INCONCLUSIVE merge gate that escalates tiers only when it cannot decide. 300 real gemma4 responses, reproducible offline.",
+      "url": "https://github.com/harsha-moparthy/evalgate",
+      "hash_sha256": "99d609d4470e3581",
+      "fetched_at": "2026-12-20T01:02:09Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets.md",
+      "created_at": "2026-12-20T01:14:26Z"
+    },
+    {
+      "id": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets, paired bootstrap significance on per-item score deltas, validated judges, and a PASS/BLOCK/INCONCLUSIVE merge gate that escalates tiers only when it cannot decide. 300 real gemma4 responses, reproducible offline.",
+      "title": "Notes on: GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets, paired bootstrap significance on per-item score deltas, validated judges, and a PASS/BLOCK/INCONCLUSIVE merge gate that escalates tiers only when it cannot decide. 300 real gemma4 responses, reproducible offline.",
+      "raw": "github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+      "url": "https://github.com/harsha-moparthy/evalgate",
+      "created_at": "2026-12-20T01:02:55Z",
+      "updated_at": "2026-12-20T01:02:55Z",
+      "path": "source-notes/notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets.md"
+    },
+    {
+      "id": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+      "type": "EvergreenNote",
+      "label": "Inconclusive gate verdicts escalate to the expensive tier or a human",
+      "title": "Inconclusive gate verdicts escalate to the expensive tier or a human",
+      "slug": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+      "inputs": [
+        "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+        "repeated-paired-trials-beat-single-run-release-gates"
+      ],
+      "provenance_urls": [
+        "https://github.com/harsha-moparthy/evalgate",
+        "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-20T01:10:53Z",
+      "updated_at": "2026-12-20T01:10:53Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human.md"
     }
   ],
   "edges": [
@@ -56549,6 +56598,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
+      "target": "raw-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
       "target": "raw-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs"
     },
@@ -63081,6 +63135,16 @@
       "type": "SYNTHESIZES",
       "source": "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions",
       "target": "focused-agents-hold-together-through-artifacts-not-prose"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+      "target": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human",
+      "target": "repeated-paired-trials-beat-single-run-release-gates"
     },
     {
       "type": "SYNTHESIZES",
