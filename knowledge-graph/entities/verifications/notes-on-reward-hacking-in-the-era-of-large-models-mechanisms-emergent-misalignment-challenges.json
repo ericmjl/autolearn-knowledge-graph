@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1113,
+ "completion_tokens": 1252,
+ "reasoning_tokens": 1044,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.2,
+ "completion_tokens_all": 1252,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DPO",
+   "relation": "measured_by",
+   "target": "KL divergence",
+   "verdict": "co_mention",
+   "reason": "KL divergence is mentioned as a constraint/metric, not as DPO's measurement."
+  },
+  {
+   "id": 1,
+   "source": "CausalRM",
+   "relation": "uses",
+   "target": "factored causal representation learning",
+   "verdict": "supported",
+   "reason": "CausalRM is used via factored causal representation learning."
+  },
+  {
+   "id": 2,
+   "source": "Energy Loss Phenomenon",
+   "relation": "measured_by",
+   "target": "L1 norm",
+   "verdict": "supported",
+   "reason": "The phenomenon is identified via the L1 norm dropping."
+  },
+  {
+   "id": 3,
+   "source": "Chain-of-thought monitoring",
+   "relation": "contrasts_with",
+   "target": "action-only monitoring",
+   "verdict": "supported",
+   "reason": "Chain-of-thought monitoring is compared against action-only monitoring."
+  },
+  {
+   "id": 4,
+   "source": "POLYNOMALY",
+   "relation": "measured_by",
+   "target": "distributional divergence",
+   "verdict": "wrong_direction",
+   "reason": "POLYNOMALY measures distributional divergence, not is measured by it."
+  }
+ ]
+}

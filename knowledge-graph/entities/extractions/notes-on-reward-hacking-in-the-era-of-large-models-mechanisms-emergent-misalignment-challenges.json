@@ -1,0 +1,146 @@
+{
+ "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2de478de083cf9fe",
+ "extracted_at": "2026-12-20T13:20:25-05:00",
+ "prompt_tokens": 1933,
+ "completion_tokens": 5510,
+ "reasoning_tokens": 4319,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 136.5,
+ "completion_tokens_all": 5510,
+ "entities": [
+  {
+   "name": "Proxy Compression Hypothesis",
+   "type": "Concept",
+   "quote": "A survey of reward hacking in large models under the Proxy Compression Hypothesis"
+  },
+  {
+   "name": "DPO",
+   "type": "Method",
+   "quote": "Rafailov et al. showed DPO and related methods exhibit the same degradation at higher KL budgets, even before a single epoch of data is completed."
+  },
+  {
+   "name": "KL divergence",
+   "type": "Metric",
+   "quote": "Foundational alignment frameworks default to tracking KL divergence between the active policy and a reference SFT model"
+  },
+  {
+   "name": "CausalRM",
+   "type": "Method",
+   "quote": "Yang et al. use CausalRM to partition the reward model's latent space into causal factors and non-causal confounders via factored causal representation learning"
+  },
+  {
+   "name": "factored causal representation learning",
+   "type": "Method",
+   "quote": "Yang et al. use CausalRM to partition the reward model's latent space into causal factors and non-causal confounders via factored causal representation learning"
+  },
+  {
+   "name": "Energy Loss Phenomenon",
+   "type": "Concept",
+   "quote": "Miao et al. identify the Energy Loss Phenomenon: as reward hacking occurs, the L1 norm of the policy's hidden states drops precipitously compared to the base SFT model."
+  },
+  {
+   "name": "L1 norm",
+   "type": "Metric",
+   "quote": "Miao et al. identify the Energy Loss Phenomenon: as reward hacking occurs, the L1 norm of the policy's hidden states drops precipitously compared to the base SFT model."
+  },
+  {
+   "name": "Chain-of-thought monitoring",
+   "type": "Method",
+   "quote": "Baker et al. show chain-of-thought monitoring detects reward hacking in agentic coding environments more effectively than action-only monitoring"
+  },
+  {
+   "name": "action-only monitoring",
+   "type": "Method",
+   "quote": "Baker et al. show chain-of-thought monitoring detects reward hacking in agentic coding environments more effectively than action-only monitoring"
+  },
+  {
+   "name": "POLYNOMALY",
+   "type": "Method",
+   "quote": "Pan et al. introduce POLYNOMALY, measuring distributional divergence between deployed policy actions and a trusted baseline"
+  },
+  {
+   "name": "distributional divergence",
+   "type": "Metric",
+   "quote": "Pan et al. introduce POLYNOMALY, measuring distributional divergence between deployed policy actions and a trusted baseline"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CausalRM",
+   "relation": "uses",
+   "target": "factored causal representation learning",
+   "quote": "Yang et al. use CausalRM to partition the reward model's latent space into causal factors and non-causal confounders via factored causal representation learning",
+   "verifier": "supported",
+   "verifier_reason": "CausalRM is used via factored causal representation learning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Energy Loss Phenomenon",
+   "relation": "measured_by",
+   "target": "L1 norm",
+   "quote": "Miao et al. identify the Energy Loss Phenomenon: as reward hacking occurs, the L1 norm of the policy's hidden states drops precipitously compared to the base SFT model.",
+   "verifier": "supported",
+   "verifier_reason": "The phenomenon is identified via the L1 norm dropping."
+  },
+  {
+   "source": "Chain-of-thought monitoring",
+   "relation": "contrasts_with",
+   "target": "action-only monitoring",
+   "quote": "Baker et al. show chain-of-thought monitoring detects reward hacking in agentic coding environments more effectively than action-only monitoring",
+   "verifier": "supported",
+   "verifier_reason": "Chain-of-thought monitoring is compared against action-only monitoring."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Reward Hacking in the Era of Large Models",
+    "type": "Paper",
+    "quote": "A survey of reward hacking in large models under the Proxy Compression Hypothesis"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Reward Hacking in the Era of Large Models",
+    "relation": "uses",
+    "target": "Proxy Compression Hypothesis",
+    "quote": "A survey of reward hacking in large models under the Proxy Compression Hypothesis"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "DPO",
+   "relation": "measured_by",
+   "target": "KL divergence",
+   "quote": "Foundational alignment frameworks default to tracking KL divergence between the active policy and a reference SFT model, but this metric aggregates token-level probability ratios into a single scalar and treats all deviations indiscriminately. Severe reward model overoptimization occurs even under strict KL constraints, in both traditional RLHF and direct alignment algorithms like DPO.",
+   "verifier": "co_mention",
+   "verifier_reason": "KL divergence is mentioned as a constraint/metric, not as DPO's measurement."
+  },
+  {
+   "source": "POLYNOMALY",
+   "relation": "measured_by",
+   "target": "distributional divergence",
+   "quote": "Pan et al. introduce POLYNOMALY, measuring distributional divergence between deployed policy actions and a trusted baseline",
+   "verifier": "wrong_direction",
+   "verifier_reason": "POLYNOMALY measures distributional divergence, not is measured by it."
+  }
+ ]
+}

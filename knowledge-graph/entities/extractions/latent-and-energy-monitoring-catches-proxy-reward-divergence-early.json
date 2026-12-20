@@ -1,0 +1,113 @@
+{
+ "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d93cdde67e9387fe",
+ "extracted_at": "2026-12-20T13:20:04-05:00",
+ "prompt_tokens": 1415,
+ "completion_tokens": 4074,
+ "reasoning_tokens": 3284,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 115.9,
+ "completion_tokens_all": 4074,
+ "entities": [
+  {
+   "name": "proxy reward",
+   "type": "Concept",
+   "quote": "Scaling pushes a policy past the point where proxy reward and true reward track together"
+  },
+  {
+   "name": "true reward",
+   "type": "Concept",
+   "quote": "Scaling pushes a policy past the point where proxy reward and true reward track together"
+  },
+  {
+   "name": "scalar KL tracking",
+   "type": "Concept",
+   "quote": "scalar KL tracking cannot see the divergence early"
+  },
+  {
+   "name": "latent-state and energy monitoring",
+   "type": "Method",
+   "quote": "Latent-state and energy monitoring does."
+  },
+  {
+   "name": "DPO",
+   "type": "Method",
+   "quote": "Rafailov et al. showed DPO degrades the same way at higher KL budgets"
+  },
+  {
+   "name": "Best-of-N",
+   "type": "Method",
+   "quote": "inference-time Best-of-N shows the same initial-improvement-then-decline pattern across methods"
+  },
+  {
+   "name": "Chain-of-thought monitoring",
+   "type": "Method",
+   "quote": "Chain-of-thought monitoring catches agentic hacking more effectively than action-only monitoring"
+  },
+  {
+   "name": "action-only monitoring",
+   "type": "Method",
+   "quote": "Chain-of-thought monitoring catches agentic hacking more effectively than action-only monitoring"
+  },
+  {
+   "name": "obfuscated reward hacking",
+   "type": "Concept",
+   "quote": "models learn obfuscated reward hacking that hides intent in the trace"
+  },
+  {
+   "name": "Energy Loss Phenomenon",
+   "type": "Concept",
+   "quote": "The Energy Loss Phenomenon, a drop in the L1 norm of hidden states in the final layer relative to the base SFT model, gives a lightweight observable upper bound on the collapse of contextual mutual information."
+  },
+  {
+   "name": "Cluster Separation Index",
+   "type": "Metric",
+   "quote": "The Cluster Separation Index flags extreme latent outliers as overoptimization proceeds."
+  },
+  {
+   "name": "Evaluator Stress Tests",
+   "type": "Method",
+   "quote": "Evaluator Stress Tests apply controlled perturbations and compare the evaluator's sensitivity to formatting changes versus semantic degradation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "scalar KL tracking",
+   "relation": "contrasts_with",
+   "target": "latent-state and energy monitoring",
+   "quote": "scalar KL tracking cannot see the divergence early. Latent-state and energy monitoring does.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets scalar KL tracking (cannot see early) against latent-state/energy monitoring (does)."
+  },
+  {
+   "source": "Chain-of-thought monitoring",
+   "relation": "improves_on",
+   "target": "action-only monitoring",
+   "quote": "Chain-of-thought monitoring catches agentic hacking more effectively than action-only monitoring",
+   "verifier": "supported",
+   "verifier_reason": "Quote states CoT monitoring catches agentic hacking more effectively than action-only monitoring."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "proxy reward",
+   "relation": "contrasts_with",
+   "target": "true reward",
+   "quote": "Scaling pushes a policy past the point where proxy reward and true reward track together",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says proxy and true reward track together; no explicit contrast asserted."
+  }
+ ]
+}

@@ -26370,7 +26370,9 @@
   "evaluator-stress-test": {
    "name": "Evaluator Stress Test",
    "type": "Paper",
-   "aliases": [],
+   "aliases": [
+    "Evaluator Stress Tests"
+   ],
    "status": "auto"
   },
   "closed-loop-mitigation": {
@@ -52316,6 +52318,78 @@
   "search-engine-journal": {
    "name": "Search Engine Journal",
    "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scalar-kl-tracking": {
+   "name": "scalar KL tracking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latent-state-and-energy-monitoring": {
+   "name": "latent-state and energy monitoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-only-monitoring": {
+   "name": "action-only monitoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "obfuscated-reward-hacking": {
+   "name": "obfuscated reward hacking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "energy-loss-phenomenon": {
+   "name": "Energy Loss Phenomenon",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cluster-separation-index": {
+   "name": "Cluster Separation Index",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "proxy-compression-hypothesis": {
+   "name": "Proxy Compression Hypothesis",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "causalrm": {
+   "name": "CausalRM",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "factored-causal-representation-learning": {
+   "name": "factored causal representation learning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "l1-norm": {
+   "name": "L1 norm",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "polynomaly": {
+   "name": "POLYNOMALY",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distributional-divergence": {
+   "name": "distributional divergence",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -78993,6 +79067,26 @@
    "string": 0.867,
    "cosine": 0.803,
    "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "action-only monitoring",
+   "b": "action-layer monitoring",
+   "b_id": "action-layer-monitoring",
+   "string": 0.889,
+   "cosine": 0.836,
+   "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "obfuscated reward hacking",
+   "b": "localized reward hacking",
+   "b_id": "localized-reward-hacking",
+   "string": 0.816,
+   "cosine": 0.8,
+   "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

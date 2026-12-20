@@ -30609,6 +30609,114 @@
   "how": "alias"
  },
  {
+  "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+  "kind": "evergreen",
+  "surface": "proxy reward",
+  "type": "Concept",
+  "quote": "Scaling pushes a policy past the point where proxy reward and true reward track together",
+  "id": "proxy-reward",
+  "how": "alias"
+ },
+ {
+  "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+  "kind": "evergreen",
+  "surface": "true reward",
+  "type": "Concept",
+  "quote": "Scaling pushes a policy past the point where proxy reward and true reward track together",
+  "id": "true-reward",
+  "how": "alias"
+ },
+ {
+  "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+  "kind": "evergreen",
+  "surface": "scalar KL tracking",
+  "type": "Concept",
+  "quote": "scalar KL tracking cannot see the divergence early",
+  "id": "scalar-kl-tracking",
+  "how": "new"
+ },
+ {
+  "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+  "kind": "evergreen",
+  "surface": "latent-state and energy monitoring",
+  "type": "Method",
+  "quote": "Latent-state and energy monitoring does.",
+  "id": "latent-state-and-energy-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+  "kind": "evergreen",
+  "surface": "DPO",
+  "type": "Method",
+  "quote": "Rafailov et al. showed DPO degrades the same way at higher KL budgets",
+  "id": "dpo",
+  "how": "alias"
+ },
+ {
+  "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+  "kind": "evergreen",
+  "surface": "Best-of-N",
+  "type": "Method",
+  "quote": "inference-time Best-of-N shows the same initial-improvement-then-decline pattern across methods",
+  "id": "best-of-n",
+  "how": "alias"
+ },
+ {
+  "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+  "kind": "evergreen",
+  "surface": "Chain-of-thought monitoring",
+  "type": "Method",
+  "quote": "Chain-of-thought monitoring catches agentic hacking more effectively than action-only monitoring",
+  "id": "chain-of-thought-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+  "kind": "evergreen",
+  "surface": "action-only monitoring",
+  "type": "Method",
+  "quote": "Chain-of-thought monitoring catches agentic hacking more effectively than action-only monitoring",
+  "id": "action-only-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+  "kind": "evergreen",
+  "surface": "obfuscated reward hacking",
+  "type": "Concept",
+  "quote": "models learn obfuscated reward hacking that hides intent in the trace",
+  "id": "obfuscated-reward-hacking",
+  "how": "new"
+ },
+ {
+  "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+  "kind": "evergreen",
+  "surface": "Energy Loss Phenomenon",
+  "type": "Concept",
+  "quote": "The Energy Loss Phenomenon, a drop in the L1 norm of hidden states in the final layer relative to the base SFT model, gives a lightweight observable upper bound on the collapse of contextual mutual information.",
+  "id": "energy-loss-phenomenon",
+  "how": "new"
+ },
+ {
+  "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+  "kind": "evergreen",
+  "surface": "Cluster Separation Index",
+  "type": "Metric",
+  "quote": "The Cluster Separation Index flags extreme latent outliers as overoptimization proceeds.",
+  "id": "cluster-separation-index",
+  "how": "new"
+ },
+ {
+  "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+  "kind": "evergreen",
+  "surface": "Evaluator Stress Tests",
+  "type": "Method",
+  "quote": "Evaluator Stress Tests apply controlled perturbations and compare the evaluator's sensitivity to formatting changes versus semantic degradation",
+  "id": "evaluator-stress-test",
+  "how": "alias"
+ },
+ {
   "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
   "kind": "evergreen",
   "surface": "Latent reasoning",
@@ -86517,6 +86625,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+  "kind": "source-note",
+  "surface": "Proxy Compression Hypothesis",
+  "type": "Concept",
+  "quote": "A survey of reward hacking in large models under the Proxy Compression Hypothesis",
+  "id": "proxy-compression-hypothesis",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+  "kind": "source-note",
+  "surface": "DPO",
+  "type": "Method",
+  "quote": "Rafailov et al. showed DPO and related methods exhibit the same degradation at higher KL budgets, even before a single epoch of data is completed.",
+  "id": "dpo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+  "kind": "source-note",
+  "surface": "KL divergence",
+  "type": "Metric",
+  "quote": "Foundational alignment frameworks default to tracking KL divergence between the active policy and a reference SFT model",
+  "id": "kl-divergence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+  "kind": "source-note",
+  "surface": "CausalRM",
+  "type": "Method",
+  "quote": "Yang et al. use CausalRM to partition the reward model's latent space into causal factors and non-causal confounders via factored causal representation learning",
+  "id": "causalrm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+  "kind": "source-note",
+  "surface": "factored causal representation learning",
+  "type": "Method",
+  "quote": "Yang et al. use CausalRM to partition the reward model's latent space into causal factors and non-causal confounders via factored causal representation learning",
+  "id": "factored-causal-representation-learning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+  "kind": "source-note",
+  "surface": "Energy Loss Phenomenon",
+  "type": "Concept",
+  "quote": "Miao et al. identify the Energy Loss Phenomenon: as reward hacking occurs, the L1 norm of the policy's hidden states drops precipitously compared to the base SFT model.",
+  "id": "energy-loss-phenomenon",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+  "kind": "source-note",
+  "surface": "L1 norm",
+  "type": "Metric",
+  "quote": "Miao et al. identify the Energy Loss Phenomenon: as reward hacking occurs, the L1 norm of the policy's hidden states drops precipitously compared to the base SFT model.",
+  "id": "l1-norm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+  "kind": "source-note",
+  "surface": "Chain-of-thought monitoring",
+  "type": "Method",
+  "quote": "Baker et al. show chain-of-thought monitoring detects reward hacking in agentic coding environments more effectively than action-only monitoring",
+  "id": "chain-of-thought-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+  "kind": "source-note",
+  "surface": "action-only monitoring",
+  "type": "Method",
+  "quote": "Baker et al. show chain-of-thought monitoring detects reward hacking in agentic coding environments more effectively than action-only monitoring",
+  "id": "action-only-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+  "kind": "source-note",
+  "surface": "POLYNOMALY",
+  "type": "Method",
+  "quote": "Pan et al. introduce POLYNOMALY, measuring distributional divergence between deployed policy actions and a trusted baseline",
+  "id": "polynomaly",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+  "kind": "source-note",
+  "surface": "distributional divergence",
+  "type": "Metric",
+  "quote": "Pan et al. introduce POLYNOMALY, measuring distributional divergence between deployed policy actions and a trusted baseline",
+  "id": "distributional-divergence",
+  "how": "new"
+ },
+ {
   "note": "notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor",
   "kind": "source-note",
   "surface": "Reward hacking",
@@ -122010,7 +122217,7 @@
   "type": "Paper",
   "quote": "In the Search Engine Journal article, the same experiments show that RAG responses still answer correctly 35-62% of the time on insufficient-context questions",
   "id": "search-engine-journal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",

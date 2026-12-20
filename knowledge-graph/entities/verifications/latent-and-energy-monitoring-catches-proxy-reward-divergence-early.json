@@ -1,0 +1,38 @@
+{
+ "note": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 935,
+ "completion_tokens": 826,
+ "reasoning_tokens": 685,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.4,
+ "completion_tokens_all": 826,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "proxy reward",
+   "relation": "contrasts_with",
+   "target": "true reward",
+   "verdict": "co_mention",
+   "reason": "Quote says proxy and true reward track together; no explicit contrast asserted."
+  },
+  {
+   "id": 1,
+   "source": "scalar KL tracking",
+   "relation": "contrasts_with",
+   "target": "latent-state and energy monitoring",
+   "verdict": "supported",
+   "reason": "Quote sets scalar KL tracking (cannot see early) against latent-state/energy monitoring (does)."
+  },
+  {
+   "id": 2,
+   "source": "Chain-of-thought monitoring",
+   "relation": "improves_on",
+   "target": "action-only monitoring",
+   "verdict": "supported",
+   "reason": "Quote states CoT monitoring catches agentic hacking more effectively than action-only monitoring."
+  }
+ ]
+}
