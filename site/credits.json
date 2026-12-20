@@ -2442,6 +2442,13 @@
   "publication": "LangChain",
   "date": "2026-04-08"
  },
+ "llm-evaluation-infrastructure-the-complete-guide": {
+  "title": "LLM Evaluation Infrastructure: The Complete Guide",
+  "url": "https://blog.prompt20.com/posts/eval-infrastructure/",
+  "authors": "",
+  "publication": "Prompt20 Blog",
+  "date": "2026-05-11"
+ },
  "llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh": {
   "title": "LLM Evaluation Quality Gates in CI/CD: A Practical Guide | QASkills.sh",
   "url": "https://qaskills.sh/blog/llm-evaluation-ci-cd-quality-gates",
