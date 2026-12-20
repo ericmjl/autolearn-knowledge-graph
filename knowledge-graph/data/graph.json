@@ -37381,6 +37381,55 @@
       "created_at": "2026-12-20T17:05:05Z",
       "updated_at": "2026-12-20T17:05:05Z",
       "path": "source-notes/notes-on-google-researchers-improve-rag-with-sufficient-context-signal.md"
+    },
+    {
+      "id": "raw-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+      "type": "RawArticle",
+      "label": "Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges Thanks: Correspondence to: zhengxq@fudan.edu.cn",
+      "title": "Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges Thanks: Correspondence to: zhengxq@fudan.edu.cn",
+      "url": "https://arxiv.org/html/2604.13602",
+      "hash_sha256": "0ff6b3a92a27111d",
+      "fetched_at": "2026-12-20T18:01:37Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges.md",
+      "created_at": "2026-12-20T18:17:02Z"
+    },
+    {
+      "id": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+      "type": "SourceNote",
+      "label": "Notes on: Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges Thanks: Correspondence to: zhengxq@fudan.edu.cn",
+      "title": "Notes on: Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges Thanks: Correspondence to: zhengxq@fudan.edu.cn",
+      "raw": "reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+      "url": "https://arxiv.org/html/2604.13602",
+      "created_at": "2026-12-20T18:02:56Z",
+      "updated_at": "2026-12-20T18:02:56Z",
+      "path": "source-notes/notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges.md"
+    },
+    {
+      "id": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+      "type": "EvergreenNote",
+      "label": "Latent and energy monitoring catches proxy-reward divergence early",
+      "title": "Latent and energy monitoring catches proxy-reward divergence early",
+      "slug": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+      "inputs": [
+        "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+        "growing-capability-makes-proxy-rewards-less-reliable"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2604.13602",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-20T18:12:53Z",
+      "updated_at": "2026-12-20T18:12:53Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/latent-and-energy-monitoring-catches-proxy-reward-divergence-early.md"
     }
   ],
   "edges": [
@@ -59465,6 +59514,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+      "target": "raw-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor",
       "target": "raw-reward-hacking-is-swamping-model-intelligence-gains-cursor"
     },
@@ -65281,6 +65335,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+      "target": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+      "target": "growing-capability-makes-proxy-rewards-less-reliable"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
       "target": "notes-on-latent-reasoning-the-trace-you-stop-getting"
     },
@@ -69205,6 +69269,27 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+      "target": "optimization-pressure",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "latent-and-energy-monitoring-catches-proxy-reward-divergence-early",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

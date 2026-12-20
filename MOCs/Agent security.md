@@ -110,6 +110,7 @@
 - [[notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp|Agentic AI Defense: Decode-Time Provenance Binding for MCP]]
 - [[notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems|The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems]]
 - [[notes-on-an-agent-s-own-compaction-summary-is-untrusted-input|An agent's own compaction summary is untrusted input]]
+- [[notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges|Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges Thanks: Correspondence to: zhengxq@fudan.edu.cn]]
 
 ## Notes
 

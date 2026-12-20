@@ -307,6 +307,7 @@
 - [[notes-on-llm-evaluation-infrastructure-the-complete-guide|LLM Evaluation Infrastructure: The Complete Guide]]
 - [[notes-on-how-to-catch-prompt-regressions-after-a-model-update|How to catch prompt regressions after a model update]]
 - [[notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co|The Golden Dataset Decay Problem: When Your Eval Set Becomes a Liability - TianPan.co]]
+- [[notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges|Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges Thanks: Correspondence to: zhengxq@fudan.edu.cn]]
 
 ## Notes
 
@@ -636,6 +637,7 @@
 - [[a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line|A provider refresh re-opens the severity-scaled MCC pass line]]
 - [[subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite|Subsampling stays honest when budgets are cut per-stratum, not per-suite]]
 - [[a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared|A decayed golden set must be re-baselined before any score can be compared]]
+- [[latent-and-energy-monitoring-catches-proxy-reward-divergence-early|Latent and energy monitoring catches proxy-reward divergence early]]
 
 ## Open questions
 
