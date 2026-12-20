@@ -51724,6 +51724,48 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "direct-sampling": {
+   "name": "Direct sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-scaling": {
+   "name": "Harness scaling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-armed-bandit": {
+   "name": "multi-armed bandit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-harness-evolution": {
+   "name": "shared-harness evolution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "initial-harness": {
+   "name": "initial harness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-slot-decomposition": {
+   "name": "four-slot decomposition",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "accept-and-rescore-floor": {
+   "name": "accept-and-rescore floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -77949,6 +77991,56 @@
    "string": 0.8,
    "cosine": 0.75,
    "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Direct sampling",
+   "b": "repeated sampling",
+   "b_id": "repeated-sampling",
+   "string": 0.8,
+   "cosine": 0.762,
+   "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Harness scaling",
+   "b": "harness changes",
+   "b_id": "harness-changes",
+   "string": 0.828,
+   "cosine": 0.795,
+   "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "shared-harness evolution",
+   "b": "Guarded harness evolution",
+   "b_id": "guarded-harness-evolution",
+   "string": 0.898,
+   "cosine": 0.831,
+   "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "initial harness",
+   "b": "minimal harness",
+   "b_id": "minimal-harness",
+   "string": 0.867,
+   "cosine": 0.796,
+   "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "four-slot decomposition",
+   "b": "Focused decomposition",
+   "b_id": "focused-decomposition",
+   "string": 0.818,
+   "cosine": 0.692,
+   "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

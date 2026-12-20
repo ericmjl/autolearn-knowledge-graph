@@ -1,0 +1,142 @@
+{
+ "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "28d3359e3707bcac",
+ "extracted_at": "2026-12-20T04:33:13-05:00",
+ "seconds": 698.6,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 6235,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "shared-harness evolution",
+   "type": "Concept",
+   "quote": "shared-harness evolution drops to 67.4%"
+  },
+  {
+   "name": "parallel sampling",
+   "type": "Method",
+   "quote": "parallel sampling reaches 72.3% average on Terminal-Bench 2.1 without unit tests"
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "parallel sampling reaches 72.3% average on Terminal-Bench 2.1 without unit tests"
+  },
+  {
+   "name": "sequential refinement",
+   "type": "Method",
+   "quote": "on pass@5 sequential refinement leads at 91.8% while shared-harness evolution reaches only 86.2%"
+  },
+  {
+   "name": "pass@5",
+   "type": "Metric",
+   "quote": "on pass@5 sequential refinement leads at 91.8% while shared-harness evolution reaches only 86.2%"
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "type": "Tool",
+   "quote": "the evolved harness gains 1.2 points on Claude Opus 4.6"
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "the evolved harness gains 1.2 points on Claude Opus 4.6, 0.0 on GPT-5.4"
+  },
+  {
+   "name": "evolved harness",
+   "type": "Concept",
+   "quote": "the evolved harness gains 1.2 points on Claude Opus 4.6, 0.0 on GPT-5.4, and an average 0.6 over the initial harness."
+  },
+  {
+   "name": "initial harness",
+   "type": "Concept",
+   "quote": "the evolved harness gains 1.2 points on Claude Opus 4.6, 0.0 on GPT-5.4, and an average 0.6 over the initial harness."
+  },
+  {
+   "name": "four-slot decomposition",
+   "type": "Method",
+   "quote": "a four-slot decomposition splits an iso-budget of 64 rollouts into 16 per slot"
+  },
+  {
+   "name": "accept-and-rescore floor",
+   "type": "Concept",
+   "quote": "because every slot freezes empty at the accept-and-rescore floor"
+  },
+  {
+   "name": "held-out success",
+   "type": "Metric",
+   "quote": "concentrating the budget on the control slot recovers 0.119 held-out success"
+  }
+ ],
+ "relations": [
+  {
+   "source": "parallel sampling",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "parallel sampling reaches 72.3% average on Terminal-Bench 2.1 without unit tests",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says parallel sampling reaches 72.3% on Terminal-Bench 2.1."
+  },
+  {
+   "source": "shared-harness evolution",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "parallel sampling reaches 72.3% average on Terminal-Bench 2.1 without unit tests while shared-harness evolution drops to 67.4%",
+   "verifier": "supported",
+   "verifier_reason": "Same Terminal-Bench 2.1 comparison; shared-harness evolution drops to 67.4%."
+  },
+  {
+   "source": "parallel sampling",
+   "relation": "contrasts_with",
+   "target": "shared-harness evolution",
+   "quote": "parallel sampling reaches 72.3% average on Terminal-Bench 2.1 without unit tests while shared-harness evolution drops to 67.4%",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts parallel sampling (72.3%) with shared-harness evolution (67.4%)."
+  },
+  {
+   "source": "sequential refinement",
+   "relation": "contrasts_with",
+   "target": "shared-harness evolution",
+   "quote": "on pass@5 sequential refinement leads at 91.8% while shared-harness evolution reaches only 86.2%",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts sequential refinement (91.8%) with shared-harness evolution (86.2%)."
+  },
+  {
+   "source": "shared-harness evolution",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "quote": "on pass@5 sequential refinement leads at 91.8% while shared-harness evolution reaches only 86.2%",
+   "verifier": "supported",
+   "verifier_reason": "Quote places shared-harness evolution's 86.2% under pass@5."
+  },
+  {
+   "source": "sequential refinement",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "quote": "on pass@5 sequential refinement leads at 91.8% while shared-harness evolution reaches only 86.2%",
+   "verifier": "supported",
+   "verifier_reason": "Quote places sequential refinement's 91.8% under pass@5."
+  },
+  {
+   "source": "evolved harness",
+   "relation": "improves_on",
+   "target": "initial harness",
+   "quote": "the evolved harness gains 1.2 points on Claude Opus 4.6, 0.0 on GPT-5.4, and an average 0.6 over the initial harness.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says evolved harness gains average 0.6 over initial harness."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

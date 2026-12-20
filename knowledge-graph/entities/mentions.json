@@ -1788,7 +1788,7 @@
   "type": "Method",
   "quote": "while plain parallel sampling beat it on the same tasks",
   "id": "plain-parallel-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
@@ -1815,7 +1815,7 @@
   "type": "Concept",
   "quote": "adding behavioral rules to the system prompt",
   "id": "behavioral-rules",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
@@ -1824,7 +1824,7 @@
   "type": "Concept",
   "quote": "clears the budget-matched reference on held-out tasks",
   "id": "budget-matched-reference",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
@@ -1833,7 +1833,7 @@
   "type": "Concept",
   "quote": "measures search depth, not design",
   "id": "search-depth",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
@@ -1842,7 +1842,7 @@
   "type": "Concept",
   "quote": "measures search depth, not design",
   "id": "design",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
@@ -84591,6 +84591,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+  "kind": "source-note",
+  "surface": "Harness evolution",
+  "type": "Method",
+  "quote": "Harness evolution is itself a search procedure that evaluates candidate harnesses on the same tasks it is measured on",
+  "id": "harness-evolution",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+  "kind": "source-note",
+  "surface": "Parallel sampling",
+  "type": "Method",
+  "quote": "parallel sampling (best of K=5) lifts this to 72.3%",
+  "id": "parallel-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+  "kind": "source-note",
+  "surface": "Direct sampling",
+  "type": "Method",
+  "quote": "Direct sampling from the initial harness reaches 68.2% average",
+  "id": "direct-sampling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+  "kind": "source-note",
+  "surface": "Harness scaling",
+  "type": "Method",
+  "quote": "per-instance harness scaling reaches 71.8%",
+  "id": "harness-scaling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+  "kind": "source-note",
+  "surface": "Sequential refinement",
+  "type": "Method",
+  "quote": "sequential refinement reaches 69.3%",
+  "id": "sequential-refinement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+  "kind": "source-note",
+  "surface": "Terminal-Bench",
+  "type": "Dataset",
+  "quote": "Terminal-Bench is not a harness-sensitive benchmark.",
+  "id": "terminal-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+  "kind": "source-note",
+  "surface": "Pass@1",
+  "type": "Metric",
+  "quote": "Pass@1 with unit tests: parallel sampling reaches 86.0% average",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+  "kind": "source-note",
+  "surface": "pass@5",
+  "type": "Metric",
+  "quote": "on pass@5, sequential refinement leads at 91.8%",
+  "id": "pass-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.6",
+  "type": "Tool",
+  "quote": "Direct sampling from the initial harness reaches 68.2% average across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+  "kind": "source-note",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "On GPT-5.4, direct sampling scores 75.3% while harness evolution drops to 69.7%",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+  "kind": "source-note",
+  "surface": "unit tests",
+  "type": "Concept",
+  "quote": "Without unit tests, harness evolution degrades performance below the direct-sampling baseline.",
+  "id": "unit-tests",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+  "kind": "source-note",
+  "surface": "multi-armed bandit",
+  "type": "Concept",
+  "quote": "The authors identify harness evolution as a multi-armed bandit over harnesses",
+  "id": "multi-armed-bandit",
+  "how": "new"
+ },
+ {
   "note": "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents",
   "kind": "source-note",
   "surface": "Harness Evolution",
@@ -116430,6 +116538,114 @@
   "type": "Method",
   "quote": "request-aware load balancing instead of naive round-robin that wastes 40-60% of GPU capacity",
   "id": "request-aware-load-balancing",
+  "how": "alias"
+ },
+ {
+  "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+  "kind": "evergreen",
+  "surface": "shared-harness evolution",
+  "type": "Concept",
+  "quote": "shared-harness evolution drops to 67.4%",
+  "id": "shared-harness-evolution",
+  "how": "new"
+ },
+ {
+  "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+  "kind": "evergreen",
+  "surface": "parallel sampling",
+  "type": "Method",
+  "quote": "parallel sampling reaches 72.3% average on Terminal-Bench 2.1 without unit tests",
+  "id": "parallel-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+  "kind": "evergreen",
+  "surface": "Terminal-Bench 2.1",
+  "type": "Dataset",
+  "quote": "parallel sampling reaches 72.3% average on Terminal-Bench 2.1 without unit tests",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+  "kind": "evergreen",
+  "surface": "sequential refinement",
+  "type": "Method",
+  "quote": "on pass@5 sequential refinement leads at 91.8% while shared-harness evolution reaches only 86.2%",
+  "id": "sequential-refinement",
+  "how": "alias"
+ },
+ {
+  "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+  "kind": "evergreen",
+  "surface": "pass@5",
+  "type": "Metric",
+  "quote": "on pass@5 sequential refinement leads at 91.8% while shared-harness evolution reaches only 86.2%",
+  "id": "pass-5",
+  "how": "alias"
+ },
+ {
+  "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+  "kind": "evergreen",
+  "surface": "Claude Opus 4.6",
+  "type": "Tool",
+  "quote": "the evolved harness gains 1.2 points on Claude Opus 4.6",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+  "kind": "evergreen",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "the evolved harness gains 1.2 points on Claude Opus 4.6, 0.0 on GPT-5.4",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+  "kind": "evergreen",
+  "surface": "evolved harness",
+  "type": "Concept",
+  "quote": "the evolved harness gains 1.2 points on Claude Opus 4.6, 0.0 on GPT-5.4, and an average 0.6 over the initial harness.",
+  "id": "evolved-harness",
+  "how": "alias"
+ },
+ {
+  "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+  "kind": "evergreen",
+  "surface": "initial harness",
+  "type": "Concept",
+  "quote": "the evolved harness gains 1.2 points on Claude Opus 4.6, 0.0 on GPT-5.4, and an average 0.6 over the initial harness.",
+  "id": "initial-harness",
+  "how": "new"
+ },
+ {
+  "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+  "kind": "evergreen",
+  "surface": "four-slot decomposition",
+  "type": "Method",
+  "quote": "a four-slot decomposition splits an iso-budget of 64 rollouts into 16 per slot",
+  "id": "four-slot-decomposition",
+  "how": "new"
+ },
+ {
+  "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+  "kind": "evergreen",
+  "surface": "accept-and-rescore floor",
+  "type": "Concept",
+  "quote": "because every slot freezes empty at the accept-and-rescore floor",
+  "id": "accept-and-rescore-floor",
+  "how": "new"
+ },
+ {
+  "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+  "kind": "evergreen",
+  "surface": "held-out success",
+  "type": "Metric",
+  "quote": "concentrating the budget on the control slot recovers 0.119 held-out success",
+  "id": "held-out-success",
   "how": "alias"
  },
  {

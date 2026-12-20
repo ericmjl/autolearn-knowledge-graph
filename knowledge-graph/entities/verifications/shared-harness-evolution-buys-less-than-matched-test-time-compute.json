@@ -1,0 +1,70 @@
+{
+ "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1167,
+ "completion_tokens": 1331,
+ "reasoning_tokens": 1011,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.2,
+ "completion_tokens_all": 1331,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "parallel sampling",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "supported",
+   "reason": "Quote explicitly says parallel sampling reaches 72.3% on Terminal-Bench 2.1."
+  },
+  {
+   "id": 1,
+   "source": "shared-harness evolution",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "supported",
+   "reason": "Same Terminal-Bench 2.1 comparison; shared-harness evolution drops to 67.4%."
+  },
+  {
+   "id": 2,
+   "source": "parallel sampling",
+   "relation": "contrasts_with",
+   "target": "shared-harness evolution",
+   "verdict": "supported",
+   "reason": "Quote contrasts parallel sampling (72.3%) with shared-harness evolution (67.4%)."
+  },
+  {
+   "id": 3,
+   "source": "sequential refinement",
+   "relation": "contrasts_with",
+   "target": "shared-harness evolution",
+   "verdict": "supported",
+   "reason": "Quote contrasts sequential refinement (91.8%) with shared-harness evolution (86.2%)."
+  },
+  {
+   "id": 4,
+   "source": "shared-harness evolution",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "verdict": "supported",
+   "reason": "Quote places shared-harness evolution's 86.2% under pass@5."
+  },
+  {
+   "id": 5,
+   "source": "sequential refinement",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "verdict": "supported",
+   "reason": "Quote places sequential refinement's 91.8% under pass@5."
+  },
+  {
+   "id": 6,
+   "source": "evolved harness",
+   "relation": "improves_on",
+   "target": "initial harness",
+   "verdict": "supported",
+   "reason": "Quote says evolved harness gains average 0.6 over initial harness."
+  }
+ ]
+}

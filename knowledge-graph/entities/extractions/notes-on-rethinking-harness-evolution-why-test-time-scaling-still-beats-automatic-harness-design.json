@@ -1,0 +1,187 @@
+{
+ "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "52db6c6ec45f0e5a",
+ "extracted_at": "2026-12-20T04:25:14-05:00",
+ "prompt_tokens": 1916,
+ "completion_tokens": 5697,
+ "reasoning_tokens": 3973,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 225.7,
+ "completion_tokens_all": 5697,
+ "entities": [
+  {
+   "name": "Harness evolution",
+   "type": "Method",
+   "quote": "Harness evolution is itself a search procedure that evaluates candidate harnesses on the same tasks it is measured on"
+  },
+  {
+   "name": "Parallel sampling",
+   "type": "Method",
+   "quote": "parallel sampling (best of K=5) lifts this to 72.3%"
+  },
+  {
+   "name": "Direct sampling",
+   "type": "Method",
+   "quote": "Direct sampling from the initial harness reaches 68.2% average"
+  },
+  {
+   "name": "Harness scaling",
+   "type": "Method",
+   "quote": "per-instance harness scaling reaches 71.8%"
+  },
+  {
+   "name": "Sequential refinement",
+   "type": "Method",
+   "quote": "sequential refinement reaches 69.3%"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "Terminal-Bench is not a harness-sensitive benchmark."
+  },
+  {
+   "name": "Pass@1",
+   "type": "Metric",
+   "quote": "Pass@1 with unit tests: parallel sampling reaches 86.0% average"
+  },
+  {
+   "name": "pass@5",
+   "type": "Metric",
+   "quote": "on pass@5, sequential refinement leads at 91.8%"
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "type": "Tool",
+   "quote": "Direct sampling from the initial harness reaches 68.2% average across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini"
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "On GPT-5.4, direct sampling scores 75.3% while harness evolution drops to 69.7%"
+  },
+  {
+   "name": "unit tests",
+   "type": "Concept",
+   "quote": "Without unit tests, harness evolution degrades performance below the direct-sampling baseline."
+  },
+  {
+   "name": "multi-armed bandit",
+   "type": "Concept",
+   "quote": "The authors identify harness evolution as a multi-armed bandit over harnesses"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Harness evolution",
+   "relation": "contrasts_with",
+   "target": "Parallel sampling",
+   "quote": "harness evolution underperforms parallel sampling and nearly never generalizes to held-out tasks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly contrasts harness evolution as underperforming parallel sampling."
+  },
+  {
+   "source": "Parallel sampling",
+   "relation": "improves_on",
+   "target": "Direct sampling",
+   "quote": "Direct sampling from the initial harness reaches 68.2% average across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini; parallel sampling (best of K=5) lifts this to 72.3%",
+   "verifier": "supported",
+   "verifier_reason": "Parallel sampling lifts direct sampling from 68.2% to 72.3%."
+  },
+  {
+   "source": "Harness evolution",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "Pass@1 with unit tests: parallel sampling reaches 86.0% average (84.8% on Claude Opus 4.6, 87.1% on GPT-5.4), harness evolution only 75.8% barely above the 72.9% baseline, and harness scaling 82.6%",
+   "verifier": "supported",
+   "verifier_reason": "Harness evolution is reported with a Pass@1 score of 75.8%."
+  },
+  {
+   "source": "Harness scaling",
+   "relation": "improves_on",
+   "target": "Harness evolution",
+   "quote": "Pass@1 with unit tests: parallel sampling reaches 86.0% average (84.8% on Claude Opus 4.6, 87.1% on GPT-5.4), harness evolution only 75.8% barely above the 72.9% baseline, and harness scaling 82.6%",
+   "verifier": "supported",
+   "verifier_reason": "Harness scaling reaches 82.6% vs harness evolution's 75.8%."
+  },
+  {
+   "source": "Harness evolution",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "quote": "on pass@5, sequential refinement leads at 91.8%, harness scaling 89.3%, parallel sampling 86.0%, and harness evolution 86.2%.",
+   "verifier": "supported",
+   "verifier_reason": "Harness evolution is reported with a pass@5 score of 86.2%."
+  },
+  {
+   "source": "Sequential refinement",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "quote": "on pass@5, sequential refinement leads at 91.8%, harness scaling 89.3%, parallel sampling 86.0%, and harness evolution 86.2%.",
+   "verifier": "supported",
+   "verifier_reason": "Sequential refinement leads pass@5 at 91.8%."
+  },
+  {
+   "source": "Claude Opus 4.6",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "quote": "Terminal-Bench is not a harness-sensitive benchmark. Agents already reach 69.9% on Claude Opus 4.6 and 75.3% on GPT-5.4 under direct sampling",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus 4.6 reaches 69.9% on Terminal-Bench."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "quote": "Terminal-Bench is not a harness-sensitive benchmark. Agents already reach 69.9% on Claude Opus 4.6 and 75.3% on GPT-5.4 under direct sampling",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.4 reaches 75.3% on Terminal-Bench."
+  },
+  {
+   "source": "Harness scaling",
+   "relation": "improves_on",
+   "target": "Direct sampling",
+   "quote": "Direct sampling from the initial harness reaches 68.2% average across Claude Opus 4.6, GPT-5.4, and GPT-5.4 mini; parallel sampling (best of K=5) lifts this to 72.3%, sequential refinement reaches 69.3%, harness evolution drops to 67.4%, and per-instance harness scaling reaches 71.8%.",
+   "verifier": "supported",
+   "verifier_reason": "Harness scaling reaches 71.8% vs direct sampling's 68.2%."
+  },
+  {
+   "source": "Claude Opus 4.6",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "Pass@1 with unit tests: parallel sampling reaches 86.0% average (84.8% on Claude Opus 4.6, 87.1% on GPT-5.4), harness evolution only 75.8% barely above the 72.9% baseline, and harness scaling 82.6%",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus 4.6 is reported at 84.8% on Pass@1."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "Pass@1 with unit tests: parallel sampling reaches 86.0% average (84.8% on Claude Opus 4.6, 87.1% on GPT-5.4), harness evolution only 75.8% barely above the 72.9% baseline, and harness scaling 82.6%",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.4 is reported at 87.1% on Pass@1."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Harness evolution",
+    "relation": "contrasts_with",
+    "target": "Direct sampling",
+    "quote": "Without unit tests, harness evolution degrades performance below the direct-sampling baseline."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": []
+}
