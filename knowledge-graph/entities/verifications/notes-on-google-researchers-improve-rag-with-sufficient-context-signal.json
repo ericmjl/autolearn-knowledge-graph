@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1124,
+ "completion_tokens": 986,
+ "reasoning_tokens": 724,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.7,
+ "completion_tokens_all": 986,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "sufficient-context method",
+   "relation": "proposed_by",
+   "target": "Google Research",
+   "verdict": "supported",
+   "reason": "Quote attributes the method to Google Research."
+  },
+  {
+   "id": 1,
+   "source": "sufficient-context method",
+   "relation": "uses",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote describes the method as being for RAG."
+  },
+  {
+   "id": 2,
+   "source": "autorater",
+   "relation": "uses",
+   "target": "Gemini 1.5 Pro",
+   "verdict": "supported",
+   "reason": "Autorater is identified as prompted Gemini 1.5 Pro."
+  },
+  {
+   "id": 3,
+   "source": "autorater",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports the autorater's 93% accuracy."
+  },
+  {
+   "id": 4,
+   "source": "Gemini 1.5 Pro",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote states Gemini 1.5 Pro achieved 93% accuracy."
+  },
+  {
+   "id": 5,
+   "source": "selective-generation method",
+   "relation": "uses",
+   "target": "confidence scores",
+   "verdict": "supported",
+   "reason": "Method combines signal with self-rated confidence scores."
+  },
+  {
+   "id": 6,
+   "source": "selective-generation method",
+   "relation": "uses",
+   "target": "abstention",
+   "verdict": "supported",
+   "reason": "Method sets coverage-accuracy abstention thresholds."
+  }
+ ]
+}

@@ -4,40 +4,50 @@
  "prompt_version": "e3",
  "model": "inkling-2-mini",
  "mode": "whole",
- "note_sha": "f25b43b513bdd379",
- "extracted_at": "2026-12-05T23:43:22-05:00",
- "prompt_tokens": 1421,
- "completion_tokens": 4195,
- "reasoning_tokens": 3049,
+ "note_sha": "21f8756153a81511",
+ "extracted_at": "2026-12-20T12:18:38-05:00",
+ "prompt_tokens": 1557,
+ "completion_tokens": 3511,
+ "reasoning_tokens": 2561,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 72.5,
- "completion_tokens_all": 4195,
+ "seconds": 101.1,
+ "completion_tokens_all": 3511,
  "entities": [
   {
-   "name": "sufficiency gates",
+   "name": "Sufficiency gates",
    "type": "Concept",
    "quote": "Sufficiency gates, not relevance scores, keep grounded agents from hallucinating."
   },
   {
-   "name": "relevance scores",
+   "name": "Relevance scores",
    "type": "Concept",
    "quote": "Sufficiency gates, not relevance scores, keep grounded agents from hallucinating."
   },
   {
-   "name": "autorater",
+   "name": "Autorater",
    "type": "Method",
-   "quote": "The mechanism is an autorater: a prompted LLM labels each query-context pair sufficient or insufficient, validated against human gold labels at roughly 93% accuracy"
-  },
-  {
-   "name": "accuracy",
-   "type": "Metric",
-   "quote": "The mechanism is an autorater: a prompted LLM labels each query-context pair sufficient or insufficient, validated against human gold labels at roughly 93% accuracy"
+   "quote": "The mechanism is an autorater: a prompted LLM labels each query-context pair sufficient or insufficient"
   },
   {
    "name": "PaLM-24B",
    "type": "Tool",
-   "quote": "Google's autorater matches human-expert labels on 115 examples at least 93% of the time, outperforming fine-tuned PaLM-24B and ground-truth-in-context checks."
+   "quote": "Google's autorater matches human-expert labels on 115 examples at least 93% of the time, outperforming fine-tuned PaLM-24B"
+  },
+  {
+   "name": "FreshQA",
+   "type": "Dataset",
+   "quote": "Standard benchmarks like FreshQA, HotPotQA, and MuSiQue all hide many insufficient-context instances."
+  },
+  {
+   "name": "HotPotQA",
+   "type": "Dataset",
+   "quote": "Standard benchmarks like FreshQA, HotPotQA, and MuSiQue all hide many insufficient-context instances."
+  },
+  {
+   "name": "MuSiQue",
+   "type": "Dataset",
+   "quote": "Standard benchmarks like FreshQA, HotPotQA, and MuSiQue all hide many insufficient-context instances."
   },
   {
    "name": "Gemma",
@@ -50,48 +60,35 @@
    "quote": "Gemma's incorrect-answer rate jumps from 10.2% with no context to 66.1% with insufficient context"
   },
   {
-   "name": "selective generation step",
+   "name": "Search Engine Journal",
+   "type": "Paper",
+   "quote": "In the Search Engine Journal article, the same experiments show that RAG responses still answer correctly 35-62% of the time on insufficient-context questions"
+  },
+  {
+   "name": "Logistic regression model",
    "type": "Method",
-   "quote": "A selective generation step, trained as a logistic regression model on the sufficiency label and self-rated confidence, beats confidence alone and lifts accuracy on the answered questions by up to 10%."
+   "quote": "A selective generation step, trained as a logistic regression model on the sufficiency label and self-rated confidence"
   },
   {
-   "name": "logistic regression",
-   "type": "Method",
-   "quote": "A selective generation step, trained as a logistic regression model on the sufficiency label and self-rated confidence, beats confidence alone and lifts accuracy on the answered questions by up to 10%."
-  },
-  {
-   "name": "confidence",
-   "type": "Concept",
-   "quote": "A selective generation step, trained as a logistic regression model on the sufficiency label and self-rated confidence, beats confidence alone and lifts accuracy on the answered questions by up to 10%."
-  },
-  {
-   "name": "FreshQA",
-   "type": "Dataset",
-   "quote": "Standard benchmarks like FreshQA, HotPotQA, and MuSiQue all hide many insufficient-context instances."
+   "name": "Accuracy",
+   "type": "Metric",
+   "quote": "beats confidence alone and lifts accuracy on the answered questions by up to 10%"
   }
  ],
  "relations": [
   {
-   "source": "sufficiency gates",
+   "source": "Sufficiency gates",
    "relation": "contrasts_with",
-   "target": "relevance scores",
+   "target": "Relevance scores",
    "quote": "Sufficiency gates, not relevance scores, keep grounded agents from hallucinating.",
    "verifier": "supported",
-   "verifier_reason": "Quote sets sufficiency gates against relevance scores with \"not\"."
+   "verifier_reason": "Quote explicitly sets sufficiency gates against relevance scores."
   },
   {
-   "source": "autorater",
-   "relation": "measured_by",
-   "target": "accuracy",
-   "quote": "The mechanism is an autorater: a prompted LLM labels each query-context pair sufficient or insufficient, validated against human gold labels at roughly 93% accuracy",
-   "verifier": "supported",
-   "verifier_reason": "Autorater is validated against gold labels at roughly 93% accuracy."
-  },
-  {
-   "source": "autorater",
+   "source": "Autorater",
    "relation": "improves_on",
    "target": "PaLM-24B",
-   "quote": "Google's autorater matches human-expert labels on 115 examples at least 93% of the time, outperforming fine-tuned PaLM-24B and ground-truth-in-context checks.",
+   "quote": "Google's autorater matches human-expert labels on 115 examples at least 93% of the time, outperforming fine-tuned PaLM-24B",
    "verifier": "supported",
    "verifier_reason": "Quote says autorater outperforms fine-tuned PaLM-24B."
   },
@@ -104,30 +101,20 @@
    "verifier_reason": "Quote reports Gemma's incorrect-answer rate changing across contexts."
   },
   {
-   "source": "selective generation step",
-   "relation": "uses",
-   "target": "logistic regression",
+   "source": "Logistic regression model",
+   "relation": "measured_by",
+   "target": "Accuracy",
    "quote": "A selective generation step, trained as a logistic regression model on the sufficiency label and self-rated confidence, beats confidence alone and lifts accuracy on the answered questions by up to 10%.",
    "verifier": "supported",
-   "verifier_reason": "Selective generation step is trained as a logistic regression model.",
-   "quarantined": true,
-   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
-  },
-  {
-   "source": "selective generation step",
-   "relation": "improves_on",
-   "target": "confidence",
-   "quote": "A selective generation step, trained as a logistic regression model on the sufficiency label and self-rated confidence, beats confidence alone and lifts accuracy on the answered questions by up to 10%.",
-   "verifier": "supported",
-   "verifier_reason": "Quote says the step beats confidence alone."
+   "verifier_reason": "Quote says the logistic regression model lifts accuracy."
   }
  ],
  "dropped": [],
  "direction_flipped": [],
  "retyped": [],
  "raw_counts": {
-  "entities": 11,
-  "relations": 6
+  "entities": 12,
+  "relations": 4
  },
  "rejected_by_verifier": []
 }

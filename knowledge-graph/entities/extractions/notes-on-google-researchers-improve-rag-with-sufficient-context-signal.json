@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fb8187cebb33d97e",
+ "extracted_at": "2026-12-20T12:19:32-05:00",
+ "prompt_tokens": 1630,
+ "completion_tokens": 6908,
+ "reasoning_tokens": 6009,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 155.0,
+ "completion_tokens_all": 6908,
+ "entities": [
+  {
+   "name": "RAG",
+   "type": "Concept",
+   "quote": "Google Research's sufficient-context method for RAG"
+  },
+  {
+   "name": "sufficient-context method",
+   "type": "Method",
+   "quote": "Google Research's sufficient-context method for RAG"
+  },
+  {
+   "name": "autorater",
+   "type": "Method",
+   "quote": "Their autorater (best: prompted Gemini 1.5 Pro, 1-shot, 93% accuracy) classifies query-context pairs as sufficient or insufficient"
+  },
+  {
+   "name": "selective-generation method",
+   "type": "Method",
+   "quote": "a selective-generation method combines that signal with self-rated confidence scores"
+  },
+  {
+   "name": "Gemini 1.5 Pro",
+   "type": "Tool",
+   "quote": "prompted Gemini 1.5 Pro"
+  },
+  {
+   "name": "Google Research",
+   "type": "Organization",
+   "quote": "Google Research's sufficient-context method"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "93% accuracy"
+  },
+  {
+   "name": "confidence scores",
+   "type": "Concept",
+   "quote": "self-rated confidence scores"
+  },
+  {
+   "name": "hallucinations",
+   "type": "Concept",
+   "quote": "to train a simple linear model that predicts hallucinations"
+  },
+  {
+   "name": "abstention",
+   "type": "Concept",
+   "quote": "sets coverage-accuracy abstention thresholds"
+  }
+ ],
+ "relations": [
+  {
+   "source": "sufficient-context method",
+   "relation": "proposed_by",
+   "target": "Google Research",
+   "quote": "Search Engine Journal reports on Google Research's sufficient-context method for RAG.",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the method to Google Research."
+  },
+  {
+   "source": "sufficient-context method",
+   "relation": "uses",
+   "target": "RAG",
+   "quote": "Google Research's sufficient-context method for RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes the method as being for RAG.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "autorater",
+   "relation": "uses",
+   "target": "Gemini 1.5 Pro",
+   "quote": "Their autorater (best: prompted Gemini 1.5 Pro, 1-shot, 93% accuracy) classifies query-context pairs as sufficient or insufficient",
+   "verifier": "supported",
+   "verifier_reason": "Autorater is identified as prompted Gemini 1.5 Pro.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "autorater",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Their autorater (best: prompted Gemini 1.5 Pro, 1-shot, 93% accuracy) classifies query-context pairs as sufficient or insufficient",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the autorater's 93% accuracy."
+  },
+  {
+   "source": "Gemini 1.5 Pro",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "The best performing model was Gemini 1.5 Pro with 1-shot prompting, achieving a 93% accuracy rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Gemini 1.5 Pro achieved 93% accuracy."
+  },
+  {
+   "source": "selective-generation method",
+   "relation": "uses",
+   "target": "confidence scores",
+   "quote": "a selective-generation method combines that signal with self-rated confidence scores",
+   "verifier": "supported",
+   "verifier_reason": "Method combines signal with self-rated confidence scores.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "selective-generation method",
+   "relation": "uses",
+   "target": "abstention",
+   "quote": "a selective-generation method combines that signal with self-rated confidence scores to train a simple linear model that predicts hallucinations and sets coverage-accuracy abstention thresholds",
+   "verifier": "supported",
+   "verifier_reason": "Method sets coverage-accuracy abstention thresholds.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

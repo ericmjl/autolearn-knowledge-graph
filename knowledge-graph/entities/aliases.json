@@ -12753,7 +12753,9 @@
   "sufficient-context": {
    "name": "Sufficient Context",
    "type": "Paper",
-   "aliases": [],
+   "aliases": [
+    "sufficient-context method"
+   ],
    "status": "auto"
   },
   "llm-based-autorater": {
@@ -12789,7 +12791,9 @@
   "selective-generation": {
    "name": "Selective generation",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "selective-generation method"
+   ],
    "status": "auto"
   },
   "logistic-regression-model": {
@@ -25419,12 +25423,6 @@
    "aliases": [],
    "status": "auto"
   },
-  "selective-generation-step": {
-   "name": "selective generation step",
-   "type": "Method",
-   "aliases": [],
-   "status": "auto"
-  },
   "logistic-regression": {
    "name": "logistic regression",
    "type": "Method",
@@ -28497,7 +28495,9 @@
   "confidence-score": {
    "name": "confidence score",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "confidence scores"
+   ],
    "status": "auto"
   },
   "luna-high": {
@@ -52310,6 +52310,12 @@
   "trigger-based-maintenance": {
    "name": "trigger-based maintenance",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "search-engine-journal": {
+   "name": "Search Engine Journal",
+   "type": "Paper",
    "aliases": [],
    "status": "auto"
   }

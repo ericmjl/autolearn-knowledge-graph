@@ -978,7 +978,7 @@
   "type": "Method",
   "quote": "The fix is re-baselining, not more examples.",
   "id": "re-baselining",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
@@ -987,7 +987,7 @@
   "type": "Concept",
   "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification",
   "id": "erosion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
@@ -996,7 +996,7 @@
   "type": "Concept",
   "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification",
   "id": "prompt-leakage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
@@ -1005,7 +1005,7 @@
   "type": "Concept",
   "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification",
   "id": "cherry-picked-composition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
@@ -1014,7 +1014,7 @@
   "type": "Concept",
   "quote": "the erosion runs through prompt leakage, cherry-picked composition, and label schema ossification",
   "id": "label-schema-ossification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
@@ -1023,7 +1023,7 @@
   "type": "Concept",
   "quote": "score ceiling creep is the earliest visible signal of the three",
   "id": "score-ceiling-creep",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
@@ -1041,7 +1041,7 @@
   "type": "Concept",
   "quote": "A fixed holdout never touched for iteration, refreshed from the rotation pool on a scheduled cadence",
   "id": "fixed-holdout",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
@@ -60822,6 +60822,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+  "kind": "source-note",
+  "surface": "RAG",
+  "type": "Concept",
+  "quote": "Google Research's sufficient-context method for RAG",
+  "id": "rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+  "kind": "source-note",
+  "surface": "sufficient-context method",
+  "type": "Method",
+  "quote": "Google Research's sufficient-context method for RAG",
+  "id": "sufficient-context",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+  "kind": "source-note",
+  "surface": "autorater",
+  "type": "Method",
+  "quote": "Their autorater (best: prompted Gemini 1.5 Pro, 1-shot, 93% accuracy) classifies query-context pairs as sufficient or insufficient",
+  "id": "autorater",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+  "kind": "source-note",
+  "surface": "selective-generation method",
+  "type": "Method",
+  "quote": "a selective-generation method combines that signal with self-rated confidence scores",
+  "id": "selective-generation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+  "kind": "source-note",
+  "surface": "Gemini 1.5 Pro",
+  "type": "Tool",
+  "quote": "prompted Gemini 1.5 Pro",
+  "id": "gemini-1.5-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+  "kind": "source-note",
+  "surface": "Google Research",
+  "type": "Organization",
+  "quote": "Google Research's sufficient-context method",
+  "id": "google-research",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "93% accuracy",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+  "kind": "source-note",
+  "surface": "confidence scores",
+  "type": "Concept",
+  "quote": "self-rated confidence scores",
+  "id": "confidence-score",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+  "kind": "source-note",
+  "surface": "hallucinations",
+  "type": "Concept",
+  "quote": "to train a simple linear model that predicts hallucinations",
+  "id": "hallucination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+  "kind": "source-note",
+  "surface": "abstention",
+  "type": "Concept",
+  "quote": "sets coverage-accuracy abstention thresholds",
+  "id": "abstention",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
   "kind": "source-note",
   "surface": "BFCL V4",
@@ -93894,7 +93984,7 @@
   "type": "Concept",
   "quote": "Embedding distribution divergence is the more rigorous staleness check.",
   "id": "embedding-distribution-divergence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
@@ -93912,7 +94002,7 @@
   "type": "Concept",
   "quote": "Failure mode coverage gaps are the most actionable signal.",
   "id": "failure-mode-coverage-gaps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
@@ -93921,7 +94011,7 @@
   "type": "Method",
   "quote": "Expiry tagging and production sampling keep the set honest.",
   "id": "expiry-tagging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
@@ -93930,7 +94020,7 @@
   "type": "Method",
   "quote": "A daily production sampling job pulls 50 random queries, scores them with the LLM judge",
   "id": "production-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
@@ -93948,7 +94038,7 @@
   "type": "Method",
   "quote": "Contamination checks and versioned splits prevent silent corruption.",
   "id": "versioned-splits",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
@@ -93957,7 +94047,7 @@
   "type": "Method",
   "quote": "Trigger-based maintenance beats fixed schedules.",
   "id": "trigger-based-maintenance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
@@ -121835,7 +121925,7 @@
  {
   "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
   "kind": "evergreen",
-  "surface": "sufficiency gates",
+  "surface": "Sufficiency gates",
   "type": "Concept",
   "quote": "Sufficiency gates, not relevance scores, keep grounded agents from hallucinating.",
   "id": "sufficiency-gates",
@@ -121844,7 +121934,7 @@
  {
   "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
   "kind": "evergreen",
-  "surface": "relevance scores",
+  "surface": "Relevance scores",
   "type": "Concept",
   "quote": "Sufficiency gates, not relevance scores, keep grounded agents from hallucinating.",
   "id": "relevance-scores",
@@ -121853,19 +121943,10 @@
  {
   "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
   "kind": "evergreen",
-  "surface": "autorater",
+  "surface": "Autorater",
   "type": "Method",
-  "quote": "The mechanism is an autorater: a prompted LLM labels each query-context pair sufficient or insufficient, validated against human gold labels at roughly 93% accuracy",
+  "quote": "The mechanism is an autorater: a prompted LLM labels each query-context pair sufficient or insufficient",
   "id": "autorater",
-  "how": "alias"
- },
- {
-  "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
-  "kind": "evergreen",
-  "surface": "accuracy",
-  "type": "Metric",
-  "quote": "The mechanism is an autorater: a prompted LLM labels each query-context pair sufficient or insufficient, validated against human gold labels at roughly 93% accuracy",
-  "id": "accuracy",
   "how": "alias"
  },
  {
@@ -121873,8 +121954,35 @@
   "kind": "evergreen",
   "surface": "PaLM-24B",
   "type": "Tool",
-  "quote": "Google's autorater matches human-expert labels on 115 examples at least 93% of the time, outperforming fine-tuned PaLM-24B and ground-truth-in-context checks.",
+  "quote": "Google's autorater matches human-expert labels on 115 examples at least 93% of the time, outperforming fine-tuned PaLM-24B",
   "id": "palm-24b",
+  "how": "alias"
+ },
+ {
+  "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
+  "kind": "evergreen",
+  "surface": "FreshQA",
+  "type": "Dataset",
+  "quote": "Standard benchmarks like FreshQA, HotPotQA, and MuSiQue all hide many insufficient-context instances.",
+  "id": "freshqa",
+  "how": "alias"
+ },
+ {
+  "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
+  "kind": "evergreen",
+  "surface": "HotPotQA",
+  "type": "Dataset",
+  "quote": "Standard benchmarks like FreshQA, HotPotQA, and MuSiQue all hide many insufficient-context instances.",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
+  "kind": "evergreen",
+  "surface": "MuSiQue",
+  "type": "Dataset",
+  "quote": "Standard benchmarks like FreshQA, HotPotQA, and MuSiQue all hide many insufficient-context instances.",
+  "id": "musique",
   "how": "alias"
  },
  {
@@ -121898,37 +122006,28 @@
  {
   "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
   "kind": "evergreen",
-  "surface": "selective generation step",
+  "surface": "Search Engine Journal",
+  "type": "Paper",
+  "quote": "In the Search Engine Journal article, the same experiments show that RAG responses still answer correctly 35-62% of the time on insufficient-context questions",
+  "id": "search-engine-journal",
+  "how": "new"
+ },
+ {
+  "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
+  "kind": "evergreen",
+  "surface": "Logistic regression model",
   "type": "Method",
-  "quote": "A selective generation step, trained as a logistic regression model on the sufficiency label and self-rated confidence, beats confidence alone and lifts accuracy on the answered questions by up to 10%.",
-  "id": "selective-generation-step",
+  "quote": "A selective generation step, trained as a logistic regression model on the sufficiency label and self-rated confidence",
+  "id": "logistic-regression-model",
   "how": "alias"
  },
  {
   "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
   "kind": "evergreen",
-  "surface": "logistic regression",
-  "type": "Method",
-  "quote": "A selective generation step, trained as a logistic regression model on the sufficiency label and self-rated confidence, beats confidence alone and lifts accuracy on the answered questions by up to 10%.",
-  "id": "logistic-regression",
-  "how": "alias"
- },
- {
-  "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
-  "kind": "evergreen",
-  "surface": "confidence",
-  "type": "Concept",
-  "quote": "A selective generation step, trained as a logistic regression model on the sufficiency label and self-rated confidence, beats confidence alone and lifts accuracy on the answered questions by up to 10%.",
-  "id": "confidence",
-  "how": "alias"
- },
- {
-  "note": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
-  "kind": "evergreen",
-  "surface": "FreshQA",
-  "type": "Dataset",
-  "quote": "Standard benchmarks like FreshQA, HotPotQA, and MuSiQue all hide many insufficient-context instances.",
-  "id": "freshqa",
+  "surface": "Accuracy",
+  "type": "Metric",
+  "quote": "beats confidence alone and lifts accuracy on the answered questions by up to 10%",
+  "id": "accuracy",
   "how": "alias"
  },
  {
