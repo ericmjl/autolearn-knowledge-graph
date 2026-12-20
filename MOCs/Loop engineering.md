@@ -177,6 +177,7 @@
 - [[notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models|Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models]]
 - [[notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer|Automatic Harness Evolution Fails to Beat Simple Test-Time Scaling · The Behavioral Layer]]
 - [[notes-on-cheap-reward-hacking-detection|Cheap Reward Hacking Detection]]
+- [[notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design|Rethinking Harness Evolution: Why Test-Time Scaling Still Beats Automatic Harness Design]]
 
 ## Notes
 
@@ -349,6 +350,7 @@
 - [[escalation-rate-is-the-canary-that-exposes-a-stale-routing-split|Escalation rate is the canary that exposes a stale routing split]]
 - [[headline-pass-k-hides-timeouts-false-finishes-and-near-misses|Headline pass^k hides timeouts, false finishes, and near-misses]]
 - [[linear-probes-read-the-plan-before-the-suppress|Linear probes read the plan before the suppress]]
+- [[shared-harness-evolution-buys-less-than-matched-test-time-compute|Shared-harness evolution buys less than matched test-time compute]]
 
 ## Open questions
 

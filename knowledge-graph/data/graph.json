@@ -36837,6 +36837,101 @@
       "created_at": "2026-12-20T08:02:00Z",
       "updated_at": "2026-12-20T08:02:00Z",
       "path": "source-notes/notes-on-cheap-reward-hacking-detection.md"
+    },
+    {
+      "id": "initial-harness",
+      "type": "Concept",
+      "label": "Initial Harness",
+      "created_at": "2026-12-20T09:20:35.136677Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives",
+        "held-out-gains-need-both-protocol-stress-and-a-reliability-tail",
+        "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
+        "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+        "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
+        "notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats",
+        "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+        "shared-harness-evolution-buys-less-than-matched-test-time-compute"
+      ]
+    },
+    {
+      "id": "frozen-harness",
+      "type": "Concept",
+      "label": "Frozen Harness",
+      "created_at": "2026-12-20T09:20:35.136677Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
+        "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not",
+        "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+        "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+        "guarded-harness-evolution-trades-adaptation-for-retention",
+        "harness-evolution-makes-the-harness-itself-the-optimization-target",
+        "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance",
+        "shared-harness-evolution-buys-less-than-matched-test-time-compute"
+      ]
+    },
+    {
+      "id": "raw-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+      "type": "RawArticle",
+      "label": "Rethinking Harness Evolution: Why Test-Time Scaling Still Beats Automatic Harness Design",
+      "title": "Rethinking Harness Evolution: Why Test-Time Scaling Still Beats Automatic Harness Design",
+      "url": "https://octagono.org/blog/rethinking-harness-evolution/",
+      "hash_sha256": "0d93389b510ae758",
+      "fetched_at": "2026-12-20T09:02:42Z",
+      "fetch_status": "ok",
+      "domain": "octagono.org",
+      "path": "raw/rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design.md",
+      "created_at": "2026-12-20T09:20:35Z"
+    },
+    {
+      "id": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+      "type": "SourceNote",
+      "label": "Notes on: Rethinking Harness Evolution: Why Test-Time Scaling Still Beats Automatic Harness Design",
+      "title": "Notes on: Rethinking Harness Evolution: Why Test-Time Scaling Still Beats Automatic Harness Design",
+      "raw": "rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+      "url": "https://octagono.org/blog/rethinking-harness-evolution/",
+      "created_at": "2026-12-20T09:03:33Z",
+      "updated_at": "2026-12-20T09:03:33Z",
+      "path": "source-notes/notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design.md"
+    },
+    {
+      "id": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+      "type": "EvergreenNote",
+      "label": "Shared-harness evolution buys less than matched test-time compute",
+      "title": "Shared-harness evolution buys less than matched test-time compute",
+      "slug": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+      "inputs": [
+        "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+        "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures"
+      ],
+      "provenance_urls": [
+        "https://octagono.org/blog/rethinking-harness-evolution/",
+        "https://arxiv.org/html/2609.02889",
+        "https://arxiv.org/html/2608.08466",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3",
+        "https://arxiv.org/html/2610.41216v1"
+      ],
+      "created_at": "2026-12-20T09:17:10Z",
+      "updated_at": "2026-12-20T09:17:10Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/shared-harness-evolution-buys-less-than-matched-test-time-compute.md"
     }
   ],
   "edges": [
@@ -58433,6 +58528,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+      "target": "raw-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents",
       "target": "raw-rethinking-the-evaluation-of-harness-evolution-for-agents"
     },
@@ -66563,6 +66663,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+      "target": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+      "target": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles",
       "target": "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen"
     },
@@ -68113,6 +68223,174 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "initial-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
+      "target": "initial-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats",
+      "target": "initial-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance",
+      "target": "frozen-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+      "target": "initial-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
+      "target": "frozen-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "credit-a-harness-gain-only-when-a-valid-protocol-transform-says-what-survives",
+      "target": "initial-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not",
+      "target": "frozen-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
+      "target": "frozen-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-task-specific-harnesses-evolve-within-the-backbone-s-competence-range",
+      "target": "frozen-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "guarded-harness-evolution-trades-adaptation-for-retention",
+      "target": "frozen-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evolution-makes-the-harness-itself-the-optimization-target",
+      "target": "frozen-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-gains-need-both-protocol-stress-and-a-reliability-tail",
+      "target": "initial-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
+      "target": "initial-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+      "target": "harness-gains",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+      "target": "initial-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+      "target": "frozen-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
