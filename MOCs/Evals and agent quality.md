@@ -309,6 +309,7 @@
 - [[notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co|The Golden Dataset Decay Problem: When Your Eval Set Becomes a Liability - TianPan.co]]
 - [[notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges|Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges Thanks: Correspondence to: zhengxq@fudan.edu.cn]]
 - [[notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds|LLM-as-a-judge calibration against human ratings - 23Minds]]
+- [[notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set|LLM Eval Data Drift Detection: Three Drifts That Age Your Golden Set]]
 
 ## Notes
 
@@ -640,6 +641,7 @@
 - [[a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared|A decayed golden set must be re-baselined before any score can be compared]]
 - [[latent-and-energy-monitoring-catches-proxy-reward-divergence-early|Latent and energy monitoring catches proxy-reward divergence early]]
 - [[a-non-model-judge-change-ships-only-through-a-recorded-recalibration|A non-model judge change ships only through a recorded recalibration]]
+- [[golden-sets-age-through-three-drifts-the-re-measured-tolerance-must-refresh|Golden sets age through three drifts; the re-measured tolerance must refresh]]
 
 ## Open questions
 

@@ -37479,6 +37479,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-non-model-judge-change-ships-only-through-a-recorded-recalibration.md"
+    },
+    {
+      "id": "raw-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+      "type": "RawArticle",
+      "label": "LLM Eval Data Drift Detection: Three Drifts That Age Your Golden Set",
+      "title": "LLM Eval Data Drift Detection: Three Drifts That Age Your Golden Set",
+      "url": "https://futureagi.com/blog/llm-eval-data-drift-detection-2026/",
+      "hash_sha256": "55013a001de684e8",
+      "fetched_at": "2026-12-20T20:02:08Z",
+      "fetch_status": "ok",
+      "domain": "futureagi.com",
+      "path": "raw/llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set.md",
+      "created_at": "2026-12-20T20:14:47Z"
+    },
+    {
+      "id": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Eval Data Drift Detection: Three Drifts That Age Your Golden Set",
+      "title": "Notes on: LLM Eval Data Drift Detection: Three Drifts That Age Your Golden Set",
+      "raw": "llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+      "url": "https://futureagi.com/blog/llm-eval-data-drift-detection-2026/",
+      "created_at": "2026-12-20T20:02:58Z",
+      "updated_at": "2026-12-20T20:02:58Z",
+      "path": "source-notes/notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set.md"
+    },
+    {
+      "id": "golden-sets-age-through-three-drifts-the-re-measured-tolerance-must-refresh",
+      "type": "EvergreenNote",
+      "label": "Golden sets age through three drifts; the re-measured tolerance must refresh",
+      "title": "Golden sets age through three drifts; the re-measured tolerance must refresh",
+      "slug": "golden-sets-age-through-three-drifts-the-re-measured-tolerance-must-refresh",
+      "inputs": [
+        "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+        "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number"
+      ],
+      "provenance_urls": [
+        "https://futureagi.com/blog/llm-eval-data-drift-detection-2026/",
+        "https://www.splunk.com/en_us/blog/artificial-intelligence/introducing-evaluation-engine.html",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://galileo.ai/blog/multi-agent-ai-system-failure-recovery",
+        "https://en.wikipedia.org/wiki/Test",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.composo.ai/post/eval-drift/"
+      ],
+      "created_at": "2026-12-20T20:11:14Z",
+      "updated_at": "2026-12-20T20:11:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/golden-sets-age-through-three-drifts-the-re-measured-tolerance-must-refresh.md"
     }
   ],
   "edges": [
@@ -58919,6 +58971,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+      "target": "raw-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
       "target": "raw-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
     },
@@ -64400,6 +64457,16 @@
     {
       "type": "SYNTHESIZES",
       "source": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+      "target": "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "golden-sets-age-through-three-drifts-the-re-measured-tolerance-must-refresh",
+      "target": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "golden-sets-age-through-three-drifts-the-re-measured-tolerance-must-refresh",
       "target": "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number"
     },
     {
