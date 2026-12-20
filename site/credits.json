@@ -4052,6 +4052,13 @@
   "publication": "Splunk",
   "date": "2026-08-13"
  },
+ "ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models": {
+  "title": "Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models",
+  "url": "https://arxiv.org/html/2604.23460v1",
+  "authors": "Sharan Ramjee Affiliation Stanford University Email sramjee edu",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "uncovering-errors-in-ai-s-most-popular-benchmarks": {
   "title": "Uncovering errors in AI’s most popular benchmarks",
   "url": "https://www.withbeaker.ai/blog/benchmark-defects-before-the-first-rollout",
