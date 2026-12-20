@@ -6660,7 +6660,9 @@
   "claude-family": {
    "name": "Claude-family",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Claude family"
+   ],
    "status": "auto"
   },
   "causal-sensitivity": {
@@ -38744,7 +38746,8 @@
    "name": "LLaMA3-8B-Instruct",
    "type": "Tool",
    "aliases": [
-    "Llama-3-8B-Instruct"
+    "Llama-3-8B-Instruct",
+    "Llama-3.1-8B-Instruct"
    ],
    "status": "auto"
   },
@@ -48922,7 +48925,9 @@
   "claude-3.7-sonnet": {
    "name": "Claude 3.7 Sonnet",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "claude-3.7-sonnet"
+   ],
    "status": "auto"
   },
   "hint": {
@@ -51391,6 +51396,84 @@
   },
   "generated-artifact": {
    "name": "generated artifact",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bfcl-v4": {
+   "name": "BFCL V4",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentic-format-sensitivity": {
+   "name": "Agentic Format Sensitivity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bfcl-v2": {
+   "name": "BFCL V2",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "200-entries": {
+   "name": "200 entries",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "watt-tool-70b": {
+   "name": "watt-tool-70B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coalm-70b": {
+   "name": "CoALM-70B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bitagent-8b": {
+   "name": "BitAgent-8B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "performance": {
+   "name": "performance",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "format-sensitivity": {
+   "name": "format sensitivity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "content-driven-sensitivity": {
+   "name": "content-driven sensitivity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bfcl-v4-sweep": {
+   "name": "BFCL V4 sweep",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "json-function-documentation": {
+   "name": "JSON function documentation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "xml": {
+   "name": "XML",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -77449,6 +77532,36 @@
    "string": 0.818,
    "cosine": 0.876,
    "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "BFCL V2",
+   "b": "BFCL V4",
+   "b_id": "bfcl-v4",
+   "string": 0.857,
+   "cosine": 0.877,
+   "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "performance",
+   "b": "task performance",
+   "b_id": "task-performance",
+   "string": 0.815,
+   "cosine": 0.878,
+   "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "format sensitivity",
+   "b": "Agentic Format Sensitivity",
+   "b_id": "agentic-format-sensitivity",
+   "string": 0.818,
+   "cosine": 0.838,
+   "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

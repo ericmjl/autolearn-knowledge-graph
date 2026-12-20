@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c808e8ed0a32b958",
+ "extracted_at": "2026-12-19T22:23:08-05:00",
+ "prompt_tokens": 1792,
+ "completion_tokens": 4951,
+ "reasoning_tokens": 3859,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 362.0,
+ "completion_tokens_all": 16951,
+ "entities": [
+  {
+   "name": "BFCL V4",
+   "type": "Dataset",
+   "quote": "BFCL V4 adds an Agentic Format Sensitivity evaluation for function calling"
+  },
+  {
+   "name": "Agentic Format Sensitivity",
+   "type": "Concept",
+   "quote": "BFCL V4 adds an Agentic Format Sensitivity evaluation for function calling"
+  },
+  {
+   "name": "BFCL V2",
+   "type": "Dataset",
+   "quote": "From the simple, multiple, parallel and multiple parallel components of expert-curated and live BFCL V2 datasets, they select 200 entries"
+  },
+  {
+   "name": "200 entries",
+   "type": "Dataset",
+   "quote": "From the simple, multiple, parallel and multiple parallel components of expert-curated and live BFCL V2 datasets, they select 200 entries"
+  },
+  {
+   "name": "watt-tool-70B",
+   "type": "Tool",
+   "quote": "watt-tool-70B never outputs JSON format function calls (it outputs Python instead)"
+  },
+  {
+   "name": "CoALM-70B",
+   "type": "Tool",
+   "quote": "CoALM-70B shows near-zero performance with tool call tag requirements"
+  },
+  {
+   "name": "Llama-3.1-8B-Instruct",
+   "type": "Tool",
+   "quote": "small models such as Llama-3.1-8B-Instruct and BitAgent-8B show significant drops"
+  },
+  {
+   "name": "BitAgent-8B",
+   "type": "Tool",
+   "quote": "small models such as Llama-3.1-8B-Instruct and BitAgent-8B show significant drops"
+  },
+  {
+   "name": "Claude family",
+   "type": "Tool",
+   "quote": "Claude family models and function-calling models like watt-tool and CoALM show significant performance drops with XML return format"
+  },
+  {
+   "name": "Python",
+   "type": "Tool",
+   "quote": "watt-tool-70B never outputs JSON format function calls (it outputs Python instead)"
+  },
+  {
+   "name": "performance",
+   "type": "Metric",
+   "quote": "CoALM-70B shows near-zero performance with tool call tag requirements"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Agentic Format Sensitivity",
+   "relation": "part_of",
+   "target": "BFCL V4",
+   "quote": "BFCL V4 adds an Agentic Format Sensitivity evaluation for function calling",
+   "verifier": "supported",
+   "verifier_reason": "BFCL V4 adds Agentic Format Sensitivity as an evaluation component."
+  },
+  {
+   "source": "watt-tool-70B",
+   "relation": "uses",
+   "target": "Python",
+   "quote": "watt-tool-70B never outputs JSON format function calls (it outputs Python instead)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says watt-tool-70B outputs Python instead of JSON.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CoALM-70B",
+   "relation": "measured_by",
+   "target": "performance",
+   "quote": "CoALM-70B shows near-zero performance with tool call tag requirements",
+   "verifier": "supported",
+   "verifier_reason": "Quote states CoALM-70B shows near-zero performance."
+  },
+  {
+   "source": "Llama-3.1-8B-Instruct",
+   "relation": "measured_by",
+   "target": "performance",
+   "quote": "Adding the requirement of outputting calls inside <TOOLCALL></TOOLCALL> tags causes only a slight performance drop overall, but small models such as Llama-3.1-8B-Instruct and BitAgent-8B show significant drops",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Llama-3.1-8B-Instruct shows significant performance drops."
+  },
+  {
+   "source": "BitAgent-8B",
+   "relation": "measured_by",
+   "target": "performance",
+   "quote": "Adding the requirement of outputting calls inside <TOOLCALL></TOOLCALL> tags causes only a slight performance drop overall, but small models such as Llama-3.1-8B-Instruct and BitAgent-8B show significant drops",
+   "verifier": "supported",
+   "verifier_reason": "Quote says BitAgent-8B shows significant performance drops."
+  },
+  {
+   "source": "Claude family",
+   "relation": "measured_by",
+   "target": "performance",
+   "quote": "Claude family models and function-calling models like watt-tool and CoALM show significant performance drops with XML return format",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude family models show significant performance drops."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "200 entries",
+   "relation": "part_of",
+   "target": "BFCL V2",
+   "quote": "From the simple, multiple, parallel and multiple parallel components of expert-curated and live BFCL V2 datasets, they select 200 entries",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says 200 entries are selected from BFCL V2 components, not that they are a component."
+  }
+ ]
+}

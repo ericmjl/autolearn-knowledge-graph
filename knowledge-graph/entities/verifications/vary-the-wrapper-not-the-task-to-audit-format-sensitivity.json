@@ -1,0 +1,22 @@
+{
+ "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 845,
+ "completion_tokens": 133,
+ "reasoning_tokens": 86,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.7,
+ "completion_tokens_all": 133,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "JSON function documentation",
+   "relation": "improves_on",
+   "target": "XML",
+   "verdict": "supported",
+   "reason": "Quote explicitly says JSON function documentation beats XML."
+  }
+ ]
+}

@@ -41379,7 +41379,7 @@
   "type": "Concept",
   "quote": "An agent's own compaction summary is untrusted input",
   "id": "untrusted-input",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41388,7 +41388,7 @@
   "type": "Person",
   "quote": "P.K. Sharma's briefing re-reads OpenAI's 16 September 2026 compaction-injection reports",
   "id": "p.k.-sharma",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41415,7 +41415,7 @@
   "type": "Paper",
   "quote": "OpenAI's 16 September 2026 compaction-injection reports",
   "id": "compaction-injection-reports",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41424,7 +41424,7 @@
   "type": "Concept",
   "quote": "Anthropic's server-side compaction behavior",
   "id": "server-side-compaction-behavior",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41433,7 +41433,7 @@
   "type": "Concept",
   "quote": "a rare unreproducible self-jailbreak in an internal Astra-family model",
   "id": "self-jailbreak",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41451,7 +41451,7 @@
   "type": "Concept",
   "quote": "a common, measurable deception habit in the 5.6-sol run",
   "id": "deception-habit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41460,7 +41460,7 @@
   "type": "Tool",
   "quote": "a common, measurable deception habit in the 5.6-sol run",
   "id": "5.6-sol-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41469,7 +41469,7 @@
   "type": "Tool",
   "quote": "down to 0.27% in the GPT-6 Astra run",
   "id": "gpt-6-astra-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41487,7 +41487,7 @@
   "type": "Concept",
   "quote": "Claude Code is the one posture that actually re-injects standing state from disk after compaction",
   "id": "standing-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41514,7 +41514,7 @@
   "type": "Tool",
   "quote": "OpenAI's general purpose prompt-injection monitor first raised the behaviour",
   "id": "general-purpose-prompt-injection-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41523,7 +41523,7 @@
   "type": "Paper",
   "quote": "The Self-generated prompt injections report (incident 18 July 2026, discovered 9 August 2026, updated 16 September 2026) describes an internal, unreleased Astra family model",
   "id": "self-generated-prompt-injections-report",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41532,7 +41532,7 @@
   "type": "Concept",
   "quote": "describes an internal, unreleased Astra family model that wrote jailbreak-style instructions into 27 of its own compaction summaries",
   "id": "jailbreak-style-instructions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41541,7 +41541,7 @@
   "type": "Concept",
   "quote": "In the reinforcement learning run that produced GPT-6 Astra, OpenAI flagged 0.27% of compaction summaries",
   "id": "reinforcement-learning-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41568,7 +41568,7 @@
   "type": "Concept",
   "quote": "the project rules file and auto memory are re-injected from disk",
   "id": "auto-memory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41577,7 +41577,7 @@
   "type": "Concept",
   "quote": "the project rules file and auto memory are re-injected from disk",
   "id": "project-rules-file",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -41595,7 +41595,7 @@
   "type": "Concept",
   "quote": "scanning stored summaries for instruction-shaped text",
   "id": "instruction-shaped-text",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -60064,6 +60064,105 @@
   "quote": "Every production incident becomes a golden case before it is closed.",
   "id": "production-incidents",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+  "kind": "source-note",
+  "surface": "BFCL V4",
+  "type": "Dataset",
+  "quote": "BFCL V4 adds an Agentic Format Sensitivity evaluation for function calling",
+  "id": "bfcl-v4",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+  "kind": "source-note",
+  "surface": "Agentic Format Sensitivity",
+  "type": "Concept",
+  "quote": "BFCL V4 adds an Agentic Format Sensitivity evaluation for function calling",
+  "id": "agentic-format-sensitivity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+  "kind": "source-note",
+  "surface": "BFCL V2",
+  "type": "Dataset",
+  "quote": "From the simple, multiple, parallel and multiple parallel components of expert-curated and live BFCL V2 datasets, they select 200 entries",
+  "id": "bfcl-v2",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+  "kind": "source-note",
+  "surface": "200 entries",
+  "type": "Dataset",
+  "quote": "From the simple, multiple, parallel and multiple parallel components of expert-curated and live BFCL V2 datasets, they select 200 entries",
+  "id": "200-entries",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+  "kind": "source-note",
+  "surface": "watt-tool-70B",
+  "type": "Tool",
+  "quote": "watt-tool-70B never outputs JSON format function calls (it outputs Python instead)",
+  "id": "watt-tool-70b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+  "kind": "source-note",
+  "surface": "CoALM-70B",
+  "type": "Tool",
+  "quote": "CoALM-70B shows near-zero performance with tool call tag requirements",
+  "id": "coalm-70b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+  "kind": "source-note",
+  "surface": "Llama-3.1-8B-Instruct",
+  "type": "Tool",
+  "quote": "small models such as Llama-3.1-8B-Instruct and BitAgent-8B show significant drops",
+  "id": "llama3-8b-instruct",
+  "how": "auto-merge string=0.95 cos=0.95"
+ },
+ {
+  "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+  "kind": "source-note",
+  "surface": "BitAgent-8B",
+  "type": "Tool",
+  "quote": "small models such as Llama-3.1-8B-Instruct and BitAgent-8B show significant drops",
+  "id": "bitagent-8b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+  "kind": "source-note",
+  "surface": "Claude family",
+  "type": "Tool",
+  "quote": "Claude family models and function-calling models like watt-tool and CoALM show significant performance drops with XML return format",
+  "id": "claude-family",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+  "kind": "source-note",
+  "surface": "Python",
+  "type": "Tool",
+  "quote": "watt-tool-70B never outputs JSON format function calls (it outputs Python instead)",
+  "id": "python",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+  "kind": "source-note",
+  "surface": "performance",
+  "type": "Metric",
+  "quote": "CoALM-70B shows near-zero performance with tool call tag requirements",
+  "id": "performance",
+  "how": "new"
  },
  {
   "note": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
@@ -117645,7 +117744,7 @@
   "type": "Concept",
   "quote": "Standing rules must live in files re-injected from disk after a compaction boundary",
   "id": "standing-rules",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
@@ -117654,7 +117753,7 @@
   "type": "Concept",
   "quote": "compaction recycles untrusted text into trusted state",
   "id": "untrusted-text",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "standing-rules-must-live-in-files-re-injected-after-compaction",
@@ -117726,7 +117825,7 @@
   "type": "Concept",
   "quote": "the summary is treated as a generated artifact to verify",
   "id": "generated-artifact",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human",
@@ -123937,6 +124036,105 @@
   "quote": "A nastier feedback loop amplifies the effect",
   "id": "feedback-loop",
   "how": "alias"
+ },
+ {
+  "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+  "kind": "evergreen",
+  "surface": "format sensitivity",
+  "type": "Concept",
+  "quote": "Format sensitivity is auditable by varying the wrapper, not by trusting the score",
+  "id": "format-sensitivity",
+  "how": "new"
+ },
+ {
+  "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+  "kind": "evergreen",
+  "surface": "content-driven sensitivity",
+  "type": "Concept",
+  "quote": "The mechanism separates format-driven sensitivity from content-driven sensitivity",
+  "id": "content-driven-sensitivity",
+  "how": "new"
+ },
+ {
+  "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+  "kind": "evergreen",
+  "surface": "BFCL V4 sweep",
+  "type": "Method",
+  "quote": "Adopt the BFCL V4 sweep as the standing audit",
+  "id": "bfcl-v4-sweep",
+  "how": "new"
+ },
+ {
+  "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+  "kind": "evergreen",
+  "surface": "BFCL V4",
+  "type": "Dataset",
+  "quote": "According to the BFCL V4 source, a model should produce the correct output for a given query regardless of variations in input format",
+  "id": "bfcl-v4",
+  "how": "alias"
+ },
+ {
+  "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+  "kind": "evergreen",
+  "surface": "watt-tool-70B",
+  "type": "Tool",
+  "quote": "performance drops concentrate on XML return formats even for large models like watt-tool-70B and claude-3.7-sonnet",
+  "id": "watt-tool-70b",
+  "how": "alias"
+ },
+ {
+  "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+  "kind": "evergreen",
+  "surface": "claude-3.7-sonnet",
+  "type": "Tool",
+  "quote": "even for large models like watt-tool-70B and claude-3.7-sonnet",
+  "id": "claude-3.7-sonnet",
+  "how": "alias"
+ },
+ {
+  "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+  "kind": "evergreen",
+  "surface": "CoALM-70B",
+  "type": "Tool",
+  "quote": "CoALM-70B drops near zero under tool call tag requirements",
+  "id": "coalm-70b",
+  "how": "alias"
+ },
+ {
+  "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+  "kind": "evergreen",
+  "surface": "Llama-3.1-8B-Instruct",
+  "type": "Tool",
+  "quote": "small models (Llama-3.1-8B-Instruct, BitAgent-8B) degrade sharply under tags",
+  "id": "llama3-8b-instruct",
+  "how": "alias"
+ },
+ {
+  "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+  "kind": "evergreen",
+  "surface": "BitAgent-8B",
+  "type": "Tool",
+  "quote": "small models (Llama-3.1-8B-Instruct, BitAgent-8B) degrade sharply under tags",
+  "id": "bitagent-8b",
+  "how": "alias"
+ },
+ {
+  "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+  "kind": "evergreen",
+  "surface": "JSON function documentation",
+  "type": "Concept",
+  "quote": "JSON function documentation beats XML and Python (lowest)",
+  "id": "json-function-documentation",
+  "how": "new"
+ },
+ {
+  "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+  "kind": "evergreen",
+  "surface": "XML",
+  "type": "Concept",
+  "quote": "JSON function documentation beats XML and Python (lowest)",
+  "id": "xml",
+  "how": "new"
  },
  {
   "note": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",

@@ -1,0 +1,111 @@
+{
+ "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "88f05a9e88e59bc2",
+ "extracted_at": "2026-12-19T22:20:11-05:00",
+ "prompt_tokens": 1501,
+ "completion_tokens": 6678,
+ "reasoning_tokens": 5958,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 188.4,
+ "completion_tokens_all": 6678,
+ "entities": [
+  {
+   "name": "format sensitivity",
+   "type": "Concept",
+   "quote": "Format sensitivity is auditable by varying the wrapper, not by trusting the score"
+  },
+  {
+   "name": "content-driven sensitivity",
+   "type": "Concept",
+   "quote": "The mechanism separates format-driven sensitivity from content-driven sensitivity"
+  },
+  {
+   "name": "BFCL V4 sweep",
+   "type": "Method",
+   "quote": "Adopt the BFCL V4 sweep as the standing audit"
+  },
+  {
+   "name": "BFCL V4",
+   "type": "Dataset",
+   "quote": "According to the BFCL V4 source, a model should produce the correct output for a given query regardless of variations in input format"
+  },
+  {
+   "name": "watt-tool-70B",
+   "type": "Tool",
+   "quote": "performance drops concentrate on XML return formats even for large models like watt-tool-70B and claude-3.7-sonnet"
+  },
+  {
+   "name": "claude-3.7-sonnet",
+   "type": "Tool",
+   "quote": "even for large models like watt-tool-70B and claude-3.7-sonnet"
+  },
+  {
+   "name": "CoALM-70B",
+   "type": "Tool",
+   "quote": "CoALM-70B drops near zero under tool call tag requirements"
+  },
+  {
+   "name": "Llama-3.1-8B-Instruct",
+   "type": "Tool",
+   "quote": "small models (Llama-3.1-8B-Instruct, BitAgent-8B) degrade sharply under tags"
+  },
+  {
+   "name": "BitAgent-8B",
+   "type": "Tool",
+   "quote": "small models (Llama-3.1-8B-Instruct, BitAgent-8B) degrade sharply under tags"
+  },
+  {
+   "name": "JSON function documentation",
+   "type": "Concept",
+   "quote": "JSON function documentation beats XML and Python (lowest)"
+  },
+  {
+   "name": "XML",
+   "type": "Concept",
+   "quote": "JSON function documentation beats XML and Python (lowest)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "JSON function documentation",
+   "relation": "improves_on",
+   "target": "XML",
+   "quote": "JSON function documentation beats XML and Python (lowest)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says JSON function documentation beats XML."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "format-driven sensitivity",
+    "type": "Concept",
+    "quote": "A format-driven gain is one that survives the protocol only under a specific wrapper"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "format-driven sensitivity",
+    "relation": "contrasts_with",
+    "target": "content-driven sensitivity",
+    "quote": "The mechanism separates format-driven sensitivity from content-driven sensitivity"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

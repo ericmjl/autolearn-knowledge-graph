@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1171,
+ "completion_tokens": 1385,
+ "reasoning_tokens": 1098,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.4,
+ "completion_tokens_all": 1385,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agentic Format Sensitivity",
+   "relation": "part_of",
+   "target": "BFCL V4",
+   "verdict": "supported",
+   "reason": "BFCL V4 adds Agentic Format Sensitivity as an evaluation component."
+  },
+  {
+   "id": 1,
+   "source": "watt-tool-70B",
+   "relation": "uses",
+   "target": "Python",
+   "verdict": "supported",
+   "reason": "Quote says watt-tool-70B outputs Python instead of JSON."
+  },
+  {
+   "id": 2,
+   "source": "CoALM-70B",
+   "relation": "measured_by",
+   "target": "performance",
+   "verdict": "supported",
+   "reason": "Quote states CoALM-70B shows near-zero performance."
+  },
+  {
+   "id": 3,
+   "source": "Llama-3.1-8B-Instruct",
+   "relation": "measured_by",
+   "target": "performance",
+   "verdict": "supported",
+   "reason": "Quote says Llama-3.1-8B-Instruct shows significant performance drops."
+  },
+  {
+   "id": 4,
+   "source": "BitAgent-8B",
+   "relation": "measured_by",
+   "target": "performance",
+   "verdict": "supported",
+   "reason": "Quote says BitAgent-8B shows significant performance drops."
+  },
+  {
+   "id": 5,
+   "source": "Claude family",
+   "relation": "measured_by",
+   "target": "performance",
+   "verdict": "supported",
+   "reason": "Quote says Claude family models show significant performance drops."
+  },
+  {
+   "id": 6,
+   "source": "200 entries",
+   "relation": "part_of",
+   "target": "BFCL V2",
+   "verdict": "co_mention",
+   "reason": "Quote says 200 entries are selected from BFCL V2 components, not that they are a component."
+  }
+ ]
+}
