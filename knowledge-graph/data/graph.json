@@ -6867,15 +6867,17 @@
       "slug": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
       "inputs": [
         "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
-        "grounding-reduces-hallucination-but-cannot-eliminate-it"
+        "grounding-reduces-hallucination-but-cannot-eliminate-it",
+        "notes-on-google-researchers-improve-rag-with-sufficient-context-signal"
       ],
       "provenance_urls": [
         "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/",
         "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
-        "https://en.wikipedia.org/wiki/Large_language_model"
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://www.searchenginejournal.com/google-researchers-improve-rag-with-sufficient-context-signal/542320/"
       ],
       "created_at": "2026-11-26T05:02:33Z",
-      "updated_at": "2026-11-26T05:02:33Z",
+      "updated_at": "2026-12-20T17:12:19Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -37355,6 +37357,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared.md"
+    },
+    {
+      "id": "raw-google-researchers-improve-rag-with-sufficient-context-signal",
+      "type": "RawArticle",
+      "label": "Google Researchers Improve RAG With \"Sufficient Context\" Signal",
+      "title": "Google Researchers Improve RAG With \"Sufficient Context\" Signal",
+      "url": "https://www.searchenginejournal.com/google-researchers-improve-rag-with-sufficient-context-signal/542320/",
+      "hash_sha256": "1f7ab2463797c960",
+      "fetched_at": "2026-12-20T17:02:17Z",
+      "fetch_status": "ok",
+      "domain": "www.searchenginejournal.com",
+      "path": "raw/google-researchers-improve-rag-with-sufficient-context-signal.md",
+      "created_at": "2026-12-20T17:16:02Z"
+    },
+    {
+      "id": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+      "type": "SourceNote",
+      "label": "Notes on: Google Researchers Improve RAG With \"Sufficient Context\" Signal",
+      "title": "Notes on: Google Researchers Improve RAG With \"Sufficient Context\" Signal",
+      "raw": "google-researchers-improve-rag-with-sufficient-context-signal",
+      "url": "https://www.searchenginejournal.com/google-researchers-improve-rag-with-sufficient-context-signal/542320/",
+      "created_at": "2026-12-20T17:05:05Z",
+      "updated_at": "2026-12-20T17:05:05Z",
+      "path": "source-notes/notes-on-google-researchers-improve-rag-with-sufficient-context-signal.md"
     }
   ],
   "edges": [
@@ -56961,6 +56987,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "recency-sliced-scores-expose-the-drift-the-aggregate-hides",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "user-drift-not-system-drift-ages-the-eval-set",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -58184,6 +58287,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
       "target": "raw-golden-eval-datasets-rot-how-to-keep-yours-honest"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+      "target": "raw-google-researchers-improve-rag-with-sufficient-context-signal"
     },
     {
       "type": "SUMMARIZES",
@@ -68095,6 +68203,11 @@
       "target": "grounding-reduces-hallucination-but-cannot-eliminate-it"
     },
     {
+      "type": "SYNTHESIZES",
+      "source": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
+      "target": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal"
+    },
+    {
       "type": "EXTENDS",
       "source": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
       "target": "grounding-reduces-hallucination-but-cannot-eliminate-it",
@@ -69092,83 +69205,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
-      "target": "frozen-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
-      "target": "frozen-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-eval-set-is-rotting-a-theme-fingerprint-drift-check",
-      "target": "frozen-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
-      "target": "frozen-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
-      "target": "frozen-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
-      "target": "frozen-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "recency-sliced-scores-expose-the-drift-the-aggregate-hides",
-      "target": "frozen-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "two-sided-fingerprints-trip-a-frozen-eval-s-re-baseline",
-      "target": "frozen-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "user-drift-not-system-drift-ages-the-eval-set",
-      "target": "frozen-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
