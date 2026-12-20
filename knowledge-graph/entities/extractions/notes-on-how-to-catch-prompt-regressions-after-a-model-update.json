@@ -1,0 +1,202 @@
+{
+ "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "b418ecd890632688",
+ "extracted_at": "2026-12-20T09:27:37-05:00",
+ "seconds": 788.0,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 33973,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "prompt regressions",
+   "type": "Concept",
+   "quote": "How to catch prompt regressions after a model update"
+  },
+  {
+   "name": "model update",
+   "type": "Concept",
+   "quote": "How to catch prompt regressions after a model update"
+  },
+  {
+   "name": "latitude.so",
+   "type": "Organization",
+   "quote": "Link: <https://latitude.so/blog/catch-prompt-regressions-after-model-updates>"
+  },
+  {
+   "name": "Latitude post",
+   "type": "Paper",
+   "quote": "The Latitude post argues prompt regression and prompt drift are two different failures"
+  },
+  {
+   "name": "prompt drift",
+   "type": "Concept",
+   "quote": "prompt regression and prompt drift are two different failures"
+  },
+  {
+   "name": "gold set",
+   "type": "Concept",
+   "quote": "The gold set holds roughly 100 to 300 diverse, non-overlapping pairs"
+  },
+  {
+   "name": "Signal",
+   "type": "Concept",
+   "quote": "post-change failures funnel into a named Signal with an occurrence count"
+  },
+  {
+   "name": "judge",
+   "type": "Method",
+   "quote": "judges are de-biased by swapping baseline and candidate order and forcing reasoning before a score"
+  },
+  {
+   "name": "golden dataset",
+   "type": "Dataset",
+   "quote": "a regression test promoted into the golden dataset"
+  },
+  {
+   "name": "92% alignment",
+   "type": "Metric",
+   "quote": "with 92% alignment against human labels"
+  },
+  {
+   "name": "20% sampling",
+   "type": "Metric",
+   "quote": "runs a judge at 20% sampling"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "LLM-as-a-judge favors the first answer and longer answers"
+  },
+  {
+   "name": "version tracking",
+   "type": "Concept",
+   "quote": "Version tracking enables drift detection."
+  },
+  {
+   "name": "slice-level comparison",
+   "type": "Method",
+   "quote": "Slice-level comparison catches what averages hide."
+  },
+  {
+   "name": "occurrence count",
+   "type": "Metric",
+   "quote": "A recurring post-change failure surfaces as a Signal with an occurrence count over a window"
+  },
+  {
+   "name": "Latitude",
+   "type": "Tool",
+   "quote": "Latitude dispatches a coding agent over MCP"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "Latitude dispatches a coding agent over MCP"
+  },
+  {
+   "name": "Continuous online evaluation",
+   "type": "Concept",
+   "quote": "Continuous online evaluation judges a slice of live traffic rather than 100% of requests"
+  },
+  {
+   "name": "online judge",
+   "type": "Tool",
+   "quote": "the online judge runs at a 20% sampling rate with a 92% alignment score against human labels"
+  },
+  {
+   "name": "alignment score",
+   "type": "Metric",
+   "quote": "with a 92% alignment score against human labels"
+  },
+  {
+   "name": "human labels",
+   "type": "Dataset",
+   "quote": "against human labels"
+  }
+ ],
+ "relations": [
+  {
+   "source": "prompt regressions",
+   "relation": "contrasts_with",
+   "target": "prompt drift",
+   "quote": "prompt regression and prompt drift are two different failures",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts the two as different failures."
+  },
+  {
+   "source": "Signal",
+   "relation": "uses",
+   "target": "judge",
+   "quote": "the Signal example runs a judge at 20% sampling with 92% alignment against human labels",
+   "verifier": "supported",
+   "verifier_reason": "Signal example runs a judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "92% alignment",
+   "quote": "the Signal example runs a judge at 20% sampling with 92% alignment against human labels",
+   "verifier": "supported",
+   "verifier_reason": "Judge is described with 92% alignment against human labels."
+  },
+  {
+   "source": "Latitude",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "Latitude dispatches a coding agent over MCP",
+   "verifier": "supported",
+   "verifier_reason": "Latitude dispatches a coding agent over MCP.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "online judge",
+   "relation": "measured_by",
+   "target": "alignment score",
+   "quote": "the online judge runs at a 20% sampling rate with a 92% alignment score against human labels",
+   "verifier": "supported",
+   "verifier_reason": "Online judge is described with a 92% alignment score."
+  },
+  {
+   "source": "Signal",
+   "relation": "uses",
+   "target": "online judge",
+   "quote": "in the Signal example the online judge runs at a 20% sampling rate",
+   "verifier": "supported",
+   "verifier_reason": "Signal example runs the online judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "alignment score",
+   "relation": "depends_on",
+   "target": "human labels",
+   "quote": "with a 92% alignment score against human labels",
+   "verifier": "supported",
+   "verifier_reason": "Alignment score is stated against human labels."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 28,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Signal",
+   "relation": "measured_by",
+   "target": "occurrence count",
+   "quote": "A recurring post-change failure surfaces as a Signal with an occurrence count over a window",
+   "verifier": "co_mention",
+   "verifier_reason": "Signal and occurrence count are mentioned together, not as measurement."
+  }
+ ]
+}

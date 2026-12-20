@@ -52042,6 +52042,110 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "drift-evidence": {
+   "name": "drift evidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gold-set-refresh": {
+   "name": "gold set refresh",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "version-linked-trace-scoring": {
+   "name": "version-linked trace scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slice-level-drift-alarm": {
+   "name": "slice-level drift alarm",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signals": {
+   "name": "Signals",
+   "type": "Concept",
+   "aliases": [
+    "Signal"
+   ],
+   "status": "auto"
+  },
+  "monthly-refresh": {
+   "name": "monthly refresh",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-regressions": {
+   "name": "prompt regressions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-update": {
+   "name": "model update",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latitude.so": {
+   "name": "latitude.so",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latitude-post": {
+   "name": "Latitude post",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "92-alignment": {
+   "name": "92% alignment",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "20-sampling": {
+   "name": "20% sampling",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "version-tracking": {
+   "name": "version tracking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slice-level-comparison": {
+   "name": "slice-level comparison",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "occurrence-count": {
+   "name": "occurrence count",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "continuous-online-evaluation": {
+   "name": "Continuous online evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alignment-score": {
+   "name": "alignment score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -78577,6 +78681,76 @@
    "string": 0.8,
    "cosine": 0.799,
    "note": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drift evidence",
+   "b": "Dirichlet evidence",
+   "b_id": "dirichlet-evidence",
+   "string": 0.812,
+   "cosine": 0.745,
+   "note": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "monthly refresh",
+   "b": "Monthly versioned refresh",
+   "b_id": "monthly-versioned-refresh",
+   "string": 0.75,
+   "cosine": 0.911,
+   "note": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prompt regressions",
+   "b": "product regression",
+   "b_id": "product-regression",
+   "string": 0.857,
+   "cosine": 0.842,
+   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "latitude.so",
+   "b": "Latitude",
+   "b_id": "latitude",
+   "string": 0.842,
+   "cosine": 0.921,
+   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "version tracking",
+   "b": "conversation tracking",
+   "b_id": "conversation-tracking",
+   "string": 0.865,
+   "cosine": 0.761,
+   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Continuous online evaluation",
+   "b": "Continuous evaluation",
+   "b_id": "continuous-evaluation",
+   "string": 0.857,
+   "cosine": 0.9,
+   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "alignment score",
+   "b": "AlignScore",
+   "b_id": "alignscore",
+   "string": 0.8,
+   "cosine": 0.848,
+   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

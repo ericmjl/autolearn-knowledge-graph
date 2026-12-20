@@ -1,0 +1,110 @@
+{
+ "note": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "26f9aafa7c1fb02b",
+ "extracted_at": "2026-12-20T09:15:41-05:00",
+ "prompt_tokens": 1358,
+ "completion_tokens": 3991,
+ "reasoning_tokens": 3300,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 84.4,
+ "completion_tokens_all": 3991,
+ "entities": [
+  {
+   "name": "drift evidence",
+   "type": "Concept",
+   "quote": "Drift evidence, not the calendar, triggers the gold set refresh."
+  },
+  {
+   "name": "gold set refresh",
+   "type": "Concept",
+   "quote": "Drift evidence, not the calendar, triggers the gold set refresh."
+  },
+  {
+   "name": "version-linked trace scoring",
+   "type": "Method",
+   "quote": "The mechanism is version-linked trace scoring."
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "a score drop with an unchanged prompt version is the definition of drift"
+  },
+  {
+   "name": "slice-level drift alarm",
+   "type": "Concept",
+   "quote": "the slice-level drift alarm decides whether the refresh fires early"
+  },
+  {
+   "name": "online judge",
+   "type": "Method",
+   "quote": "The online judge samples rather than judging everything"
+  },
+  {
+   "name": "alignment",
+   "type": "Metric",
+   "quote": "with a 92% alignment against human labels"
+  },
+  {
+   "name": "feedback loop",
+   "type": "Concept",
+   "quote": "is a feedback loop that closes the cycle"
+  },
+  {
+   "name": "Signals",
+   "type": "Concept",
+   "quote": "traces become named Signals with an occurrence count over a window"
+  },
+  {
+   "name": "monthly refresh",
+   "type": "Concept",
+   "quote": "A monthly refresh on the calendar sets the outer cadence"
+  }
+ ],
+ "relations": [
+  {
+   "source": "gold set refresh",
+   "relation": "depends_on",
+   "target": "drift evidence",
+   "quote": "Drift evidence, not the calendar, triggers the gold set refresh.",
+   "verifier": "supported",
+   "verifier_reason": "Drift evidence triggers the gold set refresh."
+  },
+  {
+   "source": "online judge",
+   "relation": "measured_by",
+   "target": "alignment",
+   "quote": "The online judge samples rather than judging everything: the worked example scores a 20% slice of traffic with a 92% alignment against human labels",
+   "verifier": "supported",
+   "verifier_reason": "Judge scores traffic slice with alignment against human labels."
+  },
+  {
+   "source": "slice-level drift alarm",
+   "relation": "contrasts_with",
+   "target": "monthly refresh",
+   "quote": "A monthly refresh on the calendar sets the outer cadence; the slice-level drift alarm decides whether the refresh fires early.",
+   "verifier": "supported",
+   "verifier_reason": "Monthly cadence and slice-level alarm are set against each other."
+  },
+  {
+   "source": "Signals",
+   "relation": "part_of",
+   "target": "feedback loop",
+   "quote": "The synthesis with the living regression note is a feedback loop that closes the cycle: production failures become traces, traces become named Signals with an occurrence count over a window",
+   "verifier": "supported",
+   "verifier_reason": "Signals are named outputs within the feedback loop."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

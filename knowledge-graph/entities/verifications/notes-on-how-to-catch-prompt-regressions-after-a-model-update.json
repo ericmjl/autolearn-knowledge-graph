@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1067,
+ "completion_tokens": 1639,
+ "reasoning_tokens": 1355,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.4,
+ "completion_tokens_all": 1639,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "prompt regressions",
+   "relation": "contrasts_with",
+   "target": "prompt drift",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts the two as different failures."
+  },
+  {
+   "id": 1,
+   "source": "Signal",
+   "relation": "uses",
+   "target": "judge",
+   "verdict": "supported",
+   "reason": "Signal example runs a judge."
+  },
+  {
+   "id": 2,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "92% alignment",
+   "verdict": "supported",
+   "reason": "Judge is described with 92% alignment against human labels."
+  },
+  {
+   "id": 3,
+   "source": "Latitude",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "supported",
+   "reason": "Latitude dispatches a coding agent over MCP."
+  },
+  {
+   "id": 4,
+   "source": "Signal",
+   "relation": "measured_by",
+   "target": "occurrence count",
+   "verdict": "co_mention",
+   "reason": "Signal and occurrence count are mentioned together, not as measurement."
+  },
+  {
+   "id": 5,
+   "source": "online judge",
+   "relation": "measured_by",
+   "target": "alignment score",
+   "verdict": "supported",
+   "reason": "Online judge is described with a 92% alignment score."
+  },
+  {
+   "id": 6,
+   "source": "Signal",
+   "relation": "uses",
+   "target": "online judge",
+   "verdict": "supported",
+   "reason": "Signal example runs the online judge."
+  },
+  {
+   "id": 7,
+   "source": "alignment score",
+   "relation": "depends_on",
+   "target": "human labels",
+   "verdict": "supported",
+   "reason": "Alignment score is stated against human labels."
+  }
+ ]
+}

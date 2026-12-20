@@ -1,0 +1,46 @@
+{
+ "note": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 994,
+ "completion_tokens": 658,
+ "reasoning_tokens": 506,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.4,
+ "completion_tokens_all": 658,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gold set refresh",
+   "relation": "depends_on",
+   "target": "drift evidence",
+   "verdict": "supported",
+   "reason": "Drift evidence triggers the gold set refresh."
+  },
+  {
+   "id": 1,
+   "source": "online judge",
+   "relation": "measured_by",
+   "target": "alignment",
+   "verdict": "supported",
+   "reason": "Judge scores traffic slice with alignment against human labels."
+  },
+  {
+   "id": 2,
+   "source": "slice-level drift alarm",
+   "relation": "contrasts_with",
+   "target": "monthly refresh",
+   "verdict": "supported",
+   "reason": "Monthly cadence and slice-level alarm are set against each other."
+  },
+  {
+   "id": 3,
+   "source": "Signals",
+   "relation": "part_of",
+   "target": "feedback loop",
+   "verdict": "supported",
+   "reason": "Signals are named outputs within the feedback loop."
+  }
+ ]
+}
