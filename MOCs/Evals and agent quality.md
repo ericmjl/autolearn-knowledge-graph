@@ -303,6 +303,7 @@
 - [[notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models|Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models]]
 - [[notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics|How to read and interpret classical LLM metrics vs. LLM-judge metrics?]]
 - [[notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the|Madrigal's "Failures as Eval Suites" Pattern and How Flow Already Provides the Infrastructure]]
+- [[notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test|AI Evaluation for ML Engineers: Calibration, Judges as Code, and Failure-Mode Driven Test Design]]
 
 ## Notes
 
@@ -629,6 +630,7 @@
 - [[vary-the-wrapper-not-the-task-to-audit-format-sensitivity|Vary the wrapper, not the task, to audit format sensitivity]]
 - [[a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event|A judge's honesty is a standing measurement, not a launch-day event]]
 - [[structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases|Structured gate rejections turn production failures into calibrated eval cases]]
+- [[a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line|A provider refresh re-opens the severity-scaled MCC pass line]]
 
 ## Open questions
 
