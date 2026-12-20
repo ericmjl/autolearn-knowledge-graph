@@ -66,6 +66,7 @@
 - [[cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price|Cost per solved task exposes the harness's token burn at fixed model price]]
 - [[token-signals-stay-green-through-drift-weighted-fingerprints-catch-it|Token signals stay green through drift; weighted fingerprints catch it]]
 - [[size-the-routing-split-from-traffic-samples-and-four-signals|Size the routing split from traffic samples and four signals]]
+- [[subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite|Subsampling stays honest when budgets are cut per-stratum, not per-suite]]
 
 ## Open questions
 

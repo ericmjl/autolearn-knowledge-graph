@@ -37112,6 +37112,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line.md"
+    },
+    {
+      "id": "raw-llm-evaluation-infrastructure-the-complete-guide",
+      "type": "RawArticle",
+      "label": "LLM Evaluation Infrastructure: The Complete Guide",
+      "title": "LLM Evaluation Infrastructure: The Complete Guide",
+      "url": "https://blog.prompt20.com/posts/eval-infrastructure/",
+      "hash_sha256": "38b0cb4f28b511c7",
+      "fetched_at": "2026-12-20T13:02:00Z",
+      "fetch_status": "ok",
+      "domain": "blog.prompt20.com",
+      "path": "raw/llm-evaluation-infrastructure-the-complete-guide.md",
+      "created_at": "2026-12-20T13:15:24Z"
+    },
+    {
+      "id": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Evaluation Infrastructure: The Complete Guide",
+      "title": "Notes on: LLM Evaluation Infrastructure: The Complete Guide",
+      "raw": "llm-evaluation-infrastructure-the-complete-guide",
+      "url": "https://blog.prompt20.com/posts/eval-infrastructure/",
+      "created_at": "2026-12-20T13:03:00Z",
+      "updated_at": "2026-12-20T13:03:00Z",
+      "path": "source-notes/notes-on-llm-evaluation-infrastructure-the-complete-guide.md"
+    },
+    {
+      "id": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+      "type": "EvergreenNote",
+      "label": "Subsampling stays honest when budgets are cut per-stratum, not per-suite",
+      "title": "Subsampling stays honest when budgets are cut per-stratum, not per-suite",
+      "slug": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+      "inputs": [
+        "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+        "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release"
+      ],
+      "provenance_urls": [
+        "https://blog.prompt20.com/posts/eval-infrastructure/",
+        "https://www.evalsuites.com/guides/production-ai-agent-eval-suite-ci-cd",
+        "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-20T13:11:34Z",
+      "updated_at": "2026-12-20T13:11:34Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite.md"
     }
   ],
   "edges": [
@@ -56641,6 +56691,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -58384,6 +58455,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
       "target": "raw-llm-evaluation-framework-trajectories-vs-outputs"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+      "target": "raw-llm-evaluation-infrastructure-the-complete-guide"
     },
     {
       "type": "SUMMARIZES",
@@ -67672,6 +67748,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+      "target": "notes-on-llm-evaluation-infrastructure-the-complete-guide"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+      "target": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize",
       "target": "notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories"
     },
@@ -68715,22 +68801,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
-      "target": "tool-selection",
+      "source": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+      "target": "long-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
+      "source": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
       "target": "eval-suite",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
-      "target": "context-loss",
+      "source": "notes-on-llm-evaluation-infrastructure-the-complete-guide",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite",
+      "target": "agent-evals",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

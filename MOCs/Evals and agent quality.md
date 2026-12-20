@@ -304,6 +304,7 @@
 - [[notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics|How to read and interpret classical LLM metrics vs. LLM-judge metrics?]]
 - [[notes-on-madrigal-s-failures-as-eval-suites-pattern-and-how-flow-already-provides-the|Madrigal's "Failures as Eval Suites" Pattern and How Flow Already Provides the Infrastructure]]
 - [[notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test|AI Evaluation for ML Engineers: Calibration, Judges as Code, and Failure-Mode Driven Test Design]]
+- [[notes-on-llm-evaluation-infrastructure-the-complete-guide|LLM Evaluation Infrastructure: The Complete Guide]]
 
 ## Notes
 
@@ -631,6 +632,7 @@
 - [[a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event|A judge's honesty is a standing measurement, not a launch-day event]]
 - [[structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases|Structured gate rejections turn production failures into calibrated eval cases]]
 - [[a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line|A provider refresh re-opens the severity-scaled MCC pass line]]
+- [[subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite|Subsampling stays honest when budgets are cut per-stratum, not per-suite]]
 
 ## Open questions
 
