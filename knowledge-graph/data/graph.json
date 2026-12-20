@@ -37627,6 +37627,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/two-axis-tamper-audit-holds-the-self-improving-harness-honest.md"
+    },
+    {
+      "id": "raw-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+      "type": "RawArticle",
+      "label": "Stale Retrieval: The Data Quality Problem Your RAG Pipeline Is Hiding - TianPan.co",
+      "title": "Stale Retrieval: The Data Quality Problem Your RAG Pipeline Is Hiding - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/04/15/stale-retrieval-rag-data-quality",
+      "hash_sha256": "0ed3e211186e6ea1",
+      "fetched_at": "2026-12-20T23:01:51Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co.md",
+      "created_at": "2026-12-20T23:15:23Z"
+    },
+    {
+      "id": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+      "type": "SourceNote",
+      "label": "Notes on: Stale Retrieval: The Data Quality Problem Your RAG Pipeline Is Hiding - TianPan.co",
+      "title": "Notes on: Stale Retrieval: The Data Quality Problem Your RAG Pipeline Is Hiding - TianPan.co",
+      "raw": "stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+      "url": "https://tianpan.co/blog/2026/04/15/stale-retrieval-rag-data-quality",
+      "created_at": "2026-12-20T23:02:22Z",
+      "updated_at": "2026-12-20T23:02:22Z",
+      "path": "source-notes/notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co.md"
+    },
+    {
+      "id": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+      "type": "EvergreenNote",
+      "label": "Freshness requires a pipeline of metadata, decay, and regression tests",
+      "title": "Freshness requires a pipeline of metadata, decay, and regression tests",
+      "slug": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+      "inputs": [
+        "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+        "freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026/04/15/stale-retrieval-rag-data-quality",
+        "https://atlan.com/know/llm-knowledge-base-freshness-scoring/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+      ],
+      "created_at": "2026-12-20T23:11:40Z",
+      "updated_at": "2026-12-20T23:11:40Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests.md"
     }
   ],
   "edges": [
@@ -57338,6 +57387,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -59941,6 +60011,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-specification-gaming-the-flip-side-of-ai-ingenuity",
       "target": "raw-specification-gaming-the-flip-side-of-ai-ingenuity"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+      "target": "raw-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co"
     },
     {
       "type": "SUMMARIZES",
@@ -64394,6 +64469,16 @@
       "target": "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge",
       "why": "Note A builds directly on Note B's compiled-wiki framing and adds a new governance/freshness condition and mechanism that the wiki's lint pass cannot provide.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+      "target": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+      "target": "freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see"
     },
     {
       "type": "SYNTHESIZES",
@@ -69554,27 +69639,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-auditing-harness-tampering-in-self-improving-agents",
-      "target": "benchmark-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-auditing-harness-tampering-in-self-improving-agents",
-      "target": "agent-trajectories",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
-      "target": "harness-itself",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
