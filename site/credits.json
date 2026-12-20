@@ -601,6 +601,13 @@
   "publication": "Divinci AI",
   "date": "2026-05-26"
  },
+ "automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer": {
+  "title": "Automatic Harness Evolution Fails to Beat Simple Test-Time Scaling · The Behavioral Layer",
+  "url": "https://behaviorlayer.ai/signal/harness-evolution-evaluation",
+  "authors": "Joel Goldfoot",
+  "publication": "The Behavioral Layer",
+  "date": "2026-07-28"
+ },
  "autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven": {
   "title": "Autonomous Action Runtime Management (AARM): A System Specification for Securing AI-Driven Actions at Runtime",
   "url": "https://arxiv.org/html/2602.09433",
