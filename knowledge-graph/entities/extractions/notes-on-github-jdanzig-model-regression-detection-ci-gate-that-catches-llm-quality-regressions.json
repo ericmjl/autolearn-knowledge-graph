@@ -1,0 +1,169 @@
+{
+ "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4d564e743e5087c4",
+ "extracted_at": "2026-12-20T16:16:02-05:00",
+ "prompt_tokens": 1677,
+ "completion_tokens": 5327,
+ "reasoning_tokens": 3784,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.8,
+ "completion_tokens_all": 5327,
+ "entities": [
+  {
+   "name": "CI gate",
+   "type": "Concept",
+   "quote": "A CI gate that benchmarks every prompt or model change to an LLM feature against a versioned golden eval set and blocks the merge on a statistically significant quality regression, scored by a human-validated LLM judge with bootstrap significance testing."
+  },
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "scored by a human-validated LLM judge with bootstrap significance testing"
+  },
+  {
+   "name": "bootstrap significance testing",
+   "type": "Method",
+   "quote": "scored by a human-validated LLM judge with bootstrap significance testing"
+  },
+  {
+   "name": "golden eval set",
+   "type": "Dataset",
+   "quote": "against a versioned golden eval set"
+  },
+  {
+   "name": "human labels",
+   "type": "Dataset",
+   "quote": "A pinned judge was validated against 15 human labels."
+  },
+  {
+   "name": "eval/judge_labels.json",
+   "type": "Dataset",
+   "quote": "make judge-validate reports pass/fail agreement of 93-100% and mean absolute error of 0.01-0.03 (model claude-opus-4-8) over eval/judge_labels.json."
+  },
+  {
+   "name": "Claude Haiku",
+   "type": "Tool",
+   "quote": "It ran on a real growth-analytics assistant (Claude Haiku, versioned prompt) and caught a brevity-tightened prompt silently degrading answers."
+  },
+  {
+   "name": "claude-opus-4-8",
+   "type": "Tool",
+   "quote": "make judge-validate reports pass/fail agreement of 93-100% and mean absolute error of 0.01-0.03 (model claude-opus-4-8) over eval/judge_labels.json."
+  },
+  {
+   "name": "mean absolute error",
+   "type": "Metric",
+   "quote": "pass/fail agreement of 93-100% and mean absolute error of 0.01-0.03"
+  },
+  {
+   "name": "pass/fail agreement",
+   "type": "Metric",
+   "quote": "pass/fail agreement of 93-100% and mean absolute error of 0.01-0.03"
+  },
+  {
+   "name": "naive any-category gate",
+   "type": "Concept",
+   "quote": "one of ten safety cases flipped but 1/10 is indistinguishable from judge noise, so a naive any-category gate would flake while a naive overall gate would miss the category damage."
+  },
+  {
+   "name": "naive overall gate",
+   "type": "Concept",
+   "quote": "one of ten safety cases flipped but 1/10 is indistinguishable from judge noise, so a naive any-category gate would flake while a naive overall gate would miss the category damage."
+  }
+ ],
+ "relations": [
+  {
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "LLM judge",
+   "quote": "A CI gate that benchmarks every prompt or model change to an LLM feature against a versioned golden eval set and blocks the merge on a statistically significant quality regression, scored by a human-validated LLM judge with bootstrap significance testing.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the gate is scored by a human-validated LLM judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "bootstrap significance testing",
+   "quote": "A CI gate that benchmarks every prompt or model change to an LLM feature against a versioned golden eval set and blocks the merge on a statistically significant quality regression, scored by a human-validated LLM judge with bootstrap significance testing.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly mentions bootstrap significance testing.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "golden eval set",
+   "quote": "A CI gate that benchmarks every prompt or model change to an LLM feature against a versioned golden eval set and blocks the merge on a statistically significant quality regression, scored by a human-validated LLM judge with bootstrap significance testing.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says benchmarks against a versioned golden eval set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "claude-opus-4-8",
+   "relation": "measured_by",
+   "target": "mean absolute error",
+   "quote": "make judge-validate reports pass/fail agreement of 93-100% and mean absolute error of 0.01-0.03 (model claude-opus-4-8) over eval/judge_labels.json.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports mean absolute error for claude-opus-4-8."
+  },
+  {
+   "source": "claude-opus-4-8",
+   "relation": "measured_by",
+   "target": "pass/fail agreement",
+   "quote": "make judge-validate reports pass/fail agreement of 93-100% and mean absolute error of 0.01-0.03 (model claude-opus-4-8) over eval/judge_labels.json.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports pass/fail agreement for claude-opus-4-8."
+  },
+  {
+   "source": "CI gate",
+   "relation": "evaluated_on",
+   "target": "Claude Haiku",
+   "quote": "A CI gate that benchmarks every prompt or model change to an LLM feature against a versioned golden eval set and blocks the merge on a statistically significant quality regression, scored by a human-validated LLM judge with bootstrap significance testing. It ran on a real growth-analytics assistant (Claude Haiku, versioned prompt) and caught a brevity-tightened prompt silently degrading answers.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the gate ran on a Claude Haiku assistant."
+  },
+  {
+   "source": "naive any-category gate",
+   "relation": "contrasts_with",
+   "target": "naive overall gate",
+   "quote": "one of ten safety cases flipped but 1/10 is indistinguishable from judge noise, so a naive any-category gate would flake while a naive overall gate would miss the category damage.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts any-category gate vs overall gate."
+  },
+  {
+   "source": "claude-opus-4-8",
+   "relation": "evaluated_on",
+   "target": "eval/judge_labels.json",
+   "quote": "make judge-validate reports pass/fail agreement of 93-100% and mean absolute error of 0.01-0.03 (model claude-opus-4-8) over eval/judge_labels.json.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says results are reported over eval/judge_labels.json."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM judge",
+    "relation": "evaluated_on",
+    "target": "human labels",
+    "quote": "A pinned judge was validated against 15 human labels."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

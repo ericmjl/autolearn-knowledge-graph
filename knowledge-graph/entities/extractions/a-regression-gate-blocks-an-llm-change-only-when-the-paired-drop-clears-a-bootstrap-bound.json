@@ -1,0 +1,126 @@
+{
+ "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ed7e5b8210207c03",
+ "extracted_at": "2026-12-20T16:15:37-05:00",
+ "prompt_tokens": 1463,
+ "completion_tokens": 4096,
+ "reasoning_tokens": 3119,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 108.7,
+ "completion_tokens_all": 4096,
+ "entities": [
+  {
+   "name": "regression gate",
+   "type": "Concept",
+   "quote": "A regression gate blocks an LLM change only when the paired drop clears a bootstrap bound"
+  },
+  {
+   "name": "bootstrap bound",
+   "type": "Concept",
+   "quote": "A regression gate blocks an LLM change only when the paired drop clears a bootstrap bound"
+  },
+  {
+   "name": "REGRESSION_JUDGE_MODEL",
+   "type": "Tool",
+   "quote": "the pinned judge (REGRESSION_JUDGE_MODEL, temperature fixed) scores definition, application and safety"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "every prompt or model change runs through a versioned golden set (45 cases)"
+  },
+  {
+   "name": "claude-opus-4-8",
+   "type": "Tool",
+   "quote": "MAE 0.01-0.03 on claude-opus-4-8"
+  },
+  {
+   "name": "MAE",
+   "type": "Metric",
+   "quote": "MAE 0.01-0.03 on claude-opus-4-8"
+  },
+  {
+   "name": "pass/fail agreement",
+   "type": "Metric",
+   "quote": "the 93-100% pass/fail agreement (MAE 0.01-0.03 on claude-opus-4-8) is the evidence that the instrument is still trustworthy"
+  },
+  {
+   "name": "model-regression-detection",
+   "type": "Tool",
+   "quote": "GitHub - jdanzig/model-regression-detection: CI gate that catches LLM quality regressions"
+  },
+  {
+   "name": "jdanzig",
+   "type": "Person",
+   "quote": "GitHub - jdanzig/model-regression-detection: CI gate that catches LLM quality regressions"
+  },
+  {
+   "name": "CI bound",
+   "type": "Concept",
+   "quote": "A naive any-category gate would flake on a one-of-ten safety flip, and a naive overall-average gate would miss that category damage; the CI bound threads both."
+  },
+  {
+   "name": "naive overall-average gate",
+   "type": "Concept",
+   "quote": "A naive any-category gate would flake on a one-of-ten safety flip, and a naive overall-average gate would miss that category damage; the CI bound threads both."
+  }
+ ],
+ "relations": [
+  {
+   "source": "regression gate",
+   "relation": "uses",
+   "target": "bootstrap bound",
+   "quote": "A regression gate blocks an LLM change only when the paired drop clears a bootstrap bound",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the gate blocks only when the drop clears a bootstrap bound.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "claude-opus-4-8",
+   "relation": "measured_by",
+   "target": "MAE",
+   "quote": "MAE 0.01-0.03 on claude-opus-4-8",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports MAE 0.01-0.03 on claude-opus-4-8."
+  },
+  {
+   "source": "model-regression-detection",
+   "relation": "proposed_by",
+   "target": "jdanzig",
+   "quote": "GitHub - jdanzig/model-regression-detection: CI gate that catches LLM quality regressions",
+   "verifier": "supported",
+   "verifier_reason": "Quote shows jdanzig/model-regression-detection, indicating jdanzig as creator/owner."
+  },
+  {
+   "source": "CI bound",
+   "relation": "contrasts_with",
+   "target": "naive overall-average gate",
+   "quote": "A naive any-category gate would flake on a one-of-ten safety flip, and a naive overall-average gate would miss that category damage; the CI bound threads both.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the CI bound against the naive overall-average gate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "claude-opus-4-8",
+   "relation": "measured_by",
+   "target": "pass/fail agreement",
+   "quote": "the 93-100% pass/fail agreement (MAE 0.01-0.03 on claude-opus-4-8) is the evidence that the instrument is still trustworthy",
+   "verifier": "co_mention",
+   "verifier_reason": "Pass/fail agreement is evidence about the instrument, not clearly measured on claude-opus-4-8."
+  }
+ ]
+}

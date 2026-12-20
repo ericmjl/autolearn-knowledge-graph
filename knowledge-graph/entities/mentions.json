@@ -3852,6 +3852,105 @@
   "how": "alias"
  },
  {
+  "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+  "kind": "evergreen",
+  "surface": "regression gate",
+  "type": "Concept",
+  "quote": "A regression gate blocks an LLM change only when the paired drop clears a bootstrap bound",
+  "id": "regression-gates",
+  "how": "alias"
+ },
+ {
+  "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+  "kind": "evergreen",
+  "surface": "bootstrap bound",
+  "type": "Concept",
+  "quote": "A regression gate blocks an LLM change only when the paired drop clears a bootstrap bound",
+  "id": "bootstrap-bound",
+  "how": "new"
+ },
+ {
+  "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+  "kind": "evergreen",
+  "surface": "REGRESSION_JUDGE_MODEL",
+  "type": "Tool",
+  "quote": "the pinned judge (REGRESSION_JUDGE_MODEL, temperature fixed) scores definition, application and safety",
+  "id": "regression_judge_model",
+  "how": "new"
+ },
+ {
+  "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "every prompt or model change runs through a versioned golden set (45 cases)",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+  "kind": "evergreen",
+  "surface": "claude-opus-4-8",
+  "type": "Tool",
+  "quote": "MAE 0.01-0.03 on claude-opus-4-8",
+  "id": "claude-opus-4-8",
+  "how": "alias"
+ },
+ {
+  "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+  "kind": "evergreen",
+  "surface": "MAE",
+  "type": "Metric",
+  "quote": "MAE 0.01-0.03 on claude-opus-4-8",
+  "id": "mae",
+  "how": "alias"
+ },
+ {
+  "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+  "kind": "evergreen",
+  "surface": "pass/fail agreement",
+  "type": "Metric",
+  "quote": "the 93-100% pass/fail agreement (MAE 0.01-0.03 on claude-opus-4-8) is the evidence that the instrument is still trustworthy",
+  "id": "pass-fail-agreement",
+  "how": "new"
+ },
+ {
+  "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+  "kind": "evergreen",
+  "surface": "model-regression-detection",
+  "type": "Tool",
+  "quote": "GitHub - jdanzig/model-regression-detection: CI gate that catches LLM quality regressions",
+  "id": "model-regression-detection",
+  "how": "new"
+ },
+ {
+  "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+  "kind": "evergreen",
+  "surface": "jdanzig",
+  "type": "Person",
+  "quote": "GitHub - jdanzig/model-regression-detection: CI gate that catches LLM quality regressions",
+  "id": "jdanzig",
+  "how": "new"
+ },
+ {
+  "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+  "kind": "evergreen",
+  "surface": "CI bound",
+  "type": "Concept",
+  "quote": "A naive any-category gate would flake on a one-of-ten safety flip, and a naive overall-average gate would miss that category damage; the CI bound threads both.",
+  "id": "ci-bound",
+  "how": "new"
+ },
+ {
+  "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+  "kind": "evergreen",
+  "surface": "naive overall-average gate",
+  "type": "Concept",
+  "quote": "A naive any-category gate would flake on a one-of-ten safety flip, and a naive overall-average gate would miss that category damage; the CI bound threads both.",
+  "id": "naive-overall-average-gate",
+  "how": "new"
+ },
+ {
   "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
   "kind": "evergreen",
   "surface": "release gate",
@@ -60372,6 +60471,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+  "kind": "source-note",
+  "surface": "CI gate",
+  "type": "Concept",
+  "quote": "A CI gate that benchmarks every prompt or model change to an LLM feature against a versioned golden eval set and blocks the merge on a statistically significant quality regression, scored by a human-validated LLM judge with bootstrap significance testing.",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Method",
+  "quote": "scored by a human-validated LLM judge with bootstrap significance testing",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+  "kind": "source-note",
+  "surface": "bootstrap significance testing",
+  "type": "Method",
+  "quote": "scored by a human-validated LLM judge with bootstrap significance testing",
+  "id": "bootstrap-significance-testing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+  "kind": "source-note",
+  "surface": "golden eval set",
+  "type": "Dataset",
+  "quote": "against a versioned golden eval set",
+  "id": "golden-eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+  "kind": "source-note",
+  "surface": "human labels",
+  "type": "Dataset",
+  "quote": "A pinned judge was validated against 15 human labels.",
+  "id": "human-labels",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+  "kind": "source-note",
+  "surface": "eval/judge_labels.json",
+  "type": "Dataset",
+  "quote": "make judge-validate reports pass/fail agreement of 93-100% and mean absolute error of 0.01-0.03 (model claude-opus-4-8) over eval/judge_labels.json.",
+  "id": "eval-judge_labels.json",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+  "kind": "source-note",
+  "surface": "Claude Haiku",
+  "type": "Tool",
+  "quote": "It ran on a real growth-analytics assistant (Claude Haiku, versioned prompt) and caught a brevity-tightened prompt silently degrading answers.",
+  "id": "claude-haiku",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+  "kind": "source-note",
+  "surface": "claude-opus-4-8",
+  "type": "Tool",
+  "quote": "make judge-validate reports pass/fail agreement of 93-100% and mean absolute error of 0.01-0.03 (model claude-opus-4-8) over eval/judge_labels.json.",
+  "id": "claude-opus-4-8",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+  "kind": "source-note",
+  "surface": "mean absolute error",
+  "type": "Metric",
+  "quote": "pass/fail agreement of 93-100% and mean absolute error of 0.01-0.03",
+  "id": "mean-absolute-error",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+  "kind": "source-note",
+  "surface": "pass/fail agreement",
+  "type": "Metric",
+  "quote": "pass/fail agreement of 93-100% and mean absolute error of 0.01-0.03",
+  "id": "pass-fail-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+  "kind": "source-note",
+  "surface": "naive any-category gate",
+  "type": "Concept",
+  "quote": "one of ten safety cases flipped but 1/10 is indistinguishable from judge noise, so a naive any-category gate would flake while a naive overall gate would miss the category damage.",
+  "id": "naive-any-category-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+  "kind": "source-note",
+  "surface": "naive overall gate",
+  "type": "Concept",
+  "quote": "one of ten safety cases flipped but 1/10 is indistinguishable from judge noise, so a naive any-category gate would flake while a naive overall gate would miss the category damage.",
+  "id": "naive-overall-gate",
+  "how": "new"
+ },
+ {
   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
   "kind": "source-note",
   "surface": "elyria-ai-revalidation-engine",
@@ -73077,7 +73284,7 @@
   "type": "Concept",
   "quote": "Input-distribution drift is caught by embedding cosine distance.",
   "id": "input-distribution-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
@@ -73086,7 +73293,7 @@
   "type": "Concept",
   "quote": "Prompt-template drift is caught by hashing the active template nightly.",
   "id": "prompt-template-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
@@ -73095,7 +73302,7 @@
   "type": "Concept",
   "quote": "Retrieval-corpus drift is caught by top-k overlap, not by groundedness.",
   "id": "retrieval-corpus-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
@@ -73113,7 +73320,7 @@
   "type": "Method",
   "quote": "Input-distribution drift is caught by embedding cosine distance.",
   "id": "embedding-cosine-distance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
@@ -73122,7 +73329,7 @@
   "type": "Method",
   "quote": "Prompt-template drift is caught by hashing the active template nightly.",
   "id": "hashing-the-active-template-nightly",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
@@ -73131,7 +73338,7 @@
   "type": "Method",
   "quote": "Retrieval-corpus drift is caught by top-k overlap, not by groundedness.",
   "id": "top-k-overlap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
@@ -73158,7 +73365,7 @@
   "type": "Concept",
   "quote": "pin every dataset version to the template hash it was authored against",
   "id": "template-hash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
@@ -73167,7 +73374,7 @@
   "type": "Concept",
   "quote": "Most score movement between refreshes is dataset rot, not model drift.",
   "id": "dataset-rot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",

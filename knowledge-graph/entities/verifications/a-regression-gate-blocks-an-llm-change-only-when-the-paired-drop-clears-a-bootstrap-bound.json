@@ -1,0 +1,54 @@
+{
+ "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1060,
+ "completion_tokens": 938,
+ "reasoning_tokens": 707,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.3,
+ "completion_tokens_all": 938,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "regression gate",
+   "relation": "uses",
+   "target": "bootstrap bound",
+   "verdict": "supported",
+   "reason": "Quote says the gate blocks only when the drop clears a bootstrap bound."
+  },
+  {
+   "id": 1,
+   "source": "claude-opus-4-8",
+   "relation": "measured_by",
+   "target": "MAE",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports MAE 0.01-0.03 on claude-opus-4-8."
+  },
+  {
+   "id": 2,
+   "source": "claude-opus-4-8",
+   "relation": "measured_by",
+   "target": "pass/fail agreement",
+   "verdict": "co_mention",
+   "reason": "Pass/fail agreement is evidence about the instrument, not clearly measured on claude-opus-4-8."
+  },
+  {
+   "id": 3,
+   "source": "model-regression-detection",
+   "relation": "proposed_by",
+   "target": "jdanzig",
+   "verdict": "supported",
+   "reason": "Quote shows jdanzig/model-regression-detection, indicating jdanzig as creator/owner."
+  },
+  {
+   "id": 4,
+   "source": "CI bound",
+   "relation": "contrasts_with",
+   "target": "naive overall-average gate",
+   "verdict": "supported",
+   "reason": "Quote sets the CI bound against the naive overall-average gate."
+  }
+ ]
+}

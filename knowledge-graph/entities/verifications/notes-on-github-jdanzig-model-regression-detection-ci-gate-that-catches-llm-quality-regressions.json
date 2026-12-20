@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1395,
+ "completion_tokens": 802,
+ "reasoning_tokens": 495,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.9,
+ "completion_tokens_all": 802,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Quote says the gate is scored by a human-validated LLM judge."
+  },
+  {
+   "id": 1,
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "bootstrap significance testing",
+   "verdict": "supported",
+   "reason": "Quote explicitly mentions bootstrap significance testing."
+  },
+  {
+   "id": 2,
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "golden eval set",
+   "verdict": "supported",
+   "reason": "Quote says benchmarks against a versioned golden eval set."
+  },
+  {
+   "id": 3,
+   "source": "claude-opus-4-8",
+   "relation": "measured_by",
+   "target": "mean absolute error",
+   "verdict": "supported",
+   "reason": "Quote reports mean absolute error for claude-opus-4-8."
+  },
+  {
+   "id": 4,
+   "source": "claude-opus-4-8",
+   "relation": "measured_by",
+   "target": "pass/fail agreement",
+   "verdict": "supported",
+   "reason": "Quote reports pass/fail agreement for claude-opus-4-8."
+  },
+  {
+   "id": 5,
+   "source": "CI gate",
+   "relation": "evaluated_on",
+   "target": "Claude Haiku",
+   "verdict": "supported",
+   "reason": "Quote says the gate ran on a Claude Haiku assistant."
+  },
+  {
+   "id": 6,
+   "source": "naive any-category gate",
+   "relation": "contrasts_with",
+   "target": "naive overall gate",
+   "verdict": "supported",
+   "reason": "Quote contrasts any-category gate vs overall gate."
+  },
+  {
+   "id": 7,
+   "source": "claude-opus-4-8",
+   "relation": "evaluated_on",
+   "target": "eval/judge_labels.json",
+   "verdict": "supported",
+   "reason": "Quote says results are reported over eval/judge_labels.json."
+  }
+ ]
+}

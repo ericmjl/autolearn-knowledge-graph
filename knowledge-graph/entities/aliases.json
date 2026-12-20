@@ -35820,7 +35820,9 @@
   "regression-gates": {
    "name": "Regression Gates",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "regression gate"
+   ],
    "status": "auto"
   },
   "trajectories": {
@@ -52468,6 +52470,72 @@
   },
   "dataset-rot": {
    "name": "dataset rot",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bootstrap-bound": {
+   "name": "bootstrap bound",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression_judge_model": {
+   "name": "REGRESSION_JUDGE_MODEL",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pass-fail-agreement": {
+   "name": "pass/fail agreement",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-regression-detection": {
+   "name": "model-regression-detection",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jdanzig": {
+   "name": "jdanzig",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-bound": {
+   "name": "CI bound",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-overall-average-gate": {
+   "name": "naive overall-average gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bootstrap-significance-testing": {
+   "name": "bootstrap significance testing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-judge_labels.json": {
+   "name": "eval/judge_labels.json",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-any-category-gate": {
+   "name": "naive any-category gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-overall-gate": {
+   "name": "naive overall gate",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -79236,6 +79304,36 @@
    "string": 0.833,
    "cosine": 0.773,
    "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bootstrap bound",
+   "b": "bootstrap",
+   "b_id": "bootstrap",
+   "string": 0.75,
+   "cosine": 0.884,
+   "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bootstrap significance testing",
+   "b": "paired significance testing",
+   "b_id": "paired-significance-testing",
+   "string": 0.772,
+   "cosine": 0.795,
+   "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "naive overall gate",
+   "b": "naive overall-average gate",
+   "b_id": "naive-overall-average-gate",
+   "string": 0.818,
+   "cosine": 0.932,
+   "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
