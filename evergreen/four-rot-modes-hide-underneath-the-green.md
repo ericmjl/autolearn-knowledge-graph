@@ -2,11 +2,11 @@
 type: "evergreen"
 title: "Four rot modes hide underneath the green"
 created_at: "2026-12-15T20:11:22Z"
-updated_at: "2026-12-15T20:11:22Z"
-inputs: ["notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product", "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest"]
-provenance_urls: ["https://tianpan.co/blog/2026-07-05-the-golden-dataset-that-rots", "https://www.kunalganglani.com/blog/ai-engineering-evals-gates", "https://tianpan.co/blog/2026/04/28/gold-eval-drift-shadow-eval-distribution-shift", "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/", "https://www.langchain.com/blog/agent-evaluation-readiness-checklist", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
+updated_at: "2026-12-20T04:07:25Z"
+inputs: ["notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product", "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest", "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f"]
+provenance_urls: ["https://tianpan.co/blog/2026-07-05-the-golden-dataset-that-rots", "https://www.kunalganglani.com/blog/ai-engineering-evals-gates", "https://tianpan.co/blog/2026/04/28/gold-eval-drift-shadow-eval-distribution-shift", "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/", "https://www.langchain.com/blog/agent-evaluation-readiness-checklist", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://tianpan.co/blog/2026/07/05/the-golden-dataset-that-rots"]
 refutation_status: "untested"
-answers_questions: ["What does a drift signal trigger that the four standard signals (fallback rate, tool errors, retrieval, length shift) miss in eval-set governance?"]
+answers_questions: ["What does a drift signal trigger that the four standard signals (fallback rate, tool errors, retrieval, length shift) miss in eval-set governance?", "How do eval sets older than six months signal failure versus a frozen golden set?"]
 ---
 
 # Four rot modes hide underneath the green
@@ -24,6 +24,7 @@ Budget the maintenance cost the same way code is budgeted: wire the four rot mod
 ## Where it comes from
 
 - [[notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product|The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co]]
+- [[notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f|The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co]]
 
 ## What this builds on
 

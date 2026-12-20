@@ -31154,7 +31154,8 @@
       "slug": "four-rot-modes-hide-underneath-the-green",
       "inputs": [
         "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
-        "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest"
+        "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+        "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f"
       ],
       "provenance_urls": [
         "https://tianpan.co/blog/2026-07-05-the-golden-dataset-that-rots",
@@ -31164,10 +31165,11 @@
         "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
         "https://eugeneyan.com/writing/public-evals",
         "https://arxiv.org/abs/2407.01502",
-        "https://arxiv.org/abs/2401.07339"
+        "https://arxiv.org/abs/2401.07339",
+        "https://tianpan.co/blog/2026/07/05/the-golden-dataset-that-rots"
       ],
       "created_at": "2026-12-15T20:11:22Z",
-      "updated_at": "2026-12-15T20:11:22Z",
+      "updated_at": "2026-12-20T04:07:25Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -36589,6 +36591,48 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/vary-the-wrapper-not-the-task-to-audit-format-sensitivity.md"
+    },
+    {
+      "id": "like-code",
+      "type": "Concept",
+      "label": "Like Code",
+      "created_at": "2026-12-20T04:11:24.332937Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+        "four-rot-modes-hide-underneath-the-green",
+        "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
+        "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+        "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+        "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+        "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+        "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co"
+      ]
+    },
+    {
+      "id": "raw-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+      "type": "RawArticle",
+      "label": "The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co",
+      "title": "The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/07/05/the-golden-dataset-that-rots",
+      "hash_sha256": "e0ec6fba187f7a5b",
+      "fetched_at": "2026-12-20T04:01:42Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f.md",
+      "created_at": "2026-12-20T04:11:24Z"
+    },
+    {
+      "id": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+      "type": "SourceNote",
+      "label": "Notes on: The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co",
+      "title": "Notes on: The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co",
+      "raw": "the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+      "url": "https://tianpan.co/blog/2026/07/05/the-golden-dataset-that-rots",
+      "created_at": "2026-12-20T04:02:12Z",
+      "updated_at": "2026-12-20T04:02:12Z",
+      "path": "source-notes/notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f.md"
     }
   ],
   "edges": [
@@ -55586,6 +55630,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -58304,6 +58369,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better",
       "target": "raw-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+      "target": "raw-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f"
     },
     {
       "type": "SUMMARIZES",
@@ -62406,6 +62476,11 @@
       "type": "SYNTHESIZES",
       "source": "four-rot-modes-hide-underneath-the-green",
       "target": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "four-rot-modes-hide-underneath-the-green",
+      "target": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f"
     },
     {
       "type": "SYNTHESIZES",
@@ -67535,22 +67610,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
-      "target": "tool-use",
+      "source": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
+      "target": "like-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+      "source": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
       "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
-      "target": "tool-use",
+      "source": "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+      "target": "like-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "four-rot-modes-hide-underneath-the-green",
+      "target": "like-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
