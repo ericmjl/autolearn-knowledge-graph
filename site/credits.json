@@ -580,6 +580,13 @@
   "publication": "arXiv",
   "date": "1997-08-20"
  },
+ "auditing-harness-tampering-in-self-improving-agents": {
+  "title": "Auditing Harness Tampering in Self-Improving Agents",
+  "url": "https://www.alphaxiv.org/abs/2609.00069",
+  "authors": "Xing Wang, Xiaoyi Zhang, Jie Shao",
+  "publication": "Alphaxiv",
+  "date": "2026-08-30"
+ },
  "auto-router-for-llms-when-automatic-model-routing-pays-off": {
   "title": "Auto Router for LLMs: When Automatic Model Routing Pays Off",
   "url": "https://www.orcarouter.ai/blog/auto-router",
