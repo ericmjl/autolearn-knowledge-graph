@@ -174,6 +174,7 @@
 - [[notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning|Think Again or Think Longer? Selective Verification for Budget-Aware Reasoning]]
 - [[notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget|Replace, Don’t Expand: Mitigating Context Dilution in Multi-Hop RAG via Fixed-Budget Evidence Assembly]]
 - [[notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks|Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading]]
+- [[notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models|Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models]]
 
 ## Notes
 
@@ -345,6 +346,7 @@
 - [[fixed-budget-repair-repairs-what-the-union-gate-misses|Fixed-budget repair repairs what the union gate misses]]
 - [[escalation-rate-is-the-canary-that-exposes-a-stale-routing-split|Escalation rate is the canary that exposes a stale routing split]]
 - [[headline-pass-k-hides-timeouts-false-finishes-and-near-misses|Headline pass^k hides timeouts, false finishes, and near-misses]]
+- [[linear-probes-read-the-plan-before-the-suppress|Linear probes read the plan before the suppress]]
 
 ## Open questions
 

@@ -300,6 +300,7 @@
 - [[notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning|Think Again or Think Longer? Selective Verification for Budget-Aware Reasoning]]
 - [[notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets|GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets, paired bootstrap significance on per-item score deltas, validated judges, and a PASS/BLOCK/INCONCLUSIVE merge gate that escalates tiers only when it cannot decide. 300 real gemma4 responses, reproducible offline.]]
 - [[notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f|The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co]]
+- [[notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models|Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models]]
 
 ## Notes
 

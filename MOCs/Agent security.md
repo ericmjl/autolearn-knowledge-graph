@@ -218,6 +218,7 @@
 - [[coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor|Coordinated sabotage evasion needs an attacker optimized against the monitor]]
 - [[per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production|Per-slice constraints and a replayed canary keep guardrail thresholds honest in production]]
 - [[standing-rules-must-live-in-files-re-injected-after-compaction|Standing rules must live in files re-injected after compaction]]
+- [[linear-probes-read-the-plan-before-the-suppress|Linear probes read the plan before the suppress]]
 
 ## Open questions
 

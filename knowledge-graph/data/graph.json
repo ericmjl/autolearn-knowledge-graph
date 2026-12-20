@@ -36681,6 +36681,63 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-task-s-monotonicity-decides-whether-coordination-is-needed.md"
+    },
+    {
+      "id": "raw-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+      "type": "RawArticle",
+      "label": "Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models",
+      "title": "Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models",
+      "url": "https://arxiv.org/html/2604.23460v1",
+      "hash_sha256": "f7a13f791736cd33",
+      "fetched_at": "2026-12-20T06:01:37Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models.md",
+      "created_at": "2026-12-20T06:14:28Z"
+    },
+    {
+      "id": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+      "type": "SourceNote",
+      "label": "Notes on: Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models",
+      "title": "Notes on: Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models",
+      "raw": "ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+      "url": "https://arxiv.org/html/2604.23460v1",
+      "created_at": "2026-12-20T06:02:49Z",
+      "updated_at": "2026-12-20T06:02:49Z",
+      "path": "source-notes/notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models.md"
+    },
+    {
+      "id": "linear-probes-read-the-plan-before-the-suppress",
+      "type": "EvergreenNote",
+      "label": "Linear probes read the plan before the suppress",
+      "title": "Linear probes read the plan before the suppress",
+      "slug": "linear-probes-read-the-plan-before-the-suppress",
+      "inputs": [
+        "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+        "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2604.23460v1",
+        "https://menuagentic.com/deep-dives/reasoning-and-test-time-compute/latent-reasoning/",
+        "https://www.goodfire.com/blog/probe-monitors-101",
+        "https://commandline.microsoft.com/misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak/",
+        "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors",
+        "https://arxiv.org/abs/2201.11903",
+        "https://arxiv.org/abs/2305.10601"
+      ],
+      "created_at": "2026-12-20T06:10:55Z",
+      "updated_at": "2026-12-20T06:10:55Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/linear-probes-read-the-plan-before-the-suppress.md"
     }
   ],
   "edges": [
@@ -55776,6 +55833,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+      "target": "multi-agent-coordination",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+      "target": "coordination-helps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -58669,6 +58754,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
       "target": "raw-types-of-multi-agent-system-failures-7-common-failures-splunk"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+      "target": "raw-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models"
     },
     {
       "type": "SUMMARIZES",
@@ -63957,6 +64047,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "linear-probes-read-the-plan-before-the-suppress",
+      "target": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "linear-probes-read-the-plan-before-the-suppress",
+      "target": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
       "target": "notes-on-wiki-lint-dexio-clawhub"
     },
@@ -67750,29 +67850,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
-      "target": "multi-agent-coordination",
+      "source": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
-      "target": "coordination-helps",
+      "source": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+      "target": "reasoning-paths",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
-      "target": "agent-count",
+      "source": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+      "target": "reasoning-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
