@@ -1,14 +1,14 @@
 {
  "note": "four-rot-modes-hide-underneath-the-green",
  "verifier_version": "v2",
- "candidates": 8,
- "prompt_tokens": 1205,
- "completion_tokens": 1341,
- "reasoning_tokens": 1020,
+ "candidates": 6,
+ "prompt_tokens": 1107,
+ "completion_tokens": 1399,
+ "reasoning_tokens": 1168,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 34.1,
- "completion_tokens_all": 1341,
+ "seconds": 86.2,
+ "completion_tokens_all": 1399,
  "judgments": [
   {
    "id": 0,
@@ -16,7 +16,7 @@
    "relation": "part_of",
    "target": "Four rot modes",
    "verdict": "supported",
-   "reason": "Quote lists coverage gaps as one of the four rot modes."
+   "reason": "Quote lists coverage gaps among the four rot modes."
   },
   {
    "id": 1,
@@ -24,7 +24,7 @@
    "relation": "part_of",
    "target": "Four rot modes",
    "verdict": "supported",
-   "reason": "Quote lists stale labels as one of the four rot modes."
+   "reason": "Quote lists stale labels among the four rot modes."
   },
   {
    "id": 2,
@@ -32,47 +32,31 @@
    "relation": "part_of",
    "target": "Four rot modes",
    "verdict": "supported",
-   "reason": "Quote lists distribution skew as one of the four rot modes."
+   "reason": "Quote lists distribution skew among the four rot modes."
   },
   {
    "id": 3,
-   "source": "overfitting to the frozen set",
+   "source": "anti-Goodhart purge",
    "relation": "part_of",
-   "target": "Four rot modes",
-   "verdict": "supported",
-   "reason": "Quote lists overfitting to the frozen set as one of the four rot modes."
+   "target": "quarterly re-balance",
+   "verdict": "co_mention",
+   "reason": "Re-balance doubles as purge; not a component relation."
   },
   {
    "id": 4,
-   "source": "overfitting to the frozen set",
-   "relation": "uses",
-   "target": "Goodhart's law",
-   "verdict": "co_mention",
-   "reason": "Quote mentions both but Goodhart's law acts on the tweaks, not used by overfitting."
-  },
-  {
-   "id": 5,
-   "source": "fallback rate",
-   "relation": "part_of",
-   "target": "four drift signals",
-   "verdict": "supported",
-   "reason": "Quote lists fallback rate as one of the four drift signals."
-  },
-  {
-   "id": 6,
-   "source": "four drift signals",
-   "relation": "uses",
-   "target": "weekly intake",
-   "verdict": "supported",
-   "reason": "Quote says four drift signals route the weekly intake."
-  },
-  {
-   "id": 7,
    "source": "Meta AI",
    "relation": "measured_by",
    "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Meta AI reports accuracy dropping under realistic measurement."
+  },
+  {
+   "id": 5,
+   "source": "overfitting to the frozen set",
+   "relation": "depends_on",
+   "target": "Goodhart's law",
    "verdict": "co_mention",
-   "reason": "Accuracy is a metric Meta AI reports, not a benchmark it is measured on."
+   "reason": "Both mentioned; Goodhart's law explains, not required by, overfitting."
   }
  ]
 }

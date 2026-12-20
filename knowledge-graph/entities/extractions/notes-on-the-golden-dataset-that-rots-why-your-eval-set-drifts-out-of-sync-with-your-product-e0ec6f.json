@@ -1,0 +1,182 @@
+{
+ "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "0a539af873b9f21a",
+ "extracted_at": "2026-12-19T23:25:59-05:00",
+ "seconds": 817.1,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 9657,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "The Golden Dataset That Rots",
+   "type": "Paper",
+   "quote": "The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co"
+  },
+  {
+   "name": "TianPan.co",
+   "type": "Organization",
+   "quote": "The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co"
+  },
+  {
+   "name": "golden dataset",
+   "type": "Concept",
+   "quote": "The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product"
+  },
+  {
+   "name": "golden eval set",
+   "type": "Concept",
+   "quote": "a golden eval set is a living asset, not a fixed fixture"
+  },
+  {
+   "name": "fixed fixture",
+   "type": "Concept",
+   "quote": "a golden eval set is a living asset, not a fixed fixture"
+  },
+  {
+   "name": "rot modes",
+   "type": "Concept",
+   "quote": "The piece names four rot modes: coverage gaps as the product grows"
+  },
+  {
+   "name": "coverage gaps",
+   "type": "Concept",
+   "quote": "coverage gaps as the product grows"
+  },
+  {
+   "name": "stale labels",
+   "type": "Concept",
+   "quote": "stale labels as ground truth shifts"
+  },
+  {
+   "name": "distribution skew",
+   "type": "Concept",
+   "quote": "distribution skew as the mix drifts away from production"
+  },
+  {
+   "name": "self-inflicted overfitting",
+   "type": "Concept",
+   "quote": "self-inflicted overfitting as prompt and model tweaks optimize against the same set until Goodhart's law bites"
+  },
+  {
+   "name": "Goodhart's law",
+   "type": "Concept",
+   "quote": "until Goodhart's law bites"
+  },
+  {
+   "name": "Meta AI",
+   "type": "Organization",
+   "quote": "with a Meta AI result that skewed sets overestimated RAG quality"
+  },
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "skewed sets overestimated RAG quality"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "accuracy dropped 25-30% on the realistic distribution"
+  },
+  {
+   "name": "real user behavior",
+   "type": "Concept",
+   "quote": "The world the set models is real user behavior"
+  },
+  {
+   "name": "Eval drift",
+   "type": "Concept",
+   "quote": "Eval drift is silent: nothing breaks, checks keep landing, and the instrument panel shows all-clear"
+  },
+  {
+   "name": "Eval sets",
+   "type": "Dataset",
+   "quote": "Eval sets need garden-like maintenance, versioned like code."
+  },
+  {
+   "name": "production RAG quality",
+   "type": "Concept",
+   "quote": "overestimated production RAG quality, with accuracy dropping 25-30%"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "A frozen golden set becomes a target, and Goodhart's law does the rest."
+  },
+  {
+   "name": "garden-like maintenance",
+   "type": "Method",
+   "quote": "Eval sets need garden-like maintenance, versioned like code."
+  }
+ ],
+ "relations": [
+  {
+   "source": "The Golden Dataset That Rots",
+   "relation": "proposed_by",
+   "target": "TianPan.co",
+   "quote": "The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co",
+   "verifier": "supported",
+   "verifier_reason": "Title attributes the piece to TianPan.co."
+  },
+  {
+   "source": "golden eval set",
+   "relation": "contrasts_with",
+   "target": "fixed fixture",
+   "quote": "a golden eval set is a living asset, not a fixed fixture",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts golden eval set with fixed fixture."
+  },
+  {
+   "source": "coverage gaps",
+   "relation": "part_of",
+   "target": "rot modes",
+   "quote": "The piece names four rot modes: coverage gaps as the product grows",
+   "verifier": "supported",
+   "verifier_reason": "Coverage gaps named as one of four rot modes."
+  },
+  {
+   "source": "stale labels",
+   "relation": "part_of",
+   "target": "rot modes",
+   "quote": "The piece names four rot modes: coverage gaps as the product grows, stale labels as ground truth shifts",
+   "verifier": "supported",
+   "verifier_reason": "Stale labels named as one of four rot modes."
+  },
+  {
+   "source": "distribution skew",
+   "relation": "part_of",
+   "target": "rot modes",
+   "quote": "The piece names four rot modes: coverage gaps as the product grows, stale labels as ground truth shifts, distribution skew as the mix drifts away from production",
+   "verifier": "supported",
+   "verifier_reason": "Distribution skew named as one of four rot modes."
+  },
+  {
+   "source": "production RAG quality",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "overestimated production RAG quality, with accuracy dropping 25-30% on the realistic distribution",
+   "verifier": "supported",
+   "verifier_reason": "Accuracy is used to quantify production RAG quality."
+  },
+  {
+   "source": "Eval sets",
+   "relation": "depends_on",
+   "target": "garden-like maintenance",
+   "quote": "Eval sets need garden-like maintenance, versioned like code.",
+   "verifier": "supported",
+   "verifier_reason": "Eval sets are said to need garden-like maintenance."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 26,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

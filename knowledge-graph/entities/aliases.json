@@ -43902,18 +43902,6 @@
    "aliases": [],
    "status": "auto"
   },
-  "four-drift-signals": {
-   "name": "four drift signals",
-   "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
-  "fallback-rate": {
-   "name": "fallback rate",
-   "type": "Metric",
-   "aliases": [],
-   "status": "auto"
-  },
   "meta-ai": {
    "name": "Meta AI",
    "type": "Organization",
@@ -51475,6 +51463,60 @@
   "xml": {
    "name": "XML",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "golden-eval-set": {
+   "name": "golden eval set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anti-goodhart-purge": {
+   "name": "anti-Goodhart purge",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "golden-dataset-that-rots": {
+   "name": "The Golden Dataset That Rots",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-fixture": {
+   "name": "fixed fixture",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rot-modes": {
+   "name": "rot modes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-inflicted-overfitting": {
+   "name": "self-inflicted overfitting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "real-user-behavior": {
+   "name": "real user behavior",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-rag-quality": {
+   "name": "production RAG quality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "garden-like-maintenance": {
+   "name": "garden-like maintenance",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -77562,6 +77604,36 @@
    "string": 0.818,
    "cosine": 0.838,
    "note": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "golden eval set",
+   "b": "Gold eval set",
+   "b_id": "gold-eval-set",
+   "string": 0.929,
+   "cosine": 0.92,
+   "note": "four-rot-modes-hide-underneath-the-green",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rot modes",
+   "b": "pro mode",
+   "b_id": "pro-mode",
+   "string": 0.875,
+   "cosine": 0.698,
+   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "real user behavior",
+   "b": "real-world behavior",
+   "b_id": "real-world-behavior",
+   "string": 0.811,
+   "cosine": 0.899,
+   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

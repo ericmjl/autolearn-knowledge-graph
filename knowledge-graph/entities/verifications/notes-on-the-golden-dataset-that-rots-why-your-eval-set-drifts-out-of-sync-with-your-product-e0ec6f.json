@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1086,
+ "completion_tokens": 772,
+ "reasoning_tokens": 519,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.9,
+ "completion_tokens_all": 772,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "The Golden Dataset That Rots",
+   "relation": "proposed_by",
+   "target": "TianPan.co",
+   "verdict": "supported",
+   "reason": "Title attributes the piece to TianPan.co."
+  },
+  {
+   "id": 1,
+   "source": "golden eval set",
+   "relation": "contrasts_with",
+   "target": "fixed fixture",
+   "verdict": "supported",
+   "reason": "Quote contrasts golden eval set with fixed fixture."
+  },
+  {
+   "id": 2,
+   "source": "coverage gaps",
+   "relation": "part_of",
+   "target": "rot modes",
+   "verdict": "supported",
+   "reason": "Coverage gaps named as one of four rot modes."
+  },
+  {
+   "id": 3,
+   "source": "stale labels",
+   "relation": "part_of",
+   "target": "rot modes",
+   "verdict": "supported",
+   "reason": "Stale labels named as one of four rot modes."
+  },
+  {
+   "id": 4,
+   "source": "distribution skew",
+   "relation": "part_of",
+   "target": "rot modes",
+   "verdict": "supported",
+   "reason": "Distribution skew named as one of four rot modes."
+  },
+  {
+   "id": 5,
+   "source": "production RAG quality",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Accuracy is used to quantify production RAG quality."
+  },
+  {
+   "id": 6,
+   "source": "Eval sets",
+   "relation": "depends_on",
+   "target": "garden-like maintenance",
+   "verdict": "supported",
+   "reason": "Eval sets are said to need garden-like maintenance."
+  }
+ ]
+}
