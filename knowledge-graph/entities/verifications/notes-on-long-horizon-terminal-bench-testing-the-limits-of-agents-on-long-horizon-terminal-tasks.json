@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1076,
+ "completion_tokens": 868,
+ "reasoning_tokens": 617,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.5,
+ "completion_tokens_all": 868,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Grok 4.5",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote states Grok 4.5 reaches 28.3% pass@1."
+  },
+  {
+   "id": 1,
+   "source": "Kimi K2.6",
+   "relation": "measured_by",
+   "target": "mean reward",
+   "verdict": "supported",
+   "reason": "Quote reports Kimi K2.6 mean reward of 0.25."
+  },
+  {
+   "id": 2,
+   "source": "GLM 5.2",
+   "relation": "measured_by",
+   "target": "mean reward",
+   "verdict": "supported",
+   "reason": "Quote assigns GLM 5.2 mean reward 0.32."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "mean reward",
+   "verdict": "supported",
+   "reason": "Quote assigns GPT-5.4 mean reward 0.27."
+  },
+  {
+   "id": 4,
+   "source": "pass rate",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "verdict": "co_mention",
+   "reason": "Spearman rho quantifies correlation between pass rate and mean reward, not pass rate measurement."
+  },
+  {
+   "id": 5,
+   "source": "Dense rewards",
+   "relation": "contrasts_with",
+   "target": "binary pass/fail",
+   "verdict": "supported",
+   "reason": "Quote contrasts dense rewards with binary pass/fail."
+  }
+ ]
+}

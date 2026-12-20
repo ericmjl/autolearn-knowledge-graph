@@ -6183,7 +6183,9 @@
   "kimi-2.6": {
    "name": "Kimi 2.6",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Kimi K2.6"
+   ],
    "status": "auto"
   },
   "qwen-3.6-flash": {
@@ -51155,6 +51157,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "mean-reward": {
+   "name": "mean reward",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "near-miss-band": {
+   "name": "near-miss band",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-finish": {
+   "name": "false-finish",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "subtask-grading-benchmark": {
+   "name": "subtask-grading benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "long-horizon-terminal-bench": {
+   "name": "Long-Horizon-Terminal-Bench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kimi-k2.7-code": {
+   "name": "Kimi K2.7 Code",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dense-rewards": {
+   "name": "Dense rewards",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "binary-pass-fail": {
+   "name": "binary pass/fail",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -77010,6 +77060,36 @@
    "string": 0.8,
    "cosine": 0.765,
    "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Long-Horizon-Terminal-Bench",
+   "b": "Terminal-Bench",
+   "b_id": "terminal-bench",
+   "string": 0.683,
+   "cosine": 0.87,
+   "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Kimi K2.7 Code",
+   "b": "Kimi-K2.5",
+   "b_id": "kimi-k2.5",
+   "string": 0.696,
+   "cosine": 0.888,
+   "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "binary pass/fail",
+   "b": "binary pass/fail evals",
+   "b_id": "binary-pass-fail-evals",
+   "string": 0.865,
+   "cosine": 0.886,
+   "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

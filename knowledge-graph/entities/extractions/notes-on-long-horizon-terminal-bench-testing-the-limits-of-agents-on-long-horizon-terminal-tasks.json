@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "57e865cfe72f6cf9",
+ "extracted_at": "2026-12-19T19:21:08-05:00",
+ "prompt_tokens": 1957,
+ "completion_tokens": 5161,
+ "reasoning_tokens": 4125,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 221.2,
+ "completion_tokens_all": 5161,
+ "entities": [
+  {
+   "name": "Long-Horizon-Terminal-Bench",
+   "type": "Dataset",
+   "quote": "Long-Horizon-Terminal-Bench evaluates 17 frontier models on 46 containerized long-horizon terminal tasks"
+  },
+  {
+   "name": "Grok 4.5",
+   "type": "Tool",
+   "quote": "Grok 4.5 is the strongest, passing 28.3% of tasks at a 0.95 reward threshold"
+  },
+  {
+   "name": "Kimi K2.6",
+   "type": "Tool",
+   "quote": "Kimi K2.6 solves zero tasks at R>=0.95 yet has five near-misses and a mean reward of 0.25"
+  },
+  {
+   "name": "Kimi K2.7 Code",
+   "type": "Tool",
+   "quote": "Kimi K2.7 Code at R=0.92 on duckdb-optimizer-closure"
+  },
+  {
+   "name": "GLM 5.2",
+   "type": "Tool",
+   "quote": "GLM 5.2 at R=0.90 on apex-ib244-matter"
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "mean reward spans 0.27 (GPT-5.4) to 0.32 (GLM 5.2)"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "Grok 4.5 reaches 28.3% pass@1 at R>=0.95"
+  },
+  {
+   "name": "mean reward",
+   "type": "Metric",
+   "quote": "mean reward spans 0.27 (GPT-5.4) to 0.32 (GLM 5.2)"
+  },
+  {
+   "name": "Spearman rho",
+   "type": "Metric",
+   "quote": "pass rate and mean reward correlate only moderately (Spearman rho=0.74)"
+  },
+  {
+   "name": "Dense rewards",
+   "type": "Concept",
+   "quote": "Dense rewards expose failure patterns binary pass/fail hides"
+  },
+  {
+   "name": "binary pass/fail",
+   "type": "Concept",
+   "quote": "Dense rewards expose failure patterns binary pass/fail hides"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "pass rate and mean reward correlate only moderately (Spearman rho=0.74)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Grok 4.5",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "Grok 4.5 reaches 28.3% pass@1 at R>=0.95",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Grok 4.5 reaches 28.3% pass@1."
+  },
+  {
+   "source": "Kimi K2.6",
+   "relation": "measured_by",
+   "target": "mean reward",
+   "quote": "Kimi K2.6 solves zero tasks at R>=0.95 yet has five near-misses and a mean reward of 0.25",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Kimi K2.6 mean reward of 0.25."
+  },
+  {
+   "source": "GLM 5.2",
+   "relation": "measured_by",
+   "target": "mean reward",
+   "quote": "mean reward spans 0.27 (GPT-5.4) to 0.32 (GLM 5.2)",
+   "verifier": "supported",
+   "verifier_reason": "Quote assigns GLM 5.2 mean reward 0.32."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "mean reward",
+   "quote": "mean reward spans 0.27 (GPT-5.4) to 0.32 (GLM 5.2)",
+   "verifier": "supported",
+   "verifier_reason": "Quote assigns GPT-5.4 mean reward 0.27."
+  },
+  {
+   "source": "Dense rewards",
+   "relation": "contrasts_with",
+   "target": "binary pass/fail",
+   "quote": "Dense rewards expose failure patterns binary pass/fail hides",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts dense rewards with binary pass/fail."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "pass rate",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "quote": "pass rate and mean reward correlate only moderately (Spearman rho=0.74)",
+   "verifier": "co_mention",
+   "verifier_reason": "Spearman rho quantifies correlation between pass rate and mean reward, not pass rate measurement."
+  }
+ ]
+}

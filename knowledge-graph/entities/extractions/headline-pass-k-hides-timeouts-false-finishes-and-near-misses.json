@@ -1,0 +1,111 @@
+{
+ "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "22b558268367fe7f",
+ "extracted_at": "2026-12-19T19:20:56-05:00",
+ "prompt_tokens": 1578,
+ "completion_tokens": 4499,
+ "reasoning_tokens": 3559,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 209.4,
+ "completion_tokens_all": 4499,
+ "entities": [
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "Headline pass^k is necessary but hides the failure modes that matter at long horizons."
+  },
+  {
+   "name": "mean reward",
+   "type": "Metric",
+   "quote": "Pass rate and mean reward rank models differently (Spearman rho=0.74)"
+  },
+  {
+   "name": "Spearman rho",
+   "type": "Metric",
+   "quote": "Pass rate and mean reward rank models differently (Spearman rho=0.74)"
+  },
+  {
+   "name": "near-miss band",
+   "type": "Concept",
+   "quote": "The hidden structure shows up in the near-miss band, which occurs nearly twice as often as full passes (90 vs 50)."
+  },
+  {
+   "name": "false-finish",
+   "type": "Concept",
+   "quote": "Report pass^k per duration bucket next to mean subtask reward, near-miss count, and false-finish flags, and gate the release on the very-long bucket plus the false-finish rate, not on headline pass@1 alone."
+  },
+  {
+   "name": "subtask-grading benchmark",
+   "type": "Dataset",
+   "quote": "In the subtask-grading benchmark, each of 46 terminal tasks decomposes into semantically meaningful subtasks scored within [0,1] by a deterministic, environment-grounded grader"
+  },
+  {
+   "name": "Grok 4.5",
+   "type": "Tool",
+   "quote": "Grok 4.5 resolves 28.3% of tasks at R>=0.95 (13/46) and 19.6% at R>=1.0"
+  },
+  {
+   "name": "Kimi K2.6",
+   "type": "Tool",
+   "quote": "A model with zero passes at 0.95, Kimi K2.6, still holds five near-misses and a mean reward of 0.25."
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "among models tied at one solved task, the mean reward spans 0.27 (GPT-5.4) to 0.32 (GLM 5.2)"
+  },
+  {
+   "name": "GLM 5.2",
+   "type": "Tool",
+   "quote": "among models tied at one solved task, the mean reward spans 0.27 (GPT-5.4) to 0.32 (GLM 5.2)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Kimi K2.6",
+   "relation": "measured_by",
+   "target": "mean reward",
+   "quote": "A model with zero passes at 0.95, Kimi K2.6, still holds five near-misses and a mean reward of 0.25.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Kimi K2.6 has a mean reward of 0.25."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "mean reward",
+   "quote": "among models tied at one solved task, the mean reward spans 0.27 (GPT-5.4) to 0.32 (GLM 5.2)",
+   "verifier": "supported",
+   "verifier_reason": "Quote assigns GPT-5.4 a mean reward of 0.27."
+  },
+  {
+   "source": "GLM 5.2",
+   "relation": "measured_by",
+   "target": "mean reward",
+   "quote": "among models tied at one solved task, the mean reward spans 0.27 (GPT-5.4) to 0.32 (GLM 5.2)",
+   "verifier": "supported",
+   "verifier_reason": "Quote assigns GLM 5.2 a mean reward of 0.32."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "mean reward",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "quote": "Pass rate and mean reward rank models differently (Spearman rho=0.74)",
+   "verifier": "co_mention",
+   "verifier_reason": "Spearman rho compares pass rate and mean reward rankings, not mean reward itself."
+  }
+ ]
+}

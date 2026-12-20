@@ -1,0 +1,46 @@
+{
+ "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1024,
+ "completion_tokens": 643,
+ "reasoning_tokens": 462,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.1,
+ "completion_tokens_all": 643,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Kimi K2.6",
+   "relation": "measured_by",
+   "target": "mean reward",
+   "verdict": "supported",
+   "reason": "Quote states Kimi K2.6 has a mean reward of 0.25."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "mean reward",
+   "verdict": "supported",
+   "reason": "Quote assigns GPT-5.4 a mean reward of 0.27."
+  },
+  {
+   "id": 2,
+   "source": "GLM 5.2",
+   "relation": "measured_by",
+   "target": "mean reward",
+   "verdict": "supported",
+   "reason": "Quote assigns GLM 5.2 a mean reward of 0.32."
+  },
+  {
+   "id": 3,
+   "source": "mean reward",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "verdict": "co_mention",
+   "reason": "Spearman rho compares pass rate and mean reward rankings, not mean reward itself."
+  }
+ ]
+}

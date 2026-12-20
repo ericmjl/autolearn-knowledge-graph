@@ -19554,7 +19554,7 @@
   "type": "Concept",
   "quote": "the documented TrueFoundry pattern records the consequence",
   "id": "truefoundry-pattern",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
@@ -19572,7 +19572,7 @@
   "type": "Concept",
   "quote": "as a cheap model's output format changed and the verifier started failing on nearly every response",
   "id": "output-format",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
@@ -19590,7 +19590,7 @@
   "type": "Method",
   "quote": "graduate to semantic routing only when the eval set proves it buys something",
   "id": "semantic-routing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
@@ -25980,6 +25980,96 @@
   "type": "Dataset",
   "quote": "five out-of-distribution benchmarks are evaluated",
   "id": "out-of-distribution-benchmarks",
+  "how": "alias"
+ },
+ {
+  "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+  "kind": "evergreen",
+  "surface": "pass^k",
+  "type": "Metric",
+  "quote": "Headline pass^k is necessary but hides the failure modes that matter at long horizons.",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+  "kind": "evergreen",
+  "surface": "mean reward",
+  "type": "Metric",
+  "quote": "Pass rate and mean reward rank models differently (Spearman rho=0.74)",
+  "id": "mean-reward",
+  "how": "new"
+ },
+ {
+  "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+  "kind": "evergreen",
+  "surface": "Spearman rho",
+  "type": "Metric",
+  "quote": "Pass rate and mean reward rank models differently (Spearman rho=0.74)",
+  "id": "spearman-rho",
+  "how": "alias"
+ },
+ {
+  "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+  "kind": "evergreen",
+  "surface": "near-miss band",
+  "type": "Concept",
+  "quote": "The hidden structure shows up in the near-miss band, which occurs nearly twice as often as full passes (90 vs 50).",
+  "id": "near-miss-band",
+  "how": "new"
+ },
+ {
+  "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+  "kind": "evergreen",
+  "surface": "false-finish",
+  "type": "Concept",
+  "quote": "Report pass^k per duration bucket next to mean subtask reward, near-miss count, and false-finish flags, and gate the release on the very-long bucket plus the false-finish rate, not on headline pass@1 alone.",
+  "id": "false-finish",
+  "how": "new"
+ },
+ {
+  "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+  "kind": "evergreen",
+  "surface": "subtask-grading benchmark",
+  "type": "Dataset",
+  "quote": "In the subtask-grading benchmark, each of 46 terminal tasks decomposes into semantically meaningful subtasks scored within [0,1] by a deterministic, environment-grounded grader",
+  "id": "subtask-grading-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+  "kind": "evergreen",
+  "surface": "Grok 4.5",
+  "type": "Tool",
+  "quote": "Grok 4.5 resolves 28.3% of tasks at R>=0.95 (13/46) and 19.6% at R>=1.0",
+  "id": "grok-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+  "kind": "evergreen",
+  "surface": "Kimi K2.6",
+  "type": "Tool",
+  "quote": "A model with zero passes at 0.95, Kimi K2.6, still holds five near-misses and a mean reward of 0.25.",
+  "id": "kimi-2.6",
+  "how": "auto-merge string=0.94 cos=0.93"
+ },
+ {
+  "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+  "kind": "evergreen",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "among models tied at one solved task, the mean reward spans 0.27 (GPT-5.4) to 0.32 (GLM 5.2)",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+  "kind": "evergreen",
+  "surface": "GLM 5.2",
+  "type": "Tool",
+  "quote": "among models tied at one solved task, the mean reward spans 0.27 (GPT-5.4) to 0.32 (GLM 5.2)",
+  "id": "glm-5.2",
   "how": "alias"
  },
  {
@@ -73251,6 +73341,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+  "kind": "source-note",
+  "surface": "Long-Horizon-Terminal-Bench",
+  "type": "Dataset",
+  "quote": "Long-Horizon-Terminal-Bench evaluates 17 frontier models on 46 containerized long-horizon terminal tasks",
+  "id": "long-horizon-terminal-bench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+  "kind": "source-note",
+  "surface": "Grok 4.5",
+  "type": "Tool",
+  "quote": "Grok 4.5 is the strongest, passing 28.3% of tasks at a 0.95 reward threshold",
+  "id": "grok-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+  "kind": "source-note",
+  "surface": "Kimi K2.6",
+  "type": "Tool",
+  "quote": "Kimi K2.6 solves zero tasks at R>=0.95 yet has five near-misses and a mean reward of 0.25",
+  "id": "kimi-2.6",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+  "kind": "source-note",
+  "surface": "Kimi K2.7 Code",
+  "type": "Tool",
+  "quote": "Kimi K2.7 Code at R=0.92 on duckdb-optimizer-closure",
+  "id": "kimi-k2.7-code",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+  "kind": "source-note",
+  "surface": "GLM 5.2",
+  "type": "Tool",
+  "quote": "GLM 5.2 at R=0.90 on apex-ib244-matter",
+  "id": "glm-5.2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+  "kind": "source-note",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "mean reward spans 0.27 (GPT-5.4) to 0.32 (GLM 5.2)",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+  "kind": "source-note",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "Grok 4.5 reaches 28.3% pass@1 at R>=0.95",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+  "kind": "source-note",
+  "surface": "mean reward",
+  "type": "Metric",
+  "quote": "mean reward spans 0.27 (GPT-5.4) to 0.32 (GLM 5.2)",
+  "id": "mean-reward",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+  "kind": "source-note",
+  "surface": "Spearman rho",
+  "type": "Metric",
+  "quote": "pass rate and mean reward correlate only moderately (Spearman rho=0.74)",
+  "id": "spearman-rho",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+  "kind": "source-note",
+  "surface": "Dense rewards",
+  "type": "Concept",
+  "quote": "Dense rewards expose failure patterns binary pass/fail hides",
+  "id": "dense-rewards",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+  "kind": "source-note",
+  "surface": "binary pass/fail",
+  "type": "Concept",
+  "quote": "Dense rewards expose failure patterns binary pass/fail hides",
+  "id": "binary-pass-fail",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+  "kind": "source-note",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "pass rate and mean reward correlate only moderately (Spearman rho=0.74)",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
   "kind": "source-note",
   "surface": "METR",
@@ -75309,7 +75507,7 @@
   "type": "Concept",
   "quote": "Cascade drift fails silently on output-format changes.",
   "id": "cascade-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
@@ -75336,7 +75534,7 @@
   "type": "Concept",
   "quote": "Routing and failover share machinery but need separate logic.",
   "id": "failover",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
@@ -75345,7 +75543,7 @@
   "type": "Method",
   "quote": "Start with explicit task tags from application code",
   "id": "explicit-task-tags",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
@@ -75363,7 +75561,7 @@
   "type": "Concept",
   "quote": "A quality signal is needed alongside a cost signal.",
   "id": "cost-signal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
@@ -75381,7 +75579,7 @@
   "type": "Concept",
   "quote": "should pass that as metadata (routing_hint)",
   "id": "routing_hint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
