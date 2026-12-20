@@ -36484,6 +36484,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human.md"
+    },
+    {
+      "id": "raw-an-agent-s-own-compaction-summary-is-untrusted-input",
+      "type": "RawArticle",
+      "label": "An agent's own compaction summary is untrusted input",
+      "title": "An agent's own compaction summary is untrusted input",
+      "url": "https://www.pk-sharma.com/briefing/compaction-summaries-are-untrusted-input",
+      "hash_sha256": "4ded7c82a9fcc506",
+      "fetched_at": "2026-12-20T02:02:19Z",
+      "fetch_status": "ok",
+      "domain": "www.pk-sharma.com",
+      "path": "raw/an-agent-s-own-compaction-summary-is-untrusted-input.md",
+      "created_at": "2026-12-20T02:19:45Z"
+    },
+    {
+      "id": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+      "type": "SourceNote",
+      "label": "Notes on: An agent's own compaction summary is untrusted input",
+      "title": "Notes on: An agent's own compaction summary is untrusted input",
+      "raw": "an-agent-s-own-compaction-summary-is-untrusted-input",
+      "url": "https://www.pk-sharma.com/briefing/compaction-summaries-are-untrusted-input",
+      "created_at": "2026-12-20T02:03:04Z",
+      "updated_at": "2026-12-20T02:03:04Z",
+      "path": "source-notes/notes-on-an-agent-s-own-compaction-summary-is-untrusted-input.md"
+    },
+    {
+      "id": "standing-rules-must-live-in-files-re-injected-after-compaction",
+      "type": "EvergreenNote",
+      "label": "Standing rules must live in files re-injected after compaction",
+      "title": "Standing rules must live in files re-injected after compaction",
+      "slug": "standing-rules-must-live-in-files-re-injected-after-compaction",
+      "inputs": [
+        "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+        "compaction-summaries-recycle-instructions-into-trusted-state"
+      ],
+      "provenance_urls": [
+        "https://www.pk-sharma.com/briefing/compaction-summaries-are-untrusted-input",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://pydantic.dev/docs/ai/capabilities/compaction/"
+      ],
+      "created_at": "2026-12-20T02:16:09Z",
+      "updated_at": "2026-12-20T02:16:09Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/standing-rules-must-live-in-files-re-injected-after-compaction.md"
     }
   ],
   "edges": [
@@ -55798,6 +55846,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+      "target": "raw-an-agent-s-own-compaction-summary-is-untrusted-input"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-an-architecture-for-auditing-agent-delegation-and-interactions",
       "target": "raw-an-architecture-for-auditing-agent-delegation-and-interactions"
     },
@@ -66142,6 +66195,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "standing-rules-must-live-in-files-re-injected-after-compaction",
+      "target": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "standing-rules-must-live-in-files-re-injected-after-compaction",
+      "target": "compaction-summaries-recycle-instructions-into-trusted-state"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human",
       "target": "notes-on-self-calibrating-eval-the-end-of-manual-threshold-tuning"
     },
@@ -67348,6 +67411,55 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "standing-rules-must-live-in-files-re-injected-after-compaction",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "standing-rules-must-live-in-files-re-injected-after-compaction",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "standing-rules-must-live-in-files-re-injected-after-compaction",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

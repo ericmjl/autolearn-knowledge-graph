@@ -109,6 +109,7 @@
 - [[notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven|Autonomous Action Runtime Management (AARM): A System Specification for Securing AI-Driven Actions at Runtime]]
 - [[notes-on-agentic-ai-defense-decode-time-provenance-binding-for-mcp|Agentic AI Defense: Decode-Time Provenance Binding for MCP]]
 - [[notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems|The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems]]
+- [[notes-on-an-agent-s-own-compaction-summary-is-untrusted-input|An agent's own compaction summary is untrusted input]]
 
 ## Notes
 
@@ -216,6 +217,7 @@
 - [[decode-time-provenance-binding-contains-what-text-channel-taint-cannot|Decode-time provenance binding contains what text-channel taint cannot]]
 - [[coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor|Coordinated sabotage evasion needs an attacker optimized against the monitor]]
 - [[per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production|Per-slice constraints and a replayed canary keep guardrail thresholds honest in production]]
+- [[standing-rules-must-live-in-files-re-injected-after-compaction|Standing rules must live in files re-injected after compaction]]
 
 ## Open questions
 
