@@ -133,6 +133,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[sub-query-budgets-are-retriever-specific-not-fixed|Sub-query budgets are retriever-specific, not fixed]]
 - [[embedding-similarity-cannot-certify-rag-hallucination-detection|Embedding similarity cannot certify RAG hallucination detection]]
 - [[silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics|Silent ingestion-time dedup regressions hide inside clean retrieval metrics]]
+- [[a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design|A held-out partition inside a fixed benchmark measures search depth, not design]]
 
 ## See also
 

@@ -36738,6 +36738,81 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/linear-probes-read-the-plan-before-the-suppress.md"
+    },
+    {
+      "id": "agent-performance",
+      "type": "Concept",
+      "label": "Agent Performance",
+      "created_at": "2026-12-20T07:14:12.951203Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
+        "false-success-needs-a-witness-the-agent-cannot-author",
+        "green-exit-codes-certify-nothing-so-verify-the-artifact",
+        "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+        "notes-on-performance-drift-in-agent-systems",
+        "notes-on-scaling-test-time-compute-for-llm-agents",
+        "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+        "tool-evaluation-must-measure-more-than-accuracy"
+      ]
+    },
+    {
+      "id": "raw-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "type": "RawArticle",
+      "label": "Automatic Harness Evolution Fails to Beat Simple Test-Time Scaling \u00b7 The Behavioral Layer",
+      "title": "Automatic Harness Evolution Fails to Beat Simple Test-Time Scaling \u00b7 The Behavioral Layer",
+      "url": "https://behaviorlayer.ai/signal/harness-evolution-evaluation",
+      "hash_sha256": "8724eca87da68fb6",
+      "fetched_at": "2026-12-20T07:02:41Z",
+      "fetch_status": "ok",
+      "domain": "behaviorlayer.ai",
+      "path": "raw/automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer.md",
+      "created_at": "2026-12-20T07:14:12Z"
+    },
+    {
+      "id": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "type": "SourceNote",
+      "label": "Notes on: Automatic Harness Evolution Fails to Beat Simple Test-Time Scaling \u00b7 The Behavioral Layer",
+      "title": "Notes on: Automatic Harness Evolution Fails to Beat Simple Test-Time Scaling \u00b7 The Behavioral Layer",
+      "raw": "automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "url": "https://behaviorlayer.ai/signal/harness-evolution-evaluation",
+      "created_at": "2026-12-20T07:03:33Z",
+      "updated_at": "2026-12-20T07:03:33Z",
+      "path": "source-notes/notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer.md"
+    },
+    {
+      "id": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+      "type": "EvergreenNote",
+      "label": "A held-out partition inside a fixed benchmark measures search depth, not design",
+      "title": "A held-out partition inside a fixed benchmark measures search depth, not design",
+      "slug": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+      "inputs": [
+        "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+        "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting"
+      ],
+      "provenance_urls": [
+        "https://behaviorlayer.ai/signal/harness-evolution-evaluation",
+        "https://arxiv.org/html/2611.33757v1",
+        "https://arxiv.org/html/2608.06301v1",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-20T07:10:54Z",
+      "updated_at": "2026-12-20T07:10:54Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design.md"
     }
   ],
   "edges": [
@@ -55861,6 +55936,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+      "target": "reasoning-paths",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -56289,6 +56385,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai",
       "target": "raw-automated-regression-testing-for-custom-llms-in-2026-divinci-ai"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "raw-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer"
     },
     {
       "type": "SUMMARIZES",
@@ -59390,6 +59491,16 @@
       "type": "SYNTHESIZES",
       "source": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
       "target": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+      "target": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+      "target": "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting"
     },
     {
       "type": "SYNTHESIZES",
@@ -67850,22 +67961,127 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
-      "target": "reasoning-trace",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "evolved-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
-      "target": "reasoning-paths",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "overfitting",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
-      "target": "reasoning-tokens",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "agent-starts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-built-our-multi-agent-research-system",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-performance-drift-in-agent-systems",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-scaling-test-time-compute-for-llm-agents",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+      "target": "agent-starts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "false-success-needs-a-witness-the-agent-cannot-author",
+      "target": "agent-performance",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "green-exit-codes-certify-nothing-so-verify-the-artifact",
+      "target": "agent-performance",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
