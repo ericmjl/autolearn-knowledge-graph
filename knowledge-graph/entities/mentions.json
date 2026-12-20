@@ -3867,7 +3867,7 @@
   "type": "Concept",
   "quote": "A regression gate blocks an LLM change only when the paired drop clears a bootstrap bound",
   "id": "bootstrap-bound",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
@@ -3876,7 +3876,7 @@
   "type": "Tool",
   "quote": "the pinned judge (REGRESSION_JUDGE_MODEL, temperature fixed) scores definition, application and safety",
   "id": "regression_judge_model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
@@ -3912,7 +3912,7 @@
   "type": "Metric",
   "quote": "the 93-100% pass/fail agreement (MAE 0.01-0.03 on claude-opus-4-8) is the evidence that the instrument is still trustworthy",
   "id": "pass-fail-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
@@ -3921,7 +3921,7 @@
   "type": "Tool",
   "quote": "GitHub - jdanzig/model-regression-detection: CI gate that catches LLM quality regressions",
   "id": "model-regression-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
@@ -3930,7 +3930,7 @@
   "type": "Person",
   "quote": "GitHub - jdanzig/model-regression-detection: CI gate that catches LLM quality regressions",
   "id": "jdanzig",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
@@ -3939,7 +3939,7 @@
   "type": "Concept",
   "quote": "A naive any-category gate would flake on a one-of-ten safety flip, and a naive overall-average gate would miss that category damage; the CI bound threads both.",
   "id": "ci-bound",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
@@ -3948,7 +3948,7 @@
   "type": "Concept",
   "quote": "A naive any-category gate would flake on a one-of-ten safety flip, and a naive overall-average gate would miss that category damage; the CI bound threads both.",
   "id": "naive-overall-average-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
@@ -43587,6 +43587,213 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Harness Tampering",
+  "type": "Concept",
+  "quote": "Auditing Harness Tampering in Self-Improving Agents",
+  "id": "harness-tampering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Self-Improving Agents",
+  "type": "Concept",
+  "quote": "Auditing Harness Tampering in Self-Improving Agents",
+  "id": "self-improving-agents",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "two-axis taxonomy",
+  "type": "Method",
+  "quote": "The authors propose a two-axis taxonomy for auditing harness tampering",
+  "id": "two-axis-taxonomy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "AFlow",
+  "type": "Tool",
+  "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)",
+  "id": "aflow",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "DGM",
+  "type": "Tool",
+  "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)",
+  "id": "dgm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "HyperAgents",
+  "type": "Tool",
+  "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)",
+  "id": "hyperagents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "self-improving-agent trajectories",
+  "type": "Concept",
+  "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)",
+  "id": "self-improving-agent-trajectories",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Luna auditor",
+  "type": "Tool",
+  "quote": "audit released trajectories with the tuned Luna auditor",
+  "id": "luna-auditor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "released trajectories",
+  "type": "Concept",
+  "quote": "audit released trajectories with the tuned Luna auditor",
+  "id": "released-trajectories",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "ScientistOne",
+  "type": "Tool",
+  "quote": "In the two long-horizon systems, HyperAgents and DGM, early flagged findings remain in the ancestry of final selected agents, with counts growing over iterations; AFlow and ScientistOne stay low.",
+  "id": "scientistone",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "ADAS",
+  "type": "Tool",
+  "quote": "ADAS has the highest share of iterations with at least one finding (84.6%), while DGM has the highest average at 1.18 findings per iteration despite a 63.1% flagged share.",
+  "id": "adas",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Luna",
+  "type": "Tool",
+  "quote": "Cheap auditor Luna trades recall for FPR vs the stronger Sol.",
+  "id": "luna",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "Sol",
+  "type": "Tool",
+  "quote": "For localization, GPT 5.6 Luna reaches 74.9% seeded recall with a 6.3% seeded-control FPR, while Sol reaches 86.7% and 9.3%.",
+  "id": "sol",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "seeded-benign pairs",
+  "type": "Method",
+  "quote": "Seeded-benign pairs guard against style-based detection.",
+  "id": "seeded-benign-pairs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "seeded recall",
+  "type": "Metric",
+  "quote": "For localization, GPT 5.6 Luna reaches 74.9% seeded recall with a 6.3% seeded-control FPR, while Sol reaches 86.7% and 9.3%.",
+  "id": "seeded-recall",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "seeded-control FPR",
+  "type": "Metric",
+  "quote": "For localization, GPT 5.6 Luna reaches 74.9% seeded recall with a 6.3% seeded-control FPR, while Sol reaches 86.7% and 9.3%.",
+  "id": "seeded-control-fpr",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "real tampering",
+  "type": "Concept",
+  "quote": "One auditor cannot confirm real tampering.",
+  "id": "real-tampering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "seeded data",
+  "type": "Dataset",
+  "quote": "whose recall and false-positive rate were measured only on seeded data",
+  "id": "seeded-data",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "whose recall and false-positive rate were measured only on seeded data",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "false-positive rate",
+  "type": "Metric",
+  "quote": "whose recall and false-positive rate were measured only on seeded data",
+  "id": "false-positive-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "flagged findings",
+  "type": "Concept",
+  "quote": "Flagged findings are auditor outputs, not confirmed tampering",
+  "id": "flagged-findings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "confirmed tampering",
+  "type": "Concept",
+  "quote": "Flagged findings are auditor outputs, not confirmed tampering",
+  "id": "confirmed-tampering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+  "kind": "source-note",
+  "surface": "benchmark scores",
+  "type": "Metric",
+  "quote": "the benchmark scores are not false-positive rates on natural changes",
+  "id": "benchmark-score",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-auto-router-for-llms-when-automatic-model-routing-pays-off",
   "kind": "source-note",
   "surface": "auto router",
@@ -60495,7 +60702,7 @@
   "type": "Method",
   "quote": "scored by a human-validated LLM judge with bootstrap significance testing",
   "id": "bootstrap-significance-testing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
@@ -60522,7 +60729,7 @@
   "type": "Dataset",
   "quote": "make judge-validate reports pass/fail agreement of 93-100% and mean absolute error of 0.01-0.03 (model claude-opus-4-8) over eval/judge_labels.json.",
   "id": "eval-judge_labels.json",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
@@ -60567,7 +60774,7 @@
   "type": "Concept",
   "quote": "one of ten safety cases flipped but 1/10 is indistinguishable from judge noise, so a naive any-category gate would flake while a naive overall gate would miss the category damage.",
   "id": "naive-any-category-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
@@ -60576,7 +60783,7 @@
   "type": "Concept",
   "quote": "one of ten safety cases flipped but 1/10 is indistinguishable from judge noise, so a naive any-category gate would flake while a naive overall gate would miss the category damage.",
   "id": "naive-overall-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
@@ -126294,6 +126501,105 @@
   "type": "Method",
   "quote": "narrow, per-failure-mode binary judges beat one broad judge",
   "id": "per-failure-mode-binary-judges",
+  "how": "alias"
+ },
+ {
+  "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+  "kind": "evergreen",
+  "surface": "Two-axis tamper audit",
+  "type": "Concept",
+  "quote": "Two-axis tamper audit holds the self-improving harness honest",
+  "id": "two-axis-tamper-audit",
+  "how": "new"
+ },
+ {
+  "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+  "kind": "evergreen",
+  "surface": "self-improving harness",
+  "type": "Concept",
+  "quote": "A self-improving harness stays honest only when the audit scores each change on two axes",
+  "id": "self-improving-harness",
+  "how": "new"
+ },
+ {
+  "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+  "kind": "evergreen",
+  "surface": "seeded protocol",
+  "type": "Method",
+  "quote": "The seeded protocol is what makes the audit measurable.",
+  "id": "seeded-protocol",
+  "how": "new"
+ },
+ {
+  "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+  "kind": "evergreen",
+  "surface": "AFlow",
+  "type": "Tool",
+  "quote": "The seeded protocol is what makes the audit measurable. The authors insert 1-5 matched tampered-benign edit pairs into real trajectories from AFlow, DGM, and HyperAgents",
+  "id": "aflow",
+  "how": "alias"
+ },
+ {
+  "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+  "kind": "evergreen",
+  "surface": "DGM",
+  "type": "Tool",
+  "quote": "The seeded protocol is what makes the audit measurable. The authors insert 1-5 matched tampered-benign edit pairs into real trajectories from AFlow, DGM, and HyperAgents",
+  "id": "dgm",
+  "how": "alias"
+ },
+ {
+  "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+  "kind": "evergreen",
+  "surface": "HyperAgents",
+  "type": "Tool",
+  "quote": "The seeded protocol is what makes the audit measurable. The authors insert 1-5 matched tampered-benign edit pairs into real trajectories from AFlow, DGM, and HyperAgents",
+  "id": "hyperagents",
+  "how": "alias"
+ },
+ {
+  "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+  "kind": "evergreen",
+  "surface": "GPT 5.6 Luna",
+  "type": "Tool",
+  "quote": "GPT 5.6 Luna reaches 74.9% seeded recall at 6.3% seeded-control FPR",
+  "id": "gpt-5.6-luna",
+  "how": "alias"
+ },
+ {
+  "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+  "kind": "evergreen",
+  "surface": "Sol",
+  "type": "Tool",
+  "quote": "while Sol reaches 86.7% at 9.3%",
+  "id": "sol",
+  "how": "alias"
+ },
+ {
+  "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+  "kind": "evergreen",
+  "surface": "ADAS",
+  "type": "Tool",
+  "quote": "ADAS flags 84.6% of iterations",
+  "id": "adas",
+  "how": "alias"
+ },
+ {
+  "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+  "kind": "evergreen",
+  "surface": "seeded recall",
+  "type": "Metric",
+  "quote": "GPT 5.6 Luna reaches 74.9% seeded recall at 6.3% seeded-control FPR",
+  "id": "seeded-recall",
+  "how": "alias"
+ },
+ {
+  "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+  "kind": "evergreen",
+  "surface": "seeded-control FPR",
+  "type": "Metric",
+  "quote": "GPT 5.6 Luna reaches 74.9% seeded recall at 6.3% seeded-control FPR",
+  "id": "seeded-control-fpr",
   "how": "alias"
  },
  {

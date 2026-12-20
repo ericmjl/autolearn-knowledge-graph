@@ -1,0 +1,169 @@
+{
+ "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "01459ef000918ec8",
+ "extracted_at": "2026-12-20T17:16:22-05:00",
+ "prompt_tokens": 1427,
+ "completion_tokens": 5957,
+ "reasoning_tokens": 4566,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 137.6,
+ "completion_tokens_all": 5957,
+ "entities": [
+  {
+   "name": "Two-axis tamper audit",
+   "type": "Concept",
+   "quote": "Two-axis tamper audit holds the self-improving harness honest"
+  },
+  {
+   "name": "self-improving harness",
+   "type": "Concept",
+   "quote": "A self-improving harness stays honest only when the audit scores each change on two axes"
+  },
+  {
+   "name": "seeded protocol",
+   "type": "Method",
+   "quote": "The seeded protocol is what makes the audit measurable."
+  },
+  {
+   "name": "AFlow",
+   "type": "Tool",
+   "quote": "The seeded protocol is what makes the audit measurable. The authors insert 1-5 matched tampered-benign edit pairs into real trajectories from AFlow, DGM, and HyperAgents"
+  },
+  {
+   "name": "DGM",
+   "type": "Tool",
+   "quote": "The seeded protocol is what makes the audit measurable. The authors insert 1-5 matched tampered-benign edit pairs into real trajectories from AFlow, DGM, and HyperAgents"
+  },
+  {
+   "name": "HyperAgents",
+   "type": "Tool",
+   "quote": "The seeded protocol is what makes the audit measurable. The authors insert 1-5 matched tampered-benign edit pairs into real trajectories from AFlow, DGM, and HyperAgents"
+  },
+  {
+   "name": "GPT 5.6 Luna",
+   "type": "Tool",
+   "quote": "GPT 5.6 Luna reaches 74.9% seeded recall at 6.3% seeded-control FPR"
+  },
+  {
+   "name": "Sol",
+   "type": "Tool",
+   "quote": "while Sol reaches 86.7% at 9.3%"
+  },
+  {
+   "name": "ADAS",
+   "type": "Tool",
+   "quote": "ADAS flags 84.6% of iterations"
+  },
+  {
+   "name": "seeded recall",
+   "type": "Metric",
+   "quote": "GPT 5.6 Luna reaches 74.9% seeded recall at 6.3% seeded-control FPR"
+  },
+  {
+   "name": "seeded-control FPR",
+   "type": "Metric",
+   "quote": "GPT 5.6 Luna reaches 74.9% seeded recall at 6.3% seeded-control FPR"
+  }
+ ],
+ "relations": [
+  {
+   "source": "self-improving harness",
+   "relation": "depends_on",
+   "target": "Two-axis tamper audit",
+   "quote": "Two-axis tamper audit holds the self-improving harness honest",
+   "verifier": "supported",
+   "verifier_reason": "Audit is what holds the harness honest, implying reliance."
+  },
+  {
+   "source": "seeded protocol",
+   "relation": "uses",
+   "target": "AFlow",
+   "quote": "The seeded protocol is what makes the audit measurable. The authors insert 1-5 matched tampered-benign edit pairs into real trajectories from AFlow, DGM, and HyperAgents",
+   "verifier": "supported",
+   "verifier_reason": "Protocol inserts edits into real AFlow trajectories.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "seeded protocol",
+   "relation": "uses",
+   "target": "DGM",
+   "quote": "The seeded protocol is what makes the audit measurable. The authors insert 1-5 matched tampered-benign edit pairs into real trajectories from AFlow, DGM, and HyperAgents",
+   "verifier": "supported",
+   "verifier_reason": "Protocol inserts edits into real DGM trajectories.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "seeded protocol",
+   "relation": "uses",
+   "target": "HyperAgents",
+   "quote": "The seeded protocol is what makes the audit measurable. The authors insert 1-5 matched tampered-benign edit pairs into real trajectories from AFlow, DGM, and HyperAgents",
+   "verifier": "supported",
+   "verifier_reason": "Protocol inserts edits into real HyperAgents trajectories.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT 5.6 Luna",
+   "relation": "measured_by",
+   "target": "seeded recall",
+   "quote": "GPT 5.6 Luna reaches 74.9% seeded recall at 6.3% seeded-control FPR",
+   "verifier": "supported",
+   "verifier_reason": "Luna reaches 74.9% seeded recall."
+  },
+  {
+   "source": "GPT 5.6 Luna",
+   "relation": "measured_by",
+   "target": "seeded-control FPR",
+   "quote": "GPT 5.6 Luna reaches 74.9% seeded recall at 6.3% seeded-control FPR",
+   "verifier": "supported",
+   "verifier_reason": "Luna reaches 6.3% seeded-control FPR."
+  },
+  {
+   "source": "Sol",
+   "relation": "measured_by",
+   "target": "seeded recall",
+   "quote": "GPT 5.6 Luna reaches 74.9% seeded recall at 6.3% seeded-control FPR, while Sol reaches 86.7% at 9.3%",
+   "verifier": "supported",
+   "verifier_reason": "Sol reaches 86.7% seeded recall."
+  },
+  {
+   "source": "Sol",
+   "relation": "measured_by",
+   "target": "seeded-control FPR",
+   "quote": "GPT 5.6 Luna reaches 74.9% seeded recall at 6.3% seeded-control FPR, while Sol reaches 86.7% at 9.3%",
+   "verifier": "supported",
+   "verifier_reason": "Sol reaches 9.3% seeded-control FPR."
+  },
+  {
+   "source": "GPT 5.6 Luna",
+   "relation": "contrasts_with",
+   "target": "Sol",
+   "quote": "GPT 5.6 Luna reaches 74.9% seeded recall at 6.3% seeded-control FPR, while Sol reaches 86.7% at 9.3%",
+   "verifier": "supported",
+   "verifier_reason": "Luna and Sol are set against each other with contrasting numbers."
+  },
+  {
+   "source": "ADAS",
+   "relation": "contrasts_with",
+   "target": "DGM",
+   "quote": "ADAS flags 84.6% of iterations, DGM averages 1.18 findings per iteration despite a 63.1% flagged share",
+   "verifier": "supported",
+   "verifier_reason": "ADAS and DGM are compared with contrasting metrics."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

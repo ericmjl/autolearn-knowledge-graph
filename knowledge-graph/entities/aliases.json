@@ -1083,7 +1083,8 @@
    "aliases": [
     "GPT-6 Luna",
     "GPT 6 Luna",
-    "GPT-5.6-luna"
+    "GPT-5.6-luna",
+    "GPT 5.6 Luna"
    ],
    "status": "auto"
   },
@@ -2804,7 +2805,9 @@
   "benchmark-score": {
    "name": "benchmark score",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "benchmark scores"
+   ],
    "status": "auto"
   },
   "grading-rules": {
@@ -52539,6 +52542,126 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "harness-tampering": {
+   "name": "Harness Tampering",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-axis-taxonomy": {
+   "name": "two-axis taxonomy",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aflow": {
+   "name": "AFlow",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dgm": {
+   "name": "DGM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hyperagents": {
+   "name": "HyperAgents",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-improving-agent-trajectories": {
+   "name": "self-improving-agent trajectories",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "luna-auditor": {
+   "name": "Luna auditor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "released-trajectories": {
+   "name": "released trajectories",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scientistone": {
+   "name": "ScientistOne",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adas": {
+   "name": "ADAS",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seeded-benign-pairs": {
+   "name": "seeded-benign pairs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seeded-recall": {
+   "name": "seeded recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seeded-control-fpr": {
+   "name": "seeded-control FPR",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "real-tampering": {
+   "name": "real tampering",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seeded-data": {
+   "name": "seeded data",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flagged-findings": {
+   "name": "flagged findings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confirmed-tampering": {
+   "name": "confirmed tampering",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-axis-tamper-audit": {
+   "name": "Two-axis tamper audit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-improving-harness": {
+   "name": "self-improving harness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seeded-protocol": {
+   "name": "seeded protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -79334,6 +79457,76 @@
    "string": 0.818,
    "cosine": 0.932,
    "note": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Harness Tampering",
+   "b": "Harness scaling",
+   "b_id": "harness-scaling",
+   "string": 0.75,
+   "cosine": 0.805,
+   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AFlow",
+   "b": "Flow agent",
+   "b_id": "flow-agent",
+   "string": 0.889,
+   "cosine": 0.563,
+   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "released trajectories",
+   "b": "band trajectories",
+   "b_id": "band-trajectories",
+   "string": 0.778,
+   "cosine": 0.773,
+   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ADAS",
+   "b": "EaaS",
+   "b_id": "eaas",
+   "string": 0.75,
+   "cosine": 0.733,
+   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "real tampering",
+   "b": "reward tampering",
+   "b_id": "reward-tampering",
+   "string": 0.867,
+   "cosine": 0.82,
+   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "seeded data",
+   "b": "seed dataset",
+   "b_id": "seed-dataset",
+   "string": 0.783,
+   "cosine": 0.847,
+   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "self-improving harness",
+   "b": "self-evolving harnesses",
+   "b_id": "self-evolving-harnesses",
+   "string": 0.818,
+   "cosine": 0.844,
+   "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

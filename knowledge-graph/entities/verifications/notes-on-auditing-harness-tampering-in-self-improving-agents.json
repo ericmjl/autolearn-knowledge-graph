@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+ "verifier_version": "v2",
+ "candidates": 17,
+ "prompt_tokens": 1613,
+ "completion_tokens": 1772,
+ "reasoning_tokens": 1151,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.4,
+ "completion_tokens_all": 1772,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AFlow",
+   "relation": "part_of",
+   "target": "self-improving-agent trajectories",
+   "verdict": "supported",
+   "reason": "AFlow is listed among real self-improving-agent trajectories."
+  },
+  {
+   "id": 1,
+   "source": "DGM",
+   "relation": "part_of",
+   "target": "self-improving-agent trajectories",
+   "verdict": "supported",
+   "reason": "DGM is listed among real self-improving-agent trajectories."
+  },
+  {
+   "id": 2,
+   "source": "HyperAgents",
+   "relation": "part_of",
+   "target": "self-improving-agent trajectories",
+   "verdict": "supported",
+   "reason": "HyperAgents is listed among real self-improving-agent trajectories."
+  },
+  {
+   "id": 3,
+   "source": "Luna auditor",
+   "relation": "uses",
+   "target": "released trajectories",
+   "verdict": "supported",
+   "reason": "Luna auditor is used to audit released trajectories."
+  },
+  {
+   "id": 4,
+   "source": "two-axis taxonomy",
+   "relation": "uses",
+   "target": "Harness Tampering",
+   "verdict": "co_mention",
+   "reason": "Taxonomy is for auditing harness tampering, not using it."
+  },
+  {
+   "id": 5,
+   "source": "Luna",
+   "relation": "measured_by",
+   "target": "seeded recall",
+   "verdict": "supported",
+   "reason": "Luna reaches 74.9% seeded recall."
+  },
+  {
+   "id": 6,
+   "source": "Luna",
+   "relation": "measured_by",
+   "target": "seeded-control FPR",
+   "verdict": "supported",
+   "reason": "Luna reaches 6.3% seeded-control FPR."
+  },
+  {
+   "id": 7,
+   "source": "Sol",
+   "relation": "measured_by",
+   "target": "seeded recall",
+   "verdict": "supported",
+   "reason": "Sol reaches 86.7% seeded recall."
+  },
+  {
+   "id": 8,
+   "source": "Sol",
+   "relation": "measured_by",
+   "target": "seeded-control FPR",
+   "verdict": "supported",
+   "reason": "Sol reaches 9.3% seeded-control FPR."
+  },
+  {
+   "id": 9,
+   "source": "Luna",
+   "relation": "contrasts_with",
+   "target": "Sol",
+   "verdict": "supported",
+   "reason": "Luna is set against stronger Sol."
+  },
+  {
+   "id": 10,
+   "source": "ADAS",
+   "relation": "contrasts_with",
+   "target": "DGM",
+   "verdict": "supported",
+   "reason": "ADAS and DGM are compared with different findings patterns."
+  },
+  {
+   "id": 11,
+   "source": "HyperAgents",
+   "relation": "contrasts_with",
+   "target": "AFlow",
+   "verdict": "supported",
+   "reason": "HyperAgents contrasted with AFlow staying low."
+  },
+  {
+   "id": 12,
+   "source": "DGM",
+   "relation": "contrasts_with",
+   "target": "ScientistOne",
+   "verdict": "supported",
+   "reason": "DGM contrasted with ScientistOne staying low."
+  },
+  {
+   "id": 13,
+   "source": "recall",
+   "relation": "evaluated_on",
+   "target": "seeded data",
+   "verdict": "supported",
+   "reason": "Recall was measured only on seeded data."
+  },
+  {
+   "id": 14,
+   "source": "false-positive rate",
+   "relation": "evaluated_on",
+   "target": "seeded data",
+   "verdict": "supported",
+   "reason": "False-positive rate was measured only on seeded data."
+  },
+  {
+   "id": 15,
+   "source": "flagged findings",
+   "relation": "contrasts_with",
+   "target": "confirmed tampering",
+   "verdict": "supported",
+   "reason": "Flagged findings are not confirmed tampering."
+  },
+  {
+   "id": 16,
+   "source": "benchmark scores",
+   "relation": "contrasts_with",
+   "target": "false-positive rate",
+   "verdict": "supported",
+   "reason": "Benchmark scores are not false-positive rates."
+  }
+ ]
+}

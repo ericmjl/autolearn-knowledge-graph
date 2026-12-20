@@ -1,0 +1,280 @@
+{
+ "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "90a3fff2d0fc2f02",
+ "extracted_at": "2026-12-20T17:22:25-05:00",
+ "seconds": 494.4,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 10494,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Harness Tampering",
+   "type": "Concept",
+   "quote": "Auditing Harness Tampering in Self-Improving Agents"
+  },
+  {
+   "name": "Self-Improving Agents",
+   "type": "Concept",
+   "quote": "Auditing Harness Tampering in Self-Improving Agents"
+  },
+  {
+   "name": "two-axis taxonomy",
+   "type": "Method",
+   "quote": "The authors propose a two-axis taxonomy for auditing harness tampering"
+  },
+  {
+   "name": "AFlow",
+   "type": "Tool",
+   "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)"
+  },
+  {
+   "name": "DGM",
+   "type": "Tool",
+   "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)"
+  },
+  {
+   "name": "HyperAgents",
+   "type": "Tool",
+   "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)"
+  },
+  {
+   "name": "self-improving-agent trajectories",
+   "type": "Concept",
+   "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)"
+  },
+  {
+   "name": "Luna auditor",
+   "type": "Tool",
+   "quote": "audit released trajectories with the tuned Luna auditor"
+  },
+  {
+   "name": "released trajectories",
+   "type": "Concept",
+   "quote": "audit released trajectories with the tuned Luna auditor"
+  },
+  {
+   "name": "ScientistOne",
+   "type": "Tool",
+   "quote": "In the two long-horizon systems, HyperAgents and DGM, early flagged findings remain in the ancestry of final selected agents, with counts growing over iterations; AFlow and ScientistOne stay low."
+  },
+  {
+   "name": "ADAS",
+   "type": "Tool",
+   "quote": "ADAS has the highest share of iterations with at least one finding (84.6%), while DGM has the highest average at 1.18 findings per iteration despite a 63.1% flagged share."
+  },
+  {
+   "name": "Luna",
+   "type": "Tool",
+   "quote": "Cheap auditor Luna trades recall for FPR vs the stronger Sol."
+  },
+  {
+   "name": "Sol",
+   "type": "Tool",
+   "quote": "For localization, GPT 5.6 Luna reaches 74.9% seeded recall with a 6.3% seeded-control FPR, while Sol reaches 86.7% and 9.3%."
+  },
+  {
+   "name": "seeded-benign pairs",
+   "type": "Method",
+   "quote": "Seeded-benign pairs guard against style-based detection."
+  },
+  {
+   "name": "seeded recall",
+   "type": "Metric",
+   "quote": "For localization, GPT 5.6 Luna reaches 74.9% seeded recall with a 6.3% seeded-control FPR, while Sol reaches 86.7% and 9.3%."
+  },
+  {
+   "name": "seeded-control FPR",
+   "type": "Metric",
+   "quote": "For localization, GPT 5.6 Luna reaches 74.9% seeded recall with a 6.3% seeded-control FPR, while Sol reaches 86.7% and 9.3%."
+  },
+  {
+   "name": "real tampering",
+   "type": "Concept",
+   "quote": "One auditor cannot confirm real tampering."
+  },
+  {
+   "name": "seeded data",
+   "type": "Dataset",
+   "quote": "whose recall and false-positive rate were measured only on seeded data"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "whose recall and false-positive rate were measured only on seeded data"
+  },
+  {
+   "name": "false-positive rate",
+   "type": "Metric",
+   "quote": "whose recall and false-positive rate were measured only on seeded data"
+  },
+  {
+   "name": "flagged findings",
+   "type": "Concept",
+   "quote": "Flagged findings are auditor outputs, not confirmed tampering"
+  },
+  {
+   "name": "confirmed tampering",
+   "type": "Concept",
+   "quote": "Flagged findings are auditor outputs, not confirmed tampering"
+  },
+  {
+   "name": "benchmark scores",
+   "type": "Metric",
+   "quote": "the benchmark scores are not false-positive rates on natural changes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AFlow",
+   "relation": "part_of",
+   "target": "self-improving-agent trajectories",
+   "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)",
+   "verifier": "supported",
+   "verifier_reason": "AFlow is listed among real self-improving-agent trajectories."
+  },
+  {
+   "source": "DGM",
+   "relation": "part_of",
+   "target": "self-improving-agent trajectories",
+   "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)",
+   "verifier": "supported",
+   "verifier_reason": "DGM is listed among real self-improving-agent trajectories."
+  },
+  {
+   "source": "HyperAgents",
+   "relation": "part_of",
+   "target": "self-improving-agent trajectories",
+   "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)",
+   "verifier": "supported",
+   "verifier_reason": "HyperAgents is listed among real self-improving-agent trajectories."
+  },
+  {
+   "source": "Luna auditor",
+   "relation": "uses",
+   "target": "released trajectories",
+   "quote": "audit released trajectories with the tuned Luna auditor",
+   "verifier": "supported",
+   "verifier_reason": "Luna auditor is used to audit released trajectories.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Luna",
+   "relation": "measured_by",
+   "target": "seeded recall",
+   "quote": "For localization, GPT 5.6 Luna reaches 74.9% seeded recall with a 6.3% seeded-control FPR, while Sol reaches 86.7% and 9.3%.",
+   "verifier": "supported",
+   "verifier_reason": "Luna reaches 74.9% seeded recall."
+  },
+  {
+   "source": "Luna",
+   "relation": "measured_by",
+   "target": "seeded-control FPR",
+   "quote": "For localization, GPT 5.6 Luna reaches 74.9% seeded recall with a 6.3% seeded-control FPR, while Sol reaches 86.7% and 9.3%.",
+   "verifier": "supported",
+   "verifier_reason": "Luna reaches 6.3% seeded-control FPR."
+  },
+  {
+   "source": "Sol",
+   "relation": "measured_by",
+   "target": "seeded recall",
+   "quote": "For localization, GPT 5.6 Luna reaches 74.9% seeded recall with a 6.3% seeded-control FPR, while Sol reaches 86.7% and 9.3%.",
+   "verifier": "supported",
+   "verifier_reason": "Sol reaches 86.7% seeded recall."
+  },
+  {
+   "source": "Sol",
+   "relation": "measured_by",
+   "target": "seeded-control FPR",
+   "quote": "For localization, GPT 5.6 Luna reaches 74.9% seeded recall with a 6.3% seeded-control FPR, while Sol reaches 86.7% and 9.3%.",
+   "verifier": "supported",
+   "verifier_reason": "Sol reaches 9.3% seeded-control FPR."
+  },
+  {
+   "source": "Luna",
+   "relation": "contrasts_with",
+   "target": "Sol",
+   "quote": "Cheap auditor Luna trades recall for FPR vs the stronger Sol.",
+   "verifier": "supported",
+   "verifier_reason": "Luna is set against stronger Sol."
+  },
+  {
+   "source": "ADAS",
+   "relation": "contrasts_with",
+   "target": "DGM",
+   "quote": "ADAS has the highest share of iterations with at least one finding (84.6%), while DGM has the highest average at 1.18 findings per iteration despite a 63.1% flagged share.",
+   "verifier": "supported",
+   "verifier_reason": "ADAS and DGM are compared with different findings patterns."
+  },
+  {
+   "source": "HyperAgents",
+   "relation": "contrasts_with",
+   "target": "AFlow",
+   "quote": "In the two long-horizon systems, HyperAgents and DGM, early flagged findings remain in the ancestry of final selected agents, with counts growing over iterations; AFlow and ScientistOne stay low.",
+   "verifier": "supported",
+   "verifier_reason": "HyperAgents contrasted with AFlow staying low."
+  },
+  {
+   "source": "DGM",
+   "relation": "contrasts_with",
+   "target": "ScientistOne",
+   "quote": "In the two long-horizon systems, HyperAgents and DGM, early flagged findings remain in the ancestry of final selected agents, with counts growing over iterations; AFlow and ScientistOne stay low.",
+   "verifier": "supported",
+   "verifier_reason": "DGM contrasted with ScientistOne staying low."
+  },
+  {
+   "source": "recall",
+   "relation": "evaluated_on",
+   "target": "seeded data",
+   "quote": "whose recall and false-positive rate were measured only on seeded data",
+   "verifier": "supported",
+   "verifier_reason": "Recall was measured only on seeded data."
+  },
+  {
+   "source": "false-positive rate",
+   "relation": "evaluated_on",
+   "target": "seeded data",
+   "quote": "whose recall and false-positive rate were measured only on seeded data",
+   "verifier": "supported",
+   "verifier_reason": "False-positive rate was measured only on seeded data."
+  },
+  {
+   "source": "flagged findings",
+   "relation": "contrasts_with",
+   "target": "confirmed tampering",
+   "quote": "Flagged findings are auditor outputs, not confirmed tampering",
+   "verifier": "supported",
+   "verifier_reason": "Flagged findings are not confirmed tampering."
+  },
+  {
+   "source": "benchmark scores",
+   "relation": "contrasts_with",
+   "target": "false-positive rate",
+   "quote": "the benchmark scores are not false-positive rates on natural changes",
+   "verifier": "supported",
+   "verifier_reason": "Benchmark scores are not false-positive rates."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 28,
+  "relations": 17
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "two-axis taxonomy",
+   "relation": "uses",
+   "target": "Harness Tampering",
+   "quote": "a two-axis taxonomy for auditing harness tampering",
+   "verifier": "co_mention",
+   "verifier_reason": "Taxonomy is for auditing harness tampering, not using it."
+  }
+ ]
+}

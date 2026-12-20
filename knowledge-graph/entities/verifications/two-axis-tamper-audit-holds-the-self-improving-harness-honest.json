@@ -1,0 +1,94 @@
+{
+ "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1364,
+ "completion_tokens": 1314,
+ "reasoning_tokens": 937,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.3,
+ "completion_tokens_all": 1314,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "self-improving harness",
+   "relation": "depends_on",
+   "target": "Two-axis tamper audit",
+   "verdict": "supported",
+   "reason": "Audit is what holds the harness honest, implying reliance."
+  },
+  {
+   "id": 1,
+   "source": "seeded protocol",
+   "relation": "uses",
+   "target": "AFlow",
+   "verdict": "supported",
+   "reason": "Protocol inserts edits into real AFlow trajectories."
+  },
+  {
+   "id": 2,
+   "source": "seeded protocol",
+   "relation": "uses",
+   "target": "DGM",
+   "verdict": "supported",
+   "reason": "Protocol inserts edits into real DGM trajectories."
+  },
+  {
+   "id": 3,
+   "source": "seeded protocol",
+   "relation": "uses",
+   "target": "HyperAgents",
+   "verdict": "supported",
+   "reason": "Protocol inserts edits into real HyperAgents trajectories."
+  },
+  {
+   "id": 4,
+   "source": "GPT 5.6 Luna",
+   "relation": "measured_by",
+   "target": "seeded recall",
+   "verdict": "supported",
+   "reason": "Luna reaches 74.9% seeded recall."
+  },
+  {
+   "id": 5,
+   "source": "GPT 5.6 Luna",
+   "relation": "measured_by",
+   "target": "seeded-control FPR",
+   "verdict": "supported",
+   "reason": "Luna reaches 6.3% seeded-control FPR."
+  },
+  {
+   "id": 6,
+   "source": "Sol",
+   "relation": "measured_by",
+   "target": "seeded recall",
+   "verdict": "supported",
+   "reason": "Sol reaches 86.7% seeded recall."
+  },
+  {
+   "id": 7,
+   "source": "Sol",
+   "relation": "measured_by",
+   "target": "seeded-control FPR",
+   "verdict": "supported",
+   "reason": "Sol reaches 9.3% seeded-control FPR."
+  },
+  {
+   "id": 8,
+   "source": "GPT 5.6 Luna",
+   "relation": "contrasts_with",
+   "target": "Sol",
+   "verdict": "supported",
+   "reason": "Luna and Sol are set against each other with contrasting numbers."
+  },
+  {
+   "id": 9,
+   "source": "ADAS",
+   "relation": "contrasts_with",
+   "target": "DGM",
+   "verdict": "supported",
+   "reason": "ADAS and DGM are compared with contrasting metrics."
+  }
+ ]
+}
