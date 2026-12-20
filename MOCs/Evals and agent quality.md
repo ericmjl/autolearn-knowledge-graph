@@ -311,6 +311,7 @@
 - [[notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds|LLM-as-a-judge calibration against human ratings - 23Minds]]
 - [[notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set|LLM Eval Data Drift Detection: Three Drifts That Age Your Golden Set]]
 - [[notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions|GitHub - jdanzig/model-regression-detection: CI gate that catches LLM quality regressions. Judge validated against human labels, bootstrap significance so it doesn't fire on noise. Caught a real prompt change making answers worse and blocked the merge.]]
+- [[notes-on-auditing-harness-tampering-in-self-improving-agents|Auditing Harness Tampering in Self-Improving Agents]]
 
 ## Notes
 
@@ -644,6 +645,7 @@
 - [[a-non-model-judge-change-ships-only-through-a-recorded-recalibration|A non-model judge change ships only through a recorded recalibration]]
 - [[golden-sets-age-through-three-drifts-the-re-measured-tolerance-must-refresh|Golden sets age through three drifts; the re-measured tolerance must refresh]]
 - [[a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound|A regression gate blocks an LLM change only when the paired drop clears a bootstrap bound]]
+- [[two-axis-tamper-audit-holds-the-self-improving-harness-honest|Two-axis tamper audit holds the self-improving harness honest]]
 
 ## Open questions
 

@@ -37579,6 +37579,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound.md"
+    },
+    {
+      "id": "raw-auditing-harness-tampering-in-self-improving-agents",
+      "type": "RawArticle",
+      "label": "Auditing Harness Tampering in Self-Improving Agents",
+      "title": "Auditing Harness Tampering in Self-Improving Agents",
+      "url": "https://www.alphaxiv.org/abs/2609.00069",
+      "hash_sha256": "5b33f23f77151c92",
+      "fetched_at": "2026-12-20T22:01:43Z",
+      "fetch_status": "ok",
+      "domain": "www.alphaxiv.org",
+      "path": "raw/auditing-harness-tampering-in-self-improving-agents.md",
+      "created_at": "2026-12-20T22:13:10Z"
+    },
+    {
+      "id": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+      "type": "SourceNote",
+      "label": "Notes on: Auditing Harness Tampering in Self-Improving Agents",
+      "title": "Notes on: Auditing Harness Tampering in Self-Improving Agents",
+      "raw": "auditing-harness-tampering-in-self-improving-agents",
+      "url": "https://www.alphaxiv.org/abs/2609.00069",
+      "created_at": "2026-12-20T22:02:13Z",
+      "updated_at": "2026-12-20T22:02:13Z",
+      "path": "source-notes/notes-on-auditing-harness-tampering-in-self-improving-agents.md"
+    },
+    {
+      "id": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+      "type": "EvergreenNote",
+      "label": "Two-axis tamper audit holds the self-improving harness honest",
+      "title": "Two-axis tamper audit holds the self-improving harness honest",
+      "slug": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+      "inputs": [
+        "notes-on-auditing-harness-tampering-in-self-improving-agents",
+        "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+      ],
+      "provenance_urls": [
+        "https://www.alphaxiv.org/abs/2609.00069",
+        "https://debugml.github.io/cheating-agents/",
+        "https://a16z.com/knowing-when-to-stop-the-art-of-making-a-loop-converge/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-20T22:09:37Z",
+      "updated_at": "2026-12-20T22:09:37Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/two-axis-tamper-audit-holds-the-self-improving-harness-honest.md"
     }
   ],
   "edges": [
@@ -57283,6 +57331,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -57696,6 +57751,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
       "target": "raw-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+      "target": "raw-auditing-harness-tampering-in-self-improving-agents"
     },
     {
       "type": "SUMMARIZES",
@@ -69105,6 +69165,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+      "target": "notes-on-auditing-harness-tampering-in-self-improving-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+      "target": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "two-config-files-make-sandboxed-cyber-evals-reproducible",
       "target": "notes-on-inspect-cyber-a-new-standard-for-agentic-cyber-evaluations-aisi-work"
     },
@@ -69487,8 +69557,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
-      "target": "eval-set",
+      "source": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+      "target": "harness-itself",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

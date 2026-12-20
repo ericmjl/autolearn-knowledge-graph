@@ -178,6 +178,7 @@
 - [[notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer|Automatic Harness Evolution Fails to Beat Simple Test-Time Scaling · The Behavioral Layer]]
 - [[notes-on-cheap-reward-hacking-detection|Cheap Reward Hacking Detection]]
 - [[notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design|Rethinking Harness Evolution: Why Test-Time Scaling Still Beats Automatic Harness Design]]
+- [[notes-on-auditing-harness-tampering-in-self-improving-agents|Auditing Harness Tampering in Self-Improving Agents]]
 
 ## Notes
 
@@ -352,6 +353,7 @@
 - [[linear-probes-read-the-plan-before-the-suppress|Linear probes read the plan before the suppress]]
 - [[shared-harness-evolution-buys-less-than-matched-test-time-compute|Shared-harness evolution buys less than matched test-time compute]]
 - [[drift-evidence-not-the-calendar-triggers-the-gold-set-refresh|Drift evidence, not the calendar, triggers the gold set refresh]]
+- [[two-axis-tamper-audit-holds-the-self-improving-harness-honest|Two-axis tamper audit holds the self-improving harness honest]]
 
 ## Open questions
 
