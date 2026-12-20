@@ -622,6 +622,7 @@
 - [[selective-verification-is-a-recovery-tool-not-the-cheapest-path|Selective verification is a recovery tool, not the cheapest path]]
 - [[headline-pass-k-hides-timeouts-false-finishes-and-near-misses|Headline pass^k hides timeouts, false finishes, and near-misses]]
 - [[inconclusive-gate-verdicts-escalate-to-the-expensive-tier-or-a-human|Inconclusive gate verdicts escalate to the expensive tier or a human]]
+- [[vary-the-wrapper-not-the-task-to-audit-format-sensitivity|Vary the wrapper, not the task, to audit format sensitivity]]
 
 ## Open questions
 

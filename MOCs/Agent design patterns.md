@@ -92,6 +92,7 @@
 - [[notes-on-github-salehsquared-autocontext|GitHub - salehsquared/autocontext]]
 - [[notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi|Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems]]
 - [[notes-on-model-routing-sounds-simple-until-production-proves-otherwise|Model Routing Sounds Simple Until Production Proves Otherwise]]
+- [[notes-on-gorilla-large-language-model-connected-with-massive-apis|🦍 Gorilla: Large Language Model Connected with Massive APIs]]
 
 ## Notes
 

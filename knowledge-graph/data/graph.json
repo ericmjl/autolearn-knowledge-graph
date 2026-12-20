@@ -36532,6 +36532,63 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/standing-rules-must-live-in-files-re-injected-after-compaction.md"
+    },
+    {
+      "id": "raw-gorilla-large-language-model-connected-with-massive-apis",
+      "type": "RawArticle",
+      "label": "\ud83e\udd8d Gorilla: Large Language Model Connected with Massive APIs",
+      "title": "\ud83e\udd8d Gorilla: Large Language Model Connected with Massive APIs",
+      "url": "https://gorilla.cs.berkeley.edu/blogs/17_bfcl_v4_prompt_variation.html",
+      "hash_sha256": "318de34f44e1d324",
+      "fetched_at": "2026-12-20T03:01:36Z",
+      "fetch_status": "ok",
+      "domain": "gorilla.cs.berkeley.edu",
+      "path": "raw/gorilla-large-language-model-connected-with-massive-apis.md",
+      "created_at": "2026-12-20T03:16:17Z"
+    },
+    {
+      "id": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+      "type": "SourceNote",
+      "label": "Notes on: \ud83e\udd8d Gorilla: Large Language Model Connected with Massive APIs",
+      "title": "Notes on: \ud83e\udd8d Gorilla: Large Language Model Connected with Massive APIs",
+      "raw": "gorilla-large-language-model-connected-with-massive-apis",
+      "url": "https://gorilla.cs.berkeley.edu/blogs/17_bfcl_v4_prompt_variation.html",
+      "created_at": "2026-12-20T03:03:38Z",
+      "updated_at": "2026-12-20T03:03:38Z",
+      "path": "source-notes/notes-on-gorilla-large-language-model-connected-with-massive-apis.md"
+    },
+    {
+      "id": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+      "type": "EvergreenNote",
+      "label": "Vary the wrapper, not the task, to audit format sensitivity",
+      "title": "Vary the wrapper, not the task, to audit format sensitivity",
+      "slug": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+      "inputs": [
+        "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+        "when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol"
+      ],
+      "provenance_urls": [
+        "https://gorilla.cs.berkeley.edu/blogs/17_bfcl_v4_prompt_variation.html",
+        "https://arxiv.org/html/2507.05619v2",
+        "https://arxiv.org/abs/2609.18366",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-20T03:12:07Z",
+      "updated_at": "2026-12-20T03:12:07Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/vary-the-wrapper-not-the-task-to-audit-format-sensitivity.md"
     }
   ],
   "edges": [
@@ -55480,6 +55537,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "standing-rules-must-live-in-files-re-injected-after-compaction",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "standing-rules-must-live-in-files-re-injected-after-compaction",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "standing-rules-must-live-in-files-re-injected-after-compaction",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -56688,6 +56794,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
       "target": "raw-golden-eval-datasets-rot-how-to-keep-yours-honest"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+      "target": "raw-gorilla-large-language-model-connected-with-massive-apis"
     },
     {
       "type": "SUMMARIZES",
@@ -67197,6 +67308,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+      "target": "notes-on-gorilla-large-language-model-connected-with-massive-apis"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+      "target": "when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",
       "target": "notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed"
     },
@@ -67414,50 +67535,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
-      "target": "agent-tool",
+      "source": "notes-on-gorilla-large-language-model-connected-with-massive-apis",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
-      "target": "claude-code",
+      "source": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "standing-rules-must-live-in-files-re-injected-after-compaction",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "standing-rules-must-live-in-files-re-injected-after-compaction",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "standing-rules-must-live-in-files-re-injected-after-compaction",
-      "target": "tool-calls",
+      "source": "vary-the-wrapper-not-the-task-to-audit-format-sensitivity",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
