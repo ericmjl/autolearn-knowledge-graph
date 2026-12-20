@@ -1630,6 +1630,13 @@
   "publication": "GitHub",
   "date": "2026-04-05"
  },
+ "github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets": {
+  "title": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets, paired bootstrap significance on per-item score deltas, validated judges, and a PASS/BLOCK/INCONCLUSIVE merge gate that escalates tiers only when it cannot decide. 300 real gemma4 responses, reproducible offline.",
+  "url": "https://github.com/harsha-moparthy/evalgate",
+  "authors": "",
+  "publication": "GitHub",
+  "date": "2026-07-31"
+ },
  "github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs": {
   "title": "GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.",
   "url": "https://github.com/hemanth1999k/mistrial",
