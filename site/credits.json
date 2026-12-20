@@ -2309,6 +2309,13 @@
   "publication": "Startrise",
   "date": "2026-07-26"
  },
+ "llm-as-a-judge-calibration-against-human-ratings-23minds": {
+  "title": "LLM-as-a-judge calibration against human ratings - 23Minds",
+  "url": "https://dfzoo.ai/guides/llm-judge-calibration-against-human-ratings",
+  "authors": "",
+  "publication": "23Minds",
+  "date": "2026-01-01"
+ },
  "llm-as-a-judge-calibration-for-code-evaluation-datrick": {
   "title": "LLM-as-a-Judge Calibration for Code Evaluation | Datrick",
   "url": "https://datrick.com/llm-as-judge-calibration-code",
