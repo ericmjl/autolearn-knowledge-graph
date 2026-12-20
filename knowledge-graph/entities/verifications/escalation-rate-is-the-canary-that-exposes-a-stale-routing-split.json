@@ -1,0 +1,54 @@
+{
+ "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1027,
+ "completion_tokens": 1133,
+ "reasoning_tokens": 926,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.5,
+ "completion_tokens_all": 1133,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "routing-split",
+   "relation": "uses",
+   "target": "refusal rate",
+   "verdict": "co_mention",
+   "reason": "Refusal rate is a gating metric mentioned alongside the split, not clearly employed by it."
+  },
+  {
+   "id": 1,
+   "source": "semantic routing",
+   "relation": "depends_on",
+   "target": "eval set",
+   "verdict": "supported",
+   "reason": "Semantic routing is gated on the eval set proving it helps."
+  },
+  {
+   "id": 2,
+   "source": "offline eval set",
+   "relation": "part_of",
+   "target": "quality signal",
+   "verdict": "supported",
+   "reason": "Offline eval set is explicitly listed as part of the quality signal."
+  },
+  {
+   "id": 3,
+   "source": "online judge",
+   "relation": "part_of",
+   "target": "quality signal",
+   "verdict": "supported",
+   "reason": "Online judge is explicitly listed as part of the quality signal."
+  },
+  {
+   "id": 4,
+   "source": "verifier",
+   "relation": "depends_on",
+   "target": "output format",
+   "verdict": "supported",
+   "reason": "Verifier fails when output format changes, implying dependence on it."
+  }
+ ]
+}

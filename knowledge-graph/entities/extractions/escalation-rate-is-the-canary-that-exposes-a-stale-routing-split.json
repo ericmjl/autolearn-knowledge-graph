@@ -1,0 +1,140 @@
+{
+ "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3629bf394f16d9aa",
+ "extracted_at": "2026-12-19T18:20:19-05:00",
+ "prompt_tokens": 1359,
+ "completion_tokens": 4888,
+ "reasoning_tokens": 3911,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 246.1,
+ "completion_tokens_all": 4888,
+ "entities": [
+  {
+   "name": "routing-split",
+   "type": "Concept",
+   "quote": "According to the routing-split evergreen, the split is a measured starting point, not a contract that holds as traffic shifts, with escalation rate, refusal rate, and a judged sample gating each route."
+  },
+  {
+   "name": "refusal rate",
+   "type": "Metric",
+   "quote": "with escalation rate, refusal rate, and a judged sample gating each route"
+  },
+  {
+   "name": "TrueFoundry pattern",
+   "type": "Concept",
+   "quote": "the documented TrueFoundry pattern records the consequence"
+  },
+  {
+   "name": "verifier",
+   "type": "Concept",
+   "quote": "as a cheap model's output format changed and the verifier started failing on nearly every response"
+  },
+  {
+   "name": "output format",
+   "type": "Concept",
+   "quote": "as a cheap model's output format changed and the verifier started failing on nearly every response"
+  },
+  {
+   "name": "eval set",
+   "type": "Dataset",
+   "quote": "graduate to semantic routing only when the eval set proves it buys something"
+  },
+  {
+   "name": "semantic routing",
+   "type": "Method",
+   "quote": "graduate to semantic routing only when the eval set proves it buys something"
+  },
+  {
+   "name": "quality signal",
+   "type": "Concept",
+   "quote": "keep a quality signal (an offline eval set plus a lightweight online judge sampling live traffic) beside the cost signal"
+  },
+  {
+   "name": "offline eval set",
+   "type": "Dataset",
+   "quote": "keep a quality signal (an offline eval set plus a lightweight online judge sampling live traffic) beside the cost signal"
+  },
+  {
+   "name": "online judge",
+   "type": "Tool",
+   "quote": "keep a quality signal (an offline eval set plus a lightweight online judge sampling live traffic) beside the cost signal"
+  }
+ ],
+ "relations": [
+  {
+   "source": "semantic routing",
+   "relation": "depends_on",
+   "target": "eval set",
+   "quote": "graduate to semantic routing only when the eval set proves it buys something",
+   "verifier": "supported",
+   "verifier_reason": "Semantic routing is gated on the eval set proving it helps."
+  },
+  {
+   "source": "offline eval set",
+   "relation": "part_of",
+   "target": "quality signal",
+   "quote": "keep a quality signal (an offline eval set plus a lightweight online judge sampling live traffic) beside the cost signal",
+   "verifier": "supported",
+   "verifier_reason": "Offline eval set is explicitly listed as part of the quality signal."
+  },
+  {
+   "source": "online judge",
+   "relation": "part_of",
+   "target": "quality signal",
+   "quote": "keep a quality signal (an offline eval set plus a lightweight online judge sampling live traffic) beside the cost signal",
+   "verifier": "supported",
+   "verifier_reason": "Online judge is explicitly listed as part of the quality signal."
+  },
+  {
+   "source": "verifier",
+   "relation": "depends_on",
+   "target": "output format",
+   "quote": "as a cheap model's output format changed and the verifier started failing on nearly every response",
+   "verifier": "supported",
+   "verifier_reason": "Verifier fails when output format changes, implying dependence on it."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "escalation rate",
+    "type": "Metric",
+    "quote": "An escalation-rate alarm is the canary that exposes a routing split going stale."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "routing-split",
+    "relation": "uses",
+    "target": "escalation rate",
+    "quote": "According to the routing-split evergreen, the split is a measured starting point, not a contract that holds as traffic shifts, with escalation rate, refusal rate, and a judged sample gating each route."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "routing-split",
+   "relation": "uses",
+   "target": "refusal rate",
+   "quote": "According to the routing-split evergreen, the split is a measured starting point, not a contract that holds as traffic shifts, with escalation rate, refusal rate, and a judged sample gating each route.",
+   "verifier": "co_mention",
+   "verifier_reason": "Refusal rate is a gating metric mentioned alongside the split, not clearly employed by it.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

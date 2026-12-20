@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 968,
+ "completion_tokens": 622,
+ "reasoning_tokens": 457,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.0,
+ "completion_tokens_all": 622,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Cascade drift",
+   "relation": "measured_by",
+   "target": "Escalation rate",
+   "verdict": "supported",
+   "reason": "Escalation rate is described as the canary/indicator for cascade drift."
+  },
+  {
+   "id": 1,
+   "source": "Routing",
+   "relation": "contrasts_with",
+   "target": "Failover",
+   "verdict": "supported",
+   "reason": "Routing and failover share machinery but need separate logic, set apart."
+  },
+  {
+   "id": 2,
+   "source": "Explicit task tags",
+   "relation": "contrasts_with",
+   "target": "Semantic routing",
+   "verdict": "supported",
+   "reason": "Explicit task tags are preferred; semantic routing is a last resort."
+  },
+  {
+   "id": 3,
+   "source": "Cost signal",
+   "relation": "contrasts_with",
+   "target": "Quality signal",
+   "verdict": "co_mention",
+   "reason": "Quality and cost signals are needed together, not contrasted."
+  }
+ ]
+}

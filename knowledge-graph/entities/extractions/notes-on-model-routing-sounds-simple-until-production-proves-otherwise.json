@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "76783ccc136f9119",
+ "extracted_at": "2026-12-19T18:19:24-05:00",
+ "prompt_tokens": 1555,
+ "completion_tokens": 3589,
+ "reasoning_tokens": 2841,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 190.9,
+ "completion_tokens_all": 3589,
+ "entities": [
+  {
+   "name": "Cascade drift",
+   "type": "Concept",
+   "quote": "Cascade drift fails silently on output-format changes."
+  },
+  {
+   "name": "Escalation rate",
+   "type": "Metric",
+   "quote": "Escalation rate is the canary for cascade drift."
+  },
+  {
+   "name": "Routing",
+   "type": "Concept",
+   "quote": "Routing and failover share machinery but need separate logic."
+  },
+  {
+   "name": "Failover",
+   "type": "Concept",
+   "quote": "Routing and failover share machinery but need separate logic."
+  },
+  {
+   "name": "Explicit task tags",
+   "type": "Method",
+   "quote": "Start with explicit task tags from application code"
+  },
+  {
+   "name": "Semantic routing",
+   "type": "Method",
+   "quote": "treat semantic routing as a last resort"
+  },
+  {
+   "name": "Cost signal",
+   "type": "Concept",
+   "quote": "A quality signal is needed alongside a cost signal."
+  },
+  {
+   "name": "Quality signal",
+   "type": "Concept",
+   "quote": "A quality signal is needed alongside a cost signal."
+  },
+  {
+   "name": "routing_hint",
+   "type": "Concept",
+   "quote": "should pass that as metadata (routing_hint)"
+  },
+  {
+   "name": "TrueFoundry",
+   "type": "Organization",
+   "quote": "TrueFoundry documented an engineer who cut his LLM bill 41%"
+  },
+  {
+   "name": "Online judge",
+   "type": "Method",
+   "quote": "a lightweight online judge (another model or a structured output validator) that samples live traffic and flags drift"
+  },
+  {
+   "name": "Offline eval set",
+   "type": "Dataset",
+   "quote": "at minimum the router needs an offline eval set for the query types it classifies"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Cascade drift",
+   "relation": "measured_by",
+   "target": "Escalation rate",
+   "quote": "Escalation rate is the canary for cascade drift.",
+   "verifier": "supported",
+   "verifier_reason": "Escalation rate is described as the canary/indicator for cascade drift."
+  },
+  {
+   "source": "Routing",
+   "relation": "contrasts_with",
+   "target": "Failover",
+   "quote": "Routing and failover share machinery but need separate logic.",
+   "verifier": "supported",
+   "verifier_reason": "Routing and failover share machinery but need separate logic, set apart."
+  },
+  {
+   "source": "Explicit task tags",
+   "relation": "contrasts_with",
+   "target": "Semantic routing",
+   "quote": "Start with explicit task tags from application code, two or three model tiers, and escalation-rate alerting; treat the router as infrastructure with its own observability budget, and treat semantic routing as a last resort.",
+   "verifier": "supported",
+   "verifier_reason": "Explicit task tags are preferred; semantic routing is a last resort."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Cost signal",
+   "relation": "contrasts_with",
+   "target": "Quality signal",
+   "quote": "A quality signal is needed alongside a cost signal.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quality and cost signals are needed together, not contrasted."
+  }
+ ]
+}

@@ -35853,7 +35853,10 @@
   "online-judges": {
    "name": "online judges",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "online judge",
+    "Online judge"
+   ],
    "status": "auto"
   },
   "private-versioned-suite": {
@@ -43569,7 +43572,10 @@
   "quality-signals": {
    "name": "quality signals",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "quality signal",
+    "Quality signal"
+   ],
    "status": "auto"
   },
   "sole-objective-function": {
@@ -48167,7 +48173,9 @@
   "routing-split": {
    "name": "routing split",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "routing-split"
+   ],
    "status": "auto"
   },
   "position-flip": {
@@ -51095,6 +51103,56 @@
   "judge-em": {
    "name": "Judge-EM",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "truefoundry-pattern": {
+   "name": "TrueFoundry pattern",
+   "type": "Concept",
+   "aliases": [
+    "TrueFoundry"
+   ],
+   "status": "auto"
+  },
+  "output-format": {
+   "name": "output format",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-routing": {
+   "name": "semantic routing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cascade-drift": {
+   "name": "Cascade drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failover": {
+   "name": "Failover",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "explicit-task-tags": {
+   "name": "Explicit task tags",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-signal": {
+   "name": "Cost signal",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "routing_hint": {
+   "name": "routing_hint",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -76942,6 +77000,16 @@
    "string": 0.759,
    "cosine": 0.92,
    "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Cost signal",
+   "b": "context signals",
+   "b_id": "context-signals",
+   "string": 0.8,
+   "cosine": 0.765,
+   "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

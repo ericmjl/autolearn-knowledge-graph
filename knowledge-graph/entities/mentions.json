@@ -19530,6 +19530,96 @@
   "how": "alias"
  },
  {
+  "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+  "kind": "evergreen",
+  "surface": "routing-split",
+  "type": "Concept",
+  "quote": "According to the routing-split evergreen, the split is a measured starting point, not a contract that holds as traffic shifts, with escalation rate, refusal rate, and a judged sample gating each route.",
+  "id": "routing-split",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+  "kind": "evergreen",
+  "surface": "refusal rate",
+  "type": "Metric",
+  "quote": "with escalation rate, refusal rate, and a judged sample gating each route",
+  "id": "refusal-rate",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+  "kind": "evergreen",
+  "surface": "TrueFoundry pattern",
+  "type": "Concept",
+  "quote": "the documented TrueFoundry pattern records the consequence",
+  "id": "truefoundry-pattern",
+  "how": "new"
+ },
+ {
+  "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+  "kind": "evergreen",
+  "surface": "verifier",
+  "type": "Concept",
+  "quote": "as a cheap model's output format changed and the verifier started failing on nearly every response",
+  "id": "verifier",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+  "kind": "evergreen",
+  "surface": "output format",
+  "type": "Concept",
+  "quote": "as a cheap model's output format changed and the verifier started failing on nearly every response",
+  "id": "output-format",
+  "how": "new"
+ },
+ {
+  "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+  "kind": "evergreen",
+  "surface": "eval set",
+  "type": "Dataset",
+  "quote": "graduate to semantic routing only when the eval set proves it buys something",
+  "id": "eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+  "kind": "evergreen",
+  "surface": "semantic routing",
+  "type": "Method",
+  "quote": "graduate to semantic routing only when the eval set proves it buys something",
+  "id": "semantic-routing",
+  "how": "new"
+ },
+ {
+  "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+  "kind": "evergreen",
+  "surface": "quality signal",
+  "type": "Concept",
+  "quote": "keep a quality signal (an offline eval set plus a lightweight online judge sampling live traffic) beside the cost signal",
+  "id": "quality-signals",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+  "kind": "evergreen",
+  "surface": "offline eval set",
+  "type": "Dataset",
+  "quote": "keep a quality signal (an offline eval set plus a lightweight online judge sampling live traffic) beside the cost signal",
+  "id": "offline-eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+  "kind": "evergreen",
+  "surface": "online judge",
+  "type": "Tool",
+  "quote": "keep a quality signal (an offline eval set plus a lightweight online judge sampling live traffic) beside the cost signal",
+  "id": "online-judges",
+  "how": "alias"
+ },
+ {
   "note": "escalation-thresholds-come-from-measured-error-rates-per-score-band",
   "kind": "evergreen",
   "surface": "Escalation thresholds",
@@ -21489,7 +21579,7 @@
   "type": "Method",
   "quote": "In the SEAL-RAG source, the problem is framed as fixed-budget evidence assembly",
   "id": "seal-rag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
@@ -21498,7 +21588,7 @@
   "type": "Method",
   "quote": "The repair mechanism comes from the SEAL-RAG source",
   "id": "repair-mechanism",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
@@ -21507,7 +21597,7 @@
   "type": "Concept",
   "quote": "the problem is framed as fixed-budget evidence assembly",
   "id": "fixed-budget-evidence-assembly",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
@@ -21552,7 +21642,7 @@
   "type": "Method",
   "quote": "it beats Adaptive-k by 8.0 points in accuracy",
   "id": "adaptive-k",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
@@ -21561,7 +21651,7 @@
   "type": "Method",
   "quote": "against 22% for CRAG",
   "id": "crag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
@@ -21570,7 +21660,7 @@
   "type": "Metric",
   "quote": "lifts answer correctness by 3 to 13 points",
   "id": "answer-correctness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
@@ -21579,7 +21669,7 @@
   "type": "Metric",
   "quote": "evidence precision by 12 to 18 points",
   "id": "evidence-precision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-budget-repair-repairs-what-the-union-gate-misses",
@@ -75213,6 +75303,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+  "kind": "source-note",
+  "surface": "Cascade drift",
+  "type": "Concept",
+  "quote": "Cascade drift fails silently on output-format changes.",
+  "id": "cascade-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+  "kind": "source-note",
+  "surface": "Escalation rate",
+  "type": "Metric",
+  "quote": "Escalation rate is the canary for cascade drift.",
+  "id": "escalation-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+  "kind": "source-note",
+  "surface": "Routing",
+  "type": "Concept",
+  "quote": "Routing and failover share machinery but need separate logic.",
+  "id": "routing",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+  "kind": "source-note",
+  "surface": "Failover",
+  "type": "Concept",
+  "quote": "Routing and failover share machinery but need separate logic.",
+  "id": "failover",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+  "kind": "source-note",
+  "surface": "Explicit task tags",
+  "type": "Method",
+  "quote": "Start with explicit task tags from application code",
+  "id": "explicit-task-tags",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+  "kind": "source-note",
+  "surface": "Semantic routing",
+  "type": "Method",
+  "quote": "treat semantic routing as a last resort",
+  "id": "semantic-routing",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+  "kind": "source-note",
+  "surface": "Cost signal",
+  "type": "Concept",
+  "quote": "A quality signal is needed alongside a cost signal.",
+  "id": "cost-signal",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+  "kind": "source-note",
+  "surface": "Quality signal",
+  "type": "Concept",
+  "quote": "A quality signal is needed alongside a cost signal.",
+  "id": "quality-signals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+  "kind": "source-note",
+  "surface": "routing_hint",
+  "type": "Concept",
+  "quote": "should pass that as metadata (routing_hint)",
+  "id": "routing_hint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+  "kind": "source-note",
+  "surface": "TrueFoundry",
+  "type": "Organization",
+  "quote": "TrueFoundry documented an engineer who cut his LLM bill 41%",
+  "id": "truefoundry-pattern",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+  "kind": "source-note",
+  "surface": "Online judge",
+  "type": "Method",
+  "quote": "a lightweight online judge (another model or a structured output validator) that samples live traffic and flags drift",
+  "id": "online-judges",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+  "kind": "source-note",
+  "surface": "Offline eval set",
+  "type": "Dataset",
+  "quote": "at minimum the router needs an offline eval set for the query types it classifies",
+  "id": "offline-eval-set",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire",
   "kind": "source-note",
   "surface": "Reward hacking",
@@ -83067,7 +83265,7 @@
   "type": "Metric",
   "quote": "SEAL-RAG improves Judge-EM by +3 to +13 percentage points",
   "id": "judge-em",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-replace-don-t-expand-mitigating-context-dilution-in-multi-hop-rag-via-fixed-budget",
