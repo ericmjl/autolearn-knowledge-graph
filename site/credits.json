@@ -2512,6 +2512,13 @@
   "publication": "Jatin Bansal",
   "date": "2026-05-19"
  },
+ "long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks": {
+  "title": "Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading",
+  "url": "https://arxiv.org/html/2607.08964",
+  "authors": "Zongxia Li † \\dagger",
+  "publication": "arXiv",
+  "date": "2026-10-09"
+ },
  "long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs": {
   "title": "Long-Running AI Agents: Reliability, Recovery and Oversight | IntuitionLabs",
   "url": "https://intuitionlabs.ai/articles/long-running-ai-agents-reliability",
