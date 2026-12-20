@@ -1,0 +1,217 @@
+{
+ "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "0a035f91ae29555f",
+ "extracted_at": "2026-12-20T00:27:04-05:00",
+ "seconds": 735.6,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 9194,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "When Coordination Is Avoidable: A Monotonicity Analysis of Organizational Tasks",
+   "type": "Paper",
+   "quote": "Notes on: When Coordination Is Avoidable: A Monotonicity Analysis of Organizational Tasks"
+  },
+  {
+   "name": "Thompson's task interdependence taxonomy",
+   "type": "Concept",
+   "quote": "The paper maps Thompson's task interdependence taxonomy onto distributed-systems monotonicity (CALM)"
+  },
+  {
+   "name": "distributed-systems monotonicity (CALM)",
+   "type": "Concept",
+   "quote": "The paper maps Thompson's task interdependence taxonomy onto distributed-systems monotonicity (CALM)"
+  },
+  {
+   "name": "multi-agent coordination",
+   "type": "Concept",
+   "quote": "when multi-agent coordination is needed for correctness rather than convention"
+  },
+  {
+   "name": "Pooled and sequential tasks",
+   "type": "Concept",
+   "quote": "Pooled and sequential tasks are monotonic"
+  },
+  {
+   "name": "reciprocal tasks",
+   "type": "Concept",
+   "quote": "reciprocal tasks depend on feedback type"
+  },
+  {
+   "name": "additive feedback",
+   "type": "Concept",
+   "quote": "additive feedback preserves monotonicity"
+  },
+  {
+   "name": "retractive feedback",
+   "type": "Concept",
+   "quote": "retractive feedback breaks it"
+  },
+  {
+   "name": "APQC workflows",
+   "type": "Dataset",
+   "quote": "Applied to 65 APQC workflows and 13,417 O*NET tasks"
+  },
+  {
+   "name": "O*NET tasks",
+   "type": "Dataset",
+   "quote": "Applied to 65 APQC workflows and 13,417 O*NET tasks"
+  },
+  {
+   "name": "Thompson",
+   "type": "Person",
+   "quote": "Thompson's task interdependence taxonomy"
+  },
+  {
+   "name": "Bridge Theorem",
+   "type": "Concept",
+   "quote": "The Bridge Theorem (Theorem 1a) shows pooled tasks aggregate independent contributions via a join-semilattice, so sub-task monotonicity guarantees that aggregate output only grows."
+  },
+  {
+   "name": "Feedback Boundary",
+   "type": "Concept",
+   "quote": "Per the Feedback Boundary (Proposition 1), feedback that refines without retracting prior output (e.g. tightening a bound from at-least-5 to at-least-6) leaves the specification monotone; revision or replacement makes it non-monotone."
+  },
+  {
+   "name": "APQC",
+   "type": "Dataset",
+   "quote": "74% of APQC enterprise workflows are monotonic. Of 65 Levels 2-3 APQC processes (2-5 agents), 48 are monotonic (73.8%), 39 fully coordination-free and 9 ordering-only; 17 require full coordination"
+  },
+  {
+   "name": "O*NET",
+   "type": "Dataset",
+   "quote": "42% of O*NET occupational tasks are monotonic. A calibrated LLM classifier (kappa >= 0.88) labels 5,564 of 13,417 O*NET 29.1 core task statements"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "A calibrated LLM classifier (kappa >= 0.88) labels 5,564 of 13,417 O*NET 29.1 core task statements (41.5%, 95% CI [40.6, 42.3]) monotonic across 22 SOC major groups."
+  },
+  {
+   "name": "LLM classifier",
+   "type": "Method",
+   "quote": "A calibrated LLM classifier (kappa >= 0.88) labels 5,564 of 13,417 O*NET 29.1 core task statements (41.5%, 95% CI [40.6, 42.3]) monotonic across 22 SOC major groups."
+  },
+  {
+   "name": "Equation 1",
+   "type": "Concept",
+   "quote": "Using the Equation 1 upper bound T = (1-f)(c-1)/c with simulation overhead ratios c = 2.3-4.4x gives T ~ 42-57% for APQC (f = 0.26) and T ~ 24-32% for O*NET (f = 0.58)."
+  },
+  {
+   "name": "Coordination tax",
+   "type": "Concept",
+   "quote": "Coordination tax is 24-57% under uniform coordination."
+  },
+  {
+   "name": "GPT-4.1 mini",
+   "type": "Tool",
+   "quote": "Across GPT-4.1 mini, Claude Haiku 4.5, and Claude Sonnet 4.5, monotonic and ordering-only tasks reach near-ceiling validity with no coordination"
+  },
+  {
+   "name": "Claude Haiku 4.5",
+   "type": "Tool",
+   "quote": "Across GPT-4.1 mini, Claude Haiku 4.5, and Claude Sonnet 4.5, monotonic and ordering-only tasks reach near-ceiling validity with no coordination"
+  },
+  {
+   "name": "Claude Sonnet 4.5",
+   "type": "Tool",
+   "quote": "Across GPT-4.1 mini, Claude Haiku 4.5, and Claude Sonnet 4.5, monotonic and ordering-only tasks reach near-ceiling validity with no coordination"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Thompson's task interdependence taxonomy",
+   "relation": "uses",
+   "target": "distributed-systems monotonicity (CALM)",
+   "quote": "The paper maps Thompson's task interdependence taxonomy onto distributed-systems monotonicity (CALM)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says taxonomy is mapped onto CALM.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Thompson's task interdependence taxonomy",
+   "relation": "proposed_by",
+   "target": "Thompson",
+   "quote": "Thompson's task interdependence taxonomy",
+   "verifier": "supported",
+   "verifier_reason": "Possessive “Thompson’s” attributes taxonomy to Thompson."
+  },
+  {
+   "source": "Pooled and sequential tasks",
+   "relation": "contrasts_with",
+   "target": "reciprocal tasks",
+   "quote": "Pooled and sequential tasks are monotonic (the sequential case under causal ordering); reciprocal tasks depend on feedback type",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts monotonic pooled/sequential with feedback-dependent reciprocal tasks."
+  },
+  {
+   "source": "additive feedback",
+   "relation": "contrasts_with",
+   "target": "retractive feedback",
+   "quote": "additive feedback preserves monotonicity and retractive feedback breaks it",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets additive preservation against retractive breaking."
+  },
+  {
+   "source": "LLM classifier",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "A calibrated LLM classifier (kappa >= 0.88) labels 5,564 of 13,417 O*NET 29.1 core task statements",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives kappa >= 0.88 as classifier metric."
+  },
+  {
+   "source": "LLM classifier",
+   "relation": "uses",
+   "target": "O*NET",
+   "quote": "A calibrated LLM classifier (kappa >= 0.88) labels 5,564 of 13,417 O*NET 29.1 core task statements",
+   "verifier": "supported",
+   "verifier_reason": "Classifier labels O*NET 29.1 core task statements.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Coordination tax",
+   "relation": "uses",
+   "target": "Equation 1",
+   "quote": "Coordination tax is 24-57% under uniform coordination. Using the Equation 1 upper bound T = (1-f)(c-1)/c with simulation overhead ratios c = 2.3-4.4x gives T ~ 42-57% for APQC",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says “Using the Equation 1 upper bound.”",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Coordination tax",
+   "relation": "evaluated_on",
+   "target": "APQC",
+   "quote": "Coordination tax is 24-57% under uniform coordination. Using the Equation 1 upper bound T = (1-f)(c-1)/c with simulation overhead ratios c = 2.3-4.4x gives T ~ 42-57% for APQC (f = 0.26)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives coordination-tax estimate for APQC."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Coordination tax",
+    "relation": "evaluated_on",
+    "target": "O*NET",
+    "quote": "Coordination tax is 24-57% under uniform coordination. Using the Equation 1 upper bound T = (1-f)(c-1)/c with simulation overhead ratios c = 2.3-4.4x gives T ~ 24-32% for O*NET (f = 0.58)"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 22,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1235,
+ "completion_tokens": 1127,
+ "reasoning_tokens": 823,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.8,
+ "completion_tokens_all": 1127,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Thompson's task interdependence taxonomy",
+   "relation": "uses",
+   "target": "distributed-systems monotonicity (CALM)",
+   "verdict": "supported",
+   "reason": "Quote says taxonomy is mapped onto CALM."
+  },
+  {
+   "id": 1,
+   "source": "Thompson's task interdependence taxonomy",
+   "relation": "proposed_by",
+   "target": "Thompson",
+   "verdict": "supported",
+   "reason": "Possessive “Thompson’s” attributes taxonomy to Thompson."
+  },
+  {
+   "id": 2,
+   "source": "Pooled and sequential tasks",
+   "relation": "contrasts_with",
+   "target": "reciprocal tasks",
+   "verdict": "supported",
+   "reason": "Quote contrasts monotonic pooled/sequential with feedback-dependent reciprocal tasks."
+  },
+  {
+   "id": 3,
+   "source": "additive feedback",
+   "relation": "contrasts_with",
+   "target": "retractive feedback",
+   "verdict": "supported",
+   "reason": "Quote sets additive preservation against retractive breaking."
+  },
+  {
+   "id": 4,
+   "source": "LLM classifier",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote gives kappa >= 0.88 as classifier metric."
+  },
+  {
+   "id": 5,
+   "source": "LLM classifier",
+   "relation": "uses",
+   "target": "O*NET",
+   "verdict": "supported",
+   "reason": "Classifier labels O*NET 29.1 core task statements."
+  },
+  {
+   "id": 6,
+   "source": "Coordination tax",
+   "relation": "uses",
+   "target": "Equation 1",
+   "verdict": "supported",
+   "reason": "Quote explicitly says “Using the Equation 1 upper bound.”"
+  },
+  {
+   "id": 7,
+   "source": "Coordination tax",
+   "relation": "evaluated_on",
+   "target": "APQC",
+   "verdict": "supported",
+   "reason": "Quote gives coordination-tax estimate for APQC."
+  }
+ ]
+}

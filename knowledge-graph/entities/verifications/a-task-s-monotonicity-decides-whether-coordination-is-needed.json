@@ -1,0 +1,54 @@
+{
+ "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 984,
+ "completion_tokens": 565,
+ "reasoning_tokens": 379,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.1,
+ "completion_tokens_all": 565,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "coordination",
+   "relation": "uses",
+   "target": "tokens",
+   "verdict": "co_mention",
+   "reason": "Quote mentions coordination tokens but does not say coordination uses tokens."
+  },
+  {
+   "id": 1,
+   "source": "coordination",
+   "relation": "measured_by",
+   "target": "validity",
+   "verdict": "co_mention",
+   "reason": "Quote mentions validity drop without coordination, not coordination measured on validity."
+  },
+  {
+   "id": 2,
+   "source": "pooled tasks",
+   "relation": "proposed_by",
+   "target": "Thompson",
+   "verdict": "supported",
+   "reason": "Quote attributes pooled structure to Thompson."
+  },
+  {
+   "id": 3,
+   "source": "sequential tasks",
+   "relation": "proposed_by",
+   "target": "Thompson",
+   "verdict": "supported",
+   "reason": "Quote attributes sequential structure to Thompson."
+  },
+  {
+   "id": 4,
+   "source": "reciprocal tasks",
+   "relation": "proposed_by",
+   "target": "Thompson",
+   "verdict": "supported",
+   "reason": "Quote attributes reciprocal structure to Thompson."
+  }
+ ]
+}

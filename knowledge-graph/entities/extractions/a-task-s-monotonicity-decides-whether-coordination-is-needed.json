@@ -1,0 +1,165 @@
+{
+ "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8612a03458ac4ba3",
+ "extracted_at": "2026-12-20T00:19:06-05:00",
+ "prompt_tokens": 1476,
+ "completion_tokens": 6695,
+ "reasoning_tokens": 5677,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 263.1,
+ "completion_tokens_all": 6695,
+ "entities": [
+  {
+   "name": "coordination",
+   "type": "Concept",
+   "quote": "Whether a task needs coordination for correctness is a computable property of its decomposition"
+  },
+  {
+   "name": "APQC taxonomy",
+   "type": "Dataset",
+   "quote": "Of 65 enterprise workflows in the APQC taxonomy, 48 (73.8%) classify as monotonic"
+  },
+  {
+   "name": "O*NET",
+   "type": "Dataset",
+   "quote": "Of 13,417 occupational tasks in O*NET, 5,564 (41.5%) classify as monotonic"
+  },
+  {
+   "name": "Thompson",
+   "type": "Person",
+   "quote": "classify the task by Thompson's pooled, sequential, and reciprocal structure"
+  },
+  {
+   "name": "validity",
+   "type": "Metric",
+   "quote": "non-monotonic tasks drop to 0% validity without it"
+  },
+  {
+   "name": "tokens",
+   "type": "Concept",
+   "quote": "at a cost of 2.3-4.4x tokens when coordinated"
+  },
+  {
+   "name": "pooled tasks",
+   "type": "Concept",
+   "quote": "Pooled tasks aggregate independent contributions through a join-semilattice"
+  },
+  {
+   "name": "sequential tasks",
+   "type": "Concept",
+   "quote": "Sequential tasks compose non-retractive functions"
+  },
+  {
+   "name": "reciprocal tasks",
+   "type": "Concept",
+   "quote": "Reciprocal tasks stay monotone only when feedback adds information"
+  },
+  {
+   "name": "saturation line",
+   "type": "Concept",
+   "quote": "the single-agent baseline against a saturation line predicts whether coordination helps at all"
+  }
+ ],
+ "relations": [
+  {
+   "source": "pooled tasks",
+   "relation": "proposed_by",
+   "target": "Thompson",
+   "quote": "classify the task by Thompson's pooled, sequential, and reciprocal structure",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes pooled structure to Thompson."
+  },
+  {
+   "source": "sequential tasks",
+   "relation": "proposed_by",
+   "target": "Thompson",
+   "quote": "classify the task by Thompson's pooled, sequential, and reciprocal structure",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes sequential structure to Thompson."
+  },
+  {
+   "source": "reciprocal tasks",
+   "relation": "proposed_by",
+   "target": "Thompson",
+   "quote": "classify the task by Thompson's pooled, sequential, and reciprocal structure",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes reciprocal structure to Thompson."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "monotonic",
+    "type": "Concept",
+    "quote": "the test is CALM monotonicity: extending the execution history must not invalidate previously admissible outcomes."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "monotonic",
+    "relation": "evaluated_on",
+    "target": "APQC taxonomy",
+    "quote": "Of 65 enterprise workflows in the APQC taxonomy, 48 (73.8%) classify as monotonic"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "monotonic",
+    "relation": "evaluated_on",
+    "target": "O*NET",
+    "quote": "Of 13,417 occupational tasks in O*NET, 5,564 (41.5%) classify as monotonic"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "monotonic",
+    "relation": "contrasts_with",
+    "target": "saturation line",
+    "quote": "Different halves of the same question: monotonicity says whether coordination is needed for correctness; the saturation line says whether the task leaves headroom for coordination to help."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "coordination",
+   "relation": "uses",
+   "target": "tokens",
+   "quote": "reserve coordination tokens for the non-monotonic residue",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions coordination tokens but does not say coordination uses tokens."
+  },
+  {
+   "source": "coordination",
+   "relation": "measured_by",
+   "target": "validity",
+   "quote": "monotonic tasks hold near ceiling with or without coordination, while non-monotonic tasks drop to 0% validity without it",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions validity drop without coordination, not coordination measured on validity."
+  }
+ ]
+}

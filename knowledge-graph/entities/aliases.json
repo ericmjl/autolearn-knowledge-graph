@@ -173,7 +173,8 @@
     "Claude-Sonnet-4.6",
     "Claude Sonnet 3.5",
     "Claude-Sonnet-4.5",
-    "Claude-4.5-Sonnet"
+    "Claude-4.5-Sonnet",
+    "Claude Sonnet 4.5"
    ],
    "status": "reviewed",
    "review": "Eric approved merge 2026-12-04; canonical name is Claude Sonnet-4.5"
@@ -51519,6 +51520,114 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "apqc-taxonomy": {
+   "name": "APQC taxonomy",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "o-net": {
+   "name": "O*NET",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thompson": {
+   "name": "Thompson",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pooled-tasks": {
+   "name": "pooled tasks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reciprocal-tasks": {
+   "name": "reciprocal tasks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "saturation-line": {
+   "name": "saturation line",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks": {
+   "name": "When Coordination Is Avoidable: A Monotonicity Analysis of Organizational Tasks",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thompson-s-task-interdependence-taxonomy": {
+   "name": "Thompson's task interdependence taxonomy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distributed-systems-monotonicity": {
+   "name": "distributed-systems monotonicity (CALM)",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pooled-and-sequential-tasks": {
+   "name": "Pooled and sequential tasks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "additive-feedback": {
+   "name": "additive feedback",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retractive-feedback": {
+   "name": "retractive feedback",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "apqc-workflows": {
+   "name": "APQC workflows",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "o-net-tasks": {
+   "name": "O*NET tasks",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bridge-theorem": {
+   "name": "Bridge Theorem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "feedback-boundary": {
+   "name": "Feedback Boundary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "apqc": {
+   "name": "APQC",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "equation-1": {
+   "name": "Equation 1",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -77634,6 +77743,36 @@
    "string": 0.811,
    "cosine": 0.899,
    "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "saturation line",
+   "b": "45% saturation line",
+   "b_id": "45-saturation-line",
+   "string": 0.909,
+   "cosine": 0.861,
+   "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "retractive feedback",
+   "b": "corrective feedback",
+   "b_id": "corrective-feedback",
+   "string": 0.842,
+   "cosine": 0.806,
+   "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "O*NET tasks",
+   "b": "O*NET",
+   "b_id": "o-net",
+   "string": 0.667,
+   "cosine": 0.873,
+   "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

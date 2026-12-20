@@ -4455,6 +4455,96 @@
   "how": "alias"
  },
  {
+  "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+  "kind": "evergreen",
+  "surface": "coordination",
+  "type": "Concept",
+  "quote": "Whether a task needs coordination for correctness is a computable property of its decomposition",
+  "id": "coordination",
+  "how": "alias"
+ },
+ {
+  "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+  "kind": "evergreen",
+  "surface": "APQC taxonomy",
+  "type": "Dataset",
+  "quote": "Of 65 enterprise workflows in the APQC taxonomy, 48 (73.8%) classify as monotonic",
+  "id": "apqc-taxonomy",
+  "how": "new"
+ },
+ {
+  "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+  "kind": "evergreen",
+  "surface": "O*NET",
+  "type": "Dataset",
+  "quote": "Of 13,417 occupational tasks in O*NET, 5,564 (41.5%) classify as monotonic",
+  "id": "o-net",
+  "how": "new"
+ },
+ {
+  "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+  "kind": "evergreen",
+  "surface": "Thompson",
+  "type": "Person",
+  "quote": "classify the task by Thompson's pooled, sequential, and reciprocal structure",
+  "id": "thompson",
+  "how": "new"
+ },
+ {
+  "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+  "kind": "evergreen",
+  "surface": "validity",
+  "type": "Metric",
+  "quote": "non-monotonic tasks drop to 0% validity without it",
+  "id": "validity",
+  "how": "alias"
+ },
+ {
+  "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+  "kind": "evergreen",
+  "surface": "tokens",
+  "type": "Concept",
+  "quote": "at a cost of 2.3-4.4x tokens when coordinated",
+  "id": "tokens",
+  "how": "alias"
+ },
+ {
+  "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+  "kind": "evergreen",
+  "surface": "pooled tasks",
+  "type": "Concept",
+  "quote": "Pooled tasks aggregate independent contributions through a join-semilattice",
+  "id": "pooled-tasks",
+  "how": "new"
+ },
+ {
+  "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+  "kind": "evergreen",
+  "surface": "sequential tasks",
+  "type": "Concept",
+  "quote": "Sequential tasks compose non-retractive functions",
+  "id": "sequential-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+  "kind": "evergreen",
+  "surface": "reciprocal tasks",
+  "type": "Concept",
+  "quote": "Reciprocal tasks stay monotone only when feedback adds information",
+  "id": "reciprocal-tasks",
+  "how": "new"
+ },
+ {
+  "note": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
+  "kind": "evergreen",
+  "surface": "saturation line",
+  "type": "Concept",
+  "quote": "the single-agent baseline against a saturation line predicts whether coordination helps at all",
+  "id": "saturation-line",
+  "how": "new"
+ },
+ {
   "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
   "kind": "evergreen",
   "surface": "KV-cache forked probe suffix",
@@ -22182,7 +22272,7 @@
   "type": "Concept",
   "quote": "A golden eval set keeps passing while it stops resembling production.",
   "id": "golden-eval-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "four-rot-modes-hide-underneath-the-green",
@@ -22263,7 +22353,7 @@
   "type": "Method",
   "quote": "the quarterly re-balance doubles as the anti-Goodhart purge of cases the model has learned to pass",
   "id": "anti-goodhart-purge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "four-rot-modes-hide-underneath-the-green",
@@ -92355,7 +92445,7 @@
   "type": "Paper",
   "quote": "The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co",
   "id": "golden-dataset-that-rots",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
@@ -92391,7 +92481,7 @@
   "type": "Concept",
   "quote": "a golden eval set is a living asset, not a fixed fixture",
   "id": "fixed-fixture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
@@ -92400,7 +92490,7 @@
   "type": "Concept",
   "quote": "The piece names four rot modes: coverage gaps as the product grows",
   "id": "rot-modes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
@@ -92436,7 +92526,7 @@
   "type": "Concept",
   "quote": "self-inflicted overfitting as prompt and model tweaks optimize against the same set until Goodhart's law bites",
   "id": "self-inflicted-overfitting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
@@ -92481,7 +92571,7 @@
   "type": "Concept",
   "quote": "The world the set models is real user behavior",
   "id": "real-user-behavior",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
@@ -92508,7 +92598,7 @@
   "type": "Concept",
   "quote": "overestimated production RAG quality, with accuracy dropping 25-30%",
   "id": "production-rag-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
@@ -92526,7 +92616,7 @@
   "type": "Method",
   "quote": "Eval sets need garden-like maintenance, versioned like code.",
   "id": "garden-like-maintenance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
@@ -98547,6 +98637,204 @@
   "type": "Dataset",
   "quote": "including ARC-AGI and BIG-Bench Hard",
   "id": "big-bench-hard",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "When Coordination Is Avoidable: A Monotonicity Analysis of Organizational Tasks",
+  "type": "Paper",
+  "quote": "Notes on: When Coordination Is Avoidable: A Monotonicity Analysis of Organizational Tasks",
+  "id": "when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "Thompson's task interdependence taxonomy",
+  "type": "Concept",
+  "quote": "The paper maps Thompson's task interdependence taxonomy onto distributed-systems monotonicity (CALM)",
+  "id": "thompson-s-task-interdependence-taxonomy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "distributed-systems monotonicity (CALM)",
+  "type": "Concept",
+  "quote": "The paper maps Thompson's task interdependence taxonomy onto distributed-systems monotonicity (CALM)",
+  "id": "distributed-systems-monotonicity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "multi-agent coordination",
+  "type": "Concept",
+  "quote": "when multi-agent coordination is needed for correctness rather than convention",
+  "id": "multi-agent-coordination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "Pooled and sequential tasks",
+  "type": "Concept",
+  "quote": "Pooled and sequential tasks are monotonic",
+  "id": "pooled-and-sequential-tasks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "reciprocal tasks",
+  "type": "Concept",
+  "quote": "reciprocal tasks depend on feedback type",
+  "id": "reciprocal-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "additive feedback",
+  "type": "Concept",
+  "quote": "additive feedback preserves monotonicity",
+  "id": "additive-feedback",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "retractive feedback",
+  "type": "Concept",
+  "quote": "retractive feedback breaks it",
+  "id": "retractive-feedback",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "APQC workflows",
+  "type": "Dataset",
+  "quote": "Applied to 65 APQC workflows and 13,417 O*NET tasks",
+  "id": "apqc-workflows",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "O*NET tasks",
+  "type": "Dataset",
+  "quote": "Applied to 65 APQC workflows and 13,417 O*NET tasks",
+  "id": "o-net-tasks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "Thompson",
+  "type": "Person",
+  "quote": "Thompson's task interdependence taxonomy",
+  "id": "thompson",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "Bridge Theorem",
+  "type": "Concept",
+  "quote": "The Bridge Theorem (Theorem 1a) shows pooled tasks aggregate independent contributions via a join-semilattice, so sub-task monotonicity guarantees that aggregate output only grows.",
+  "id": "bridge-theorem",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "Feedback Boundary",
+  "type": "Concept",
+  "quote": "Per the Feedback Boundary (Proposition 1), feedback that refines without retracting prior output (e.g. tightening a bound from at-least-5 to at-least-6) leaves the specification monotone; revision or replacement makes it non-monotone.",
+  "id": "feedback-boundary",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "APQC",
+  "type": "Dataset",
+  "quote": "74% of APQC enterprise workflows are monotonic. Of 65 Levels 2-3 APQC processes (2-5 agents), 48 are monotonic (73.8%), 39 fully coordination-free and 9 ordering-only; 17 require full coordination",
+  "id": "apqc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "O*NET",
+  "type": "Dataset",
+  "quote": "42% of O*NET occupational tasks are monotonic. A calibrated LLM classifier (kappa >= 0.88) labels 5,564 of 13,417 O*NET 29.1 core task statements",
+  "id": "o-net",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "A calibrated LLM classifier (kappa >= 0.88) labels 5,564 of 13,417 O*NET 29.1 core task statements (41.5%, 95% CI [40.6, 42.3]) monotonic across 22 SOC major groups.",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "LLM classifier",
+  "type": "Method",
+  "quote": "A calibrated LLM classifier (kappa >= 0.88) labels 5,564 of 13,417 O*NET 29.1 core task statements (41.5%, 95% CI [40.6, 42.3]) monotonic across 22 SOC major groups.",
+  "id": "llm-classifiers",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "Equation 1",
+  "type": "Concept",
+  "quote": "Using the Equation 1 upper bound T = (1-f)(c-1)/c with simulation overhead ratios c = 2.3-4.4x gives T ~ 42-57% for APQC (f = 0.26) and T ~ 24-32% for O*NET (f = 0.58).",
+  "id": "equation-1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "Coordination tax",
+  "type": "Concept",
+  "quote": "Coordination tax is 24-57% under uniform coordination.",
+  "id": "coordination-tax",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "GPT-4.1 mini",
+  "type": "Tool",
+  "quote": "Across GPT-4.1 mini, Claude Haiku 4.5, and Claude Sonnet 4.5, monotonic and ordering-only tasks reach near-ceiling validity with no coordination",
+  "id": "gpt-4.1-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "Claude Haiku 4.5",
+  "type": "Tool",
+  "quote": "Across GPT-4.1 mini, Claude Haiku 4.5, and Claude Sonnet 4.5, monotonic and ordering-only tasks reach near-ceiling validity with no coordination",
+  "id": "claude-haiku-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
+  "kind": "source-note",
+  "surface": "Claude Sonnet 4.5",
+  "type": "Tool",
+  "quote": "Across GPT-4.1 mini, Claude Haiku 4.5, and Claude Sonnet 4.5, monotonic and ordering-only tasks reach near-ceiling validity with no coordination",
+  "id": "claude-sonnet-4.5",
   "how": "alias"
  },
  {
