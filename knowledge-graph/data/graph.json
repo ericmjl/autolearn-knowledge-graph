@@ -36384,6 +36384,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/escalation-rate-is-the-canary-that-exposes-a-stale-routing-split.md"
+    },
+    {
+      "id": "raw-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+      "type": "RawArticle",
+      "label": "Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading",
+      "title": "Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading",
+      "url": "https://arxiv.org/html/2607.08964",
+      "hash_sha256": "2855a8704f063d02",
+      "fetched_at": "2026-12-20T00:01:48Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks.md",
+      "created_at": "2026-12-20T00:16:35Z"
+    },
+    {
+      "id": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+      "type": "SourceNote",
+      "label": "Notes on: Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading",
+      "title": "Notes on: Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading",
+      "raw": "long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+      "url": "https://arxiv.org/html/2607.08964",
+      "created_at": "2026-12-20T00:02:29Z",
+      "updated_at": "2026-12-20T00:02:29Z",
+      "path": "source-notes/notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks.md"
+    },
+    {
+      "id": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+      "type": "EvergreenNote",
+      "label": "Headline pass^k hides timeouts, false finishes, and near-misses",
+      "title": "Headline pass^k hides timeouts, false finishes, and near-misses",
+      "slug": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+      "inputs": [
+        "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+        "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+        "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2607.08964",
+        "https://snorkel.ai/blog/long-horizon-ai-agent-evaluation-training/",
+        "https://arxiv.org/html/2603.29231v1",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-20T00:12:55Z",
+      "updated_at": "2026-12-20T00:12:55Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/headline-pass-k-hides-timeouts-false-finishes-and-near-misses.md"
     }
   ],
   "edges": [
@@ -55304,6 +55355,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -57097,6 +57176,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-long-horizon-task-reliability",
       "target": "raw-long-horizon-task-reliability"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+      "target": "raw-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks"
     },
     {
       "type": "SUMMARIZES",
@@ -62698,6 +62782,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+      "target": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+      "target": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+      "target": "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
       "target": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga"
     },
@@ -67185,34 +67284,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-model-routing-sounds-simple-until-production-proves-otherwise",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

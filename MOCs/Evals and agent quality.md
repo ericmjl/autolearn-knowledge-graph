@@ -619,6 +619,7 @@
 - [[per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production|Per-slice constraints and a replayed canary keep guardrail thresholds honest in production]]
 - [[golden-set-ci-gates-and-production-sampling-keep-judges-honest|Golden-set CI gates and production sampling keep judges honest]]
 - [[selective-verification-is-a-recovery-tool-not-the-cheapest-path|Selective verification is a recovery tool, not the cheapest path]]
+- [[headline-pass-k-hides-timeouts-false-finishes-and-near-misses|Headline pass^k hides timeouts, false finishes, and near-misses]]
 
 ## Open questions
 
