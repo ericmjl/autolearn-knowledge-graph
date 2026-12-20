@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 951,
+ "completion_tokens": 1225,
+ "reasoning_tokens": 1027,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.1,
+ "completion_tokens_all": 1225,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "input-distribution drift",
+   "relation": "uses",
+   "target": "embedding cosine distance",
+   "verdict": "wrong_direction",
+   "reason": "Quote says drift is caught by embedding cosine distance; the metric catches the drift, not vice versa."
+  },
+  {
+   "id": 1,
+   "source": "prompt-template drift",
+   "relation": "uses",
+   "target": "hashing the active template nightly",
+   "verdict": "wrong_direction",
+   "reason": "Quote says drift is caught by hashing; hashing is the detector, not something drift uses."
+  },
+  {
+   "id": 2,
+   "source": "retrieval-corpus drift",
+   "relation": "uses",
+   "target": "top-k overlap",
+   "verdict": "wrong_direction",
+   "reason": "Quote says drift is caught by top-k overlap; top-k overlap detects drift, not used by it."
+  },
+  {
+   "id": 3,
+   "source": "dataset rot",
+   "relation": "contrasts_with",
+   "target": "model drift",
+   "verdict": "supported",
+   "reason": "Quote sets dataset rot against model drift with \"not model drift\", contrasting the two."
+  }
+ ]
+}

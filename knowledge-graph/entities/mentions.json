@@ -2967,7 +2967,7 @@
   "type": "Concept",
   "quote": "where agreement matches the human ceiling",
   "id": "human-ceiling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-non-model-judge-change-ships-only-through-a-recorded-recalibration",
@@ -70800,7 +70800,7 @@
   "type": "Concept",
   "quote": "calibrates LLM-as-a-judge against trained human raters",
   "id": "trained-human-raters",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
@@ -70809,7 +70809,7 @@
   "type": "Concept",
   "quote": "Human-human agreement is the ceiling for the judge",
   "id": "human-human-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
@@ -70863,7 +70863,7 @@
   "type": "Concept",
   "quote": "Position and length biases are tested, not assumed away.",
   "id": "position-and-length-biases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
@@ -70890,7 +70890,7 @@
   "type": "Paper",
   "quote": "with McHugh (2012) recommending both",
   "id": "mchugh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
@@ -73068,6 +73068,114 @@
   "type": "Concept",
   "quote": "Target definition comes before the statistical test.",
   "id": "target-definition",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+  "kind": "source-note",
+  "surface": "input-distribution drift",
+  "type": "Concept",
+  "quote": "Input-distribution drift is caught by embedding cosine distance.",
+  "id": "input-distribution-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+  "kind": "source-note",
+  "surface": "prompt-template drift",
+  "type": "Concept",
+  "quote": "Prompt-template drift is caught by hashing the active template nightly.",
+  "id": "prompt-template-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+  "kind": "source-note",
+  "surface": "retrieval-corpus drift",
+  "type": "Concept",
+  "quote": "Retrieval-corpus drift is caught by top-k overlap, not by groundedness.",
+  "id": "retrieval-corpus-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+  "kind": "source-note",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "A golden set is a snapshot of a distribution on authoring day",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+  "kind": "source-note",
+  "surface": "embedding cosine distance",
+  "type": "Method",
+  "quote": "Input-distribution drift is caught by embedding cosine distance.",
+  "id": "embedding-cosine-distance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+  "kind": "source-note",
+  "surface": "hashing the active template nightly",
+  "type": "Method",
+  "quote": "Prompt-template drift is caught by hashing the active template nightly.",
+  "id": "hashing-the-active-template-nightly",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+  "kind": "source-note",
+  "surface": "top-k overlap",
+  "type": "Method",
+  "quote": "Retrieval-corpus drift is caught by top-k overlap, not by groundedness.",
+  "id": "top-k-overlap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+  "kind": "source-note",
+  "surface": "BM25",
+  "type": "Method",
+  "quote": "compute BM25 or embedding-cosine overlap",
+  "id": "bm25",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+  "kind": "source-note",
+  "surface": "KL divergence",
+  "type": "Metric",
+  "quote": "KL divergence on intent tags gives sharper attribution",
+  "id": "kl-divergence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+  "kind": "source-note",
+  "surface": "template hash",
+  "type": "Concept",
+  "quote": "pin every dataset version to the template hash it was authored against",
+  "id": "template-hash",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+  "kind": "source-note",
+  "surface": "dataset rot",
+  "type": "Concept",
+  "quote": "Most score movement between refreshes is dataset rot, not model drift.",
+  "id": "dataset-rot",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+  "kind": "source-note",
+  "surface": "model drift",
+  "type": "Concept",
+  "quote": "Most score movement between refreshes is dataset rot, not model drift.",
+  "id": "model-drift",
   "how": "alias"
  },
  {

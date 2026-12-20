@@ -52423,6 +52423,54 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "input-distribution-drift": {
+   "name": "input-distribution drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-template-drift": {
+   "name": "prompt-template drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrieval-corpus-drift": {
+   "name": "retrieval-corpus drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-cosine-distance": {
+   "name": "embedding cosine distance",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hashing-the-active-template-nightly": {
+   "name": "hashing the active template nightly",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "top-k-overlap": {
+   "name": "top-k overlap",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "template-hash": {
+   "name": "template hash",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dataset-rot": {
+   "name": "dataset rot",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -79138,6 +79186,56 @@
    "string": 0.809,
    "cosine": 0.86,
    "note": "notes-on-llm-as-a-judge-calibration-against-human-ratings-23minds",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "input-distribution drift",
+   "b": "distribution drift",
+   "b_id": "distribution-drift",
+   "string": 0.857,
+   "cosine": 0.881,
+   "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prompt-template drift",
+   "b": "prompt drift",
+   "b_id": "prompt-drift",
+   "string": 0.727,
+   "cosine": 0.885,
+   "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "retrieval-corpus drift",
+   "b": "retrieval drift",
+   "b_id": "retrieval-drift",
+   "string": 0.811,
+   "cosine": 0.881,
+   "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "embedding cosine distance",
+   "b": "embedding cosine drift",
+   "b_id": "embedding-cosine-drift",
+   "string": 0.851,
+   "cosine": 0.854,
+   "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "dataset rot",
+   "b": "dataset drift",
+   "b_id": "dataset-drift",
+   "string": 0.833,
+   "cosine": 0.773,
+   "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

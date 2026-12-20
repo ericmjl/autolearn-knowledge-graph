@@ -1,0 +1,152 @@
+{
+ "note": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c3a9e10a0d452739",
+ "extracted_at": "2026-12-20T15:17:31-05:00",
+ "prompt_tokens": 1761,
+ "completion_tokens": 5011,
+ "reasoning_tokens": 4056,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 103.7,
+ "completion_tokens_all": 5011,
+ "entities": [
+  {
+   "name": "input-distribution drift",
+   "type": "Concept",
+   "quote": "Input-distribution drift is caught by embedding cosine distance."
+  },
+  {
+   "name": "prompt-template drift",
+   "type": "Concept",
+   "quote": "Prompt-template drift is caught by hashing the active template nightly."
+  },
+  {
+   "name": "retrieval-corpus drift",
+   "type": "Concept",
+   "quote": "Retrieval-corpus drift is caught by top-k overlap, not by groundedness."
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "A golden set is a snapshot of a distribution on authoring day"
+  },
+  {
+   "name": "embedding cosine distance",
+   "type": "Method",
+   "quote": "Input-distribution drift is caught by embedding cosine distance."
+  },
+  {
+   "name": "hashing the active template nightly",
+   "type": "Method",
+   "quote": "Prompt-template drift is caught by hashing the active template nightly."
+  },
+  {
+   "name": "top-k overlap",
+   "type": "Method",
+   "quote": "Retrieval-corpus drift is caught by top-k overlap, not by groundedness."
+  },
+  {
+   "name": "BM25",
+   "type": "Method",
+   "quote": "compute BM25 or embedding-cosine overlap"
+  },
+  {
+   "name": "KL divergence",
+   "type": "Metric",
+   "quote": "KL divergence on intent tags gives sharper attribution"
+  },
+  {
+   "name": "template hash",
+   "type": "Concept",
+   "quote": "pin every dataset version to the template hash it was authored against"
+  },
+  {
+   "name": "dataset rot",
+   "type": "Concept",
+   "quote": "Most score movement between refreshes is dataset rot, not model drift."
+  },
+  {
+   "name": "model drift",
+   "type": "Concept",
+   "quote": "Most score movement between refreshes is dataset rot, not model drift."
+  }
+ ],
+ "relations": [
+  {
+   "source": "dataset rot",
+   "relation": "contrasts_with",
+   "target": "model drift",
+   "quote": "Most score movement between refreshes is dataset rot, not model drift.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets dataset rot against model drift with \"not model drift\", contrasting the two."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "input-distribution drift",
+    "relation": "measured_by",
+    "target": "KL divergence",
+    "quote": "Input-distribution drift is caught by embedding cosine distance; KL divergence on intent tags gives sharper attribution"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "top-k overlap",
+    "relation": "uses",
+    "target": "BM25",
+    "quote": "Retrieval-corpus drift is caught by top-k overlap, not by groundedness; compute BM25 or embedding-cosine overlap"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "golden set",
+    "relation": "depends_on",
+    "target": "template hash",
+    "quote": "A golden set is a snapshot of a distribution on authoring day; pin every dataset version to the template hash it was authored against"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "input-distribution drift",
+   "relation": "uses",
+   "target": "embedding cosine distance",
+   "quote": "Input-distribution drift is caught by embedding cosine distance.",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote says drift is caught by embedding cosine distance; the metric catches the drift, not vice versa."
+  },
+  {
+   "source": "prompt-template drift",
+   "relation": "uses",
+   "target": "hashing the active template nightly",
+   "quote": "Prompt-template drift is caught by hashing the active template nightly.",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote says drift is caught by hashing; hashing is the detector, not something drift uses."
+  },
+  {
+   "source": "retrieval-corpus drift",
+   "relation": "uses",
+   "target": "top-k overlap",
+   "quote": "Retrieval-corpus drift is caught by top-k overlap, not by groundedness.",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote says drift is caught by top-k overlap; top-k overlap detects drift, not used by it."
+  }
+ ]
+}
