@@ -2259,6 +2259,69 @@
   "how": "alias"
  },
  {
+  "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
+  "kind": "evergreen",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "a held-out golden set scored monthly with the same judge version isolates judge drift from application drift",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
+  "kind": "evergreen",
+  "surface": "application drift",
+  "type": "Concept",
+  "quote": "a held-out golden set scored monthly with the same judge version isolates judge drift from application drift",
+  "id": "application-drift",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
+  "kind": "evergreen",
+  "surface": "faithfulness",
+  "type": "Metric",
+  "quote": "no more than 5% of traffic below faithfulness 0.75 in a 24-hour window",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
+  "kind": "evergreen",
+  "surface": "hand re-check",
+  "type": "Method",
+  "quote": "a hand re-check of 100 to 200 examples quarterly re-verifies judge-vs-human agreement against the human-labeled standard",
+  "id": "hand-re-check",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
+  "kind": "evergreen",
+  "surface": "weekly sample",
+  "type": "Method",
+  "quote": "a weekly sample of 20 production outputs catches failure modes the scorecard never shows",
+  "id": "weekly-sample",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
+  "kind": "evergreen",
+  "surface": "held-out golden set",
+  "type": "Dataset",
+  "quote": "a held-out golden set scored monthly with the same judge version isolates judge drift from application drift",
+  "id": "held-out-golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
+  "kind": "evergreen",
+  "surface": "monthly 50-example rescore",
+  "type": "Method",
+  "quote": "Run the monthly 50-example rescore, the quarterly hand re-check, and the weekly production sample as standing jobs",
+  "id": "monthly-50-example-rescore",
+  "how": "new"
+ },
+ {
   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
   "kind": "evergreen",
   "surface": "leaky harness",
@@ -64800,6 +64863,222 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "classical LLM metrics",
+  "type": "Concept",
+  "quote": "classical LLM metrics vs. LLM-judge metrics",
+  "id": "classical-llm-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "LLM-judge metrics",
+  "type": "Concept",
+  "quote": "classical LLM metrics vs. LLM-judge metrics",
+  "id": "llm-judge-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "Ari Heljakka",
+  "type": "Person",
+  "quote": "Scorable's Ari Heljakka lays out the case for treating a calibrated LLM-as-judge as the production gate",
+  "id": "ari-heljakka",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "Scorable",
+  "type": "Organization",
+  "quote": "Scorable's Ari Heljakka lays out the case for treating a calibrated LLM-as-judge as the production gate",
+  "id": "scorable",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "Scorable's Ari Heljakka lays out the case for treating a calibrated LLM-as-judge as the production gate",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "classical metrics",
+  "type": "Concept",
+  "quote": "classical metrics (ROUGE, BERTScore, F1) only measure surface form, while only a judge reads the output the way a reviewer would",
+  "id": "classical-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "the judge is tuned until Cohen's kappa clears a bar (e.g. >0.8)",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "gold set",
+  "type": "Dataset",
+  "quote": "humans label a 50-200 example gold set against the rubric",
+  "id": "gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "Judge drift",
+  "type": "Concept",
+  "quote": "Judge drift is tracked apart from application drift with a held-out golden set scored by the same judge version",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "application drift",
+  "type": "Concept",
+  "quote": "Judge drift is tracked apart from application drift with a held-out golden set scored by the same judge version",
+  "id": "application-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "held-out golden set",
+  "type": "Dataset",
+  "quote": "Judge drift is tracked apart from application drift with a held-out golden set scored by the same judge version",
+  "id": "held-out-golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "BLEU",
+  "type": "Metric",
+  "quote": "Lexical metrics (BLEU, ROUGE) penalise valid paraphrases",
+  "id": "bleu",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "ROUGE",
+  "type": "Metric",
+  "quote": "Lexical metrics (BLEU, ROUGE) penalise valid paraphrases",
+  "id": "rouge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "BERTScore",
+  "type": "Metric",
+  "quote": "semantic metrics (BERTScore) score fluent hallucinations highly",
+  "id": "bertscore",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "F1 hides class imbalance",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "then measure Cohen's kappa or percent agreement before deploying",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "percent agreement",
+  "type": "Metric",
+  "quote": "then measure Cohen's kappa or percent agreement before deploying",
+  "id": "percent-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "calibration set",
+  "type": "Dataset",
+  "quote": "Use human review of a weekly sample of 20 production outputs, compared back to the calibration set",
+  "id": "calibration-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "automated calibration loop",
+  "type": "Method",
+  "quote": "Let an automated calibration loop tune the judge prompt, few-shot examples, and threshold until agreement clears a floor you set (e.g. kappa > 0.8 or 0.85).",
+  "id": "automated-calibration-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "human review",
+  "type": "Method",
+  "quote": "Use human review of a weekly sample of 20 production outputs, compared back to the calibration set",
+  "id": "human-review",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "judge",
+  "type": "Method",
+  "quote": "let the calibrated judge carry the open-ended verdict",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "malformed JSON",
+  "type": "Concept",
+  "quote": "(malformed JSON, missing citations, banned phrases)",
+  "id": "malformed-json",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "missing citations",
+  "type": "Concept",
+  "quote": "(malformed JSON, missing citations, banned phrases)",
+  "id": "missing-citations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+  "kind": "source-note",
+  "surface": "banned phrases",
+  "type": "Concept",
+  "quote": "(malformed JSON, missing citations, banned phrases)",
+  "id": "banned-phrases",
+  "how": "new"
+ },
+ {
   "note": "notes-on-how-to-regression-test-self-evolving-ai-agent-edits",
   "kind": "source-note",
   "surface": "SEABench",
@@ -84615,7 +84894,7 @@
   "type": "Method",
   "quote": "Direct sampling from the initial harness reaches 68.2% average",
   "id": "direct-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
@@ -84624,7 +84903,7 @@
   "type": "Method",
   "quote": "per-instance harness scaling reaches 71.8%",
   "id": "harness-scaling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design",
@@ -84696,7 +84975,7 @@
   "type": "Concept",
   "quote": "The authors identify harness evolution as a multi-armed bandit over harnesses",
   "id": "multi-armed-bandit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents",
@@ -116547,7 +116826,7 @@
   "type": "Concept",
   "quote": "shared-harness evolution drops to 67.4%",
   "id": "shared-harness-evolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
@@ -116619,7 +116898,7 @@
   "type": "Concept",
   "quote": "the evolved harness gains 1.2 points on Claude Opus 4.6, 0.0 on GPT-5.4, and an average 0.6 over the initial harness.",
   "id": "initial-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
@@ -116628,7 +116907,7 @@
   "type": "Method",
   "quote": "a four-slot decomposition splits an iso-budget of 64 rollouts into 16 per slot",
   "id": "four-slot-decomposition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
@@ -116637,7 +116916,7 @@
   "type": "Concept",
   "quote": "because every slot freezes empty at the accept-and-rescore floor",
   "id": "accept-and-rescore-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",

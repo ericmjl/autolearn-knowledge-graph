@@ -1,0 +1,237 @@
+{
+ "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "8dca71b673f376c7",
+ "extracted_at": "2026-12-20T05:29:31-05:00",
+ "seconds": 701.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 10721,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "classical LLM metrics",
+   "type": "Concept",
+   "quote": "classical LLM metrics vs. LLM-judge metrics"
+  },
+  {
+   "name": "LLM-judge metrics",
+   "type": "Concept",
+   "quote": "classical LLM metrics vs. LLM-judge metrics"
+  },
+  {
+   "name": "Ari Heljakka",
+   "type": "Person",
+   "quote": "Scorable's Ari Heljakka lays out the case for treating a calibrated LLM-as-judge as the production gate"
+  },
+  {
+   "name": "Scorable",
+   "type": "Organization",
+   "quote": "Scorable's Ari Heljakka lays out the case for treating a calibrated LLM-as-judge as the production gate"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "Scorable's Ari Heljakka lays out the case for treating a calibrated LLM-as-judge as the production gate"
+  },
+  {
+   "name": "classical metrics",
+   "type": "Concept",
+   "quote": "classical metrics (ROUGE, BERTScore, F1) only measure surface form, while only a judge reads the output the way a reviewer would"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "the judge is tuned until Cohen's kappa clears a bar (e.g. >0.8)"
+  },
+  {
+   "name": "gold set",
+   "type": "Dataset",
+   "quote": "humans label a 50-200 example gold set against the rubric"
+  },
+  {
+   "name": "Judge drift",
+   "type": "Concept",
+   "quote": "Judge drift is tracked apart from application drift with a held-out golden set scored by the same judge version"
+  },
+  {
+   "name": "application drift",
+   "type": "Concept",
+   "quote": "Judge drift is tracked apart from application drift with a held-out golden set scored by the same judge version"
+  },
+  {
+   "name": "held-out golden set",
+   "type": "Dataset",
+   "quote": "Judge drift is tracked apart from application drift with a held-out golden set scored by the same judge version"
+  },
+  {
+   "name": "BLEU",
+   "type": "Metric",
+   "quote": "Lexical metrics (BLEU, ROUGE) penalise valid paraphrases"
+  },
+  {
+   "name": "ROUGE",
+   "type": "Metric",
+   "quote": "Lexical metrics (BLEU, ROUGE) penalise valid paraphrases"
+  },
+  {
+   "name": "BERTScore",
+   "type": "Metric",
+   "quote": "semantic metrics (BERTScore) score fluent hallucinations highly"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "F1 hides class imbalance"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "then measure Cohen's kappa or percent agreement before deploying"
+  },
+  {
+   "name": "percent agreement",
+   "type": "Metric",
+   "quote": "then measure Cohen's kappa or percent agreement before deploying"
+  },
+  {
+   "name": "calibration set",
+   "type": "Dataset",
+   "quote": "Use human review of a weekly sample of 20 production outputs, compared back to the calibration set"
+  },
+  {
+   "name": "automated calibration loop",
+   "type": "Method",
+   "quote": "Let an automated calibration loop tune the judge prompt, few-shot examples, and threshold until agreement clears a floor you set (e.g. kappa > 0.8 or 0.85)."
+  },
+  {
+   "name": "human review",
+   "type": "Method",
+   "quote": "Use human review of a weekly sample of 20 production outputs, compared back to the calibration set"
+  },
+  {
+   "name": "judge",
+   "type": "Method",
+   "quote": "let the calibrated judge carry the open-ended verdict"
+  },
+  {
+   "name": "malformed JSON",
+   "type": "Concept",
+   "quote": "(malformed JSON, missing citations, banned phrases)"
+  },
+  {
+   "name": "missing citations",
+   "type": "Concept",
+   "quote": "(malformed JSON, missing citations, banned phrases)"
+  },
+  {
+   "name": "banned phrases",
+   "type": "Concept",
+   "quote": "(malformed JSON, missing citations, banned phrases)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "classical LLM metrics",
+   "relation": "contrasts_with",
+   "target": "LLM-judge metrics",
+   "quote": "classical LLM metrics vs. LLM-judge metrics",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets the two metric classes against each other with \"vs.\""
+  },
+  {
+   "source": "classical metrics",
+   "relation": "contrasts_with",
+   "target": "LLM-as-judge",
+   "quote": "Scorable's Ari Heljakka lays out the case for treating a calibrated LLM-as-judge as the production gate: classical metrics (ROUGE, BERTScore, F1) only measure surface form, while only a judge reads the output the way a reviewer would",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts classical metrics with LLM-as-judge as production gate."
+  },
+  {
+   "source": "Judge drift",
+   "relation": "contrasts_with",
+   "target": "application drift",
+   "quote": "Judge drift is tracked apart from application drift with a held-out golden set scored by the same judge version",
+   "verifier": "supported",
+   "verifier_reason": "\"Tracked apart from\" sets judge drift against application drift."
+  },
+  {
+   "source": "Judge drift",
+   "relation": "depends_on",
+   "target": "held-out golden set",
+   "quote": "Judge drift is tracked apart from application drift with a held-out golden set scored by the same judge version",
+   "verifier": "supported",
+   "verifier_reason": "Judge drift is tracked using a held-out golden set."
+  },
+  {
+   "source": "automated calibration loop",
+   "relation": "depends_on",
+   "target": "kappa",
+   "quote": "Let an automated calibration loop tune the judge prompt, few-shot examples, and threshold until agreement clears a floor you set (e.g. kappa > 0.8 or 0.85).",
+   "verifier": "supported",
+   "verifier_reason": "Loop tunes until agreement clears a kappa floor."
+  },
+  {
+   "source": "human review",
+   "relation": "uses",
+   "target": "calibration set",
+   "quote": "Use human review of a weekly sample of 20 production outputs, compared back to the calibration set",
+   "verifier": "supported",
+   "verifier_reason": "Human review is compared back to the calibration set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "BLEU",
+   "relation": "contrasts_with",
+   "target": "BERTScore",
+   "quote": "Lexical metrics (BLEU, ROUGE) penalise valid paraphrases, semantic metrics (BERTScore) score fluent hallucinations highly",
+   "verifier": "supported",
+   "verifier_reason": "Lexical BLEU vs semantic BERTScore are set against each other."
+  },
+  {
+   "source": "ROUGE",
+   "relation": "contrasts_with",
+   "target": "BERTScore",
+   "quote": "Lexical metrics (BLEU, ROUGE) penalise valid paraphrases, semantic metrics (BERTScore) score fluent hallucinations highly",
+   "verifier": "supported",
+   "verifier_reason": "Lexical ROUGE vs semantic BERTScore are set against each other."
+  },
+  {
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "classical metrics",
+   "quote": "the judge is the gate, with classical metrics as the backstop",
+   "verifier": "supported",
+   "verifier_reason": "Judge as gate vs classical metrics as backstop."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 26,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Ari Heljakka",
+   "relation": "part_of",
+   "target": "Scorable",
+   "quote": "Scorable's Ari Heljakka lays out the case for treating a calibrated LLM-as-judge as the production gate",
+   "verifier": "co_mention",
+   "verifier_reason": "Possessive association only; no component/stage relation asserted."
+  },
+  {
+   "source": "classical metrics",
+   "relation": "uses",
+   "target": "malformed JSON",
+   "quote": "keep classical metrics as fast pre-filters (malformed JSON, missing citations, banned phrases)",
+   "verifier": "co_mention",
+   "verifier_reason": "Malformed JSON is a filter criterion, not a target used by metrics."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1321,
+ "completion_tokens": 1581,
+ "reasoning_tokens": 1151,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.5,
+ "completion_tokens_all": 1581,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "classical LLM metrics",
+   "relation": "contrasts_with",
+   "target": "LLM-judge metrics",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets the two metric classes against each other with \"vs.\""
+  },
+  {
+   "id": 1,
+   "source": "classical metrics",
+   "relation": "contrasts_with",
+   "target": "LLM-as-judge",
+   "verdict": "supported",
+   "reason": "Quote contrasts classical metrics with LLM-as-judge as production gate."
+  },
+  {
+   "id": 2,
+   "source": "Ari Heljakka",
+   "relation": "part_of",
+   "target": "Scorable",
+   "verdict": "co_mention",
+   "reason": "Possessive association only; no component/stage relation asserted."
+  },
+  {
+   "id": 3,
+   "source": "Judge drift",
+   "relation": "contrasts_with",
+   "target": "application drift",
+   "verdict": "supported",
+   "reason": "\"Tracked apart from\" sets judge drift against application drift."
+  },
+  {
+   "id": 4,
+   "source": "Judge drift",
+   "relation": "depends_on",
+   "target": "held-out golden set",
+   "verdict": "supported",
+   "reason": "Judge drift is tracked using a held-out golden set."
+  },
+  {
+   "id": 5,
+   "source": "automated calibration loop",
+   "relation": "depends_on",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Loop tunes until agreement clears a kappa floor."
+  },
+  {
+   "id": 6,
+   "source": "human review",
+   "relation": "uses",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Human review is compared back to the calibration set."
+  },
+  {
+   "id": 7,
+   "source": "BLEU",
+   "relation": "contrasts_with",
+   "target": "BERTScore",
+   "verdict": "supported",
+   "reason": "Lexical BLEU vs semantic BERTScore are set against each other."
+  },
+  {
+   "id": 8,
+   "source": "ROUGE",
+   "relation": "contrasts_with",
+   "target": "BERTScore",
+   "verdict": "supported",
+   "reason": "Lexical ROUGE vs semantic BERTScore are set against each other."
+  },
+  {
+   "id": 9,
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "classical metrics",
+   "verdict": "supported",
+   "reason": "Judge as gate vs classical metrics as backstop."
+  },
+  {
+   "id": 10,
+   "source": "classical metrics",
+   "relation": "uses",
+   "target": "malformed JSON",
+   "verdict": "co_mention",
+   "reason": "Malformed JSON is a filter criterion, not a target used by metrics."
+  }
+ ]
+}

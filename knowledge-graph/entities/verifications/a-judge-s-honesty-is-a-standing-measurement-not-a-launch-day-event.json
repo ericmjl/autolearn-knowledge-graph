@@ -1,0 +1,22 @@
+{
+ "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 855,
+ "completion_tokens": 160,
+ "reasoning_tokens": 107,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.3,
+ "completion_tokens_all": 160,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge drift",
+   "relation": "contrasts_with",
+   "target": "application drift",
+   "verdict": "supported",
+   "reason": "Quote explicitly isolates judge drift from application drift, setting them against each other."
+  }
+ ]
+}

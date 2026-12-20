@@ -1,0 +1,91 @@
+{
+ "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "60d0bb0c5e004dd2",
+ "extracted_at": "2026-12-20T05:19:30-05:00",
+ "prompt_tokens": 1469,
+ "completion_tokens": 3906,
+ "reasoning_tokens": 3330,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 107.1,
+ "completion_tokens_all": 3906,
+ "entities": [
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "a held-out golden set scored monthly with the same judge version isolates judge drift from application drift"
+  },
+  {
+   "name": "application drift",
+   "type": "Concept",
+   "quote": "a held-out golden set scored monthly with the same judge version isolates judge drift from application drift"
+  },
+  {
+   "name": "faithfulness",
+   "type": "Metric",
+   "quote": "no more than 5% of traffic below faithfulness 0.75 in a 24-hour window"
+  },
+  {
+   "name": "hand re-check",
+   "type": "Method",
+   "quote": "a hand re-check of 100 to 200 examples quarterly re-verifies judge-vs-human agreement against the human-labeled standard"
+  },
+  {
+   "name": "weekly sample",
+   "type": "Method",
+   "quote": "a weekly sample of 20 production outputs catches failure modes the scorecard never shows"
+  },
+  {
+   "name": "held-out golden set",
+   "type": "Dataset",
+   "quote": "a held-out golden set scored monthly with the same judge version isolates judge drift from application drift"
+  },
+  {
+   "name": "monthly 50-example rescore",
+   "type": "Method",
+   "quote": "Run the monthly 50-example rescore, the quarterly hand re-check, and the weekly production sample as standing jobs"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge drift",
+   "relation": "contrasts_with",
+   "target": "application drift",
+   "quote": "a held-out golden set scored monthly with the same judge version isolates judge drift from application drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly isolates judge drift from application drift, setting them against each other."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "human agreement",
+    "type": "Metric",
+    "quote": "a hand re-check of 100 to 200 examples quarterly re-verifies judge-vs-human agreement against the human-labeled standard"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "hand re-check",
+    "relation": "measured_by",
+    "target": "human agreement",
+    "quote": "a hand re-check of 100 to 200 examples quarterly re-verifies judge-vs-human agreement against the human-labeled standard"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

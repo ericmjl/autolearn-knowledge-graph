@@ -51766,6 +51766,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "application-drift": {
+   "name": "application drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hand-re-check": {
+   "name": "hand re-check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-sample": {
+   "name": "weekly sample",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monthly-50-example-rescore": {
+   "name": "monthly 50-example rescore",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "classical-llm-metrics": {
+   "name": "classical LLM metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-judge-metrics": {
+   "name": "LLM-judge metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scorable": {
+   "name": "Scorable",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "classical-metrics": {
+   "name": "classical metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rouge": {
+   "name": "ROUGE",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-calibration-loop": {
+   "name": "automated calibration loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "malformed-json": {
+   "name": "malformed JSON",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "missing-citations": {
+   "name": "missing citations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "banned-phrases": {
+   "name": "banned phrases",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -78041,6 +78119,76 @@
    "string": 0.818,
    "cosine": 0.692,
    "note": "shared-harness-evolution-buys-less-than-matched-test-time-compute",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "application drift",
+   "b": "Calibration drift",
+   "b_id": "calibration-drift",
+   "string": 0.824,
+   "cosine": 0.806,
+   "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hand re-check",
+   "b": "calendar re-checks",
+   "b_id": "calendar-re-checks",
+   "string": 0.8,
+   "cosine": 0.821,
+   "note": "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM-judge metrics",
+   "b": "llm judge bias",
+   "b_id": "llm-judge-bias",
+   "string": 0.759,
+   "cosine": 0.867,
+   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Scorable",
+   "b": "scorable.ai",
+   "b_id": "scorable.ai",
+   "string": 0.842,
+   "cosine": 0.886,
+   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "classical metrics",
+   "b": "classical LLM metrics",
+   "b_id": "classical-llm-metrics",
+   "string": 0.889,
+   "cosine": 0.873,
+   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "automated calibration loop",
+   "b": "calibration loop",
+   "b_id": "calibration-loop",
+   "string": 0.762,
+   "cosine": 0.916,
+   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "banned phrases",
+   "b": "blind phase",
+   "b_id": "blind-phase",
+   "string": 0.75,
+   "cosine": 0.577,
+   "note": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
