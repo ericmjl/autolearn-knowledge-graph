@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1159,
+ "completion_tokens": 916,
+ "reasoning_tokens": 646,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.5,
+ "completion_tokens_all": 916,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "PAGE-RAG",
+   "relation": "uses",
+   "target": "query-local graph",
+   "verdict": "supported",
+   "reason": "Quote says PAGE-RAG builds a query-local graph."
+  },
+  {
+   "id": 1,
+   "source": "PAGE-RAG",
+   "relation": "uses",
+   "target": "support hypothesis",
+   "verdict": "supported",
+   "reason": "Quote says it treats each connection as a support hypothesis."
+  },
+  {
+   "id": 2,
+   "source": "PAGE-RAG",
+   "relation": "uses",
+   "target": "minimal sufficient selection",
+   "verdict": "supported",
+   "reason": "Quote says it applies minimal sufficient selection."
+  },
+  {
+   "id": 3,
+   "source": "PAGE-RAG",
+   "relation": "uses",
+   "target": "compact reader context",
+   "verdict": "co_mention",
+   "reason": "Compact reader context is a destination/medium, not a tool used."
+  },
+  {
+   "id": 4,
+   "source": "PAGE-RAG",
+   "relation": "measured_by",
+   "target": "support F1",
+   "verdict": "supported",
+   "reason": "Quote reports improvement in support F1, a metric."
+  },
+  {
+   "id": 5,
+   "source": "PAGE-RAG",
+   "relation": "measured_by",
+   "target": "answer F1",
+   "verdict": "supported",
+   "reason": "Quote reports improvement in answer F1, a metric."
+  },
+  {
+   "id": 6,
+   "source": "PAGE-RAG",
+   "relation": "improves_on",
+   "target": "strong retriever",
+   "verdict": "supported",
+   "reason": "Quote states improvement over a strong retriever baseline."
+  }
+ ]
+}

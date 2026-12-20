@@ -1,0 +1,140 @@
+{
+ "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "fe97cc54df72f188",
+ "extracted_at": "2026-12-20T10:26:08-05:00",
+ "seconds": 423.9,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 6232,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Provenance-aware graph promotion",
+   "type": "Method",
+   "quote": "Provenance-aware graph promotion closes the connectivity-support gap that fixed-budget assembly leaves open."
+  },
+  {
+   "name": "fixed-budget assembly",
+   "type": "Concept",
+   "quote": "that fixed-budget assembly leaves open"
+  },
+  {
+   "name": "PAGE-RAG",
+   "type": "Tool",
+   "quote": "In the PAGE-RAG source, a query-local graph over retrieved candidates works as a temporary selection structure"
+  },
+  {
+   "name": "query-local graph",
+   "type": "Concept",
+   "quote": "a query-local graph over retrieved candidates works as a temporary selection structure"
+  },
+  {
+   "name": "promotion pass",
+   "type": "Method",
+   "quote": "the promotion pass lifts support F1 by 10.4 points and answer F1 by 3.3 points on a weighted average over a strong retriever across three multi-hop QA benchmarks"
+  },
+  {
+   "name": "support F1",
+   "type": "Metric",
+   "quote": "the promotion pass lifts support F1 by 10.4 points"
+  },
+  {
+   "name": "answer F1",
+   "type": "Metric",
+   "quote": "and answer F1 by 3.3 points"
+  },
+  {
+   "name": "multi-hop QA benchmarks",
+   "type": "Dataset",
+   "quote": "across three multi-hop QA benchmarks"
+  },
+  {
+   "name": "provenance-backed paths",
+   "type": "Concept",
+   "quote": "the promotion pass shrinks the reader context by keeping only provenance-backed paths"
+  },
+  {
+   "name": "reader context",
+   "type": "Concept",
+   "quote": "promotes the supporting facts into a compact reader context"
+  },
+  {
+   "name": "minimal sufficient selection",
+   "type": "Method",
+   "quote": "minimal sufficient selection promotes the supporting facts into a compact reader context"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Provenance-aware graph promotion",
+   "relation": "contrasts_with",
+   "target": "fixed-budget assembly",
+   "quote": "Provenance-aware graph promotion closes the connectivity-support gap that fixed-budget assembly leaves open.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets provenance-aware graph promotion against fixed-budget assembly."
+  },
+  {
+   "source": "PAGE-RAG",
+   "relation": "uses",
+   "target": "query-local graph",
+   "quote": "In the PAGE-RAG source, a query-local graph over retrieved candidates works as a temporary selection structure",
+   "verifier": "supported",
+   "verifier_reason": "Quote states PAGE-RAG uses a query-local graph over retrieved candidates.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "promotion pass",
+   "relation": "measured_by",
+   "target": "support F1",
+   "quote": "the promotion pass lifts support F1 by 10.4 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the promotion pass lifts support F1."
+  },
+  {
+   "source": "promotion pass",
+   "relation": "measured_by",
+   "target": "answer F1",
+   "quote": "the promotion pass lifts support F1 by 10.4 points and answer F1 by 3.3 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the promotion pass lifts answer F1."
+  },
+  {
+   "source": "promotion pass",
+   "relation": "evaluated_on",
+   "target": "multi-hop QA benchmarks",
+   "quote": "the promotion pass lifts support F1 by 10.4 points and answer F1 by 3.3 points on a weighted average over a strong retriever across three multi-hop QA benchmarks",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports gains across three multi-hop QA benchmarks."
+  },
+  {
+   "source": "provenance-backed paths",
+   "relation": "part_of",
+   "target": "reader context",
+   "quote": "the promotion pass shrinks the reader context by keeping only provenance-backed paths",
+   "verifier": "supported",
+   "verifier_reason": "Quote says reader context keeps only provenance-backed paths."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "minimal sufficient selection",
+   "relation": "uses",
+   "target": "reader context",
+   "quote": "minimal sufficient selection promotes the supporting facts into a compact reader context",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote promotes facts into reader context; does not assert selection uses it."
+  }
+ ]
+}

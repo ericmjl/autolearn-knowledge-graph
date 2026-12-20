@@ -18573,7 +18573,7 @@
   "type": "Concept",
   "quote": "Drift evidence, not the calendar, triggers the gold set refresh.",
   "id": "drift-evidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
@@ -18582,7 +18582,7 @@
   "type": "Concept",
   "quote": "Drift evidence, not the calendar, triggers the gold set refresh.",
   "id": "gold-set-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
@@ -18591,7 +18591,7 @@
   "type": "Method",
   "quote": "The mechanism is version-linked trace scoring.",
   "id": "version-linked-trace-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
@@ -18609,7 +18609,7 @@
   "type": "Concept",
   "quote": "the slice-level drift alarm decides whether the refresh fires early",
   "id": "slice-level-drift-alarm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
@@ -18645,7 +18645,7 @@
   "type": "Concept",
   "quote": "traces become named Signals with an occurrence count over a window",
   "id": "signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
@@ -18654,7 +18654,7 @@
   "type": "Concept",
   "quote": "A monthly refresh on the calendar sets the outer cadence",
   "id": "monthly-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-thresholds-route-the-shadow-set-intake",
@@ -64464,7 +64464,7 @@
   "type": "Concept",
   "quote": "How to catch prompt regressions after a model update",
   "id": "prompt-regressions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
@@ -64473,7 +64473,7 @@
   "type": "Concept",
   "quote": "How to catch prompt regressions after a model update",
   "id": "model-update",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
@@ -64482,7 +64482,7 @@
   "type": "Organization",
   "quote": "Link: <https://latitude.so/blog/catch-prompt-regressions-after-model-updates>",
   "id": "latitude.so",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
@@ -64491,7 +64491,7 @@
   "type": "Paper",
   "quote": "The Latitude post argues prompt regression and prompt drift are two different failures",
   "id": "latitude-post",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
@@ -64545,7 +64545,7 @@
   "type": "Metric",
   "quote": "with 92% alignment against human labels",
   "id": "92-alignment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
@@ -64554,7 +64554,7 @@
   "type": "Metric",
   "quote": "runs a judge at 20% sampling",
   "id": "20-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
@@ -64572,7 +64572,7 @@
   "type": "Concept",
   "quote": "Version tracking enables drift detection.",
   "id": "version-tracking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
@@ -64581,7 +64581,7 @@
   "type": "Method",
   "quote": "Slice-level comparison catches what averages hide.",
   "id": "slice-level-comparison",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
@@ -64590,7 +64590,7 @@
   "type": "Metric",
   "quote": "A recurring post-change failure surfaces as a Signal with an occurrence count over a window",
   "id": "occurrence-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
@@ -64617,7 +64617,7 @@
   "type": "Concept",
   "quote": "Continuous online evaluation judges a slice of live traffic rather than 100% of requests",
   "id": "continuous-online-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
@@ -64635,7 +64635,7 @@
   "type": "Metric",
   "quote": "with a 92% alignment score against human labels",
   "id": "alignment-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
@@ -80980,6 +80980,96 @@
   "quote": "Auditors are overseen through registration, inspection, standard setting and enforcement (Public Company Accounting Oversight Board)",
   "id": "public-company-accounting-oversight-board",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "PAGE-RAG",
+  "type": "Method",
+  "quote": "PAGE-RAG is a provenance-aware evidence promotion method for multi-hop RAG.",
+  "id": "page-rag",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "multi-hop RAG",
+  "type": "Concept",
+  "quote": "PAGE-RAG is a provenance-aware evidence promotion method for multi-hop RAG.",
+  "id": "multi-hop-rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "query-local graph",
+  "type": "Concept",
+  "quote": "It builds a query-local graph over retrieved candidates",
+  "id": "query-local-graph",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "support hypothesis",
+  "type": "Concept",
+  "quote": "treats each connection as a support hypothesis rather than support itself",
+  "id": "support-hypothesis",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "minimal sufficient selection",
+  "type": "Method",
+  "quote": "then applies minimal sufficient selection to promote supporting facts into a compact reader context",
+  "id": "minimal-sufficient-selection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "compact reader context",
+  "type": "Concept",
+  "quote": "promote supporting facts into a compact reader context",
+  "id": "compact-reader-context",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "connectivity-support gap",
+  "type": "Concept",
+  "quote": "identifying the failure mode as a connectivity-support gap",
+  "id": "connectivity-support-gap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "support F1",
+  "type": "Metric",
+  "quote": "PAGE-RAG improves support F1 and answer F1 by 10.4 and 3.3 points",
+  "id": "support-f1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "answer F1",
+  "type": "Metric",
+  "quote": "PAGE-RAG improves support F1 and answer F1 by 10.4 and 3.3 points",
+  "id": "answer-f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "strong retriever",
+  "type": "Tool",
+  "quote": "on a weighted average over a strong retriever",
+  "id": "strong-retriever",
+  "how": "new"
  },
  {
   "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
@@ -109977,6 +110067,105 @@
   "type": "Concept",
   "quote": "keep the digest binding and the trusted-builder map versioned",
   "id": "trusted-builder-map",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+  "kind": "evergreen",
+  "surface": "Provenance-aware graph promotion",
+  "type": "Method",
+  "quote": "Provenance-aware graph promotion closes the connectivity-support gap that fixed-budget assembly leaves open.",
+  "id": "provenance-aware-graph-promotion",
+  "how": "new"
+ },
+ {
+  "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+  "kind": "evergreen",
+  "surface": "fixed-budget assembly",
+  "type": "Concept",
+  "quote": "that fixed-budget assembly leaves open",
+  "id": "fixed-budget-assembly",
+  "how": "new"
+ },
+ {
+  "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+  "kind": "evergreen",
+  "surface": "PAGE-RAG",
+  "type": "Tool",
+  "quote": "In the PAGE-RAG source, a query-local graph over retrieved candidates works as a temporary selection structure",
+  "id": "page-rag",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+  "kind": "evergreen",
+  "surface": "query-local graph",
+  "type": "Concept",
+  "quote": "a query-local graph over retrieved candidates works as a temporary selection structure",
+  "id": "query-local-graph",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+  "kind": "evergreen",
+  "surface": "promotion pass",
+  "type": "Method",
+  "quote": "the promotion pass lifts support F1 by 10.4 points and answer F1 by 3.3 points on a weighted average over a strong retriever across three multi-hop QA benchmarks",
+  "id": "promotion-pass",
+  "how": "new"
+ },
+ {
+  "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+  "kind": "evergreen",
+  "surface": "support F1",
+  "type": "Metric",
+  "quote": "the promotion pass lifts support F1 by 10.4 points",
+  "id": "support-f1",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+  "kind": "evergreen",
+  "surface": "answer F1",
+  "type": "Metric",
+  "quote": "and answer F1 by 3.3 points",
+  "id": "answer-f1",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+  "kind": "evergreen",
+  "surface": "multi-hop QA benchmarks",
+  "type": "Dataset",
+  "quote": "across three multi-hop QA benchmarks",
+  "id": "multi-hop-qa-benchmarks",
+  "how": "new"
+ },
+ {
+  "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+  "kind": "evergreen",
+  "surface": "provenance-backed paths",
+  "type": "Concept",
+  "quote": "the promotion pass shrinks the reader context by keeping only provenance-backed paths",
+  "id": "provenance-backed-paths",
+  "how": "new"
+ },
+ {
+  "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+  "kind": "evergreen",
+  "surface": "reader context",
+  "type": "Concept",
+  "quote": "promotes the supporting facts into a compact reader context",
+  "id": "reader-context",
+  "how": "new"
+ },
+ {
+  "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+  "kind": "evergreen",
+  "surface": "minimal sufficient selection",
+  "type": "Method",
+  "quote": "minimal sufficient selection promotes the supporting facts into a compact reader context",
+  "id": "minimal-sufficient-selection",
   "how": "alias"
  },
  {

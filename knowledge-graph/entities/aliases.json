@@ -52146,6 +52146,90 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "page-rag": {
+   "name": "PAGE-RAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "query-local-graph": {
+   "name": "query-local graph",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "support-hypothesis": {
+   "name": "support hypothesis",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minimal-sufficient-selection": {
+   "name": "minimal sufficient selection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compact-reader-context": {
+   "name": "compact reader context",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "connectivity-support-gap": {
+   "name": "connectivity-support gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "support-f1": {
+   "name": "support F1",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "strong-retriever": {
+   "name": "strong retriever",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-aware-graph-promotion": {
+   "name": "Provenance-aware graph promotion",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-budget-assembly": {
+   "name": "fixed-budget assembly",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "promotion-pass": {
+   "name": "promotion pass",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-hop-qa-benchmarks": {
+   "name": "multi-hop QA benchmarks",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-backed-paths": {
+   "name": "provenance-backed paths",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reader-context": {
+   "name": "reader context",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -78751,6 +78835,46 @@
    "string": 0.8,
    "cosine": 0.848,
    "note": "notes-on-how-to-catch-prompt-regressions-after-a-model-update",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fixed-budget assembly",
+   "b": "fixed-budget evidence assembly",
+   "b_id": "fixed-budget-evidence-assembly",
+   "string": 0.824,
+   "cosine": 0.897,
+   "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "promotion pass",
+   "b": "promotion path",
+   "b_id": "promotion-path",
+   "string": 0.857,
+   "cosine": 0.817,
+   "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-hop QA benchmarks",
+   "b": "Multi-Hop QA",
+   "b_id": "multi-hop-qa",
+   "string": 0.75,
+   "cosine": 0.912,
+   "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reader context",
+   "b": "Per-context methods",
+   "b_id": "per-context-methods",
+   "string": 0.8,
+   "cosine": 0.753,
+   "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

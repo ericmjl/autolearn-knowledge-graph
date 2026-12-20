@@ -1,0 +1,70 @@
+{
+ "note": "provenance-aware-graph-promotion-closes-the-connectivity-support-gap",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1108,
+ "completion_tokens": 1380,
+ "reasoning_tokens": 1106,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.2,
+ "completion_tokens_all": 1380,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Provenance-aware graph promotion",
+   "relation": "contrasts_with",
+   "target": "fixed-budget assembly",
+   "verdict": "supported",
+   "reason": "Quote sets provenance-aware graph promotion against fixed-budget assembly."
+  },
+  {
+   "id": 1,
+   "source": "PAGE-RAG",
+   "relation": "uses",
+   "target": "query-local graph",
+   "verdict": "supported",
+   "reason": "Quote states PAGE-RAG uses a query-local graph over retrieved candidates."
+  },
+  {
+   "id": 2,
+   "source": "promotion pass",
+   "relation": "measured_by",
+   "target": "support F1",
+   "verdict": "supported",
+   "reason": "Quote says the promotion pass lifts support F1."
+  },
+  {
+   "id": 3,
+   "source": "promotion pass",
+   "relation": "measured_by",
+   "target": "answer F1",
+   "verdict": "supported",
+   "reason": "Quote says the promotion pass lifts answer F1."
+  },
+  {
+   "id": 4,
+   "source": "promotion pass",
+   "relation": "evaluated_on",
+   "target": "multi-hop QA benchmarks",
+   "verdict": "supported",
+   "reason": "Quote reports gains across three multi-hop QA benchmarks."
+  },
+  {
+   "id": 5,
+   "source": "provenance-backed paths",
+   "relation": "part_of",
+   "target": "reader context",
+   "verdict": "supported",
+   "reason": "Quote says reader context keeps only provenance-backed paths."
+  },
+  {
+   "id": 6,
+   "source": "minimal sufficient selection",
+   "relation": "uses",
+   "target": "reader context",
+   "verdict": "co_mention",
+   "reason": "Quote promotes facts into reader context; does not assert selection uses it."
+  }
+ ]
+}
