@@ -3135,6 +3135,13 @@
   "publication": "Metix AI",
   "date": "2026-06-02"
  },
+ "policy-graded-evaluation-of-coding-agents-agentpatterns-ai": {
+  "title": "Policy-Graded Evaluation of Coding Agents — AgentPatterns.ai",
+  "url": "https://agentpatterns.ai/verification/policy-graded-agent-evaluation/",
+  "authors": "",
+  "publication": "AgentPatterns.ai",
+  "date": "2026-08-05"
+ },
  "pre-warm-sandboxes-openai-api": {
   "title": "Pre-warm sandboxes | OpenAI API",
   "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/prewarmed",
