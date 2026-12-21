@@ -113,6 +113,7 @@
 - [[notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges|Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges Thanks: Correspondence to: zhengxq@fudan.edu.cn]]
 - [[notes-on-the-compaction-problem|The compaction problem]]
 - [[notes-on-mirror-reflections|Mirror Reflections]]
+- [[notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming|Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming]]
 
 ## Notes
 
@@ -225,6 +226,7 @@
 - [[checkpoints-keep-the-session-whole-instruments-catch-drift|Checkpoints keep the session whole, instruments catch drift]]
 - [[run-the-reference-solution-replay-before-any-agent-executes|Run the reference-solution replay before any agent executes]]
 - [[binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle|Binding reasoning state to its originating context makes replay a rejected handle]]
+- [[measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy|Measure monitor evasion on a held-out monitor, not the proxy]]
 
 ## Open questions
 

@@ -38498,6 +38498,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask.md"
+    },
+    {
+      "id": "raw-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+      "type": "RawArticle",
+      "label": "Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming",
+      "title": "Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming",
+      "url": "https://arxiv.org/html/2610.20941v1",
+      "hash_sha256": "8df4991928400dbb",
+      "fetched_at": "2026-12-21T15:02:24Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/screwtape-adversarial-transcript-editing-for-monitor-red-teaming.md",
+      "created_at": "2026-12-21T15:14:37Z"
+    },
+    {
+      "id": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+      "type": "SourceNote",
+      "label": "Notes on: Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming",
+      "title": "Notes on: Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming",
+      "raw": "screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+      "url": "https://arxiv.org/html/2610.20941v1",
+      "created_at": "2026-12-21T15:03:22Z",
+      "updated_at": "2026-12-21T15:03:22Z",
+      "path": "source-notes/notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming.md"
+    },
+    {
+      "id": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+      "type": "EvergreenNote",
+      "label": "Measure monitor evasion on a held-out monitor, not the proxy",
+      "title": "Measure monitor evasion on a held-out monitor, not the proxy",
+      "slug": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+      "inputs": [
+        "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+        "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2610.20941v1",
+        "https://arxiv.org/html/2605.29178",
+        "https://arxiv.org/html/2604.15384v1",
+        "https://arxiv.org/html/2512.20798v1",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/"
+      ],
+      "created_at": "2026-12-21T15:11:11Z",
+      "updated_at": "2026-12-21T15:11:11Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy.md"
     }
   ],
   "edges": [
@@ -61258,6 +61309,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+      "target": "raw-screwtape-adversarial-transcript-editing-for-monitor-red-teaming"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-secure-retrieval-augmented-generation-against-poisoning-attacks",
       "target": "raw-secure-retrieval-augmented-generation-against-poisoning-attacks"
     },
@@ -67530,6 +67586,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+      "target": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+      "target": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
       "target": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
     },
@@ -71203,6 +71269,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

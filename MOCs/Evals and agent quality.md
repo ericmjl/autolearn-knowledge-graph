@@ -664,6 +664,7 @@
 - [[benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10|BenchJack patches agent benchmarks from near 100% hackable to under 10%]]
 - [[a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it|A stale holdout is invisible until a monthly refresh re-anchors it]]
 - [[a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask|A judge survives a ranking only after controlled order-swap, length-match, and identity mask]]
+- [[measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy|Measure monitor evasion on a held-out monitor, not the proxy]]
 
 ## Open questions
 
