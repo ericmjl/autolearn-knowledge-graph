@@ -362,6 +362,7 @@
 - [[checkpoints-keep-the-session-whole-instruments-catch-drift|Checkpoints keep the session whole, instruments catch drift]]
 - [[exact-minimum-action-bounds-expose-the-cost-binary-success-hides|Exact minimum-action bounds expose the cost binary success hides]]
 - [[sandbox-lifecycle-is-three-clocks-not-one|Sandbox lifecycle is three clocks, not one]]
+- [[judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem|Judge variance is a named-component budget problem, not a temperature problem]]
 
 ## Open questions
 

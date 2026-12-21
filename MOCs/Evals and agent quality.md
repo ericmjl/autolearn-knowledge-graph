@@ -322,6 +322,7 @@
 - [[notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval|How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders]]
 - [[notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval|LLM-as-a-judge bias, and the tests that catch it | LatentEval]]
 - [[notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research|How do agreement-detection agents improve distributed coordination outcomes? · research question answered from AI papers]]
+- [[notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking|Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking]]
 
 ## Notes
 
@@ -666,6 +667,7 @@
 - [[a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it|A stale holdout is invisible until a monthly refresh re-anchors it]]
 - [[a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask|A judge survives a ranking only after controlled order-swap, length-match, and identity mask]]
 - [[measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy|Measure monitor evasion on a held-out monitor, not the proxy]]
+- [[judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem|Judge variance is a named-component budget problem, not a temperature problem]]
 
 ## Open questions
 

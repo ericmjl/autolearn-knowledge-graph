@@ -38694,6 +38694,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/opacity-is-not-security-shared-family-keys-leak-reasoning-blocks.md"
+    },
+    {
+      "id": "raw-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+      "type": "RawArticle",
+      "label": "Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking",
+      "title": "Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking",
+      "url": "https://arxiv.org/html/2604.11581v3",
+      "hash_sha256": "1b24084f1dfc410f",
+      "fetched_at": "2026-12-21T19:01:59Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking.md",
+      "created_at": "2026-12-21T19:16:39Z"
+    },
+    {
+      "id": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+      "type": "SourceNote",
+      "label": "Notes on: Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking",
+      "title": "Notes on: Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking",
+      "raw": "hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+      "url": "https://arxiv.org/html/2604.11581v3",
+      "created_at": "2026-12-21T19:03:16Z",
+      "updated_at": "2026-12-21T19:03:16Z",
+      "path": "source-notes/notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking.md"
+    },
+    {
+      "id": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+      "type": "EvergreenNote",
+      "label": "Judge variance is a named-component budget problem, not a temperature problem",
+      "title": "Judge variance is a named-component budget problem, not a temperature problem",
+      "slug": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+      "inputs": [
+        "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+        "quarantine-and-attribution-turn-flaky-judge-scores-into-named-failure-layers"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2604.11581v3",
+        "https://qabattle.com/blog/debugging-flaky-llm-judge-scores-ci",
+        "https://tianpan.co/blog/2026-07-02-flaky-tests-poison-agent-loops",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://konghq.com/blog/engineering/how-we-used-agentic-ai-to-fix-kong-gateways-flakiest-tests"
+      ],
+      "created_at": "2026-12-21T19:12:51Z",
+      "updated_at": "2026-12-21T19:12:51Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem.md"
     }
   ],
   "edges": [
@@ -58958,6 +59007,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+      "target": "agent-memory",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -60311,6 +60402,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-harnessopt-bench-evaluating-llms-at-harness-optimization",
       "target": "raw-harnessopt-bench-evaluating-llms-at-harness-optimization"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+      "target": "raw-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking"
     },
     {
       "type": "SUMMARIZES",
@@ -67463,6 +67559,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+      "target": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+      "target": "quarantine-and-attribution-turn-flaky-judge-scores-into-named-failure-layers"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judges-need-recalibration-when-their-model-prompt-or-product-changes",
       "target": "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial"
     },
@@ -71502,42 +71608,21 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
-      "target": "agent-memory",
+      "source": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
-      "target": "reasoning-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+      "source": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
       "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
-      "target": "reasoning-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+      "source": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
       "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
