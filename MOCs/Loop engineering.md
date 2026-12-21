@@ -354,6 +354,7 @@
 - [[shared-harness-evolution-buys-less-than-matched-test-time-compute|Shared-harness evolution buys less than matched test-time compute]]
 - [[drift-evidence-not-the-calendar-triggers-the-gold-set-refresh|Drift evidence, not the calendar, triggers the gold set refresh]]
 - [[two-axis-tamper-audit-holds-the-self-improving-harness-honest|Two-axis tamper audit holds the self-improving harness honest]]
+- [[a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit|A weekly drift cron is the standing floor for a judge audit]]
 
 ## Open questions
 

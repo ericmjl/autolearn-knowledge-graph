@@ -37725,6 +37725,64 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints.md"
+    },
+    {
+      "id": "raw-evaluation-framework-implementation-vuihoc-ai",
+      "type": "RawArticle",
+      "label": "Evaluation framework: Implementation | Vuihoc.AI",
+      "title": "Evaluation framework: Implementation | Vuihoc.AI",
+      "url": "https://vuihoc.ai/case-studies/eval-framework/implementation/",
+      "hash_sha256": "315878a34e98881f",
+      "fetched_at": "2026-12-21T01:02:41Z",
+      "fetch_status": "ok",
+      "domain": "vuihoc.ai",
+      "path": "raw/evaluation-framework-implementation-vuihoc-ai.md",
+      "created_at": "2026-12-21T01:20:25Z"
+    },
+    {
+      "id": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+      "type": "SourceNote",
+      "label": "Notes on: Evaluation framework: Implementation | Vuihoc.AI",
+      "title": "Notes on: Evaluation framework: Implementation | Vuihoc.AI",
+      "raw": "evaluation-framework-implementation-vuihoc-ai",
+      "url": "https://vuihoc.ai/case-studies/eval-framework/implementation/",
+      "created_at": "2026-12-21T01:03:26Z",
+      "updated_at": "2026-12-21T01:03:26Z",
+      "path": "source-notes/notes-on-evaluation-framework-implementation-vuihoc-ai.md"
+    },
+    {
+      "id": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+      "type": "EvergreenNote",
+      "label": "A weekly drift cron is the standing floor for a judge audit",
+      "title": "A weekly drift cron is the standing floor for a judge audit",
+      "slug": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+      "inputs": [
+        "notes-on-evaluation-framework-implementation-vuihoc-ai",
+        "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
+        "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest"
+      ],
+      "provenance_urls": [
+        "https://vuihoc.ai/case-studies/eval-framework/implementation/",
+        "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://metix.ai/research/agent-performance-drift"
+      ],
+      "created_at": "2026-12-21T01:17:00Z",
+      "updated_at": "2026-12-21T01:17:00Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit.md"
     }
   ],
   "edges": [
@@ -58548,6 +58606,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+      "target": "raw-evaluation-framework-implementation-vuihoc-ai"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
       "target": "raw-evaluation-how-do-you-know-any-of-this-is-working"
     },
@@ -61663,6 +61726,21 @@
       "target": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
       "why": "A builds on B\u2019s trigger-based re-audit idea by adding a pre-registered release rule, frozen set, paired re-test, and triage thresholds.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+      "target": "notes-on-evaluation-framework-implementation-vuihoc-ai"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+      "target": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+      "target": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest"
     },
     {
       "type": "SYNTHESIZES",
@@ -69703,6 +69781,13 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
