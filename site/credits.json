@@ -3534,6 +3534,13 @@
   "publication": "getqpro.com",
   "date": "2026-04-27"
  },
+ "sandbox-session-timeouts-and-cleanup-policies": {
+  "title": "Sandbox Session Timeouts and Cleanup Policies",
+  "url": "https://sandboxreview.com/posts/sandbox-session-timeouts-and-cleanup-policies",
+  "authors": "Priya Subramaniam",
+  "publication": "Sandbox Review",
+  "date": "2026-09-21"
+ },
  "scaling-test-time-compute-for-llm-agents": {
   "title": "Scaling Test-time Compute for LLM Agents",
   "url": "https://arxiv.org/html/2506.12928v1",
