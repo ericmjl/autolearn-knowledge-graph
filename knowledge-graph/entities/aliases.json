@@ -50665,7 +50665,9 @@
   "per-document-chunk-count": {
    "name": "per-document chunk count",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "Per-document chunk counts"
+   ],
    "status": "auto"
   },
   "top-k-concentration": {
@@ -54148,6 +54150,96 @@
   "hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking": {
    "name": "Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking",
    "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vector-id": {
+   "name": "Vector ID",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "document-identity": {
+   "name": "Document identity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chunk-position": {
+   "name": "Chunk position",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parsed-versus-indexed-counts": {
+   "name": "Parsed-versus-indexed counts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ingestion-attempt-id": {
+   "name": "Ingestion attempt ID",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ingestion": {
+   "name": "ingestion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-ids": {
+   "name": "Deterministic IDs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "random-ids": {
+   "name": "Random IDs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "durable-vector-id-hash": {
+   "name": "durable vector ID hash",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cardinality": {
+   "name": "cardinality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delete-then-upsert": {
+   "name": "delete-then-upsert",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "upsert-with-a-generation": {
+   "name": "upsert-with-a-generation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "generation-integrity": {
+   "name": "generation integrity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alert-pipeline": {
+   "name": "alert pipeline",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attempt-id": {
+   "name": "attempt ID",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -82075,6 +82167,46 @@
    "string": 0.863,
    "cosine": 0.894,
    "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Document identity",
+   "b": "Deployment identity",
+   "b_id": "deployment-identity",
+   "string": 0.833,
+   "cosine": 0.783,
+   "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ingestion",
+   "b": "ingest",
+   "b_id": "ingest",
+   "string": 0.8,
+   "cosine": 0.938,
+   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Deterministic IDs",
+   "b": "deterministic tier",
+   "b_id": "deterministic-tier",
+   "string": 0.882,
+   "cosine": 0.781,
+   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Random IDs",
+   "b": "Random draws",
+   "b_id": "random-draws",
+   "string": 0.8,
+   "cosine": 0.771,
+   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1046,
+ "completion_tokens": 729,
+ "reasoning_tokens": 509,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.8,
+ "completion_tokens_all": 729,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Deterministic IDs",
+   "relation": "contrasts_with",
+   "target": "Random IDs",
+   "verdict": "wrong_type",
+   "reason": "Quote says deterministic IDs beat random IDs, i.e. improves_on, not merely contrasts_with."
+  },
+  {
+   "id": 1,
+   "source": "durable vector ID hash",
+   "relation": "uses",
+   "target": "sha256",
+   "verdict": "supported",
+   "reason": "Quote explicitly derives the vector ID as sha256 of document ID plus chunk index."
+  },
+  {
+   "id": 2,
+   "source": "cardinality",
+   "relation": "contrasts_with",
+   "target": "retrieval quality",
+   "verdict": "supported",
+   "reason": "Quote sets cardinality against retrieval quality as the early-warning signal."
+  },
+  {
+   "id": 3,
+   "source": "delete-then-upsert",
+   "relation": "contrasts_with",
+   "target": "upsert-with-a-generation",
+   "verdict": "supported",
+   "reason": "Quote explicitly calls upsert-with-a-generation the alternative to delete-then-upsert."
+  },
+  {
+   "id": 4,
+   "source": "alert pipeline",
+   "relation": "uses",
+   "target": "generation integrity",
+   "verdict": "supported",
+   "reason": "Quote says the alert pipeline should assert generation integrity."
+  }
+ ]
+}

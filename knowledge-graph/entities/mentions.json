@@ -19710,6 +19710,69 @@
   "how": "alias"
  },
  {
+  "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+  "kind": "evergreen",
+  "surface": "Vector ID",
+  "type": "Method",
+  "quote": "Each vector ID hashes the document identity and the chunk position in the current parse",
+  "id": "vector-id",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+  "kind": "evergreen",
+  "surface": "Document identity",
+  "type": "Concept",
+  "quote": "Each vector ID hashes the document identity and the chunk position in the current parse",
+  "id": "document-identity",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+  "kind": "evergreen",
+  "surface": "Chunk position",
+  "type": "Concept",
+  "quote": "Each vector ID hashes the document identity and the chunk position in the current parse",
+  "id": "chunk-position",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+  "kind": "evergreen",
+  "surface": "Parsed-versus-indexed counts",
+  "type": "Concept",
+  "quote": "An assert on parsed-versus-indexed counts, grouped by document ID and ingestion generation",
+  "id": "parsed-versus-indexed-counts",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+  "kind": "evergreen",
+  "surface": "Ingestion attempt ID",
+  "type": "Concept",
+  "quote": "ingestion attempt ID, with the attempt ID never part of the vector ID",
+  "id": "ingestion-attempt-id",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+  "kind": "evergreen",
+  "surface": "Per-document chunk counts",
+  "type": "Metric",
+  "quote": "per-document chunk counts and top-K concentration are the alerts that surface the rot",
+  "id": "per-document-chunk-count",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+  "kind": "evergreen",
+  "surface": "Top-K concentration",
+  "type": "Metric",
+  "quote": "per-document chunk counts and top-K concentration are the alerts that surface the rot",
+  "id": "top-k-concentration",
+  "how": "alias"
+ },
+ {
   "note": "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
   "kind": "evergreen",
   "surface": "FoT",
@@ -31920,7 +31983,7 @@
   "type": "Concept",
   "quote": "Judge variance becomes actionable when it is decomposed into named components; temperature zero and retry loops only hide it.",
   "id": "judge-variance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
@@ -31929,7 +31992,7 @@
   "type": "Method",
   "quote": "Per the TEE source, a crossed-random-effects linear mixed model splits the score into item, prompt, temperature, judge, and replication components",
   "id": "crossed-random-effects-linear-mixed-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
@@ -31938,7 +32001,7 @@
   "type": "Method",
   "quote": "a D-study projects the standard error of a grand mean under any proposed design",
   "id": "d-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
@@ -31947,7 +32010,7 @@
   "type": "Dataset",
   "quote": "In the AILuminate demo (141 items, three judges, five prompt variants), the item-by-judge interaction accounts for 43.9% of total variance",
   "id": "ailuminate-demo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
@@ -31956,7 +32019,7 @@
   "type": "Method",
   "quote": "Greedy decoding masks the variance sampling at T>0 would reveal",
   "id": "greedy-decoding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
@@ -31965,7 +32028,7 @@
   "type": "Method",
   "quote": "chain-of-thought decoding compounds early token choices into a single path",
   "id": "chain-of-thought-decoding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
@@ -32001,7 +32064,7 @@
   "type": "Concept",
   "quote": "the item-by-judge interaction accounts for 43.9% of total variance",
   "id": "item-by-judge-interaction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
@@ -32010,7 +32073,7 @@
   "type": "Concept",
   "quote": "73% of the exploitable variance traces to judge main effects",
   "id": "judge-main-effects",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
@@ -58266,6 +58329,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+  "kind": "source-note",
+  "surface": "ingestion",
+  "type": "Concept",
+  "quote": "making ingestion idempotent",
+  "id": "ingestion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+  "kind": "source-note",
+  "surface": "Deterministic IDs",
+  "type": "Method",
+  "quote": "Notes on: Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion",
+  "id": "deterministic-ids",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+  "kind": "source-note",
+  "surface": "Random IDs",
+  "type": "Method",
+  "quote": "Notes on: Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion",
+  "id": "random-ids",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+  "kind": "source-note",
+  "surface": "durable vector ID hash",
+  "type": "Method",
+  "quote": "The durable vector ID hash should combine document identity and chunk position.",
+  "id": "durable-vector-id-hash",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+  "kind": "source-note",
+  "surface": "sha256",
+  "type": "Method",
+  "quote": "Derive the vector ID as sha256 of document ID plus chunk index",
+  "id": "sha256",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+  "kind": "source-note",
+  "surface": "cardinality",
+  "type": "Concept",
+  "quote": "The early-warning signal is cardinality, not retrieval quality.",
+  "id": "cardinality",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+  "kind": "source-note",
+  "surface": "retrieval quality",
+  "type": "Concept",
+  "quote": "The early-warning signal is cardinality, not retrieval quality.",
+  "id": "retrieval-quality",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+  "kind": "source-note",
+  "surface": "delete-then-upsert",
+  "type": "Method",
+  "quote": "Delete-then-upsert replaces a parse when chunk boundaries may change.",
+  "id": "delete-then-upsert",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+  "kind": "source-note",
+  "surface": "upsert-with-a-generation",
+  "type": "Method",
+  "quote": "Upsert-with-a-generation followed by cleanup is the alternative",
+  "id": "upsert-with-a-generation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+  "kind": "source-note",
+  "surface": "generation integrity",
+  "type": "Concept",
+  "quote": "The alert pipeline should assert generation integrity before thresholds.",
+  "id": "generation-integrity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+  "kind": "source-note",
+  "surface": "alert pipeline",
+  "type": "Tool",
+  "quote": "The alert pipeline should assert generation integrity before thresholds.",
+  "id": "alert-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+  "kind": "source-note",
+  "surface": "attempt ID",
+  "type": "Concept",
+  "quote": "the attempt ID describes execution and must not be part of the vector ID",
+  "id": "attempt-id",
+  "how": "new"
+ },
+ {
   "note": "notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent",
   "kind": "source-note",
   "surface": "EARS",
@@ -65580,7 +65751,7 @@
   "type": "Metric",
   "quote": "TEE-guided budget allocation halves RMSE versus standard single-prompt evaluation on MMLU",
   "id": "rmse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
@@ -65598,7 +65769,7 @@
   "type": "Metric",
   "quote": "50 state-institution responses (9 human raters, ICC(k=9)=0.85)",
   "id": "icc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
@@ -65607,7 +65778,7 @@
   "type": "Concept",
   "quote": "Against human majority-vote labels on 50 state-institution responses",
   "id": "human-majority-vote-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
@@ -65616,7 +65787,7 @@
   "type": "Concept",
   "quote": "outperforming 73% of arbitrary single-configuration pipelines",
   "id": "arbitrary-single-configuration-pipelines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
@@ -65625,7 +65796,7 @@
   "type": "Paper",
   "quote": "Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking",
   "id": "hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",

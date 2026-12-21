@@ -1,0 +1,133 @@
+{
+ "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7e2f2287b1d9e9ee",
+ "extracted_at": "2026-12-21T15:18:46-05:00",
+ "prompt_tokens": 1712,
+ "completion_tokens": 4187,
+ "reasoning_tokens": 3301,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 246.5,
+ "completion_tokens_all": 16187,
+ "entities": [
+  {
+   "name": "ingestion",
+   "type": "Concept",
+   "quote": "making ingestion idempotent"
+  },
+  {
+   "name": "Deterministic IDs",
+   "type": "Method",
+   "quote": "Notes on: Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion"
+  },
+  {
+   "name": "Random IDs",
+   "type": "Method",
+   "quote": "Notes on: Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion"
+  },
+  {
+   "name": "durable vector ID hash",
+   "type": "Method",
+   "quote": "The durable vector ID hash should combine document identity and chunk position."
+  },
+  {
+   "name": "sha256",
+   "type": "Method",
+   "quote": "Derive the vector ID as sha256 of document ID plus chunk index"
+  },
+  {
+   "name": "cardinality",
+   "type": "Concept",
+   "quote": "The early-warning signal is cardinality, not retrieval quality."
+  },
+  {
+   "name": "retrieval quality",
+   "type": "Concept",
+   "quote": "The early-warning signal is cardinality, not retrieval quality."
+  },
+  {
+   "name": "delete-then-upsert",
+   "type": "Method",
+   "quote": "Delete-then-upsert replaces a parse when chunk boundaries may change."
+  },
+  {
+   "name": "upsert-with-a-generation",
+   "type": "Method",
+   "quote": "Upsert-with-a-generation followed by cleanup is the alternative"
+  },
+  {
+   "name": "generation integrity",
+   "type": "Concept",
+   "quote": "The alert pipeline should assert generation integrity before thresholds."
+  },
+  {
+   "name": "alert pipeline",
+   "type": "Tool",
+   "quote": "The alert pipeline should assert generation integrity before thresholds."
+  },
+  {
+   "name": "attempt ID",
+   "type": "Concept",
+   "quote": "the attempt ID describes execution and must not be part of the vector ID"
+  }
+ ],
+ "relations": [
+  {
+   "source": "durable vector ID hash",
+   "relation": "uses",
+   "target": "sha256",
+   "quote": "The durable vector ID hash should combine document identity and chunk position. Derive the vector ID as sha256 of document ID plus chunk index",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly derives the vector ID as sha256 of document ID plus chunk index.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "cardinality",
+   "relation": "contrasts_with",
+   "target": "retrieval quality",
+   "quote": "The early-warning signal is cardinality, not retrieval quality.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets cardinality against retrieval quality as the early-warning signal."
+  },
+  {
+   "source": "delete-then-upsert",
+   "relation": "contrasts_with",
+   "target": "upsert-with-a-generation",
+   "quote": "Delete-then-upsert replaces a parse when chunk boundaries may change. If the new parse may contain fewer or differently bounded chunks, delete records for that document ID, then upsert the complete replacement set. Upsert-with-a-generation followed by cleanup is the alternative",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly calls upsert-with-a-generation the alternative to delete-then-upsert."
+  },
+  {
+   "source": "alert pipeline",
+   "relation": "uses",
+   "target": "generation integrity",
+   "quote": "The alert pipeline should assert generation integrity before thresholds.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the alert pipeline should assert generation integrity.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Deterministic IDs",
+   "relation": "contrasts_with",
+   "target": "Random IDs",
+   "quote": "Notes on: Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says deterministic IDs beat random IDs, i.e. improves_on, not merely contrasts_with."
+  }
+ ]
+}

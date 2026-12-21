@@ -1,0 +1,38 @@
+{
+ "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 915,
+ "completion_tokens": 533,
+ "reasoning_tokens": 414,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 533,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Vector ID",
+   "relation": "uses",
+   "target": "Document identity",
+   "verdict": "supported",
+   "reason": "Quote says vector ID hashes the document identity."
+  },
+  {
+   "id": 1,
+   "source": "Vector ID",
+   "relation": "uses",
+   "target": "Chunk position",
+   "verdict": "supported",
+   "reason": "Quote says vector ID hashes the chunk position."
+  },
+  {
+   "id": 2,
+   "source": "Ingestion attempt ID",
+   "relation": "contrasts_with",
+   "target": "Vector ID",
+   "verdict": "supported",
+   "reason": "Quote sets attempt ID apart from vector ID (never part of it)."
+  }
+ ]
+}
