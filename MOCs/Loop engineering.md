@@ -179,6 +179,7 @@
 - [[notes-on-cheap-reward-hacking-detection|Cheap Reward Hacking Detection]]
 - [[notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design|Rethinking Harness Evolution: Why Test-Time Scaling Still Beats Automatic Harness Design]]
 - [[notes-on-auditing-harness-tampering-in-self-improving-agents|Auditing Harness Tampering in Self-Improving Agents]]
+- [[notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents|Pairing Matters: Performance, Failures, and Efficiency in Lightweight Coding Agents]]
 
 ## Notes
 
@@ -356,6 +357,7 @@
 - [[two-axis-tamper-audit-holds-the-self-improving-harness-honest|Two-axis tamper audit holds the self-improving harness honest]]
 - [[a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit|A weekly drift cron is the standing floor for a judge audit]]
 - [[escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution|Escalation bands re-derive from live long-tail traffic, not the benchmark distribution]]
+- [[pairing-specific-failures-and-token-cost-set-the-harness-choice|Pairing-specific failures and token cost set the harness choice]]
 
 ## Open questions
 
