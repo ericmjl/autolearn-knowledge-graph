@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1219,
+ "completion_tokens": 1346,
+ "reasoning_tokens": 1078,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.2,
+ "completion_tokens_all": 1346,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agreement-detection agent",
+   "relation": "improves_on",
+   "target": "stalling",
+   "verdict": "supported",
+   "reason": "Quote says the agent improves coordination by fixing stalling."
+  },
+  {
+   "id": 1,
+   "source": "agreement-detection agent",
+   "relation": "improves_on",
+   "target": "premature convergence",
+   "verdict": "supported",
+   "reason": "Quote says the agent improves coordination by fixing premature convergence."
+  },
+  {
+   "id": 2,
+   "source": "structured debate protocol",
+   "relation": "improves_on",
+   "target": "stalling",
+   "verdict": "supported",
+   "reason": "Quote says the protocol prevents stalling."
+  },
+  {
+   "id": 3,
+   "source": "structured debate protocol",
+   "relation": "improves_on",
+   "target": "premature convergence",
+   "verdict": "supported",
+   "reason": "Quote says the protocol prevents premature convergence."
+  },
+  {
+   "id": 4,
+   "source": "DyLAN",
+   "relation": "uses",
+   "target": "three-step importance scoring",
+   "verdict": "supported",
+   "reason": "Quote attributes three-step importance scoring to DyLAN and its inference behavior."
+  },
+  {
+   "id": 5,
+   "source": "inter-agent thought sharing",
+   "relation": "uses",
+   "target": "sparse autoencoders",
+   "verdict": "supported",
+   "reason": "Quote says inter-agent thought sharing is formalized via sparse autoencoders."
+  },
+  {
+   "id": 6,
+   "source": "MetaGPT",
+   "relation": "improves_on",
+   "target": "conversational messages",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts standardized documents with conversational messages, not MetaGPT itself."
+  }
+ ]
+}

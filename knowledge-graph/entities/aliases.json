@@ -41392,7 +41392,9 @@
   "agreement-detection": {
    "name": "agreement detection",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "agreement-detection agent"
+   ],
    "status": "auto"
   },
   "polarity-detection": {
@@ -53891,6 +53893,96 @@
   },
   "unsandboxed-browsing-agent": {
    "name": "unsandboxed browsing agent",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "liveness": {
+   "name": "liveness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-agent-groups": {
+   "name": "LLM-agent groups",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-debate": {
+   "name": "structured debate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decision-quality": {
+   "name": "decision quality",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "propagation": {
+   "name": "propagation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "free-form-conversation": {
+   "name": "free-form conversation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sparse-autoencoders": {
+   "name": "sparse autoencoders",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thought-communication-research": {
+   "name": "thought-communication research",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-debate-protocol": {
+   "name": "structured debate protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stalling": {
+   "name": "stalling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "liveness-loss": {
+   "name": "liveness loss",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "content-corruption": {
+   "name": "content corruption",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-step-importance-scoring": {
+   "name": "three-step importance scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conversational-messages": {
+   "name": "conversational messages",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inter-agent-thought-sharing": {
+   "name": "inter-agent thought sharing",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -81699,6 +81791,76 @@
    "string": 0.757,
    "cosine": 0.67,
    "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structured debate",
+   "b": "unstructured debate layer",
+   "b_id": "unstructured-debate-layer",
+   "string": 0.81,
+   "cosine": 0.813,
+   "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "free-form conversation",
+   "b": "free-form questions",
+   "b_id": "free-form-questions",
+   "string": 0.8,
+   "cosine": 0.837,
+   "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structured debate protocol",
+   "b": "structured protocol",
+   "b_id": "structured-protocol",
+   "string": 0.844,
+   "cosine": 0.822,
+   "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stalling",
+   "b": "staging",
+   "b_id": "staging",
+   "string": 0.8,
+   "cosine": 0.751,
+   "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "liveness loss",
+   "b": "liveness",
+   "b_id": "liveness",
+   "string": 0.762,
+   "cosine": 0.86,
+   "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "content corruption",
+   "b": "context compaction",
+   "b_id": "context-compaction",
+   "string": 0.778,
+   "cosine": 0.584,
+   "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "conversational messages",
+   "b": "Conversational inertia",
+   "b_id": "conversational-inertia",
+   "string": 0.773,
+   "cosine": 0.739,
+   "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

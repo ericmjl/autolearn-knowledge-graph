@@ -8073,6 +8073,114 @@
   "how": "alias"
  },
  {
+  "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+  "kind": "evergreen",
+  "surface": "liveness",
+  "type": "Concept",
+  "quote": "the dominant failure is liveness, not content",
+  "id": "liveness",
+  "how": "new"
+ },
+ {
+  "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+  "kind": "evergreen",
+  "surface": "agreement-detection agent",
+  "type": "Concept",
+  "quote": "A dedicated agreement-detection agent is the designed answer to that pair.",
+  "id": "agreement-detection",
+  "how": "alias"
+ },
+ {
+  "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+  "kind": "evergreen",
+  "surface": "LLM-agent groups",
+  "type": "Concept",
+  "quote": "hundreds of simulations show LLM-agent groups fail to reach valid agreement through timeouts and stalled convergence",
+  "id": "llm-agent-groups",
+  "how": "new"
+ },
+ {
+  "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+  "kind": "evergreen",
+  "surface": "Inquiring Lines",
+  "type": "Paper",
+  "quote": "According to the Inquiring Lines source, hundreds of simulations show LLM-agent groups fail",
+  "id": "inquiring-lines",
+  "how": "alias"
+ },
+ {
+  "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+  "kind": "evergreen",
+  "surface": "structured debate",
+  "type": "Method",
+  "quote": "A structured debate with such a referee prevents both stalling and premature convergence",
+  "id": "structured-debate",
+  "how": "new"
+ },
+ {
+  "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+  "kind": "evergreen",
+  "surface": "decision quality",
+  "type": "Metric",
+  "quote": "reaches decision quality comparable to real-world expert decision conferences",
+  "id": "decision-quality",
+  "how": "new"
+ },
+ {
+  "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+  "kind": "evergreen",
+  "surface": "DyLAN",
+  "type": "Tool",
+  "quote": "DyLAN scores each agent's contribution with propagation, aggregation, and selection",
+  "id": "dylan",
+  "how": "alias"
+ },
+ {
+  "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+  "kind": "evergreen",
+  "surface": "propagation",
+  "type": "Method",
+  "quote": "DyLAN scores each agent's contribution with propagation, aggregation, and selection",
+  "id": "propagation",
+  "how": "new"
+ },
+ {
+  "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+  "kind": "evergreen",
+  "surface": "MetaGPT",
+  "type": "Tool",
+  "quote": "MetaGPT's standardized engineering documents beat free-form conversation",
+  "id": "metagpt",
+  "how": "alias"
+ },
+ {
+  "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+  "kind": "evergreen",
+  "surface": "free-form conversation",
+  "type": "Concept",
+  "quote": "MetaGPT's standardized engineering documents beat free-form conversation",
+  "id": "free-form-conversation",
+  "how": "new"
+ },
+ {
+  "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+  "kind": "evergreen",
+  "surface": "sparse autoencoders",
+  "type": "Tool",
+  "quote": "recovers shared, individual, and private latent thoughts with sparse autoencoders",
+  "id": "sparse-autoencoders",
+  "how": "new"
+ },
+ {
+  "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+  "kind": "evergreen",
+  "surface": "thought-communication research",
+  "type": "Concept",
+  "quote": "thought-communication research recovers shared, individual, and private latent thoughts with sparse autoencoders",
+  "id": "thought-communication-research",
+  "how": "new"
+ },
+ {
   "note": "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it",
   "kind": "evergreen",
   "surface": "AI delegation",
@@ -66096,6 +66204,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+  "kind": "source-note",
+  "surface": "agreement-detection agent",
+  "type": "Concept",
+  "quote": "A dedicated agreement-detection agent, a referee whose only job is to judge whether a group has genuinely reached consensus, improves coordination by fixing two failures at once",
+  "id": "agreement-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+  "kind": "source-note",
+  "surface": "structured debate protocol",
+  "type": "Method",
+  "quote": "The headline result is that a structured debate protocol with such a referee prevents both stalling",
+  "id": "structured-debate-protocol",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+  "kind": "source-note",
+  "surface": "stalling",
+  "type": "Concept",
+  "quote": "prevents both stalling (endless back-and-forth) and premature convergence",
+  "id": "stalling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+  "kind": "source-note",
+  "surface": "premature convergence",
+  "type": "Concept",
+  "quote": "prevents both stalling (endless back-and-forth) and premature convergence",
+  "id": "premature-convergence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+  "kind": "source-note",
+  "surface": "liveness loss",
+  "type": "Concept",
+  "quote": "stalling (liveness loss from timeouts and stalled convergence)",
+  "id": "liveness-loss",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+  "kind": "source-note",
+  "surface": "content corruption",
+  "type": "Concept",
+  "quote": "The failure is liveness-dominant, not content corruption",
+  "id": "content-corruption",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+  "kind": "source-note",
+  "surface": "DyLAN",
+  "type": "Tool",
+  "quote": "DyLAN's three-step importance scoring (propagation, aggregation, selection) quantifies each agent's contribution",
+  "id": "dylan",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+  "kind": "source-note",
+  "surface": "three-step importance scoring",
+  "type": "Method",
+  "quote": "DyLAN's three-step importance scoring (propagation, aggregation, selection) quantifies each agent's contribution",
+  "id": "three-step-importance-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+  "kind": "source-note",
+  "surface": "MetaGPT",
+  "type": "Tool",
+  "quote": "MetaGPT shows that agents producing standardized engineering documents instead of conversational messages achieve better coordination.",
+  "id": "metagpt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+  "kind": "source-note",
+  "surface": "conversational messages",
+  "type": "Concept",
+  "quote": "MetaGPT shows that agents producing standardized engineering documents instead of conversational messages achieve better coordination.",
+  "id": "conversational-messages",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+  "kind": "source-note",
+  "surface": "sparse autoencoders",
+  "type": "Method",
+  "quote": "Research formalizes inter-agent thought sharing via sparse autoencoders that recover individual, shared, and private latent thoughts from hidden states",
+  "id": "sparse-autoencoders",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+  "kind": "source-note",
+  "surface": "inter-agent thought sharing",
+  "type": "Concept",
+  "quote": "Research formalizes inter-agent thought sharing via sparse autoencoders that recover individual, shared, and private latent thoughts from hidden states",
+  "id": "inter-agent-thought-sharing",
+  "how": "new"
+ },
+ {
   "note": "notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic",
   "kind": "source-note",
   "surface": "How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks",
@@ -90825,7 +91041,7 @@
   "type": "Concept",
   "quote": "Notes on: Sandbox Session Timeouts and Cleanup Policies",
   "id": "sandbox-session-timeouts-and-cleanup-policies",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90834,7 +91050,7 @@
   "type": "Concept",
   "quote": "Sandbox lifecycle policy is not a single timeout dial.",
   "id": "sandbox-lifecycle-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90843,7 +91059,7 @@
   "type": "Concept",
   "quote": "each of the three workload shapes (ephemeral, stateful, long-running) needs a different model: hard TTL for ephemeral",
   "id": "ephemeral",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90852,7 +91068,7 @@
   "type": "Concept",
   "quote": "each of the three workload shapes (ephemeral, stateful, long-running) needs a different model: hard TTL for ephemeral",
   "id": "stateful",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90870,7 +91086,7 @@
   "type": "Concept",
   "quote": "hard TTL for ephemeral",
   "id": "hard-ttl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90879,7 +91095,7 @@
   "type": "Method",
   "quote": "idle-based suspend for stateful",
   "id": "idle-based-suspend",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90888,7 +91104,7 @@
   "type": "Concept",
   "quote": "a hard lifetime ceiling plus retention for long-running",
   "id": "hard-lifetime-ceiling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90897,7 +91113,7 @@
   "type": "Concept",
   "quote": "a hard lifetime ceiling plus retention for long-running",
   "id": "retention",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90906,7 +91122,7 @@
   "type": "Concept",
   "quote": "idle detection needs last-activity tracking rather than wall-clock time",
   "id": "idle-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90915,7 +91131,7 @@
   "type": "Method",
   "quote": "idle detection needs last-activity tracking rather than wall-clock time",
   "id": "last-activity-tracking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90924,7 +91140,7 @@
   "type": "Concept",
   "quote": "idle detection needs last-activity tracking rather than wall-clock time",
   "id": "wall-clock-time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90933,7 +91149,7 @@
   "type": "Concept",
   "quote": "Hard TTLs only fire at terminal state",
   "id": "terminal-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90942,7 +91158,7 @@
   "type": "Concept",
   "quote": "Lifecycle is a typed state machine, not one on/off switch.",
   "id": "typed-state-machine",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90951,7 +91167,7 @@
   "type": "Tool",
   "quote": "In Kubernetes' agent-sandbox project, omitting restartPolicy defaults to Always, which never reaches Finished, so TTLSecondsAfterFinished never fires",
   "id": "kubernetes-agent-sandbox-project",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90960,7 +91176,7 @@
   "type": "Method",
   "quote": "The two-phase pattern splits auto-suspend (configurable idle timeout tracking status.lastActivityTime) from deferred deletion (separate retention period)",
   "id": "two-phase-pattern",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90969,7 +91185,7 @@
   "type": "Concept",
   "quote": "last-activity time is the load-bearing primitive",
   "id": "last-activity-time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -90987,7 +91203,7 @@
   "type": "Tool",
   "quote": "Cloudflare Sandboxes (GA April 13, 2026) sleep after 10 minutes of inactivity with a configurable keepAlive setting.",
   "id": "cloudflare-sandboxes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -91005,7 +91221,7 @@
   "type": "Concept",
   "quote": "standard containers share a kernel, so cleanup requires host-level verification",
   "id": "standard-containers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -91014,7 +91230,7 @@
   "type": "Concept",
   "quote": "CVE-2024-21626 (Leaky Vessels) let a crafted WORKDIR point outside the container.",
   "id": "cve-2024-21626",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -91023,7 +91239,7 @@
   "type": "Concept",
   "quote": "Ephemeral sandboxes want a hard TTL and exec timeout.",
   "id": "ephemeral-sandboxes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -91032,7 +91248,7 @@
   "type": "Concept",
   "quote": "Stateful sandboxes want idle-based suspend, not a hard TTL.",
   "id": "stateful-sandboxes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -91041,7 +91257,7 @@
   "type": "Concept",
   "quote": "Timeout policy controls the credential and network exposure window.",
   "id": "timeout-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -91050,7 +91266,7 @@
   "type": "Concept",
   "quote": "A zombie sandbox holds scoped API keys and network access indefinitely",
   "id": "zombie-sandbox",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -91059,7 +91275,7 @@
   "type": "Method",
   "quote": "deny-by-default egress and a short idle timeout are complementary levers",
   "id": "deny-by-default-egress",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -91068,7 +91284,7 @@
   "type": "Concept",
   "quote": "deny-by-default egress and a short idle timeout are complementary levers",
   "id": "short-idle-timeout",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -91077,7 +91293,7 @@
   "type": "Paper",
   "quote": "the ZombAIs case showed an unsandboxed browsing agent executing a payload and phoning home",
   "id": "zombais",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
@@ -91086,7 +91302,7 @@
   "type": "Concept",
   "quote": "the ZombAIs case showed an unsandboxed browsing agent executing a payload and phoning home",
   "id": "unsandboxed-browsing-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-scaling-test-time-compute-for-llm-agents",

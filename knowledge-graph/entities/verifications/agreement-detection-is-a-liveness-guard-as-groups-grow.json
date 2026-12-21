@@ -1,0 +1,46 @@
+{
+ "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 962,
+ "completion_tokens": 721,
+ "reasoning_tokens": 554,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.6,
+ "completion_tokens_all": 721,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "structured debate",
+   "relation": "measured_by",
+   "target": "decision quality",
+   "verdict": "supported",
+   "reason": "Quote says structured debate reaches decision quality comparable to expert conferences."
+  },
+  {
+   "id": 1,
+   "source": "MetaGPT",
+   "relation": "improves_on",
+   "target": "free-form conversation",
+   "verdict": "supported",
+   "reason": "Quote says MetaGPT's standardized engineering documents beat free-form conversation."
+  },
+  {
+   "id": 2,
+   "source": "thought-communication research",
+   "relation": "uses",
+   "target": "sparse autoencoders",
+   "verdict": "supported",
+   "reason": "Quote says thought-communication research recovers latent thoughts with sparse autoencoders."
+  },
+  {
+   "id": 3,
+   "source": "DyLAN",
+   "relation": "uses",
+   "target": "propagation",
+   "verdict": "supported",
+   "reason": "Quote says DyLAN scores contributions with propagation, aggregation, and selection."
+  }
+ ]
+}
