@@ -1329,6 +1329,13 @@
   "publication": "Valency Hub",
   "date": "2026-11-14"
  },
+ "detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action": {
+  "title": "DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds",
+  "url": "https://arxiv.org/html/2611.20844",
+  "authors": "Hanlin Tian Affiliation Datagrids ai Email tianhl ai",
+  "publication": "arXiv",
+  "date": "2026-11-07"
+ },
  "did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and": {
   "title": "Did an AI Model Upgrade Change Your Research Results? Audit Drift with Frozen Tasks and Paired Retests | WeJot Knowledge Base",
   "url": "https://wj.pro/en-US/knowledge/ai-model-version-drift-evaluation",
