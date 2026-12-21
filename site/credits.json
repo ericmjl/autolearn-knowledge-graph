@@ -3646,6 +3646,13 @@
   "publication": "arXiv",
   "date": "2005-12-15"
  },
+ "self-improving-harnesses-need-a-verifier-production-doesn-t-have-one": {
+  "title": "Self-Improving Harnesses Need a Verifier. Production Doesn't Have One.",
+  "url": "https://selfship.ai/blog/self-improving-harness-production/",
+  "authors": "",
+  "publication": "Selfship",
+  "date": "2026-07-29"
+ },
  "self-preference-bias-in-llm-as-a-judge": {
   "title": "Self-Preference Bias in LLM-as-a-Judge",
   "url": "https://arxiv.org/abs/2410.21819",
