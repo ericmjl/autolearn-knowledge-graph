@@ -79,6 +79,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval|PAGE-RAG: Provenance-Aware Graph Evidence Promotion for Fixed-Budget Multi-hop Retrieval-Augmented Generation]]
 - [[notes-on-google-researchers-improve-rag-with-sufficient-context-signal|Google Researchers Improve RAG With "Sufficient Context" Signal]]
 - [[notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co|Stale Retrieval: The Data Quality Problem Your RAG Pipeline Is Hiding - TianPan.co]]
+- [[notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory|MemTrace: Probing What Final Accuracy Misses in Long-Term Memory]]
 
 ## Notes
 
@@ -139,6 +140,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design|A held-out partition inside a fixed benchmark measures search depth, not design]]
 - [[provenance-aware-graph-promotion-closes-the-connectivity-support-gap|Provenance-aware graph promotion closes the connectivity-support gap]]
 - [[freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests|Freshness requires a pipeline of metadata, decay, and regression tests]]
+- [[cross-session-memory-decay-is-an-evidence-use-failure|Cross-session memory decay is an evidence-use failure]]
 
 ## See also
 

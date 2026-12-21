@@ -37962,6 +37962,59 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/checkpoints-keep-the-session-whole-instruments-catch-drift.md"
+    },
+    {
+      "id": "raw-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+      "type": "RawArticle",
+      "label": "MemTrace: Probing What Final Accuracy Misses in Long-Term Memory",
+      "title": "MemTrace: Probing What Final Accuracy Misses in Long-Term Memory",
+      "url": "https://arxiv.org/html/2606.17328",
+      "hash_sha256": "c27de937ec409be5",
+      "fetched_at": "2026-12-21T05:02:14Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/memtrace-probing-what-final-accuracy-misses-in-long-term-memory.md",
+      "created_at": "2026-12-21T05:16:46Z"
+    },
+    {
+      "id": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+      "type": "SourceNote",
+      "label": "Notes on: MemTrace: Probing What Final Accuracy Misses in Long-Term Memory",
+      "title": "Notes on: MemTrace: Probing What Final Accuracy Misses in Long-Term Memory",
+      "raw": "memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+      "url": "https://arxiv.org/html/2606.17328",
+      "created_at": "2026-12-21T05:03:54Z",
+      "updated_at": "2026-12-21T05:03:54Z",
+      "path": "source-notes/notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory.md"
+    },
+    {
+      "id": "cross-session-memory-decay-is-an-evidence-use-failure",
+      "type": "EvergreenNote",
+      "label": "Cross-session memory decay is an evidence-use failure",
+      "title": "Cross-session memory decay is an evidence-use failure",
+      "slug": "cross-session-memory-decay-is-an-evidence-use-failure",
+      "inputs": [
+        "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+        "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.17328",
+        "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+        "https://langwatch.ai/research/finding-the-optimal-context-window",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://mk0r.com/t/multi-agent-coordination-drift",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-21T05:12:51Z",
+      "updated_at": "2026-12-21T05:12:51Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/cross-session-memory-decay-is-an-evidence-use-failure.md"
     }
   ],
   "edges": [
@@ -57757,6 +57810,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-compaction-problem",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-compaction-problem",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-writing-effective-tools-for-ai-agents",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-evaluation-must-measure-more-than-accuracy",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -59695,6 +59818,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-measuring-the-self-reported-impact-of-early-2026-ai-on-technical-worker-productivity",
       "target": "raw-measuring-the-self-reported-impact-of-early-2026-ai-on-technical-worker-productivity"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+      "target": "raw-memtrace-probing-what-final-accuracy-misses-in-long-term-memory"
     },
     {
       "type": "SUMMARIZES",
@@ -63896,6 +64024,16 @@
       "type": "SYNTHESIZES",
       "source": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
       "target": "blind-panels-hide-names-not-self-preference-bias"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cross-session-memory-decay-is-an-evidence-use-failure",
+      "target": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cross-session-memory-decay-is-an-evidence-use-failure",
+      "target": "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions"
     },
     {
       "type": "SYNTHESIZES",
@@ -70076,71 +70214,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
-      "target": "tool-errors",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
-      "target": "tool-errors",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
-      "target": "tool-errors",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-compaction-problem",
-      "target": "tool-definitions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-compaction-problem",
-      "target": "tool-errors",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-writing-effective-tools-for-ai-agents",
-      "target": "tool-errors",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
-      "target": "tool-errors",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "checkpoints-keep-the-session-whole-instruments-catch-drift",
-      "target": "tool-errors",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
-      "target": "tool-errors",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-evaluation-must-measure-more-than-accuracy",
-      "target": "tool-errors",
+      "source": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+      "target": "long-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
