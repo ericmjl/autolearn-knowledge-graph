@@ -38015,6 +38015,61 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/cross-session-memory-decay-is-an-evidence-use-failure.md"
+    },
+    {
+      "id": "raw-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "type": "RawArticle",
+      "label": "Policy-Graded Evaluation of Coding Agents \u2014 AgentPatterns.ai",
+      "title": "Policy-Graded Evaluation of Coding Agents \u2014 AgentPatterns.ai",
+      "url": "https://agentpatterns.ai/verification/policy-graded-agent-evaluation/",
+      "hash_sha256": "7a41f24ac7dc37b0",
+      "fetched_at": "2026-12-21T06:03:40Z",
+      "fetch_status": "ok",
+      "domain": "agentpatterns.ai",
+      "path": "raw/policy-graded-evaluation-of-coding-agents-agentpatterns-ai.md",
+      "created_at": "2026-12-21T06:16:56Z"
+    },
+    {
+      "id": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "type": "SourceNote",
+      "label": "Notes on: Policy-Graded Evaluation of Coding Agents \u2014 AgentPatterns.ai",
+      "title": "Notes on: Policy-Graded Evaluation of Coding Agents \u2014 AgentPatterns.ai",
+      "raw": "policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "url": "https://agentpatterns.ai/verification/policy-graded-agent-evaluation/",
+      "created_at": "2026-12-21T06:04:47Z",
+      "updated_at": "2026-12-21T06:04:47Z",
+      "path": "source-notes/notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai.md"
+    },
+    {
+      "id": "run-the-reference-solution-replay-before-any-agent-executes",
+      "type": "EvergreenNote",
+      "label": "Run the reference-solution replay before any agent executes",
+      "title": "Run the reference-solution replay before any agent executes",
+      "slug": "run-the-reference-solution-replay-before-any-agent-executes",
+      "inputs": [
+        "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+        "two-config-files-make-sandboxed-cyber-evals-reproducible",
+        "solvability-verification-gates-a-configured-eval-from-a-trusted-result"
+      ],
+      "provenance_urls": [
+        "https://agentpatterns.ai/verification/policy-graded-agent-evaluation/",
+        "https://www.aisi.gov.uk/blog/inspect-cyber",
+        "https://simonwillison.net/2026/Aug/5/incident-report/",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://inspect.cyber.aisi.org.uk/configuration-validation.html"
+      ],
+      "created_at": "2026-12-21T06:12:59Z",
+      "updated_at": "2026-12-21T06:12:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/run-the-reference-solution-replay-before-any-agent-executes.md"
     }
   ],
   "edges": [
@@ -57880,6 +57935,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -60118,6 +60180,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-performance-drift-in-agent-systems",
       "target": "raw-performance-drift-in-agent-systems"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "target": "raw-policy-graded-evaluation-of-coding-agents-agentpatterns-ai"
     },
     {
       "type": "SUMMARIZES",
@@ -68163,6 +68230,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "run-the-reference-solution-replay-before-any-agent-executes",
+      "target": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "run-the-reference-solution-replay-before-any-agent-executes",
+      "target": "two-config-files-make-sandboxed-cyber-evals-reproducible"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "run-the-reference-solution-replay-before-any-agent-executes",
+      "target": "solvability-verification-gates-a-configured-eval-from-a-trusted-result"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "runtime-action-chain-correlation-catches-intent-drift-per-event-scoring-misses",
       "target": "notes-on-detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data-armo"
     },
@@ -70214,8 +70296,50 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
-      "target": "long-context",
+      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "target": "agent-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "run-the-reference-solution-replay-before-any-agent-executes",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "run-the-reference-solution-replay-before-any-agent-executes",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

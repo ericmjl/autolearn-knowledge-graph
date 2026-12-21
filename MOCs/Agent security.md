@@ -222,6 +222,7 @@
 - [[standing-rules-must-live-in-files-re-injected-after-compaction|Standing rules must live in files re-injected after compaction]]
 - [[linear-probes-read-the-plan-before-the-suppress|Linear probes read the plan before the suppress]]
 - [[checkpoints-keep-the-session-whole-instruments-catch-drift|Checkpoints keep the session whole, instruments catch drift]]
+- [[run-the-reference-solution-replay-before-any-agent-executes|Run the reference-solution replay before any agent executes]]
 
 ## Open questions
 
