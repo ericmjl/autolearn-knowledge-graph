@@ -1,0 +1,118 @@
+{
+ "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f1df06faa61f5eee",
+ "extracted_at": "2026-12-21T10:16:57-05:00",
+ "prompt_tokens": 1544,
+ "completion_tokens": 4435,
+ "reasoning_tokens": 3569,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 98.0,
+ "completion_tokens_all": 4435,
+ "entities": [
+  {
+   "name": "evasion rate",
+   "type": "Metric",
+   "quote": "A monitor's evasion rate is only meaningful when it is measured against a held-out monitor"
+  },
+  {
+   "name": "held-out monitor",
+   "type": "Concept",
+   "quote": "The held-out monitor is queried once, after the search, with no feedback into the attacker's loop."
+  },
+  {
+   "name": "proxy",
+   "type": "Concept",
+   "quote": "attacks optimized against a proxy transfer only partially"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "an LLM attacker edits a real Claude Code or Codex transcript"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "an LLM attacker edits a real Claude Code or Codex transcript"
+  },
+  {
+   "name": "Gemini 3.1 Pro",
+   "type": "Tool",
+   "quote": "The tuned prompt moved Gemini 3.1 Pro's ROC AUC from 0.90 to 0.94"
+  },
+  {
+   "name": "Opus 4.8",
+   "type": "Tool",
+   "quote": "Attacks found against Gemini 3.1 Pro evaded Opus 4.8 in 6 of 17 cases"
+  },
+  {
+   "name": "ROC AUC",
+   "type": "Metric",
+   "quote": "The tuned prompt moved Gemini 3.1 Pro's ROC AUC from 0.90 to 0.94"
+  },
+  {
+   "name": "human validity check",
+   "type": "Concept",
+   "quote": "the fraction of those evasions that survive a human validity check"
+  },
+  {
+   "name": "partial transfer",
+   "type": "Concept",
+   "quote": "The partial transfer between proxies sharpens the risk."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Gemini 3.1 Pro",
+   "relation": "measured_by",
+   "target": "ROC AUC",
+   "quote": "The tuned prompt moved Gemini 3.1 Pro's ROC AUC from 0.90 to 0.94",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports Gemini 3.1 Pro's ROC AUC changing."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "quote": "an LLM attacker edits a real Claude Code or Codex transcript",
+   "verifier": "supported",
+   "verifier_reason": "Claude Code and Codex are presented as alternatives (\"or\")."
+  },
+  {
+   "source": "Gemini 3.1 Pro",
+   "relation": "contrasts_with",
+   "target": "Opus 4.8",
+   "quote": "Attacks found against Gemini 3.1 Pro evaded Opus 4.8 in 6 of 17 cases, attacks found against Opus 4.8 evaded Gemini 3.1 Pro in 3 of 8 cases",
+   "verifier": "supported",
+   "verifier_reason": "Attacks against each are set against the other in evasion counts."
+  },
+  {
+   "source": "proxy",
+   "relation": "contrasts_with",
+   "target": "held-out monitor",
+   "quote": "A monitor's evasion rate is only meaningful when it is measured against a held-out monitor the attacker never touched, because attacks optimized against a proxy transfer only partially.",
+   "verifier": "supported",
+   "verifier_reason": "Proxy-optimized attacks are contrasted with held-out monitor measurement."
+  },
+  {
+   "source": "evasion rate",
+   "relation": "measured_by",
+   "target": "held-out monitor",
+   "quote": "A monitor's evasion rate is only meaningful when it is measured against a held-out monitor",
+   "verifier": "supported",
+   "verifier_reason": "Quote states evasion rate is measured against a held-out monitor."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

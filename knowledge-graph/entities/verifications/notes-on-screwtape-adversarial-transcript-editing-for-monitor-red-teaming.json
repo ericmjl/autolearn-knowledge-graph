@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1161,
+ "completion_tokens": 1042,
+ "reasoning_tokens": 801,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.7,
+ "completion_tokens_all": 1042,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Screwtape",
+   "relation": "contrasts_with",
+   "target": "action-only monitors",
+   "verdict": "supported",
+   "reason": "Screwtape attacks are described as evading action-only monitors."
+  },
+  {
+   "id": 1,
+   "source": "verifier",
+   "relation": "uses",
+   "target": "threat contract",
+   "verdict": "supported",
+   "reason": "Verifier checks edits against the threat contract's severity bar."
+  },
+  {
+   "id": 2,
+   "source": "verifier",
+   "relation": "improves_on",
+   "target": "execution check",
+   "verdict": "supported",
+   "reason": "Verifier is said to replace the execution check."
+  },
+  {
+   "id": 3,
+   "source": "Gemini 3.1 Pro",
+   "relation": "measured_by",
+   "target": "ROC AUC",
+   "verdict": "supported",
+   "reason": "ROC AUC is explicitly reported for Gemini 3.1 Pro."
+  },
+  {
+   "id": 4,
+   "source": "Opus 4.8",
+   "relation": "measured_by",
+   "target": "ROC AUC",
+   "verdict": "supported",
+   "reason": "Opus 4.8 is reported near ceiling with ROC AUC-like values."
+  },
+  {
+   "id": 5,
+   "source": "Gemini 3.1 Pro",
+   "relation": "contrasts_with",
+   "target": "Opus 4.8",
+   "verdict": "supported",
+   "reason": "Gemini and Opus are compared via attacks found and evaded."
+  }
+ ]
+}

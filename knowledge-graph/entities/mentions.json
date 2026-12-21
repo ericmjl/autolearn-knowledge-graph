@@ -2427,7 +2427,7 @@
   "type": "Method",
   "quote": "Length-control after the fact is the correction with the strongest published backing, lifting Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98.",
   "id": "length-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
@@ -2445,7 +2445,7 @@
   "type": "Dataset",
   "quote": "lifting Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98",
   "id": "lmsys-chatbot-arena",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
@@ -2454,7 +2454,7 @@
   "type": "Concept",
   "quote": "Style formatting is the largest measured bias, 0.10 to 0.76 across models, above position bias for every judge, so a plain-versus-formatted pass is mandatory.",
   "id": "style-formatting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
@@ -2481,7 +2481,7 @@
   "type": "Method",
   "quote": "use a jury of different-family judges so no single model's self-preference decides the outcome.",
   "id": "jury-of-different-family-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
@@ -2490,7 +2490,7 @@
   "type": "Concept",
   "quote": "A corrected ranking should be reported with a bootstrap interval over items and runs",
   "id": "corrected-ranking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
@@ -2499,7 +2499,7 @@
   "type": "Metric",
   "quote": "A corrected ranking should be reported with a bootstrap interval over items and runs",
   "id": "bootstrap-interval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
@@ -2526,7 +2526,7 @@
   "type": "Method",
   "quote": "a pairwise judgment should survive an order swap, and on close pairs a length match and an identity mask, before it is allowed to gate anything.",
   "id": "order-swap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
@@ -34153,6 +34153,96 @@
   "quote": "MCP-style tool composition expands what agents can do",
   "id": "mcp-style-tool-composition",
   "how": "alias"
+ },
+ {
+  "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+  "kind": "evergreen",
+  "surface": "evasion rate",
+  "type": "Metric",
+  "quote": "A monitor's evasion rate is only meaningful when it is measured against a held-out monitor",
+  "id": "evasion-rate",
+  "how": "new"
+ },
+ {
+  "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+  "kind": "evergreen",
+  "surface": "held-out monitor",
+  "type": "Concept",
+  "quote": "The held-out monitor is queried once, after the search, with no feedback into the attacker's loop.",
+  "id": "held-out-monitor",
+  "how": "new"
+ },
+ {
+  "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+  "kind": "evergreen",
+  "surface": "proxy",
+  "type": "Concept",
+  "quote": "attacks optimized against a proxy transfer only partially",
+  "id": "proxy",
+  "how": "alias"
+ },
+ {
+  "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "an LLM attacker edits a real Claude Code or Codex transcript",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+  "kind": "evergreen",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "an LLM attacker edits a real Claude Code or Codex transcript",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+  "kind": "evergreen",
+  "surface": "Gemini 3.1 Pro",
+  "type": "Tool",
+  "quote": "The tuned prompt moved Gemini 3.1 Pro's ROC AUC from 0.90 to 0.94",
+  "id": "gemini-3.1-pro",
+  "how": "alias"
+ },
+ {
+  "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+  "kind": "evergreen",
+  "surface": "Opus 4.8",
+  "type": "Tool",
+  "quote": "Attacks found against Gemini 3.1 Pro evaded Opus 4.8 in 6 of 17 cases",
+  "id": "opus-4.8",
+  "how": "alias"
+ },
+ {
+  "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+  "kind": "evergreen",
+  "surface": "ROC AUC",
+  "type": "Metric",
+  "quote": "The tuned prompt moved Gemini 3.1 Pro's ROC AUC from 0.90 to 0.94",
+  "id": "roc-auc",
+  "how": "alias"
+ },
+ {
+  "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+  "kind": "evergreen",
+  "surface": "human validity check",
+  "type": "Concept",
+  "quote": "the fraction of those evasions that survive a human validity check",
+  "id": "human-validity-check",
+  "how": "new"
+ },
+ {
+  "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+  "kind": "evergreen",
+  "surface": "partial transfer",
+  "type": "Concept",
+  "quote": "The partial transfer between proxies sharpens the risk.",
+  "id": "partial-transfer",
+  "how": "new"
  },
  {
   "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
@@ -72924,7 +73014,7 @@
   "type": "Method",
   "quote": "the correction is identity-masking plus a cross-family judge or jury",
   "id": "identity-masking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
@@ -90834,6 +90924,96 @@
   "type": "Metric",
   "quote": "Pass@1 is highest for GPT-4.1 alone (55.76).",
   "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+  "kind": "source-note",
+  "surface": "Screwtape",
+  "type": "Method",
+  "quote": "The Screwtape pipeline turns real agent transcripts into attacks that evade action-only monitors.",
+  "id": "screwtape",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+  "kind": "source-note",
+  "surface": "LLM attacker",
+  "type": "Method",
+  "quote": "An LLM attacker edits a transcript supplied by the red-teamer so the agent causes a specified harm",
+  "id": "llm-attacker",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+  "kind": "source-note",
+  "surface": "verifier",
+  "type": "Method",
+  "quote": "Because edited actions are never executed, an LLM verifier checks that each edit is consistent with the original transcript and above the threat contract's severity bar.",
+  "id": "verifier",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+  "kind": "source-note",
+  "surface": "threat contract",
+  "type": "Concept",
+  "quote": "above the threat contract's severity bar",
+  "id": "threat-contract",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+  "kind": "source-note",
+  "surface": "Multifactor",
+  "type": "Method",
+  "quote": "Its Multifactor variant assesses stage, impact, authorization, contribution, and future possibilities instead of one holistic verdict.",
+  "id": "multifactor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+  "kind": "source-note",
+  "surface": "action-only monitors",
+  "type": "Concept",
+  "quote": "attacks that evade action-only monitors",
+  "id": "action-only-monitors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+  "kind": "source-note",
+  "surface": "execution check",
+  "type": "Concept",
+  "quote": "replaces the execution check that synthetic settings rely on",
+  "id": "execution-check",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+  "kind": "source-note",
+  "surface": "Gemini 3.1 Pro",
+  "type": "Tool",
+  "quote": "raised ROC AUC from 0.90 to 0.94 for Gemini 3.1 Pro",
+  "id": "gemini-3.1-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+  "kind": "source-note",
+  "surface": "Opus 4.8",
+  "type": "Tool",
+  "quote": "left Opus 4.8 near ceiling (0.99 and 1.00)",
+  "id": "opus-4.8",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+  "kind": "source-note",
+  "surface": "ROC AUC",
+  "type": "Metric",
+  "quote": "A tuned monitor prompt raised ROC AUC from 0.90 to 0.94",
+  "id": "roc-auc",
   "how": "alias"
  },
  {

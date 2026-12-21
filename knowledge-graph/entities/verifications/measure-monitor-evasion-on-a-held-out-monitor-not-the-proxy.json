@@ -1,0 +1,54 @@
+{
+ "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1073,
+ "completion_tokens": 863,
+ "reasoning_tokens": 654,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.6,
+ "completion_tokens_all": 863,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Gemini 3.1 Pro",
+   "relation": "measured_by",
+   "target": "ROC AUC",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports Gemini 3.1 Pro's ROC AUC changing."
+  },
+  {
+   "id": 1,
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Claude Code and Codex are presented as alternatives (\"or\")."
+  },
+  {
+   "id": 2,
+   "source": "Gemini 3.1 Pro",
+   "relation": "contrasts_with",
+   "target": "Opus 4.8",
+   "verdict": "supported",
+   "reason": "Attacks against each are set against the other in evasion counts."
+  },
+  {
+   "id": 3,
+   "source": "proxy",
+   "relation": "contrasts_with",
+   "target": "held-out monitor",
+   "verdict": "supported",
+   "reason": "Proxy-optimized attacks are contrasted with held-out monitor measurement."
+  },
+  {
+   "id": 4,
+   "source": "evasion rate",
+   "relation": "measured_by",
+   "target": "held-out monitor",
+   "verdict": "supported",
+   "reason": "Quote states evasion rate is measured against a held-out monitor."
+  }
+ ]
+}

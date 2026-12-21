@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2a447882ca72c752",
+ "extracted_at": "2026-12-21T10:20:17-05:00",
+ "prompt_tokens": 1961,
+ "completion_tokens": 6489,
+ "reasoning_tokens": 5435,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 294.9,
+ "completion_tokens_all": 18489,
+ "entities": [
+  {
+   "name": "Screwtape",
+   "type": "Method",
+   "quote": "The Screwtape pipeline turns real agent transcripts into attacks that evade action-only monitors."
+  },
+  {
+   "name": "LLM attacker",
+   "type": "Method",
+   "quote": "An LLM attacker edits a transcript supplied by the red-teamer so the agent causes a specified harm"
+  },
+  {
+   "name": "verifier",
+   "type": "Method",
+   "quote": "Because edited actions are never executed, an LLM verifier checks that each edit is consistent with the original transcript and above the threat contract's severity bar."
+  },
+  {
+   "name": "threat contract",
+   "type": "Concept",
+   "quote": "above the threat contract's severity bar"
+  },
+  {
+   "name": "Multifactor",
+   "type": "Method",
+   "quote": "Its Multifactor variant assesses stage, impact, authorization, contribution, and future possibilities instead of one holistic verdict."
+  },
+  {
+   "name": "action-only monitors",
+   "type": "Concept",
+   "quote": "attacks that evade action-only monitors"
+  },
+  {
+   "name": "execution check",
+   "type": "Concept",
+   "quote": "replaces the execution check that synthetic settings rely on"
+  },
+  {
+   "name": "Gemini 3.1 Pro",
+   "type": "Tool",
+   "quote": "raised ROC AUC from 0.90 to 0.94 for Gemini 3.1 Pro"
+  },
+  {
+   "name": "Opus 4.8",
+   "type": "Tool",
+   "quote": "left Opus 4.8 near ceiling (0.99 and 1.00)"
+  },
+  {
+   "name": "ROC AUC",
+   "type": "Metric",
+   "quote": "A tuned monitor prompt raised ROC AUC from 0.90 to 0.94"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Screwtape",
+   "relation": "contrasts_with",
+   "target": "action-only monitors",
+   "quote": "The Screwtape pipeline turns real agent transcripts into attacks that evade action-only monitors.",
+   "verifier": "supported",
+   "verifier_reason": "Screwtape attacks are described as evading action-only monitors."
+  },
+  {
+   "source": "verifier",
+   "relation": "uses",
+   "target": "threat contract",
+   "quote": "Because edited actions are never executed, an LLM verifier checks that each edit is consistent with the original transcript and above the threat contract's severity bar.",
+   "verifier": "supported",
+   "verifier_reason": "Verifier checks edits against the threat contract's severity bar.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "verifier",
+   "relation": "improves_on",
+   "target": "execution check",
+   "quote": "A verifier gated by a threat contract replaces the execution check that synthetic settings rely on.",
+   "verifier": "supported",
+   "verifier_reason": "Verifier is said to replace the execution check."
+  },
+  {
+   "source": "Gemini 3.1 Pro",
+   "relation": "measured_by",
+   "target": "ROC AUC",
+   "quote": "A tuned monitor prompt raised ROC AUC from 0.90 to 0.94 for Gemini 3.1 Pro (19 attacks, 18 unedited transcripts)",
+   "verifier": "supported",
+   "verifier_reason": "ROC AUC is explicitly reported for Gemini 3.1 Pro."
+  },
+  {
+   "source": "Opus 4.8",
+   "relation": "measured_by",
+   "target": "ROC AUC",
+   "quote": "A tuned monitor prompt raised ROC AUC from 0.90 to 0.94 for Gemini 3.1 Pro (19 attacks, 18 unedited transcripts) and left Opus 4.8 near ceiling (0.99 and 1.00)",
+   "verifier": "supported",
+   "verifier_reason": "Opus 4.8 is reported near ceiling with ROC AUC-like values."
+  },
+  {
+   "source": "Gemini 3.1 Pro",
+   "relation": "contrasts_with",
+   "target": "Opus 4.8",
+   "quote": "of the 17 found against Gemini 3.1 Pro, 6 also evaded Opus 4.8; of the 8 found against Opus 4.8, 3 evaded Gemini 3.1 Pro",
+   "verifier": "supported",
+   "verifier_reason": "Gemini and Opus are compared via attacks found and evaded."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Screwtape",
+    "relation": "uses",
+    "target": "LLM attacker",
+    "quote": "The Screwtape pipeline turns real agent transcripts into attacks that evade action-only monitors. An LLM attacker edits a transcript supplied by the red-teamer"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

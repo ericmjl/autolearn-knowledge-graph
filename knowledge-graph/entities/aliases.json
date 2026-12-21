@@ -20306,7 +20306,9 @@
   "roc-auc": {
    "name": "ROC-AUC",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "ROC AUC"
+   ],
    "status": "auto"
   },
   "nli-model": {
@@ -53668,6 +53670,66 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "evasion-rate": {
+   "name": "evasion rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-monitor": {
+   "name": "held-out monitor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-validity-check": {
+   "name": "human validity check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "partial-transfer": {
+   "name": "partial transfer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "screwtape": {
+   "name": "Screwtape",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-attacker": {
+   "name": "LLM attacker",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "threat-contract": {
+   "name": "threat contract",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multifactor": {
+   "name": "Multifactor",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-only-monitors": {
+   "name": "action-only monitors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "execution-check": {
+   "name": "execution check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -81313,6 +81375,56 @@
    "string": 0.765,
    "cosine": 0.804,
    "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evasion rate",
+   "b": "Admission rate",
+   "b_id": "admission-rate",
+   "string": 0.769,
+   "cosine": 0.688,
+   "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out monitor",
+   "b": "fixed CoT monitors",
+   "b_id": "fixed-cot-monitors",
+   "string": 0.788,
+   "cosine": 0.661,
+   "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "threat contract",
+   "b": "fixture contract",
+   "b_id": "fixture-contract",
+   "string": 0.774,
+   "cosine": 0.753,
+   "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "action-only monitors",
+   "b": "action-only monitoring",
+   "b_id": "action-only-monitoring",
+   "string": 0.927,
+   "cosine": 0.879,
+   "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "execution check",
+   "b": "execution traces",
+   "b_id": "execution-traces",
+   "string": 0.8,
+   "cosine": 0.861,
+   "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
