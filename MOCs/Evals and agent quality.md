@@ -650,6 +650,7 @@
 - [[two-axis-tamper-audit-holds-the-self-improving-harness-honest|Two-axis tamper audit holds the self-improving harness honest]]
 - [[benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints|Benchmark health is the discovery-to-fix loop, not a count of complaints]]
 - [[a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit|A weekly drift cron is the standing floor for a judge audit]]
+- [[escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution|Escalation bands re-derive from live long-tail traffic, not the benchmark distribution]]
 
 ## Open questions
 

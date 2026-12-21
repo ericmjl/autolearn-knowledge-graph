@@ -37783,6 +37783,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit.md"
+    },
+    {
+      "id": "raw-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+      "type": "RawArticle",
+      "label": "Your Model Router Was Trained on Your Eval Set, Not Your Traffic - TianPan.co",
+      "title": "Your Model Router Was Trained on Your Eval Set, Not Your Traffic - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/04/27/model-router-eval-traffic-mismatch-open-loop",
+      "hash_sha256": "c0e6a14dce476862",
+      "fetched_at": "2026-12-21T02:02:12Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co.md",
+      "created_at": "2026-12-21T02:13:29Z"
+    },
+    {
+      "id": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+      "type": "SourceNote",
+      "label": "Notes on: Your Model Router Was Trained on Your Eval Set, Not Your Traffic - TianPan.co",
+      "title": "Notes on: Your Model Router Was Trained on Your Eval Set, Not Your Traffic - TianPan.co",
+      "raw": "your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+      "url": "https://tianpan.co/blog/2026/04/27/model-router-eval-traffic-mismatch-open-loop",
+      "created_at": "2026-12-21T02:03:15Z",
+      "updated_at": "2026-12-21T02:03:15Z",
+      "path": "source-notes/notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co.md"
+    },
+    {
+      "id": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+      "type": "EvergreenNote",
+      "label": "Escalation bands re-derive from live long-tail traffic, not the benchmark distribution",
+      "title": "Escalation bands re-derive from live long-tail traffic, not the benchmark distribution",
+      "slug": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+      "inputs": [
+        "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+        "escalation-thresholds-come-from-measured-error-rates-per-score-band"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026/04/27/model-router-eval-traffic-mismatch-open-loop",
+        "https://openrouter.ai/blog/insights/confidence-thresholds-for-model-escalation-routing/",
+        "https://trueiq.si/guides/llm-judge-model",
+        "https://eugeneyan.com/writing/evals/",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-21T02:09:58Z",
+      "updated_at": "2026-12-21T02:09:58Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution.md"
     }
   ],
   "edges": [
@@ -57515,6 +57565,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -60856,6 +60913,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+      "target": "raw-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
       "target": "raw-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
     },
@@ -64065,6 +64127,16 @@
       "type": "SYNTHESIZES",
       "source": "escalation-bands-must-report-risk-coverage-segment-by-consequence-and-re-derive-on-change",
       "target": "escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+      "target": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+      "target": "escalation-thresholds-come-from-measured-error-rates-per-score-band"
     },
     {
       "type": "SYNTHESIZES",
@@ -69784,8 +69856,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+      "source": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
       "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+      "target": "inference-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

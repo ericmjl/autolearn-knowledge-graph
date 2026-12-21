@@ -355,6 +355,7 @@
 - [[drift-evidence-not-the-calendar-triggers-the-gold-set-refresh|Drift evidence, not the calendar, triggers the gold set refresh]]
 - [[two-axis-tamper-audit-holds-the-self-improving-harness-honest|Two-axis tamper audit holds the self-improving harness honest]]
 - [[a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit|A weekly drift cron is the standing floor for a judge audit]]
+- [[escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution|Escalation bands re-derive from live long-tail traffic, not the benchmark distribution]]
 
 ## Open questions
 
