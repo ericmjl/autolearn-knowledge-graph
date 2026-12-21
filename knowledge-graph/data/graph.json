@@ -38368,6 +38368,88 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10.md"
+    },
+    {
+      "id": "retrieval-metrics",
+      "type": "Concept",
+      "label": "Retrieval Metrics",
+      "created_at": "2026-12-21T13:19:08.758210Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+        "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
+        "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+        "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+        "notes-on-rag-knowledge-base-freshness-the-staleness-problem-teams-solve-last-tianpan-co",
+        "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+        "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+        "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics"
+      ]
+    },
+    {
+      "id": "golden-eval",
+      "type": "Concept",
+      "label": "Golden Eval",
+      "created_at": "2026-12-21T13:19:08.758210Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "four-rot-modes-hide-underneath-the-green",
+        "notes-on-building-a-golden-eval-dataset-from-production-traffic",
+        "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+        "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+        "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+        "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+        "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+        "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f"
+      ]
+    },
+    {
+      "id": "raw-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+      "type": "RawArticle",
+      "label": "How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders",
+      "title": "How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders",
+      "url": "https://10decoders.com/blog/how-to-evaluate-your-enterprise-rag-pipeline-5-quality-checks",
+      "hash_sha256": "79541c92097d7f45",
+      "fetched_at": "2026-12-21T13:02:19Z",
+      "fetch_status": "ok",
+      "domain": "10decoders.com",
+      "path": "raw/how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval.md",
+      "created_at": "2026-12-21T13:19:08Z"
+    },
+    {
+      "id": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+      "type": "SourceNote",
+      "label": "Notes on: How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders",
+      "title": "Notes on: How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders",
+      "raw": "how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+      "url": "https://10decoders.com/blog/how-to-evaluate-your-enterprise-rag-pipeline-5-quality-checks",
+      "created_at": "2026-12-21T13:03:26Z",
+      "updated_at": "2026-12-21T13:03:26Z",
+      "path": "source-notes/notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval.md"
+    },
+    {
+      "id": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+      "type": "EvergreenNote",
+      "label": "A stale holdout is invisible until a monthly refresh re-anchors it",
+      "title": "A stale holdout is invisible until a monthly refresh re-anchors it",
+      "slug": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+      "inputs": [
+        "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+        "product-specific-evals-beat-generic-benchmarks"
+      ],
+      "provenance_urls": [
+        "https://10decoders.com/blog/how-to-evaluate-your-enterprise-rag-pipeline-5-quality-checks",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-21T13:15:26Z",
+      "updated_at": "2026-12-21T13:15:26Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it.md"
     }
   ],
   "edges": [
@@ -58324,6 +58406,104 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+      "target": "where-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "product-specific-evals-beat-generic-benchmarks",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "simple-benchmark-scores-overstate-real-world-agent-reliability",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -59782,6 +59962,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse",
       "target": "raw-how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+      "target": "raw-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval"
     },
     {
       "type": "SUMMARIZES",
@@ -62502,6 +62687,16 @@
       "target": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
       "why": "Note A explicitly builds on the focused-decomposition note\u2019s measurement-gated escalation rule and adds a concrete folding procedure and boundary criterion.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+      "target": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+      "target": "product-specific-evals-beat-generic-benchmarks"
     },
     {
       "type": "SYNTHESIZES",
@@ -70773,99 +70968,176 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
-      "target": "agent-benchmarks",
+      "source": "notes-on-building-a-golden-eval-dataset-from-production-traffic",
+      "target": "golden-eval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
-      "target": "agent-benchmarks",
+      "source": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
+      "target": "golden-eval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
-      "target": "overfitting",
+      "source": "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
+      "target": "retrieval-metrics",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
-      "target": "where-agents",
+      "source": "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+      "target": "golden-eval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
-      "target": "coding-agents",
+      "source": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+      "target": "golden-eval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
-      "target": "agent-benchmarks",
+      "source": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+      "target": "retrieval-quality",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
-      "target": "agent-benchmarks",
+      "source": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
-      "target": "agent-benchmarks",
+      "source": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+      "target": "holdout-sets",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
-      "target": "agent-benchmarks",
+      "source": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
-      "target": "agent-benchmarks",
+      "source": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
-      "target": "coding-agents",
+      "source": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+      "target": "golden-eval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
-      "target": "agent-benchmarks",
+      "source": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+      "target": "retrieval-metrics",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "product-specific-evals-beat-generic-benchmarks",
-      "target": "agent-benchmarks",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "retrieval-metrics",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "simple-benchmark-scores-overstate-real-world-agent-reliability",
-      "target": "agent-benchmarks",
+      "source": "notes-on-rag-knowledge-base-freshness-the-staleness-problem-teams-solve-last-tianpan-co",
+      "target": "retrieval-metrics",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+      "target": "golden-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f",
+      "target": "golden-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+      "target": "retrieval-metrics",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+      "target": "retrieval-metrics",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+      "target": "retrieval-metrics",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+      "target": "generic-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "four-rot-modes-hide-underneath-the-green",
+      "target": "golden-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics",
+      "target": "retrieval-metrics",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

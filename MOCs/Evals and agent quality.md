@@ -319,6 +319,7 @@
 - [[notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl|Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL]]
 - [[notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action|DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds]]
 - [[notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with|Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack]]
+- [[notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval|How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders]]
 
 ## Notes
 
@@ -660,6 +661,7 @@
 - [[coupled-consensus-turns-disagreement-into-a-verification-signal|Coupled consensus turns disagreement into a verification signal]]
 - [[error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification|Error coherence, not error rate, gates whether majority vote replaces verification]]
 - [[benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10|BenchJack patches agent benchmarks from near 100% hackable to under 10%]]
+- [[a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it|A stale holdout is invisible until a monthly refresh re-anchors it]]
 
 ## Open questions
 

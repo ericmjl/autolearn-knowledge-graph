@@ -80,6 +80,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-google-researchers-improve-rag-with-sufficient-context-signal|Google Researchers Improve RAG With "Sufficient Context" Signal]]
 - [[notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co|Stale Retrieval: The Data Quality Problem Your RAG Pipeline Is Hiding - TianPan.co]]
 - [[notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory|MemTrace: Probing What Final Accuracy Misses in Long-Term Memory]]
+- [[notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval|How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders]]
 
 ## Notes
 
