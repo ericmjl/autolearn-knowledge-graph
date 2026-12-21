@@ -1,0 +1,46 @@
+{
+ "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1031,
+ "completion_tokens": 861,
+ "reasoning_tokens": 702,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.3,
+ "completion_tokens_all": 861,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "D-study",
+   "relation": "measured_by",
+   "target": "standard error",
+   "verdict": "co_mention",
+   "reason": "D-study projects standard error; it is not measured by it."
+  },
+  {
+   "id": 1,
+   "source": "D-study",
+   "relation": "contrasts_with",
+   "target": "retry loop",
+   "verdict": "supported",
+   "reason": "Quote sets D-study against retry loop as alternatives."
+  },
+  {
+   "id": 2,
+   "source": "quarantine and attribution",
+   "relation": "uses",
+   "target": "D-study",
+   "verdict": "supported",
+   "reason": "Discipline scales to plan and lets a D-study decide budget."
+  },
+  {
+   "id": 3,
+   "source": "quarantine and attribution",
+   "relation": "uses",
+   "target": "pilot",
+   "verdict": "supported",
+   "reason": "Quarantine/attribute step includes running a small pilot."
+  }
+ ]
+}

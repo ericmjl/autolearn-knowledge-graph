@@ -30502,7 +30502,9 @@
   "standard-errors": {
    "name": "standard errors",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "standard error"
+   ],
    "status": "auto"
   },
   "promotion": {
@@ -54068,6 +54070,84 @@
   "authenticated-tenant-ids": {
    "name": "authenticated tenant IDs",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-variance": {
+   "name": "Judge variance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "crossed-random-effects-linear-mixed-model": {
+   "name": "crossed-random-effects linear mixed model",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "d-study": {
+   "name": "D-study",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ailuminate-demo": {
+   "name": "AILuminate demo",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "greedy-decoding": {
+   "name": "greedy decoding",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chain-of-thought-decoding": {
+   "name": "chain-of-thought decoding",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "item-by-judge-interaction": {
+   "name": "item-by-judge interaction",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-main-effects": {
+   "name": "judge main effects",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rmse": {
+   "name": "RMSE",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "icc": {
+   "name": "ICC(k=9)",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-majority-vote-labels": {
+   "name": "human majority-vote labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arbitrary-single-configuration-pipelines": {
+   "name": "arbitrary single-configuration pipelines",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking": {
+   "name": "Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking",
+   "type": "Paper",
    "aliases": [],
    "status": "auto"
   }
@@ -81985,6 +82065,16 @@
    "string": 0.765,
    "cosine": 0.813,
    "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "chain-of-thought decoding",
+   "b": "chain-of-thought reasoning",
+   "b_id": "chain-of-thought-reasoning",
+   "string": 0.863,
+   "cosine": 0.894,
+   "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

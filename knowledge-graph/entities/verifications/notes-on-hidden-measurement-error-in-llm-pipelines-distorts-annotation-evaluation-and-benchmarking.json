@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1029,
+ "completion_tokens": 1251,
+ "reasoning_tokens": 1061,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.4,
+ "completion_tokens_all": 1251,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "TEE",
+   "relation": "uses",
+   "target": "D-study",
+   "verdict": "supported",
+   "reason": "Quote says TEE projects standard errors under proposed designs with a D-study."
+  },
+  {
+   "id": 1,
+   "source": "MMLU",
+   "relation": "measured_by",
+   "target": "RMSE",
+   "verdict": "co_mention",
+   "reason": "RMSE is reported for evaluation on MMLU, not asserted as MMLU's metric."
+  },
+  {
+   "id": 2,
+   "source": "human majority-vote labels",
+   "relation": "measured_by",
+   "target": "ICC(k=9)",
+   "verdict": "co_mention",
+   "reason": "ICC(k=9)=0.85 describes 9 human raters, not the labels themselves."
+  },
+  {
+   "id": 3,
+   "source": "D-study",
+   "relation": "improves_on",
+   "target": "arbitrary single-configuration pipelines",
+   "verdict": "supported",
+   "reason": "Quote explicitly says D-study averaging outperforms arbitrary single-configuration pipelines."
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "136d98a4b8b83e16",
+ "extracted_at": "2026-12-21T14:19:35-05:00",
+ "prompt_tokens": 1489,
+ "completion_tokens": 6621,
+ "reasoning_tokens": 5686,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 124.8,
+ "completion_tokens_all": 6621,
+ "entities": [
+  {
+   "name": "Judge variance",
+   "type": "Concept",
+   "quote": "Judge variance becomes actionable when it is decomposed into named components; temperature zero and retry loops only hide it."
+  },
+  {
+   "name": "crossed-random-effects linear mixed model",
+   "type": "Method",
+   "quote": "Per the TEE source, a crossed-random-effects linear mixed model splits the score into item, prompt, temperature, judge, and replication components"
+  },
+  {
+   "name": "D-study",
+   "type": "Method",
+   "quote": "a D-study projects the standard error of a grand mean under any proposed design"
+  },
+  {
+   "name": "AILuminate demo",
+   "type": "Dataset",
+   "quote": "In the AILuminate demo (141 items, three judges, five prompt variants), the item-by-judge interaction accounts for 43.9% of total variance"
+  },
+  {
+   "name": "greedy decoding",
+   "type": "Method",
+   "quote": "Greedy decoding masks the variance sampling at T>0 would reveal"
+  },
+  {
+   "name": "chain-of-thought decoding",
+   "type": "Method",
+   "quote": "chain-of-thought decoding compounds early token choices into a single path"
+  },
+  {
+   "name": "retry loop",
+   "type": "Method",
+   "quote": "let a D-study, not a retry loop, decide where the budget goes"
+  },
+  {
+   "name": "quarantine and attribution",
+   "type": "Concept",
+   "quote": "The quarantine-and-attribution discipline from quarantine and attribution names the per-case environment record"
+  },
+  {
+   "name": "standard error",
+   "type": "Metric",
+   "quote": "a D-study projects the standard error of a grand mean under any proposed design"
+  },
+  {
+   "name": "item-by-judge interaction",
+   "type": "Concept",
+   "quote": "the item-by-judge interaction accounts for 43.9% of total variance"
+  },
+  {
+   "name": "judge main effects",
+   "type": "Concept",
+   "quote": "73% of the exploitable variance traces to judge main effects"
+  },
+  {
+   "name": "pilot",
+   "type": "Method",
+   "quote": "A pilot of ~180 calls (N>=30, V>=2, R>=3, under $1) identifies the dominant component."
+  }
+ ],
+ "relations": [
+  {
+   "source": "D-study",
+   "relation": "contrasts_with",
+   "target": "retry loop",
+   "quote": "let a D-study, not a retry loop, decide where the budget goes",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets D-study against retry loop as alternatives."
+  },
+  {
+   "source": "quarantine and attribution",
+   "relation": "uses",
+   "target": "D-study",
+   "quote": "The quarantine-and-attribution discipline from quarantine and attribution names the per-case environment record, and per the TEE source, the discipline scales to an aggregate plan: freeze the configuration, decompose the variance, and let a D-study, not a retry loop, decide where the budget goes.",
+   "verifier": "supported",
+   "verifier_reason": "Discipline scales to plan and lets a D-study decide budget.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "quarantine and attribution",
+   "relation": "uses",
+   "target": "pilot",
+   "quote": "Quarantine and attribute first, then decompose: run a small pilot, name the variance components, and hand the decision to a D-study (see: quarantine and attribution).",
+   "verifier": "supported",
+   "verifier_reason": "Quarantine/attribute step includes running a small pilot.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "D-study",
+   "relation": "measured_by",
+   "target": "standard error",
+   "quote": "a D-study projects the standard error of a grand mean under any proposed design",
+   "verifier": "co_mention",
+   "verifier_reason": "D-study projects standard error; it is not measured by it."
+  }
+ ]
+}

@@ -31914,6 +31914,114 @@
   "how": "alias"
  },
  {
+  "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+  "kind": "evergreen",
+  "surface": "Judge variance",
+  "type": "Concept",
+  "quote": "Judge variance becomes actionable when it is decomposed into named components; temperature zero and retry loops only hide it.",
+  "id": "judge-variance",
+  "how": "new"
+ },
+ {
+  "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+  "kind": "evergreen",
+  "surface": "crossed-random-effects linear mixed model",
+  "type": "Method",
+  "quote": "Per the TEE source, a crossed-random-effects linear mixed model splits the score into item, prompt, temperature, judge, and replication components",
+  "id": "crossed-random-effects-linear-mixed-model",
+  "how": "new"
+ },
+ {
+  "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+  "kind": "evergreen",
+  "surface": "D-study",
+  "type": "Method",
+  "quote": "a D-study projects the standard error of a grand mean under any proposed design",
+  "id": "d-study",
+  "how": "new"
+ },
+ {
+  "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+  "kind": "evergreen",
+  "surface": "AILuminate demo",
+  "type": "Dataset",
+  "quote": "In the AILuminate demo (141 items, three judges, five prompt variants), the item-by-judge interaction accounts for 43.9% of total variance",
+  "id": "ailuminate-demo",
+  "how": "new"
+ },
+ {
+  "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+  "kind": "evergreen",
+  "surface": "greedy decoding",
+  "type": "Method",
+  "quote": "Greedy decoding masks the variance sampling at T>0 would reveal",
+  "id": "greedy-decoding",
+  "how": "new"
+ },
+ {
+  "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+  "kind": "evergreen",
+  "surface": "chain-of-thought decoding",
+  "type": "Method",
+  "quote": "chain-of-thought decoding compounds early token choices into a single path",
+  "id": "chain-of-thought-decoding",
+  "how": "new"
+ },
+ {
+  "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+  "kind": "evergreen",
+  "surface": "retry loop",
+  "type": "Method",
+  "quote": "let a D-study, not a retry loop, decide where the budget goes",
+  "id": "retry-loops",
+  "how": "alias"
+ },
+ {
+  "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+  "kind": "evergreen",
+  "surface": "quarantine and attribution",
+  "type": "Concept",
+  "quote": "The quarantine-and-attribution discipline from quarantine and attribution names the per-case environment record",
+  "id": "quarantine-and-attribution",
+  "how": "alias"
+ },
+ {
+  "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+  "kind": "evergreen",
+  "surface": "standard error",
+  "type": "Metric",
+  "quote": "a D-study projects the standard error of a grand mean under any proposed design",
+  "id": "standard-errors",
+  "how": "alias"
+ },
+ {
+  "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+  "kind": "evergreen",
+  "surface": "item-by-judge interaction",
+  "type": "Concept",
+  "quote": "the item-by-judge interaction accounts for 43.9% of total variance",
+  "id": "item-by-judge-interaction",
+  "how": "new"
+ },
+ {
+  "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+  "kind": "evergreen",
+  "surface": "judge main effects",
+  "type": "Concept",
+  "quote": "73% of the exploitable variance traces to judge main effects",
+  "id": "judge-main-effects",
+  "how": "new"
+ },
+ {
+  "note": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+  "kind": "evergreen",
+  "surface": "pilot",
+  "type": "Method",
+  "quote": "A pilot of ~180 calls (N>=30, V>=2, R>=3, under $1) identifies the dominant component.",
+  "id": "pilot",
+  "how": "alias"
+ },
+ {
   "note": "judges-need-recalibration-when-their-model-prompt-or-product-changes",
   "kind": "evergreen",
   "surface": "LLM judge",
@@ -65410,6 +65518,114 @@
   "quote": "the native harness wins 9",
   "id": "native-harness",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+  "kind": "source-note",
+  "surface": "TEE",
+  "type": "Concept",
+  "quote": "The paper introduces Total Evaluation Error (TEE), a framework that decomposes LLM pipeline variance into named components",
+  "id": "tee",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+  "kind": "source-note",
+  "surface": "D-study",
+  "type": "Method",
+  "quote": "projects standard errors under proposed designs with a D-study",
+  "id": "d-study",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+  "kind": "source-note",
+  "surface": "MMLU",
+  "type": "Dataset",
+  "quote": "TEE-guided budget allocation halves RMSE versus standard single-prompt evaluation on MMLU",
+  "id": "mmlu",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+  "kind": "source-note",
+  "surface": "naive confidence intervals",
+  "type": "Concept",
+  "quote": "naive confidence intervals ignore prompt, judge, and temperature sensitivity and are far too narrow",
+  "id": "naive-confidence-intervals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+  "kind": "source-note",
+  "surface": "greedy decoding",
+  "type": "Method",
+  "quote": "Greedy decoding produces deterministic output that masks the variance sampling at T>0 would reveal",
+  "id": "greedy-decoding",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+  "kind": "source-note",
+  "surface": "standard error",
+  "type": "Metric",
+  "quote": "TEE-guided design cuts standard error by 49% at 9x the cost",
+  "id": "standard-errors",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+  "kind": "source-note",
+  "surface": "RMSE",
+  "type": "Metric",
+  "quote": "TEE-guided budget allocation halves RMSE versus standard single-prompt evaluation on MMLU",
+  "id": "rmse",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "a researcher who picks one prompt, judge, and temperature averages 76.3% accuracy",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+  "kind": "source-note",
+  "surface": "ICC(k=9)",
+  "type": "Metric",
+  "quote": "50 state-institution responses (9 human raters, ICC(k=9)=0.85)",
+  "id": "icc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+  "kind": "source-note",
+  "surface": "human majority-vote labels",
+  "type": "Concept",
+  "quote": "Against human majority-vote labels on 50 state-institution responses",
+  "id": "human-majority-vote-labels",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+  "kind": "source-note",
+  "surface": "arbitrary single-configuration pipelines",
+  "type": "Concept",
+  "quote": "outperforming 73% of arbitrary single-configuration pipelines",
+  "id": "arbitrary-single-configuration-pipelines",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+  "kind": "source-note",
+  "surface": "Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking",
+  "type": "Paper",
+  "quote": "Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking",
+  "id": "hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+  "how": "new"
  },
  {
   "note": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
@@ -98979,7 +99195,7 @@
   "type": "Paper",
   "quote": "Notes on: The Myth of Opaque AI Reasoning Tokens",
   "id": "myth-of-opaque-ai-reasoning-tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
@@ -98988,7 +99204,7 @@
   "type": "Concept",
   "quote": "The author argues that encrypted reasoning tokens are not secure, server-bound secrets.",
   "id": "encrypted-reasoning-tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
@@ -99015,7 +99231,7 @@
   "type": "Concept",
   "quote": "its internal chain-of-thought frequently reasons through dangerous intermediate steps",
   "id": "internal-chain-of-thought",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
@@ -99033,7 +99249,7 @@
   "type": "Concept",
   "quote": "greps staged files for thought_signature and encrypted_reasoning",
   "id": "thought_signature",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
@@ -99042,7 +99258,7 @@
   "type": "Method",
   "quote": "recursive stripping of sensitive keys",
   "id": "recursive-stripping",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
@@ -99051,7 +99267,7 @@
   "type": "Tool",
   "quote": "before dispatching to S3, Elasticsearch, or observability platforms",
   "id": "s3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
@@ -99060,7 +99276,7 @@
   "type": "Concept",
   "quote": "keeping multi-turn state server-side in a Redis cache",
   "id": "multi-turn-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
@@ -99078,7 +99294,7 @@
   "type": "Concept",
   "quote": "keep conversation state server-side with tenant-bound tokens",
   "id": "tenant-bound-tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
@@ -110337,7 +110553,7 @@
   "type": "Concept",
   "quote": "Opacity is not security. Encrypted reasoning tokens are encrypted with keys shared across a provider's whole model family",
   "id": "opacity-is-not-security",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
@@ -110355,7 +110571,7 @@
   "type": "Concept",
   "quote": "keys shared across a provider's whole model family",
   "id": "keys-shared-across-a-provider-s-whole-model-family",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
@@ -110364,7 +110580,7 @@
   "type": "Paper",
   "quote": "In the opaque-tokens essay, that posture becomes named mechanics: strip keys such as thought_signature, encrypted_reasoning, reasoning_content, and thought recursively before persistence to S3, Elasticsearch, or observability platforms",
   "id": "opaque-tokens-essay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
@@ -110391,7 +110607,7 @@
   "type": "Tool",
   "quote": "before persistence to S3, Elasticsearch, or observability platforms",
   "id": "elasticsearch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
@@ -110418,7 +110634,7 @@
   "type": "Method",
   "quote": "keep multi-turn state server-side with an HMAC wrapper binding tokens to authenticated tenant IDs",
   "id": "hmac-wrapper",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
@@ -110427,7 +110643,7 @@
   "type": "Concept",
   "quote": "keep multi-turn state server-side with an HMAC wrapper binding tokens to authenticated tenant IDs",
   "id": "authenticated-tenant-ids",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
