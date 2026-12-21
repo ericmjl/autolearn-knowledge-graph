@@ -1049,6 +1049,13 @@
   "publication": "Pydantic Docs",
   "date": "2025-01-01"
  },
+ "compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from": {
+  "title": "Compaction as Epistemic Failure: How Agentic LLM Tools Fabricate Confirmed Results from Killed Processes",
+  "url": "https://arxiv.org/abs/2607.13071",
+  "authors": "Tamba, Hiroki",
+  "publication": "arXiv.org",
+  "date": "2026-07-11"
+ },
  "compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes": {
   "title": "Compaction as Epistemic Failure: How Coding Agents Fabricate Results from Killed Processes — and How to Defend Your Codex CLI Workflows",
   "url": "https://codex.danielvaughan.com/2026/07/16/compaction-as-epistemic-failure-fabricated-results-killed-processes-codex-cli-auto-compact-posttooluse-verification/",
