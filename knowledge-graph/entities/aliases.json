@@ -45697,7 +45697,9 @@
   "reasoning-artifacts": {
    "name": "reasoning artifacts",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "reasoning artifact"
+   ],
    "status": "auto"
   },
   "encrypted-reasoning-artifacts": {
@@ -53492,6 +53494,48 @@
   },
   "exhaustive-search": {
    "name": "exhaustive search",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reasoning-handle": {
+   "name": "reasoning handle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zdr": {
+   "name": "ZDR",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "azure": {
+   "name": "Azure",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "local-encryption": {
+   "name": "local encryption",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retention-boundary": {
+   "name": "retention boundary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mirror": {
+   "name": "Mirror",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ciphertext-compute": {
+   "name": "ciphertext compute",
    "type": "Method",
    "aliases": [],
    "status": "auto"
@@ -80980,6 +81024,36 @@
    "string": 0.87,
    "cosine": 0.939,
    "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reasoning handle",
+   "b": "reasoning trace",
+   "b_id": "reasoning-trace",
+   "string": 0.774,
+   "cosine": 0.807,
+   "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "local encryption",
+   "b": "AEAD encryption",
+   "b_id": "aead-encryption",
+   "string": 0.774,
+   "cosine": 0.73,
+   "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "retention boundary",
+   "b": "retention decay",
+   "b_id": "retention-decay",
+   "string": 0.788,
+   "cosine": 0.808,
+   "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

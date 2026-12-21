@@ -1,0 +1,90 @@
+{
+ "note": "notes-on-mirror-reflections",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "60ab0c0b60e54118",
+ "extracted_at": "2026-12-21T05:18:51-05:00",
+ "prompt_tokens": 1774,
+ "completion_tokens": 3927,
+ "reasoning_tokens": 3277,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 337.5,
+ "completion_tokens_all": 15927,
+ "entities": [
+  {
+   "name": "Mirror",
+   "type": "Tool",
+   "quote": "Mirror makes that state non-portable by binding it to its original user, session, and model."
+  },
+  {
+   "name": "Stealing Reasoning Traces from Proprietary LLM APIs",
+   "type": "Paper",
+   "quote": "A response to Stealing Reasoning Traces from Proprietary LLM APIs: the paper shows that an opaque reasoning artifact can be replayed in another context without breaking its encryption."
+  },
+  {
+   "name": "ZDR",
+   "type": "Concept",
+   "quote": "ZDR is valuable but is not a complete boundary, because conventional inference still receives usable plaintext; Mirror adds cryptographic boundaries before selected workloads reach remote infrastructure"
+  },
+  {
+   "name": "ciphertext compute",
+   "type": "Method",
+   "quote": "ciphertext compute on supported models"
+  },
+  {
+   "name": "reasoning artifact",
+   "type": "Concept",
+   "quote": "A valid opaque reasoning artifact can be replayed in another context without breaking its encryption."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Mirror",
+   "relation": "contrasts_with",
+   "target": "Stealing Reasoning Traces from Proprietary LLM APIs",
+   "quote": "A response to Stealing Reasoning Traces from Proprietary LLM APIs: the paper shows that an opaque reasoning artifact can be replayed in another context without breaking its encryption. Mirror makes that state non-portable by binding it to its original user, session, and model.",
+   "verifier": "supported",
+   "verifier_reason": "Mirror is presented as a response to the paper, making its replayable state non-portable."
+  },
+  {
+   "source": "Mirror",
+   "relation": "improves_on",
+   "target": "ZDR",
+   "quote": "ZDR is valuable but is not a complete boundary, because conventional inference still receives usable plaintext; Mirror adds cryptographic boundaries before selected workloads reach remote infrastructure",
+   "verifier": "supported",
+   "verifier_reason": "Mirror is described as adding cryptographic boundaries beyond ZDR's incomplete boundary."
+  },
+  {
+   "source": "Mirror",
+   "relation": "uses",
+   "target": "ciphertext compute",
+   "quote": "Mirror does not replace provider ZDR. It adds cryptographic boundaries before selected workloads reach remote infrastructure, then keeps residual-data controls as defense in depth: local encryption, ciphertext compute on supported models, encrypted egress, and local answer release.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists ciphertext compute on supported models as part of Mirror's controls.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "reasoning artifact",
+    "relation": "contrasts_with",
+    "target": "Mirror",
+    "quote": "A valid opaque reasoning artifact can be replayed in another context without breaking its encryption. Mirror makes that state non-portable by binding it to its original user, session, and model."
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 5,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

@@ -11079,6 +11079,96 @@
   "how": "alias"
  },
  {
+  "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+  "kind": "evergreen",
+  "surface": "reasoning handle",
+  "type": "Concept",
+  "quote": "Binding a reasoning handle to its originating user, session, and exact model turns a replayable artifact into a rejected handle",
+  "id": "reasoning-handle",
+  "how": "new"
+ },
+ {
+  "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+  "kind": "evergreen",
+  "surface": "replay path",
+  "type": "Concept",
+  "quote": "The replay control closes the replay path but not the evidence gap",
+  "id": "replay-path",
+  "how": "alias"
+ },
+ {
+  "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+  "kind": "evergreen",
+  "surface": "evidence gap",
+  "type": "Concept",
+  "quote": "The replay control closes the replay path but not the evidence gap",
+  "id": "evidence-gap",
+  "how": "alias"
+ },
+ {
+  "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+  "kind": "evergreen",
+  "surface": "ZDR",
+  "type": "Concept",
+  "quote": "ZDR limits logs, storage, and secondary use but does not state that the remote model evaluated ciphertext",
+  "id": "zdr",
+  "how": "new"
+ },
+ {
+  "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+  "kind": "evergreen",
+  "surface": "AWS",
+  "type": "Organization",
+  "quote": "Providers such as AWS, Azure, OpenAI and Anthropic expose eligibility, configuration, and storage controls around conventional inference; local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds.",
+  "id": "aws",
+  "how": "alias"
+ },
+ {
+  "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+  "kind": "evergreen",
+  "surface": "Azure",
+  "type": "Organization",
+  "quote": "Providers such as AWS, Azure, OpenAI and Anthropic expose eligibility, configuration, and storage controls around conventional inference; local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds.",
+  "id": "azure",
+  "how": "new"
+ },
+ {
+  "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+  "kind": "evergreen",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "Providers such as AWS, Azure, OpenAI and Anthropic expose eligibility, configuration, and storage controls around conventional inference; local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds.",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Providers such as AWS, Azure, OpenAI and Anthropic expose eligibility, configuration, and storage controls around conventional inference; local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds.",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+  "kind": "evergreen",
+  "surface": "local encryption",
+  "type": "Concept",
+  "quote": "Providers such as AWS, Azure, OpenAI and Anthropic expose eligibility, configuration, and storage controls around conventional inference; local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds.",
+  "id": "local-encryption",
+  "how": "new"
+ },
+ {
+  "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+  "kind": "evergreen",
+  "surface": "retention boundary",
+  "type": "Concept",
+  "quote": "each of those is a separate retention boundary",
+  "id": "retention-boundary",
+  "how": "new"
+ },
+ {
   "note": "blind-panels-hide-names-not-self-preference-bias",
   "kind": "evergreen",
   "surface": "self-preference bias",
@@ -21993,7 +22083,7 @@
   "type": "Dataset",
   "quote": "According to the DetourBench source, each task carries an exact minimum-action bound L_o",
   "id": "detourbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
@@ -22002,7 +22092,7 @@
   "type": "Concept",
   "quote": "each task carries an exact minimum-action bound L_o",
   "id": "exact-minimum-action-bound",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
@@ -22011,7 +22101,7 @@
   "type": "Concept",
   "quote": "recoverable failures carry exact residual work",
   "id": "residual-work",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
@@ -22029,7 +22119,7 @@
   "type": "Metric",
   "quote": "conditional attainment spans 0.803 to 0.890",
   "id": "attainment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
@@ -22038,7 +22128,7 @@
   "type": "Tool",
   "quote": "GLM posts the lowest success rate yet higher attainment than DeepSeek and Qwen.",
   "id": "glm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
@@ -56067,7 +56157,7 @@
   "type": "Paper",
   "quote": "unlike AgentBoard and CORE references that only establish a route is acceptable.",
   "id": "agentboard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
@@ -56085,7 +56175,7 @@
   "type": "Metric",
   "quote": "Success, conditional attainment, normalized detour, residual progress, and repeat-rate are reported separately.",
   "id": "conditional-attainment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
@@ -56121,7 +56211,7 @@
   "type": "Concept",
   "quote": "Exact oracle bounds beat authored references.",
   "id": "exact-oracle-bounds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
@@ -56130,7 +56220,7 @@
   "type": "Concept",
   "quote": "Exhaustive search yields the exact full-information minimum-action bound L_o with a replayable witness",
   "id": "minimum-action-bound",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
@@ -56139,7 +56229,7 @@
   "type": "Method",
   "quote": "Exhaustive search yields the exact full-information minimum-action bound L_o with a replayable witness",
   "id": "exhaustive-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
@@ -79116,6 +79206,51 @@
   "type": "Method",
   "quote": "Distill runs every 30 days to extract recurring work patterns into reusable skills",
   "id": "distill",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mirror-reflections",
+  "kind": "source-note",
+  "surface": "Mirror",
+  "type": "Tool",
+  "quote": "Mirror makes that state non-portable by binding it to its original user, session, and model.",
+  "id": "mirror",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mirror-reflections",
+  "kind": "source-note",
+  "surface": "Stealing Reasoning Traces from Proprietary LLM APIs",
+  "type": "Paper",
+  "quote": "A response to Stealing Reasoning Traces from Proprietary LLM APIs: the paper shows that an opaque reasoning artifact can be replayed in another context without breaking its encryption.",
+  "id": "stealing-reasoning-traces-from-proprietary-llm-apis",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mirror-reflections",
+  "kind": "source-note",
+  "surface": "ZDR",
+  "type": "Concept",
+  "quote": "ZDR is valuable but is not a complete boundary, because conventional inference still receives usable plaintext; Mirror adds cryptographic boundaries before selected workloads reach remote infrastructure",
+  "id": "zdr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mirror-reflections",
+  "kind": "source-note",
+  "surface": "ciphertext compute",
+  "type": "Method",
+  "quote": "ciphertext compute on supported models",
+  "id": "ciphertext-compute",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mirror-reflections",
+  "kind": "source-note",
+  "surface": "reasoning artifact",
+  "type": "Concept",
+  "quote": "A valid opaque reasoning artifact can be replayed in another context without breaking its encryption.",
+  "id": "reasoning-artifacts",
   "how": "alias"
  },
  {

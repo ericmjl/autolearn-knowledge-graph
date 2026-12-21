@@ -1,0 +1,94 @@
+{
+ "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ae91e587d7c19486",
+ "extracted_at": "2026-12-21T05:15:43-05:00",
+ "prompt_tokens": 1374,
+ "completion_tokens": 5081,
+ "reasoning_tokens": 4302,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 153.0,
+ "completion_tokens_all": 5081,
+ "entities": [
+  {
+   "name": "reasoning handle",
+   "type": "Concept",
+   "quote": "Binding a reasoning handle to its originating user, session, and exact model turns a replayable artifact into a rejected handle"
+  },
+  {
+   "name": "replay path",
+   "type": "Concept",
+   "quote": "The replay control closes the replay path but not the evidence gap"
+  },
+  {
+   "name": "evidence gap",
+   "type": "Concept",
+   "quote": "The replay control closes the replay path but not the evidence gap"
+  },
+  {
+   "name": "ZDR",
+   "type": "Concept",
+   "quote": "ZDR limits logs, storage, and secondary use but does not state that the remote model evaluated ciphertext"
+  },
+  {
+   "name": "AWS",
+   "type": "Organization",
+   "quote": "Providers such as AWS, Azure, OpenAI and Anthropic expose eligibility, configuration, and storage controls around conventional inference; local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds."
+  },
+  {
+   "name": "Azure",
+   "type": "Organization",
+   "quote": "Providers such as AWS, Azure, OpenAI and Anthropic expose eligibility, configuration, and storage controls around conventional inference; local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds."
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "Providers such as AWS, Azure, OpenAI and Anthropic expose eligibility, configuration, and storage controls around conventional inference; local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds."
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Providers such as AWS, Azure, OpenAI and Anthropic expose eligibility, configuration, and storage controls around conventional inference; local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds."
+  },
+  {
+   "name": "local encryption",
+   "type": "Concept",
+   "quote": "Providers such as AWS, Azure, OpenAI and Anthropic expose eligibility, configuration, and storage controls around conventional inference; local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds."
+  },
+  {
+   "name": "retention boundary",
+   "type": "Concept",
+   "quote": "each of those is a separate retention boundary"
+  }
+ ],
+ "relations": [
+  {
+   "source": "replay path",
+   "relation": "contrasts_with",
+   "target": "evidence gap",
+   "quote": "The replay control closes the replay path but not the evidence gap",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets replay path (closed) against evidence gap (not closed)."
+  },
+  {
+   "source": "AWS",
+   "relation": "contrasts_with",
+   "target": "local encryption",
+   "quote": "Providers such as AWS, Azure, OpenAI and Anthropic expose eligibility, configuration, and storage controls around conventional inference; local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts provider controls (AWS) with the local encryption boundary application adds."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

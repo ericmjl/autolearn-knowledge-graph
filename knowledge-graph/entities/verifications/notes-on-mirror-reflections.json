@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-mirror-reflections",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1029,
+ "completion_tokens": 408,
+ "reasoning_tokens": 267,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.1,
+ "completion_tokens_all": 408,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Mirror",
+   "relation": "contrasts_with",
+   "target": "Stealing Reasoning Traces from Proprietary LLM APIs",
+   "verdict": "supported",
+   "reason": "Mirror is presented as a response to the paper, making its replayable state non-portable."
+  },
+  {
+   "id": 1,
+   "source": "Mirror",
+   "relation": "improves_on",
+   "target": "ZDR",
+   "verdict": "supported",
+   "reason": "Mirror is described as adding cryptographic boundaries beyond ZDR's incomplete boundary."
+  },
+  {
+   "id": 2,
+   "source": "Mirror",
+   "relation": "uses",
+   "target": "ciphertext compute",
+   "verdict": "supported",
+   "reason": "Quote lists ciphertext compute on supported models as part of Mirror's controls."
+  }
+ ]
+}
