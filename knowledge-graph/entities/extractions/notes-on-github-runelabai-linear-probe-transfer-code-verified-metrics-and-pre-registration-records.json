@@ -1,0 +1,153 @@
+{
+ "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "702d39b3b0a04186",
+ "extracted_at": "2026-12-21T16:18:05-05:00",
+ "prompt_tokens": 2010,
+ "completion_tokens": 5654,
+ "reasoning_tokens": 4053,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 106.1,
+ "completion_tokens_all": 5654,
+ "entities": [
+  {
+   "name": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+   "type": "Paper",
+   "quote": "Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Boğaziçi University)"
+  },
+  {
+   "name": "RuneLab.ai",
+   "type": "Organization",
+   "quote": "Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Boğaziçi University)"
+  },
+  {
+   "name": "Boğaziçi University",
+   "type": "Organization",
+   "quote": "Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Boğaziçi University)"
+  },
+  {
+   "name": "Orthogonal Procrustes",
+   "type": "Method",
+   "quote": "With 600-sentence Orthogonal Procrustes rotations, probes mapped across six models and 30 directed pairs retain 94%-99.5% of the matched native above-chance AUROC on core input-property tasks."
+  },
+  {
+   "name": "Relative Representations",
+   "type": "Method",
+   "quote": "Orthogonal Procrustes rotations retain 94%-99.5% matched native above-chance AUROC on core input-property tasks and beat full multi-layer global Relative Representations by +0.11 matched logistic and +0.19 matched mean-shift AUROC."
+  },
+  {
+   "name": "mean-shift probes",
+   "type": "Method",
+   "quote": "Across hh-rlhf, XSTest, TruthfulQA, and MATH-500, zero-hyperparameter mean-shift probes (gamma = 1.0) transfer best, +0.054 over source-CV L2-logistic probes with two-way cluster CI > 0."
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "retain 94%-99.5% of the matched native above-chance AUROC on core input-property tasks"
+  },
+  {
+   "name": "R^2",
+   "type": "Metric",
+   "quote": "Ridge, ResMLP, MLP, and RBF Kernel Ridge beat Scaled Procrustes in validation R^2 (0.58-0.66 vs 0.41)"
+  },
+  {
+   "name": "XSTest",
+   "type": "Dataset",
+   "quote": "Across hh-rlhf, XSTest, TruthfulQA, and MATH-500, zero-hyperparameter mean-shift probes (gamma = 1.0) transfer best"
+  },
+  {
+   "name": "SQuAD",
+   "type": "Dataset",
+   "quote": "Folded Procrustes beats full multi-layer global Relative Representations by +0.11 matched logistic and +0.19 matched mean-shift AUROC on canonical all-30 SQuAD"
+  },
+  {
+   "name": "Ridge",
+   "type": "Method",
+   "quote": "Ridge, ResMLP, MLP, and RBF Kernel Ridge beat Scaled Procrustes in validation R^2 (0.58-0.66 vs 0.41)"
+  },
+  {
+   "name": "Folded Procrustes",
+   "type": "Method",
+   "quote": "Folded Procrustes beats full multi-layer global Relative Representations by +0.11 matched logistic and +0.19 matched mean-shift AUROC on canonical all-30 SQuAD"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+   "relation": "proposed_by",
+   "target": "RuneLab.ai",
+   "quote": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Boğaziçi University)",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the paper to RuneLab.ai & Boğaziçi University."
+  },
+  {
+   "source": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+   "relation": "proposed_by",
+   "target": "Boğaziçi University",
+   "quote": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Boğaziçi University)",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the paper to RuneLab.ai & Boğaziçi University."
+  },
+  {
+   "source": "Orthogonal Procrustes",
+   "relation": "improves_on",
+   "target": "Relative Representations",
+   "quote": "Orthogonal Procrustes rotations retain 94%-99.5% matched native above-chance AUROC on core input-property tasks and beat full multi-layer global Relative Representations by +0.11 matched logistic and +0.19 matched mean-shift AUROC.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Orthogonal Procrustes beats Relative Representations."
+  },
+  {
+   "source": "mean-shift probes",
+   "relation": "evaluated_on",
+   "target": "XSTest",
+   "quote": "Across hh-rlhf, XSTest, TruthfulQA, and MATH-500, zero-hyperparameter mean-shift probes (gamma = 1.0) transfer best",
+   "verifier": "supported",
+   "verifier_reason": "Quote places mean-shift probes across XSTest and other datasets."
+  },
+  {
+   "source": "Ridge",
+   "relation": "measured_by",
+   "target": "R^2",
+   "quote": "Ridge, ResMLP, MLP, and RBF Kernel Ridge beat Scaled Procrustes in validation R^2 (0.58-0.66 vs 0.41)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Ridge beats Scaled Procrustes in validation R^2."
+  },
+  {
+   "source": "Folded Procrustes",
+   "relation": "evaluated_on",
+   "target": "SQuAD",
+   "quote": "Folded Procrustes beats full multi-layer global Relative Representations by +0.11 matched logistic and +0.19 matched mean-shift AUROC on canonical all-30 SQuAD",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Folded Procrustes beats baseline on canonical all-30 SQuAD."
+  },
+  {
+   "source": "Folded Procrustes",
+   "relation": "improves_on",
+   "target": "Relative Representations",
+   "quote": "Folded Procrustes beats full multi-layer global Relative Representations by +0.11 matched logistic and +0.19 matched mean-shift AUROC on canonical all-30 SQuAD",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Folded Procrustes beats Relative Representations."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Orthogonal Procrustes",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "With 600-sentence Orthogonal Procrustes rotations, probes mapped across six models and 30 directed pairs retain 94%-99.5% of the matched native above-chance AUROC",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Orthogonal Procrustes and AUROC, but AUROC measures probes."
+  }
+ ]
+}

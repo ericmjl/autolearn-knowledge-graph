@@ -1,0 +1,70 @@
+{
+ "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1259,
+ "completion_tokens": 1074,
+ "reasoning_tokens": 789,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.4,
+ "completion_tokens_all": 1074,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "map geometry",
+   "relation": "contrasts_with",
+   "target": "validation fit",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts map geometry with validation fit."
+  },
+  {
+   "id": 1,
+   "source": "Orthogonal Procrustes",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports Orthogonal Procrustes retention of above-chance AUROC."
+  },
+  {
+   "id": 2,
+   "source": "Ridge",
+   "relation": "measured_by",
+   "target": "validation R^2",
+   "verdict": "supported",
+   "reason": "Quote says Ridge beats Scaled Procrustes in validation R^2."
+  },
+  {
+   "id": 3,
+   "source": "Orthogonal Procrustes",
+   "relation": "improves_on",
+   "target": "Ridge",
+   "verdict": "supported",
+   "reason": "Quote says Ridge and others trail Orthogonal Procrustes on core tasks."
+  },
+  {
+   "id": 4,
+   "source": "Zero-hyperparameter mean-shift probes",
+   "relation": "improves_on",
+   "target": "source-CV L2-logistic probes",
+   "verdict": "supported",
+   "reason": "Quote says zero-hyperparameter probes transfer ahead of source-CV probes."
+  },
+  {
+   "id": 5,
+   "source": "Zero-hyperparameter mean-shift probes",
+   "relation": "evaluated_on",
+   "target": "hh-rlhf",
+   "verdict": "supported",
+   "reason": "Quote says probes transfer across hh-rlhf and other benchmarks."
+  },
+  {
+   "id": 6,
+   "source": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+   "relation": "proposed_by",
+   "target": "RuneLab.ai",
+   "verdict": "supported",
+   "reason": "Quote ties the title to RuneLab.ai & Boğaziçi University."
+  }
+ ]
+}

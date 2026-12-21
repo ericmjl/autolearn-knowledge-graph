@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1325,
+ "completion_tokens": 1173,
+ "reasoning_tokens": 836,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.1,
+ "completion_tokens_all": 1173,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+   "relation": "proposed_by",
+   "target": "RuneLab.ai",
+   "verdict": "supported",
+   "reason": "Quote attributes the paper to RuneLab.ai & Boğaziçi University."
+  },
+  {
+   "id": 1,
+   "source": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+   "relation": "proposed_by",
+   "target": "Boğaziçi University",
+   "verdict": "supported",
+   "reason": "Quote attributes the paper to RuneLab.ai & Boğaziçi University."
+  },
+  {
+   "id": 2,
+   "source": "Orthogonal Procrustes",
+   "relation": "improves_on",
+   "target": "Relative Representations",
+   "verdict": "supported",
+   "reason": "Quote says Orthogonal Procrustes beats Relative Representations."
+  },
+  {
+   "id": 3,
+   "source": "mean-shift probes",
+   "relation": "evaluated_on",
+   "target": "XSTest",
+   "verdict": "supported",
+   "reason": "Quote places mean-shift probes across XSTest and other datasets."
+  },
+  {
+   "id": 4,
+   "source": "Orthogonal Procrustes",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Orthogonal Procrustes and AUROC, but AUROC measures probes."
+  },
+  {
+   "id": 5,
+   "source": "Ridge",
+   "relation": "measured_by",
+   "target": "R^2",
+   "verdict": "supported",
+   "reason": "Quote says Ridge beats Scaled Procrustes in validation R^2."
+  },
+  {
+   "id": 6,
+   "source": "Folded Procrustes",
+   "relation": "evaluated_on",
+   "target": "SQuAD",
+   "verdict": "supported",
+   "reason": "Quote says Folded Procrustes beats baseline on canonical all-30 SQuAD."
+  },
+  {
+   "id": 7,
+   "source": "Folded Procrustes",
+   "relation": "improves_on",
+   "target": "Relative Representations",
+   "verdict": "supported",
+   "reason": "Quote says Folded Procrustes beats Relative Representations."
+  }
+ ]
+}

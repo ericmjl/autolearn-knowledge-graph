@@ -19716,7 +19716,7 @@
   "type": "Method",
   "quote": "Each vector ID hashes the document identity and the chunk position in the current parse",
   "id": "vector-id",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
@@ -19725,7 +19725,7 @@
   "type": "Concept",
   "quote": "Each vector ID hashes the document identity and the chunk position in the current parse",
   "id": "document-identity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
@@ -19734,7 +19734,7 @@
   "type": "Concept",
   "quote": "Each vector ID hashes the document identity and the chunk position in the current parse",
   "id": "chunk-position",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
@@ -19743,7 +19743,7 @@
   "type": "Concept",
   "quote": "An assert on parsed-versus-indexed counts, grouped by document ID and ingestion generation",
   "id": "parsed-versus-indexed-counts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
@@ -19752,7 +19752,7 @@
   "type": "Concept",
   "quote": "ingestion attempt ID, with the attempt ID never part of the vector ID",
   "id": "ingestion-attempt-id",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
@@ -58335,7 +58335,7 @@
   "type": "Concept",
   "quote": "making ingestion idempotent",
   "id": "ingestion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
@@ -58344,7 +58344,7 @@
   "type": "Method",
   "quote": "Notes on: Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion",
   "id": "deterministic-ids",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
@@ -58353,7 +58353,7 @@
   "type": "Method",
   "quote": "Notes on: Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion",
   "id": "random-ids",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
@@ -58362,7 +58362,7 @@
   "type": "Method",
   "quote": "The durable vector ID hash should combine document identity and chunk position.",
   "id": "durable-vector-id-hash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
@@ -58380,7 +58380,7 @@
   "type": "Concept",
   "quote": "The early-warning signal is cardinality, not retrieval quality.",
   "id": "cardinality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
@@ -58398,7 +58398,7 @@
   "type": "Method",
   "quote": "Delete-then-upsert replaces a parse when chunk boundaries may change.",
   "id": "delete-then-upsert",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
@@ -58407,7 +58407,7 @@
   "type": "Method",
   "quote": "Upsert-with-a-generation followed by cleanup is the alternative",
   "id": "upsert-with-a-generation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
@@ -58416,7 +58416,7 @@
   "type": "Concept",
   "quote": "The alert pipeline should assert generation integrity before thresholds.",
   "id": "generation-integrity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
@@ -58425,7 +58425,7 @@
   "type": "Tool",
   "quote": "The alert pipeline should assert generation integrity before thresholds.",
   "id": "alert-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
@@ -58434,7 +58434,7 @@
   "type": "Concept",
   "quote": "the attempt ID describes execution and must not be part of the vector ID",
   "id": "attempt-id",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent",
@@ -63124,6 +63124,114 @@
   "quote": "Default llm_evals_sampling_rate is 0.1 (10% of outputs)",
   "id": "llm_evals_sampling_rate",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+  "kind": "source-note",
+  "surface": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+  "type": "Paper",
+  "quote": "Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Boğaziçi University)",
+  "id": "train-once-transfer-where-better-alignment-does-not-mean-better-probe-transfer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+  "kind": "source-note",
+  "surface": "RuneLab.ai",
+  "type": "Organization",
+  "quote": "Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Boğaziçi University)",
+  "id": "runelab.ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+  "kind": "source-note",
+  "surface": "Boğaziçi University",
+  "type": "Organization",
+  "quote": "Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Boğaziçi University)",
+  "id": "boğaziçi-university",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+  "kind": "source-note",
+  "surface": "Orthogonal Procrustes",
+  "type": "Method",
+  "quote": "With 600-sentence Orthogonal Procrustes rotations, probes mapped across six models and 30 directed pairs retain 94%-99.5% of the matched native above-chance AUROC on core input-property tasks.",
+  "id": "orthogonal-procrustes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+  "kind": "source-note",
+  "surface": "Relative Representations",
+  "type": "Method",
+  "quote": "Orthogonal Procrustes rotations retain 94%-99.5% matched native above-chance AUROC on core input-property tasks and beat full multi-layer global Relative Representations by +0.11 matched logistic and +0.19 matched mean-shift AUROC.",
+  "id": "relative-representations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+  "kind": "source-note",
+  "surface": "mean-shift probes",
+  "type": "Method",
+  "quote": "Across hh-rlhf, XSTest, TruthfulQA, and MATH-500, zero-hyperparameter mean-shift probes (gamma = 1.0) transfer best, +0.054 over source-CV L2-logistic probes with two-way cluster CI > 0.",
+  "id": "mean-shift-probes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "retain 94%-99.5% of the matched native above-chance AUROC on core input-property tasks",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+  "kind": "source-note",
+  "surface": "R^2",
+  "type": "Metric",
+  "quote": "Ridge, ResMLP, MLP, and RBF Kernel Ridge beat Scaled Procrustes in validation R^2 (0.58-0.66 vs 0.41)",
+  "id": "r-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+  "kind": "source-note",
+  "surface": "XSTest",
+  "type": "Dataset",
+  "quote": "Across hh-rlhf, XSTest, TruthfulQA, and MATH-500, zero-hyperparameter mean-shift probes (gamma = 1.0) transfer best",
+  "id": "xstest",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+  "kind": "source-note",
+  "surface": "SQuAD",
+  "type": "Dataset",
+  "quote": "Folded Procrustes beats full multi-layer global Relative Representations by +0.11 matched logistic and +0.19 matched mean-shift AUROC on canonical all-30 SQuAD",
+  "id": "squad",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+  "kind": "source-note",
+  "surface": "Ridge",
+  "type": "Method",
+  "quote": "Ridge, ResMLP, MLP, and RBF Kernel Ridge beat Scaled Procrustes in validation R^2 (0.58-0.66 vs 0.41)",
+  "id": "ridge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+  "kind": "source-note",
+  "surface": "Folded Procrustes",
+  "type": "Method",
+  "quote": "Folded Procrustes beats full multi-layer global Relative Representations by +0.11 matched logistic and +0.19 matched mean-shift AUROC on canonical all-30 SQuAD",
+  "id": "folded-procrustes",
+  "how": "new"
  },
  {
   "note": "notes-on-github-salehsquared-autocontext",
@@ -114360,6 +114468,114 @@
   "type": "Organization",
   "quote": "about 8% at Google",
   "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+  "kind": "evergreen",
+  "surface": "map geometry",
+  "type": "Concept",
+  "quote": "decided by map geometry, not by validation fit",
+  "id": "map-geometry",
+  "how": "new"
+ },
+ {
+  "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+  "kind": "evergreen",
+  "surface": "validation fit",
+  "type": "Concept",
+  "quote": "decided by map geometry, not by validation fit",
+  "id": "validation-fit",
+  "how": "new"
+ },
+ {
+  "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+  "kind": "evergreen",
+  "surface": "Orthogonal Procrustes",
+  "type": "Method",
+  "quote": "Orthogonal Procrustes rotations retain 94% to 99.5% of matched native above-chance AUROC",
+  "id": "orthogonal-procrustes",
+  "how": "alias"
+ },
+ {
+  "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+  "kind": "evergreen",
+  "surface": "Ridge",
+  "type": "Method",
+  "quote": "Ridge, ResMLP, MLP, and RBF Kernel Ridge all beat Scaled Procrustes in validation R^2",
+  "id": "ridge",
+  "how": "alias"
+ },
+ {
+  "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+  "kind": "evergreen",
+  "surface": "Scaled Procrustes",
+  "type": "Method",
+  "quote": "Ridge, ResMLP, MLP, and RBF Kernel Ridge all beat Scaled Procrustes in validation R^2",
+  "id": "scaled-procrustes",
+  "how": "new"
+ },
+ {
+  "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+  "kind": "evergreen",
+  "surface": "Zero-hyperparameter mean-shift probes",
+  "type": "Method",
+  "quote": "Zero-hyperparameter mean-shift probes (gamma = 1.0) also transfer best",
+  "id": "zero-hyperparameter-mean-shift-probes",
+  "how": "new"
+ },
+ {
+  "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+  "kind": "evergreen",
+  "surface": "source-CV L2-logistic probes",
+  "type": "Method",
+  "quote": "ahead of source-CV L2-logistic probes by +0.054",
+  "id": "source-cv-l2-logistic-probes",
+  "how": "new"
+ },
+ {
+  "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+  "kind": "evergreen",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "above-chance AUROC",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+  "kind": "evergreen",
+  "surface": "validation R^2",
+  "type": "Metric",
+  "quote": "in validation R^2",
+  "id": "validation-r-2",
+  "how": "new"
+ },
+ {
+  "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+  "kind": "evergreen",
+  "surface": "hh-rlhf",
+  "type": "Dataset",
+  "quote": "across hh-rlhf, XSTest",
+  "id": "hh-rlhf",
+  "how": "new"
+ },
+ {
+  "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+  "kind": "evergreen",
+  "surface": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+  "type": "Paper",
+  "quote": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+  "id": "train-once-transfer-where-better-alignment-does-not-mean-better-probe-transfer",
+  "how": "alias"
+ },
+ {
+  "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+  "kind": "evergreen",
+  "surface": "RuneLab.ai",
+  "type": "Organization",
+  "quote": "(RuneLab.ai & Boğaziçi University)",
+  "id": "runelab.ai",
   "how": "alias"
  },
  {

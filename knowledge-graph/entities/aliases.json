@@ -54242,6 +54242,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "train-once-transfer-where-better-alignment-does-not-mean-better-probe-transfer": {
+   "name": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runelab.ai": {
+   "name": "RuneLab.ai",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "boğaziçi-university": {
+   "name": "Boğaziçi University",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orthogonal-procrustes": {
+   "name": "Orthogonal Procrustes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "relative-representations": {
+   "name": "Relative Representations",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-shift-probes": {
+   "name": "mean-shift probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ridge": {
+   "name": "Ridge",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "folded-procrustes": {
+   "name": "Folded Procrustes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "map-geometry": {
+   "name": "map geometry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "validation-fit": {
+   "name": "validation fit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scaled-procrustes": {
+   "name": "Scaled Procrustes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zero-hyperparameter-mean-shift-probes": {
+   "name": "Zero-hyperparameter mean-shift probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "source-cv-l2-logistic-probes": {
+   "name": "source-CV L2-logistic probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "validation-r-2": {
+   "name": "validation R^2",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hh-rlhf": {
+   "name": "hh-rlhf",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -82207,6 +82297,46 @@
    "string": 0.8,
    "cosine": 0.771,
    "note": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Ridge",
+   "b": "RGE",
+   "b_id": "rge",
+   "string": 0.75,
+   "cosine": 0.634,
+   "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "validation fit",
+   "b": "validation gate",
+   "b_id": "validation-gate",
+   "string": 0.828,
+   "cosine": 0.768,
+   "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Scaled Procrustes",
+   "b": "Folded Procrustes",
+   "b_id": "folded-procrustes",
+   "string": 0.812,
+   "cosine": 0.862,
+   "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "validation R^2",
+   "b": "R^2",
+   "b_id": "r-2",
+   "string": 0.667,
+   "cosine": 0.888,
+   "note": "probe-transfer-follows-map-geometry-not-validation-fit",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

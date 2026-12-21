@@ -1,0 +1,144 @@
+{
+ "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d25acf60cc6bb280",
+ "extracted_at": "2026-12-21T16:17:56-05:00",
+ "prompt_tokens": 1869,
+ "completion_tokens": 4973,
+ "reasoning_tokens": 3800,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 97.3,
+ "completion_tokens_all": 4973,
+ "entities": [
+  {
+   "name": "map geometry",
+   "type": "Concept",
+   "quote": "decided by map geometry, not by validation fit"
+  },
+  {
+   "name": "validation fit",
+   "type": "Concept",
+   "quote": "decided by map geometry, not by validation fit"
+  },
+  {
+   "name": "Orthogonal Procrustes",
+   "type": "Method",
+   "quote": "Orthogonal Procrustes rotations retain 94% to 99.5% of matched native above-chance AUROC"
+  },
+  {
+   "name": "Ridge",
+   "type": "Method",
+   "quote": "Ridge, ResMLP, MLP, and RBF Kernel Ridge all beat Scaled Procrustes in validation R^2"
+  },
+  {
+   "name": "Scaled Procrustes",
+   "type": "Method",
+   "quote": "Ridge, ResMLP, MLP, and RBF Kernel Ridge all beat Scaled Procrustes in validation R^2"
+  },
+  {
+   "name": "Zero-hyperparameter mean-shift probes",
+   "type": "Method",
+   "quote": "Zero-hyperparameter mean-shift probes (gamma = 1.0) also transfer best"
+  },
+  {
+   "name": "source-CV L2-logistic probes",
+   "type": "Method",
+   "quote": "ahead of source-CV L2-logistic probes by +0.054"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "above-chance AUROC"
+  },
+  {
+   "name": "validation R^2",
+   "type": "Metric",
+   "quote": "in validation R^2"
+  },
+  {
+   "name": "hh-rlhf",
+   "type": "Dataset",
+   "quote": "across hh-rlhf, XSTest"
+  },
+  {
+   "name": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+   "type": "Paper",
+   "quote": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer"
+  },
+  {
+   "name": "RuneLab.ai",
+   "type": "Organization",
+   "quote": "(RuneLab.ai & Boğaziçi University)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "map geometry",
+   "relation": "contrasts_with",
+   "target": "validation fit",
+   "quote": "decided by map geometry, not by validation fit",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts map geometry with validation fit."
+  },
+  {
+   "source": "Orthogonal Procrustes",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Orthogonal Procrustes rotations retain 94% to 99.5% of matched native above-chance AUROC",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Orthogonal Procrustes retention of above-chance AUROC."
+  },
+  {
+   "source": "Ridge",
+   "relation": "measured_by",
+   "target": "validation R^2",
+   "quote": "Ridge, ResMLP, MLP, and RBF Kernel Ridge all beat Scaled Procrustes in validation R^2",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Ridge beats Scaled Procrustes in validation R^2."
+  },
+  {
+   "source": "Orthogonal Procrustes",
+   "relation": "improves_on",
+   "target": "Ridge",
+   "quote": "Ridge, ResMLP, MLP, and RBF Kernel Ridge all beat Scaled Procrustes in validation R^2 (0.58 to 0.66 vs 0.41) and cosine (0.77 to 0.81 vs 0.65), yet they trail Orthogonal Procrustes on every core task",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Ridge and others trail Orthogonal Procrustes on core tasks."
+  },
+  {
+   "source": "Zero-hyperparameter mean-shift probes",
+   "relation": "improves_on",
+   "target": "source-CV L2-logistic probes",
+   "quote": "Zero-hyperparameter mean-shift probes (gamma = 1.0) also transfer best, ahead of source-CV L2-logistic probes by +0.054",
+   "verifier": "supported",
+   "verifier_reason": "Quote says zero-hyperparameter probes transfer ahead of source-CV probes."
+  },
+  {
+   "source": "Zero-hyperparameter mean-shift probes",
+   "relation": "evaluated_on",
+   "target": "hh-rlhf",
+   "quote": "Zero-hyperparameter mean-shift probes (gamma = 1.0) also transfer best, ahead of source-CV L2-logistic probes by +0.054 across hh-rlhf, XSTest, TruthfulQA, and MATH-500",
+   "verifier": "supported",
+   "verifier_reason": "Quote says probes transfer across hh-rlhf and other benchmarks."
+  },
+  {
+   "source": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+   "relation": "proposed_by",
+   "target": "RuneLab.ai",
+   "quote": "GitHub - RuneLabAI/linear-probe-transfer: Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Boğaziçi University)",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties the title to RuneLab.ai & Boğaziçi University."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}
