@@ -1434,6 +1434,13 @@
   "publication": "LatentMesh",
   "date": "2026-04-05"
  },
+ "duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion": {
+  "title": "Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion",
+  "url": "https://dev.to/robertmiller4179/duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion-1i81",
+  "authors": "Robertmiller",
+  "publication": "DEV Community",
+  "date": "2026-11-16"
+ },
  "ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent": {
   "title": "EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-Scale Multi-Agent Systems",
   "url": "https://arxiv.org/html/2606.18668",
