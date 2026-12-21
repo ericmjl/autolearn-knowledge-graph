@@ -2211,6 +2211,13 @@
   "publication": "AI Security Institute",
   "date": "2025-06-26"
  },
+ "instrumental-monitor-evasion-emerges-under-ordinary-task-pressure": {
+  "title": "Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure",
+  "url": "https://arxiv.org/html/2609.30217",
+  "authors": "Derck Prinzhorn",
+  "publication": "arXiv",
+  "date": "2026-09-03"
+ },
  "integrating-evaluation-into-ai-workflows-2026-guide-mlflow": {
   "title": "Integrating Evaluation into AI Workflows: 2026 Guide | MLflow",
   "url": "https://mlflow.org/articles/integrating-evaluation-into-ai-workflows-2026-guide/",
