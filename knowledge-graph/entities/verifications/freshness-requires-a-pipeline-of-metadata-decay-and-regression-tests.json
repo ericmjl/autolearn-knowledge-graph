@@ -1,0 +1,30 @@
+{
+ "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 915,
+ "completion_tokens": 469,
+ "reasoning_tokens": 366,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.1,
+ "completion_tokens_all": 469,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "half-life decay",
+   "relation": "measured_by",
+   "target": "freshness-sensitive recall",
+   "verdict": "co_mention",
+   "reason": "Quote says half-life decay lifts freshness-sensitive recall; no measurement relation asserted."
+  },
+  {
+   "id": 1,
+   "source": "freshness regression slice",
+   "relation": "measured_by",
+   "target": "freshness recall",
+   "verdict": "supported",
+   "reason": "Slice fails the build when freshness recall drops below threshold, i.e. measured by that recall."
+  }
+ ]
+}

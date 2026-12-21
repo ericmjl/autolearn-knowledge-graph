@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1348,
+ "completion_tokens": 2183,
+ "reasoning_tokens": 1790,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.9,
+ "completion_tokens_all": 2183,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RAG retrieval",
+   "relation": "uses",
+   "target": "Embedding-based retrieval",
+   "verdict": "supported",
+   "reason": "Quote equates RAG retrieval's blindness with embedding-based retrieval's behavior."
+  },
+  {
+   "id": 1,
+   "source": "Embedding-based retrieval",
+   "relation": "measured_by",
+   "target": "cosine similarity",
+   "verdict": "wrong_type",
+   "reason": "Cosine similarity is the similarity function/metric, not a measurement of the retrieval method."
+  },
+  {
+   "id": 2,
+   "source": "Freshness pipeline",
+   "relation": "improves_on",
+   "target": "RAG retrieval",
+   "verdict": "supported",
+   "reason": "Freshness pipeline is prescribed to fix RAG retrieval's temporal blindness."
+  },
+  {
+   "id": 3,
+   "source": "Zombie documents",
+   "relation": "depends_on",
+   "target": "CDC connectors",
+   "verdict": "co_mention",
+   "reason": "CDC connectors are options for a deletion pipeline, not dependencies of zombie documents."
+  },
+  {
+   "id": 4,
+   "source": "CDC connectors",
+   "relation": "uses",
+   "target": "Debezium",
+   "verdict": "wrong_direction",
+   "reason": "Debezium is an example of CDC connectors, not something CDC connectors use."
+  },
+  {
+   "id": 5,
+   "source": "Embedding model version mismatch",
+   "relation": "measured_by",
+   "target": "cosine similarity",
+   "verdict": "supported",
+   "reason": "Cosine similarity drop is used to detect/measure the version mismatch degradation."
+  },
+  {
+   "id": 6,
+   "source": "OpenAI embedding model",
+   "relation": "measured_by",
+   "target": "cosine similarity",
+   "verdict": "co_mention",
+   "reason": "Cosine similarity is used to compare migration, not to measure the OpenAI model itself."
+  },
+  {
+   "id": 7,
+   "source": "Silent version drift",
+   "relation": "uses",
+   "target": "content hashing",
+   "verdict": "wrong_direction",
+   "reason": "Content hashing detects silent version drift; drift does not use hashing."
+  },
+  {
+   "id": 8,
+   "source": "Freshness pipeline",
+   "relation": "contrasts_with",
+   "target": "Embedding-based retrieval",
+   "verdict": "co_mention",
+   "reason": "Freshness pipeline is prescribed for RAG retrieval, not explicitly contrasted with it."
+  }
+ ]
+}

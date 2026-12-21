@@ -1,0 +1,178 @@
+{
+ "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5734014b1c542ee3",
+ "extracted_at": "2026-12-20T18:22:00-05:00",
+ "prompt_tokens": 1709,
+ "completion_tokens": 7954,
+ "reasoning_tokens": 6573,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 338.7,
+ "completion_tokens_all": 19954,
+ "entities": [
+  {
+   "name": "RAG retrieval",
+   "type": "Method",
+   "quote": "RAG retrieval is temporally blind: embedding-based retrieval returns the most semantically similar document, not the most recent"
+  },
+  {
+   "name": "Embedding-based retrieval",
+   "type": "Method",
+   "quote": "embedding-based retrieval returns the most semantically similar document, not the most recent"
+  },
+  {
+   "name": "cosine similarity",
+   "type": "Metric",
+   "quote": "An 18-month-old pricing page and this morning's update look identical to cosine similarity"
+  },
+  {
+   "name": "Zombie documents",
+   "type": "Concept",
+   "quote": "Zombie documents need a deletion pipeline, not just a deletion API"
+  },
+  {
+   "name": "Silent version drift",
+   "type": "Concept",
+   "quote": "Silent version drift compounds gradually. Week one sees both versions semantically close so the new one wins often"
+  },
+  {
+   "name": "Embedding model version mismatch",
+   "type": "Concept",
+   "quote": "Embedding model version mismatch degrades silently. After migrating from one OpenAI embedding model to a newer one"
+  },
+  {
+   "name": "Freshness pipeline",
+   "type": "Method",
+   "quote": "prescribes a freshness pipeline with first-class metadata, change propagation, query-time temporal decay or pre-filtering, and freshness monitoring and regression testing"
+  },
+  {
+   "name": "CDC connectors",
+   "type": "Method",
+   "quote": "CDC connectors (Debezium, Kafka-based), CMS webhook integrations, and scheduled reconciliation jobs are the options"
+  },
+  {
+   "name": "Debezium",
+   "type": "Tool",
+   "quote": "CDC connectors (Debezium, Kafka-based)"
+  },
+  {
+   "name": "OpenAI embedding model",
+   "type": "Tool",
+   "quote": "After migrating from one OpenAI embedding model to a newer one"
+  },
+  {
+   "name": "content hashing",
+   "type": "Method",
+   "quote": "Content hashing with periodic re-fetch-and-compare detects mismatches"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RAG retrieval",
+   "relation": "uses",
+   "target": "Embedding-based retrieval",
+   "quote": "RAG retrieval is temporally blind: embedding-based retrieval returns the most semantically similar document, not the most recent",
+   "verifier": "supported",
+   "verifier_reason": "Quote equates RAG retrieval's blindness with embedding-based retrieval's behavior.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Freshness pipeline",
+   "relation": "improves_on",
+   "target": "RAG retrieval",
+   "quote": "RAG retrieval is temporally blind: embedding-based retrieval returns the most semantically similar document, not the most recent, so stale content passes faithfulness and groundedness metrics. It describes three failure modes (zombie documents, silent version drift, embedding model version mismatch) and prescribes a freshness pipeline",
+   "verifier": "supported",
+   "verifier_reason": "Freshness pipeline is prescribed to fix RAG retrieval's temporal blindness."
+  },
+  {
+   "source": "Embedding model version mismatch",
+   "relation": "measured_by",
+   "target": "cosine similarity",
+   "quote": "Embedding model version mismatch degrades silently. After migrating from one OpenAI embedding model to a newer one, cosine similarity drops from 0.85+ to around 0.65",
+   "verifier": "supported",
+   "verifier_reason": "Cosine similarity drop is used to detect/measure the version mismatch degradation."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Kafka",
+    "type": "Tool",
+    "quote": "CDC connectors (Debezium, Kafka-based)"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "CDC connectors",
+    "relation": "uses",
+    "target": "Kafka",
+    "quote": "CDC connectors (Debezium, Kafka-based)"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Embedding-based retrieval",
+   "relation": "measured_by",
+   "target": "cosine similarity",
+   "quote": "Embedding-based retrieval is temporally blind. An 18-month-old pricing page and this morning's update look identical to cosine similarity",
+   "verifier": "wrong_type",
+   "verifier_reason": "Cosine similarity is the similarity function/metric, not a measurement of the retrieval method."
+  },
+  {
+   "source": "Zombie documents",
+   "relation": "depends_on",
+   "target": "CDC connectors",
+   "quote": "Zombie documents need a deletion pipeline, not just a deletion API. CDC connectors (Debezium, Kafka-based), CMS webhook integrations, and scheduled reconciliation jobs are the options",
+   "verifier": "co_mention",
+   "verifier_reason": "CDC connectors are options for a deletion pipeline, not dependencies of zombie documents."
+  },
+  {
+   "source": "CDC connectors",
+   "relation": "uses",
+   "target": "Debezium",
+   "quote": "CDC connectors (Debezium, Kafka-based)",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Debezium is an example of CDC connectors, not something CDC connectors use."
+  },
+  {
+   "source": "OpenAI embedding model",
+   "relation": "measured_by",
+   "target": "cosine similarity",
+   "quote": "After migrating from one OpenAI embedding model to a newer one, cosine similarity drops from 0.85+ to around 0.65",
+   "verifier": "co_mention",
+   "verifier_reason": "Cosine similarity is used to compare migration, not to measure the OpenAI model itself."
+  },
+  {
+   "source": "Silent version drift",
+   "relation": "uses",
+   "target": "content hashing",
+   "quote": "Silent version drift compounds gradually. Week one sees both versions semantically close so the new one wins often; by month three the stored embeddings have drifted enough that retrieval behaves unpredictably. Content hashing with periodic re-fetch-and-compare detects mismatches",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Content hashing detects silent version drift; drift does not use hashing."
+  },
+  {
+   "source": "Freshness pipeline",
+   "relation": "contrasts_with",
+   "target": "Embedding-based retrieval",
+   "quote": "RAG retrieval is temporally blind: embedding-based retrieval returns the most semantically similar document, not the most recent, so stale content passes faithfulness and groundedness metrics. It describes three failure modes (zombie documents, silent version drift, embedding model version mismatch) and prescribes a freshness pipeline",
+   "verifier": "co_mention",
+   "verifier_reason": "Freshness pipeline is prescribed for RAG retrieval, not explicitly contrasted with it."
+  }
+ ]
+}

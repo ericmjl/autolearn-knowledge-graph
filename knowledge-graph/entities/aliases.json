@@ -5954,7 +5954,9 @@
   "freshness": {
    "name": "Freshness",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Freshness pipeline"
+   ],
    "status": "auto"
   },
   "claim-level-faithfulness": {
@@ -52662,6 +52664,90 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "half-life-decay": {
+   "name": "half-life decay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "freshness-sensitive-recall": {
+   "name": "freshness-sensitive recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "freshness-regression-slice": {
+   "name": "freshness regression slice",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "freshness-recall": {
+   "name": "freshness recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cdc-connectors": {
+   "name": "CDC connectors",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zombie-embeddings": {
+   "name": "zombie embeddings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "content-hashing": {
+   "name": "content hashing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chunk-provenance": {
+   "name": "chunk provenance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rag-retrieval": {
+   "name": "RAG retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zombie-documents": {
+   "name": "Zombie documents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-version-drift": {
+   "name": "Silent version drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-model-version-mismatch": {
+   "name": "Embedding model version mismatch",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "debezium": {
+   "name": "Debezium",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "openai-embedding-model": {
+   "name": "OpenAI embedding model",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -79527,6 +79613,86 @@
    "string": 0.818,
    "cosine": 0.844,
    "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "half-life decay",
+   "b": "half-life",
+   "b_id": "half-life",
+   "string": 0.75,
+   "cosine": 0.869,
+   "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "freshness regression slice",
+   "b": "frozen regression suites",
+   "b_id": "frozen-regression-suites",
+   "string": 0.776,
+   "cosine": 0.714,
+   "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "freshness recall",
+   "b": "freshness-sensitive recall",
+   "b_id": "freshness-sensitive-recall",
+   "string": 0.762,
+   "cosine": 0.902,
+   "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "content hashing",
+   "b": "content hash",
+   "b_id": "content-hash",
+   "string": 0.889,
+   "cosine": 0.935,
+   "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "chunk provenance",
+   "b": "Document provenance",
+   "b_id": "document-provenance",
+   "string": 0.8,
+   "cosine": 0.829,
+   "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RAG retrieval",
+   "b": "retrieval",
+   "b_id": "retrieval",
+   "string": 0.818,
+   "cosine": 0.797,
+   "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Zombie documents",
+   "b": "poisoned document",
+   "b_id": "poisoned-document",
+   "string": 0.75,
+   "cosine": 0.727,
+   "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Silent version drift",
+   "b": "model-version drift",
+   "b_id": "model-version-drift",
+   "string": 0.769,
+   "cosine": 0.816,
+   "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -23274,6 +23274,114 @@
   "how": "alias"
  },
  {
+  "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+  "kind": "evergreen",
+  "surface": "staleness",
+  "type": "Concept",
+  "quote": "Semantic similarity cannot see staleness.",
+  "id": "staleness",
+  "how": "alias"
+ },
+ {
+  "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+  "kind": "evergreen",
+  "surface": "half-life decay",
+  "type": "Method",
+  "quote": "half-life decay with alpha near 0.7 and a 14-day half-life lifts freshness-sensitive recall from near-zero to near-perfect",
+  "id": "half-life-decay",
+  "how": "new"
+ },
+ {
+  "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+  "kind": "evergreen",
+  "surface": "freshness-sensitive recall",
+  "type": "Metric",
+  "quote": "half-life decay with alpha near 0.7 and a 14-day half-life lifts freshness-sensitive recall from near-zero to near-perfect",
+  "id": "freshness-sensitive-recall",
+  "how": "new"
+ },
+ {
+  "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+  "kind": "evergreen",
+  "surface": "freshness regression slice",
+  "type": "Method",
+  "quote": "a freshness regression slice run against the live production corpus fails the build when freshness recall drops below threshold",
+  "id": "freshness-regression-slice",
+  "how": "new"
+ },
+ {
+  "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+  "kind": "evergreen",
+  "surface": "freshness recall",
+  "type": "Metric",
+  "quote": "a freshness regression slice run against the live production corpus fails the build when freshness recall drops below threshold",
+  "id": "freshness-recall",
+  "how": "new"
+ },
+ {
+  "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+  "kind": "evergreen",
+  "surface": "CDC connectors",
+  "type": "Tool",
+  "quote": "Propagate changes with CDC connectors, CMS webhooks, or scheduled reconciliation",
+  "id": "cdc-connectors",
+  "how": "new"
+ },
+ {
+  "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+  "kind": "evergreen",
+  "surface": "LangChain",
+  "type": "Tool",
+  "quote": "a year-old LangChain corpus shrank 67% without touching the index",
+  "id": "langchain",
+  "how": "alias"
+ },
+ {
+  "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+  "kind": "evergreen",
+  "surface": "coverage drift",
+  "type": "Concept",
+  "quote": "coverage drift as the leading indicator",
+  "id": "coverage-drift",
+  "how": "alias"
+ },
+ {
+  "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+  "kind": "evergreen",
+  "surface": "TTL",
+  "type": "Concept",
+  "quote": "Set a TTL per content type at ingest time",
+  "id": "ttl",
+  "how": "alias"
+ },
+ {
+  "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+  "kind": "evergreen",
+  "surface": "zombie embeddings",
+  "type": "Concept",
+  "quote": "the deletion pipeline removes zombie embeddings",
+  "id": "zombie-embeddings",
+  "how": "new"
+ },
+ {
+  "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+  "kind": "evergreen",
+  "surface": "content hashing",
+  "type": "Method",
+  "quote": "content hashing re-embeds silently diverged versions",
+  "id": "content-hashing",
+  "how": "new"
+ },
+ {
+  "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+  "kind": "evergreen",
+  "surface": "chunk provenance",
+  "type": "Concept",
+  "quote": "Log chunk provenance on every retrieval and alert on percentile-age shifts",
+  "id": "chunk-provenance",
+  "how": "new"
+ },
+ {
   "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
   "kind": "evergreen",
   "surface": "ALFWorld",
@@ -43593,7 +43701,7 @@
   "type": "Concept",
   "quote": "Auditing Harness Tampering in Self-Improving Agents",
   "id": "harness-tampering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43611,7 +43719,7 @@
   "type": "Method",
   "quote": "The authors propose a two-axis taxonomy for auditing harness tampering",
   "id": "two-axis-taxonomy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43620,7 +43728,7 @@
   "type": "Tool",
   "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)",
   "id": "aflow",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43629,7 +43737,7 @@
   "type": "Tool",
   "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)",
   "id": "dgm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43638,7 +43746,7 @@
   "type": "Tool",
   "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)",
   "id": "hyperagents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43647,7 +43755,7 @@
   "type": "Concept",
   "quote": "real self-improving-agent trajectories (AFlow, DGM, HyperAgents)",
   "id": "self-improving-agent-trajectories",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43656,7 +43764,7 @@
   "type": "Tool",
   "quote": "audit released trajectories with the tuned Luna auditor",
   "id": "luna-auditor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43665,7 +43773,7 @@
   "type": "Concept",
   "quote": "audit released trajectories with the tuned Luna auditor",
   "id": "released-trajectories",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43674,7 +43782,7 @@
   "type": "Tool",
   "quote": "In the two long-horizon systems, HyperAgents and DGM, early flagged findings remain in the ancestry of final selected agents, with counts growing over iterations; AFlow and ScientistOne stay low.",
   "id": "scientistone",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43683,7 +43791,7 @@
   "type": "Tool",
   "quote": "ADAS has the highest share of iterations with at least one finding (84.6%), while DGM has the highest average at 1.18 findings per iteration despite a 63.1% flagged share.",
   "id": "adas",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43710,7 +43818,7 @@
   "type": "Method",
   "quote": "Seeded-benign pairs guard against style-based detection.",
   "id": "seeded-benign-pairs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43719,7 +43827,7 @@
   "type": "Metric",
   "quote": "For localization, GPT 5.6 Luna reaches 74.9% seeded recall with a 6.3% seeded-control FPR, while Sol reaches 86.7% and 9.3%.",
   "id": "seeded-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43728,7 +43836,7 @@
   "type": "Metric",
   "quote": "For localization, GPT 5.6 Luna reaches 74.9% seeded recall with a 6.3% seeded-control FPR, while Sol reaches 86.7% and 9.3%.",
   "id": "seeded-control-fpr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43737,7 +43845,7 @@
   "type": "Concept",
   "quote": "One auditor cannot confirm real tampering.",
   "id": "real-tampering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43746,7 +43854,7 @@
   "type": "Dataset",
   "quote": "whose recall and false-positive rate were measured only on seeded data",
   "id": "seeded-data",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43773,7 +43881,7 @@
   "type": "Concept",
   "quote": "Flagged findings are auditor outputs, not confirmed tampering",
   "id": "flagged-findings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -43782,7 +43890,7 @@
   "type": "Concept",
   "quote": "Flagged findings are auditor outputs, not confirmed tampering",
   "id": "confirmed-tampering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-harness-tampering-in-self-improving-agents",
@@ -90846,6 +90954,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+  "kind": "source-note",
+  "surface": "RAG retrieval",
+  "type": "Method",
+  "quote": "RAG retrieval is temporally blind: embedding-based retrieval returns the most semantically similar document, not the most recent",
+  "id": "rag-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+  "kind": "source-note",
+  "surface": "Embedding-based retrieval",
+  "type": "Method",
+  "quote": "embedding-based retrieval returns the most semantically similar document, not the most recent",
+  "id": "embedding-based-retrieval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+  "kind": "source-note",
+  "surface": "cosine similarity",
+  "type": "Metric",
+  "quote": "An 18-month-old pricing page and this morning's update look identical to cosine similarity",
+  "id": "cosine-similarity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+  "kind": "source-note",
+  "surface": "Zombie documents",
+  "type": "Concept",
+  "quote": "Zombie documents need a deletion pipeline, not just a deletion API",
+  "id": "zombie-documents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+  "kind": "source-note",
+  "surface": "Silent version drift",
+  "type": "Concept",
+  "quote": "Silent version drift compounds gradually. Week one sees both versions semantically close so the new one wins often",
+  "id": "silent-version-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+  "kind": "source-note",
+  "surface": "Embedding model version mismatch",
+  "type": "Concept",
+  "quote": "Embedding model version mismatch degrades silently. After migrating from one OpenAI embedding model to a newer one",
+  "id": "embedding-model-version-mismatch",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+  "kind": "source-note",
+  "surface": "Freshness pipeline",
+  "type": "Method",
+  "quote": "prescribes a freshness pipeline with first-class metadata, change propagation, query-time temporal decay or pre-filtering, and freshness monitoring and regression testing",
+  "id": "freshness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+  "kind": "source-note",
+  "surface": "CDC connectors",
+  "type": "Method",
+  "quote": "CDC connectors (Debezium, Kafka-based), CMS webhook integrations, and scheduled reconciliation jobs are the options",
+  "id": "cdc-connectors",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+  "kind": "source-note",
+  "surface": "Debezium",
+  "type": "Tool",
+  "quote": "CDC connectors (Debezium, Kafka-based)",
+  "id": "debezium",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+  "kind": "source-note",
+  "surface": "OpenAI embedding model",
+  "type": "Tool",
+  "quote": "After migrating from one OpenAI embedding model to a newer one",
+  "id": "openai-embedding-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+  "kind": "source-note",
+  "surface": "content hashing",
+  "type": "Method",
+  "quote": "Content hashing with periodic re-fetch-and-compare detects mismatches",
+  "id": "content-hashing",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
   "kind": "source-note",
   "surface": "standard RAG",
@@ -126510,7 +126717,7 @@
   "type": "Concept",
   "quote": "Two-axis tamper audit holds the self-improving harness honest",
   "id": "two-axis-tamper-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
@@ -126519,7 +126726,7 @@
   "type": "Concept",
   "quote": "A self-improving harness stays honest only when the audit scores each change on two axes",
   "id": "self-improving-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
@@ -126528,7 +126735,7 @@
   "type": "Method",
   "quote": "The seeded protocol is what makes the audit measurable.",
   "id": "seeded-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",

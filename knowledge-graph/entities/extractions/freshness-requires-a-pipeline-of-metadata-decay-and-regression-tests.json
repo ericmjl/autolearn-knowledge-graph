@@ -1,0 +1,105 @@
+{
+ "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "67c07149030acc90",
+ "extracted_at": "2026-12-20T18:18:33-05:00",
+ "prompt_tokens": 1524,
+ "completion_tokens": 3971,
+ "reasoning_tokens": 3251,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 135.0,
+ "completion_tokens_all": 3971,
+ "entities": [
+  {
+   "name": "staleness",
+   "type": "Concept",
+   "quote": "Semantic similarity cannot see staleness."
+  },
+  {
+   "name": "half-life decay",
+   "type": "Method",
+   "quote": "half-life decay with alpha near 0.7 and a 14-day half-life lifts freshness-sensitive recall from near-zero to near-perfect"
+  },
+  {
+   "name": "freshness-sensitive recall",
+   "type": "Metric",
+   "quote": "half-life decay with alpha near 0.7 and a 14-day half-life lifts freshness-sensitive recall from near-zero to near-perfect"
+  },
+  {
+   "name": "freshness regression slice",
+   "type": "Method",
+   "quote": "a freshness regression slice run against the live production corpus fails the build when freshness recall drops below threshold"
+  },
+  {
+   "name": "freshness recall",
+   "type": "Metric",
+   "quote": "a freshness regression slice run against the live production corpus fails the build when freshness recall drops below threshold"
+  },
+  {
+   "name": "CDC connectors",
+   "type": "Tool",
+   "quote": "Propagate changes with CDC connectors, CMS webhooks, or scheduled reconciliation"
+  },
+  {
+   "name": "LangChain",
+   "type": "Tool",
+   "quote": "a year-old LangChain corpus shrank 67% without touching the index"
+  },
+  {
+   "name": "coverage drift",
+   "type": "Concept",
+   "quote": "coverage drift as the leading indicator"
+  },
+  {
+   "name": "TTL",
+   "type": "Concept",
+   "quote": "Set a TTL per content type at ingest time"
+  },
+  {
+   "name": "zombie embeddings",
+   "type": "Concept",
+   "quote": "the deletion pipeline removes zombie embeddings"
+  },
+  {
+   "name": "content hashing",
+   "type": "Method",
+   "quote": "content hashing re-embeds silently diverged versions"
+  },
+  {
+   "name": "chunk provenance",
+   "type": "Concept",
+   "quote": "Log chunk provenance on every retrieval and alert on percentile-age shifts"
+  }
+ ],
+ "relations": [
+  {
+   "source": "freshness regression slice",
+   "relation": "measured_by",
+   "target": "freshness recall",
+   "quote": "a freshness regression slice run against the live production corpus fails the build when freshness recall drops below threshold",
+   "verifier": "supported",
+   "verifier_reason": "Slice fails the build when freshness recall drops below threshold, i.e. measured by that recall."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "half-life decay",
+   "relation": "measured_by",
+   "target": "freshness-sensitive recall",
+   "quote": "half-life decay with alpha near 0.7 and a 14-day half-life lifts freshness-sensitive recall from near-zero to near-perfect",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says half-life decay lifts freshness-sensitive recall; no measurement relation asserted."
+  }
+ ]
+}
