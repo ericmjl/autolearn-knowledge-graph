@@ -114,6 +114,7 @@
 - [[notes-on-the-compaction-problem|The compaction problem]]
 - [[notes-on-mirror-reflections|Mirror Reflections]]
 - [[notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming|Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming]]
+- [[notes-on-sandbox-session-timeouts-and-cleanup-policies|Sandbox Session Timeouts and Cleanup Policies]]
 
 ## Notes
 

@@ -70,6 +70,7 @@
 - [[notes-on-lessons-from-building-claude-code|Lessons from Building Claude Code]]
 - [[notes-on-github-salehsquared-autocontext|GitHub - salehsquared/autocontext]]
 - [[notes-on-compaction-at-a-token-threshold|Compaction at a token threshold]]
+- [[notes-on-sandbox-session-timeouts-and-cleanup-policies|Sandbox Session Timeouts and Cleanup Policies]]
 
 ## Notes
 
@@ -127,6 +128,7 @@
 - [[fixed-budget-repair-repairs-what-the-union-gate-misses|Fixed-budget repair repairs what the union gate misses]]
 - [[standing-rules-must-live-in-files-re-injected-after-compaction|Standing rules must live in files re-injected after compaction]]
 - [[binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle|Binding reasoning state to its originating context makes replay a rejected handle]]
+- [[sandbox-lifecycle-is-three-clocks-not-one|Sandbox lifecycle is three clocks, not one]]
 
 ## Open questions
 

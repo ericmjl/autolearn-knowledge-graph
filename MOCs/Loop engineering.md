@@ -361,6 +361,7 @@
 - [[pairing-specific-failures-and-token-cost-set-the-harness-choice|Pairing-specific failures and token cost set the harness choice]]
 - [[checkpoints-keep-the-session-whole-instruments-catch-drift|Checkpoints keep the session whole, instruments catch drift]]
 - [[exact-minimum-action-bounds-expose-the-cost-binary-success-hides|Exact minimum-action bounds expose the cost binary success hides]]
+- [[sandbox-lifecycle-is-three-clocks-not-one|Sandbox lifecycle is three clocks, not one]]
 
 ## Open questions
 

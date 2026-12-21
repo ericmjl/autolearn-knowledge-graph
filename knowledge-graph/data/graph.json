@@ -38549,6 +38549,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy.md"
+    },
+    {
+      "id": "raw-sandbox-session-timeouts-and-cleanup-policies",
+      "type": "RawArticle",
+      "label": "Sandbox Session Timeouts and Cleanup Policies",
+      "title": "Sandbox Session Timeouts and Cleanup Policies",
+      "url": "https://sandboxreview.com/posts/sandbox-session-timeouts-and-cleanup-policies",
+      "hash_sha256": "fb4a4cd2864fe261",
+      "fetched_at": "2026-12-21T16:02:24Z",
+      "fetch_status": "ok",
+      "domain": "sandboxreview.com",
+      "path": "raw/sandbox-session-timeouts-and-cleanup-policies.md",
+      "created_at": "2026-12-21T16:15:04Z"
+    },
+    {
+      "id": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+      "type": "SourceNote",
+      "label": "Notes on: Sandbox Session Timeouts and Cleanup Policies",
+      "title": "Notes on: Sandbox Session Timeouts and Cleanup Policies",
+      "raw": "sandbox-session-timeouts-and-cleanup-policies",
+      "url": "https://sandboxreview.com/posts/sandbox-session-timeouts-and-cleanup-policies",
+      "created_at": "2026-12-21T16:02:59Z",
+      "updated_at": "2026-12-21T16:02:59Z",
+      "path": "source-notes/notes-on-sandbox-session-timeouts-and-cleanup-policies.md"
+    },
+    {
+      "id": "sandbox-lifecycle-is-three-clocks-not-one",
+      "type": "EvergreenNote",
+      "label": "Sandbox lifecycle is three clocks, not one",
+      "title": "Sandbox lifecycle is three clocks, not one",
+      "slug": "sandbox-lifecycle-is-three-clocks-not-one",
+      "inputs": [
+        "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+        "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
+      ],
+      "provenance_urls": [
+        "https://sandboxreview.com/posts/sandbox-session-timeouts-and-cleanup-policies",
+        "https://docs.openhands.dev/cookbook/warm-sandbox-pool",
+        "https://dev.to/aiagentengineering/how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies-14pk"
+      ],
+      "created_at": "2026-12-21T16:11:25Z",
+      "updated_at": "2026-12-21T16:11:25Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/sandbox-lifecycle-is-three-clocks-not-one.md"
     }
   ],
   "edges": [
@@ -58778,6 +58824,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -61301,6 +61375,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
       "target": "raw-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+      "target": "raw-sandbox-session-timeouts-and-cleanup-policies"
     },
     {
       "type": "SUMMARIZES",
@@ -69309,6 +69388,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "sandbox-lifecycle-is-three-clocks-not-one",
+      "target": "notes-on-sandbox-session-timeouts-and-cleanup-policies"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "sandbox-lifecycle-is-three-clocks-not-one",
+      "target": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "scale-sets-the-wiki-versus-rag-crossover",
       "target": "notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality"
     },
@@ -71269,34 +71358,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
-      "target": "chain-of-thought",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
