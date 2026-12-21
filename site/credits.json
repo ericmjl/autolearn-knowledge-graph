@@ -4087,6 +4087,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "the-myth-of-opaque-ai-reasoning-tokens": {
+  "title": "The Myth of Opaque AI Reasoning Tokens",
+  "url": "https://mortezaa.com/the-myth-of-opaque-ai-reasoning-tokens/",
+  "authors": "Morteza Bahmani, مرتضی بهمنی",
+  "publication": "Morteza Bahmani",
+  "date": "2026-11-09"
+ },
  "the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates": {
   "title": "The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co",
   "url": "https://tianpan.co/blog/2026/06/03/the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
