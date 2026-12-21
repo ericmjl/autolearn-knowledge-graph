@@ -1,0 +1,54 @@
+{
+ "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1181,
+ "completion_tokens": 1166,
+ "reasoning_tokens": 949,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.4,
+ "completion_tokens_all": 1166,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "checkpoint layer",
+   "relation": "contrasts_with",
+   "target": "instrument layer",
+   "verdict": "supported",
+   "reason": "Quote explicitly frames the two layers as opposite sides of the boundary."
+  },
+  {
+   "id": 1,
+   "source": "Smart Compaction",
+   "relation": "uses",
+   "target": "progressive checkpoint",
+   "verdict": "supported",
+   "reason": "Quote states Smart Compaction acts on both sides via a progressive checkpoint of session state."
+  },
+  {
+   "id": 2,
+   "source": "Smart Compaction",
+   "relation": "improves_on",
+   "target": "auto-compact",
+   "verdict": "supported",
+   "reason": "Quote contrasts auto-compact dropping detail with Smart Compaction acting on both sides."
+  },
+  {
+   "id": 3,
+   "source": "Ghost lexicon",
+   "relation": "uses",
+   "target": "operator-correction spike",
+   "verdict": "supported",
+   "reason": "Quote says Ghost lexicon and peers turn the operator-correction spike into a scored signal."
+  },
+  {
+   "id": 4,
+   "source": "Ghost lexicon",
+   "relation": "contrasts_with",
+   "target": "typed invariants",
+   "verdict": "supported",
+   "reason": "Quote contrasts surface-drift measurement with typed invariants verifying the boundary."
+  }
+ ]
+}

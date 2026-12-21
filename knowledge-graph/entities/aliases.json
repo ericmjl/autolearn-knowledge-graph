@@ -52995,6 +52995,90 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "checkpoint-layer": {
+   "name": "checkpoint layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "instrument-layer": {
+   "name": "instrument layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "smart-compaction": {
+   "name": "Smart Compaction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auto-compact": {
+   "name": "auto-compact",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavioral-footprint": {
+   "name": "behavioral footprint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shadow-recovery-telemetry": {
+   "name": "Shadow recovery telemetry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "operator-correction-spike": {
+   "name": "operator-correction spike",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "progressive-checkpoint": {
+   "name": "progressive checkpoint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-optimizer": {
+   "name": "Token Optimizer",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recovery-telemetry": {
+   "name": "recovery telemetry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mode-aware-preserve-drop": {
+   "name": "mode-aware PRESERVE/DROP",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cold-resume-lean": {
+   "name": "Cold-resume-lean",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compression-and-continuity": {
+   "name": "Compression and continuity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structural-overhead": {
+   "name": "structural overhead",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -80110,6 +80194,96 @@
    "string": 0.815,
    "cosine": 0.893,
    "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "checkpoint layer",
+   "b": "checkpoint",
+   "b_id": "checkpoint",
+   "string": 0.769,
+   "cosine": 0.888,
+   "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Smart Compaction",
+   "b": "automatic compaction",
+   "b_id": "automatic-compaction",
+   "string": 0.778,
+   "cosine": 0.842,
+   "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "auto-compact",
+   "b": "AutoCompact",
+   "b_id": "autocompact",
+   "string": 0.957,
+   "cosine": 0.81,
+   "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "behavioral footprint",
+   "b": "behavioral footprint drift",
+   "b_id": "behavioral-footprint-drift",
+   "string": 0.87,
+   "cosine": 0.874,
+   "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "operator-correction spike",
+   "b": "operator corrections",
+   "b_id": "operator-corrections",
+   "string": 0.864,
+   "cosine": 0.823,
+   "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Token Optimizer",
+   "b": "Daily Token Optimizer",
+   "b_id": "daily-token-optimizer",
+   "string": 0.833,
+   "cosine": 0.892,
+   "note": "notes-on-the-compaction-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "recovery telemetry",
+   "b": "Shadow recovery telemetry",
+   "b_id": "shadow-recovery-telemetry",
+   "string": 0.837,
+   "cosine": 0.884,
+   "note": "notes-on-the-compaction-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Compression and continuity",
+   "b": "compaction discontinuity",
+   "b_id": "compaction-discontinuity",
+   "string": 0.76,
+   "cosine": 0.701,
+   "note": "notes-on-the-compaction-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structural overhead",
+   "b": "structural coherence",
+   "b_id": "structural-coherence",
+   "string": 0.769,
+   "cosine": 0.769,
+   "note": "notes-on-the-compaction-problem",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

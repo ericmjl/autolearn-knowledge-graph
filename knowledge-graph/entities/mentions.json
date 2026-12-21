@@ -12591,6 +12591,114 @@
   "how": "alias"
  },
  {
+  "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+  "kind": "evergreen",
+  "surface": "fold boundary",
+  "type": "Concept",
+  "quote": "Checkpoint restore and surface drift detection cover opposite sides of the fold boundary",
+  "id": "fold-boundary",
+  "how": "alias"
+ },
+ {
+  "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+  "kind": "evergreen",
+  "surface": "checkpoint layer",
+  "type": "Concept",
+  "quote": "the checkpoint layer preserves what continuity the summary would drop",
+  "id": "checkpoint-layer",
+  "how": "new"
+ },
+ {
+  "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+  "kind": "evergreen",
+  "surface": "instrument layer",
+  "type": "Concept",
+  "quote": "while the instrument layer decides whether the boundary was clean",
+  "id": "instrument-layer",
+  "how": "new"
+ },
+ {
+  "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+  "kind": "evergreen",
+  "surface": "Smart Compaction",
+  "type": "Method",
+  "quote": "Smart Compaction acts on both sides of the boundary",
+  "id": "smart-compaction",
+  "how": "new"
+ },
+ {
+  "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+  "kind": "evergreen",
+  "surface": "auto-compact",
+  "type": "Method",
+  "quote": "auto-compact keeps the gist and drops the detail",
+  "id": "auto-compact",
+  "how": "new"
+ },
+ {
+  "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+  "kind": "evergreen",
+  "surface": "typed invariants",
+  "type": "Concept",
+  "quote": "typed invariants (active objective, open operations, artifact digests, next allowed transition) let the application verify the boundary instead of trusting prose",
+  "id": "typed-invariants",
+  "how": "alias"
+ },
+ {
+  "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+  "kind": "evergreen",
+  "surface": "Ghost lexicon",
+  "type": "Method",
+  "quote": "Ghost lexicon, behavioral footprint, and semantic embedding distance read what the agent emits after the boundary",
+  "id": "ghost-lexicon",
+  "how": "alias"
+ },
+ {
+  "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+  "kind": "evergreen",
+  "surface": "behavioral footprint",
+  "type": "Method",
+  "quote": "Ghost lexicon, behavioral footprint, and semantic embedding distance read what the agent emits after the boundary",
+  "id": "behavioral-footprint",
+  "how": "new"
+ },
+ {
+  "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+  "kind": "evergreen",
+  "surface": "semantic embedding distance",
+  "type": "Method",
+  "quote": "Ghost lexicon, behavioral footprint, and semantic embedding distance read what the agent emits after the boundary",
+  "id": "semantic-embedding-distance",
+  "how": "alias"
+ },
+ {
+  "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+  "kind": "evergreen",
+  "surface": "Shadow recovery telemetry",
+  "type": "Concept",
+  "quote": "Shadow recovery telemetry fills the gap between them",
+  "id": "shadow-recovery-telemetry",
+  "how": "new"
+ },
+ {
+  "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+  "kind": "evergreen",
+  "surface": "operator-correction spike",
+  "type": "Metric",
+  "quote": "turn the 41.9% operator-correction spike against a 17.7% baseline into a scored signal",
+  "id": "operator-correction-spike",
+  "how": "new"
+ },
+ {
+  "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+  "kind": "evergreen",
+  "surface": "progressive checkpoint",
+  "type": "Method",
+  "quote": "a progressive checkpoint of session state, active task, key decisions, recent errors, agent state, and open work",
+  "id": "progressive-checkpoint",
+  "how": "new"
+ },
+ {
   "note": "choose-verifiers-by-decoupled-evidence-not-aggregate-recall",
   "kind": "evergreen",
   "surface": "Verification Trap",
@@ -82671,7 +82779,7 @@
   "type": "Metric",
   "quote": "resolution rates differ by up to 44 percentage points across harnesses",
   "id": "resolution-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
@@ -82698,7 +82806,7 @@
   "type": "Tool",
   "quote": "three lightweight coding models (Qwen3-Coder-Next, GLM-4.7-Flash, Devstral-Small)",
   "id": "qwen3-coder-next",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
@@ -82707,7 +82815,7 @@
   "type": "Tool",
   "quote": "three lightweight coding models (Qwen3-Coder-Next, GLM-4.7-Flash, Devstral-Small)",
   "id": "glm-4.7-flash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
@@ -95065,6 +95173,87 @@
   "quote": "not pass/fail tests of instruction",
   "id": "pass-fail-tests",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-the-compaction-problem",
+  "kind": "source-note",
+  "surface": "auto-compact",
+  "type": "Concept",
+  "quote": "auto-compact replaces the conversation with a summary that keeps the gist and drops the detail",
+  "id": "auto-compact",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-compaction-problem",
+  "kind": "source-note",
+  "surface": "Smart Compaction",
+  "type": "Method",
+  "quote": "It describes Smart Compaction as acting on both sides of the boundary",
+  "id": "smart-compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-compaction-problem",
+  "kind": "source-note",
+  "surface": "Token Optimizer",
+  "type": "Tool",
+  "quote": "Token Optimizer records restore delivery, tool errors, unchanged re-reads, repeated failed calls and loop events",
+  "id": "token-optimizer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-compaction-problem",
+  "kind": "source-note",
+  "surface": "recovery telemetry",
+  "type": "Concept",
+  "quote": "shadow-only recovery telemetry (restore delivery, tool errors, unchanged re-reads, repeated failed calls and loop events)",
+  "id": "recovery-telemetry",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-compaction-problem",
+  "kind": "source-note",
+  "surface": "checkpoint",
+  "type": "Concept",
+  "quote": "Smart Compaction captures a checkpoint of session state, the active task, key decisions, recent errors, agent state, and open work",
+  "id": "checkpoint",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-compaction-problem",
+  "kind": "source-note",
+  "surface": "mode-aware PRESERVE/DROP",
+  "type": "Method",
+  "quote": "checkpoint before, mode-aware PRESERVE/DROP at compaction, restore after",
+  "id": "mode-aware-preserve-drop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-compaction-problem",
+  "kind": "source-note",
+  "surface": "Cold-resume-lean",
+  "type": "Method",
+  "quote": "Cold-resume-lean reopens a deep session lean instead of grinding or paying full price",
+  "id": "cold-resume-lean",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-compaction-problem",
+  "kind": "source-note",
+  "surface": "Compression and continuity",
+  "type": "Concept",
+  "quote": "Compression and continuity are one feature, not two",
+  "id": "compression-and-continuity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-compaction-problem",
+  "kind": "source-note",
+  "surface": "structural overhead",
+  "type": "Concept",
+  "quote": "Compaction re-sends structural overhead and restore plus re-sent overhead are separate costs",
+  "id": "structural-overhead",
+  "how": "new"
  },
  {
   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
@@ -108222,7 +108411,7 @@
   "type": "Paper",
   "quote": "According to the Pairing Matters source, a controlled full-factorial sweep",
   "id": "pairing-matters",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
@@ -108240,7 +108429,7 @@
   "type": "Method",
   "quote": "a controlled full-factorial sweep of six harnesses",
   "id": "full-factorial-sweep",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
@@ -108258,7 +108447,7 @@
   "type": "Concept",
   "quote": "charged tokens per resolved task vary by more than 20-fold",
   "id": "charged-tokens-per-resolved-task",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
@@ -108267,7 +108456,7 @@
   "type": "Concept",
   "quote": "A taxonomy of five behavioural failure mechanisms applied to 1,100 unsuccessful runs",
   "id": "five-behavioural-failure-mechanisms",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
@@ -108312,7 +108501,7 @@
   "type": "Tool",
   "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
   "id": "autocoderover",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
@@ -108321,7 +108510,7 @@
   "type": "Tool",
   "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
   "id": "agentless",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause",

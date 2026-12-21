@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-the-compaction-problem",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1044,
+ "completion_tokens": 668,
+ "reasoning_tokens": 499,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.3,
+ "completion_tokens_all": 668,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "mode-aware PRESERVE/DROP",
+   "relation": "part_of",
+   "target": "Smart Compaction",
+   "verdict": "supported",
+   "reason": "Quote lists mode-aware PRESERVE/DROP as a stage within Smart Compaction."
+  },
+  {
+   "id": 1,
+   "source": "recovery telemetry",
+   "relation": "part_of",
+   "target": "Smart Compaction",
+   "verdict": "supported",
+   "reason": "Quote includes shadow-only recovery telemetry as part of Smart Compaction."
+  },
+  {
+   "id": 2,
+   "source": "Smart Compaction",
+   "relation": "uses",
+   "target": "checkpoint",
+   "verdict": "supported",
+   "reason": "Quote says Smart Compaction captures a checkpoint of session state."
+  },
+  {
+   "id": 3,
+   "source": "Cold-resume-lean",
+   "relation": "depends_on",
+   "target": "checkpoint",
+   "verdict": "supported",
+   "reason": "Quote says reopening lean reconstructs context from the checkpoint."
+  }
+ ]
+}

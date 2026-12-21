@@ -1,0 +1,132 @@
+{
+ "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "89a137d8c2b843ec",
+ "extracted_at": "2026-12-20T23:22:43-05:00",
+ "prompt_tokens": 1502,
+ "completion_tokens": 5862,
+ "reasoning_tokens": 4811,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 468.1,
+ "completion_tokens_all": 17862,
+ "entities": [
+  {
+   "name": "fold boundary",
+   "type": "Concept",
+   "quote": "Checkpoint restore and surface drift detection cover opposite sides of the fold boundary"
+  },
+  {
+   "name": "checkpoint layer",
+   "type": "Concept",
+   "quote": "the checkpoint layer preserves what continuity the summary would drop"
+  },
+  {
+   "name": "instrument layer",
+   "type": "Concept",
+   "quote": "while the instrument layer decides whether the boundary was clean"
+  },
+  {
+   "name": "Smart Compaction",
+   "type": "Method",
+   "quote": "Smart Compaction acts on both sides of the boundary"
+  },
+  {
+   "name": "auto-compact",
+   "type": "Method",
+   "quote": "auto-compact keeps the gist and drops the detail"
+  },
+  {
+   "name": "typed invariants",
+   "type": "Concept",
+   "quote": "typed invariants (active objective, open operations, artifact digests, next allowed transition) let the application verify the boundary instead of trusting prose"
+  },
+  {
+   "name": "Ghost lexicon",
+   "type": "Method",
+   "quote": "Ghost lexicon, behavioral footprint, and semantic embedding distance read what the agent emits after the boundary"
+  },
+  {
+   "name": "behavioral footprint",
+   "type": "Method",
+   "quote": "Ghost lexicon, behavioral footprint, and semantic embedding distance read what the agent emits after the boundary"
+  },
+  {
+   "name": "semantic embedding distance",
+   "type": "Method",
+   "quote": "Ghost lexicon, behavioral footprint, and semantic embedding distance read what the agent emits after the boundary"
+  },
+  {
+   "name": "Shadow recovery telemetry",
+   "type": "Concept",
+   "quote": "Shadow recovery telemetry fills the gap between them"
+  },
+  {
+   "name": "operator-correction spike",
+   "type": "Metric",
+   "quote": "turn the 41.9% operator-correction spike against a 17.7% baseline into a scored signal"
+  },
+  {
+   "name": "progressive checkpoint",
+   "type": "Method",
+   "quote": "a progressive checkpoint of session state, active task, key decisions, recent errors, agent state, and open work"
+  }
+ ],
+ "relations": [
+  {
+   "source": "checkpoint layer",
+   "relation": "contrasts_with",
+   "target": "instrument layer",
+   "quote": "Checkpoint restore and surface drift detection cover opposite sides of the fold boundary: the checkpoint layer preserves what continuity the summary would drop, while the instrument layer decides whether the boundary was clean.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly frames the two layers as opposite sides of the boundary."
+  },
+  {
+   "source": "Smart Compaction",
+   "relation": "uses",
+   "target": "progressive checkpoint",
+   "quote": "Smart Compaction acts on both sides of the boundary: a progressive checkpoint of session state",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Smart Compaction acts on both sides via a progressive checkpoint of session state.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Smart Compaction",
+   "relation": "improves_on",
+   "target": "auto-compact",
+   "quote": "auto-compact keeps the gist and drops the detail (decisions, error-and-fix sequences, agent state, reasoning behind the code in view), and there is no fixed per-compaction loss rate. Smart Compaction acts on both sides of the boundary",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts auto-compact dropping detail with Smart Compaction acting on both sides."
+  },
+  {
+   "source": "Ghost lexicon",
+   "relation": "contrasts_with",
+   "target": "typed invariants",
+   "quote": "Ghost lexicon, behavioral footprint, and semantic embedding distance read what the agent emits after the boundary, per the three-surface-instruments note, and turn the 41.9% operator-correction spike against a 17.7% baseline into a scored signal, but they measure surface drift, not lost detail. In the typed-invariants note, typed invariants (active objective, open operations, artifact digests, next allowed transition) let the application verify the boundary instead of trusting prose.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts surface-drift measurement with typed invariants verifying the boundary."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Ghost lexicon",
+   "relation": "uses",
+   "target": "operator-correction spike",
+   "quote": "Ghost lexicon, behavioral footprint, and semantic embedding distance read what the agent emits after the boundary, per the three-surface-instruments note, and turn the 41.9% operator-correction spike against a 17.7% baseline into a scored signal",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Ghost lexicon and peers turn the operator-correction spike into a scored signal.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}
