@@ -111,6 +111,7 @@
 - [[notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems|The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems]]
 - [[notes-on-an-agent-s-own-compaction-summary-is-untrusted-input|An agent's own compaction summary is untrusted input]]
 - [[notes-on-reward-hacking-in-the-era-of-large-models-mechanisms-emergent-misalignment-challenges|Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges Thanks: Correspondence to: zhengxq@fudan.edu.cn]]
+- [[notes-on-the-compaction-problem|The compaction problem]]
 
 ## Notes
 
@@ -220,6 +221,7 @@
 - [[per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production|Per-slice constraints and a replayed canary keep guardrail thresholds honest in production]]
 - [[standing-rules-must-live-in-files-re-injected-after-compaction|Standing rules must live in files re-injected after compaction]]
 - [[linear-probes-read-the-plan-before-the-suppress|Linear probes read the plan before the suppress]]
+- [[checkpoints-keep-the-session-whole-instruments-catch-drift|Checkpoints keep the session whole, instruments catch drift]]
 
 ## Open questions
 

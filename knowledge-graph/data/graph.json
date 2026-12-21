@@ -37887,6 +37887,81 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/pairing-specific-failures-and-token-cost-set-the-harness-choice.md"
+    },
+    {
+      "id": "tool-errors",
+      "type": "Concept",
+      "label": "Tool Errors",
+      "created_at": "2026-12-21T04:14:04.137770Z",
+      "discovered": true,
+      "discovery_count": 9,
+      "source_notes": [
+        "checkpoints-keep-the-session-whole-instruments-catch-drift",
+        "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+        "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+        "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+        "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+        "notes-on-the-compaction-problem",
+        "notes-on-writing-effective-tools-for-ai-agents",
+        "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
+        "tool-evaluation-must-measure-more-than-accuracy"
+      ]
+    },
+    {
+      "id": "raw-the-compaction-problem",
+      "type": "RawArticle",
+      "label": "The compaction problem",
+      "title": "The compaction problem",
+      "url": "https://token-optimizer.dev/concepts/compaction-model/",
+      "hash_sha256": "813fe841f6e3a29d",
+      "fetched_at": "2026-12-21T04:01:53Z",
+      "fetch_status": "ok",
+      "domain": "token-optimizer.dev",
+      "path": "raw/the-compaction-problem.md",
+      "created_at": "2026-12-21T04:14:04Z"
+    },
+    {
+      "id": "notes-on-the-compaction-problem",
+      "type": "SourceNote",
+      "label": "Notes on: The compaction problem",
+      "title": "Notes on: The compaction problem",
+      "raw": "the-compaction-problem",
+      "url": "https://token-optimizer.dev/concepts/compaction-model/",
+      "created_at": "2026-12-21T04:02:19Z",
+      "updated_at": "2026-12-21T04:02:19Z",
+      "path": "source-notes/notes-on-the-compaction-problem.md"
+    },
+    {
+      "id": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+      "type": "EvergreenNote",
+      "label": "Checkpoints keep the session whole, instruments catch drift",
+      "title": "Checkpoints keep the session whole, instruments catch drift",
+      "slug": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+      "inputs": [
+        "notes-on-the-compaction-problem",
+        "three-surface-instruments-detect-compaction-induced-agent-drift",
+        "typed-invariants-turn-compaction-boundaries-into-testable-checkpoints"
+      ],
+      "provenance_urls": [
+        "https://token-optimizer.dev/concepts/compaction-model/",
+        "https://github.com/agent-morrow/compression-monitor",
+        "https://langwatch.ai/research/finding-the-optimal-context-window",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.truefoundry.com/blog/trueforge-context-compaction-explained",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://pydantic.dev/docs/ai/capabilities/compaction/"
+      ],
+      "created_at": "2026-12-21T04:10:38Z",
+      "updated_at": "2026-12-21T04:10:38Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/checkpoints-keep-the-session-whole-instruments-catch-drift.md"
     }
   ],
   "edges": [
@@ -57661,6 +57736,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -60457,6 +60553,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-the-compaction-problem",
+      "target": "raw-the-compaction-problem"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
       "target": "raw-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think"
     },
@@ -63014,6 +63115,21 @@
       "type": "SYNTHESIZES",
       "source": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
       "target": "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+      "target": "notes-on-the-compaction-problem"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+      "target": "three-surface-instruments-detect-compaction-induced-agent-drift"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+      "target": "typed-invariants-turn-compaction-boundaries-into-testable-checkpoints"
     },
     {
       "type": "SYNTHESIZES",
@@ -69960,22 +70076,71 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
-      "target": "coding-agents",
+      "source": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+      "target": "tool-errors",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
-      "target": "harness-choice",
+      "source": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+      "target": "tool-errors",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
-      "target": "token-cost",
+      "source": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-compaction-problem",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-compaction-problem",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-writing-effective-tools-for-ai-agents",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "checkpoints-keep-the-session-whole-instruments-catch-drift",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-evaluation-must-measure-more-than-accuracy",
+      "target": "tool-errors",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

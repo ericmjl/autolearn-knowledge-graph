@@ -358,6 +358,7 @@
 - [[a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit|A weekly drift cron is the standing floor for a judge audit]]
 - [[escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution|Escalation bands re-derive from live long-tail traffic, not the benchmark distribution]]
 - [[pairing-specific-failures-and-token-cost-set-the-harness-choice|Pairing-specific failures and token cost set the harness choice]]
+- [[checkpoints-keep-the-session-whole-instruments-catch-drift|Checkpoints keep the session whole, instruments catch drift]]
 
 ## Open questions
 
