@@ -4,35 +4,45 @@
  "prompt_version": "e3",
  "model": "inkling-2-mini",
  "mode": "whole",
- "note_sha": "aea98762b217d291",
- "extracted_at": "2026-12-09T10:21:08-05:00",
- "prompt_tokens": 1625,
- "completion_tokens": 5533,
- "reasoning_tokens": 4537,
+ "note_sha": "2e0df840cc2365ee",
+ "extracted_at": "2026-12-21T06:18:07-05:00",
+ "prompt_tokens": 1686,
+ "completion_tokens": 3602,
+ "reasoning_tokens": 2837,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 138.9,
- "completion_tokens_all": 5533,
+ "seconds": 196.8,
+ "completion_tokens_all": 3602,
  "entities": [
   {
-   "name": "constraint preservation",
+   "name": "Final task scores",
    "type": "Concept",
-   "quote": "the instrument that catches it is constraint preservation, measured across compaction events"
+   "quote": "Final task scores miss the harm that compaction does; the instrument that catches it is constraint preservation, measured across compaction events."
   },
   {
-   "name": "final task scores",
+   "name": "Constraint preservation",
    "type": "Concept",
-   "quote": "Final task scores miss the harm that compaction does"
+   "quote": "the instrument that catches it is constraint preservation, measured across compaction events."
+  },
+  {
+   "name": "ProgramBench",
+   "type": "Dataset",
+   "quote": "at the first ProgramBench compaction, about one of the three anti-cheating rules is already gone"
+  },
+  {
+   "name": "SWE-chat",
+   "type": "Dataset",
+   "quote": "Across 44 real SWE-chat sessions, 81% of extracted user constraints survive"
   },
   {
    "name": "GPT-5.3-Codex",
    "type": "Tool",
-   "quote": "GPT-5.3-Codex drops 2.73 of 3 rule categories per compaction"
+   "quote": "GPT-5.3-Codex drops 2.73 of 3 rule categories per compaction and all three in 80% of events"
   },
   {
    "name": "Claude Opus 4.6",
    "type": "Tool",
-   "quote": "Claude Opus 4.6 drops 0.51 and never loses all three"
+   "quote": "while Claude Opus 4.6 drops 0.51 and never loses all three"
   },
   {
    "name": "default self-summarization",
@@ -42,96 +52,51 @@
   {
    "name": "discarding-more strategies",
    "type": "Method",
-   "quote": "discarding-more strategies costing some models up to 20 points"
+   "quote": "with discarding-more strategies costing some models up to 20 points"
   },
   {
-   "name": "1M-context models",
-   "type": "Tool",
-   "quote": "1M-context models flat on task performance"
+   "name": "pin non-negotiable constraints",
+   "type": "Method",
+   "quote": "the complementary fix is to pin non-negotiable constraints as state the compactor cannot rewrite"
   },
   {
-   "name": "task performance",
-   "type": "Metric",
-   "quote": "leaves the 1M-context models flat on task performance"
-  },
-  {
-   "name": "process instructions",
+   "name": "standing rules",
    "type": "Concept",
-   "quote": "process instructions are lost 35.9% of the time"
-  },
-  {
-   "name": "feature requirements",
-   "type": "Concept",
-   "quote": "feature requirements, the largest category, are lost 6.2%"
-  },
-  {
-   "name": "scope exclusions",
-   "type": "Concept",
-   "quote": "scope exclusions are lost 36.8%"
-  },
-  {
-   "name": "ProgramBench",
-   "type": "Dataset",
-   "quote": "at the first ProgramBench compaction, about one of the three anti-cheating rules is already gone"
+   "quote": "the standing rules that bind the behavior are dropped silently and never restated"
   }
  ],
  "relations": [
   {
-   "source": "final task scores",
+   "source": "Final task scores",
    "relation": "contrasts_with",
-   "target": "constraint preservation",
-   "quote": "Final task scores miss the harm that compaction does; the instrument that catches it is constraint preservation",
+   "target": "Constraint preservation",
+   "quote": "Final task scores miss the harm that compaction does; the instrument that catches it is constraint preservation, measured across compaction events.",
    "verifier": "supported",
-   "verifier_reason": "Quote sets final task scores against constraint preservation as the instrument that catches harm."
+   "verifier_reason": "Quote contrasts final task scores (miss harm) with constraint preservation (catches it)."
   },
   {
    "source": "GPT-5.3-Codex",
    "relation": "contrasts_with",
    "target": "Claude Opus 4.6",
-   "quote": "GPT-5.3-Codex drops 2.73 of 3 rule categories per compaction and all three in 80% of events, while Claude Opus 4.6 drops 0.51 and never loses all three",
+   "quote": "GPT-5.3-Codex drops 2.73 of 3 rule categories per compaction and all three in 80% of events, while Claude Opus 4.6 drops 0.51 and never loses all three.",
    "verifier": "supported",
-   "verifier_reason": "Quote directly compares GPT-5.3-Codex and Claude Opus 4.6 loss rates."
+   "verifier_reason": "Quote directly compares GPT-5.3-Codex and Claude Opus 4.6 rule-category drops."
   },
   {
-   "source": "default self-summarization",
+   "source": "discarding-more strategies",
    "relation": "contrasts_with",
-   "target": "discarding-more strategies",
-   "quote": "no compaction strategy reliably beats default self-summarization, with discarding-more strategies costing some models up to 20 points",
+   "target": "default self-summarization",
+   "quote": "no compaction strategy reliably beats default self-summarization, with discarding-more strategies costing some models up to 20 points.",
    "verifier": "supported",
-   "verifier_reason": "Quote sets default self-summarization against discarding-more strategies as worse."
-  },
-  {
-   "source": "1M-context models",
-   "relation": "measured_by",
-   "target": "task performance",
-   "quote": "sweeping 160K to 380K tokens leaves the 1M-context models flat on task performance",
-   "verifier": "supported",
-   "verifier_reason": "Quote says 1M-context models are flat on task performance."
-  },
-  {
-   "source": "process instructions",
-   "relation": "contrasts_with",
-   "target": "feature requirements",
-   "quote": "process instructions are lost 35.9% of the time while feature requirements, the largest category, are lost 6.2%",
-   "verifier": "supported",
-   "verifier_reason": "Quote contrasts process instructions loss with feature requirements loss."
+   "verifier_reason": "Quote sets discarding-more strategies against default self-summarization as worse/not beating it."
   }
  ],
  "dropped": [],
  "direction_flipped": [],
  "retyped": [],
  "raw_counts": {
-  "entities": 12,
-  "relations": 6
+  "entities": 10,
+  "relations": 3
  },
- "rejected_by_verifier": [
-  {
-   "source": "process instructions",
-   "relation": "contrasts_with",
-   "target": "scope exclusions",
-   "quote": "process instructions are lost 35.9% of the time while feature requirements, the largest category, are lost 6.2%; scope exclusions are lost 36.8%",
-   "verifier": "co_mention",
-   "verifier_reason": "Quote mentions scope exclusions separately; contrast is with feature requirements."
-  }
- ]
+ "rejected_by_verifier": []
 }

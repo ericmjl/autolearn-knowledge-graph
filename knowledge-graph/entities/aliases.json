@@ -31984,36 +31984,6 @@
    "aliases": [],
    "status": "auto"
   },
-  "1m-context-models": {
-   "name": "1M-context models",
-   "type": "Tool",
-   "aliases": [],
-   "status": "auto"
-  },
-  "task-performance": {
-   "name": "task performance",
-   "type": "Metric",
-   "aliases": [],
-   "status": "auto"
-  },
-  "process-instructions": {
-   "name": "process instructions",
-   "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
-  "feature-requirements": {
-   "name": "feature requirements",
-   "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
-  "scope-exclusions": {
-   "name": "scope exclusions",
-   "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
   "programbench": {
    "name": "ProgramBench",
    "type": "Dataset",
@@ -53537,6 +53507,24 @@
   "ciphertext-compute": {
    "name": "ciphertext compute",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pin-non-negotiable-constraints": {
+   "name": "pin non-negotiable constraints",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hiroki-tamba": {
+   "name": "Hiroki Tamba",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conflation-of-observation-and-persistence": {
+   "name": "conflation of observation and persistence",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }

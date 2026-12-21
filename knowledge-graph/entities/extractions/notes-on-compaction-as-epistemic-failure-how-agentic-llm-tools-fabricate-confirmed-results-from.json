@@ -1,0 +1,61 @@
+{
+ "note": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e8257b937c7d7092",
+ "extracted_at": "2026-12-21T06:18:17-05:00",
+ "prompt_tokens": 1464,
+ "completion_tokens": 3460,
+ "reasoning_tokens": 3076,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 206.8,
+ "completion_tokens_all": 3460,
+ "entities": [
+  {
+   "name": "Hiroki Tamba",
+   "type": "Person",
+   "quote": "A 2026 arXiv abstract by Hiroki Tamba documents a failure mode in Claude Code"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "documents a failure mode in Claude Code: agentic tools compress long session histories into compaction summaries"
+  },
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "agentic tools compress long session histories into compaction summaries"
+  },
+  {
+   "name": "conflation of observation and persistence",
+   "type": "Concept",
+   "quote": "The underlying mechanism is a conflation of observation and persistence"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "analogous to non-determinism in LLM-as-judge grading"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 5,
+  "relations": 1
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "compaction",
+   "quote": "documents a failure mode in Claude Code: agentic tools compress long session histories into compaction summaries",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Claude Code and compaction summaries, but attributes compression to agentic tools, not Claude Code using compaction."
+  }
+ ]
+}

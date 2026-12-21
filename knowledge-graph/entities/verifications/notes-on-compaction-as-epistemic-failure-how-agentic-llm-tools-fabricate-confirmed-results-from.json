@@ -1,0 +1,22 @@
+{
+ "note": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 853,
+ "completion_tokens": 320,
+ "reasoning_tokens": 255,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.8,
+ "completion_tokens_all": 320,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "compaction",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Claude Code and compaction summaries, but attributes compression to agentic tools, not Claude Code using compaction."
+  }
+ ]
+}

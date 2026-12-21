@@ -11085,7 +11085,7 @@
   "type": "Concept",
   "quote": "Binding a reasoning handle to its originating user, session, and exact model turns a replayable artifact into a rejected handle",
   "id": "reasoning-handle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
@@ -11112,7 +11112,7 @@
   "type": "Concept",
   "quote": "ZDR limits logs, storage, and secondary use but does not state that the remote model evaluated ciphertext",
   "id": "zdr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
@@ -11130,7 +11130,7 @@
   "type": "Organization",
   "quote": "Providers such as AWS, Azure, OpenAI and Anthropic expose eligibility, configuration, and storage controls around conventional inference; local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds.",
   "id": "azure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
@@ -11157,7 +11157,7 @@
   "type": "Concept",
   "quote": "Providers such as AWS, Azure, OpenAI and Anthropic expose eligibility, configuration, and storage controls around conventional inference; local encryption, ciphertext compute, encrypted egress, and local answer release are the boundary the application adds.",
   "id": "local-encryption",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
@@ -11166,7 +11166,7 @@
   "type": "Concept",
   "quote": "each of those is a separate retention boundary",
   "id": "retention-boundary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "blind-panels-hide-names-not-self-preference-bias",
@@ -22754,19 +22754,37 @@
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
   "kind": "evergreen",
-  "surface": "constraint preservation",
+  "surface": "Final task scores",
   "type": "Concept",
-  "quote": "the instrument that catches it is constraint preservation, measured across compaction events",
+  "quote": "Final task scores miss the harm that compaction does; the instrument that catches it is constraint preservation, measured across compaction events.",
+  "id": "final-task-scores",
+  "how": "alias"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "Constraint preservation",
+  "type": "Concept",
+  "quote": "the instrument that catches it is constraint preservation, measured across compaction events.",
   "id": "constraint-preservation",
   "how": "alias"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
   "kind": "evergreen",
-  "surface": "final task scores",
-  "type": "Concept",
-  "quote": "Final task scores miss the harm that compaction does",
-  "id": "final-task-scores",
+  "surface": "ProgramBench",
+  "type": "Dataset",
+  "quote": "at the first ProgramBench compaction, about one of the three anti-cheating rules is already gone",
+  "id": "programbench",
+  "how": "alias"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "SWE-chat",
+  "type": "Dataset",
+  "quote": "Across 44 real SWE-chat sessions, 81% of extracted user constraints survive",
+  "id": "swe-chat",
   "how": "alias"
  },
  {
@@ -22774,7 +22792,7 @@
   "kind": "evergreen",
   "surface": "GPT-5.3-Codex",
   "type": "Tool",
-  "quote": "GPT-5.3-Codex drops 2.73 of 3 rule categories per compaction",
+  "quote": "GPT-5.3-Codex drops 2.73 of 3 rule categories per compaction and all three in 80% of events",
   "id": "gpt-5.2-codex",
   "how": "alias"
  },
@@ -22783,7 +22801,7 @@
   "kind": "evergreen",
   "surface": "Claude Opus 4.6",
   "type": "Tool",
-  "quote": "Claude Opus 4.6 drops 0.51 and never loses all three",
+  "quote": "while Claude Opus 4.6 drops 0.51 and never loses all three",
   "id": "claude-opus-4.5",
   "how": "alias"
  },
@@ -22801,62 +22819,26 @@
   "kind": "evergreen",
   "surface": "discarding-more strategies",
   "type": "Method",
-  "quote": "discarding-more strategies costing some models up to 20 points",
+  "quote": "with discarding-more strategies costing some models up to 20 points",
   "id": "discarding-more-strategies",
   "how": "alias"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
   "kind": "evergreen",
-  "surface": "1M-context models",
-  "type": "Tool",
-  "quote": "1M-context models flat on task performance",
-  "id": "1m-context-models",
-  "how": "alias"
+  "surface": "pin non-negotiable constraints",
+  "type": "Method",
+  "quote": "the complementary fix is to pin non-negotiable constraints as state the compactor cannot rewrite",
+  "id": "pin-non-negotiable-constraints",
+  "how": "new"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
   "kind": "evergreen",
-  "surface": "task performance",
-  "type": "Metric",
-  "quote": "leaves the 1M-context models flat on task performance",
-  "id": "task-performance",
-  "how": "alias"
- },
- {
-  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
-  "kind": "evergreen",
-  "surface": "process instructions",
+  "surface": "standing rules",
   "type": "Concept",
-  "quote": "process instructions are lost 35.9% of the time",
-  "id": "process-instructions",
-  "how": "alias"
- },
- {
-  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
-  "kind": "evergreen",
-  "surface": "feature requirements",
-  "type": "Concept",
-  "quote": "feature requirements, the largest category, are lost 6.2%",
-  "id": "feature-requirements",
-  "how": "alias"
- },
- {
-  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
-  "kind": "evergreen",
-  "surface": "scope exclusions",
-  "type": "Concept",
-  "quote": "scope exclusions are lost 36.8%",
-  "id": "scope-exclusions",
-  "how": "alias"
- },
- {
-  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
-  "kind": "evergreen",
-  "surface": "ProgramBench",
-  "type": "Dataset",
-  "quote": "at the first ProgramBench compaction, about one of the three anti-cheating rules is already gone",
-  "id": "programbench",
+  "quote": "the standing rules that bind the behavior are dropped silently and never restated",
+  "id": "standing-rules",
   "how": "alias"
  },
  {
@@ -51561,6 +51543,51 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+  "kind": "source-note",
+  "surface": "Hiroki Tamba",
+  "type": "Person",
+  "quote": "A 2026 arXiv abstract by Hiroki Tamba documents a failure mode in Claude Code",
+  "id": "hiroki-tamba",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "documents a failure mode in Claude Code: agentic tools compress long session histories into compaction summaries",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+  "kind": "source-note",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "agentic tools compress long session histories into compaction summaries",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+  "kind": "source-note",
+  "surface": "conflation of observation and persistence",
+  "type": "Concept",
+  "quote": "The underlying mechanism is a conflation of observation and persistence",
+  "id": "conflation-of-observation-and-persistence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "analogous to non-determinism in LLM-as-judge grading",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-compaction-at-a-token-threshold",
   "kind": "source-note",
   "surface": "compaction",
@@ -79215,7 +79242,7 @@
   "type": "Tool",
   "quote": "Mirror makes that state non-portable by binding it to its original user, session, and model.",
   "id": "mirror",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mirror-reflections",
@@ -79242,7 +79269,7 @@
   "type": "Method",
   "quote": "ciphertext compute on supported models",
   "id": "ciphertext-compute",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mirror-reflections",

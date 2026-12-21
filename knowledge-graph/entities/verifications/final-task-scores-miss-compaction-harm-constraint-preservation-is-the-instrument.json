@@ -1,22 +1,22 @@
 {
  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
  "verifier_version": "v2",
- "candidates": 6,
- "prompt_tokens": 1131,
- "completion_tokens": 914,
- "reasoning_tokens": 663,
+ "candidates": 3,
+ "prompt_tokens": 995,
+ "completion_tokens": 441,
+ "reasoning_tokens": 293,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 18.3,
- "completion_tokens_all": 914,
+ "seconds": 29.7,
+ "completion_tokens_all": 441,
  "judgments": [
   {
    "id": 0,
-   "source": "final task scores",
+   "source": "Final task scores",
    "relation": "contrasts_with",
-   "target": "constraint preservation",
+   "target": "Constraint preservation",
    "verdict": "supported",
-   "reason": "Quote sets final task scores against constraint preservation as the instrument that catches harm."
+   "reason": "Quote contrasts final task scores (miss harm) with constraint preservation (catches it)."
   },
   {
    "id": 1,
@@ -24,39 +24,15 @@
    "relation": "contrasts_with",
    "target": "Claude Opus 4.6",
    "verdict": "supported",
-   "reason": "Quote directly compares GPT-5.3-Codex and Claude Opus 4.6 loss rates."
+   "reason": "Quote directly compares GPT-5.3-Codex and Claude Opus 4.6 rule-category drops."
   },
   {
    "id": 2,
-   "source": "default self-summarization",
+   "source": "discarding-more strategies",
    "relation": "contrasts_with",
-   "target": "discarding-more strategies",
+   "target": "default self-summarization",
    "verdict": "supported",
-   "reason": "Quote sets default self-summarization against discarding-more strategies as worse."
-  },
-  {
-   "id": 3,
-   "source": "1M-context models",
-   "relation": "measured_by",
-   "target": "task performance",
-   "verdict": "supported",
-   "reason": "Quote says 1M-context models are flat on task performance."
-  },
-  {
-   "id": 4,
-   "source": "process instructions",
-   "relation": "contrasts_with",
-   "target": "feature requirements",
-   "verdict": "supported",
-   "reason": "Quote contrasts process instructions loss with feature requirements loss."
-  },
-  {
-   "id": 5,
-   "source": "process instructions",
-   "relation": "contrasts_with",
-   "target": "scope exclusions",
-   "verdict": "co_mention",
-   "reason": "Quote mentions scope exclusions separately; contrast is with feature requirements."
+   "reason": "Quote sets discarding-more strategies against default self-summarization as worse/not beating it."
   }
  ]
 }
