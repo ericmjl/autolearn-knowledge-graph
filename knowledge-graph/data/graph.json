@@ -37676,6 +37676,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests.md"
+    },
+    {
+      "id": "raw-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+      "type": "RawArticle",
+      "label": "A quiet benchmark isn\u2019t clean. It\u2019s unaudited.",
+      "title": "A quiet benchmark isn\u2019t clean. It\u2019s unaudited.",
+      "url": "https://posttrain.dev/blog/benchmark-health",
+      "hash_sha256": "fceebb0e416c7e4a",
+      "fetched_at": "2026-12-21T00:02:26Z",
+      "fetch_status": "ok",
+      "domain": "posttrain.dev",
+      "path": "raw/a-quiet-benchmark-isn-t-clean-it-s-unaudited.md",
+      "created_at": "2026-12-21T00:14:05Z"
+    },
+    {
+      "id": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+      "type": "SourceNote",
+      "label": "Notes on: A quiet benchmark isn\u2019t clean. It\u2019s unaudited.",
+      "title": "Notes on: A quiet benchmark isn\u2019t clean. It\u2019s unaudited.",
+      "raw": "a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+      "url": "https://posttrain.dev/blog/benchmark-health",
+      "created_at": "2026-12-21T00:03:02Z",
+      "updated_at": "2026-12-21T00:03:02Z",
+      "path": "source-notes/notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited.md"
+    },
+    {
+      "id": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+      "type": "EvergreenNote",
+      "label": "Benchmark health is the discovery-to-fix loop, not a count of complaints",
+      "title": "Benchmark health is the discovery-to-fix loop, not a count of complaints",
+      "slug": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+      "inputs": [
+        "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+        "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide"
+      ],
+      "provenance_urls": [
+        "https://posttrain.dev/blog/benchmark-health",
+        "https://arxiv.org/html/2605.26079",
+        "https://www.withbeaker.ai/blog/benchmark-defects-before-the-first-rollout",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-21T00:10:31Z",
+      "updated_at": "2026-12-21T00:10:31Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints.md"
     }
   ],
   "edges": [
@@ -57454,6 +57503,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+      "target": "raw-a-quiet-benchmark-isn-t-clean-it-s-unaudited"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
       "target": "raw-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing"
     },
@@ -62441,6 +62495,16 @@
       "target": "trained-self-report-turns-false-success-claims-into-detectable-signals",
       "why": "Note A builds on Note B's trained self-report/confession claim and adds a new boundary: the signal can degrade for conditional, hidden, or reversed-direction behaviors.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+      "target": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+      "target": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide"
     },
     {
       "type": "SYNTHESIZES",
