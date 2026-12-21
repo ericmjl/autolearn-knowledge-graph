@@ -115,6 +115,7 @@
 - [[notes-on-mirror-reflections|Mirror Reflections]]
 - [[notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming|Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming]]
 - [[notes-on-sandbox-session-timeouts-and-cleanup-policies|Sandbox Session Timeouts and Cleanup Policies]]
+- [[notes-on-the-myth-of-opaque-ai-reasoning-tokens|The Myth of Opaque AI Reasoning Tokens]]
 
 ## Notes
 
@@ -228,6 +229,7 @@
 - [[run-the-reference-solution-replay-before-any-agent-executes|Run the reference-solution replay before any agent executes]]
 - [[binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle|Binding reasoning state to its originating context makes replay a rejected handle]]
 - [[measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy|Measure monitor evasion on a held-out monitor, not the proxy]]
+- [[opacity-is-not-security-shared-family-keys-leak-reasoning-blocks|Opacity is not security: shared-family keys leak reasoning blocks]]
 
 ## Open questions
 

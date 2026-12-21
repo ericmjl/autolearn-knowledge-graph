@@ -38645,6 +38645,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/agreement-detection-is-a-liveness-guard-as-groups-grow.md"
+    },
+    {
+      "id": "raw-the-myth-of-opaque-ai-reasoning-tokens",
+      "type": "RawArticle",
+      "label": "The Myth of Opaque AI Reasoning Tokens",
+      "title": "The Myth of Opaque AI Reasoning Tokens",
+      "url": "https://mortezaa.com/the-myth-of-opaque-ai-reasoning-tokens/",
+      "hash_sha256": "60cccd449009b31b",
+      "fetched_at": "2026-12-21T18:03:21Z",
+      "fetch_status": "ok",
+      "domain": "mortezaa.com",
+      "path": "raw/the-myth-of-opaque-ai-reasoning-tokens.md",
+      "created_at": "2026-12-21T18:14:40Z"
+    },
+    {
+      "id": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+      "type": "SourceNote",
+      "label": "Notes on: The Myth of Opaque AI Reasoning Tokens",
+      "title": "Notes on: The Myth of Opaque AI Reasoning Tokens",
+      "raw": "the-myth-of-opaque-ai-reasoning-tokens",
+      "url": "https://mortezaa.com/the-myth-of-opaque-ai-reasoning-tokens/",
+      "created_at": "2026-12-21T18:04:03Z",
+      "updated_at": "2026-12-21T18:04:03Z",
+      "path": "source-notes/notes-on-the-myth-of-opaque-ai-reasoning-tokens.md"
+    },
+    {
+      "id": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+      "type": "EvergreenNote",
+      "label": "Opacity is not security: shared-family keys leak reasoning blocks",
+      "title": "Opacity is not security: shared-family keys leak reasoning blocks",
+      "slug": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+      "inputs": [
+        "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+        "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path"
+      ],
+      "provenance_urls": [
+        "https://mortezaa.com/the-myth-of-opaque-ai-reasoning-tokens/",
+        "https://www.volanea.com/blog/encrypted-reasoning-trace-security",
+        "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-21T18:11:23Z",
+      "updated_at": "2026-12-21T18:11:23Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/opacity-is-not-security-shared-family-keys-leak-reasoning-blocks.md"
     }
   ],
   "edges": [
@@ -58902,6 +58951,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+      "target": "agents-fail",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -61820,6 +61876,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
       "target": "raw-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+      "target": "raw-the-myth-of-opaque-ai-reasoning-tokens"
     },
     {
       "type": "SUMMARIZES",
@@ -68015,6 +68076,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+      "target": "notes-on-the-myth-of-opaque-ai-reasoning-tokens"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+      "target": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
       "target": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan"
     },
@@ -71431,8 +71502,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
-      "target": "agents-fail",
+      "source": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+      "target": "agent-memory",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
