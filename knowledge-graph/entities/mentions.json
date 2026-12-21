@@ -5400,6 +5400,114 @@
   "how": "alias"
  },
  {
+  "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+  "kind": "evergreen",
+  "surface": "weekly drift cron",
+  "type": "Method",
+  "quote": "A weekly drift cron is the standing floor for a judge audit",
+  "id": "weekly-drift-cron",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+  "kind": "evergreen",
+  "surface": "judge audit",
+  "type": "Concept",
+  "quote": "A weekly drift cron is the standing floor for a judge audit",
+  "id": "judge-audit",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+  "kind": "evergreen",
+  "surface": "production judge",
+  "type": "Concept",
+  "quote": "re-verifies the production judge on a frozen holdout-30-sample subset",
+  "id": "production-judges",
+  "how": "alias"
+ },
+ {
+  "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+  "kind": "evergreen",
+  "surface": "holdout-30-sample subset",
+  "type": "Dataset",
+  "quote": "re-verifies the production judge on a frozen holdout-30-sample subset",
+  "id": "holdout-30-sample-subset",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "if accuracy slips by five or more percentage points",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+  "kind": "evergreen",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "a pairwise Cohen's kappa matrix",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+  "kind": "evergreen",
+  "surface": "95% bootstrap CI",
+  "type": "Metric",
+  "quote": "The audit records a 95% bootstrap CI from 1000 resamples",
+  "id": "95-bootstrap-ci",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+  "kind": "evergreen",
+  "surface": "trigger-based re-audits",
+  "type": "Concept",
+  "quote": "Per the trigger-based re-audits note, a calendar check freezes a baseline that silently stops being the right baseline.",
+  "id": "trigger-based-re-audits",
+  "how": "alias"
+ },
+ {
+  "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+  "kind": "evergreen",
+  "surface": "launchd",
+  "type": "Tool",
+  "quote": "the floor is a weekly launchd cron that re-verifies the production judge",
+  "id": "launchd",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+  "kind": "evergreen",
+  "surface": "Postgres",
+  "type": "Tool",
+  "quote": "a Postgres index on (task, judge, run_type, finished_at) lets the cron pull the last-four-week median",
+  "id": "postgres",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+  "kind": "evergreen",
+  "surface": "Telegram",
+  "type": "Tool",
+  "quote": "then pages on a Telegram P0 alert if accuracy slips",
+  "id": "telegram",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+  "kind": "evergreen",
+  "surface": "Vuihoc.AI",
+  "type": "Organization",
+  "quote": "Evaluation framework: Implementation | Vuihoc.AI",
+  "id": "vuihoc.ai",
+  "how": "new"
+ },
+ {
   "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
   "kind": "evergreen",
   "surface": "weekly meta-evaluation gate",
@@ -10743,7 +10851,7 @@
   "type": "Concept",
   "quote": "Benchmark health is the discovery-to-fix loop, not a count of complaints.",
   "id": "benchmark-health",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
@@ -10752,7 +10860,7 @@
   "type": "Concept",
   "quote": "Benchmark health is the discovery-to-fix loop, not a count of complaints.",
   "id": "count-of-complaints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
@@ -10770,7 +10878,7 @@
   "type": "Concept",
   "quote": "Agentic benchmarks carry defects in more places than static ones, in setup, tools and APIs, the environment, the harness, the verifier, and the trajectory, and average about 266 defects per 1,000 tasks against 57 for static benchmarks.",
   "id": "static-benchmarks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
@@ -10824,7 +10932,7 @@
   "type": "Concept",
   "quote": "filtering flagged tasks shifts leaderboard rankings",
   "id": "leaderboard-rankings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims",
@@ -35556,7 +35664,7 @@
   "type": "Person",
   "quote": "A blog post by Jongwon Park on benchmark health",
   "id": "jongwon-park",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
@@ -35565,7 +35673,7 @@
   "type": "Paper",
   "quote": "Notes on: A quiet benchmark isn’t clean. It’s unaudited.",
   "id": "quiet-benchmark-isn-t-clean.-it-s-unaudited.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
@@ -58362,6 +58470,105 @@
   "type": "Method",
   "quote": "Human agreement tracking is the clearest single signal.",
   "id": "human-agreement-tracking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "LLM-as-judge beats strict substring on multi-valid-output tasks.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+  "kind": "source-note",
+  "surface": "strict substring",
+  "type": "Method",
+  "quote": "The scorer (Grok 4.3 default) replaces strict substring on multi-valid-output tasks",
+  "id": "strict-substring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+  "kind": "source-note",
+  "surface": "Grok 4.3",
+  "type": "Tool",
+  "quote": "The production judge (Grok 4.3) won Knowledge-Audit at 99.0% on holdout-99",
+  "id": "grok-4.3",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+  "kind": "source-note",
+  "surface": "holdout-99",
+  "type": "Dataset",
+  "quote": "the holdout-99 is FROZEN and reserved for the one-pass final decision",
+  "id": "holdout-99",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "verified a +19.2pp accuracy gap on holdout-99",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+  "kind": "source-note",
+  "surface": "bake-off",
+  "type": "Method",
+  "quote": "Every bake-off run records a 95% bootstrap CI (1000 resamples) and a pairwise Cohen's kappa matrix across judges",
+  "id": "bake-off",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "a pairwise Cohen's kappa matrix across judges",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+  "kind": "source-note",
+  "surface": "bootstrap CI",
+  "type": "Metric",
+  "quote": "a 95% bootstrap CI (1000 resamples)",
+  "id": "bootstrap-ci",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+  "kind": "source-note",
+  "surface": "launchd",
+  "type": "Tool",
+  "quote": "A weekly launchd drift cron re-verifies the production judge on a holdout-30-sample subset",
+  "id": "launchd",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+  "kind": "source-note",
+  "surface": "Telegram",
+  "type": "Tool",
+  "quote": "fires a Telegram P0 alert on a >=5pp regression",
+  "id": "telegram",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+  "kind": "source-note",
+  "surface": "holdout-30-sample subset",
+  "type": "Dataset",
+  "quote": "on a holdout-30-sample subset",
+  "id": "holdout-30-sample-subset",
   "how": "alias"
  },
  {

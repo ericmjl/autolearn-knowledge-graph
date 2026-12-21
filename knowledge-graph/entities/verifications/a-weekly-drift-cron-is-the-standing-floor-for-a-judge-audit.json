@@ -1,0 +1,38 @@
+{
+ "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 933,
+ "completion_tokens": 878,
+ "reasoning_tokens": 741,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.3,
+ "completion_tokens_all": 878,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "weekly drift cron",
+   "relation": "part_of",
+   "target": "judge audit",
+   "verdict": "co_mention",
+   "reason": "Quote names both but only says cron is the standing floor, not a component/stage."
+  },
+  {
+   "id": 1,
+   "source": "production judge",
+   "relation": "evaluated_on",
+   "target": "holdout-30-sample subset",
+   "verdict": "supported",
+   "reason": "Quote says production judge is re-verified on the frozen holdout-30-sample subset."
+  },
+  {
+   "id": 2,
+   "source": "production judge",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote ties production judge to accuracy, paging if accuracy slips."
+  }
+ ]
+}

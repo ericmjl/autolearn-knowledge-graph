@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1156,
+ "completion_tokens": 1224,
+ "reasoning_tokens": 938,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.2,
+ "completion_tokens_all": 1224,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-as-judge",
+   "relation": "improves_on",
+   "target": "strict substring",
+   "verdict": "supported",
+   "reason": "Quote says LLM-as-judge \"beats\" strict substring."
+  },
+  {
+   "id": 1,
+   "source": "Grok 4.3",
+   "relation": "evaluated_on",
+   "target": "holdout-99",
+   "verdict": "supported",
+   "reason": "Grok 4.3 won Knowledge-Audit at 99.0% on holdout-99."
+  },
+  {
+   "id": 2,
+   "source": "Grok 4.3",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports a +19.2pp accuracy gap for Grok 4.3."
+  },
+  {
+   "id": 3,
+   "source": "bake-off",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Bake-off records a pairwise Cohen's kappa matrix."
+  },
+  {
+   "id": 4,
+   "source": "bake-off",
+   "relation": "measured_by",
+   "target": "bootstrap CI",
+   "verdict": "supported",
+   "reason": "Bake-off records a 95% bootstrap CI."
+  },
+  {
+   "id": 5,
+   "source": "launchd",
+   "relation": "evaluated_on",
+   "target": "holdout-30-sample subset",
+   "verdict": "co_mention",
+   "reason": "Launchd re-verifies the judge on the subset, not itself."
+  },
+  {
+   "id": 6,
+   "source": "launchd",
+   "relation": "uses",
+   "target": "Telegram",
+   "verdict": "supported",
+   "reason": "Launchd fires a Telegram P0 alert."
+  }
+ ]
+}

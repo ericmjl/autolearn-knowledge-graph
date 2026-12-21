@@ -52784,6 +52784,78 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "weekly-drift-cron": {
+   "name": "weekly drift cron",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-audit": {
+   "name": "judge audit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "holdout-30-sample-subset": {
+   "name": "holdout-30-sample subset",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "95-bootstrap-ci": {
+   "name": "95% bootstrap CI",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "launchd": {
+   "name": "launchd",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "postgres": {
+   "name": "Postgres",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "telegram": {
+   "name": "Telegram",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vuihoc.ai": {
+   "name": "Vuihoc.AI",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "strict-substring": {
+   "name": "strict substring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grok-4.3": {
+   "name": "Grok 4.3",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "holdout-99": {
+   "name": "holdout-99",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bootstrap-ci": {
+   "name": "bootstrap CI",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -79759,6 +79831,46 @@
    "string": 0.857,
    "cosine": 0.84,
    "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge audit",
+   "b": "judge drift",
+   "b_id": "judge-drift",
+   "string": 0.818,
+   "cosine": 0.814,
+   "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Postgres",
+   "b": "PostgreSQL",
+   "b_id": "postgresql",
+   "string": 0.824,
+   "cosine": 0.916,
+   "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Grok 4.3",
+   "b": "Grok 4.5",
+   "b_id": "grok-4.5",
+   "string": 0.875,
+   "cosine": 0.946,
+   "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bootstrap CI",
+   "b": "95% bootstrap CI",
+   "b_id": "95-bootstrap-ci",
+   "string": 0.889,
+   "cosine": 0.881,
+   "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

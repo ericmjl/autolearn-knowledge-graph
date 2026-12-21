@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ddf1e58778621740",
+ "extracted_at": "2026-12-20T20:24:25-05:00",
+ "prompt_tokens": 1628,
+ "completion_tokens": 4842,
+ "reasoning_tokens": 3806,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 171.6,
+ "completion_tokens_all": 4842,
+ "entities": [
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "LLM-as-judge beats strict substring on multi-valid-output tasks."
+  },
+  {
+   "name": "strict substring",
+   "type": "Method",
+   "quote": "The scorer (Grok 4.3 default) replaces strict substring on multi-valid-output tasks"
+  },
+  {
+   "name": "Grok 4.3",
+   "type": "Tool",
+   "quote": "The production judge (Grok 4.3) won Knowledge-Audit at 99.0% on holdout-99"
+  },
+  {
+   "name": "holdout-99",
+   "type": "Dataset",
+   "quote": "the holdout-99 is FROZEN and reserved for the one-pass final decision"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "verified a +19.2pp accuracy gap on holdout-99"
+  },
+  {
+   "name": "bake-off",
+   "type": "Method",
+   "quote": "Every bake-off run records a 95% bootstrap CI (1000 resamples) and a pairwise Cohen's kappa matrix across judges"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "a pairwise Cohen's kappa matrix across judges"
+  },
+  {
+   "name": "bootstrap CI",
+   "type": "Metric",
+   "quote": "a 95% bootstrap CI (1000 resamples)"
+  },
+  {
+   "name": "launchd",
+   "type": "Tool",
+   "quote": "A weekly launchd drift cron re-verifies the production judge on a holdout-30-sample subset"
+  },
+  {
+   "name": "Telegram",
+   "type": "Tool",
+   "quote": "fires a Telegram P0 alert on a >=5pp regression"
+  },
+  {
+   "name": "holdout-30-sample subset",
+   "type": "Dataset",
+   "quote": "on a holdout-30-sample subset"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM-as-judge",
+   "relation": "improves_on",
+   "target": "strict substring",
+   "quote": "LLM-as-judge beats strict substring on multi-valid-output tasks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM-as-judge \"beats\" strict substring."
+  },
+  {
+   "source": "Grok 4.3",
+   "relation": "evaluated_on",
+   "target": "holdout-99",
+   "quote": "The production judge (Grok 4.3) won Knowledge-Audit at 99.0% on holdout-99",
+   "verifier": "supported",
+   "verifier_reason": "Grok 4.3 won Knowledge-Audit at 99.0% on holdout-99."
+  },
+  {
+   "source": "Grok 4.3",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "The scorer (Grok 4.3 default) replaces strict substring on multi-valid-output tasks and verified a +19.2pp accuracy gap on holdout-99",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports a +19.2pp accuracy gap for Grok 4.3."
+  },
+  {
+   "source": "bake-off",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "Every bake-off run records a 95% bootstrap CI (1000 resamples) and a pairwise Cohen's kappa matrix across judges",
+   "verifier": "supported",
+   "verifier_reason": "Bake-off records a pairwise Cohen's kappa matrix."
+  },
+  {
+   "source": "bake-off",
+   "relation": "measured_by",
+   "target": "bootstrap CI",
+   "quote": "Every bake-off run records a 95% bootstrap CI (1000 resamples) and a pairwise Cohen's kappa matrix across judges",
+   "verifier": "supported",
+   "verifier_reason": "Bake-off records a 95% bootstrap CI."
+  },
+  {
+   "source": "launchd",
+   "relation": "uses",
+   "target": "Telegram",
+   "quote": "A weekly launchd drift cron re-verifies the production judge on a holdout-30-sample subset and fires a Telegram P0 alert on a >=5pp regression",
+   "verifier": "supported",
+   "verifier_reason": "Launchd fires a Telegram P0 alert.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "launchd",
+   "relation": "evaluated_on",
+   "target": "holdout-30-sample subset",
+   "quote": "A weekly launchd drift cron re-verifies the production judge on a holdout-30-sample subset",
+   "verifier": "co_mention",
+   "verifier_reason": "Launchd re-verifies the judge on the subset, not itself."
+  }
+ ]
+}

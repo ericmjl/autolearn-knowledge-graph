@@ -1,0 +1,113 @@
+{
+ "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8945870c012641b0",
+ "extracted_at": "2026-12-20T20:25:03-05:00",
+ "prompt_tokens": 1497,
+ "completion_tokens": 5884,
+ "reasoning_tokens": 5137,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 209.4,
+ "completion_tokens_all": 5884,
+ "entities": [
+  {
+   "name": "weekly drift cron",
+   "type": "Method",
+   "quote": "A weekly drift cron is the standing floor for a judge audit"
+  },
+  {
+   "name": "judge audit",
+   "type": "Concept",
+   "quote": "A weekly drift cron is the standing floor for a judge audit"
+  },
+  {
+   "name": "production judge",
+   "type": "Concept",
+   "quote": "re-verifies the production judge on a frozen holdout-30-sample subset"
+  },
+  {
+   "name": "holdout-30-sample subset",
+   "type": "Dataset",
+   "quote": "re-verifies the production judge on a frozen holdout-30-sample subset"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "if accuracy slips by five or more percentage points"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "a pairwise Cohen's kappa matrix"
+  },
+  {
+   "name": "95% bootstrap CI",
+   "type": "Metric",
+   "quote": "The audit records a 95% bootstrap CI from 1000 resamples"
+  },
+  {
+   "name": "trigger-based re-audits",
+   "type": "Concept",
+   "quote": "Per the trigger-based re-audits note, a calendar check freezes a baseline that silently stops being the right baseline."
+  },
+  {
+   "name": "launchd",
+   "type": "Tool",
+   "quote": "the floor is a weekly launchd cron that re-verifies the production judge"
+  },
+  {
+   "name": "Postgres",
+   "type": "Tool",
+   "quote": "a Postgres index on (task, judge, run_type, finished_at) lets the cron pull the last-four-week median"
+  },
+  {
+   "name": "Telegram",
+   "type": "Tool",
+   "quote": "then pages on a Telegram P0 alert if accuracy slips"
+  },
+  {
+   "name": "Vuihoc.AI",
+   "type": "Organization",
+   "quote": "Evaluation framework: Implementation | Vuihoc.AI"
+  }
+ ],
+ "relations": [
+  {
+   "source": "production judge",
+   "relation": "evaluated_on",
+   "target": "holdout-30-sample subset",
+   "quote": "re-verifies the production judge on a frozen holdout-30-sample subset",
+   "verifier": "supported",
+   "verifier_reason": "Quote says production judge is re-verified on the frozen holdout-30-sample subset."
+  },
+  {
+   "source": "production judge",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "re-verifies the production judge on a frozen holdout-30-sample subset, then pages on a Telegram P0 alert if accuracy slips",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties production judge to accuracy, paging if accuracy slips."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "weekly drift cron",
+   "relation": "part_of",
+   "target": "judge audit",
+   "quote": "A weekly drift cron is the standing floor for a judge audit",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote names both but only says cron is the standing floor, not a component/stage."
+  }
+ ]
+}
