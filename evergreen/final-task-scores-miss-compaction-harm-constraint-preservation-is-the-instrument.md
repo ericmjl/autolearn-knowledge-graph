@@ -2,11 +2,11 @@
 type: "evergreen"
 title: "Final task scores miss compaction harm; constraint preservation is the instrument"
 created_at: "2026-12-09T15:15:04Z"
-updated_at: "2026-12-09T15:15:04Z"
-inputs: ["notes-on-benchmarks-are-surprisingly-compaction-friendly", "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide", "compaction-erases-in-context-constraints-pinning-restores-them"]
-provenance_urls: ["https://arxiv.org/html/2610.31778v1", "https://langwatch.ai/research/finding-the-optimal-context-window", "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/html/2606.22528", "https://www.truefoundry.com/blog/trueforge-context-compaction-explained", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://pydantic.dev/docs/ai/capabilities/compaction/"]
+updated_at: "2026-12-21T11:10:03Z"
+inputs: ["notes-on-benchmarks-are-surprisingly-compaction-friendly", "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide", "compaction-erases-in-context-constraints-pinning-restores-them", "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from"]
+provenance_urls: ["https://arxiv.org/html/2610.31778v1", "https://langwatch.ai/research/finding-the-optimal-context-window", "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/html/2606.22528", "https://www.truefoundry.com/blog/trueforge-context-compaction-explained", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://pydantic.dev/docs/ai/capabilities/compaction/", "https://arxiv.org/abs/2607.13071"]
 refutation_status: "untested"
-answers_questions: ["What instrument can detect the quality harm that occurs in the steps after a context compaction, given that a judge audit scoring steps taken cannot see it?"]
+answers_questions: ["What instrument can detect the quality harm that occurs in the steps after a context compaction, given that a judge audit scoring steps taken cannot see it?", "How do you validate a constraint-preservation judge that disagrees across model families, and what does compaction harm look like in production long-horizon sessions?"]
 ---
 
 # Final task scores miss compaction harm; constraint preservation is the instrument
@@ -22,6 +22,7 @@ According to [[set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim
 ## Where it comes from
 
 - [[notes-on-benchmarks-are-surprisingly-compaction-friendly|Benchmarks Are Surprisingly Compaction-Friendly]]
+- [[notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from|Compaction as Epistemic Failure: How Agentic LLM Tools Fabricate Confirmed Results from Killed Processes]]
 
 ## What this builds on
 

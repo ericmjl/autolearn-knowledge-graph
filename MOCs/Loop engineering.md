@@ -180,6 +180,7 @@
 - [[notes-on-rethinking-harness-evolution-why-test-time-scaling-still-beats-automatic-harness-design|Rethinking Harness Evolution: Why Test-Time Scaling Still Beats Automatic Harness Design]]
 - [[notes-on-auditing-harness-tampering-in-self-improving-agents|Auditing Harness Tampering in Self-Improving Agents]]
 - [[notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents|Pairing Matters: Performance, Failures, and Efficiency in Lightweight Coding Agents]]
+- [[notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from|Compaction as Epistemic Failure: How Agentic LLM Tools Fabricate Confirmed Results from Killed Processes]]
 
 ## Notes
 

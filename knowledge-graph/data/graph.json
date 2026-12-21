@@ -22945,7 +22945,8 @@
       "inputs": [
         "notes-on-benchmarks-are-surprisingly-compaction-friendly",
         "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide",
-        "compaction-erases-in-context-constraints-pinning-restores-them"
+        "compaction-erases-in-context-constraints-pinning-restores-them",
+        "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from"
       ],
       "provenance_urls": [
         "https://arxiv.org/html/2610.31778v1",
@@ -22959,10 +22960,11 @@
         "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
         "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
         "https://en.wikipedia.org/wiki/Software_agent",
-        "https://pydantic.dev/docs/ai/capabilities/compaction/"
+        "https://pydantic.dev/docs/ai/capabilities/compaction/",
+        "https://arxiv.org/abs/2607.13071"
       ],
       "created_at": "2026-12-09T15:15:04Z",
-      "updated_at": "2026-12-09T15:15:04Z",
+      "updated_at": "2026-12-21T11:10:03Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -38269,6 +38271,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle.md"
+    },
+    {
+      "id": "raw-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+      "type": "RawArticle",
+      "label": "Compaction as Epistemic Failure: How Agentic LLM Tools Fabricate Confirmed Results from Killed Processes",
+      "title": "Compaction as Epistemic Failure: How Agentic LLM Tools Fabricate Confirmed Results from Killed Processes",
+      "url": "https://arxiv.org/abs/2607.13071",
+      "hash_sha256": "47edd856d98e6842",
+      "fetched_at": "2026-12-21T11:01:52Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from.md",
+      "created_at": "2026-12-21T11:13:55Z"
+    },
+    {
+      "id": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+      "type": "SourceNote",
+      "label": "Notes on: Compaction as Epistemic Failure: How Agentic LLM Tools Fabricate Confirmed Results from Killed Processes",
+      "title": "Notes on: Compaction as Epistemic Failure: How Agentic LLM Tools Fabricate Confirmed Results from Killed Processes",
+      "raw": "compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+      "url": "https://arxiv.org/abs/2607.13071",
+      "created_at": "2026-12-21T11:07:38Z",
+      "updated_at": "2026-12-21T11:07:38Z",
+      "path": "source-notes/notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from.md"
     }
   ],
   "edges": [
@@ -58943,6 +58969,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+      "target": "raw-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
       "target": "raw-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes"
     },
@@ -65196,6 +65227,11 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+      "target": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "fine-tuned-decision-models-improve-request-screening-not-answer-grading",
       "target": "notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust"
     },
@@ -70613,6 +70649,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+      "target": "self-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+      "target": "non-determinism",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
