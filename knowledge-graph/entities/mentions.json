@@ -17556,7 +17556,7 @@
   "type": "Concept",
   "quote": "Cross-session memory decay is an evidence-use failure, not a storage failure.",
   "id": "cross-session-memory-decay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
@@ -17565,7 +17565,7 @@
   "type": "Concept",
   "quote": "Cross-session memory decay is an evidence-use failure, not a storage failure.",
   "id": "storage-failure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
@@ -17574,7 +17574,7 @@
   "type": "Metric",
   "quote": "Qwen3.5-35B runs 49.0% fresh trajectory accuracy and 6.7% saturated, GPT-5-nano 38.4% to 6.5%",
   "id": "trajectory-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
@@ -17583,7 +17583,7 @@
   "type": "Tool",
   "quote": "Qwen3.5-35B runs 49.0% fresh trajectory accuracy and 6.7% saturated, GPT-5-nano 38.4% to 6.5%",
   "id": "qwen3.5-35b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
@@ -17601,7 +17601,7 @@
   "type": "Tool",
   "quote": "HippoRAG-v2 leads saturated current and earlier questions (45.4% and 50.9%) yet reaches only 13.4% on saturated trajectory questions, and Mem-T leads trajectory at 19.8%.",
   "id": "hipporag2",
-  "how": "auto-merge string=0.90 cos=0.92"
+  "how": "alias"
  },
  {
   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
@@ -17610,7 +17610,7 @@
   "type": "Tool",
   "quote": "HippoRAG-v2 leads saturated current and earlier questions (45.4% and 50.9%) yet reaches only 13.4% on saturated trajectory questions, and Mem-T leads trajectory at 19.8%.",
   "id": "mem-t",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
@@ -17628,7 +17628,7 @@
   "type": "Tool",
   "quote": "Mem0, AMem, and REMem abstain on 94.0% to 99.3% of boundary probes but resolve false-premise conflicts at only 14.6%, 20.1%, and 35.1%",
   "id": "amem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
@@ -17637,7 +17637,7 @@
   "type": "Tool",
   "quote": "Mem0, AMem, and REMem abstain on 94.0% to 99.3% of boundary probes but resolve false-premise conflicts at only 14.6%, 20.1%, and 35.1%",
   "id": "remem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
@@ -17646,7 +17646,7 @@
   "type": "Tool",
   "quote": "a simple Text-emb-3-small retriever reaches the gold session in 93.0% of cases",
   "id": "text-emb-3-small",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
@@ -17655,7 +17655,7 @@
   "type": "Method",
   "quote": "the open-book oracle lifts all 13 systems to 80.4%-83.9%, a pooled 81.8-point recovery over the 0% baseline.",
   "id": "open-book-oracle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
@@ -78216,7 +78216,7 @@
   "type": "Paper",
   "quote": "Notes on: MemTrace: Probing What Final Accuracy Misses in Long-Term Memory",
   "id": "memtrace",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78225,7 +78225,7 @@
   "type": "Metric",
   "quote": "MemTrace: Probing What Final Accuracy Misses in Long-Term Memory",
   "id": "final-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78234,7 +78234,7 @@
   "type": "Concept",
   "quote": "MemTrace: Probing What Final Accuracy Misses in Long-Term Memory",
   "id": "long-term-memory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78243,7 +78243,7 @@
   "type": "Concept",
   "quote": "MemTrace recasts long-term memory evaluation around the knowledge point, a single typed user fact",
   "id": "knowledge-point",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78252,7 +78252,7 @@
   "type": "Concept",
   "quote": "It probes each fact across memory age (sessions elapsed since first appearance)",
   "id": "memory-age",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78261,7 +78261,7 @@
   "type": "Concept",
   "quote": "question type (current, earlier, or trajectory of change)",
   "id": "question-type",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78270,7 +78270,7 @@
   "type": "Concept",
   "quote": "evidence condition (present, missing, or contradicted by a false premise)",
   "id": "evidence-condition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78279,7 +78279,7 @@
   "type": "Metric",
   "quote": "systems with similar pooled accuracy fail differently",
   "id": "pooled-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78288,7 +78288,7 @@
   "type": "Concept",
   "quote": "trajectory questions expose the weakest behavior",
   "id": "trajectory-questions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78297,7 +78297,7 @@
   "type": "Concept",
   "quote": "the dominant bottleneck is evidence use rather than retrieval",
   "id": "evidence-use",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78315,7 +78315,7 @@
   "type": "Dataset",
   "quote": "evaluates 13 memory-system configurations across four paradigms",
   "id": "13-memory-system-configurations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78324,7 +78324,7 @@
   "type": "Concept",
   "quote": "evaluates 13 memory-system configurations across four paradigms",
   "id": "four-paradigms",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78351,7 +78351,7 @@
   "type": "Concept",
   "quote": "gold evidence supplied directly lifts oracle Gist to 80-85%",
   "id": "gold-evidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78360,7 +78360,7 @@
   "type": "Tool",
   "quote": "gold evidence supplied directly lifts oracle Gist to 80-85%",
   "id": "oracle-gist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78369,7 +78369,7 @@
   "type": "Concept",
   "quote": "production baselines stay between 0% and 33.8%",
   "id": "production-baselines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78378,7 +78378,7 @@
   "type": "Dataset",
   "quote": "On 120 hard probes, gold evidence supplied directly lifts oracle Gist to 80-85%",
   "id": "hard-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
@@ -78387,7 +78387,7 @@
   "type": "Concept",
   "quote": "on retriever-reached but unsolved probes, all 13 systems recover to 80.4%-83.9%",
   "id": "retriever-reached-but-unsolved-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-meta-harness-end-to-end-optimization-of-model-harnesses",
@@ -84336,6 +84336,78 @@
   "type": "Concept",
   "quote": "when everyone else climbs but the golden set does not move, pollution is suspected",
   "id": "pollution",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "policy-graded evaluation",
+  "type": "Concept",
+  "quote": "Policy-graded evaluation scores agents per enforced security tier.",
+  "id": "policy-graded-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Terminal-Bench",
+  "type": "Dataset",
+  "quote": "A study of 12 model-harness bundles on Terminal-Bench 2.1 grades agents",
+  "id": "terminal-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Boundary-Bench",
+  "type": "Tool",
+  "quote": "Boundary-Bench is an MIT-licensed hardening plugin",
+  "id": "boundary-bench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Inspect AI",
+  "type": "Tool",
+  "quote": "Boundary-Bench packages the method as Inspect AI logs.",
+  "id": "inspect-ai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "success rate",
+  "type": "Metric",
+  "quote": "report success rate and token cost as separate columns",
+  "id": "success-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "token cost",
+  "type": "Metric",
+  "quote": "report success rate and token cost as separate columns",
+  "id": "token-cost",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Claude Sonnet 5",
+  "type": "Tool",
+  "quote": "Claude Sonnet 5 took the 18.3-point loss",
+  "id": "claude-sonnet-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Grok 4.5",
+  "type": "Tool",
+  "quote": "Grok 4.5 absorbed 167.3% cost inflation",
+  "id": "grok-4.5",
   "how": "alias"
  },
  {
@@ -117654,6 +117726,114 @@
   "type": "Concept",
   "quote": "The workflow in the new source starts with a one-sentence decision contract that names what the score controls",
   "id": "decision-contract",
+  "how": "alias"
+ },
+ {
+  "note": "run-the-reference-solution-replay-before-any-agent-executes",
+  "kind": "evergreen",
+  "surface": "solvability",
+  "type": "Concept",
+  "quote": "Solvability is audited by replaying a task's reference solution under the enforced security tier before any agent executes.",
+  "id": "solvability",
+  "how": "new"
+ },
+ {
+  "note": "run-the-reference-solution-replay-before-any-agent-executes",
+  "kind": "evergreen",
+  "surface": "reference-solution replay",
+  "type": "Method",
+  "quote": "Run the reference-solution replay before any agent executes",
+  "id": "reference-solution-replay",
+  "how": "new"
+ },
+ {
+  "note": "run-the-reference-solution-replay-before-any-agent-executes",
+  "kind": "evergreen",
+  "surface": "Terminal-Bench 2.1",
+  "type": "Dataset",
+  "quote": "A study of 12 model-harness bundles on Terminal-Bench 2.1 graded three nested tiers",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "run-the-reference-solution-replay-before-any-agent-executes",
+  "kind": "evergreen",
+  "surface": "Boundary-Bench",
+  "type": "Tool",
+  "quote": "Boundary-Bench packages the method as an MIT-licensed hardening plugin",
+  "id": "boundary-bench",
+  "how": "alias"
+ },
+ {
+  "note": "run-the-reference-solution-replay-before-any-agent-executes",
+  "kind": "evergreen",
+  "surface": "Inspect AI",
+  "type": "Tool",
+  "quote": "emits Inspect AI evaluation logs",
+  "id": "inspect-ai",
+  "how": "alias"
+ },
+ {
+  "note": "run-the-reference-solution-replay-before-any-agent-executes",
+  "kind": "evergreen",
+  "surface": "success rate",
+  "type": "Metric",
+  "quote": "reported success rate and token cost as separate columns",
+  "id": "success-rate",
+  "how": "alias"
+ },
+ {
+  "note": "run-the-reference-solution-replay-before-any-agent-executes",
+  "kind": "evergreen",
+  "surface": "token cost",
+  "type": "Metric",
+  "quote": "reported success rate and token cost as separate columns",
+  "id": "token-cost",
+  "how": "alias"
+ },
+ {
+  "note": "run-the-reference-solution-replay-before-any-agent-executes",
+  "kind": "evergreen",
+  "surface": "over-specified verifiers",
+  "type": "Concept",
+  "quote": "Repair over-specified verifiers additively before comparing runs",
+  "id": "over-specified-verifiers",
+  "how": "new"
+ },
+ {
+  "note": "run-the-reference-solution-replay-before-any-agent-executes",
+  "kind": "evergreen",
+  "surface": "solvability gate",
+  "type": "Concept",
+  "quote": "Where the solvability gate moves the check into CI for a whole configuration",
+  "id": "solvability-gate",
+  "how": "new"
+ },
+ {
+  "note": "run-the-reference-solution-replay-before-any-agent-executes",
+  "kind": "evergreen",
+  "surface": "tiered replay",
+  "type": "Method",
+  "quote": "the tiered replay adds the per-task answer",
+  "id": "tiered-replay",
+  "how": "new"
+ },
+ {
+  "note": "run-the-reference-solution-replay-before-any-agent-executes",
+  "kind": "evergreen",
+  "surface": "Claude Sonnet 5",
+  "type": "Tool",
+  "quote": "with Claude Sonnet 5 taking the 18.3-point loss",
+  "id": "claude-sonnet-5",
+  "how": "alias"
+ },
+ {
+  "note": "run-the-reference-solution-replay-before-any-agent-executes",
+  "kind": "evergreen",
+  "surface": "Grok 4.5",
+  "type": "Tool",
+  "quote": "Grok 4.5 absorbing the 167.3% cost inflation",
+  "id": "grok-4.5",
   "how": "alias"
  },
  {

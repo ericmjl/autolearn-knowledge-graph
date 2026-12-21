@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1067,
+ "completion_tokens": 692,
+ "reasoning_tokens": 493,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.6,
+ "completion_tokens_all": 692,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Boundary-Bench",
+   "relation": "uses",
+   "target": "Inspect AI",
+   "verdict": "supported",
+   "reason": "Quote says Boundary-Bench packages the method as Inspect AI logs."
+  },
+  {
+   "id": 1,
+   "source": "Boundary-Bench",
+   "relation": "uses",
+   "target": "Terminal-Bench",
+   "verdict": "supported",
+   "reason": "Quote says Boundary-Bench layers policy onto Terminal-Bench tasks."
+  },
+  {
+   "id": 2,
+   "source": "policy-graded evaluation",
+   "relation": "measured_by",
+   "target": "success rate",
+   "verdict": "supported",
+   "reason": "Quote says policy-graded evaluation reports success rate."
+  },
+  {
+   "id": 3,
+   "source": "policy-graded evaluation",
+   "relation": "measured_by",
+   "target": "token cost",
+   "verdict": "supported",
+   "reason": "Quote says policy-graded evaluation reports token cost."
+  },
+  {
+   "id": 4,
+   "source": "Claude Sonnet 5",
+   "relation": "contrasts_with",
+   "target": "Grok 4.5",
+   "verdict": "supported",
+   "reason": "Quote sets Claude Sonnet 5 and Grok 4.5 against each other."
+  }
+ ]
+}

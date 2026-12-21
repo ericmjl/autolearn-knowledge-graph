@@ -53237,6 +53237,48 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "policy-graded-evaluation": {
+   "name": "policy-graded evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "boundary-bench": {
+   "name": "Boundary-Bench",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "solvability": {
+   "name": "solvability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reference-solution-replay": {
+   "name": "reference-solution replay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "over-specified-verifiers": {
+   "name": "over-specified verifiers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "solvability-gate": {
+   "name": "solvability gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tiered-replay": {
+   "name": "tiered replay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -80582,6 +80624,46 @@
    "string": 0.789,
    "cosine": 0.789,
    "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "policy-graded evaluation",
+   "b": "paired evaluation",
+   "b_id": "paired-evaluation",
+   "string": 0.78,
+   "cosine": 0.694,
+   "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "solvability",
+   "b": "discoverability",
+   "b_id": "discoverability",
+   "string": 0.769,
+   "cosine": 0.749,
+   "note": "run-the-reference-solution-replay-before-any-agent-executes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "solvability gate",
+   "b": "solvability",
+   "b_id": "solvability",
+   "string": 0.815,
+   "cosine": 0.893,
+   "note": "run-the-reference-solution-replay-before-any-agent-executes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tiered replay",
+   "b": "paired replay",
+   "b_id": "paired-replay",
+   "string": 0.846,
+   "cosine": 0.787,
+   "note": "run-the-reference-solution-replay-before-any-agent-executes",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

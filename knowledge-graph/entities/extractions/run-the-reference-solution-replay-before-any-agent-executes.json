@@ -1,0 +1,106 @@
+{
+ "note": "run-the-reference-solution-replay-before-any-agent-executes",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6ddebb8fc816436b",
+ "extracted_at": "2026-12-21T01:20:18-05:00",
+ "prompt_tokens": 1603,
+ "completion_tokens": 5582,
+ "reasoning_tokens": 4872,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 158.0,
+ "completion_tokens_all": 5582,
+ "entities": [
+  {
+   "name": "solvability",
+   "type": "Concept",
+   "quote": "Solvability is audited by replaying a task's reference solution under the enforced security tier before any agent executes."
+  },
+  {
+   "name": "reference-solution replay",
+   "type": "Method",
+   "quote": "Run the reference-solution replay before any agent executes"
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "A study of 12 model-harness bundles on Terminal-Bench 2.1 graded three nested tiers"
+  },
+  {
+   "name": "Boundary-Bench",
+   "type": "Tool",
+   "quote": "Boundary-Bench packages the method as an MIT-licensed hardening plugin"
+  },
+  {
+   "name": "Inspect AI",
+   "type": "Tool",
+   "quote": "emits Inspect AI evaluation logs"
+  },
+  {
+   "name": "success rate",
+   "type": "Metric",
+   "quote": "reported success rate and token cost as separate columns"
+  },
+  {
+   "name": "token cost",
+   "type": "Metric",
+   "quote": "reported success rate and token cost as separate columns"
+  },
+  {
+   "name": "over-specified verifiers",
+   "type": "Concept",
+   "quote": "Repair over-specified verifiers additively before comparing runs"
+  },
+  {
+   "name": "solvability gate",
+   "type": "Concept",
+   "quote": "Where the solvability gate moves the check into CI for a whole configuration"
+  },
+  {
+   "name": "tiered replay",
+   "type": "Method",
+   "quote": "the tiered replay adds the per-task answer"
+  },
+  {
+   "name": "Claude Sonnet 5",
+   "type": "Tool",
+   "quote": "with Claude Sonnet 5 taking the 18.3-point loss"
+  },
+  {
+   "name": "Grok 4.5",
+   "type": "Tool",
+   "quote": "Grok 4.5 absorbing the 167.3% cost inflation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Boundary-Bench",
+   "relation": "uses",
+   "target": "Inspect AI",
+   "quote": "Boundary-Bench packages the method as an MIT-licensed hardening plugin that layers configurable OS-enforced policy onto Terminal-Bench tasks and emits Inspect AI evaluation logs.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Boundary-Bench emits Inspect AI evaluation logs, indicating use of Inspect AI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Sonnet 5",
+   "relation": "contrasts_with",
+   "target": "Grok 4.5",
+   "quote": "with Claude Sonnet 5 taking the 18.3-point loss and Grok 4.5 absorbing the 167.3% cost inflation while giving up only 7.1 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claude Sonnet 5 and Grok 4.5 against each other in a comparison."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

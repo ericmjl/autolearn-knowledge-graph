@@ -1,0 +1,122 @@
+{
+ "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "578b10fdd6e54cf4",
+ "extracted_at": "2026-12-21T01:19:26-05:00",
+ "prompt_tokens": 1804,
+ "completion_tokens": 3420,
+ "reasoning_tokens": 2662,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 106.2,
+ "completion_tokens_all": 3420,
+ "entities": [
+  {
+   "name": "policy-graded evaluation",
+   "type": "Concept",
+   "quote": "Policy-graded evaluation scores agents per enforced security tier."
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "A study of 12 model-harness bundles on Terminal-Bench 2.1 grades agents"
+  },
+  {
+   "name": "Boundary-Bench",
+   "type": "Tool",
+   "quote": "Boundary-Bench is an MIT-licensed hardening plugin"
+  },
+  {
+   "name": "Inspect AI",
+   "type": "Tool",
+   "quote": "Boundary-Bench packages the method as Inspect AI logs."
+  },
+  {
+   "name": "success rate",
+   "type": "Metric",
+   "quote": "report success rate and token cost as separate columns"
+  },
+  {
+   "name": "token cost",
+   "type": "Metric",
+   "quote": "report success rate and token cost as separate columns"
+  },
+  {
+   "name": "Claude Sonnet 5",
+   "type": "Tool",
+   "quote": "Claude Sonnet 5 took the 18.3-point loss"
+  },
+  {
+   "name": "Grok 4.5",
+   "type": "Tool",
+   "quote": "Grok 4.5 absorbed 167.3% cost inflation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Boundary-Bench",
+   "relation": "uses",
+   "target": "Inspect AI",
+   "quote": "Boundary-Bench packages the method as Inspect AI logs.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Boundary-Bench packages the method as Inspect AI logs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Boundary-Bench",
+   "relation": "uses",
+   "target": "Terminal-Bench",
+   "quote": "Boundary-Bench is an MIT-licensed hardening plugin that layers configurable OS-enforced policy onto Terminal-Bench tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Boundary-Bench layers policy onto Terminal-Bench tasks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "policy-graded evaluation",
+   "relation": "measured_by",
+   "target": "success rate",
+   "quote": "Policy-graded evaluation scores agents per enforced security tier. Run a benchmark once per tier up to the policy the agent will deploy under and report success rate and token cost as separate columns.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says policy-graded evaluation reports success rate."
+  },
+  {
+   "source": "policy-graded evaluation",
+   "relation": "measured_by",
+   "target": "token cost",
+   "quote": "Policy-graded evaluation scores agents per enforced security tier. Run a benchmark once per tier up to the policy the agent will deploy under and report success rate and token cost as separate columns.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says policy-graded evaluation reports token cost."
+  },
+  {
+   "source": "Claude Sonnet 5",
+   "relation": "contrasts_with",
+   "target": "Grok 4.5",
+   "quote": "Claude Sonnet 5 took the 18.3-point loss, Grok 4.5 absorbed 167.3% cost inflation but only lost 7.1 points.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claude Sonnet 5 and Grok 4.5 against each other."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "solvability audit",
+    "type": "Concept",
+    "quote": "Solvability is audited before any agent runs."
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}
