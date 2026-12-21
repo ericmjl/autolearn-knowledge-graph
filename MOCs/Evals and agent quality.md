@@ -668,6 +668,7 @@
 - [[a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask|A judge survives a ranking only after controlled order-swap, length-match, and identity mask]]
 - [[measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy|Measure monitor evasion on a held-out monitor, not the proxy]]
 - [[judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem|Judge variance is a named-component budget problem, not a temperature problem]]
+- [[probe-transfer-follows-map-geometry-not-validation-fit|Probe transfer follows map geometry, not validation fit]]
 
 ## Open questions
 

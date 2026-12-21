@@ -181,6 +181,7 @@
 - [[notes-on-auditing-harness-tampering-in-self-improving-agents|Auditing Harness Tampering in Self-Improving Agents]]
 - [[notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents|Pairing Matters: Performance, Failures, and Efficiency in Lightweight Coding Agents]]
 - [[notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from|Compaction as Epistemic Failure: How Agentic LLM Tools Fabricate Confirmed Results from Killed Processes]]
+- [[notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records|GitHub - RuneLabAI/linear-probe-transfer: Code, verified metrics, and pre-registration records for "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer" (RuneLab.ai & Boğaziçi University)]]
 
 ## Notes
 
@@ -363,6 +364,7 @@
 - [[exact-minimum-action-bounds-expose-the-cost-binary-success-hides|Exact minimum-action bounds expose the cost binary success hides]]
 - [[sandbox-lifecycle-is-three-clocks-not-one|Sandbox lifecycle is three clocks, not one]]
 - [[judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem|Judge variance is a named-component budget problem, not a temperature problem]]
+- [[probe-transfer-follows-map-geometry-not-validation-fit|Probe transfer follows map geometry, not validation fit]]
 
 ## Open questions
 

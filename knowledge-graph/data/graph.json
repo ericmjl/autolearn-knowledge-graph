@@ -38792,6 +38792,61 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole.md"
+    },
+    {
+      "id": "raw-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+      "type": "RawArticle",
+      "label": "GitHub - RuneLabAI/linear-probe-transfer: Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Bo\u011fazi\u00e7i University)",
+      "title": "GitHub - RuneLabAI/linear-probe-transfer: Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Bo\u011fazi\u00e7i University)",
+      "url": "https://github.com/RuneLabAI/linear-probe-transfer",
+      "hash_sha256": "35e4bda17ad932b2",
+      "fetched_at": "2026-12-21T21:02:36Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records.md",
+      "created_at": "2026-12-21T21:15:11Z"
+    },
+    {
+      "id": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - RuneLabAI/linear-probe-transfer: Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Bo\u011fazi\u00e7i University)",
+      "title": "Notes on: GitHub - RuneLabAI/linear-probe-transfer: Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Bo\u011fazi\u00e7i University)",
+      "raw": "github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+      "url": "https://github.com/RuneLabAI/linear-probe-transfer",
+      "created_at": "2026-12-21T21:03:25Z",
+      "updated_at": "2026-12-21T21:03:25Z",
+      "path": "source-notes/notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records.md"
+    },
+    {
+      "id": "probe-transfer-follows-map-geometry-not-validation-fit",
+      "type": "EvergreenNote",
+      "label": "Probe transfer follows map geometry, not validation fit",
+      "title": "Probe transfer follows map geometry, not validation fit",
+      "slug": "probe-transfer-follows-map-geometry-not-validation-fit",
+      "inputs": [
+        "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+        "construction-validity-does-not-guarantee-a-probe-fires-pre-action"
+      ],
+      "provenance_urls": [
+        "https://github.com/RuneLabAI/linear-probe-transfer",
+        "https://arxiv.org/html/2606.30449",
+        "https://commandline.microsoft.com/misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak/",
+        "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors",
+        "https://www.goodfire.com/blog/probe-monitors-101"
+      ],
+      "created_at": "2026-12-21T21:11:16Z",
+      "updated_at": "2026-12-21T21:11:16Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/probe-transfer-follows-map-geometry-not-validation-fit.md"
     }
   ],
   "edges": [
@@ -59119,6 +59174,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+      "target": "retrieval-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+      "target": "retrieval-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+      "target": "retrieval-metrics",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -60362,6 +60438,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt",
       "target": "raw-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
+      "target": "raw-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records"
     },
     {
       "type": "SUMMARIZES",
@@ -68772,6 +68853,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "probe-transfer-follows-map-geometry-not-validation-fit",
+      "target": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "probe-transfer-follows-map-geometry-not-validation-fit",
+      "target": "construction-validity-does-not-guarantee-a-probe-fires-pre-action"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
       "target": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes"
     },
@@ -71690,27 +71781,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
-      "target": "retrieval-quality",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
-      "target": "retrieval-quality",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
-      "target": "retrieval-metrics",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

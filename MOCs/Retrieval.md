@@ -82,6 +82,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory|MemTrace: Probing What Final Accuracy Misses in Long-Term Memory]]
 - [[notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval|How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders]]
 - [[notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion|Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion]]
+- [[notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records|GitHub - RuneLabAI/linear-probe-transfer: Code, verified metrics, and pre-registration records for "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer" (RuneLab.ai & Boğaziçi University)]]
 
 ## Notes
 
