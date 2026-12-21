@@ -323,6 +323,7 @@
 - [[notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval|LLM-as-a-judge bias, and the tests that catch it | LatentEval]]
 - [[notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research|How do agreement-detection agents improve distributed coordination outcomes? · research question answered from AI papers]]
 - [[notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking|Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking]]
+- [[notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one|Self-Improving Harnesses Need a Verifier. Production Doesn't Have One.]]
 
 ## Notes
 

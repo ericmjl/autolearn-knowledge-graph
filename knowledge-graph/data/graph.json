@@ -38847,6 +38847,82 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/probe-transfer-follows-map-geometry-not-validation-fit.md"
+    },
+    {
+      "id": "agent-never",
+      "type": "Concept",
+      "label": "Agent Never",
+      "created_at": "2026-12-21T22:17:19.698803Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+        "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
+        "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+        "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+        "notes-on-verification-as-an-architectural-layer-for-llm-agents",
+        "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+        "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+        "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows"
+      ]
+    },
+    {
+      "id": "raw-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "type": "RawArticle",
+      "label": "Self-Improving Harnesses Need a Verifier. Production Doesn't Have One.",
+      "title": "Self-Improving Harnesses Need a Verifier. Production Doesn't Have One.",
+      "url": "https://selfship.ai/blog/self-improving-harness-production/",
+      "hash_sha256": "fa4bf4de5abfb9f7",
+      "fetched_at": "2026-12-21T22:03:38Z",
+      "fetch_status": "ok",
+      "domain": "selfship.ai",
+      "path": "raw/self-improving-harnesses-need-a-verifier-production-doesn-t-have-one.md",
+      "created_at": "2026-12-21T22:17:19Z"
+    },
+    {
+      "id": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "type": "SourceNote",
+      "label": "Notes on: Self-Improving Harnesses Need a Verifier. Production Doesn't Have One.",
+      "title": "Notes on: Self-Improving Harnesses Need a Verifier. Production Doesn't Have One.",
+      "raw": "self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "url": "https://selfship.ai/blog/self-improving-harness-production/",
+      "created_at": "2026-12-21T22:05:13Z",
+      "updated_at": "2026-12-21T22:05:13Z",
+      "path": "source-notes/notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one.md"
+    },
+    {
+      "id": "production-self-improving-harnesses-ship-as-reviewed-prs",
+      "type": "EvergreenNote",
+      "label": "Production self-improving harnesses ship as reviewed PRs",
+      "title": "Production self-improving harnesses ship as reviewed PRs",
+      "slug": "production-self-improving-harnesses-ship-as-reviewed-prs",
+      "inputs": [
+        "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+        "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits"
+      ],
+      "provenance_urls": [
+        "https://selfship.ai/blog/self-improving-harness-production/",
+        "https://arxiv.org/html/2606.09498v1",
+        "https://arxiv.org/html/2611.23476v1",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3"
+      ],
+      "created_at": "2026-12-21T22:13:34Z",
+      "updated_at": "2026-12-21T22:13:34Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/production-self-improving-harnesses-ship-as-reviewed-prs.md"
     }
   ],
   "edges": [
@@ -61801,6 +61877,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "target": "raw-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-self-preference-bias-in-llm-as-a-judge",
       "target": "raw-self-preference-bias-in-llm-as-a-judge"
     },
@@ -68925,6 +69006,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "production-self-improving-harnesses-ship-as-reviewed-prs",
+      "target": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "production-self-improving-harnesses-ship-as-reviewed-prs",
+      "target": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
       "target": "notes-on-how-cresta-grades-its-ai-agent-evaluators"
     },
@@ -71781,6 +71872,90 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-verification-as-an-architectural-layer-for-llm-agents",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-self-improving-harnesses-ship-as-reviewed-prs",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
