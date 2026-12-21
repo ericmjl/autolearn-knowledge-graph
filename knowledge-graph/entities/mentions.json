@@ -20598,7 +20598,7 @@
   "type": "Metric",
   "quote": "On Qwen3-4B-Base, the noise-corrected cosine between the majority-vote update and the gold update is 0.999 (95% CI [0.965, 1.043])",
   "id": "noise-corrected-cosine",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
@@ -20607,7 +20607,7 @@
   "type": "Dataset",
   "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845",
   "id": "math-500",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
@@ -20616,7 +20616,7 @@
   "type": "Metric",
   "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845",
   "id": "maj-64",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
@@ -20625,7 +20625,7 @@
   "type": "Method",
   "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845",
   "id": "mv-training",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
@@ -20634,7 +20634,7 @@
   "type": "Method",
   "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845",
   "id": "gold-reward-training",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
@@ -21984,6 +21984,78 @@
   "type": "Concept",
   "quote": "stays within 2.4 pp of a 552B planner",
   "id": "552b-planner",
+  "how": "alias"
+ },
+ {
+  "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "DetourBench",
+  "type": "Dataset",
+  "quote": "According to the DetourBench source, each task carries an exact minimum-action bound L_o",
+  "id": "detourbench",
+  "how": "new"
+ },
+ {
+  "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "exact minimum-action bound",
+  "type": "Concept",
+  "quote": "each task carries an exact minimum-action bound L_o",
+  "id": "exact-minimum-action-bound",
+  "how": "new"
+ },
+ {
+  "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "residual work",
+  "type": "Concept",
+  "quote": "recoverable failures carry exact residual work",
+  "id": "residual-work",
+  "how": "new"
+ },
+ {
+  "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "success",
+  "type": "Concept",
+  "quote": "Binary success collapses all of it into a tie.",
+  "id": "success",
+  "how": "alias"
+ },
+ {
+  "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "attainment",
+  "type": "Metric",
+  "quote": "conditional attainment spans 0.803 to 0.890",
+  "id": "attainment",
+  "how": "new"
+ },
+ {
+  "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "GLM",
+  "type": "Tool",
+  "quote": "GLM posts the lowest success rate yet higher attainment than DeepSeek and Qwen.",
+  "id": "glm",
+  "how": "new"
+ },
+ {
+  "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "DeepSeek",
+  "type": "Tool",
+  "quote": "GLM posts the lowest success rate yet higher attainment than DeepSeek and Qwen.",
+  "id": "deepseek",
+  "how": "alias"
+ },
+ {
+  "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "Qwen",
+  "type": "Tool",
+  "quote": "GLM posts the lowest success rate yet higher attainment than DeepSeek and Qwen.",
+  "id": "qwen",
   "how": "alias"
  },
  {
@@ -55978,6 +56050,96 @@
   "quote": "On APERTUS and LLAMA the early-warning rate of both frozen and adapted probes is above one half",
   "id": "early-warning-rate",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+  "kind": "source-note",
+  "surface": "DetourBench",
+  "type": "Dataset",
+  "quote": "DetourBench scores interactive agents by the trajectory, not just the final state.",
+  "id": "detourbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+  "kind": "source-note",
+  "surface": "AgentBoard",
+  "type": "Paper",
+  "quote": "unlike AgentBoard and CORE references that only establish a route is acceptable.",
+  "id": "agentboard",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+  "kind": "source-note",
+  "surface": "CORE",
+  "type": "Paper",
+  "quote": "unlike AgentBoard and CORE references that only establish a route is acceptable.",
+  "id": "core-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+  "kind": "source-note",
+  "surface": "conditional attainment",
+  "type": "Metric",
+  "quote": "Success, conditional attainment, normalized detour, residual progress, and repeat-rate are reported separately.",
+  "id": "conditional-attainment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+  "kind": "source-note",
+  "surface": "GLM",
+  "type": "Tool",
+  "quote": "GLM has the lowest success rate but higher conditional attainment than DeepSeek and Qwen",
+  "id": "glm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+  "kind": "source-note",
+  "surface": "DeepSeek",
+  "type": "Tool",
+  "quote": "GLM has the lowest success rate but higher conditional attainment than DeepSeek and Qwen",
+  "id": "deepseek",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+  "kind": "source-note",
+  "surface": "Qwen",
+  "type": "Tool",
+  "quote": "GLM has the lowest success rate but higher conditional attainment than DeepSeek and Qwen",
+  "id": "qwen",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+  "kind": "source-note",
+  "surface": "exact oracle bounds",
+  "type": "Concept",
+  "quote": "Exact oracle bounds beat authored references.",
+  "id": "exact-oracle-bounds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+  "kind": "source-note",
+  "surface": "minimum-action bound",
+  "type": "Concept",
+  "quote": "Exhaustive search yields the exact full-information minimum-action bound L_o with a replayable witness",
+  "id": "minimum-action-bound",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+  "kind": "source-note",
+  "surface": "exhaustive search",
+  "type": "Method",
+  "quote": "Exhaustive search yields the exact full-information minimum-action bound L_o with a replayable witness",
+  "id": "exhaustive-search",
+  "how": "new"
  },
  {
   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
@@ -105603,7 +105765,7 @@
   "type": "Paper",
   "quote": "Notes on: Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL",
   "id": "wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
@@ -105612,7 +105774,7 @@
   "type": "Concept",
   "quote": "Majority-vote rewards look weak at the prompt level, yet at the batch level they track gold updates closely when errors are incoherent across prompts.",
   "id": "majority-vote-rewards",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
@@ -105621,7 +105783,7 @@
   "type": "Concept",
   "quote": "Error coherence, not error rate, determines whether self-generated labels stand in for verification.",
   "id": "error-coherence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
@@ -105648,7 +105810,7 @@
   "type": "Tool",
   "quote": "On the same Qwen3-1.7B-Base responses, independent 20% flipping gave c-inf = 1.011 ([0.969, 1.059])",
   "id": "qwen3-1.7b-base",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
@@ -105675,7 +105837,7 @@
   "type": "Metric",
   "quote": "independent 20% flipping gave c-inf = 1.011 ([0.969, 1.059])",
   "id": "c-inf",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
@@ -105702,7 +105864,7 @@
   "type": "Method",
   "quote": "MV training repairs wrong majorities but lags gold training.",
   "id": "gold-training",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21",

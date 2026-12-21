@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1174,
+ "completion_tokens": 1023,
+ "reasoning_tokens": 717,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.5,
+ "completion_tokens_all": 1023,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "exact oracle bounds",
+   "relation": "improves_on",
+   "target": "AgentBoard",
+   "verdict": "supported",
+   "reason": "Quote says exact oracle bounds beat authored references including AgentBoard."
+  },
+  {
+   "id": 1,
+   "source": "exact oracle bounds",
+   "relation": "improves_on",
+   "target": "CORE",
+   "verdict": "supported",
+   "reason": "Quote contrasts exact oracle bounds with CORE references."
+  },
+  {
+   "id": 2,
+   "source": "GLM",
+   "relation": "measured_by",
+   "target": "conditional attainment",
+   "verdict": "supported",
+   "reason": "Quote states GLM has higher conditional attainment."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek",
+   "relation": "measured_by",
+   "target": "conditional attainment",
+   "verdict": "supported",
+   "reason": "Quote compares DeepSeek's conditional attainment against GLM."
+  },
+  {
+   "id": 4,
+   "source": "Qwen",
+   "relation": "measured_by",
+   "target": "conditional attainment",
+   "verdict": "supported",
+   "reason": "Quote compares Qwen's conditional attainment against GLM."
+  },
+  {
+   "id": 5,
+   "source": "GLM",
+   "relation": "contrasts_with",
+   "target": "DeepSeek",
+   "verdict": "supported",
+   "reason": "Quote sets GLM against DeepSeek on attainment/success."
+  },
+  {
+   "id": 6,
+   "source": "GLM",
+   "relation": "contrasts_with",
+   "target": "Qwen",
+   "verdict": "supported",
+   "reason": "Quote sets GLM against Qwen on attainment/success."
+  },
+  {
+   "id": 7,
+   "source": "minimum-action bound",
+   "relation": "depends_on",
+   "target": "exhaustive search",
+   "verdict": "supported",
+   "reason": "Quote says exhaustive search yields the minimum-action bound."
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d12d6abd1e8ef36e",
+ "extracted_at": "2026-12-21T04:20:24-05:00",
+ "prompt_tokens": 1477,
+ "completion_tokens": 4291,
+ "reasoning_tokens": 3462,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 99.5,
+ "completion_tokens_all": 4291,
+ "entities": [
+  {
+   "name": "DetourBench",
+   "type": "Dataset",
+   "quote": "According to the DetourBench source, each task carries an exact minimum-action bound L_o"
+  },
+  {
+   "name": "exact minimum-action bound",
+   "type": "Concept",
+   "quote": "each task carries an exact minimum-action bound L_o"
+  },
+  {
+   "name": "residual work",
+   "type": "Concept",
+   "quote": "recoverable failures carry exact residual work"
+  },
+  {
+   "name": "success",
+   "type": "Concept",
+   "quote": "Binary success collapses all of it into a tie."
+  },
+  {
+   "name": "attainment",
+   "type": "Metric",
+   "quote": "conditional attainment spans 0.803 to 0.890"
+  },
+  {
+   "name": "GLM",
+   "type": "Tool",
+   "quote": "GLM posts the lowest success rate yet higher attainment than DeepSeek and Qwen."
+  },
+  {
+   "name": "DeepSeek",
+   "type": "Tool",
+   "quote": "GLM posts the lowest success rate yet higher attainment than DeepSeek and Qwen."
+  },
+  {
+   "name": "Qwen",
+   "type": "Tool",
+   "quote": "GLM posts the lowest success rate yet higher attainment than DeepSeek and Qwen."
+  }
+ ],
+ "relations": [
+  {
+   "source": "DetourBench",
+   "relation": "measured_by",
+   "target": "attainment",
+   "quote": "In the integrated suite of the DetourBench source, 276 of 375 episodes succeed, yet success spans 58.7% to 96.0% across five models while conditional attainment spans 0.803 to 0.890",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports conditional attainment across DetourBench episodes."
+  },
+  {
+   "source": "GLM",
+   "relation": "measured_by",
+   "target": "attainment",
+   "quote": "GLM posts the lowest success rate yet higher attainment than DeepSeek and Qwen.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly compares GLM's attainment against others."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "DetourBench",
+   "relation": "uses",
+   "target": "exact minimum-action bound",
+   "quote": "According to the DetourBench source, each task carries an exact minimum-action bound L_o and recoverable failures carry exact residual work",
+   "verifier": "co_mention",
+   "verifier_reason": "Bound is carried by tasks, not used by DetourBench."
+  },
+  {
+   "source": "DetourBench",
+   "relation": "uses",
+   "target": "residual work",
+   "quote": "According to the DetourBench source, each task carries an exact minimum-action bound L_o and recoverable failures carry exact residual work",
+   "verifier": "co_mention",
+   "verifier_reason": "Residual work is carried by failures, not used by DetourBench."
+  },
+  {
+   "source": "GLM",
+   "relation": "improves_on",
+   "target": "DeepSeek",
+   "quote": "GLM posts the lowest success rate yet higher attainment than DeepSeek and Qwen.",
+   "verifier": "co_mention",
+   "verifier_reason": "GLM has higher attainment but lower success than DeepSeek."
+  },
+  {
+   "source": "GLM",
+   "relation": "improves_on",
+   "target": "Qwen",
+   "quote": "GLM posts the lowest success rate yet higher attainment than DeepSeek and Qwen.",
+   "verifier": "co_mention",
+   "verifier_reason": "GLM has higher attainment but lower success than Qwen."
+  },
+  {
+   "source": "success",
+   "relation": "contrasts_with",
+   "target": "attainment",
+   "quote": "report attainment, normalized detour, residual work, and repeat rate beside success, not instead of it.",
+   "verifier": "co_mention",
+   "verifier_reason": "Attainment is reported beside success, not as an alternative."
+  }
+ ]
+}

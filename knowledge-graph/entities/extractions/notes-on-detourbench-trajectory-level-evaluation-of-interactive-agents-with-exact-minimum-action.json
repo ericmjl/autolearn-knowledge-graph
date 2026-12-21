@@ -1,0 +1,153 @@
+{
+ "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9abeade817dfaa43",
+ "extracted_at": "2026-12-21T04:20:14-05:00",
+ "prompt_tokens": 1820,
+ "completion_tokens": 4219,
+ "reasoning_tokens": 3122,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 89.9,
+ "completion_tokens_all": 4219,
+ "entities": [
+  {
+   "name": "DetourBench",
+   "type": "Dataset",
+   "quote": "DetourBench scores interactive agents by the trajectory, not just the final state."
+  },
+  {
+   "name": "AgentBoard",
+   "type": "Paper",
+   "quote": "unlike AgentBoard and CORE references that only establish a route is acceptable."
+  },
+  {
+   "name": "CORE",
+   "type": "Paper",
+   "quote": "unlike AgentBoard and CORE references that only establish a route is acceptable."
+  },
+  {
+   "name": "conditional attainment",
+   "type": "Metric",
+   "quote": "Success, conditional attainment, normalized detour, residual progress, and repeat-rate are reported separately."
+  },
+  {
+   "name": "GLM",
+   "type": "Tool",
+   "quote": "GLM has the lowest success rate but higher conditional attainment than DeepSeek and Qwen"
+  },
+  {
+   "name": "DeepSeek",
+   "type": "Tool",
+   "quote": "GLM has the lowest success rate but higher conditional attainment than DeepSeek and Qwen"
+  },
+  {
+   "name": "Qwen",
+   "type": "Tool",
+   "quote": "GLM has the lowest success rate but higher conditional attainment than DeepSeek and Qwen"
+  },
+  {
+   "name": "exact oracle bounds",
+   "type": "Concept",
+   "quote": "Exact oracle bounds beat authored references."
+  },
+  {
+   "name": "minimum-action bound",
+   "type": "Concept",
+   "quote": "Exhaustive search yields the exact full-information minimum-action bound L_o with a replayable witness"
+  },
+  {
+   "name": "exhaustive search",
+   "type": "Method",
+   "quote": "Exhaustive search yields the exact full-information minimum-action bound L_o with a replayable witness"
+  }
+ ],
+ "relations": [
+  {
+   "source": "exact oracle bounds",
+   "relation": "improves_on",
+   "target": "AgentBoard",
+   "quote": "Exact oracle bounds beat authored references. The search-derived shortest path L_o is not an authored solution; it establishes that no shorter route exists, unlike AgentBoard and CORE references that only establish a route is acceptable.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says exact oracle bounds beat authored references including AgentBoard."
+  },
+  {
+   "source": "exact oracle bounds",
+   "relation": "improves_on",
+   "target": "CORE",
+   "quote": "Exact oracle bounds beat authored references. The search-derived shortest path L_o is not an authored solution; it establishes that no shorter route exists, unlike AgentBoard and CORE references that only establish a route is acceptable.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts exact oracle bounds with CORE references."
+  },
+  {
+   "source": "GLM",
+   "relation": "measured_by",
+   "target": "conditional attainment",
+   "quote": "GLM has the lowest success rate but higher conditional attainment than DeepSeek and Qwen",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GLM has higher conditional attainment."
+  },
+  {
+   "source": "DeepSeek",
+   "relation": "measured_by",
+   "target": "conditional attainment",
+   "quote": "GLM has the lowest success rate but higher conditional attainment than DeepSeek and Qwen",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares DeepSeek's conditional attainment against GLM."
+  },
+  {
+   "source": "Qwen",
+   "relation": "measured_by",
+   "target": "conditional attainment",
+   "quote": "GLM has the lowest success rate but higher conditional attainment than DeepSeek and Qwen",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares Qwen's conditional attainment against GLM."
+  },
+  {
+   "source": "GLM",
+   "relation": "contrasts_with",
+   "target": "DeepSeek",
+   "quote": "GLM has the lowest success rate but higher conditional attainment than DeepSeek and Qwen",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GLM against DeepSeek on attainment/success."
+  },
+  {
+   "source": "GLM",
+   "relation": "contrasts_with",
+   "target": "Qwen",
+   "quote": "GLM has the lowest success rate but higher conditional attainment than DeepSeek and Qwen",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GLM against Qwen on attainment/success."
+  },
+  {
+   "source": "minimum-action bound",
+   "relation": "depends_on",
+   "target": "exhaustive search",
+   "quote": "Exhaustive search yields the exact full-information minimum-action bound L_o with a replayable witness",
+   "verifier": "supported",
+   "verifier_reason": "Quote says exhaustive search yields the minimum-action bound."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "DetourBench",
+    "relation": "measured_by",
+    "target": "conditional attainment",
+    "quote": "DetourBench scores interactive agents by the trajectory, not just the final state. Success, conditional attainment, normalized detour, residual progress, and repeat-rate are reported separately."
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

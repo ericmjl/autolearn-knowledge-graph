@@ -39548,7 +39548,9 @@
   "core-agent": {
    "name": "CORE-Agent",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "CORE"
+   ],
    "status": "auto"
   },
   "diagnose-a-root-cause-and-patch": {
@@ -53430,6 +53432,66 @@
   },
   "gold-training": {
    "name": "gold training",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detourbench": {
+   "name": "DetourBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-minimum-action-bound": {
+   "name": "exact minimum-action bound",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "residual-work": {
+   "name": "residual work",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attainment": {
+   "name": "attainment",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "glm": {
+   "name": "GLM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentboard": {
+   "name": "AgentBoard",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conditional-attainment": {
+   "name": "conditional attainment",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-oracle-bounds": {
+   "name": "exact oracle bounds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minimum-action-bound": {
+   "name": "minimum-action bound",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exhaustive-search": {
+   "name": "exhaustive search",
    "type": "Method",
    "aliases": [],
    "status": "auto"
@@ -80898,6 +80960,26 @@
    "string": 0.788,
    "cosine": 0.925,
    "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "residual work",
+   "b": "residual",
+   "b_id": "residual",
+   "string": 0.762,
+   "cosine": 0.894,
+   "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "minimum-action bound",
+   "b": "exact minimum-action bound",
+   "b_id": "exact-minimum-action-bound",
+   "string": 0.87,
+   "cosine": 0.939,
+   "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

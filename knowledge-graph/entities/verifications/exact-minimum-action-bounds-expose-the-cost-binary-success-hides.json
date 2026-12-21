@@ -1,0 +1,70 @@
+{
+ "note": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1123,
+ "completion_tokens": 2379,
+ "reasoning_tokens": 2098,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 70.1,
+ "completion_tokens_all": 2379,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DetourBench",
+   "relation": "uses",
+   "target": "exact minimum-action bound",
+   "verdict": "co_mention",
+   "reason": "Bound is carried by tasks, not used by DetourBench."
+  },
+  {
+   "id": 1,
+   "source": "DetourBench",
+   "relation": "uses",
+   "target": "residual work",
+   "verdict": "co_mention",
+   "reason": "Residual work is carried by failures, not used by DetourBench."
+  },
+  {
+   "id": 2,
+   "source": "DetourBench",
+   "relation": "measured_by",
+   "target": "attainment",
+   "verdict": "supported",
+   "reason": "Quote reports conditional attainment across DetourBench episodes."
+  },
+  {
+   "id": 3,
+   "source": "GLM",
+   "relation": "improves_on",
+   "target": "DeepSeek",
+   "verdict": "co_mention",
+   "reason": "GLM has higher attainment but lower success than DeepSeek."
+  },
+  {
+   "id": 4,
+   "source": "GLM",
+   "relation": "improves_on",
+   "target": "Qwen",
+   "verdict": "co_mention",
+   "reason": "GLM has higher attainment but lower success than Qwen."
+  },
+  {
+   "id": 5,
+   "source": "success",
+   "relation": "contrasts_with",
+   "target": "attainment",
+   "verdict": "co_mention",
+   "reason": "Attainment is reported beside success, not as an alternative."
+  },
+  {
+   "id": 6,
+   "source": "GLM",
+   "relation": "measured_by",
+   "target": "attainment",
+   "verdict": "supported",
+   "reason": "Quote explicitly compares GLM's attainment against others."
+  }
+ ]
+}
