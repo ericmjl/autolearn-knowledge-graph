@@ -58,6 +58,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[drift-evidence-not-the-calendar-triggers-the-gold-set-refresh|Drift evidence, not the calendar, triggers the gold set refresh]]
 - [[cross-session-memory-decay-is-an-evidence-use-failure|Cross-session memory decay is an evidence-use failure]]
 - [[agreement-detection-is-a-liveness-guard-as-groups-grow|Agreement detection is a liveness guard as groups grow]]
+- [[deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole|Deterministic vector IDs and cardinality asserts close the ingestion-side dedup hole]]
 
 ## Open questions
 

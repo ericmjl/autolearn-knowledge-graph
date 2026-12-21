@@ -81,6 +81,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co|Stale Retrieval: The Data Quality Problem Your RAG Pipeline Is Hiding - TianPan.co]]
 - [[notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory|MemTrace: Probing What Final Accuracy Misses in Long-Term Memory]]
 - [[notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval|How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders]]
+- [[notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion|Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion]]
 
 ## Notes
 
@@ -142,6 +143,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[provenance-aware-graph-promotion-closes-the-connectivity-support-gap|Provenance-aware graph promotion closes the connectivity-support gap]]
 - [[freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests|Freshness requires a pipeline of metadata, decay, and regression tests]]
 - [[cross-session-memory-decay-is-an-evidence-use-failure|Cross-session memory decay is an evidence-use failure]]
+- [[deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole|Deterministic vector IDs and cardinality asserts close the ingestion-side dedup hole]]
 
 ## See also
 

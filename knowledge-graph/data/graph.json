@@ -38743,6 +38743,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem.md"
+    },
+    {
+      "id": "raw-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+      "type": "RawArticle",
+      "label": "Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion",
+      "title": "Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion",
+      "url": "https://dev.to/robertmiller4179/duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion-1i81",
+      "hash_sha256": "01b04c0d086f420a",
+      "fetched_at": "2026-12-21T20:03:09Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion.md",
+      "created_at": "2026-12-21T20:13:51Z"
+    },
+    {
+      "id": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+      "type": "SourceNote",
+      "label": "Notes on: Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion",
+      "title": "Notes on: Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion",
+      "raw": "duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+      "url": "https://dev.to/robertmiller4179/duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion-1i81",
+      "created_at": "2026-12-21T20:03:58Z",
+      "updated_at": "2026-12-21T20:03:58Z",
+      "path": "source-notes/notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion.md"
+    },
+    {
+      "id": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+      "type": "EvergreenNote",
+      "label": "Deterministic vector IDs and cardinality asserts close the ingestion-side dedup hole",
+      "title": "Deterministic vector IDs and cardinality asserts close the ingestion-side dedup hole",
+      "slug": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+      "inputs": [
+        "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+        "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics"
+      ],
+      "provenance_urls": [
+        "https://dev.to/robertmiller4179/duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion-1i81",
+        "https://tianpan.co/blog/2026/06/03/the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
+        "https://arxiv.org/html/2610.41012",
+        "https://aithinkerlab.com/rag-poisoning-attacks-risks-defenses/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-21T20:10:21Z",
+      "updated_at": "2026-12-21T20:10:21Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole.md"
     }
   ],
   "edges": [
@@ -59049,6 +59098,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -60072,6 +60142,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
       "target": "raw-drift-detection-patterns-for-production-agents-latentmesh"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+      "target": "raw-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion"
     },
     {
       "type": "SUMMARIZES",
@@ -65591,6 +65666,16 @@
       "type": "SYNTHESIZES",
       "source": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
       "target": "unstructured-dialogue-trades-coordination-for-observability"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+      "target": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+      "target": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics"
     },
     {
       "type": "SYNTHESIZES",
@@ -71608,22 +71693,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
-      "target": "reasoning-trace",
+      "source": "notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion",
+      "target": "retrieval-quality",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
-      "target": "chain-of-thought",
+      "source": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+      "target": "retrieval-quality",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem",
-      "target": "chain-of-thought",
+      "source": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
+      "target": "retrieval-metrics",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
