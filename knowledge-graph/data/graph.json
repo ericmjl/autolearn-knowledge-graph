@@ -38120,6 +38120,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/coupled-consensus-turns-disagreement-into-a-verification-signal.md"
+    },
+    {
+      "id": "raw-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+      "type": "RawArticle",
+      "label": "Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL",
+      "title": "Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL",
+      "url": "https://www.alphaxiv.org/abs/2610.20898",
+      "hash_sha256": "ea4e8198e8237022",
+      "fetched_at": "2026-12-21T08:02:46Z",
+      "fetch_status": "ok",
+      "domain": "www.alphaxiv.org",
+      "path": "raw/wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl.md",
+      "created_at": "2026-12-21T08:15:24Z"
+    },
+    {
+      "id": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+      "type": "SourceNote",
+      "label": "Notes on: Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL",
+      "title": "Notes on: Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL",
+      "raw": "wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+      "url": "https://www.alphaxiv.org/abs/2610.20898",
+      "created_at": "2026-12-21T08:03:48Z",
+      "updated_at": "2026-12-21T08:03:48Z",
+      "path": "source-notes/notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl.md"
+    },
+    {
+      "id": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+      "type": "EvergreenNote",
+      "label": "Error coherence, not error rate, gates whether majority vote replaces verification",
+      "title": "Error coherence, not error rate, gates whether majority vote replaces verification",
+      "slug": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+      "inputs": [
+        "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+        "a-same-model-verifier-must-test-disagreement-and-consensus"
+      ],
+      "provenance_urls": [
+        "https://www.alphaxiv.org/abs/2610.20898",
+        "https://www.alphaxiv.org/abs/2610.00972",
+        "https://ai.info/literacy/ai-agents/verifiers-tests-critics-outcomes",
+        "https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/",
+        "https://en.wikipedia.org/wiki/Oversight",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-21T08:12:01Z",
+      "updated_at": "2026-12-21T08:12:01Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification.md"
     }
   ],
   "edges": [
@@ -58041,6 +58091,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -61309,6 +61366,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-writing-effective-tools-for-ai-agents",
       "target": "raw-writing-effective-tools-for-ai-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+      "target": "raw-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl"
     },
     {
       "type": "SUMMARIZES",
@@ -64646,6 +64708,16 @@
       "type": "SYNTHESIZES",
       "source": "environment-grounded-lookahead-distills-search-into-foresight",
       "target": "multi-path-reasoning-extends-chain-of-thought-to-planning"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+      "target": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+      "target": "a-same-model-verifier-must-test-disagreement-and-consensus"
     },
     {
       "type": "SYNTHESIZES",
@@ -70407,13 +70479,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "coupled-consensus-turns-disagreement-into-a-verification-signal",
-      "target": "fresh-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
