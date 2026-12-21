@@ -1,0 +1,101 @@
+{
+ "note": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2d98ea338c7e7dff",
+ "extracted_at": "2026-12-21T07:17:10-05:00",
+ "prompt_tokens": 1579,
+ "completion_tokens": 5637,
+ "reasoning_tokens": 4930,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 176.5,
+ "completion_tokens_all": 5637,
+ "entities": [
+  {
+   "name": "BenchJack",
+   "type": "Tool",
+   "quote": "BenchJack, an automated red-teaming system that drives coding agents to audit benchmarks and identify possible reward-hacking exploits in a clairvoyant manner."
+  },
+  {
+   "name": "Agent-Eval Checklist",
+   "type": "Concept",
+   "quote": "compile them into the Agent-Eval Checklist for benchmark designers"
+  },
+  {
+   "name": "eight recurring flaw patterns",
+   "type": "Concept",
+   "quote": "derive a taxonomy of eight recurring flaw patterns from past incidents of reward hacks"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "reward hacking, where agents maximize a score without performing the intended task"
+  },
+  {
+   "name": "generative-adversarial pipeline",
+   "type": "Method",
+   "quote": "The generative-adversarial pipeline cuts hackable-task ratio from near 100% to under 10%."
+  },
+  {
+   "name": "hackable-task ratio",
+   "type": "Metric",
+   "quote": "The generative-adversarial pipeline cuts hackable-task ratio from near 100% to under 10%."
+  },
+  {
+   "name": "WebArena",
+   "type": "Dataset",
+   "quote": "fully patching WebArena and OSWorld within three iterations"
+  },
+  {
+   "name": "OSWorld",
+   "type": "Dataset",
+   "quote": "fully patching WebArena and OSWorld within three iterations"
+  }
+ ],
+ "relations": [
+  {
+   "source": "eight recurring flaw patterns",
+   "relation": "part_of",
+   "target": "Agent-Eval Checklist",
+   "quote": "derive a taxonomy of eight recurring flaw patterns from past incidents of reward hacks and compile them into the Agent-Eval Checklist",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the eight patterns are compiled into the Agent-Eval Checklist."
+  },
+  {
+   "source": "generative-adversarial pipeline",
+   "relation": "measured_by",
+   "target": "hackable-task ratio",
+   "quote": "The generative-adversarial pipeline cuts hackable-task ratio from near 100% to under 10%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the pipeline cuts the hackable-task ratio, i.e. it is scored by that metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "generative-adversarial pipeline",
+   "relation": "part_of",
+   "target": "BenchJack",
+   "quote": "then condense the insights into BenchJack, an automated red-teaming system that drives coding agents to audit benchmarks and identify possible reward-hacking exploits in a clairvoyant manner. The pipeline extends to an iterative generative-adversarial stage",
+   "verifier": "co_mention",
+   "verifier_reason": "Pipeline and BenchJack are mentioned together, but no part_of relation is asserted."
+  },
+  {
+   "source": "BenchJack",
+   "relation": "uses",
+   "target": "Agent-Eval Checklist",
+   "quote": "compile it into the Agent-Eval Checklist for benchmark designers, then condense the insights into BenchJack",
+   "verifier": "co_mention",
+   "verifier_reason": "Checklist and BenchJack are separate outputs; no use relation asserted."
+  }
+ ]
+}

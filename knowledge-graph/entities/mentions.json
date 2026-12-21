@@ -10845,6 +10845,105 @@
   "how": "alias"
  },
  {
+  "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+  "kind": "evergreen",
+  "surface": "BenchJack",
+  "type": "Tool",
+  "quote": "BenchJack is the automated counterpart, driving coding agents to audit benchmarks clairvoyantly and surface exploits of reward hacking before deployment.",
+  "id": "benchjack",
+  "how": "alias"
+ },
+ {
+  "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+  "kind": "evergreen",
+  "surface": "Agent-Eval Checklist",
+  "type": "Concept",
+  "quote": "The Agent-Eval Checklist, compiled from eight recurring flaw patterns in past reward-hacking incidents, is the manual gate a benchmark designer fills in",
+  "id": "agent-eval-checklist",
+  "how": "alias"
+ },
+ {
+  "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+  "kind": "evergreen",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "BenchJack is the automated counterpart, driving coding agents to audit benchmarks clairvoyantly and surface exploits of reward hacking before deployment.",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+  "kind": "evergreen",
+  "surface": "hackable-task ratio",
+  "type": "Metric",
+  "quote": "cutting the hackable-task ratio from near 100% to under 10%",
+  "id": "hackable-task-ratio",
+  "how": "new"
+ },
+ {
+  "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+  "kind": "evergreen",
+  "surface": "headline score",
+  "type": "Metric",
+  "quote": "treat the hackable-task ratio, not the headline score, as the honest readiness measure",
+  "id": "headline-score",
+  "how": "new"
+ },
+ {
+  "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+  "kind": "evergreen",
+  "surface": "WebArena",
+  "type": "Dataset",
+  "quote": "fully patching WebArena and OSWorld within three iterations",
+  "id": "webarena",
+  "how": "alias"
+ },
+ {
+  "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+  "kind": "evergreen",
+  "surface": "OSWorld",
+  "type": "Dataset",
+  "quote": "fully patching WebArena and OSWorld within three iterations",
+  "id": "osworld",
+  "how": "alias"
+ },
+ {
+  "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+  "kind": "evergreen",
+  "surface": "automated benchmark auditing",
+  "type": "Concept",
+  "quote": "That pushes the automated audit in automated benchmark auditing toward an attack-and-patch loop rather than a one-off inspection",
+  "id": "automated-benchmark-auditing",
+  "how": "alias"
+ },
+ {
+  "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+  "kind": "evergreen",
+  "surface": "generative-adversarial pipeline",
+  "type": "Method",
+  "quote": "The generative-adversarial pipeline then patches and re-attacks iteratively",
+  "id": "generative-adversarial-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+  "kind": "evergreen",
+  "surface": "attack-and-patch loop",
+  "type": "Method",
+  "quote": "toward an attack-and-patch loop rather than a one-off inspection",
+  "id": "attack-and-patch-loop",
+  "how": "new"
+ },
+ {
+  "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+  "kind": "evergreen",
+  "surface": "one-off inspection",
+  "type": "Concept",
+  "quote": "toward an attack-and-patch loop rather than a one-off inspection",
+  "id": "one-off-inspection",
+  "how": "new"
+ },
+ {
   "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
   "kind": "evergreen",
   "surface": "Benchmark health",
@@ -22830,7 +22929,7 @@
   "type": "Method",
   "quote": "the complementary fix is to pin non-negotiable constraints as state the compactor cannot rewrite",
   "id": "pin-non-negotiable-constraints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
@@ -51549,7 +51648,7 @@
   "type": "Person",
   "quote": "A 2026 arXiv abstract by Hiroki Tamba documents a failure mode in Claude Code",
   "id": "hiroki-tamba",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
@@ -51576,7 +51675,7 @@
   "type": "Concept",
   "quote": "The underlying mechanism is a conflation of observation and persistence",
   "id": "conflation-of-observation-and-persistence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
@@ -56562,6 +56661,78 @@
   "type": "Concept",
   "quote": "The authors highlight the importance of preserving independence and disagreement when designing MAS for creative tasks.",
   "id": "independence-and-disagreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+  "kind": "source-note",
+  "surface": "BenchJack",
+  "type": "Tool",
+  "quote": "BenchJack, an automated red-teaming system that drives coding agents to audit benchmarks and identify possible reward-hacking exploits in a clairvoyant manner.",
+  "id": "benchjack",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+  "kind": "source-note",
+  "surface": "Agent-Eval Checklist",
+  "type": "Concept",
+  "quote": "compile them into the Agent-Eval Checklist for benchmark designers",
+  "id": "agent-eval-checklist",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+  "kind": "source-note",
+  "surface": "eight recurring flaw patterns",
+  "type": "Concept",
+  "quote": "derive a taxonomy of eight recurring flaw patterns from past incidents of reward hacks",
+  "id": "eight-recurring-flaw-patterns",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+  "kind": "source-note",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "reward hacking, where agents maximize a score without performing the intended task",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+  "kind": "source-note",
+  "surface": "generative-adversarial pipeline",
+  "type": "Method",
+  "quote": "The generative-adversarial pipeline cuts hackable-task ratio from near 100% to under 10%.",
+  "id": "generative-adversarial-pipeline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+  "kind": "source-note",
+  "surface": "hackable-task ratio",
+  "type": "Metric",
+  "quote": "The generative-adversarial pipeline cuts hackable-task ratio from near 100% to under 10%.",
+  "id": "hackable-task-ratio",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+  "kind": "source-note",
+  "surface": "WebArena",
+  "type": "Dataset",
+  "quote": "fully patching WebArena and OSWorld within three iterations",
+  "id": "webarena",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+  "kind": "source-note",
+  "surface": "OSWorld",
+  "type": "Dataset",
+  "quote": "fully patching WebArena and OSWorld within three iterations",
+  "id": "osworld",
   "how": "alias"
  },
  {

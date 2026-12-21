@@ -1,0 +1,107 @@
+{
+ "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f9dffb4633b14d30",
+ "extracted_at": "2026-12-21T07:16:37-05:00",
+ "prompt_tokens": 1365,
+ "completion_tokens": 4736,
+ "reasoning_tokens": 3956,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 143.1,
+ "completion_tokens_all": 4736,
+ "entities": [
+  {
+   "name": "BenchJack",
+   "type": "Tool",
+   "quote": "BenchJack is the automated counterpart, driving coding agents to audit benchmarks clairvoyantly and surface exploits of reward hacking before deployment."
+  },
+  {
+   "name": "Agent-Eval Checklist",
+   "type": "Concept",
+   "quote": "The Agent-Eval Checklist, compiled from eight recurring flaw patterns in past reward-hacking incidents, is the manual gate a benchmark designer fills in"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "BenchJack is the automated counterpart, driving coding agents to audit benchmarks clairvoyantly and surface exploits of reward hacking before deployment."
+  },
+  {
+   "name": "hackable-task ratio",
+   "type": "Metric",
+   "quote": "cutting the hackable-task ratio from near 100% to under 10%"
+  },
+  {
+   "name": "headline score",
+   "type": "Metric",
+   "quote": "treat the hackable-task ratio, not the headline score, as the honest readiness measure"
+  },
+  {
+   "name": "WebArena",
+   "type": "Dataset",
+   "quote": "fully patching WebArena and OSWorld within three iterations"
+  },
+  {
+   "name": "OSWorld",
+   "type": "Dataset",
+   "quote": "fully patching WebArena and OSWorld within three iterations"
+  },
+  {
+   "name": "automated benchmark auditing",
+   "type": "Concept",
+   "quote": "That pushes the automated audit in automated benchmark auditing toward an attack-and-patch loop rather than a one-off inspection"
+  },
+  {
+   "name": "generative-adversarial pipeline",
+   "type": "Method",
+   "quote": "The generative-adversarial pipeline then patches and re-attacks iteratively"
+  },
+  {
+   "name": "attack-and-patch loop",
+   "type": "Method",
+   "quote": "toward an attack-and-patch loop rather than a one-off inspection"
+  },
+  {
+   "name": "one-off inspection",
+   "type": "Concept",
+   "quote": "toward an attack-and-patch loop rather than a one-off inspection"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Agent-Eval Checklist",
+   "relation": "contrasts_with",
+   "target": "BenchJack",
+   "quote": "The Agent-Eval Checklist, compiled from eight recurring flaw patterns in past reward-hacking incidents, is the manual gate a benchmark designer fills in; BenchJack is the automated counterpart",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two as manual vs automated counterparts."
+  },
+  {
+   "source": "hackable-task ratio",
+   "relation": "contrasts_with",
+   "target": "headline score",
+   "quote": "treat the hackable-task ratio, not the headline score, as the honest readiness measure",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts hackable-task ratio with headline score."
+  },
+  {
+   "source": "attack-and-patch loop",
+   "relation": "contrasts_with",
+   "target": "one-off inspection",
+   "quote": "toward an attack-and-patch loop rather than a one-off inspection",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts attack-and-patch loop with one-off inspection."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

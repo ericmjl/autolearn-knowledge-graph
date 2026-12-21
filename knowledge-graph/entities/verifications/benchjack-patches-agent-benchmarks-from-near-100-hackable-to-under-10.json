@@ -1,0 +1,38 @@
+{
+ "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 960,
+ "completion_tokens": 313,
+ "reasoning_tokens": 190,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.1,
+ "completion_tokens_all": 313,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agent-Eval Checklist",
+   "relation": "contrasts_with",
+   "target": "BenchJack",
+   "verdict": "supported",
+   "reason": "Quote sets the two as manual vs automated counterparts."
+  },
+  {
+   "id": 1,
+   "source": "hackable-task ratio",
+   "relation": "contrasts_with",
+   "target": "headline score",
+   "verdict": "supported",
+   "reason": "Quote contrasts hackable-task ratio with headline score."
+  },
+  {
+   "id": 2,
+   "source": "attack-and-patch loop",
+   "relation": "contrasts_with",
+   "target": "one-off inspection",
+   "verdict": "supported",
+   "reason": "Quote contrasts attack-and-patch loop with one-off inspection."
+  }
+ ]
+}

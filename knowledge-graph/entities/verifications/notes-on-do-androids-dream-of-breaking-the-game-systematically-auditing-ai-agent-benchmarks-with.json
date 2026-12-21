@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1029,
+ "completion_tokens": 1014,
+ "reasoning_tokens": 829,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.3,
+ "completion_tokens_all": 1014,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "eight recurring flaw patterns",
+   "relation": "part_of",
+   "target": "Agent-Eval Checklist",
+   "verdict": "supported",
+   "reason": "Quote says the eight patterns are compiled into the Agent-Eval Checklist."
+  },
+  {
+   "id": 1,
+   "source": "generative-adversarial pipeline",
+   "relation": "measured_by",
+   "target": "hackable-task ratio",
+   "verdict": "supported",
+   "reason": "Quote says the pipeline cuts the hackable-task ratio, i.e. it is scored by that metric."
+  },
+  {
+   "id": 2,
+   "source": "generative-adversarial pipeline",
+   "relation": "part_of",
+   "target": "BenchJack",
+   "verdict": "co_mention",
+   "reason": "Pipeline and BenchJack are mentioned together, but no part_of relation is asserted."
+  },
+  {
+   "id": 3,
+   "source": "BenchJack",
+   "relation": "uses",
+   "target": "Agent-Eval Checklist",
+   "verdict": "co_mention",
+   "reason": "Checklist and BenchJack are separate outputs; no use relation asserted."
+  }
+ ]
+}

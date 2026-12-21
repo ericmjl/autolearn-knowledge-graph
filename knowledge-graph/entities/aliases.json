@@ -53527,6 +53527,42 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "hackable-task-ratio": {
+   "name": "hackable-task ratio",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "headline-score": {
+   "name": "headline score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "generative-adversarial-pipeline": {
+   "name": "generative-adversarial pipeline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attack-and-patch-loop": {
+   "name": "attack-and-patch loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "one-off-inspection": {
+   "name": "one-off inspection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eight-recurring-flaw-patterns": {
+   "name": "eight recurring flaw patterns",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -81042,6 +81078,26 @@
    "string": 0.788,
    "cosine": 0.808,
    "note": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "headline score",
+   "b": "alignment score",
+   "b_id": "alignment-score",
+   "string": 0.759,
+   "cosine": 0.726,
+   "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "one-off inspection",
+   "b": "re-inspection",
+   "b_id": "re-inspection",
+   "string": 0.774,
+   "cosine": 0.805,
+   "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
