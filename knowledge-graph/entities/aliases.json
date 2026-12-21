@@ -34976,7 +34976,9 @@
   "long-running-agents": {
    "name": "Long-running agents",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "long-running"
+   ],
    "status": "auto"
   },
   "credential-lifecycle": {
@@ -53727,6 +53729,168 @@
   },
   "execution-check": {
    "name": "execution check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sandbox-session-timeouts-and-cleanup-policies": {
+   "name": "Sandbox Session Timeouts and Cleanup Policies",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sandbox-lifecycle-policy": {
+   "name": "Sandbox lifecycle policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ephemeral": {
+   "name": "ephemeral",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stateful": {
+   "name": "stateful",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-ttl": {
+   "name": "hard TTL",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "idle-based-suspend": {
+   "name": "idle-based suspend",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-lifetime-ceiling": {
+   "name": "hard lifetime ceiling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retention": {
+   "name": "retention",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "idle-detection": {
+   "name": "idle detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "last-activity-tracking": {
+   "name": "last-activity tracking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wall-clock-time": {
+   "name": "wall-clock time",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "terminal-state": {
+   "name": "terminal state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "typed-state-machine": {
+   "name": "typed state machine",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kubernetes-agent-sandbox-project": {
+   "name": "Kubernetes agent-sandbox project",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-phase-pattern": {
+   "name": "two-phase pattern",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "last-activity-time": {
+   "name": "last-activity time",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cloudflare-sandboxes": {
+   "name": "Cloudflare Sandboxes",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "standard-containers": {
+   "name": "standard containers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cve-2024-21626": {
+   "name": "CVE-2024-21626",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ephemeral-sandboxes": {
+   "name": "ephemeral sandboxes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stateful-sandboxes": {
+   "name": "stateful sandboxes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "timeout-policy": {
+   "name": "Timeout policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zombie-sandbox": {
+   "name": "zombie sandbox",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deny-by-default-egress": {
+   "name": "deny-by-default egress",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "short-idle-timeout": {
+   "name": "short idle timeout",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zombais": {
+   "name": "ZombAIs",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unsandboxed-browsing-agent": {
+   "name": "unsandboxed browsing agent",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -81425,6 +81589,116 @@
    "string": 0.8,
    "cosine": 0.861,
    "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hard lifetime ceiling",
+   "b": "hard ceiling",
+   "b_id": "hard-ceiling",
+   "string": 0.727,
+   "cosine": 0.886,
+   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "retention",
+   "b": "Attention",
+   "b_id": "attention",
+   "string": 0.778,
+   "cosine": 0.751,
+   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "idle detection",
+   "b": "leak detection",
+   "b_id": "leak-detection",
+   "string": 0.857,
+   "cosine": 0.75,
+   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "terminal state",
+   "b": "final state",
+   "b_id": "final-state",
+   "string": 0.8,
+   "cosine": 0.79,
+   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "typed state machine",
+   "b": "fixed state machines",
+   "b_id": "fixed-state-machines",
+   "string": 0.842,
+   "cosine": 0.828,
+   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "two-phase pattern",
+   "b": "4-phase algorithm",
+   "b_id": "4-phase-algorithm",
+   "string": 0.75,
+   "cosine": 0.766,
+   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "last-activity time",
+   "b": "last-activity tracking",
+   "b_id": "last-activity-tracking",
+   "string": 0.8,
+   "cosine": 0.897,
+   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Timeout policy",
+   "b": "timeout",
+   "b_id": "timeout",
+   "string": 0.667,
+   "cosine": 0.861,
+   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deny-by-default egress",
+   "b": "default-deny egress",
+   "b_id": "default-deny-egress",
+   "string": 0.75,
+   "cosine": 0.951,
+   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "short idle timeout",
+   "b": "idle timeouts",
+   "b_id": "idle-timeouts",
+   "string": 0.8,
+   "cosine": 0.905,
+   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "unsandboxed browsing agent",
+   "b": "sandboxed testing",
+   "b_id": "sandboxed-testing",
+   "string": 0.757,
+   "cosine": 0.67,
+   "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

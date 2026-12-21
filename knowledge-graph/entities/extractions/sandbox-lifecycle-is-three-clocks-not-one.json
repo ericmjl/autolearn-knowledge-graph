@@ -1,0 +1,29 @@
+{
+ "note": "sandbox-lifecycle-is-three-clocks-not-one",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "0aafba6b534bdf10",
+ "extracted_at": "2026-12-21T11:29:37-05:00",
+ "seconds": 793.5,
+ "chunks": 2,
+ "chunk_errors": [
+  {
+   "chunk": 0,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 24483,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 0,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

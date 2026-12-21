@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1177,
+ "completion_tokens": 664,
+ "reasoning_tokens": 288,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.8,
+ "completion_tokens_all": 664,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ephemeral",
+   "relation": "uses",
+   "target": "hard TTL",
+   "verdict": "supported",
+   "reason": "Quote directly assigns hard TTL to ephemeral."
+  },
+  {
+   "id": 1,
+   "source": "stateful",
+   "relation": "uses",
+   "target": "idle-based suspend",
+   "verdict": "supported",
+   "reason": "Quote directly assigns idle-based suspend to stateful."
+  },
+  {
+   "id": 2,
+   "source": "long-running",
+   "relation": "uses",
+   "target": "hard lifetime ceiling",
+   "verdict": "supported",
+   "reason": "Quote assigns hard lifetime ceiling to long-running."
+  },
+  {
+   "id": 3,
+   "source": "long-running",
+   "relation": "uses",
+   "target": "retention",
+   "verdict": "supported",
+   "reason": "Quote assigns retention to long-running."
+  },
+  {
+   "id": 4,
+   "source": "idle detection",
+   "relation": "depends_on",
+   "target": "last-activity tracking",
+   "verdict": "supported",
+   "reason": "Quote says idle detection needs last-activity tracking."
+  },
+  {
+   "id": 5,
+   "source": "idle detection",
+   "relation": "contrasts_with",
+   "target": "wall-clock time",
+   "verdict": "supported",
+   "reason": "Quote contrasts last-activity tracking with wall-clock time."
+  },
+  {
+   "id": 6,
+   "source": "ephemeral sandboxes",
+   "relation": "uses",
+   "target": "hard TTL",
+   "verdict": "supported",
+   "reason": "Quote says ephemeral sandboxes want a hard TTL."
+  },
+  {
+   "id": 7,
+   "source": "stateful sandboxes",
+   "relation": "contrasts_with",
+   "target": "hard TTL",
+   "verdict": "supported",
+   "reason": "Quote sets stateful sandboxes against hard TTL."
+  },
+  {
+   "id": 8,
+   "source": "two-phase pattern",
+   "relation": "depends_on",
+   "target": "last-activity time",
+   "verdict": "supported",
+   "reason": "Quote calls last-activity time the load-bearing primitive."
+  },
+  {
+   "id": 9,
+   "source": "Firecracker microVMs",
+   "relation": "contrasts_with",
+   "target": "standard containers",
+   "verdict": "supported",
+   "reason": "Quote contrasts Firecracker microVMs with standard containers."
+  }
+ ]
+}

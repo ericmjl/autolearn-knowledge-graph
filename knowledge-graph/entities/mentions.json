@@ -34161,7 +34161,7 @@
   "type": "Metric",
   "quote": "A monitor's evasion rate is only meaningful when it is measured against a held-out monitor",
   "id": "evasion-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
@@ -34170,7 +34170,7 @@
   "type": "Concept",
   "quote": "The held-out monitor is queried once, after the search, with no feedback into the attacker's loop.",
   "id": "held-out-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
@@ -34233,7 +34233,7 @@
   "type": "Concept",
   "quote": "the fraction of those evasions that survive a human validity check",
   "id": "human-validity-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
@@ -34242,7 +34242,7 @@
   "type": "Concept",
   "quote": "The partial transfer between proxies sharpens the risk.",
   "id": "partial-transfer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
@@ -90819,6 +90819,276 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "Sandbox Session Timeouts and Cleanup Policies",
+  "type": "Concept",
+  "quote": "Notes on: Sandbox Session Timeouts and Cleanup Policies",
+  "id": "sandbox-session-timeouts-and-cleanup-policies",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "Sandbox lifecycle policy",
+  "type": "Concept",
+  "quote": "Sandbox lifecycle policy is not a single timeout dial.",
+  "id": "sandbox-lifecycle-policy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "ephemeral",
+  "type": "Concept",
+  "quote": "each of the three workload shapes (ephemeral, stateful, long-running) needs a different model: hard TTL for ephemeral",
+  "id": "ephemeral",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "stateful",
+  "type": "Concept",
+  "quote": "each of the three workload shapes (ephemeral, stateful, long-running) needs a different model: hard TTL for ephemeral",
+  "id": "stateful",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "long-running",
+  "type": "Concept",
+  "quote": "a hard lifetime ceiling plus retention for long-running",
+  "id": "long-running-agents",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "hard TTL",
+  "type": "Concept",
+  "quote": "hard TTL for ephemeral",
+  "id": "hard-ttl",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "idle-based suspend",
+  "type": "Method",
+  "quote": "idle-based suspend for stateful",
+  "id": "idle-based-suspend",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "hard lifetime ceiling",
+  "type": "Concept",
+  "quote": "a hard lifetime ceiling plus retention for long-running",
+  "id": "hard-lifetime-ceiling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "retention",
+  "type": "Concept",
+  "quote": "a hard lifetime ceiling plus retention for long-running",
+  "id": "retention",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "idle detection",
+  "type": "Concept",
+  "quote": "idle detection needs last-activity tracking rather than wall-clock time",
+  "id": "idle-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "last-activity tracking",
+  "type": "Method",
+  "quote": "idle detection needs last-activity tracking rather than wall-clock time",
+  "id": "last-activity-tracking",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "wall-clock time",
+  "type": "Concept",
+  "quote": "idle detection needs last-activity tracking rather than wall-clock time",
+  "id": "wall-clock-time",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "terminal state",
+  "type": "Concept",
+  "quote": "Hard TTLs only fire at terminal state",
+  "id": "terminal-state",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "typed state machine",
+  "type": "Concept",
+  "quote": "Lifecycle is a typed state machine, not one on/off switch.",
+  "id": "typed-state-machine",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "Kubernetes agent-sandbox project",
+  "type": "Tool",
+  "quote": "In Kubernetes' agent-sandbox project, omitting restartPolicy defaults to Always, which never reaches Finished, so TTLSecondsAfterFinished never fires",
+  "id": "kubernetes-agent-sandbox-project",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "two-phase pattern",
+  "type": "Method",
+  "quote": "The two-phase pattern splits auto-suspend (configurable idle timeout tracking status.lastActivityTime) from deferred deletion (separate retention period)",
+  "id": "two-phase-pattern",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "last-activity time",
+  "type": "Concept",
+  "quote": "last-activity time is the load-bearing primitive",
+  "id": "last-activity-time",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "Blaxel",
+  "type": "Tool",
+  "quote": "Blaxel suspends to standby after 15 seconds of network inactivity (indefinite at zero compute cost, billing only snapshot storage, resume under 25 ms)",
+  "id": "blaxel",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "Cloudflare Sandboxes",
+  "type": "Tool",
+  "quote": "Cloudflare Sandboxes (GA April 13, 2026) sleep after 10 minutes of inactivity with a configurable keepAlive setting.",
+  "id": "cloudflare-sandboxes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "Firecracker microVMs",
+  "type": "Tool",
+  "quote": "Firecracker microVMs boot in ~125 ms with under 5 MiB overhead and cleanly reclaim the boundary on delete",
+  "id": "firecracker-microvms",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "standard containers",
+  "type": "Concept",
+  "quote": "standard containers share a kernel, so cleanup requires host-level verification",
+  "id": "standard-containers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "CVE-2024-21626",
+  "type": "Concept",
+  "quote": "CVE-2024-21626 (Leaky Vessels) let a crafted WORKDIR point outside the container.",
+  "id": "cve-2024-21626",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "ephemeral sandboxes",
+  "type": "Concept",
+  "quote": "Ephemeral sandboxes want a hard TTL and exec timeout.",
+  "id": "ephemeral-sandboxes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "stateful sandboxes",
+  "type": "Concept",
+  "quote": "Stateful sandboxes want idle-based suspend, not a hard TTL.",
+  "id": "stateful-sandboxes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "Timeout policy",
+  "type": "Concept",
+  "quote": "Timeout policy controls the credential and network exposure window.",
+  "id": "timeout-policy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "zombie sandbox",
+  "type": "Concept",
+  "quote": "A zombie sandbox holds scoped API keys and network access indefinitely",
+  "id": "zombie-sandbox",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "deny-by-default egress",
+  "type": "Method",
+  "quote": "deny-by-default egress and a short idle timeout are complementary levers",
+  "id": "deny-by-default-egress",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "short idle timeout",
+  "type": "Concept",
+  "quote": "deny-by-default egress and a short idle timeout are complementary levers",
+  "id": "short-idle-timeout",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "ZombAIs",
+  "type": "Paper",
+  "quote": "the ZombAIs case showed an unsandboxed browsing agent executing a payload and phoning home",
+  "id": "zombais",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+  "kind": "source-note",
+  "surface": "unsandboxed browsing agent",
+  "type": "Concept",
+  "quote": "the ZombAIs case showed an unsandboxed browsing agent executing a payload and phoning home",
+  "id": "unsandboxed-browsing-agent",
+  "how": "new"
+ },
+ {
   "note": "notes-on-scaling-test-time-compute-for-llm-agents",
   "kind": "source-note",
   "surface": "ATTS",
@@ -90933,7 +91203,7 @@
   "type": "Method",
   "quote": "The Screwtape pipeline turns real agent transcripts into attacks that evade action-only monitors.",
   "id": "screwtape",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
@@ -90942,7 +91212,7 @@
   "type": "Method",
   "quote": "An LLM attacker edits a transcript supplied by the red-teamer so the agent causes a specified harm",
   "id": "llm-attacker",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
@@ -90960,7 +91230,7 @@
   "type": "Concept",
   "quote": "above the threat contract's severity bar",
   "id": "threat-contract",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
@@ -90969,7 +91239,7 @@
   "type": "Method",
   "quote": "Its Multifactor variant assesses stage, impact, authorization, contribution, and future possibilities instead of one holistic verdict.",
   "id": "multifactor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
@@ -90978,7 +91248,7 @@
   "type": "Concept",
   "quote": "attacks that evade action-only monitors",
   "id": "action-only-monitors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",
@@ -90987,7 +91257,7 @@
   "type": "Concept",
   "quote": "replaces the execution check that synthetic settings rely on",
   "id": "execution-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming",

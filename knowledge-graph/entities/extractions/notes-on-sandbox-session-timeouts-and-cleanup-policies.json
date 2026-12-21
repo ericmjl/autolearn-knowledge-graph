@@ -1,0 +1,277 @@
+{
+ "note": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "8de727a4378ef344",
+ "extracted_at": "2026-12-21T11:26:24-05:00",
+ "seconds": 606.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 8694,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Sandbox Session Timeouts and Cleanup Policies",
+   "type": "Concept",
+   "quote": "Notes on: Sandbox Session Timeouts and Cleanup Policies"
+  },
+  {
+   "name": "Sandbox lifecycle policy",
+   "type": "Concept",
+   "quote": "Sandbox lifecycle policy is not a single timeout dial."
+  },
+  {
+   "name": "ephemeral",
+   "type": "Concept",
+   "quote": "each of the three workload shapes (ephemeral, stateful, long-running) needs a different model: hard TTL for ephemeral"
+  },
+  {
+   "name": "stateful",
+   "type": "Concept",
+   "quote": "each of the three workload shapes (ephemeral, stateful, long-running) needs a different model: hard TTL for ephemeral"
+  },
+  {
+   "name": "long-running",
+   "type": "Concept",
+   "quote": "a hard lifetime ceiling plus retention for long-running"
+  },
+  {
+   "name": "hard TTL",
+   "type": "Concept",
+   "quote": "hard TTL for ephemeral"
+  },
+  {
+   "name": "idle-based suspend",
+   "type": "Method",
+   "quote": "idle-based suspend for stateful"
+  },
+  {
+   "name": "hard lifetime ceiling",
+   "type": "Concept",
+   "quote": "a hard lifetime ceiling plus retention for long-running"
+  },
+  {
+   "name": "retention",
+   "type": "Concept",
+   "quote": "a hard lifetime ceiling plus retention for long-running"
+  },
+  {
+   "name": "idle detection",
+   "type": "Concept",
+   "quote": "idle detection needs last-activity tracking rather than wall-clock time"
+  },
+  {
+   "name": "last-activity tracking",
+   "type": "Method",
+   "quote": "idle detection needs last-activity tracking rather than wall-clock time"
+  },
+  {
+   "name": "wall-clock time",
+   "type": "Concept",
+   "quote": "idle detection needs last-activity tracking rather than wall-clock time"
+  },
+  {
+   "name": "terminal state",
+   "type": "Concept",
+   "quote": "Hard TTLs only fire at terminal state"
+  },
+  {
+   "name": "typed state machine",
+   "type": "Concept",
+   "quote": "Lifecycle is a typed state machine, not one on/off switch."
+  },
+  {
+   "name": "Kubernetes agent-sandbox project",
+   "type": "Tool",
+   "quote": "In Kubernetes' agent-sandbox project, omitting restartPolicy defaults to Always, which never reaches Finished, so TTLSecondsAfterFinished never fires"
+  },
+  {
+   "name": "two-phase pattern",
+   "type": "Method",
+   "quote": "The two-phase pattern splits auto-suspend (configurable idle timeout tracking status.lastActivityTime) from deferred deletion (separate retention period)"
+  },
+  {
+   "name": "last-activity time",
+   "type": "Concept",
+   "quote": "last-activity time is the load-bearing primitive"
+  },
+  {
+   "name": "Blaxel",
+   "type": "Tool",
+   "quote": "Blaxel suspends to standby after 15 seconds of network inactivity (indefinite at zero compute cost, billing only snapshot storage, resume under 25 ms)"
+  },
+  {
+   "name": "Cloudflare Sandboxes",
+   "type": "Tool",
+   "quote": "Cloudflare Sandboxes (GA April 13, 2026) sleep after 10 minutes of inactivity with a configurable keepAlive setting."
+  },
+  {
+   "name": "Firecracker microVMs",
+   "type": "Tool",
+   "quote": "Firecracker microVMs boot in ~125 ms with under 5 MiB overhead and cleanly reclaim the boundary on delete"
+  },
+  {
+   "name": "standard containers",
+   "type": "Concept",
+   "quote": "standard containers share a kernel, so cleanup requires host-level verification"
+  },
+  {
+   "name": "CVE-2024-21626",
+   "type": "Concept",
+   "quote": "CVE-2024-21626 (Leaky Vessels) let a crafted WORKDIR point outside the container."
+  },
+  {
+   "name": "ephemeral sandboxes",
+   "type": "Concept",
+   "quote": "Ephemeral sandboxes want a hard TTL and exec timeout."
+  },
+  {
+   "name": "stateful sandboxes",
+   "type": "Concept",
+   "quote": "Stateful sandboxes want idle-based suspend, not a hard TTL."
+  },
+  {
+   "name": "Timeout policy",
+   "type": "Concept",
+   "quote": "Timeout policy controls the credential and network exposure window."
+  },
+  {
+   "name": "zombie sandbox",
+   "type": "Concept",
+   "quote": "A zombie sandbox holds scoped API keys and network access indefinitely"
+  },
+  {
+   "name": "deny-by-default egress",
+   "type": "Method",
+   "quote": "deny-by-default egress and a short idle timeout are complementary levers"
+  },
+  {
+   "name": "short idle timeout",
+   "type": "Concept",
+   "quote": "deny-by-default egress and a short idle timeout are complementary levers"
+  },
+  {
+   "name": "ZombAIs",
+   "type": "Paper",
+   "quote": "the ZombAIs case showed an unsandboxed browsing agent executing a payload and phoning home"
+  },
+  {
+   "name": "unsandboxed browsing agent",
+   "type": "Concept",
+   "quote": "the ZombAIs case showed an unsandboxed browsing agent executing a payload and phoning home"
+  }
+ ],
+ "relations": [
+  {
+   "source": "ephemeral",
+   "relation": "uses",
+   "target": "hard TTL",
+   "quote": "hard TTL for ephemeral",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly assigns hard TTL to ephemeral.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "stateful",
+   "relation": "uses",
+   "target": "idle-based suspend",
+   "quote": "idle-based suspend for stateful",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly assigns idle-based suspend to stateful.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "long-running",
+   "relation": "uses",
+   "target": "hard lifetime ceiling",
+   "quote": "a hard lifetime ceiling plus retention for long-running",
+   "verifier": "supported",
+   "verifier_reason": "Quote assigns hard lifetime ceiling to long-running.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "long-running",
+   "relation": "uses",
+   "target": "retention",
+   "quote": "a hard lifetime ceiling plus retention for long-running",
+   "verifier": "supported",
+   "verifier_reason": "Quote assigns retention to long-running.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "idle detection",
+   "relation": "depends_on",
+   "target": "last-activity tracking",
+   "quote": "idle detection needs last-activity tracking rather than wall-clock time",
+   "verifier": "supported",
+   "verifier_reason": "Quote says idle detection needs last-activity tracking."
+  },
+  {
+   "source": "idle detection",
+   "relation": "contrasts_with",
+   "target": "wall-clock time",
+   "quote": "idle detection needs last-activity tracking rather than wall-clock time",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts last-activity tracking with wall-clock time."
+  },
+  {
+   "source": "ephemeral sandboxes",
+   "relation": "uses",
+   "target": "hard TTL",
+   "quote": "Ephemeral sandboxes want a hard TTL and exec timeout.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ephemeral sandboxes want a hard TTL.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "stateful sandboxes",
+   "relation": "contrasts_with",
+   "target": "hard TTL",
+   "quote": "Stateful sandboxes want idle-based suspend, not a hard TTL.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets stateful sandboxes against hard TTL."
+  },
+  {
+   "source": "two-phase pattern",
+   "relation": "depends_on",
+   "target": "last-activity time",
+   "quote": "The two-phase pattern splits auto-suspend (configurable idle timeout tracking status.lastActivityTime) from deferred deletion (separate retention period); last-activity time is the load-bearing primitive.",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls last-activity time the load-bearing primitive."
+  },
+  {
+   "source": "Firecracker microVMs",
+   "relation": "contrasts_with",
+   "target": "standard containers",
+   "quote": "Firecracker microVMs boot in ~125 ms with under 5 MiB overhead and cleanly reclaim the boundary on delete; standard containers share a kernel, so cleanup requires host-level verification",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Firecracker microVMs with standard containers."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "hard TTL",
+    "relation": "depends_on",
+    "target": "terminal state",
+    "quote": "Hard TTLs only fire at terminal state"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 31,
+  "relations": 11
+ },
+ "rejected_by_verifier": []
+}
