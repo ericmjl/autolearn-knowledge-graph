@@ -35,6 +35,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set|LLM Eval Data Drift Detection: Three Drifts That Age Your Golden Set]]
 - [[notes-on-mirror-reflections|Mirror Reflections]]
 - [[notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from|Compaction as Epistemic Failure: How Agentic LLM Tools Fabricate Confirmed Results from Killed Processes]]
+- [[notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with|Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack]]
 
 ## Notes
 

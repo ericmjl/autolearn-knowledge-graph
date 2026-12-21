@@ -318,6 +318,7 @@
 - [[notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement|VERDICT: Training-Free Step-Wise Verification of Multimodal Reasoning via Disagreement-Aware Consensus]]
 - [[notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl|Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL]]
 - [[notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action|DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds]]
+- [[notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with|Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack]]
 
 ## Notes
 
@@ -658,6 +659,7 @@
 - [[run-the-reference-solution-replay-before-any-agent-executes|Run the reference-solution replay before any agent executes]]
 - [[coupled-consensus-turns-disagreement-into-a-verification-signal|Coupled consensus turns disagreement into a verification signal]]
 - [[error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification|Error coherence, not error rate, gates whether majority vote replaces verification]]
+- [[benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10|BenchJack patches agent benchmarks from near 100% hackable to under 10%]]
 
 ## Open questions
 

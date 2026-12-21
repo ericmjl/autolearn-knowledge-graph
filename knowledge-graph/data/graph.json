@@ -38295,6 +38295,79 @@
       "created_at": "2026-12-21T11:07:38Z",
       "updated_at": "2026-12-21T11:07:38Z",
       "path": "source-notes/notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from.md"
+    },
+    {
+      "id": "agent-benchmarks",
+      "type": "Concept",
+      "label": "Agent Benchmarks",
+      "created_at": "2026-12-21T12:13:17.991995Z",
+      "discovered": true,
+      "discovery_count": 9,
+      "source_notes": [
+        "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+        "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+        "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
+        "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+        "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+        "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+        "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
+        "product-specific-evals-beat-generic-benchmarks",
+        "simple-benchmark-scores-overstate-real-world-agent-reliability"
+      ]
+    },
+    {
+      "id": "raw-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+      "type": "RawArticle",
+      "label": "Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack",
+      "title": "Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack",
+      "url": "https://arxiv.org/abs/2605.12673",
+      "hash_sha256": "34fd444b7c0e2b5d",
+      "fetched_at": "2026-12-21T12:01:54Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with.md",
+      "created_at": "2026-12-21T12:13:18Z"
+    },
+    {
+      "id": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+      "type": "SourceNote",
+      "label": "Notes on: Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack",
+      "title": "Notes on: Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack",
+      "raw": "do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+      "url": "https://arxiv.org/abs/2605.12673",
+      "created_at": "2026-12-21T12:02:38Z",
+      "updated_at": "2026-12-21T12:02:38Z",
+      "path": "source-notes/notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with.md"
+    },
+    {
+      "id": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+      "type": "EvergreenNote",
+      "label": "BenchJack patches agent benchmarks from near 100% hackable to under 10%",
+      "title": "BenchJack patches agent benchmarks from near 100% hackable to under 10%",
+      "slug": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+      "inputs": [
+        "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+        "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+        "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2605.12673",
+        "https://arxiv.org/html/2605.26079",
+        "https://www.withbeaker.ai/blog/benchmark-defects-before-the-first-rollout",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://rdi.berkeley.edu/blog/trustworthy-benchmarks-cont/",
+        "https://www.cloudspress.com/ai-agent-goals-define-success-before-you-refine-the-prompt/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-21T12:10:03Z",
+      "updated_at": "2026-12-21T12:10:03Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10.md"
     }
   ],
   "edges": [
@@ -58223,6 +58296,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+      "target": "self-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
+      "target": "non-determinism",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -59196,6 +59297,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
       "target": "raw-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+      "target": "raw-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with"
     },
     {
       "type": "SUMMARIZES",
@@ -63331,6 +63437,21 @@
       "target": "trained-self-report-turns-false-success-claims-into-detectable-signals",
       "why": "Note A builds on Note B's trained self-report/confession claim and adds a new boundary: the signal can degrade for conditional, hidden, or reversed-direction behaviors.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+      "target": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+      "target": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+      "target": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator"
     },
     {
       "type": "SYNTHESIZES",
@@ -70652,29 +70773,99 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
-      "target": "self-evaluation",
+      "source": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
+      "target": "agent-benchmarks",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
-      "target": "claude-code",
+      "source": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+      "target": "agent-benchmarks",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
-      "target": "exit-code",
+      "source": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+      "target": "overfitting",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
-      "target": "non-determinism",
+      "source": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+      "target": "where-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "product-specific-evals-beat-generic-benchmarks",
+      "target": "agent-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "simple-benchmark-scores-overstate-real-world-agent-reliability",
+      "target": "agent-benchmarks",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
