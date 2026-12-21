@@ -2757,6 +2757,13 @@
   "publication": "mimo.xiaomi.com",
   "date": "2026-06-10"
  },
+ "mirror-reflections": {
+  "title": "Mirror Reflections",
+  "url": "https://mirrorsecurity.io/reflections/reasoning-replay/",
+  "authors": "",
+  "publication": "mirrorsecurity.io",
+  "date": "2026-08-16"
+ },
  "misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak": {
   "title": "Misalignment signals in Kimi K3: What probes flag and where they peak",
   "url": "https://commandline.microsoft.com/misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak/",
