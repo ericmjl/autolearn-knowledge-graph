@@ -126,6 +126,7 @@
 - [[a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction|A cache breakpoint at the system prompt boundary holds the system prompt across compaction]]
 - [[fixed-budget-repair-repairs-what-the-union-gate-misses|Fixed-budget repair repairs what the union gate misses]]
 - [[standing-rules-must-live-in-files-re-injected-after-compaction|Standing rules must live in files re-injected after compaction]]
+- [[binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle|Binding reasoning state to its originating context makes replay a rejected handle]]
 
 ## Open questions
 

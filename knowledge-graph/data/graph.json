@@ -38217,6 +38217,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/exact-minimum-action-bounds-expose-the-cost-binary-success-hides.md"
+    },
+    {
+      "id": "raw-mirror-reflections",
+      "type": "RawArticle",
+      "label": "Mirror Reflections",
+      "title": "Mirror Reflections",
+      "url": "https://mirrorsecurity.io/reflections/reasoning-replay/",
+      "hash_sha256": "5d6f375c7afd1c50",
+      "fetched_at": "2026-12-21T10:02:02Z",
+      "fetch_status": "ok",
+      "domain": "mirrorsecurity.io",
+      "path": "raw/mirror-reflections.md",
+      "created_at": "2026-12-21T10:12:23Z"
+    },
+    {
+      "id": "notes-on-mirror-reflections",
+      "type": "SourceNote",
+      "label": "Notes on: Mirror Reflections",
+      "title": "Notes on: Mirror Reflections",
+      "raw": "mirror-reflections",
+      "url": "https://mirrorsecurity.io/reflections/reasoning-replay/",
+      "created_at": "2026-12-21T10:02:33Z",
+      "updated_at": "2026-12-21T10:02:33Z",
+      "path": "source-notes/notes-on-mirror-reflections.md"
+    },
+    {
+      "id": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+      "type": "EvergreenNote",
+      "label": "Binding reasoning state to its originating context makes replay a rejected handle",
+      "title": "Binding reasoning state to its originating context makes replay a rejected handle",
+      "slug": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+      "inputs": [
+        "notes-on-mirror-reflections",
+        "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
+        "context-binding-closes-replay-not-the-evidence-gap"
+      ],
+      "provenance_urls": [
+        "https://mirrorsecurity.io/reflections/reasoning-replay/",
+        "https://www.volanea.com/blog/encrypted-reasoning-trace-security",
+        "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://www.remio.ai/post/anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryp",
+        "https://nsfocusglobal.com/ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen-via-cross-model-replay/"
+      ],
+      "created_at": "2026-12-21T10:08:54Z",
+      "updated_at": "2026-12-21T10:08:54Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle.md"
     }
   ],
   "edges": [
@@ -60116,6 +60168,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-mirror-reflections",
+      "target": "raw-mirror-reflections"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak",
       "target": "raw-misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak"
     },
@@ -63287,6 +63344,21 @@
       "type": "SYNTHESIZES",
       "source": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
       "target": "self-and-other-labels-not-output-quality-drive-llm-judge-bias"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+      "target": "notes-on-mirror-reflections"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+      "target": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
+      "target": "context-binding-closes-replay-not-the-evidence-gap"
     },
     {
       "type": "SYNTHESIZES",

@@ -33,6 +33,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap|Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap]]
 - [[notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag|The Semantic Illusion: Certified Limits of Embedding-Based Hallucination Detection in RAG Systems]]
 - [[notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set|LLM Eval Data Drift Detection: Three Drifts That Age Your Golden Set]]
+- [[notes-on-mirror-reflections|Mirror Reflections]]
 
 ## Notes
 
