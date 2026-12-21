@@ -4248,6 +4248,13 @@
   "publication": "Vercel",
   "date": "2026-11-09"
  },
+ "verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement": {
+  "title": "VERDICT: Training-Free Step-Wise Verification of Multimodal Reasoning via Disagreement-Aware Consensus",
+  "url": "https://arxiv.org/html/2608.10665",
+  "authors": "Rohit Sinha Affiliation Indian Institute, Hyderabad https, Www Iith Ac In",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "verification-as-an-architectural-layer-for-llm-agents": {
   "title": "Verification as an Architectural Layer for LLM Agents",
   "url": "https://arxiv.org/html/2609.31937v1",
