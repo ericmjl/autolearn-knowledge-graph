@@ -1,0 +1,86 @@
+{
+ "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1165,
+ "completion_tokens": 2527,
+ "reasoning_tokens": 2166,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.8,
+ "completion_tokens_all": 2527,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Escalation bands",
+   "relation": "depends_on",
+   "target": "live long-tail traffic",
+   "verdict": "supported",
+   "reason": "Bands must re-derive from live long-tail traffic."
+  },
+  {
+   "id": 1,
+   "source": "Escalation bands",
+   "relation": "contrasts_with",
+   "target": "benchmark distribution",
+   "verdict": "co_mention",
+   "reason": "Contrast is between live traffic and benchmark distribution, not bands vs benchmark."
+  },
+  {
+   "id": 2,
+   "source": "live long-tail traffic",
+   "relation": "contrasts_with",
+   "target": "benchmark distribution",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets live long-tail traffic against benchmark distribution."
+  },
+  {
+   "id": 3,
+   "source": "router",
+   "relation": "depends_on",
+   "target": "benchmark distribution",
+   "verdict": "co_mention",
+   "reason": "Quote says benchmark distribution trained router; no depends_on asserted."
+  },
+  {
+   "id": 4,
+   "source": "router",
+   "relation": "uses",
+   "target": "control loop",
+   "verdict": "co_mention",
+   "reason": "Router is operated as a control loop, not shown using one."
+  },
+  {
+   "id": 5,
+   "source": "router",
+   "relation": "uses",
+   "target": "error rate on kept answers",
+   "verdict": "supported",
+   "reason": "Router watches error rate on kept answers as part of control loop."
+  },
+  {
+   "id": 6,
+   "source": "band",
+   "relation": "measured_by",
+   "target": "error rate on kept answers",
+   "verdict": "wrong_type",
+   "reason": "Band is re-derived on error rate, not measured by it."
+  },
+  {
+   "id": 7,
+   "source": "band",
+   "relation": "uses",
+   "target": "measured segment table",
+   "verdict": "supported",
+   "reason": "Band is re-derived on the measured segment table."
+  },
+  {
+   "id": 8,
+   "source": "band",
+   "relation": "contrasts_with",
+   "target": "benchmark pass rate",
+   "verdict": "co_mention",
+   "reason": "Contrast is measured table/error rate vs benchmark pass rate, not band vs pass rate."
+  }
+ ]
+}

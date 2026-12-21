@@ -1,0 +1,159 @@
+{
+ "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "69365d12eec47698",
+ "extracted_at": "2026-12-20T21:16:41-05:00",
+ "prompt_tokens": 1600,
+ "completion_tokens": 5263,
+ "reasoning_tokens": 4210,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 161.5,
+ "completion_tokens_all": 5263,
+ "entities": [
+  {
+   "name": "Escalation bands",
+   "type": "Concept",
+   "quote": "Escalation bands must re-derive from live long-tail traffic, not from the benchmark distribution that trained the router."
+  },
+  {
+   "name": "live long-tail traffic",
+   "type": "Concept",
+   "quote": "Escalation bands must re-derive from live long-tail traffic, not from the benchmark distribution that trained the router."
+  },
+  {
+   "name": "benchmark distribution",
+   "type": "Concept",
+   "quote": "Escalation bands must re-derive from live long-tail traffic, not from the benchmark distribution that trained the router."
+  },
+  {
+   "name": "router",
+   "type": "Concept",
+   "quote": "the benchmark distribution that trained the router"
+  },
+  {
+   "name": "control loop",
+   "type": "Method",
+   "quote": "Operate the router as a control loop"
+  },
+  {
+   "name": "error rate on kept answers",
+   "type": "Metric",
+   "quote": "alert when the error rate on kept answers moves outside the pre-set tolerance"
+  },
+  {
+   "name": "band",
+   "type": "Concept",
+   "quote": "the band is re-derived on the measured segment table and the error rate on kept answers"
+  },
+  {
+   "name": "measured segment table",
+   "type": "Concept",
+   "quote": "the band is re-derived on the measured segment table and the error rate on kept answers"
+  },
+  {
+   "name": "benchmark pass rate",
+   "type": "Metric",
+   "quote": "never on the benchmark pass rate alone"
+  },
+  {
+   "name": "open-loop control",
+   "type": "Concept",
+   "quote": "The mechanism is open-loop control."
+  },
+  {
+   "name": "p99 routing quality",
+   "type": "Metric",
+   "quote": "Aggregate p99 routing quality keeps looking fine"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Escalation bands",
+   "relation": "depends_on",
+   "target": "live long-tail traffic",
+   "quote": "Escalation bands must re-derive from live long-tail traffic, not from the benchmark distribution that trained the router.",
+   "verifier": "supported",
+   "verifier_reason": "Bands must re-derive from live long-tail traffic."
+  },
+  {
+   "source": "live long-tail traffic",
+   "relation": "contrasts_with",
+   "target": "benchmark distribution",
+   "quote": "Escalation bands must re-derive from live long-tail traffic, not from the benchmark distribution that trained the router.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets live long-tail traffic against benchmark distribution."
+  },
+  {
+   "source": "band",
+   "relation": "uses",
+   "target": "measured segment table",
+   "quote": "the band is re-derived on the measured segment table and the error rate on kept answers",
+   "verifier": "supported",
+   "verifier_reason": "Band is re-derived on the measured segment table.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Escalation bands",
+   "relation": "contrasts_with",
+   "target": "benchmark distribution",
+   "quote": "Escalation bands must re-derive from live long-tail traffic, not from the benchmark distribution that trained the router.",
+   "verifier": "co_mention",
+   "verifier_reason": "Contrast is between live traffic and benchmark distribution, not bands vs benchmark."
+  },
+  {
+   "source": "router",
+   "relation": "depends_on",
+   "target": "benchmark distribution",
+   "quote": "the benchmark distribution that trained the router",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says benchmark distribution trained router; no depends_on asserted."
+  },
+  {
+   "source": "router",
+   "relation": "uses",
+   "target": "control loop",
+   "quote": "Operate the router as a control loop",
+   "verifier": "co_mention",
+   "verifier_reason": "Router is operated as a control loop, not shown using one."
+  },
+  {
+   "source": "router",
+   "relation": "uses",
+   "target": "error rate on kept answers",
+   "quote": "Operate the router as a control loop: watch the escalation rate and the per-segment error rate, alert when the error rate on kept answers moves outside the pre-set tolerance",
+   "verifier": "supported",
+   "verifier_reason": "Router watches error rate on kept answers as part of control loop.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "band",
+   "relation": "measured_by",
+   "target": "error rate on kept answers",
+   "quote": "the band is re-derived on the measured segment table and the error rate on kept answers",
+   "verifier": "wrong_type",
+   "verifier_reason": "Band is re-derived on error rate, not measured by it."
+  },
+  {
+   "source": "band",
+   "relation": "contrasts_with",
+   "target": "benchmark pass rate",
+   "quote": "so the band is re-derived on the measured segment table and the error rate on kept answers, never on the benchmark pass rate alone.",
+   "verifier": "co_mention",
+   "verifier_reason": "Contrast is measured table/error rate vs benchmark pass rate, not band vs pass rate."
+  }
+ ]
+}

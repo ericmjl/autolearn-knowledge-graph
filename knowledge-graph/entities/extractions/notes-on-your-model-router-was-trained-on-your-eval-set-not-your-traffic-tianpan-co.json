@@ -1,0 +1,205 @@
+{
+ "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "de9e785f1a63c0c9",
+ "extracted_at": "2026-12-20T21:16:43-05:00",
+ "prompt_tokens": 1648,
+ "completion_tokens": 5052,
+ "reasoning_tokens": 3656,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 163.9,
+ "completion_tokens_all": 5052,
+ "entities": [
+  {
+   "name": "Model router",
+   "type": "Tool",
+   "quote": "A team shipped a model router that scored 96% offline accuracy"
+  },
+  {
+   "name": "offline benchmark",
+   "type": "Dataset",
+   "quote": "A router scored 96% routing accuracy on an offline benchmark"
+  },
+  {
+   "name": "offline accuracy",
+   "type": "Metric",
+   "quote": "A team shipped a model router that scored 96% offline accuracy"
+  },
+  {
+   "name": "inference cost",
+   "type": "Metric",
+   "quote": "A router scored 96% routing accuracy on an offline benchmark and cut average inference cost by 58%"
+  },
+  {
+   "name": "benchmarks",
+   "type": "Concept",
+   "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent"
+  },
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent"
+  },
+  {
+   "name": "MMLU",
+   "type": "Dataset",
+   "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent"
+  },
+  {
+   "name": "classifiers",
+   "type": "Concept",
+   "quote": "The author frames routers as control systems rather than classifiers"
+  },
+  {
+   "name": "open-loop",
+   "type": "Concept",
+   "quote": "with no feedback from what they control, and in control theory that is open-loop"
+  },
+  {
+   "name": "long tail",
+   "type": "Concept",
+   "quote": "Failures cluster in a roughly 3% long tail"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Model router",
+   "relation": "measured_by",
+   "target": "offline accuracy",
+   "quote": "A team shipped a model router that scored 96% offline accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Router scored 96% offline accuracy, indicating measurement by that metric."
+  },
+  {
+   "source": "MT-Bench",
+   "relation": "part_of",
+   "target": "benchmarks",
+   "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent",
+   "verifier": "supported",
+   "verifier_reason": "MT-Bench is listed as an example of benchmarks."
+  },
+  {
+   "source": "MMLU",
+   "relation": "part_of",
+   "target": "benchmarks",
+   "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent",
+   "verifier": "supported",
+   "verifier_reason": "MMLU is listed as an example of benchmarks."
+  },
+  {
+   "source": "GSM8K",
+   "relation": "part_of",
+   "target": "benchmarks",
+   "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent",
+   "verifier": "supported",
+   "verifier_reason": "GSM8K is listed as an example of benchmarks."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "production traffic",
+    "type": "Concept",
+    "quote": "production carries malformed inputs, multi-intent queries, off-distribution domains, and adversarial weirdness"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Model router",
+    "relation": "evaluated_on",
+    "target": "offline benchmark",
+    "quote": "A router scored 96% routing accuracy on an offline benchmark"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Model router",
+    "relation": "measured_by",
+    "target": "inference cost",
+    "quote": "A router scored 96% routing accuracy on an offline benchmark and cut average inference cost by 58%"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "benchmarks",
+    "relation": "contrasts_with",
+    "target": "production traffic",
+    "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent; production carries malformed inputs"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Model router",
+    "relation": "contrasts_with",
+    "target": "classifiers",
+    "quote": "The author frames routers as control systems rather than classifiers"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "MT-Bench",
+    "relation": "contrasts_with",
+    "target": "production traffic",
+    "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent; production carries malformed inputs"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "MMLU",
+    "relation": "contrasts_with",
+    "target": "production traffic",
+    "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent; production carries malformed inputs"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "GSM8K",
+    "relation": "contrasts_with",
+    "target": "production traffic",
+    "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent; production carries malformed inputs"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Model router",
+    "relation": "part_of",
+    "target": "open-loop",
+    "quote": "routers as control systems rather than classifiers: train, validate, ship, monitor accuracy, with no feedback from what they control, and in control theory that is open-loop"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": []
+}

@@ -4349,7 +4349,8 @@
    "name": "escalation band",
    "type": "Concept",
    "aliases": [
-    "escalation bands"
+    "escalation bands",
+    "Escalation bands"
    ],
    "status": "auto"
   },
@@ -52856,6 +52857,90 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "live-long-tail-traffic": {
+   "name": "live long-tail traffic",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "benchmark-distribution": {
+   "name": "benchmark distribution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "control-loop": {
+   "name": "control loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "error-rate-on-kept-answers": {
+   "name": "error rate on kept answers",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "band": {
+   "name": "band",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "measured-segment-table": {
+   "name": "measured segment table",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "benchmark-pass-rate": {
+   "name": "benchmark pass rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "open-loop-control": {
+   "name": "open-loop control",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "p99-routing-quality": {
+   "name": "p99 routing quality",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-router": {
+   "name": "Model router",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "offline-benchmark": {
+   "name": "offline benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "offline-accuracy": {
+   "name": "offline accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "open-loop": {
+   "name": "open-loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "long-tail": {
+   "name": "long tail",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -79871,6 +79956,76 @@
    "string": 0.889,
    "cosine": 0.881,
    "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "benchmark distribution",
+   "b": "Benchmark saturation",
+   "b_id": "benchmark-saturation",
+   "string": 0.81,
+   "cosine": 0.793,
+   "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "control loop",
+   "b": "controlled loop",
+   "b_id": "controlled-loop",
+   "string": 0.889,
+   "cosine": 0.928,
+   "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "error rate on kept answers",
+   "b": "Kept-answer error rate",
+   "b_id": "kept-answer-error-rate",
+   "string": 0.8,
+   "cosine": 0.952,
+   "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "open-loop control",
+   "b": "closed-loop control system",
+   "b_id": "closed-loop-control-system",
+   "string": 0.833,
+   "cosine": 0.864,
+   "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Model router",
+   "b": "Model routing",
+   "b_id": "model-routing",
+   "string": 0.8,
+   "cosine": 0.844,
+   "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "offline benchmark",
+   "b": "MoralChain benchmark",
+   "b_id": "moralchain-benchmark",
+   "string": 0.757,
+   "cosine": 0.667,
+   "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "offline accuracy",
+   "b": "routing accuracy",
+   "b_id": "routing-accuracy",
+   "string": 0.75,
+   "cosine": 0.763,
+   "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

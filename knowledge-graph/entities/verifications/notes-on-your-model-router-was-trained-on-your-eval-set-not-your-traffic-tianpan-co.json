@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 987,
+ "completion_tokens": 392,
+ "reasoning_tokens": 234,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.0,
+ "completion_tokens_all": 392,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Model router",
+   "relation": "measured_by",
+   "target": "offline accuracy",
+   "verdict": "supported",
+   "reason": "Router scored 96% offline accuracy, indicating measurement by that metric."
+  },
+  {
+   "id": 1,
+   "source": "MT-Bench",
+   "relation": "part_of",
+   "target": "benchmarks",
+   "verdict": "supported",
+   "reason": "MT-Bench is listed as an example of benchmarks."
+  },
+  {
+   "id": 2,
+   "source": "MMLU",
+   "relation": "part_of",
+   "target": "benchmarks",
+   "verdict": "supported",
+   "reason": "MMLU is listed as an example of benchmarks."
+  },
+  {
+   "id": 3,
+   "source": "GSM8K",
+   "relation": "part_of",
+   "target": "benchmarks",
+   "verdict": "supported",
+   "reason": "GSM8K is listed as an example of benchmarks."
+  }
+ ]
+}

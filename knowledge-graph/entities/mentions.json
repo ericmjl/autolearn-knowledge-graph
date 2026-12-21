@@ -5406,7 +5406,7 @@
   "type": "Method",
   "quote": "A weekly drift cron is the standing floor for a judge audit",
   "id": "weekly-drift-cron",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
@@ -5415,7 +5415,7 @@
   "type": "Concept",
   "quote": "A weekly drift cron is the standing floor for a judge audit",
   "id": "judge-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
@@ -5433,7 +5433,7 @@
   "type": "Dataset",
   "quote": "re-verifies the production judge on a frozen holdout-30-sample subset",
   "id": "holdout-30-sample-subset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
@@ -5460,7 +5460,7 @@
   "type": "Metric",
   "quote": "The audit records a 95% bootstrap CI from 1000 resamples",
   "id": "95-bootstrap-ci",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
@@ -5478,7 +5478,7 @@
   "type": "Tool",
   "quote": "the floor is a weekly launchd cron that re-verifies the production judge",
   "id": "launchd",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
@@ -5487,7 +5487,7 @@
   "type": "Tool",
   "quote": "a Postgres index on (task, judge, run_type, finished_at) lets the cron pull the last-four-week median",
   "id": "postgres",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
@@ -5496,7 +5496,7 @@
   "type": "Tool",
   "quote": "then pages on a Telegram P0 alert if accuracy slips",
   "id": "telegram",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit",
@@ -5505,7 +5505,7 @@
   "type": "Organization",
   "quote": "Evaluation framework: Implementation | Vuihoc.AI",
   "id": "vuihoc.ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
@@ -20356,6 +20356,105 @@
   "quote": "the band must be re-derived from a fresh measurement whenever the model or traffic changes",
   "id": "fresh-measurement",
   "how": "alias"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+  "kind": "evergreen",
+  "surface": "Escalation bands",
+  "type": "Concept",
+  "quote": "Escalation bands must re-derive from live long-tail traffic, not from the benchmark distribution that trained the router.",
+  "id": "escalation-band",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+  "kind": "evergreen",
+  "surface": "live long-tail traffic",
+  "type": "Concept",
+  "quote": "Escalation bands must re-derive from live long-tail traffic, not from the benchmark distribution that trained the router.",
+  "id": "live-long-tail-traffic",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+  "kind": "evergreen",
+  "surface": "benchmark distribution",
+  "type": "Concept",
+  "quote": "Escalation bands must re-derive from live long-tail traffic, not from the benchmark distribution that trained the router.",
+  "id": "benchmark-distribution",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+  "kind": "evergreen",
+  "surface": "router",
+  "type": "Concept",
+  "quote": "the benchmark distribution that trained the router",
+  "id": "router",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+  "kind": "evergreen",
+  "surface": "control loop",
+  "type": "Method",
+  "quote": "Operate the router as a control loop",
+  "id": "control-loop",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+  "kind": "evergreen",
+  "surface": "error rate on kept answers",
+  "type": "Metric",
+  "quote": "alert when the error rate on kept answers moves outside the pre-set tolerance",
+  "id": "error-rate-on-kept-answers",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+  "kind": "evergreen",
+  "surface": "band",
+  "type": "Concept",
+  "quote": "the band is re-derived on the measured segment table and the error rate on kept answers",
+  "id": "band",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+  "kind": "evergreen",
+  "surface": "measured segment table",
+  "type": "Concept",
+  "quote": "the band is re-derived on the measured segment table and the error rate on kept answers",
+  "id": "measured-segment-table",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+  "kind": "evergreen",
+  "surface": "benchmark pass rate",
+  "type": "Metric",
+  "quote": "never on the benchmark pass rate alone",
+  "id": "benchmark-pass-rate",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+  "kind": "evergreen",
+  "surface": "open-loop control",
+  "type": "Concept",
+  "quote": "The mechanism is open-loop control.",
+  "id": "open-loop-control",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
+  "kind": "evergreen",
+  "surface": "p99 routing quality",
+  "type": "Metric",
+  "quote": "Aggregate p99 routing quality keeps looking fine",
+  "id": "p99-routing-quality",
+  "how": "new"
  },
  {
   "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
@@ -58488,7 +58587,7 @@
   "type": "Method",
   "quote": "The scorer (Grok 4.3 default) replaces strict substring on multi-valid-output tasks",
   "id": "strict-substring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
@@ -58497,7 +58596,7 @@
   "type": "Tool",
   "quote": "The production judge (Grok 4.3) won Knowledge-Audit at 99.0% on holdout-99",
   "id": "grok-4.3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
@@ -58506,7 +58605,7 @@
   "type": "Dataset",
   "quote": "the holdout-99 is FROZEN and reserved for the one-pass final decision",
   "id": "holdout-99",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
@@ -58542,7 +58641,7 @@
   "type": "Metric",
   "quote": "a 95% bootstrap CI (1000 resamples)",
   "id": "bootstrap-ci",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluation-framework-implementation-vuihoc-ai",
@@ -106630,6 +106729,105 @@
   "quote": "refusing silent latest aliases",
   "id": "silent-latest-aliases",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+  "kind": "source-note",
+  "surface": "Model router",
+  "type": "Tool",
+  "quote": "A team shipped a model router that scored 96% offline accuracy",
+  "id": "model-router",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+  "kind": "source-note",
+  "surface": "offline benchmark",
+  "type": "Dataset",
+  "quote": "A router scored 96% routing accuracy on an offline benchmark",
+  "id": "offline-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+  "kind": "source-note",
+  "surface": "offline accuracy",
+  "type": "Metric",
+  "quote": "A team shipped a model router that scored 96% offline accuracy",
+  "id": "offline-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+  "kind": "source-note",
+  "surface": "inference cost",
+  "type": "Metric",
+  "quote": "A router scored 96% routing accuracy on an offline benchmark and cut average inference cost by 58%",
+  "id": "inference-cost",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+  "kind": "source-note",
+  "surface": "benchmarks",
+  "type": "Concept",
+  "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent",
+  "id": "benchmarks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+  "kind": "source-note",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+  "kind": "source-note",
+  "surface": "MMLU",
+  "type": "Dataset",
+  "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent",
+  "id": "mmlu",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+  "kind": "source-note",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "Benchmarks such as MT-Bench, MMLU, GSM8K or synthetic query sets are well-formed and single-intent",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+  "kind": "source-note",
+  "surface": "classifiers",
+  "type": "Concept",
+  "quote": "The author frames routers as control systems rather than classifiers",
+  "id": "classifiers",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+  "kind": "source-note",
+  "surface": "open-loop",
+  "type": "Concept",
+  "quote": "with no feedback from what they control, and in control theory that is open-loop",
+  "id": "open-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+  "kind": "source-note",
+  "surface": "long tail",
+  "type": "Concept",
+  "quote": "Failures cluster in a roughly 3% long tail",
+  "id": "long-tail",
+  "how": "new"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
