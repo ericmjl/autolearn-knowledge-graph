@@ -2358,6 +2358,13 @@
   "publication": "Igor Yakushev",
   "date": "2026-06-09"
  },
+ "llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval": {
+  "title": "LLM-as-a-judge bias, and the tests that catch it | LatentEval",
+  "url": "https://latenteval.ai/research/llm-as-a-judge-bias",
+  "authors": "LatentEval",
+  "publication": "LatentEval",
+  "date": "2026-05-02"
+ },
  "llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise": {
   "title": "LLM-as-a-Judge Bias: We Audited 10 AI Judges (839 Calls) | Startrise",
   "url": "https://www.startrise.io/blog/llm-judge-bias/",
