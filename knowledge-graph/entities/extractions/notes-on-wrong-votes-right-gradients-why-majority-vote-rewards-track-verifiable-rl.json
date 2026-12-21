@@ -1,0 +1,136 @@
+{
+ "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a134f61f115a2a73",
+ "extracted_at": "2026-12-21T03:18:05-05:00",
+ "prompt_tokens": 1715,
+ "completion_tokens": 4453,
+ "reasoning_tokens": 3320,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 119.8,
+ "completion_tokens_all": 4453,
+ "entities": [
+  {
+   "name": "Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL",
+   "type": "Paper",
+   "quote": "Notes on: Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL"
+  },
+  {
+   "name": "majority-vote rewards",
+   "type": "Concept",
+   "quote": "Majority-vote rewards look weak at the prompt level, yet at the batch level they track gold updates closely when errors are incoherent across prompts."
+  },
+  {
+   "name": "error coherence",
+   "type": "Concept",
+   "quote": "Error coherence, not error rate, determines whether self-generated labels stand in for verification."
+  },
+  {
+   "name": "error rate",
+   "type": "Concept",
+   "quote": "Error coherence, not error rate, determines whether self-generated labels stand in for verification."
+  },
+  {
+   "name": "Qwen3-4B-Base",
+   "type": "Tool",
+   "quote": "the noise-corrected cosine was 0.999 (95% CI [0.965, 1.043]) on Qwen3-4B-Base"
+  },
+  {
+   "name": "Qwen3-1.7B-Base",
+   "type": "Tool",
+   "quote": "On the same Qwen3-1.7B-Base responses, independent 20% flipping gave c-inf = 1.011 ([0.969, 1.059])"
+  },
+  {
+   "name": "MATH-500",
+   "type": "Dataset",
+   "quote": "On all MATH-500 at step 20, held-out maj@64 was 0.747 base"
+  },
+  {
+   "name": "noise-corrected cosine",
+   "type": "Metric",
+   "quote": "the noise-corrected cosine was 0.999 (95% CI [0.965, 1.043]) on Qwen3-4B-Base"
+  },
+  {
+   "name": "c-inf",
+   "type": "Metric",
+   "quote": "independent 20% flipping gave c-inf = 1.011 ([0.969, 1.059])"
+  },
+  {
+   "name": "maj@64",
+   "type": "Metric",
+   "quote": "On all MATH-500 at step 20, held-out maj@64 was 0.747 base"
+  },
+  {
+   "name": "MV training",
+   "type": "Method",
+   "quote": "13 of 66 wrong-majority problems acquired a correct majority by step 20 of MV training"
+  },
+  {
+   "name": "gold training",
+   "type": "Method",
+   "quote": "MV training repairs wrong majorities but lags gold training."
+  }
+ ],
+ "relations": [
+  {
+   "source": "MV training",
+   "relation": "evaluated_on",
+   "target": "MATH-500",
+   "quote": "On held-out MATH-500 level-5 problems, 13 of 66 wrong-majority problems acquired a correct majority by step 20 of MV training",
+   "verifier": "supported",
+   "verifier_reason": "Quote places MV training results on held-out MATH-500 level-5 problems."
+  },
+  {
+   "source": "Qwen3-4B-Base",
+   "relation": "measured_by",
+   "target": "noise-corrected cosine",
+   "quote": "the noise-corrected cosine was 0.999 (95% CI [0.965, 1.043]) on Qwen3-4B-Base",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports noise-corrected cosine value on Qwen3-4B-Base."
+  },
+  {
+   "source": "Qwen3-1.7B-Base",
+   "relation": "measured_by",
+   "target": "c-inf",
+   "quote": "On the same Qwen3-1.7B-Base responses, independent 20% flipping gave c-inf = 1.011 ([0.969, 1.059])",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports c-inf on Qwen3-1.7B-Base responses."
+  },
+  {
+   "source": "MATH-500",
+   "relation": "measured_by",
+   "target": "maj@64",
+   "quote": "On all MATH-500 at step 20, held-out maj@64 was 0.747 base",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports held-out maj@64 on all MATH-500."
+  },
+  {
+   "source": "MV training",
+   "relation": "contrasts_with",
+   "target": "gold training",
+   "quote": "MV training repairs wrong majorities but lags gold training.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts MV training with gold training."
+  },
+  {
+   "source": "error coherence",
+   "relation": "contrasts_with",
+   "target": "error rate",
+   "quote": "Error coherence, not error rate, determines whether self-generated labels stand in for verification.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets error coherence against error rate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

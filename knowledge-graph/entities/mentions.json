@@ -17187,7 +17187,7 @@
   "type": "Paper",
   "quote": "In the VERDICT source, three frozen agents (Visual, Logical, Contextual) score each candidate step independently",
   "id": "verdict",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
@@ -17196,7 +17196,7 @@
   "type": "Method",
   "quote": "a closed-form consensus computation ties each judge's adjusted score to where the other judges landed",
   "id": "closed-form-consensus-computation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
@@ -17205,7 +17205,7 @@
   "type": "Concept",
   "quote": "a dual criterion accepts only steps where mean confidence clears 0.6 and consensus dispersion stays below 0.1",
   "id": "dual-criterion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
@@ -17214,7 +17214,7 @@
   "type": "Metric",
   "quote": "add a coupled scoring layer that turns disagreement into a dispersion metric",
   "id": "dispersion-metric",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
@@ -17223,7 +17223,7 @@
   "type": "Metric",
   "quote": "mean confidence clears 0.6",
   "id": "mean-confidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
@@ -17232,7 +17232,7 @@
   "type": "Method",
   "quote": "drops VERDICT below the Mean baseline",
   "id": "mean-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
@@ -17241,7 +17241,7 @@
   "type": "Method",
   "quote": "add a coupled scoring layer that turns disagreement into a dispersion metric",
   "id": "coupled-scoring-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
@@ -17250,7 +17250,7 @@
   "type": "Concept",
   "quote": "The structural approach in the same-model verifier evergreen separates contexts",
   "id": "structural-approach",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
@@ -17277,7 +17277,7 @@
   "type": "Method",
   "quote": "a fresh-context reviewer selects the base artifact",
   "id": "fresh-context-review",
-  "how": "auto-merge string=0.95 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
@@ -20562,6 +20562,96 @@
   "type": "Method",
   "quote": "The low-variance, environment-grounded signal integrates with PPO and GRPO, and helps most in long-horizon scenarios where accumulated variance breaks traditional critics.",
   "id": "ppo",
+  "how": "alias"
+ },
+ {
+  "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+  "kind": "evergreen",
+  "surface": "Majority-vote",
+  "type": "Method",
+  "quote": "Majority-vote rewards can stand in for verification only when label errors are incoherent across prompts.",
+  "id": "majority-vote",
+  "how": "alias"
+ },
+ {
+  "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+  "kind": "evergreen",
+  "surface": "Verification",
+  "type": "Concept",
+  "quote": "Majority-vote rewards can stand in for verification only when label errors are incoherent across prompts.",
+  "id": "verification",
+  "how": "alias"
+ },
+ {
+  "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+  "kind": "evergreen",
+  "surface": "Qwen3-4B-Base",
+  "type": "Tool",
+  "quote": "On Qwen3-4B-Base, the noise-corrected cosine between the majority-vote update and the gold update is 0.999 (95% CI [0.965, 1.043])",
+  "id": "qwen3-4b-base",
+  "how": "alias"
+ },
+ {
+  "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+  "kind": "evergreen",
+  "surface": "noise-corrected cosine",
+  "type": "Metric",
+  "quote": "On Qwen3-4B-Base, the noise-corrected cosine between the majority-vote update and the gold update is 0.999 (95% CI [0.965, 1.043])",
+  "id": "noise-corrected-cosine",
+  "how": "new"
+ },
+ {
+  "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+  "kind": "evergreen",
+  "surface": "MATH-500",
+  "type": "Dataset",
+  "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845",
+  "id": "math-500",
+  "how": "new"
+ },
+ {
+  "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+  "kind": "evergreen",
+  "surface": "maj@64",
+  "type": "Metric",
+  "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845",
+  "id": "maj-64",
+  "how": "new"
+ },
+ {
+  "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+  "kind": "evergreen",
+  "surface": "MV training",
+  "type": "Method",
+  "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845",
+  "id": "mv-training",
+  "how": "new"
+ },
+ {
+  "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+  "kind": "evergreen",
+  "surface": "gold-reward training",
+  "type": "Method",
+  "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845",
+  "id": "gold-reward-training",
+  "how": "new"
+ },
+ {
+  "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+  "kind": "evergreen",
+  "surface": "disagreement resolver",
+  "type": "Method",
+  "quote": "the disagreement resolver and the consensus challenger split the rollout pool's failure modes",
+  "id": "disagreement-resolver",
+  "how": "alias"
+ },
+ {
+  "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+  "kind": "evergreen",
+  "surface": "consensus challenger",
+  "type": "Method",
+  "quote": "the disagreement resolver and the consensus challenger split the rollout pool's failure modes",
+  "id": "consensus-challenger",
   "how": "alias"
  },
  {
@@ -100374,7 +100464,7 @@
   "type": "Concept",
   "quote": "consensus scores are computed from their raw scores via a closed-form solution of a coordination game (unique Nash equilibrium)",
   "id": "coordination-game",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
@@ -100392,7 +100482,7 @@
   "type": "Dataset",
   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
   "id": "3dsrbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
@@ -100401,7 +100491,7 @@
   "type": "Dataset",
   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
   "id": "cv-bench-2d-3d",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
@@ -100410,7 +100500,7 @@
   "type": "Dataset",
   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
   "id": "blink",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
@@ -100419,7 +100509,7 @@
   "type": "Dataset",
   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
   "id": "mmstar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
@@ -100428,7 +100518,7 @@
   "type": "Dataset",
   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
   "id": "ai2d",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verification-as-an-architectural-layer-for-llm-agents",
@@ -105505,6 +105595,114 @@
   "quote": "better to build schedule_event, search_logs, and get_customer_context instead of list_users/list_events/create_event",
   "id": "schedule_event",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+  "kind": "source-note",
+  "surface": "Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL",
+  "type": "Paper",
+  "quote": "Notes on: Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL",
+  "id": "wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+  "kind": "source-note",
+  "surface": "majority-vote rewards",
+  "type": "Concept",
+  "quote": "Majority-vote rewards look weak at the prompt level, yet at the batch level they track gold updates closely when errors are incoherent across prompts.",
+  "id": "majority-vote-rewards",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+  "kind": "source-note",
+  "surface": "error coherence",
+  "type": "Concept",
+  "quote": "Error coherence, not error rate, determines whether self-generated labels stand in for verification.",
+  "id": "error-coherence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+  "kind": "source-note",
+  "surface": "error rate",
+  "type": "Concept",
+  "quote": "Error coherence, not error rate, determines whether self-generated labels stand in for verification.",
+  "id": "error-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+  "kind": "source-note",
+  "surface": "Qwen3-4B-Base",
+  "type": "Tool",
+  "quote": "the noise-corrected cosine was 0.999 (95% CI [0.965, 1.043]) on Qwen3-4B-Base",
+  "id": "qwen3-4b-base",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+  "kind": "source-note",
+  "surface": "Qwen3-1.7B-Base",
+  "type": "Tool",
+  "quote": "On the same Qwen3-1.7B-Base responses, independent 20% flipping gave c-inf = 1.011 ([0.969, 1.059])",
+  "id": "qwen3-1.7b-base",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+  "kind": "source-note",
+  "surface": "MATH-500",
+  "type": "Dataset",
+  "quote": "On all MATH-500 at step 20, held-out maj@64 was 0.747 base",
+  "id": "math-500",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+  "kind": "source-note",
+  "surface": "noise-corrected cosine",
+  "type": "Metric",
+  "quote": "the noise-corrected cosine was 0.999 (95% CI [0.965, 1.043]) on Qwen3-4B-Base",
+  "id": "noise-corrected-cosine",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+  "kind": "source-note",
+  "surface": "c-inf",
+  "type": "Metric",
+  "quote": "independent 20% flipping gave c-inf = 1.011 ([0.969, 1.059])",
+  "id": "c-inf",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+  "kind": "source-note",
+  "surface": "maj@64",
+  "type": "Metric",
+  "quote": "On all MATH-500 at step 20, held-out maj@64 was 0.747 base",
+  "id": "maj-64",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+  "kind": "source-note",
+  "surface": "MV training",
+  "type": "Method",
+  "quote": "13 of 66 wrong-majority problems acquired a correct majority by step 20 of MV training",
+  "id": "mv-training",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+  "kind": "source-note",
+  "surface": "gold training",
+  "type": "Method",
+  "quote": "MV training repairs wrong majorities but lags gold training.",
+  "id": "gold-training",
+  "how": "new"
  },
  {
   "note": "notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21",

@@ -1,0 +1,127 @@
+{
+ "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "59f20621e62b1ba4",
+ "extracted_at": "2026-12-21T03:17:21-05:00",
+ "prompt_tokens": 1455,
+ "completion_tokens": 2849,
+ "reasoning_tokens": 1744,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 75.9,
+ "completion_tokens_all": 2849,
+ "entities": [
+  {
+   "name": "Majority-vote",
+   "type": "Method",
+   "quote": "Majority-vote rewards can stand in for verification only when label errors are incoherent across prompts."
+  },
+  {
+   "name": "Verification",
+   "type": "Concept",
+   "quote": "Majority-vote rewards can stand in for verification only when label errors are incoherent across prompts."
+  },
+  {
+   "name": "Qwen3-4B-Base",
+   "type": "Tool",
+   "quote": "On Qwen3-4B-Base, the noise-corrected cosine between the majority-vote update and the gold update is 0.999 (95% CI [0.965, 1.043])"
+  },
+  {
+   "name": "noise-corrected cosine",
+   "type": "Metric",
+   "quote": "On Qwen3-4B-Base, the noise-corrected cosine between the majority-vote update and the gold update is 0.999 (95% CI [0.965, 1.043])"
+  },
+  {
+   "name": "MATH-500",
+   "type": "Dataset",
+   "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845"
+  },
+  {
+   "name": "maj@64",
+   "type": "Metric",
+   "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845"
+  },
+  {
+   "name": "MV training",
+   "type": "Method",
+   "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845"
+  },
+  {
+   "name": "gold-reward training",
+   "type": "Method",
+   "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845"
+  },
+  {
+   "name": "disagreement resolver",
+   "type": "Method",
+   "quote": "the disagreement resolver and the consensus challenger split the rollout pool's failure modes"
+  },
+  {
+   "name": "consensus challenger",
+   "type": "Method",
+   "quote": "the disagreement resolver and the consensus challenger split the rollout pool's failure modes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Majority-vote",
+   "relation": "contrasts_with",
+   "target": "Verification",
+   "quote": "Majority-vote rewards can stand in for verification only when label errors are incoherent across prompts.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says majority-vote rewards can stand in for verification."
+  },
+  {
+   "source": "Qwen3-4B-Base",
+   "relation": "measured_by",
+   "target": "noise-corrected cosine",
+   "quote": "On Qwen3-4B-Base, the noise-corrected cosine between the majority-vote update and the gold update is 0.999 (95% CI [0.965, 1.043])",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports noise-corrected cosine on Qwen3-4B-Base."
+  },
+  {
+   "source": "MV training",
+   "relation": "evaluated_on",
+   "target": "MATH-500",
+   "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845",
+   "verifier": "supported",
+   "verifier_reason": "MV training is reported on held-out MATH-500."
+  },
+  {
+   "source": "MV training",
+   "relation": "measured_by",
+   "target": "maj@64",
+   "quote": "On held-out MATH-500 at step 20, the base model reaches 0.747 maj@64, MV training reaches 0.772, and gold-reward training reaches 0.845",
+   "verifier": "supported",
+   "verifier_reason": "MV training reaches 0.772 maj@64."
+  },
+  {
+   "source": "MV training",
+   "relation": "contrasts_with",
+   "target": "gold-reward training",
+   "quote": "MV training reaches 0.772, and gold-reward training reaches 0.845",
+   "verifier": "supported",
+   "verifier_reason": "MV and gold-reward training are compared by scores."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "disagreement resolver",
+   "relation": "contrasts_with",
+   "target": "consensus challenger",
+   "quote": "the disagreement resolver and the consensus challenger split the rollout pool's failure modes",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned together but not set against each other."
+  }
+ ]
+}

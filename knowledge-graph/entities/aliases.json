@@ -13881,7 +13881,9 @@
   "majority-vote": {
    "name": "Majority Vote",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Majority-vote"
+   ],
    "status": "auto"
   },
   "math": {
@@ -53365,6 +53367,72 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "noise-corrected-cosine": {
+   "name": "noise-corrected cosine",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "math-500": {
+   "name": "MATH-500",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "maj-64": {
+   "name": "maj@64",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mv-training": {
+   "name": "MV training",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gold-reward-training": {
+   "name": "gold-reward training",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl": {
+   "name": "Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "majority-vote-rewards": {
+   "name": "majority-vote rewards",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "error-coherence": {
+   "name": "error coherence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3-1.7b-base": {
+   "name": "Qwen3-1.7B-Base",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "c-inf": {
+   "name": "c-inf",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gold-training": {
+   "name": "gold training",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -80780,6 +80848,56 @@
    "string": 0.848,
    "cosine": 0.754,
    "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MATH-500",
+   "b": "MATH500",
+   "b_id": "math500",
+   "string": 0.933,
+   "cosine": 0.92,
+   "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MV training",
+   "b": "MI training",
+   "b_id": "mi-training",
+   "string": 0.909,
+   "cosine": 0.805,
+   "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "majority-vote rewards",
+   "b": "Majority Vote",
+   "b_id": "majority-vote",
+   "string": 0.788,
+   "cosine": 0.841,
+   "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3-1.7B-Base",
+   "b": "Qwen3-4B-Base",
+   "b_id": "qwen3-4b-base",
+   "string": 0.857,
+   "cosine": 0.917,
+   "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "gold training",
+   "b": "gold-reward training",
+   "b_id": "gold-reward-training",
+   "string": 0.788,
+   "cosine": 0.925,
+   "note": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

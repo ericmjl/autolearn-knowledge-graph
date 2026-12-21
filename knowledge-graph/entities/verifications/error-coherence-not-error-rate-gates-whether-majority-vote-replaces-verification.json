@@ -1,0 +1,62 @@
+{
+ "note": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1128,
+ "completion_tokens": 767,
+ "reasoning_tokens": 535,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.9,
+ "completion_tokens_all": 767,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Majority-vote",
+   "relation": "contrasts_with",
+   "target": "Verification",
+   "verdict": "supported",
+   "reason": "Quote says majority-vote rewards can stand in for verification."
+  },
+  {
+   "id": 1,
+   "source": "Qwen3-4B-Base",
+   "relation": "measured_by",
+   "target": "noise-corrected cosine",
+   "verdict": "supported",
+   "reason": "Quote reports noise-corrected cosine on Qwen3-4B-Base."
+  },
+  {
+   "id": 2,
+   "source": "MV training",
+   "relation": "evaluated_on",
+   "target": "MATH-500",
+   "verdict": "supported",
+   "reason": "MV training is reported on held-out MATH-500."
+  },
+  {
+   "id": 3,
+   "source": "MV training",
+   "relation": "measured_by",
+   "target": "maj@64",
+   "verdict": "supported",
+   "reason": "MV training reaches 0.772 maj@64."
+  },
+  {
+   "id": 4,
+   "source": "MV training",
+   "relation": "contrasts_with",
+   "target": "gold-reward training",
+   "verdict": "supported",
+   "reason": "MV and gold-reward training are compared by scores."
+  },
+  {
+   "id": 5,
+   "source": "disagreement resolver",
+   "relation": "contrasts_with",
+   "target": "consensus challenger",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned together but not set against each other."
+  }
+ ]
+}
