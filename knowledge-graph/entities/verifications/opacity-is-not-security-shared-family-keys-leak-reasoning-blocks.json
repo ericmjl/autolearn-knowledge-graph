@@ -1,0 +1,78 @@
+{
+ "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1255,
+ "completion_tokens": 1336,
+ "reasoning_tokens": 1017,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.5,
+ "completion_tokens_all": 1336,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Encrypted reasoning tokens",
+   "relation": "uses",
+   "target": "keys shared across a provider's whole model family",
+   "verdict": "supported",
+   "reason": "Quote says tokens are encrypted with those shared keys."
+  },
+  {
+   "id": 1,
+   "source": "opaque-tokens essay",
+   "relation": "uses",
+   "target": "thought_signature",
+   "verdict": "co_mention",
+   "reason": "Essay names thought_signature as a key to strip, not as used."
+  },
+  {
+   "id": 2,
+   "source": "opaque-tokens essay",
+   "relation": "uses",
+   "target": "S3",
+   "verdict": "co_mention",
+   "reason": "S3 is mentioned as persistence destination, not used by essay."
+  },
+  {
+   "id": 3,
+   "source": "opaque-tokens essay",
+   "relation": "uses",
+   "target": "Elasticsearch",
+   "verdict": "co_mention",
+   "reason": "Elasticsearch is mentioned as persistence destination, not used by essay."
+  },
+  {
+   "id": 4,
+   "source": "pre-commit hook",
+   "relation": "uses",
+   "target": "git",
+   "verdict": "supported",
+   "reason": "Hook is implemented as git diff --cached command."
+  },
+  {
+   "id": 5,
+   "source": "HMAC wrapper",
+   "relation": "uses",
+   "target": "authenticated tenant IDs",
+   "verdict": "supported",
+   "reason": "HMAC wrapper binds tokens to authenticated tenant IDs."
+  },
+  {
+   "id": 6,
+   "source": "HMAC wrapper",
+   "relation": "uses",
+   "target": "multi-turn state",
+   "verdict": "co_mention",
+   "reason": "Wrapper is used to keep multi-turn state server-side, not to use it."
+  },
+  {
+   "id": 7,
+   "source": "Opacity is not security",
+   "relation": "uses",
+   "target": "opaque-tokens essay",
+   "verdict": "co_mention",
+   "reason": "Essay is only cited as a see-reference."
+  }
+ ]
+}

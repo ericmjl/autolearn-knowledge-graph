@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 967,
+ "completion_tokens": 765,
+ "reasoning_tokens": 580,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.7,
+ "completion_tokens_all": 765,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Cross-model replay",
+   "relation": "uses",
+   "target": "hidden chain-of-thought",
+   "verdict": "co_mention",
+   "reason": "Quote says replay extracts hidden chain-of-thought, not that it uses it."
+  },
+  {
+   "id": 1,
+   "source": "git",
+   "relation": "uses",
+   "target": "thought_signature",
+   "verdict": "co_mention",
+   "reason": "Git hook greps for thought_signature; no active use asserted."
+  },
+  {
+   "id": 2,
+   "source": "recursive stripping",
+   "relation": "uses",
+   "target": "S3",
+   "verdict": "co_mention",
+   "reason": "Stripping happens before dispatch to S3; S3 is destination, not used component."
+  },
+  {
+   "id": 3,
+   "source": "multi-turn state",
+   "relation": "uses",
+   "target": "Redis",
+   "verdict": "co_mention",
+   "reason": "State is kept in Redis cache; quote does not assert state uses Redis."
+  }
+ ]
+}

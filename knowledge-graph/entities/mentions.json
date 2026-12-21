@@ -8079,7 +8079,7 @@
   "type": "Concept",
   "quote": "the dominant failure is liveness, not content",
   "id": "liveness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
@@ -8097,7 +8097,7 @@
   "type": "Concept",
   "quote": "hundreds of simulations show LLM-agent groups fail to reach valid agreement through timeouts and stalled convergence",
   "id": "llm-agent-groups",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
@@ -8115,7 +8115,7 @@
   "type": "Method",
   "quote": "A structured debate with such a referee prevents both stalling and premature convergence",
   "id": "structured-debate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
@@ -8124,7 +8124,7 @@
   "type": "Metric",
   "quote": "reaches decision quality comparable to real-world expert decision conferences",
   "id": "decision-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
@@ -8142,7 +8142,7 @@
   "type": "Method",
   "quote": "DyLAN scores each agent's contribution with propagation, aggregation, and selection",
   "id": "propagation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
@@ -8160,7 +8160,7 @@
   "type": "Concept",
   "quote": "MetaGPT's standardized engineering documents beat free-form conversation",
   "id": "free-form-conversation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
@@ -8169,7 +8169,7 @@
   "type": "Tool",
   "quote": "recovers shared, individual, and private latent thoughts with sparse autoencoders",
   "id": "sparse-autoencoders",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agreement-detection-is-a-liveness-guard-as-groups-grow",
@@ -8178,7 +8178,7 @@
   "type": "Concept",
   "quote": "thought-communication research recovers shared, individual, and private latent thoughts with sparse autoencoders",
   "id": "thought-communication-research",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it",
@@ -66219,7 +66219,7 @@
   "type": "Method",
   "quote": "The headline result is that a structured debate protocol with such a referee prevents both stalling",
   "id": "structured-debate-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
@@ -66228,7 +66228,7 @@
   "type": "Concept",
   "quote": "prevents both stalling (endless back-and-forth) and premature convergence",
   "id": "stalling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
@@ -66246,7 +66246,7 @@
   "type": "Concept",
   "quote": "stalling (liveness loss from timeouts and stalled convergence)",
   "id": "liveness-loss",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
@@ -66255,7 +66255,7 @@
   "type": "Concept",
   "quote": "The failure is liveness-dominant, not content corruption",
   "id": "content-corruption",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
@@ -66273,7 +66273,7 @@
   "type": "Method",
   "quote": "DyLAN's three-step importance scoring (propagation, aggregation, selection) quantifies each agent's contribution",
   "id": "three-step-importance-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
@@ -66291,7 +66291,7 @@
   "type": "Concept",
   "quote": "MetaGPT shows that agents producing standardized engineering documents instead of conversational messages achieve better coordination.",
   "id": "conversational-messages",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
@@ -66309,7 +66309,7 @@
   "type": "Concept",
   "quote": "Research formalizes inter-agent thought sharing via sparse autoencoders that recover individual, shared, and private latent thoughts from hidden states",
   "id": "inter-agent-thought-sharing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic",
@@ -98973,6 +98973,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+  "kind": "source-note",
+  "surface": "The Myth of Opaque AI Reasoning Tokens",
+  "type": "Paper",
+  "quote": "Notes on: The Myth of Opaque AI Reasoning Tokens",
+  "id": "myth-of-opaque-ai-reasoning-tokens",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+  "kind": "source-note",
+  "surface": "encrypted reasoning tokens",
+  "type": "Concept",
+  "quote": "The author argues that encrypted reasoning tokens are not secure, server-bound secrets.",
+  "id": "encrypted-reasoning-tokens",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+  "kind": "source-note",
+  "surface": "hidden chain-of-thought",
+  "type": "Concept",
+  "quote": "used to extract the hidden chain-of-thought",
+  "id": "hidden-chain-of-thought",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+  "kind": "source-note",
+  "surface": "Cross-model replay",
+  "type": "Concept",
+  "quote": "Cross-model replay extracts hidden chain-of-thought verbatim.",
+  "id": "cross-model-replay",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+  "kind": "source-note",
+  "surface": "internal chain-of-thought",
+  "type": "Concept",
+  "quote": "its internal chain-of-thought frequently reasons through dangerous intermediate steps",
+  "id": "internal-chain-of-thought",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+  "kind": "source-note",
+  "surface": "git",
+  "type": "Tool",
+  "quote": "A git pre-commit hook greps staged files for thought_signature and encrypted_reasoning",
+  "id": "git",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+  "kind": "source-note",
+  "surface": "thought_signature",
+  "type": "Concept",
+  "quote": "greps staged files for thought_signature and encrypted_reasoning",
+  "id": "thought_signature",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+  "kind": "source-note",
+  "surface": "recursive stripping",
+  "type": "Method",
+  "quote": "recursive stripping of sensitive keys",
+  "id": "recursive-stripping",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+  "kind": "source-note",
+  "surface": "S3",
+  "type": "Tool",
+  "quote": "before dispatching to S3, Elasticsearch, or observability platforms",
+  "id": "s3",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+  "kind": "source-note",
+  "surface": "multi-turn state",
+  "type": "Concept",
+  "quote": "keeping multi-turn state server-side in a Redis cache",
+  "id": "multi-turn-state",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+  "kind": "source-note",
+  "surface": "Redis",
+  "type": "Tool",
+  "quote": "keeping multi-turn state server-side in a Redis cache",
+  "id": "redis",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+  "kind": "source-note",
+  "surface": "tenant-bound tokens",
+  "type": "Concept",
+  "quote": "keep conversation state server-side with tenant-bound tokens",
+  "id": "tenant-bound-tokens",
+  "how": "new"
+ },
+ {
   "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
   "kind": "source-note",
   "surface": "RAG pipeline",
@@ -110220,6 +110328,114 @@
   "type": "Dataset",
   "quote": "According to the OPS source, the adaptation is smooth between i.i.d. and non-i.i.d. settings and measured on synthetic and real-world datasets with and without drift",
   "id": "synthetic-and-real-world-datasets",
+  "how": "alias"
+ },
+ {
+  "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+  "kind": "evergreen",
+  "surface": "Opacity is not security",
+  "type": "Concept",
+  "quote": "Opacity is not security. Encrypted reasoning tokens are encrypted with keys shared across a provider's whole model family",
+  "id": "opacity-is-not-security",
+  "how": "new"
+ },
+ {
+  "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+  "kind": "evergreen",
+  "surface": "Encrypted reasoning tokens",
+  "type": "Concept",
+  "quote": "Encrypted reasoning tokens are encrypted with keys shared across a provider's whole model family",
+  "id": "encrypted-reasoning-tokens",
+  "how": "alias"
+ },
+ {
+  "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+  "kind": "evergreen",
+  "surface": "keys shared across a provider's whole model family",
+  "type": "Concept",
+  "quote": "keys shared across a provider's whole model family",
+  "id": "keys-shared-across-a-provider-s-whole-model-family",
+  "how": "new"
+ },
+ {
+  "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+  "kind": "evergreen",
+  "surface": "opaque-tokens essay",
+  "type": "Paper",
+  "quote": "In the opaque-tokens essay, that posture becomes named mechanics: strip keys such as thought_signature, encrypted_reasoning, reasoning_content, and thought recursively before persistence to S3, Elasticsearch, or observability platforms",
+  "id": "opaque-tokens-essay",
+  "how": "new"
+ },
+ {
+  "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+  "kind": "evergreen",
+  "surface": "thought_signature",
+  "type": "Concept",
+  "quote": "strip keys such as thought_signature, encrypted_reasoning, reasoning_content, and thought recursively",
+  "id": "thought_signature",
+  "how": "alias"
+ },
+ {
+  "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+  "kind": "evergreen",
+  "surface": "S3",
+  "type": "Tool",
+  "quote": "before persistence to S3, Elasticsearch, or observability platforms",
+  "id": "s3",
+  "how": "alias"
+ },
+ {
+  "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+  "kind": "evergreen",
+  "surface": "Elasticsearch",
+  "type": "Tool",
+  "quote": "before persistence to S3, Elasticsearch, or observability platforms",
+  "id": "elasticsearch",
+  "how": "new"
+ },
+ {
+  "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+  "kind": "evergreen",
+  "surface": "pre-commit hook",
+  "type": "Method",
+  "quote": "block serialized completions with a pre-commit hook (git diff --cached -S \"thought_signature\")",
+  "id": "pre-commit-hook",
+  "how": "alias"
+ },
+ {
+  "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+  "kind": "evergreen",
+  "surface": "git",
+  "type": "Tool",
+  "quote": "block serialized completions with a pre-commit hook (git diff --cached -S \"thought_signature\")",
+  "id": "git",
+  "how": "alias"
+ },
+ {
+  "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+  "kind": "evergreen",
+  "surface": "HMAC wrapper",
+  "type": "Method",
+  "quote": "keep multi-turn state server-side with an HMAC wrapper binding tokens to authenticated tenant IDs",
+  "id": "hmac-wrapper",
+  "how": "new"
+ },
+ {
+  "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+  "kind": "evergreen",
+  "surface": "authenticated tenant IDs",
+  "type": "Concept",
+  "quote": "keep multi-turn state server-side with an HMAC wrapper binding tokens to authenticated tenant IDs",
+  "id": "authenticated-tenant-ids",
+  "how": "new"
+ },
+ {
+  "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+  "kind": "evergreen",
+  "surface": "multi-turn state",
+  "type": "Concept",
+  "quote": "keep multi-turn state server-side with an HMAC wrapper binding tokens to authenticated tenant IDs",
+  "id": "multi-turn-state",
   "how": "alias"
  },
  {

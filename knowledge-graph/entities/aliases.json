@@ -53986,6 +53986,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "myth-of-opaque-ai-reasoning-tokens": {
+   "name": "The Myth of Opaque AI Reasoning Tokens",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "encrypted-reasoning-tokens": {
+   "name": "encrypted reasoning tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "internal-chain-of-thought": {
+   "name": "internal chain-of-thought",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thought_signature": {
+   "name": "thought_signature",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recursive-stripping": {
+   "name": "recursive stripping",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "s3": {
+   "name": "S3",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-turn-state": {
+   "name": "multi-turn state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tenant-bound-tokens": {
+   "name": "tenant-bound tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "opacity-is-not-security": {
+   "name": "Opacity is not security",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "keys-shared-across-a-provider-s-whole-model-family": {
+   "name": "keys shared across a provider's whole model family",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "opaque-tokens-essay": {
+   "name": "opaque-tokens essay",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "elasticsearch": {
+   "name": "Elasticsearch",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hmac-wrapper": {
+   "name": "HMAC wrapper",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authenticated-tenant-ids": {
+   "name": "authenticated tenant IDs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -81861,6 +81945,46 @@
    "string": 0.773,
    "cosine": 0.739,
    "note": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "encrypted reasoning tokens",
+   "b": "encrypted reasoning item",
+   "b_id": "encrypted-reasoning-item",
+   "string": 0.898,
+   "cosine": 0.855,
+   "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "internal chain-of-thought",
+   "b": "hidden chain-of-thought",
+   "b_id": "hidden-chain-of-thought",
+   "string": 0.792,
+   "cosine": 0.856,
+   "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-turn state",
+   "b": "multi-turn session",
+   "b_id": "multi-turn-session",
+   "string": 0.765,
+   "cosine": 0.878,
+   "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tenant-bound tokens",
+   "b": "tenant boundaries",
+   "b_id": "tenant-boundaries",
+   "string": 0.765,
+   "cosine": 0.813,
+   "note": "notes-on-the-myth-of-opaque-ai-reasoning-tokens",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

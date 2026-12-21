@@ -1,0 +1,159 @@
+{
+ "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ed405854fb43ec5a",
+ "extracted_at": "2026-12-21T13:17:47-05:00",
+ "prompt_tokens": 1387,
+ "completion_tokens": 7020,
+ "reasoning_tokens": 5760,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 141.2,
+ "completion_tokens_all": 7020,
+ "entities": [
+  {
+   "name": "Opacity is not security",
+   "type": "Concept",
+   "quote": "Opacity is not security. Encrypted reasoning tokens are encrypted with keys shared across a provider's whole model family"
+  },
+  {
+   "name": "Encrypted reasoning tokens",
+   "type": "Concept",
+   "quote": "Encrypted reasoning tokens are encrypted with keys shared across a provider's whole model family"
+  },
+  {
+   "name": "keys shared across a provider's whole model family",
+   "type": "Concept",
+   "quote": "keys shared across a provider's whole model family"
+  },
+  {
+   "name": "opaque-tokens essay",
+   "type": "Paper",
+   "quote": "In the opaque-tokens essay, that posture becomes named mechanics: strip keys such as thought_signature, encrypted_reasoning, reasoning_content, and thought recursively before persistence to S3, Elasticsearch, or observability platforms"
+  },
+  {
+   "name": "thought_signature",
+   "type": "Concept",
+   "quote": "strip keys such as thought_signature, encrypted_reasoning, reasoning_content, and thought recursively"
+  },
+  {
+   "name": "S3",
+   "type": "Tool",
+   "quote": "before persistence to S3, Elasticsearch, or observability platforms"
+  },
+  {
+   "name": "Elasticsearch",
+   "type": "Tool",
+   "quote": "before persistence to S3, Elasticsearch, or observability platforms"
+  },
+  {
+   "name": "pre-commit hook",
+   "type": "Method",
+   "quote": "block serialized completions with a pre-commit hook (git diff --cached -S \"thought_signature\")"
+  },
+  {
+   "name": "git",
+   "type": "Tool",
+   "quote": "block serialized completions with a pre-commit hook (git diff --cached -S \"thought_signature\")"
+  },
+  {
+   "name": "HMAC wrapper",
+   "type": "Method",
+   "quote": "keep multi-turn state server-side with an HMAC wrapper binding tokens to authenticated tenant IDs"
+  },
+  {
+   "name": "authenticated tenant IDs",
+   "type": "Concept",
+   "quote": "keep multi-turn state server-side with an HMAC wrapper binding tokens to authenticated tenant IDs"
+  },
+  {
+   "name": "multi-turn state",
+   "type": "Concept",
+   "quote": "keep multi-turn state server-side with an HMAC wrapper binding tokens to authenticated tenant IDs"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Encrypted reasoning tokens",
+   "relation": "uses",
+   "target": "keys shared across a provider's whole model family",
+   "quote": "Encrypted reasoning tokens are encrypted with keys shared across a provider's whole model family",
+   "verifier": "supported",
+   "verifier_reason": "Quote says tokens are encrypted with those shared keys.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pre-commit hook",
+   "relation": "uses",
+   "target": "git",
+   "quote": "block serialized completions with a pre-commit hook (git diff --cached -S \"thought_signature\")",
+   "verifier": "supported",
+   "verifier_reason": "Hook is implemented as git diff --cached command.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "HMAC wrapper",
+   "relation": "uses",
+   "target": "authenticated tenant IDs",
+   "quote": "keep multi-turn state server-side with an HMAC wrapper binding tokens to authenticated tenant IDs",
+   "verifier": "supported",
+   "verifier_reason": "HMAC wrapper binds tokens to authenticated tenant IDs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "opaque-tokens essay",
+   "relation": "uses",
+   "target": "thought_signature",
+   "quote": "In the opaque-tokens essay, that posture becomes named mechanics: strip keys such as thought_signature, encrypted_reasoning, reasoning_content, and thought recursively before persistence to S3, Elasticsearch, or observability platforms",
+   "verifier": "co_mention",
+   "verifier_reason": "Essay names thought_signature as a key to strip, not as used."
+  },
+  {
+   "source": "opaque-tokens essay",
+   "relation": "uses",
+   "target": "S3",
+   "quote": "In the opaque-tokens essay, that posture becomes named mechanics: strip keys such as thought_signature, encrypted_reasoning, reasoning_content, and thought recursively before persistence to S3, Elasticsearch, or observability platforms",
+   "verifier": "co_mention",
+   "verifier_reason": "S3 is mentioned as persistence destination, not used by essay."
+  },
+  {
+   "source": "opaque-tokens essay",
+   "relation": "uses",
+   "target": "Elasticsearch",
+   "quote": "In the opaque-tokens essay, that posture becomes named mechanics: strip keys such as thought_signature, encrypted_reasoning, reasoning_content, and thought recursively before persistence to S3, Elasticsearch, or observability platforms",
+   "verifier": "co_mention",
+   "verifier_reason": "Elasticsearch is mentioned as persistence destination, not used by essay."
+  },
+  {
+   "source": "HMAC wrapper",
+   "relation": "uses",
+   "target": "multi-turn state",
+   "quote": "keep multi-turn state server-side with an HMAC wrapper binding tokens to authenticated tenant IDs",
+   "verifier": "co_mention",
+   "verifier_reason": "Wrapper is used to keep multi-turn state server-side, not to use it."
+  },
+  {
+   "source": "Opacity is not security",
+   "relation": "uses",
+   "target": "opaque-tokens essay",
+   "quote": "Opacity is not security. Encrypted reasoning tokens are encrypted with keys shared across a provider's whole model family, so a block from a restricted flagship model decodes inside a cheaper sibling (see: the opaque-tokens essay).",
+   "verifier": "co_mention",
+   "verifier_reason": "Essay is only cited as a see-reference."
+  }
+ ]
+}
