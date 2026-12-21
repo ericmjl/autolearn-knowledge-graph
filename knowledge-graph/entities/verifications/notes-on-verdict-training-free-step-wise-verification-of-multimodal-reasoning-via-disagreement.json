@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1261,
+ "completion_tokens": 556,
+ "reasoning_tokens": 265,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.3,
+ "completion_tokens_all": 556,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "VERDICT",
+   "relation": "uses",
+   "target": "coordination game",
+   "verdict": "supported",
+   "reason": "Quote says consensus scores are computed via a coordination game."
+  },
+  {
+   "id": 1,
+   "source": "VERDICT",
+   "relation": "improves_on",
+   "target": "Mean",
+   "verdict": "supported",
+   "reason": "Quote says VERDICT beats Mean by +0.68 to +2.57."
+  },
+  {
+   "id": 2,
+   "source": "VERDICT",
+   "relation": "evaluated_on",
+   "target": "3DSRBench",
+   "verdict": "supported",
+   "reason": "Quote lists 3DSRBench among six benchmarks where VERDICT improves."
+  },
+  {
+   "id": 3,
+   "source": "VERDICT",
+   "relation": "evaluated_on",
+   "target": "CV-Bench-2D/3D",
+   "verdict": "supported",
+   "reason": "Quote lists CV-Bench-2D/3D among six benchmarks where VERDICT improves."
+  },
+  {
+   "id": 4,
+   "source": "VERDICT",
+   "relation": "evaluated_on",
+   "target": "BLINK",
+   "verdict": "supported",
+   "reason": "Quote lists BLINK among six benchmarks where VERDICT improves."
+  },
+  {
+   "id": 5,
+   "source": "VERDICT",
+   "relation": "evaluated_on",
+   "target": "MMStar",
+   "verdict": "supported",
+   "reason": "Quote lists MMStar among six benchmarks where VERDICT improves."
+  },
+  {
+   "id": 6,
+   "source": "VERDICT",
+   "relation": "evaluated_on",
+   "target": "AI2D",
+   "verdict": "supported",
+   "reason": "Quote lists AI2D among six benchmarks where VERDICT improves."
+  }
+ ]
+}

@@ -17181,6 +17181,105 @@
   "how": "alias"
  },
  {
+  "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+  "kind": "evergreen",
+  "surface": "VERDICT",
+  "type": "Paper",
+  "quote": "In the VERDICT source, three frozen agents (Visual, Logical, Contextual) score each candidate step independently",
+  "id": "verdict",
+  "how": "new"
+ },
+ {
+  "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+  "kind": "evergreen",
+  "surface": "closed-form consensus computation",
+  "type": "Method",
+  "quote": "a closed-form consensus computation ties each judge's adjusted score to where the other judges landed",
+  "id": "closed-form-consensus-computation",
+  "how": "new"
+ },
+ {
+  "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+  "kind": "evergreen",
+  "surface": "dual criterion",
+  "type": "Concept",
+  "quote": "a dual criterion accepts only steps where mean confidence clears 0.6 and consensus dispersion stays below 0.1",
+  "id": "dual-criterion",
+  "how": "new"
+ },
+ {
+  "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+  "kind": "evergreen",
+  "surface": "dispersion metric",
+  "type": "Metric",
+  "quote": "add a coupled scoring layer that turns disagreement into a dispersion metric",
+  "id": "dispersion-metric",
+  "how": "new"
+ },
+ {
+  "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+  "kind": "evergreen",
+  "surface": "mean confidence",
+  "type": "Metric",
+  "quote": "mean confidence clears 0.6",
+  "id": "mean-confidence",
+  "how": "new"
+ },
+ {
+  "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+  "kind": "evergreen",
+  "surface": "Mean baseline",
+  "type": "Method",
+  "quote": "drops VERDICT below the Mean baseline",
+  "id": "mean-baseline",
+  "how": "new"
+ },
+ {
+  "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+  "kind": "evergreen",
+  "surface": "coupled scoring layer",
+  "type": "Method",
+  "quote": "add a coupled scoring layer that turns disagreement into a dispersion metric",
+  "id": "coupled-scoring-layer",
+  "how": "new"
+ },
+ {
+  "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+  "kind": "evergreen",
+  "surface": "structural approach",
+  "type": "Concept",
+  "quote": "The structural approach in the same-model verifier evergreen separates contexts",
+  "id": "structural-approach",
+  "how": "new"
+ },
+ {
+  "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+  "kind": "evergreen",
+  "surface": "disagreement resolver",
+  "type": "Method",
+  "quote": "a disagreement resolver traces competing claims to sources",
+  "id": "disagreement-resolver",
+  "how": "alias"
+ },
+ {
+  "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+  "kind": "evergreen",
+  "surface": "consensus challenger",
+  "type": "Method",
+  "quote": "a consensus challenger proposes ways a unanimous value could be wrong",
+  "id": "consensus-challenger",
+  "how": "alias"
+ },
+ {
+  "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+  "kind": "evergreen",
+  "surface": "fresh-context reviewer",
+  "type": "Method",
+  "quote": "a fresh-context reviewer selects the base artifact",
+  "id": "fresh-context-review",
+  "how": "auto-merge string=0.95 cos=0.94"
+ },
+ {
   "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
   "kind": "evergreen",
   "surface": "surface taxonomy",
@@ -84345,7 +84444,7 @@
   "type": "Concept",
   "quote": "Policy-graded evaluation scores agents per enforced security tier.",
   "id": "policy-graded-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
@@ -84363,7 +84462,7 @@
   "type": "Tool",
   "quote": "Boundary-Bench is an MIT-licensed hardening plugin",
   "id": "boundary-bench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
@@ -100258,6 +100357,78 @@
   "quote": "the sandbox firewall runs on the host outside the microVM",
   "id": "sandbox-firewall",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+  "kind": "source-note",
+  "surface": "VERDICT",
+  "type": "Method",
+  "quote": "VERDICT is a training-free, plug-in step-wise verifier for multimodal reasoning.",
+  "id": "verdict",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+  "kind": "source-note",
+  "surface": "coordination game",
+  "type": "Concept",
+  "quote": "consensus scores are computed from their raw scores via a closed-form solution of a coordination game (unique Nash equilibrium)",
+  "id": "coordination-game",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+  "kind": "source-note",
+  "surface": "Mean",
+  "type": "Method",
+  "quote": "Against five aggregation baselines using the same frozen agents (Mean, Max, Min, Majority, Variance), VERDICT beats Mean by +0.68 to +2.57 across all benchmarks.",
+  "id": "mean",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+  "kind": "source-note",
+  "surface": "3DSRBench",
+  "type": "Dataset",
+  "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
+  "id": "3dsrbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+  "kind": "source-note",
+  "surface": "CV-Bench-2D/3D",
+  "type": "Dataset",
+  "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
+  "id": "cv-bench-2d-3d",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+  "kind": "source-note",
+  "surface": "BLINK",
+  "type": "Dataset",
+  "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
+  "id": "blink",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+  "kind": "source-note",
+  "surface": "MMStar",
+  "type": "Dataset",
+  "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
+  "id": "mmstar",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+  "kind": "source-note",
+  "surface": "AI2D",
+  "type": "Dataset",
+  "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
+  "id": "ai2d",
+  "how": "new"
  },
  {
   "note": "notes-on-verification-as-an-architectural-layer-for-llm-agents",
@@ -117735,7 +117906,7 @@
   "type": "Concept",
   "quote": "Solvability is audited by replaying a task's reference solution under the enforced security tier before any agent executes.",
   "id": "solvability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "run-the-reference-solution-replay-before-any-agent-executes",
@@ -117744,7 +117915,7 @@
   "type": "Method",
   "quote": "Run the reference-solution replay before any agent executes",
   "id": "reference-solution-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "run-the-reference-solution-replay-before-any-agent-executes",
@@ -117798,7 +117969,7 @@
   "type": "Concept",
   "quote": "Repair over-specified verifiers additively before comparing runs",
   "id": "over-specified-verifiers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "run-the-reference-solution-replay-before-any-agent-executes",
@@ -117807,7 +117978,7 @@
   "type": "Concept",
   "quote": "Where the solvability gate moves the check into CI for a whole configuration",
   "id": "solvability-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "run-the-reference-solution-replay-before-any-agent-executes",
@@ -117816,7 +117987,7 @@
   "type": "Method",
   "quote": "the tiered replay adds the per-task answer",
   "id": "tiered-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "run-the-reference-solution-replay-before-any-agent-executes",

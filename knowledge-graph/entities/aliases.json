@@ -20626,7 +20626,9 @@
   "fresh-context-review": {
    "name": "fresh-context review",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "fresh-context reviewer"
+   ],
    "status": "auto"
   },
   "tdd": {
@@ -53279,6 +53281,90 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "verdict": {
+   "name": "VERDICT",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "closed-form-consensus-computation": {
+   "name": "closed-form consensus computation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dual-criterion": {
+   "name": "dual criterion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dispersion-metric": {
+   "name": "dispersion metric",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-confidence": {
+   "name": "mean confidence",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-baseline": {
+   "name": "Mean baseline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coupled-scoring-layer": {
+   "name": "coupled scoring layer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structural-approach": {
+   "name": "structural approach",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coordination-game": {
+   "name": "coordination game",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "3dsrbench": {
+   "name": "3DSRBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cv-bench-2d-3d": {
+   "name": "CV-Bench-2D/3D",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blink": {
+   "name": "BLINK",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mmstar": {
+   "name": "MMStar",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai2d": {
+   "name": "AI2D",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -80664,6 +80750,36 @@
    "string": 0.846,
    "cosine": 0.787,
    "note": "run-the-reference-solution-replay-before-any-agent-executes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Mean baseline",
+   "b": "Eval baseline",
+   "b_id": "eval-baseline",
+   "string": 0.846,
+   "cosine": 0.816,
+   "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structural approach",
+   "b": "structural lint",
+   "b_id": "structural-lint",
+   "string": 0.8,
+   "cosine": 0.725,
+   "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "coordination game",
+   "b": "Coordination tax",
+   "b_id": "coordination-tax",
+   "string": 0.848,
+   "cosine": 0.754,
+   "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

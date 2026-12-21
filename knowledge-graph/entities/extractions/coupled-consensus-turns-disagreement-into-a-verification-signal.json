@@ -1,0 +1,153 @@
+{
+ "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cccb8fcfc00ebf93",
+ "extracted_at": "2026-12-21T02:21:37-05:00",
+ "prompt_tokens": 1589,
+ "completion_tokens": 4448,
+ "reasoning_tokens": 3366,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 127.5,
+ "completion_tokens_all": 4448,
+ "entities": [
+  {
+   "name": "VERDICT",
+   "type": "Paper",
+   "quote": "In the VERDICT source, three frozen agents (Visual, Logical, Contextual) score each candidate step independently"
+  },
+  {
+   "name": "closed-form consensus computation",
+   "type": "Method",
+   "quote": "a closed-form consensus computation ties each judge's adjusted score to where the other judges landed"
+  },
+  {
+   "name": "dual criterion",
+   "type": "Concept",
+   "quote": "a dual criterion accepts only steps where mean confidence clears 0.6 and consensus dispersion stays below 0.1"
+  },
+  {
+   "name": "dispersion metric",
+   "type": "Metric",
+   "quote": "add a coupled scoring layer that turns disagreement into a dispersion metric"
+  },
+  {
+   "name": "mean confidence",
+   "type": "Metric",
+   "quote": "mean confidence clears 0.6"
+  },
+  {
+   "name": "Mean baseline",
+   "type": "Method",
+   "quote": "drops VERDICT below the Mean baseline"
+  },
+  {
+   "name": "coupled scoring layer",
+   "type": "Method",
+   "quote": "add a coupled scoring layer that turns disagreement into a dispersion metric"
+  },
+  {
+   "name": "structural approach",
+   "type": "Concept",
+   "quote": "The structural approach in the same-model verifier evergreen separates contexts"
+  },
+  {
+   "name": "disagreement resolver",
+   "type": "Method",
+   "quote": "a disagreement resolver traces competing claims to sources"
+  },
+  {
+   "name": "consensus challenger",
+   "type": "Method",
+   "quote": "a consensus challenger proposes ways a unanimous value could be wrong"
+  },
+  {
+   "name": "fresh-context reviewer",
+   "type": "Method",
+   "quote": "a fresh-context reviewer selects the base artifact"
+  }
+ ],
+ "relations": [
+  {
+   "source": "VERDICT",
+   "relation": "uses",
+   "target": "closed-form consensus computation",
+   "quote": "In the VERDICT source, three frozen agents (Visual, Logical, Contextual) score each candidate step independently, a closed-form consensus computation ties each judge's adjusted score to where the other judges landed",
+   "verifier": "supported",
+   "verifier_reason": "VERDICT source explicitly includes a closed-form consensus computation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "VERDICT",
+   "relation": "uses",
+   "target": "dual criterion",
+   "quote": "According to the VERDICT source, the quantitative reader for that split is the consensus computation, and the dual criterion shows whether the test actually bites",
+   "verifier": "supported",
+   "verifier_reason": "VERDICT source is described as using the dual criterion.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "dual criterion",
+   "relation": "depends_on",
+   "target": "mean confidence",
+   "quote": "a dual criterion accepts only steps where mean confidence clears 0.6 and consensus dispersion stays below 0.1",
+   "verifier": "supported",
+   "verifier_reason": "Dual criterion accepts only steps clearing mean confidence 0.6."
+  },
+  {
+   "source": "VERDICT",
+   "relation": "contrasts_with",
+   "target": "Mean baseline",
+   "quote": "reducing the visual agent below the logical agent drops VERDICT below the Mean baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares VERDICT against the Mean baseline."
+  },
+  {
+   "source": "disagreement resolver",
+   "relation": "part_of",
+   "target": "structural approach",
+   "quote": "The structural approach in the same-model verifier evergreen separates contexts: a disagreement resolver traces competing claims to sources",
+   "verifier": "supported",
+   "verifier_reason": "Disagreement resolver is listed as a component of the structural approach."
+  },
+  {
+   "source": "consensus challenger",
+   "relation": "part_of",
+   "target": "structural approach",
+   "quote": "The structural approach in the same-model verifier evergreen separates contexts: a disagreement resolver traces competing claims to sources, a consensus challenger proposes ways a unanimous value could be wrong",
+   "verifier": "supported",
+   "verifier_reason": "Consensus challenger is listed as a component of the structural approach."
+  },
+  {
+   "source": "fresh-context reviewer",
+   "relation": "part_of",
+   "target": "structural approach",
+   "quote": "The structural approach in the same-model verifier evergreen separates contexts: a disagreement resolver traces competing claims to sources, a consensus challenger proposes ways a unanimous value could be wrong, and a fresh-context reviewer selects the base artifact",
+   "verifier": "supported",
+   "verifier_reason": "Fresh-context reviewer is listed as a component of the structural approach."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "coupled scoring layer",
+   "relation": "uses",
+   "target": "dispersion metric",
+   "quote": "add a coupled scoring layer that turns disagreement into a dispersion metric",
+   "verifier": "supported",
+   "verifier_reason": "Coupled scoring layer turns disagreement into a dispersion metric.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

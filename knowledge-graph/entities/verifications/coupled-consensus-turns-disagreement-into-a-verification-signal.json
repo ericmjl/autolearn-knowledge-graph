@@ -1,0 +1,78 @@
+{
+ "note": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1212,
+ "completion_tokens": 1037,
+ "reasoning_tokens": 727,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.4,
+ "completion_tokens_all": 1037,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "VERDICT",
+   "relation": "uses",
+   "target": "closed-form consensus computation",
+   "verdict": "supported",
+   "reason": "VERDICT source explicitly includes a closed-form consensus computation."
+  },
+  {
+   "id": 1,
+   "source": "VERDICT",
+   "relation": "uses",
+   "target": "dual criterion",
+   "verdict": "supported",
+   "reason": "VERDICT source is described as using the dual criterion."
+  },
+  {
+   "id": 2,
+   "source": "dual criterion",
+   "relation": "depends_on",
+   "target": "mean confidence",
+   "verdict": "supported",
+   "reason": "Dual criterion accepts only steps clearing mean confidence 0.6."
+  },
+  {
+   "id": 3,
+   "source": "VERDICT",
+   "relation": "contrasts_with",
+   "target": "Mean baseline",
+   "verdict": "supported",
+   "reason": "Quote compares VERDICT against the Mean baseline."
+  },
+  {
+   "id": 4,
+   "source": "coupled scoring layer",
+   "relation": "uses",
+   "target": "dispersion metric",
+   "verdict": "supported",
+   "reason": "Coupled scoring layer turns disagreement into a dispersion metric."
+  },
+  {
+   "id": 5,
+   "source": "disagreement resolver",
+   "relation": "part_of",
+   "target": "structural approach",
+   "verdict": "supported",
+   "reason": "Disagreement resolver is listed as a component of the structural approach."
+  },
+  {
+   "id": 6,
+   "source": "consensus challenger",
+   "relation": "part_of",
+   "target": "structural approach",
+   "verdict": "supported",
+   "reason": "Consensus challenger is listed as a component of the structural approach."
+  },
+  {
+   "id": 7,
+   "source": "fresh-context reviewer",
+   "relation": "part_of",
+   "target": "structural approach",
+   "verdict": "supported",
+   "reason": "Fresh-context reviewer is listed as a component of the structural approach."
+  }
+ ]
+}

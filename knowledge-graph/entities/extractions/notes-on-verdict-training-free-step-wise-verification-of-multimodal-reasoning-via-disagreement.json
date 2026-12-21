@@ -1,0 +1,126 @@
+{
+ "note": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bd7daa29d29af979",
+ "extracted_at": "2026-12-21T02:25:40-05:00",
+ "prompt_tokens": 1913,
+ "completion_tokens": 4452,
+ "reasoning_tokens": 3291,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 367.2,
+ "completion_tokens_all": 16452,
+ "entities": [
+  {
+   "name": "VERDICT",
+   "type": "Method",
+   "quote": "VERDICT is a training-free, plug-in step-wise verifier for multimodal reasoning."
+  },
+  {
+   "name": "coordination game",
+   "type": "Concept",
+   "quote": "consensus scores are computed from their raw scores via a closed-form solution of a coordination game (unique Nash equilibrium)"
+  },
+  {
+   "name": "Mean",
+   "type": "Method",
+   "quote": "Against five aggregation baselines using the same frozen agents (Mean, Max, Min, Majority, Variance), VERDICT beats Mean by +0.68 to +2.57 across all benchmarks."
+  },
+  {
+   "name": "3DSRBench",
+   "type": "Dataset",
+   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)"
+  },
+  {
+   "name": "CV-Bench-2D/3D",
+   "type": "Dataset",
+   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)"
+  },
+  {
+   "name": "BLINK",
+   "type": "Dataset",
+   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)"
+  },
+  {
+   "name": "MMStar",
+   "type": "Dataset",
+   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)"
+  },
+  {
+   "name": "AI2D",
+   "type": "Dataset",
+   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "VERDICT",
+   "relation": "uses",
+   "target": "coordination game",
+   "quote": "VERDICT treats verification as a coupled scoring problem, not a classification task. Three frozen agents score each candidate step independently, and consensus scores are computed from their raw scores via a closed-form solution of a coordination game (unique Nash equilibrium)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says consensus scores are computed via a coordination game.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "VERDICT",
+   "relation": "improves_on",
+   "target": "Mean",
+   "quote": "Against five aggregation baselines using the same frozen agents (Mean, Max, Min, Majority, Variance), VERDICT beats Mean by +0.68 to +2.57 across all benchmarks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says VERDICT beats Mean by +0.68 to +2.57."
+  },
+  {
+   "source": "VERDICT",
+   "relation": "evaluated_on",
+   "target": "3DSRBench",
+   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists 3DSRBench among six benchmarks where VERDICT improves."
+  },
+  {
+   "source": "VERDICT",
+   "relation": "evaluated_on",
+   "target": "CV-Bench-2D/3D",
+   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists CV-Bench-2D/3D among six benchmarks where VERDICT improves."
+  },
+  {
+   "source": "VERDICT",
+   "relation": "evaluated_on",
+   "target": "BLINK",
+   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists BLINK among six benchmarks where VERDICT improves."
+  },
+  {
+   "source": "VERDICT",
+   "relation": "evaluated_on",
+   "target": "MMStar",
+   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists MMStar among six benchmarks where VERDICT improves."
+  },
+  {
+   "source": "VERDICT",
+   "relation": "evaluated_on",
+   "target": "AI2D",
+   "quote": "VERDICT improves over the unverified base model on every one of six benchmarks (3DSRBench, CV-Bench-2D/3D, BLINK, MMStar, AI2D)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists AI2D among six benchmarks where VERDICT improves."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}
