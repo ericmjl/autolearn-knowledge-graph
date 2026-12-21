@@ -3541,6 +3541,13 @@
   "publication": "arXiv",
   "date": "2026-08-24"
  },
+ "screwtape-adversarial-transcript-editing-for-monitor-red-teaming": {
+  "title": "Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming",
+  "url": "https://arxiv.org/html/2610.20941v1",
+  "authors": "Gosha Kozhevnikov Tyler Tracy † † thanks Correspondence",
+  "publication": "arXiv",
+  "date": "2026-03-25"
+ },
  "secure-retrieval-augmented-generation-against-poisoning-attacks": {
   "title": "Secure Retrieval-Augmented Generation against Poisoning Attacks",
   "url": "https://arxiv.org/html/2510.25025",
