@@ -69,6 +69,7 @@
 - [[size-the-routing-split-from-traffic-samples-and-four-signals|Size the routing split from traffic samples and four signals]]
 - [[subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite|Subsampling stays honest when budgets are cut per-stratum, not per-suite]]
 - [[pairing-specific-failures-and-token-cost-set-the-harness-choice|Pairing-specific failures and token cost set the harness choice]]
+- [[exact-minimum-action-bounds-expose-the-cost-binary-success-hides|Exact minimum-action bounds expose the cost binary success hides]]
 
 ## Open questions
 

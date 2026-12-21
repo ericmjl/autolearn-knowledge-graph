@@ -95,6 +95,7 @@
 - [[notes-on-gorilla-large-language-model-connected-with-massive-apis|🦍 Gorilla: Large Language Model Connected with Massive APIs]]
 - [[notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks|When Coordination Is Avoidable: A Monotonicity Analysis of Organizational Tasks]]
 - [[notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co|Your Model Router Was Trained on Your Eval Set, Not Your Traffic - TianPan.co]]
+- [[notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action|DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds]]
 
 ## Notes
 

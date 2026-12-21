@@ -38170,6 +38170,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification.md"
+    },
+    {
+      "id": "raw-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+      "type": "RawArticle",
+      "label": "DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds",
+      "title": "DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds",
+      "url": "https://arxiv.org/html/2611.20844",
+      "hash_sha256": "091b75942baabc3c",
+      "fetched_at": "2026-12-21T09:02:26Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action.md",
+      "created_at": "2026-12-21T09:18:10Z"
+    },
+    {
+      "id": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+      "type": "SourceNote",
+      "label": "Notes on: DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds",
+      "title": "Notes on: DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds",
+      "raw": "detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+      "url": "https://arxiv.org/html/2611.20844",
+      "created_at": "2026-12-21T09:03:42Z",
+      "updated_at": "2026-12-21T09:03:42Z",
+      "path": "source-notes/notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action.md"
+    },
+    {
+      "id": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+      "type": "EvergreenNote",
+      "label": "Exact minimum-action bounds expose the cost binary success hides",
+      "title": "Exact minimum-action bounds expose the cost binary success hides",
+      "slug": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+      "inputs": [
+        "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+        "checkable-goals-replace-imperative-steps-for-agents"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2611.20844",
+        "https://www.cloudspress.com/ai-agent-goals-define-success-before-you-refine-the-prompt/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-21T09:14:33Z",
+      "updated_at": "2026-12-21T09:14:33Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/exact-minimum-action-bounds-expose-the-cost-binary-success-hides.md"
     }
   ],
   "edges": [
@@ -59049,6 +59096,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
+      "target": "raw-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
       "target": "raw-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
     },
@@ -64941,6 +64993,16 @@
       "target": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
       "why": "A builds on B\u2019s finding that batch-specific evolved harnesses transfer across models by adding the frozen-harness-state mechanism and compact-student distillation scope.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+      "target": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "exact-minimum-action-bounds-expose-the-cost-binary-success-hides",
+      "target": "checkable-goals-replace-imperative-steps-for-agents"
     },
     {
       "type": "SYNTHESIZES",

@@ -317,6 +317,7 @@
 - [[notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai|Policy-Graded Evaluation of Coding Agents — AgentPatterns.ai]]
 - [[notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement|VERDICT: Training-Free Step-Wise Verification of Multimodal Reasoning via Disagreement-Aware Consensus]]
 - [[notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl|Wrong Votes, Right Gradients: Why Majority-Vote Rewards Track Verifiable RL]]
+- [[notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action|DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds]]
 
 ## Notes
 
