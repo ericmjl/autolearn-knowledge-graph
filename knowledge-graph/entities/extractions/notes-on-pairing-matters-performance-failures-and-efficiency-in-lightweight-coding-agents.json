@@ -1,0 +1,98 @@
+{
+ "note": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "06dc92b7b8c18bde",
+ "extracted_at": "2026-12-20T22:22:04-05:00",
+ "prompt_tokens": 1638,
+ "completion_tokens": 6271,
+ "reasoning_tokens": 5412,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 283.2,
+ "completion_tokens_all": 6271,
+ "entities": [
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "attempting the same 100 SWE-bench Verified tasks"
+  },
+  {
+   "name": "resolution rate",
+   "type": "Metric",
+   "quote": "resolution rates differ by up to 44 percentage points across harnesses"
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "six open-source harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)"
+  },
+  {
+   "name": "SWE-agent",
+   "type": "Tool",
+   "quote": "six open-source harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)"
+  },
+  {
+   "name": "Qwen3-Coder-Next",
+   "type": "Tool",
+   "quote": "three lightweight coding models (Qwen3-Coder-Next, GLM-4.7-Flash, Devstral-Small)"
+  },
+  {
+   "name": "GLM-4.7-Flash",
+   "type": "Tool",
+   "quote": "three lightweight coding models (Qwen3-Coder-Next, GLM-4.7-Flash, Devstral-Small)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qwen3-Coder-Next",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "across three lightweight coding models (Qwen3-Coder-Next, GLM-4.7-Flash, Devstral-Small), attempting the same 100 SWE-bench Verified tasks",
+   "verifier": "supported",
+   "verifier_reason": "Model is listed among three models attempting the 100 SWE-bench Verified tasks."
+  },
+  {
+   "source": "GLM-4.7-Flash",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "across three lightweight coding models (Qwen3-Coder-Next, GLM-4.7-Flash, Devstral-Small), attempting the same 100 SWE-bench Verified tasks",
+   "verifier": "supported",
+   "verifier_reason": "Model is listed among three models attempting the 100 SWE-bench Verified tasks."
+  },
+  {
+   "source": "OpenCode",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless) across three lightweight coding models (Qwen3-Coder-Next, GLM-4.7-Flash, Devstral-Small), attempting the same 100 SWE-bench Verified tasks",
+   "verifier": "supported",
+   "verifier_reason": "OpenCode is listed among harnesses attempting the same 100 SWE-bench Verified tasks."
+  },
+  {
+   "source": "SWE-agent",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless) across three lightweight coding models (Qwen3-Coder-Next, GLM-4.7-Flash, Devstral-Small), attempting the same 100 SWE-bench Verified tasks",
+   "verifier": "supported",
+   "verifier_reason": "SWE-agent is listed among harnesses attempting the same 100 SWE-bench Verified tasks."
+  },
+  {
+   "source": "SWE-bench Verified",
+   "relation": "measured_by",
+   "target": "resolution rate",
+   "quote": "Across 18 pairings of six harnesses with three lightweight models over 100 SWE-bench Verified tasks (1,800 graded runs), resolution rates differ by up to 44 percentage points across harnesses for a fixed model.",
+   "verifier": "supported",
+   "verifier_reason": "Resolution rates are reported across 100 SWE-bench Verified tasks, grading the runs."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

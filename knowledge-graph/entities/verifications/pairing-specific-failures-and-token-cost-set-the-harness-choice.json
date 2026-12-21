@@ -1,0 +1,86 @@
+{
+ "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1416,
+ "completion_tokens": 1184,
+ "reasoning_tokens": 813,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 55.2,
+ "completion_tokens_all": 1184,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "full-factorial sweep",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Sweep ran graded runs over SWE-bench Verified tasks."
+  },
+  {
+   "id": 1,
+   "source": "Pairing Matters",
+   "relation": "uses",
+   "target": "SWE-bench Verified",
+   "verdict": "co_mention",
+   "reason": "Pairing Matters is cited as source; SWE-bench Verified is mentioned in the described sweep."
+  },
+  {
+   "id": 2,
+   "source": "SWE-bench Verified",
+   "relation": "measured_by",
+   "target": "resolution rate",
+   "verdict": "co_mention",
+   "reason": "Resolution rate is reported for harnesses on the tasks, not as measuring the dataset."
+  },
+  {
+   "id": 3,
+   "source": "OpenCode",
+   "relation": "part_of",
+   "target": "full-factorial sweep",
+   "verdict": "supported",
+   "reason": "OpenCode is listed among the six harnesses in the sweep."
+  },
+  {
+   "id": 4,
+   "source": "OpenHands",
+   "relation": "part_of",
+   "target": "full-factorial sweep",
+   "verdict": "supported",
+   "reason": "OpenHands is listed among the six harnesses in the sweep."
+  },
+  {
+   "id": 5,
+   "source": "mini-SWE-agent",
+   "relation": "part_of",
+   "target": "full-factorial sweep",
+   "verdict": "supported",
+   "reason": "mini-SWE-agent is listed among the six harnesses in the sweep."
+  },
+  {
+   "id": 6,
+   "source": "SWE-agent",
+   "relation": "part_of",
+   "target": "full-factorial sweep",
+   "verdict": "supported",
+   "reason": "SWE-agent is listed among the six harnesses in the sweep."
+  },
+  {
+   "id": 7,
+   "source": "AutoCodeRover",
+   "relation": "part_of",
+   "target": "full-factorial sweep",
+   "verdict": "supported",
+   "reason": "AutoCodeRover is listed among the six harnesses in the sweep."
+  },
+  {
+   "id": 8,
+   "source": "Agentless",
+   "relation": "part_of",
+   "target": "full-factorial sweep",
+   "verdict": "supported",
+   "reason": "Agentless is listed among the six harnesses in the sweep."
+  }
+ ]
+}

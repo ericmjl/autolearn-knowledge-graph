@@ -1,0 +1,167 @@
+{
+ "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8b66d066f33ad47d",
+ "extracted_at": "2026-12-20T22:22:38-05:00",
+ "prompt_tokens": 1414,
+ "completion_tokens": 7113,
+ "reasoning_tokens": 5664,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 316.9,
+ "completion_tokens_all": 7113,
+ "entities": [
+  {
+   "name": "Pairing Matters",
+   "type": "Paper",
+   "quote": "According to the Pairing Matters source, a controlled full-factorial sweep"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "over the same 100 SWE-bench Verified tasks"
+  },
+  {
+   "name": "full-factorial sweep",
+   "type": "Method",
+   "quote": "a controlled full-factorial sweep of six harnesses"
+  },
+  {
+   "name": "resolution rate",
+   "type": "Metric",
+   "quote": "The resolution rate moved by up to 44 points across harnesses for a fixed model"
+  },
+  {
+   "name": "charged tokens per resolved task",
+   "type": "Concept",
+   "quote": "charged tokens per resolved task vary by more than 20-fold"
+  },
+  {
+   "name": "five behavioural failure mechanisms",
+   "type": "Concept",
+   "quote": "A taxonomy of five behavioural failure mechanisms applied to 1,100 unsuccessful runs"
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)"
+  },
+  {
+   "name": "OpenHands",
+   "type": "Tool",
+   "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)"
+  },
+  {
+   "name": "mini-SWE-agent",
+   "type": "Tool",
+   "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)"
+  },
+  {
+   "name": "SWE-agent",
+   "type": "Tool",
+   "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)"
+  },
+  {
+   "name": "AutoCodeRover",
+   "type": "Tool",
+   "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)"
+  },
+  {
+   "name": "Agentless",
+   "type": "Tool",
+   "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "full-factorial sweep",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "a controlled full-factorial sweep of six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless) across three lightweight coding models ran 1,800 graded runs over the same 100 SWE-bench Verified tasks.",
+   "verifier": "supported",
+   "verifier_reason": "Sweep ran graded runs over SWE-bench Verified tasks."
+  },
+  {
+   "source": "OpenCode",
+   "relation": "part_of",
+   "target": "full-factorial sweep",
+   "quote": "a controlled full-factorial sweep of six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+   "verifier": "supported",
+   "verifier_reason": "OpenCode is listed among the six harnesses in the sweep."
+  },
+  {
+   "source": "OpenHands",
+   "relation": "part_of",
+   "target": "full-factorial sweep",
+   "quote": "a controlled full-factorial sweep of six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+   "verifier": "supported",
+   "verifier_reason": "OpenHands is listed among the six harnesses in the sweep."
+  },
+  {
+   "source": "mini-SWE-agent",
+   "relation": "part_of",
+   "target": "full-factorial sweep",
+   "quote": "a controlled full-factorial sweep of six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+   "verifier": "supported",
+   "verifier_reason": "mini-SWE-agent is listed among the six harnesses in the sweep."
+  },
+  {
+   "source": "SWE-agent",
+   "relation": "part_of",
+   "target": "full-factorial sweep",
+   "quote": "a controlled full-factorial sweep of six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+   "verifier": "supported",
+   "verifier_reason": "SWE-agent is listed among the six harnesses in the sweep."
+  },
+  {
+   "source": "AutoCodeRover",
+   "relation": "part_of",
+   "target": "full-factorial sweep",
+   "quote": "a controlled full-factorial sweep of six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+   "verifier": "supported",
+   "verifier_reason": "AutoCodeRover is listed among the six harnesses in the sweep."
+  },
+  {
+   "source": "Agentless",
+   "relation": "part_of",
+   "target": "full-factorial sweep",
+   "quote": "a controlled full-factorial sweep of six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+   "verifier": "supported",
+   "verifier_reason": "Agentless is listed among the six harnesses in the sweep."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "charged tokens per resolved task",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Pairing Matters",
+   "relation": "uses",
+   "target": "SWE-bench Verified",
+   "quote": "According to the Pairing Matters source, a controlled full-factorial sweep of six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless) across three lightweight coding models ran 1,800 graded runs over the same 100 SWE-bench Verified tasks.",
+   "verifier": "co_mention",
+   "verifier_reason": "Pairing Matters is cited as source; SWE-bench Verified is mentioned in the described sweep."
+  },
+  {
+   "source": "SWE-bench Verified",
+   "relation": "measured_by",
+   "target": "resolution rate",
+   "quote": "ran 1,800 graded runs over the same 100 SWE-bench Verified tasks. The resolution rate moved by up to 44 points across harnesses for a fixed model",
+   "verifier": "co_mention",
+   "verifier_reason": "Resolution rate is reported for harnesses on the tasks, not as measuring the dataset."
+  }
+ ]
+}

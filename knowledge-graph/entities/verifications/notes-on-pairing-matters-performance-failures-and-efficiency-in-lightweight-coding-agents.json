@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1208,
+ "completion_tokens": 1193,
+ "reasoning_tokens": 963,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 68.0,
+ "completion_tokens_all": 1193,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen3-Coder-Next",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Model is listed among three models attempting the 100 SWE-bench Verified tasks."
+  },
+  {
+   "id": 1,
+   "source": "GLM-4.7-Flash",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Model is listed among three models attempting the 100 SWE-bench Verified tasks."
+  },
+  {
+   "id": 2,
+   "source": "OpenCode",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "OpenCode is listed among harnesses attempting the same 100 SWE-bench Verified tasks."
+  },
+  {
+   "id": 3,
+   "source": "SWE-agent",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "SWE-agent is listed among harnesses attempting the same 100 SWE-bench Verified tasks."
+  },
+  {
+   "id": 4,
+   "source": "SWE-bench Verified",
+   "relation": "measured_by",
+   "target": "resolution rate",
+   "verdict": "supported",
+   "reason": "Resolution rates are reported across 100 SWE-bench Verified tasks, grading the runs."
+  }
+ ]
+}

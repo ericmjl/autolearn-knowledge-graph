@@ -20373,7 +20373,7 @@
   "type": "Concept",
   "quote": "Escalation bands must re-derive from live long-tail traffic, not from the benchmark distribution that trained the router.",
   "id": "live-long-tail-traffic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
@@ -20382,7 +20382,7 @@
   "type": "Concept",
   "quote": "Escalation bands must re-derive from live long-tail traffic, not from the benchmark distribution that trained the router.",
   "id": "benchmark-distribution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
@@ -20400,7 +20400,7 @@
   "type": "Method",
   "quote": "Operate the router as a control loop",
   "id": "control-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
@@ -20409,7 +20409,7 @@
   "type": "Metric",
   "quote": "alert when the error rate on kept answers moves outside the pre-set tolerance",
   "id": "error-rate-on-kept-answers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
@@ -20418,7 +20418,7 @@
   "type": "Concept",
   "quote": "the band is re-derived on the measured segment table and the error rate on kept answers",
   "id": "band",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
@@ -20427,7 +20427,7 @@
   "type": "Concept",
   "quote": "the band is re-derived on the measured segment table and the error rate on kept answers",
   "id": "measured-segment-table",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
@@ -20436,7 +20436,7 @@
   "type": "Metric",
   "quote": "never on the benchmark pass rate alone",
   "id": "benchmark-pass-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
@@ -20445,7 +20445,7 @@
   "type": "Concept",
   "quote": "The mechanism is open-loop control.",
   "id": "open-loop-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution",
@@ -20454,7 +20454,7 @@
   "type": "Metric",
   "quote": "Aggregate p99 routing quality keeps looking fine",
   "id": "p99-routing-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
@@ -82656,6 +82656,60 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
+  "kind": "source-note",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "attempting the same 100 SWE-bench Verified tasks",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
+  "kind": "source-note",
+  "surface": "resolution rate",
+  "type": "Metric",
+  "quote": "resolution rates differ by up to 44 percentage points across harnesses",
+  "id": "resolution-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
+  "kind": "source-note",
+  "surface": "OpenCode",
+  "type": "Tool",
+  "quote": "six open-source harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+  "id": "opencode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
+  "kind": "source-note",
+  "surface": "SWE-agent",
+  "type": "Tool",
+  "quote": "six open-source harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+  "id": "swe-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
+  "kind": "source-note",
+  "surface": "Qwen3-Coder-Next",
+  "type": "Tool",
+  "quote": "three lightweight coding models (Qwen3-Coder-Next, GLM-4.7-Flash, Devstral-Small)",
+  "id": "qwen3-coder-next",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
+  "kind": "source-note",
+  "surface": "GLM-4.7-Flash",
+  "type": "Tool",
+  "quote": "three lightweight coding models (Qwen3-Coder-Next, GLM-4.7-Flash, Devstral-Small)",
+  "id": "glm-4.7-flash",
+  "how": "new"
+ },
+ {
   "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
   "kind": "source-note",
   "surface": "Rethinking the Evaluation of Harness Evolution for Agents",
@@ -106737,7 +106791,7 @@
   "type": "Tool",
   "quote": "A team shipped a model router that scored 96% offline accuracy",
   "id": "model-router",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
@@ -106746,7 +106800,7 @@
   "type": "Dataset",
   "quote": "A router scored 96% routing accuracy on an offline benchmark",
   "id": "offline-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
@@ -106755,7 +106809,7 @@
   "type": "Metric",
   "quote": "A team shipped a model router that scored 96% offline accuracy",
   "id": "offline-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
@@ -106818,7 +106872,7 @@
   "type": "Concept",
   "quote": "with no feedback from what they control, and in control theory that is open-loop",
   "id": "open-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
@@ -106827,7 +106881,7 @@
   "type": "Concept",
   "quote": "Failures cluster in a roughly 3% long tail",
   "id": "long-tail",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -108160,6 +108214,114 @@
   "quote": "- [[notes-on-ai-evaluation-drift|AI Evaluation Drift]]",
   "id": "ai-evaluation-drift",
   "how": "alias"
+ },
+ {
+  "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+  "kind": "evergreen",
+  "surface": "Pairing Matters",
+  "type": "Paper",
+  "quote": "According to the Pairing Matters source, a controlled full-factorial sweep",
+  "id": "pairing-matters",
+  "how": "new"
+ },
+ {
+  "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+  "kind": "evergreen",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "over the same 100 SWE-bench Verified tasks",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+  "kind": "evergreen",
+  "surface": "full-factorial sweep",
+  "type": "Method",
+  "quote": "a controlled full-factorial sweep of six harnesses",
+  "id": "full-factorial-sweep",
+  "how": "new"
+ },
+ {
+  "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+  "kind": "evergreen",
+  "surface": "resolution rate",
+  "type": "Metric",
+  "quote": "The resolution rate moved by up to 44 points across harnesses for a fixed model",
+  "id": "resolution-rate",
+  "how": "alias"
+ },
+ {
+  "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+  "kind": "evergreen",
+  "surface": "charged tokens per resolved task",
+  "type": "Concept",
+  "quote": "charged tokens per resolved task vary by more than 20-fold",
+  "id": "charged-tokens-per-resolved-task",
+  "how": "new"
+ },
+ {
+  "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+  "kind": "evergreen",
+  "surface": "five behavioural failure mechanisms",
+  "type": "Concept",
+  "quote": "A taxonomy of five behavioural failure mechanisms applied to 1,100 unsuccessful runs",
+  "id": "five-behavioural-failure-mechanisms",
+  "how": "new"
+ },
+ {
+  "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+  "kind": "evergreen",
+  "surface": "OpenCode",
+  "type": "Tool",
+  "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+  "id": "opencode",
+  "how": "alias"
+ },
+ {
+  "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+  "kind": "evergreen",
+  "surface": "OpenHands",
+  "type": "Tool",
+  "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+  "id": "openhands",
+  "how": "alias"
+ },
+ {
+  "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+  "kind": "evergreen",
+  "surface": "mini-SWE-agent",
+  "type": "Tool",
+  "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+  "id": "mini-swe-agent",
+  "how": "alias"
+ },
+ {
+  "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+  "kind": "evergreen",
+  "surface": "SWE-agent",
+  "type": "Tool",
+  "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+  "id": "swe-agent",
+  "how": "alias"
+ },
+ {
+  "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+  "kind": "evergreen",
+  "surface": "AutoCodeRover",
+  "type": "Tool",
+  "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+  "id": "autocoderover",
+  "how": "new"
+ },
+ {
+  "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
+  "kind": "evergreen",
+  "surface": "Agentless",
+  "type": "Tool",
+  "quote": "six harnesses (OpenCode, OpenHands, mini-SWE-agent, SWE-agent, AutoCodeRover, Agentless)",
+  "id": "agentless",
+  "how": "new"
  },
  {
   "note": "pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause",

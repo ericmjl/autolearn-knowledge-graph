@@ -52941,6 +52941,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "resolution-rate": {
+   "name": "resolution rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3-coder-next": {
+   "name": "Qwen3-Coder-Next",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "glm-4.7-flash": {
+   "name": "GLM-4.7-Flash",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pairing-matters": {
+   "name": "Pairing Matters",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-factorial-sweep": {
+   "name": "full-factorial sweep",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "charged-tokens-per-resolved-task": {
+   "name": "charged tokens per resolved task",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "five-behavioural-failure-mechanisms": {
+   "name": "five behavioural failure mechanisms",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "autocoderover": {
+   "name": "AutoCodeRover",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentless": {
+   "name": "Agentless",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -80026,6 +80080,36 @@
    "string": 0.75,
    "cosine": 0.763,
    "note": "notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "resolution rate",
+   "b": "escalation rate",
+   "b_id": "escalation-rate",
+   "string": 0.8,
+   "cosine": 0.787,
+   "note": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GLM-4.7-Flash",
+   "b": "GLM-5.3-Flash",
+   "b_id": "glm-5.3-flash",
+   "string": 0.846,
+   "cosine": 0.931,
+   "note": "notes-on-pairing-matters-performance-failures-and-efficiency-in-lightweight-coding-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "charged tokens per resolved task",
+   "b": "tokens per solved task",
+   "b_id": "tokens-per-solved-task",
+   "string": 0.815,
+   "cosine": 0.893,
+   "note": "pairing-specific-failures-and-token-cost-set-the-harness-choice",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
