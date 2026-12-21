@@ -1,0 +1,30 @@
+{
+ "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 889,
+ "completion_tokens": 445,
+ "reasoning_tokens": 351,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.5,
+ "completion_tokens_all": 445,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "post-deploy re-measurement",
+   "relation": "measured_by",
+   "target": "resolution rate",
+   "verdict": "wrong_direction",
+   "reason": "Quote says resolution rate is re-measured, not that the re-measurement is measured by it."
+  },
+  {
+   "id": 1,
+   "source": "PR creation",
+   "relation": "part_of",
+   "target": "deterministic orchestration code",
+   "verdict": "supported",
+   "reason": "Quote explicitly states PR creation belongs to deterministic orchestration code."
+  }
+ ]
+}

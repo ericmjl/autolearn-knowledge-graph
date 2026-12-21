@@ -63132,7 +63132,7 @@
   "type": "Paper",
   "quote": "Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Boğaziçi University)",
   "id": "train-once-transfer-where-better-alignment-does-not-mean-better-probe-transfer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
@@ -63141,7 +63141,7 @@
   "type": "Organization",
   "quote": "Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Boğaziçi University)",
   "id": "runelab.ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
@@ -63150,7 +63150,7 @@
   "type": "Organization",
   "quote": "Code, verified metrics, and pre-registration records for \"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer\" (RuneLab.ai & Boğaziçi University)",
   "id": "boğaziçi-university",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
@@ -63159,7 +63159,7 @@
   "type": "Method",
   "quote": "With 600-sentence Orthogonal Procrustes rotations, probes mapped across six models and 30 directed pairs retain 94%-99.5% of the matched native above-chance AUROC on core input-property tasks.",
   "id": "orthogonal-procrustes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
@@ -63168,7 +63168,7 @@
   "type": "Method",
   "quote": "Orthogonal Procrustes rotations retain 94%-99.5% matched native above-chance AUROC on core input-property tasks and beat full multi-layer global Relative Representations by +0.11 matched logistic and +0.19 matched mean-shift AUROC.",
   "id": "relative-representations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
@@ -63177,7 +63177,7 @@
   "type": "Method",
   "quote": "Across hh-rlhf, XSTest, TruthfulQA, and MATH-500, zero-hyperparameter mean-shift probes (gamma = 1.0) transfer best, +0.054 over source-CV L2-logistic probes with two-way cluster CI > 0.",
   "id": "mean-shift-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
@@ -63222,7 +63222,7 @@
   "type": "Method",
   "quote": "Ridge, ResMLP, MLP, and RBF Kernel Ridge beat Scaled Procrustes in validation R^2 (0.58-0.66 vs 0.41)",
   "id": "ridge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records",
@@ -63231,7 +63231,7 @@
   "type": "Method",
   "quote": "Folded Procrustes beats full multi-layer global Relative Representations by +0.11 matched logistic and +0.19 matched mean-shift AUROC on canonical all-30 SQuAD",
   "id": "folded-procrustes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-salehsquared-autocontext",
@@ -92691,6 +92691,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+  "kind": "source-note",
+  "surface": "benchmark verifier",
+  "type": "Concept",
+  "quote": "research loops evaluate against a benchmark verifier",
+  "id": "benchmark-verifier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+  "kind": "source-note",
+  "surface": "ACE",
+  "type": "Method",
+  "quote": "(ACE, AHE, Self-Harness, the Darwin Gödel Machine)",
+  "id": "ace",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+  "kind": "source-note",
+  "surface": "AHE",
+  "type": "Method",
+  "quote": "(ACE, AHE, Self-Harness, the Darwin Gödel Machine)",
+  "id": "ahe",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+  "kind": "source-note",
+  "surface": "Self-Harness",
+  "type": "Method",
+  "quote": "Self-Harness mines verifier-grounded failure patterns",
+  "id": "self-harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+  "kind": "source-note",
+  "surface": "Darwin Gödel Machine",
+  "type": "Method",
+  "quote": "(ACE, AHE, Self-Harness, the Darwin Gödel Machine)",
+  "id": "darwin-gödel-machine",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+  "kind": "source-note",
+  "surface": "Terminal-Bench",
+  "type": "Dataset",
+  "quote": "Terminal-Bench has pass/fail task checkers",
+  "id": "terminal-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+  "kind": "source-note",
+  "surface": "SWE-bench",
+  "type": "Dataset",
+  "quote": "SWE-bench has unit tests",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+  "kind": "source-note",
+  "surface": "KernelBench",
+  "type": "Dataset",
+  "quote": "KernelBench has correctness-plus-speed",
+  "id": "kernelbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+  "kind": "source-note",
+  "surface": "Weng",
+  "type": "Person",
+  "quote": "Every self-improving harness in Weng's survey shares one load-bearing assumption",
+  "id": "weng",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+  "kind": "source-note",
+  "surface": "post-deploy resolution rate",
+  "type": "Metric",
+  "quote": "The metric - post-deploy resolution rate, computed by deterministic code over new production stories",
+  "id": "post-deploy-resolution-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+  "kind": "source-note",
+  "surface": "SQL",
+  "type": "Tool",
+  "quote": "Aggregate claims - resolution rates, week-over-week deltas - are computed by SQL over those adjudicated stories",
+  "id": "sql",
+  "how": "new"
+ },
+ {
   "note": "notes-on-self-preference-bias-in-llm-as-a-judge",
   "kind": "source-note",
   "surface": "Self-preference bias",
@@ -114477,7 +114576,7 @@
   "type": "Concept",
   "quote": "decided by map geometry, not by validation fit",
   "id": "map-geometry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-transfer-follows-map-geometry-not-validation-fit",
@@ -114486,7 +114585,7 @@
   "type": "Concept",
   "quote": "decided by map geometry, not by validation fit",
   "id": "validation-fit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-transfer-follows-map-geometry-not-validation-fit",
@@ -114513,7 +114612,7 @@
   "type": "Method",
   "quote": "Ridge, ResMLP, MLP, and RBF Kernel Ridge all beat Scaled Procrustes in validation R^2",
   "id": "scaled-procrustes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-transfer-follows-map-geometry-not-validation-fit",
@@ -114522,7 +114621,7 @@
   "type": "Method",
   "quote": "Zero-hyperparameter mean-shift probes (gamma = 1.0) also transfer best",
   "id": "zero-hyperparameter-mean-shift-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-transfer-follows-map-geometry-not-validation-fit",
@@ -114531,7 +114630,7 @@
   "type": "Method",
   "quote": "ahead of source-CV L2-logistic probes by +0.054",
   "id": "source-cv-l2-logistic-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-transfer-follows-map-geometry-not-validation-fit",
@@ -114549,7 +114648,7 @@
   "type": "Metric",
   "quote": "in validation R^2",
   "id": "validation-r-2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-transfer-follows-map-geometry-not-validation-fit",
@@ -114558,7 +114657,7 @@
   "type": "Dataset",
   "quote": "across hh-rlhf, XSTest",
   "id": "hh-rlhf",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-transfer-follows-map-geometry-not-validation-fit",
@@ -115026,6 +115125,105 @@
   "type": "Metric",
   "quote": "measure instruction quality against circumvention rates",
   "id": "circumvention-rates",
+  "how": "alias"
+ },
+ {
+  "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+  "kind": "evergreen",
+  "surface": "self-improving harnesses",
+  "type": "Concept",
+  "quote": "Production self-improving harnesses ship as reviewed pull requests, not as benchmark mutations.",
+  "id": "self-improving-harness",
+  "how": "auto-merge string=0.98 cos=0.97"
+ },
+ {
+  "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+  "kind": "evergreen",
+  "surface": "Selfship",
+  "type": "Organization",
+  "quote": "In the Selfship production source, the benchmark loop loses its verifier when the harness serves real users",
+  "id": "selfship",
+  "how": "new"
+ },
+ {
+  "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+  "kind": "evergreen",
+  "surface": "verifier",
+  "type": "Concept",
+  "quote": "In the Selfship production source, the benchmark loop loses its verifier when the harness serves real users",
+  "id": "verifier",
+  "how": "alias"
+ },
+ {
+  "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+  "kind": "evergreen",
+  "surface": "user-level stories",
+  "type": "Concept",
+  "quote": "raw traces coalesce into user-level stories, a model adjudicates each story with quoted evidence, and SQL computes the aggregates.",
+  "id": "user-level-stories",
+  "how": "new"
+ },
+ {
+  "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+  "kind": "evergreen",
+  "surface": "SQL",
+  "type": "Tool",
+  "quote": "raw traces coalesce into user-level stories, a model adjudicates each story with quoted evidence, and SQL computes the aggregates.",
+  "id": "sql",
+  "how": "alias"
+ },
+ {
+  "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+  "kind": "evergreen",
+  "surface": "resolution rate",
+  "type": "Metric",
+  "quote": "A post-deploy re-measurement of resolution rate decides whether the fix worked",
+  "id": "resolution-rate",
+  "how": "alias"
+ },
+ {
+  "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+  "kind": "evergreen",
+  "surface": "post-deploy re-measurement",
+  "type": "Concept",
+  "quote": "A post-deploy re-measurement of resolution rate decides whether the fix worked",
+  "id": "post-deploy-re-measurement",
+  "how": "new"
+ },
+ {
+  "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+  "kind": "evergreen",
+  "surface": "non-regression gate",
+  "type": "Concept",
+  "quote": "which pairs clustered failure mechanisms with a non-regression gate",
+  "id": "non-regression-gate",
+  "how": "alias"
+ },
+ {
+  "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+  "kind": "evergreen",
+  "surface": "deterministic orchestration code",
+  "type": "Method",
+  "quote": "branch creation, commit, push, and PR creation belong to deterministic orchestration code",
+  "id": "deterministic-orchestration-code",
+  "how": "new"
+ },
+ {
+  "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+  "kind": "evergreen",
+  "surface": "PR creation",
+  "type": "Concept",
+  "quote": "branch creation, commit, push, and PR creation belong to deterministic orchestration code",
+  "id": "pr-creation",
+  "how": "new"
+ },
+ {
+  "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+  "kind": "evergreen",
+  "surface": "guardrails",
+  "type": "Concept",
+  "quote": "Guardrails (file allow-lists, secret scans, a second review agent) run before a human sees the diff.",
+  "id": "guardrails",
   "how": "alias"
  },
  {

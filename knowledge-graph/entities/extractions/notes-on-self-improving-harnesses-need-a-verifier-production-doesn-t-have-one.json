@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "605eb584244d1835",
+ "extracted_at": "2026-12-21T17:19:56-05:00",
+ "prompt_tokens": 1884,
+ "completion_tokens": 4214,
+ "reasoning_tokens": 3305,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 99.3,
+ "completion_tokens_all": 4214,
+ "entities": [
+  {
+   "name": "benchmark verifier",
+   "type": "Concept",
+   "quote": "research loops evaluate against a benchmark verifier"
+  },
+  {
+   "name": "ACE",
+   "type": "Method",
+   "quote": "(ACE, AHE, Self-Harness, the Darwin Gödel Machine)"
+  },
+  {
+   "name": "AHE",
+   "type": "Method",
+   "quote": "(ACE, AHE, Self-Harness, the Darwin Gödel Machine)"
+  },
+  {
+   "name": "Self-Harness",
+   "type": "Method",
+   "quote": "Self-Harness mines verifier-grounded failure patterns"
+  },
+  {
+   "name": "Darwin Gödel Machine",
+   "type": "Method",
+   "quote": "(ACE, AHE, Self-Harness, the Darwin Gödel Machine)"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "Terminal-Bench has pass/fail task checkers"
+  },
+  {
+   "name": "SWE-bench",
+   "type": "Dataset",
+   "quote": "SWE-bench has unit tests"
+  },
+  {
+   "name": "KernelBench",
+   "type": "Dataset",
+   "quote": "KernelBench has correctness-plus-speed"
+  },
+  {
+   "name": "Weng",
+   "type": "Person",
+   "quote": "Every self-improving harness in Weng's survey shares one load-bearing assumption"
+  },
+  {
+   "name": "post-deploy resolution rate",
+   "type": "Metric",
+   "quote": "The metric - post-deploy resolution rate, computed by deterministic code over new production stories"
+  },
+  {
+   "name": "SQL",
+   "type": "Tool",
+   "quote": "Aggregate claims - resolution rates, week-over-week deltas - are computed by SQL over those adjudicated stories"
+  }
+ ],
+ "relations": [],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "self-improving harness loop",
+    "type": "Concept",
+    "quote": "the self-improving-harness loop from the research literature"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "ACE",
+    "relation": "part_of",
+    "target": "self-improving harness loop",
+    "quote": "the self-improving-harness loop from the research literature (ACE, AHE, Self-Harness, the Darwin Gödel Machine)"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "AHE",
+    "relation": "part_of",
+    "target": "self-improving harness loop",
+    "quote": "the self-improving-harness loop from the research literature (ACE, AHE, Self-Harness, the Darwin Gödel Machine)"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Self-Harness",
+    "relation": "part_of",
+    "target": "self-improving harness loop",
+    "quote": "the self-improving-harness loop from the research literature (ACE, AHE, Self-Harness, the Darwin Gödel Machine)"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Darwin Gödel Machine",
+    "relation": "part_of",
+    "target": "self-improving harness loop",
+    "quote": "the self-improving-harness loop from the research literature (ACE, AHE, Self-Harness, the Darwin Gödel Machine)"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "self-improving harness loop",
+    "relation": "depends_on",
+    "target": "benchmark verifier",
+    "quote": "Selfship argues that the self-improving-harness loop from the research literature (ACE, AHE, Self-Harness, the Darwin Gödel Machine) cannot run as-is in production: research loops evaluate against a benchmark verifier"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

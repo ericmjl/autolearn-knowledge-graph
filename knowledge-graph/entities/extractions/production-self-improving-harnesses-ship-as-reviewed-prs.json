@@ -1,0 +1,100 @@
+{
+ "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f40d020f47f86b6b",
+ "extracted_at": "2026-12-21T17:20:10-05:00",
+ "prompt_tokens": 1402,
+ "completion_tokens": 5075,
+ "reasoning_tokens": 4393,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.0,
+ "completion_tokens_all": 5075,
+ "entities": [
+  {
+   "name": "self-improving harnesses",
+   "type": "Concept",
+   "quote": "Production self-improving harnesses ship as reviewed pull requests, not as benchmark mutations."
+  },
+  {
+   "name": "Selfship",
+   "type": "Organization",
+   "quote": "In the Selfship production source, the benchmark loop loses its verifier when the harness serves real users"
+  },
+  {
+   "name": "verifier",
+   "type": "Concept",
+   "quote": "In the Selfship production source, the benchmark loop loses its verifier when the harness serves real users"
+  },
+  {
+   "name": "user-level stories",
+   "type": "Concept",
+   "quote": "raw traces coalesce into user-level stories, a model adjudicates each story with quoted evidence, and SQL computes the aggregates."
+  },
+  {
+   "name": "SQL",
+   "type": "Tool",
+   "quote": "raw traces coalesce into user-level stories, a model adjudicates each story with quoted evidence, and SQL computes the aggregates."
+  },
+  {
+   "name": "resolution rate",
+   "type": "Metric",
+   "quote": "A post-deploy re-measurement of resolution rate decides whether the fix worked"
+  },
+  {
+   "name": "post-deploy re-measurement",
+   "type": "Concept",
+   "quote": "A post-deploy re-measurement of resolution rate decides whether the fix worked"
+  },
+  {
+   "name": "non-regression gate",
+   "type": "Concept",
+   "quote": "which pairs clustered failure mechanisms with a non-regression gate"
+  },
+  {
+   "name": "deterministic orchestration code",
+   "type": "Method",
+   "quote": "branch creation, commit, push, and PR creation belong to deterministic orchestration code"
+  },
+  {
+   "name": "PR creation",
+   "type": "Concept",
+   "quote": "branch creation, commit, push, and PR creation belong to deterministic orchestration code"
+  },
+  {
+   "name": "guardrails",
+   "type": "Concept",
+   "quote": "Guardrails (file allow-lists, secret scans, a second review agent) run before a human sees the diff."
+  }
+ ],
+ "relations": [
+  {
+   "source": "PR creation",
+   "relation": "part_of",
+   "target": "deterministic orchestration code",
+   "quote": "branch creation, commit, push, and PR creation belong to deterministic orchestration code",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states PR creation belongs to deterministic orchestration code."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "post-deploy re-measurement",
+   "relation": "measured_by",
+   "target": "resolution rate",
+   "quote": "A post-deploy re-measurement of resolution rate decides whether the fix worked",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote says resolution rate is re-measured, not that the re-measurement is measured by it."
+  }
+ ]
+}

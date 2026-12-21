@@ -52650,7 +52650,9 @@
   "self-improving-harness": {
    "name": "self-improving harness",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "self-improving harnesses"
+   ],
    "status": "auto"
   },
   "seeded-protocol": {
@@ -54330,6 +54332,72 @@
   "hh-rlhf": {
    "name": "hh-rlhf",
    "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "benchmark-verifier": {
+   "name": "benchmark verifier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "darwin-gödel-machine": {
+   "name": "Darwin Gödel Machine",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kernelbench": {
+   "name": "KernelBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weng": {
+   "name": "Weng",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "post-deploy-resolution-rate": {
+   "name": "post-deploy resolution rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sql": {
+   "name": "SQL",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selfship": {
+   "name": "Selfship",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "user-level-stories": {
+   "name": "user-level stories",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "post-deploy-re-measurement": {
+   "name": "post-deploy re-measurement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-orchestration-code": {
+   "name": "deterministic orchestration code",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pr-creation": {
+   "name": "PR creation",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -82337,6 +82405,26 @@
    "string": 0.667,
    "cosine": 0.888,
    "note": "probe-transfer-follows-map-geometry-not-validation-fit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Weng",
+   "b": "Wang",
+   "b_id": "wang",
+   "string": 0.75,
+   "cosine": 0.727,
+   "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "PR creation",
+   "b": "expert curation",
+   "b_id": "expert-curation",
+   "string": 0.769,
+   "cosine": 0.62,
+   "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
