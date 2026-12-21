@@ -1364,6 +1364,13 @@
   "publication": "arXiv.org",
   "date": "2026-04-20"
  },
+ "do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with": {
+  "title": "Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack",
+  "url": "https://arxiv.org/abs/2605.12673",
+  "authors": "Wang, Hao, Li, Hanchen, Mang, Qiuyang, Cheung, Alvin, Sen, Koushik, Song, Dawn",
+  "publication": "arXiv.org",
+  "date": "2026-05-12"
+ },
  "do-coding-agents-make-developers-faster-the-trials-metaroles": {
   "title": "Do Coding Agents Make Developers Faster? The Trials | MetaRoles",
   "url": "https://metaroles.ai/posts/coding-agents-developer-productivity",
