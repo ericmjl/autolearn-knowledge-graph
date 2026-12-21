@@ -12606,7 +12606,7 @@
   "type": "Concept",
   "quote": "the checkpoint layer preserves what continuity the summary would drop",
   "id": "checkpoint-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
@@ -12615,7 +12615,7 @@
   "type": "Concept",
   "quote": "while the instrument layer decides whether the boundary was clean",
   "id": "instrument-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
@@ -12624,7 +12624,7 @@
   "type": "Method",
   "quote": "Smart Compaction acts on both sides of the boundary",
   "id": "smart-compaction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
@@ -12633,7 +12633,7 @@
   "type": "Method",
   "quote": "auto-compact keeps the gist and drops the detail",
   "id": "auto-compact",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
@@ -12660,7 +12660,7 @@
   "type": "Method",
   "quote": "Ghost lexicon, behavioral footprint, and semantic embedding distance read what the agent emits after the boundary",
   "id": "behavioral-footprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
@@ -12678,7 +12678,7 @@
   "type": "Concept",
   "quote": "Shadow recovery telemetry fills the gap between them",
   "id": "shadow-recovery-telemetry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
@@ -12687,7 +12687,7 @@
   "type": "Metric",
   "quote": "turn the 41.9% operator-correction spike against a 17.7% baseline into a scored signal",
   "id": "operator-correction-spike",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "checkpoints-keep-the-session-whole-instruments-catch-drift",
@@ -12696,7 +12696,7 @@
   "type": "Method",
   "quote": "a progressive checkpoint of session state, active task, key decisions, recent errors, agent state, and open work",
   "id": "progressive-checkpoint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "choose-verifiers-by-decoupled-evidence-not-aggregate-recall",
@@ -17548,6 +17548,114 @@
   "quote": "position-swap orderings",
   "id": "position-swap-orderings",
   "how": "alias"
+ },
+ {
+  "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+  "kind": "evergreen",
+  "surface": "Cross-session memory decay",
+  "type": "Concept",
+  "quote": "Cross-session memory decay is an evidence-use failure, not a storage failure.",
+  "id": "cross-session-memory-decay",
+  "how": "new"
+ },
+ {
+  "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+  "kind": "evergreen",
+  "surface": "storage failure",
+  "type": "Concept",
+  "quote": "Cross-session memory decay is an evidence-use failure, not a storage failure.",
+  "id": "storage-failure",
+  "how": "new"
+ },
+ {
+  "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+  "kind": "evergreen",
+  "surface": "trajectory accuracy",
+  "type": "Metric",
+  "quote": "Qwen3.5-35B runs 49.0% fresh trajectory accuracy and 6.7% saturated, GPT-5-nano 38.4% to 6.5%",
+  "id": "trajectory-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+  "kind": "evergreen",
+  "surface": "Qwen3.5-35B",
+  "type": "Tool",
+  "quote": "Qwen3.5-35B runs 49.0% fresh trajectory accuracy and 6.7% saturated, GPT-5-nano 38.4% to 6.5%",
+  "id": "qwen3.5-35b",
+  "how": "new"
+ },
+ {
+  "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+  "kind": "evergreen",
+  "surface": "GPT-5-nano",
+  "type": "Tool",
+  "quote": "Qwen3.5-35B runs 49.0% fresh trajectory accuracy and 6.7% saturated, GPT-5-nano 38.4% to 6.5%",
+  "id": "gpt-5-nano",
+  "how": "alias"
+ },
+ {
+  "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+  "kind": "evergreen",
+  "surface": "HippoRAG-v2",
+  "type": "Tool",
+  "quote": "HippoRAG-v2 leads saturated current and earlier questions (45.4% and 50.9%) yet reaches only 13.4% on saturated trajectory questions, and Mem-T leads trajectory at 19.8%.",
+  "id": "hipporag2",
+  "how": "auto-merge string=0.90 cos=0.92"
+ },
+ {
+  "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+  "kind": "evergreen",
+  "surface": "Mem-T",
+  "type": "Tool",
+  "quote": "HippoRAG-v2 leads saturated current and earlier questions (45.4% and 50.9%) yet reaches only 13.4% on saturated trajectory questions, and Mem-T leads trajectory at 19.8%.",
+  "id": "mem-t",
+  "how": "new"
+ },
+ {
+  "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+  "kind": "evergreen",
+  "surface": "Mem0",
+  "type": "Tool",
+  "quote": "Mem0, AMem, and REMem abstain on 94.0% to 99.3% of boundary probes but resolve false-premise conflicts at only 14.6%, 20.1%, and 35.1%",
+  "id": "mem0",
+  "how": "alias"
+ },
+ {
+  "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+  "kind": "evergreen",
+  "surface": "AMem",
+  "type": "Tool",
+  "quote": "Mem0, AMem, and REMem abstain on 94.0% to 99.3% of boundary probes but resolve false-premise conflicts at only 14.6%, 20.1%, and 35.1%",
+  "id": "amem",
+  "how": "new"
+ },
+ {
+  "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+  "kind": "evergreen",
+  "surface": "REMem",
+  "type": "Tool",
+  "quote": "Mem0, AMem, and REMem abstain on 94.0% to 99.3% of boundary probes but resolve false-premise conflicts at only 14.6%, 20.1%, and 35.1%",
+  "id": "remem",
+  "how": "new"
+ },
+ {
+  "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+  "kind": "evergreen",
+  "surface": "Text-emb-3-small",
+  "type": "Tool",
+  "quote": "a simple Text-emb-3-small retriever reaches the gold session in 93.0% of cases",
+  "id": "text-emb-3-small",
+  "how": "new"
+ },
+ {
+  "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+  "kind": "evergreen",
+  "surface": "open-book oracle",
+  "type": "Method",
+  "quote": "the open-book oracle lifts all 13 systems to 80.4%-83.9%, a pooled 81.8-point recovery over the 0% baseline.",
+  "id": "open-book-oracle",
+  "how": "new"
  },
  {
   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
@@ -78102,6 +78210,186 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "MemTrace",
+  "type": "Paper",
+  "quote": "Notes on: MemTrace: Probing What Final Accuracy Misses in Long-Term Memory",
+  "id": "memtrace",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "Final Accuracy",
+  "type": "Metric",
+  "quote": "MemTrace: Probing What Final Accuracy Misses in Long-Term Memory",
+  "id": "final-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "Long-Term Memory",
+  "type": "Concept",
+  "quote": "MemTrace: Probing What Final Accuracy Misses in Long-Term Memory",
+  "id": "long-term-memory",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "knowledge point",
+  "type": "Concept",
+  "quote": "MemTrace recasts long-term memory evaluation around the knowledge point, a single typed user fact",
+  "id": "knowledge-point",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "memory age",
+  "type": "Concept",
+  "quote": "It probes each fact across memory age (sessions elapsed since first appearance)",
+  "id": "memory-age",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "question type",
+  "type": "Concept",
+  "quote": "question type (current, earlier, or trajectory of change)",
+  "id": "question-type",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "evidence condition",
+  "type": "Concept",
+  "quote": "evidence condition (present, missing, or contradicted by a false premise)",
+  "id": "evidence-condition",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "pooled accuracy",
+  "type": "Metric",
+  "quote": "systems with similar pooled accuracy fail differently",
+  "id": "pooled-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "trajectory questions",
+  "type": "Concept",
+  "quote": "trajectory questions expose the weakest behavior",
+  "id": "trajectory-questions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "evidence use",
+  "type": "Concept",
+  "quote": "the dominant bottleneck is evidence use rather than retrieval",
+  "id": "evidence-use",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "retrieval",
+  "type": "Concept",
+  "quote": "the dominant bottleneck is evidence use rather than retrieval",
+  "id": "retrieval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "13 memory-system configurations",
+  "type": "Dataset",
+  "quote": "evaluates 13 memory-system configurations across four paradigms",
+  "id": "13-memory-system-configurations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "four paradigms",
+  "type": "Concept",
+  "quote": "evaluates 13 memory-system configurations across four paradigms",
+  "id": "four-paradigms",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "false premise",
+  "type": "Concept",
+  "quote": "contradicted by a false premise",
+  "id": "false-premise",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "Open-book oracle",
+  "type": "Concept",
+  "quote": "**Open-book oracle recovers most failures.**",
+  "id": "open-book-oracle",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "gold evidence",
+  "type": "Concept",
+  "quote": "gold evidence supplied directly lifts oracle Gist to 80-85%",
+  "id": "gold-evidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "oracle Gist",
+  "type": "Tool",
+  "quote": "gold evidence supplied directly lifts oracle Gist to 80-85%",
+  "id": "oracle-gist",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "production baselines",
+  "type": "Concept",
+  "quote": "production baselines stay between 0% and 33.8%",
+  "id": "production-baselines",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "hard probes",
+  "type": "Dataset",
+  "quote": "On 120 hard probes, gold evidence supplied directly lifts oracle Gist to 80-85%",
+  "id": "hard-probes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+  "kind": "source-note",
+  "surface": "retriever-reached but unsolved probes",
+  "type": "Concept",
+  "quote": "on retriever-reached but unsolved probes, all 13 systems recover to 80.4%-83.9%",
+  "id": "retriever-reached-but-unsolved-probes",
+  "how": "new"
+ },
+ {
   "note": "notes-on-meta-harness-end-to-end-optimization-of-model-harnesses",
   "kind": "source-note",
   "surface": "Meta-Harness",
@@ -95199,7 +95487,7 @@
   "type": "Tool",
   "quote": "Token Optimizer records restore delivery, tool errors, unchanged re-reads, repeated failed calls and loop events",
   "id": "token-optimizer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-compaction-problem",
@@ -95208,7 +95496,7 @@
   "type": "Concept",
   "quote": "shadow-only recovery telemetry (restore delivery, tool errors, unchanged re-reads, repeated failed calls and loop events)",
   "id": "recovery-telemetry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-compaction-problem",
@@ -95226,7 +95514,7 @@
   "type": "Method",
   "quote": "checkpoint before, mode-aware PRESERVE/DROP at compaction, restore after",
   "id": "mode-aware-preserve-drop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-compaction-problem",
@@ -95235,7 +95523,7 @@
   "type": "Method",
   "quote": "Cold-resume-lean reopens a deep session lean instead of grinding or paying full price",
   "id": "cold-resume-lean",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-compaction-problem",
@@ -95244,7 +95532,7 @@
   "type": "Concept",
   "quote": "Compression and continuity are one feature, not two",
   "id": "compression-and-continuity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-compaction-problem",
@@ -95253,7 +95541,7 @@
   "type": "Concept",
   "quote": "Compaction re-sends structural overhead and restore plus re-sent overhead are separate costs",
   "id": "structural-overhead",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",

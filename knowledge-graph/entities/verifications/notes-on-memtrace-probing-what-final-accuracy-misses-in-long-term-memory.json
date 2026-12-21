@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1113,
+ "completion_tokens": 714,
+ "reasoning_tokens": 450,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.6,
+ "completion_tokens_all": 714,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MemTrace",
+   "relation": "uses",
+   "target": "knowledge point",
+   "verdict": "supported",
+   "reason": "Quote says MemTrace recasts evaluation around the knowledge point."
+  },
+  {
+   "id": 1,
+   "source": "MemTrace",
+   "relation": "uses",
+   "target": "memory age",
+   "verdict": "supported",
+   "reason": "Quote says MemTrace probes each fact across memory age."
+  },
+  {
+   "id": 2,
+   "source": "MemTrace",
+   "relation": "uses",
+   "target": "question type",
+   "verdict": "supported",
+   "reason": "Quote says MemTrace probes each fact across question type."
+  },
+  {
+   "id": 3,
+   "source": "evidence use",
+   "relation": "contrasts_with",
+   "target": "retrieval",
+   "verdict": "supported",
+   "reason": "Quote contrasts evidence use with retrieval as bottleneck."
+  },
+  {
+   "id": 4,
+   "source": "oracle Gist",
+   "relation": "uses",
+   "target": "gold evidence",
+   "verdict": "supported",
+   "reason": "Quote says gold evidence is supplied directly to oracle Gist."
+  },
+  {
+   "id": 5,
+   "source": "oracle Gist",
+   "relation": "contrasts_with",
+   "target": "production baselines",
+   "verdict": "supported",
+   "reason": "Quote sets oracle Gist against production baselines."
+  },
+  {
+   "id": 6,
+   "source": "oracle Gist",
+   "relation": "evaluated_on",
+   "target": "hard probes",
+   "verdict": "supported",
+   "reason": "Quote places oracle Gist on 120 hard probes."
+  }
+ ]
+}

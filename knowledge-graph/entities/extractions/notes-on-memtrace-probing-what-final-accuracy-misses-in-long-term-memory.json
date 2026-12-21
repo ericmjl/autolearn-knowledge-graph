@@ -1,0 +1,195 @@
+{
+ "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "d015f0923e0fb763",
+ "extracted_at": "2026-12-21T00:33:18-05:00",
+ "seconds": 924.3,
+ "chunks": 4,
+ "chunk_errors": [
+  {
+   "chunk": 2,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 30713,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "MemTrace",
+   "type": "Paper",
+   "quote": "Notes on: MemTrace: Probing What Final Accuracy Misses in Long-Term Memory"
+  },
+  {
+   "name": "Final Accuracy",
+   "type": "Metric",
+   "quote": "MemTrace: Probing What Final Accuracy Misses in Long-Term Memory"
+  },
+  {
+   "name": "Long-Term Memory",
+   "type": "Concept",
+   "quote": "MemTrace: Probing What Final Accuracy Misses in Long-Term Memory"
+  },
+  {
+   "name": "knowledge point",
+   "type": "Concept",
+   "quote": "MemTrace recasts long-term memory evaluation around the knowledge point, a single typed user fact"
+  },
+  {
+   "name": "memory age",
+   "type": "Concept",
+   "quote": "It probes each fact across memory age (sessions elapsed since first appearance)"
+  },
+  {
+   "name": "question type",
+   "type": "Concept",
+   "quote": "question type (current, earlier, or trajectory of change)"
+  },
+  {
+   "name": "evidence condition",
+   "type": "Concept",
+   "quote": "evidence condition (present, missing, or contradicted by a false premise)"
+  },
+  {
+   "name": "pooled accuracy",
+   "type": "Metric",
+   "quote": "systems with similar pooled accuracy fail differently"
+  },
+  {
+   "name": "trajectory questions",
+   "type": "Concept",
+   "quote": "trajectory questions expose the weakest behavior"
+  },
+  {
+   "name": "evidence use",
+   "type": "Concept",
+   "quote": "the dominant bottleneck is evidence use rather than retrieval"
+  },
+  {
+   "name": "retrieval",
+   "type": "Concept",
+   "quote": "the dominant bottleneck is evidence use rather than retrieval"
+  },
+  {
+   "name": "13 memory-system configurations",
+   "type": "Dataset",
+   "quote": "evaluates 13 memory-system configurations across four paradigms"
+  },
+  {
+   "name": "four paradigms",
+   "type": "Concept",
+   "quote": "evaluates 13 memory-system configurations across four paradigms"
+  },
+  {
+   "name": "false premise",
+   "type": "Concept",
+   "quote": "contradicted by a false premise"
+  },
+  {
+   "name": "Open-book oracle",
+   "type": "Concept",
+   "quote": "**Open-book oracle recovers most failures.**"
+  },
+  {
+   "name": "gold evidence",
+   "type": "Concept",
+   "quote": "gold evidence supplied directly lifts oracle Gist to 80-85%"
+  },
+  {
+   "name": "oracle Gist",
+   "type": "Tool",
+   "quote": "gold evidence supplied directly lifts oracle Gist to 80-85%"
+  },
+  {
+   "name": "production baselines",
+   "type": "Concept",
+   "quote": "production baselines stay between 0% and 33.8%"
+  },
+  {
+   "name": "hard probes",
+   "type": "Dataset",
+   "quote": "On 120 hard probes, gold evidence supplied directly lifts oracle Gist to 80-85%"
+  },
+  {
+   "name": "retriever-reached but unsolved probes",
+   "type": "Concept",
+   "quote": "on retriever-reached but unsolved probes, all 13 systems recover to 80.4%-83.9%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MemTrace",
+   "relation": "uses",
+   "target": "knowledge point",
+   "quote": "MemTrace recasts long-term memory evaluation around the knowledge point, a single typed user fact",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MemTrace recasts evaluation around the knowledge point.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MemTrace",
+   "relation": "uses",
+   "target": "memory age",
+   "quote": "MemTrace recasts long-term memory evaluation around the knowledge point, a single typed user fact, instead of pooling question rows. It probes each fact across memory age",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MemTrace probes each fact across memory age.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MemTrace",
+   "relation": "uses",
+   "target": "question type",
+   "quote": "MemTrace recasts long-term memory evaluation around the knowledge point, a single typed user fact, instead of pooling question rows. It probes each fact across memory age (sessions elapsed since first appearance), question type",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MemTrace probes each fact across question type.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "evidence use",
+   "relation": "contrasts_with",
+   "target": "retrieval",
+   "quote": "the dominant bottleneck is evidence use rather than retrieval",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts evidence use with retrieval as bottleneck."
+  },
+  {
+   "source": "oracle Gist",
+   "relation": "uses",
+   "target": "gold evidence",
+   "quote": "gold evidence supplied directly lifts oracle Gist to 80-85%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says gold evidence is supplied directly to oracle Gist.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "oracle Gist",
+   "relation": "contrasts_with",
+   "target": "production baselines",
+   "quote": "lifts oracle Gist to 80-85% while production baselines stay between 0% and 33.8%",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets oracle Gist against production baselines."
+  },
+  {
+   "source": "oracle Gist",
+   "relation": "evaluated_on",
+   "target": "hard probes",
+   "quote": "On 120 hard probes, gold evidence supplied directly lifts oracle Gist to 80-85%",
+   "verifier": "supported",
+   "verifier_reason": "Quote places oracle Gist on 120 hard probes."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 21,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

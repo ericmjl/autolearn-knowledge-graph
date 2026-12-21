@@ -1,0 +1,118 @@
+{
+ "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "5135573918521321",
+ "extracted_at": "2026-12-21T00:28:31-05:00",
+ "seconds": 642.7,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5901,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Cross-session memory decay",
+   "type": "Concept",
+   "quote": "Cross-session memory decay is an evidence-use failure, not a storage failure."
+  },
+  {
+   "name": "storage failure",
+   "type": "Concept",
+   "quote": "Cross-session memory decay is an evidence-use failure, not a storage failure."
+  },
+  {
+   "name": "trajectory accuracy",
+   "type": "Metric",
+   "quote": "Qwen3.5-35B runs 49.0% fresh trajectory accuracy and 6.7% saturated, GPT-5-nano 38.4% to 6.5%"
+  },
+  {
+   "name": "Qwen3.5-35B",
+   "type": "Tool",
+   "quote": "Qwen3.5-35B runs 49.0% fresh trajectory accuracy and 6.7% saturated, GPT-5-nano 38.4% to 6.5%"
+  },
+  {
+   "name": "GPT-5-nano",
+   "type": "Tool",
+   "quote": "Qwen3.5-35B runs 49.0% fresh trajectory accuracy and 6.7% saturated, GPT-5-nano 38.4% to 6.5%"
+  },
+  {
+   "name": "HippoRAG-v2",
+   "type": "Tool",
+   "quote": "HippoRAG-v2 leads saturated current and earlier questions (45.4% and 50.9%) yet reaches only 13.4% on saturated trajectory questions, and Mem-T leads trajectory at 19.8%."
+  },
+  {
+   "name": "Mem-T",
+   "type": "Tool",
+   "quote": "HippoRAG-v2 leads saturated current and earlier questions (45.4% and 50.9%) yet reaches only 13.4% on saturated trajectory questions, and Mem-T leads trajectory at 19.8%."
+  },
+  {
+   "name": "Mem0",
+   "type": "Tool",
+   "quote": "Mem0, AMem, and REMem abstain on 94.0% to 99.3% of boundary probes but resolve false-premise conflicts at only 14.6%, 20.1%, and 35.1%"
+  },
+  {
+   "name": "AMem",
+   "type": "Tool",
+   "quote": "Mem0, AMem, and REMem abstain on 94.0% to 99.3% of boundary probes but resolve false-premise conflicts at only 14.6%, 20.1%, and 35.1%"
+  },
+  {
+   "name": "REMem",
+   "type": "Tool",
+   "quote": "Mem0, AMem, and REMem abstain on 94.0% to 99.3% of boundary probes but resolve false-premise conflicts at only 14.6%, 20.1%, and 35.1%"
+  },
+  {
+   "name": "Text-emb-3-small",
+   "type": "Tool",
+   "quote": "a simple Text-emb-3-small retriever reaches the gold session in 93.0% of cases"
+  },
+  {
+   "name": "open-book oracle",
+   "type": "Method",
+   "quote": "the open-book oracle lifts all 13 systems to 80.4%-83.9%, a pooled 81.8-point recovery over the 0% baseline."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Cross-session memory decay",
+   "relation": "contrasts_with",
+   "target": "storage failure",
+   "quote": "Cross-session memory decay is an evidence-use failure, not a storage failure.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts memory decay with storage failure."
+  },
+  {
+   "source": "Qwen3.5-35B",
+   "relation": "measured_by",
+   "target": "trajectory accuracy",
+   "quote": "Qwen3.5-35B runs 49.0% fresh trajectory accuracy and 6.7% saturated, GPT-5-nano 38.4% to 6.5%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Qwen3.5-35B trajectory accuracy scores."
+  },
+  {
+   "source": "GPT-5-nano",
+   "relation": "measured_by",
+   "target": "trajectory accuracy",
+   "quote": "Qwen3.5-35B runs 49.0% fresh trajectory accuracy and 6.7% saturated, GPT-5-nano 38.4% to 6.5%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5-nano trajectory accuracy scores."
+  },
+  {
+   "source": "HippoRAG-v2",
+   "relation": "contrasts_with",
+   "target": "Mem-T",
+   "quote": "HippoRAG-v2 leads saturated current and earlier questions (45.4% and 50.9%) yet reaches only 13.4% on saturated trajectory questions, and Mem-T leads trajectory at 19.8%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets HippoRAG-v2 and Mem-T against each other on trajectory."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

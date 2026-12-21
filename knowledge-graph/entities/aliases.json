@@ -36151,7 +36151,9 @@
   "hipporag2": {
    "name": "HippoRAG2",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "HippoRAG-v2"
+   ],
    "status": "auto"
   },
   "learned-gate": {
@@ -53076,6 +53078,162 @@
   },
   "structural-overhead": {
    "name": "structural overhead",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-session-memory-decay": {
+   "name": "Cross-session memory decay",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "storage-failure": {
+   "name": "storage failure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trajectory-accuracy": {
+   "name": "trajectory accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3.5-35b": {
+   "name": "Qwen3.5-35B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mem-t": {
+   "name": "Mem-T",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "amem": {
+   "name": "AMem",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "remem": {
+   "name": "REMem",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "text-emb-3-small": {
+   "name": "Text-emb-3-small",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "open-book-oracle": {
+   "name": "open-book oracle",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "memtrace": {
+   "name": "MemTrace",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "final-accuracy": {
+   "name": "Final Accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "long-term-memory": {
+   "name": "Long-Term Memory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "knowledge-point": {
+   "name": "knowledge point",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "memory-age": {
+   "name": "memory age",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "question-type": {
+   "name": "question type",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-condition": {
+   "name": "evidence condition",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pooled-accuracy": {
+   "name": "pooled accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trajectory-questions": {
+   "name": "trajectory questions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-use": {
+   "name": "evidence use",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "13-memory-system-configurations": {
+   "name": "13 memory-system configurations",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-paradigms": {
+   "name": "four paradigms",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gold-evidence": {
+   "name": "gold evidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "oracle-gist": {
+   "name": "oracle Gist",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-baselines": {
+   "name": "production baselines",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-probes": {
+   "name": "hard probes",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retriever-reached-but-unsolved-probes": {
+   "name": "retriever-reached but unsolved probes",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -80284,6 +80442,146 @@
    "string": 0.769,
    "cosine": 0.769,
    "note": "notes-on-the-compaction-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "storage failure",
+   "b": "retryable failures",
+   "b_id": "retryable-failures",
+   "string": 0.75,
+   "cosine": 0.708,
+   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "trajectory accuracy",
+   "b": "transfer accuracy",
+   "b_id": "transfer-accuracy",
+   "string": 0.778,
+   "cosine": 0.788,
+   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3.5-35B",
+   "b": "Qwen3.5-4B",
+   "b_id": "qwen3.5-4b",
+   "string": 0.857,
+   "cosine": 0.909,
+   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AMem",
+   "b": "alem",
+   "b_id": "alem",
+   "string": 0.75,
+   "cosine": 0.766,
+   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Text-emb-3-small",
+   "b": "text-embedding-3-small",
+   "b_id": "text-embedding-3-small",
+   "string": 0.842,
+   "cosine": 0.849,
+   "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Final Accuracy",
+   "b": "final mean accuracy",
+   "b_id": "final-mean-accuracy",
+   "string": 0.848,
+   "cosine": 0.925,
+   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Long-Term Memory",
+   "b": "long-term records",
+   "b_id": "long-term-records",
+   "string": 0.812,
+   "cosine": 0.849,
+   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "memory age",
+   "b": "Memory",
+   "b_id": "memory",
+   "string": 0.75,
+   "cosine": 0.838,
+   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "question type",
+   "b": "four question types",
+   "b_id": "four-question-types",
+   "string": 0.839,
+   "cosine": 0.858,
+   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pooled accuracy",
+   "b": "pooled AUROC",
+   "b_id": "pooled-auroc",
+   "string": 0.815,
+   "cosine": 0.725,
+   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "trajectory questions",
+   "b": "trajectory evaluation",
+   "b_id": "trajectory-evaluation",
+   "string": 0.8,
+   "cosine": 0.848,
+   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evidence use",
+   "b": "Evidence",
+   "b_id": "evidence",
+   "string": 0.8,
+   "cosine": 0.878,
+   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "gold evidence",
+   "b": "decoupled evidence",
+   "b_id": "decoupled-evidence",
+   "string": 0.774,
+   "cosine": 0.743,
+   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "production baselines",
+   "b": "production sampling",
+   "b_id": "production-sampling",
+   "string": 0.789,
+   "cosine": 0.789,
+   "note": "notes-on-memtrace-probing-what-final-accuracy-misses-in-long-term-memory",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

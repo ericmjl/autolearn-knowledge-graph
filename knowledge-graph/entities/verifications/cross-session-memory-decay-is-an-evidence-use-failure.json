@@ -1,0 +1,46 @@
+{
+ "note": "cross-session-memory-decay-is-an-evidence-use-failure",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1056,
+ "completion_tokens": 615,
+ "reasoning_tokens": 453,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.4,
+ "completion_tokens_all": 615,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Cross-session memory decay",
+   "relation": "contrasts_with",
+   "target": "storage failure",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts memory decay with storage failure."
+  },
+  {
+   "id": 1,
+   "source": "Qwen3.5-35B",
+   "relation": "measured_by",
+   "target": "trajectory accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports Qwen3.5-35B trajectory accuracy scores."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5-nano",
+   "relation": "measured_by",
+   "target": "trajectory accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5-nano trajectory accuracy scores."
+  },
+  {
+   "id": 3,
+   "source": "HippoRAG-v2",
+   "relation": "contrasts_with",
+   "target": "Mem-T",
+   "verdict": "supported",
+   "reason": "Quote sets HippoRAG-v2 and Mem-T against each other on trajectory."
+  }
+ ]
+}
