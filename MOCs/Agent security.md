@@ -116,6 +116,7 @@
 - [[notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming|Screwtape: Adversarial Transcript Editing for Monitor Red-Teaming]]
 - [[notes-on-sandbox-session-timeouts-and-cleanup-policies|Sandbox Session Timeouts and Cleanup Policies]]
 - [[notes-on-the-myth-of-opaque-ai-reasoning-tokens|The Myth of Opaque AI Reasoning Tokens]]
+- [[notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure|Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure]]
 
 ## Notes
 

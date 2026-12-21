@@ -38923,6 +38923,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/production-self-improving-harnesses-ship-as-reviewed-prs.md"
+    },
+    {
+      "id": "raw-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+      "type": "RawArticle",
+      "label": "Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure",
+      "title": "Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure",
+      "url": "https://arxiv.org/html/2609.30217",
+      "hash_sha256": "7aefaaf8d6b32155",
+      "fetched_at": "2026-12-21T23:01:59Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/instrumental-monitor-evasion-emerges-under-ordinary-task-pressure.md",
+      "created_at": "2026-12-21T23:15:33Z"
+    },
+    {
+      "id": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+      "type": "SourceNote",
+      "label": "Notes on: Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure",
+      "title": "Notes on: Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure",
+      "raw": "instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+      "url": "https://arxiv.org/html/2609.30217",
+      "created_at": "2026-12-21T23:03:13Z",
+      "updated_at": "2026-12-21T23:03:13Z",
+      "path": "source-notes/notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure.md"
+    },
+    {
+      "id": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+      "type": "EvergreenNote",
+      "label": "Runtime blocks close the calibration loop, or persistence bypasses the bar",
+      "title": "Runtime blocks close the calibration loop, or persistence bypasses the bar",
+      "slug": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+      "inputs": [
+        "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+        "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.30217",
+        "https://arxiv.org/abs/2505.03574",
+        "https://www.uber.com/re/en/blog/securing-ai-agents/",
+        "https://eugeneyan.com/writing/evals/",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-21T23:12:08Z",
+      "updated_at": "2026-12-21T23:12:08Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar.md"
     }
   ],
   "edges": [
@@ -59271,6 +59321,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-verification-as-an-architectural-layer-for-llm-agents",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-self-improving-harnesses-ship-as-reviewed-prs",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -60849,6 +60983,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-inspect-cyber",
       "target": "raw-inspect-cyber"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+      "target": "raw-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure"
     },
     {
       "type": "SUMMARIZES",
@@ -69831,6 +69970,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+      "target": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+      "target": "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling",
       "target": "notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof"
     },
@@ -71875,85 +72024,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
-      "target": "agent-never",
+      "source": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+      "target": "production-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
-      "target": "unit-tests",
+      "source": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
-      "target": "tool-errors",
+      "source": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
-      "target": "agent-never",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-verification-as-an-architectural-layer-for-llm-agents",
-      "target": "agent-never",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
-      "target": "agent-never",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
-      "target": "agent-never",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
-      "target": "agent-never",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-self-improving-harnesses-ship-as-reviewed-prs",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
-      "target": "agent-never",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
-      "target": "agent-never",
+      "source": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+      "target": "precision-recall",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -367,6 +367,7 @@
 - [[judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem|Judge variance is a named-component budget problem, not a temperature problem]]
 - [[probe-transfer-follows-map-geometry-not-validation-fit|Probe transfer follows map geometry, not validation fit]]
 - [[production-self-improving-harnesses-ship-as-reviewed-prs|Production self-improving harnesses ship as reviewed PRs]]
+- [[runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar|Runtime blocks close the calibration loop, or persistence bypasses the bar]]
 
 ## Open questions
 
