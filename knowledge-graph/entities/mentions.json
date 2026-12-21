@@ -2421,6 +2421,132 @@
   "how": "alias"
  },
  {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "Length-control",
+  "type": "Method",
+  "quote": "Length-control after the fact is the correction with the strongest published backing, lifting Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98.",
+  "id": "length-control",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "Spearman correlation",
+  "type": "Metric",
+  "quote": "lifting Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98",
+  "id": "spearman-correlation",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "LMSYS Chatbot Arena",
+  "type": "Dataset",
+  "quote": "lifting Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98",
+  "id": "lmsys-chatbot-arena",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "Style formatting",
+  "type": "Concept",
+  "quote": "Style formatting is the largest measured bias, 0.10 to 0.76 across models, above position bias for every judge, so a plain-versus-formatted pass is mandatory.",
+  "id": "style-formatting",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "Position bias",
+  "type": "Concept",
+  "quote": "Position bias is the cheapest test to run: show the judge the same pair in both orders and keep only the verdicts that hold both ways.",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "Self-preference",
+  "type": "Concept",
+  "quote": "Self-preference is the bias at the center of the self-label note: the judge's own label and the label of the answer's originator, not the quality of the text, decide what the judge likes.",
+  "id": "self-preference",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "jury of different-family judges",
+  "type": "Method",
+  "quote": "use a jury of different-family judges so no single model's self-preference decides the outcome.",
+  "id": "jury-of-different-family-judges",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "corrected ranking",
+  "type": "Concept",
+  "quote": "A corrected ranking should be reported with a bootstrap interval over items and runs",
+  "id": "corrected-ranking",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "bootstrap interval",
+  "type": "Metric",
+  "quote": "A corrected ranking should be reported with a bootstrap interval over items and runs",
+  "id": "bootstrap-interval",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "GPT-4 rated its own answers 10% higher and Claude-v1 25% higher",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "Claude-v1",
+  "type": "Tool",
+  "quote": "GPT-4 rated its own answers 10% higher and Claude-v1 25% higher",
+  "id": "claude-v1",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "order swap",
+  "type": "Method",
+  "quote": "a pairwise judgment should survive an order swap, and on close pairs a length match and an identity mask, before it is allowed to gate anything.",
+  "id": "order-swap",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "LLM-as-a-judge bias, and the tests that catch it | LatentEval",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+  "kind": "evergreen",
+  "surface": "LatentEval",
+  "type": "Tool",
+  "quote": "LLM-as-a-judge bias, and the tests that catch it | LatentEval",
+  "id": "latenteval",
+  "how": "alias"
+ },
+ {
   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
   "kind": "evergreen",
   "surface": "leaky harness",
@@ -4794,7 +4920,7 @@
   "type": "Concept",
   "quote": "A stale holdout is invisible until a monthly refresh re-anchors it",
   "id": "stale-holdout",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
@@ -4821,7 +4947,7 @@
   "type": "Dataset",
   "quote": "Context precision (the fraction of retrieved chunks that are relevant; eight chunks with three relevant gives 0.375) and recall (the fraction of relevant documents appearing anywhere in the retrieved set) run against a labeled set of 50 to 100 queries",
   "id": "labeled-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
@@ -4866,7 +4992,7 @@
   "type": "Dataset",
   "quote": "Refresh at least 20% of the golden set monthly from production queries that carried low user satisfaction or support escalations",
   "id": "production-queries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
@@ -4884,7 +5010,7 @@
   "type": "Concept",
   "quote": "the divergence that matters is faithfulness stable on the eval set while dropping on the production sample, which is query distribution shift talking",
   "id": "query-distribution-shift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
@@ -4893,7 +5019,7 @@
   "type": "Dataset",
   "quote": "the divergence that matters is faithfulness stable on the eval set while dropping on the production sample, which is query distribution shift talking",
   "id": "production-sample",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
@@ -67605,7 +67731,7 @@
   "type": "Concept",
   "quote": "separate retrieval failures, context-window dilution, generation hallucinations, and stale holdout sets from one another",
   "id": "generation-hallucinations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
@@ -67614,7 +67740,7 @@
   "type": "Concept",
   "quote": "separate retrieval failures, context-window dilution, generation hallucinations, and stale holdout sets from one another",
   "id": "stale-holdout-sets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
@@ -67632,7 +67758,7 @@
   "type": "Organization",
   "quote": "How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders",
   "id": "10decoders",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
@@ -67641,7 +67767,7 @@
   "type": "Paper",
   "quote": "How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders",
   "id": "how-to-evaluate-your-enterprise-rag-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
@@ -72744,6 +72870,96 @@
   "type": "Concept",
   "quote": "Failed sessions, escalations, and anomalous trajectory lengths become new regression tasks",
   "id": "regression-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+  "kind": "source-note",
+  "surface": "LatentEval",
+  "type": "Organization",
+  "quote": "LatentEval maps each documented LLM-judge bias to a detection test and a matching correction",
+  "id": "latenteval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+  "kind": "source-note",
+  "surface": "LLM-judge",
+  "type": "Concept",
+  "quote": "LatentEval maps each documented LLM-judge bias to a detection test and a matching correction",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+  "kind": "source-note",
+  "surface": "position bias",
+  "type": "Concept",
+  "quote": "Position bias is the base case: swap the order and keep only consistent verdicts.",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+  "kind": "source-note",
+  "surface": "style bias",
+  "type": "Concept",
+  "quote": "Style bias runs 0.10 to 0.76 across models, favoring markdown over plain prose, and exceeds position bias for every judge measured.",
+  "id": "style-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+  "kind": "source-note",
+  "surface": "self-preference bias",
+  "type": "Concept",
+  "quote": "Self-preference bias is correctable by design, not by magnitude debate.",
+  "id": "self-preference-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+  "kind": "source-note",
+  "surface": "identity-masking",
+  "type": "Method",
+  "quote": "the correction is identity-masking plus a cross-family judge or jury",
+  "id": "identity-masking",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+  "kind": "source-note",
+  "surface": "AlpacaEval",
+  "type": "Dataset",
+  "quote": "AlpacaEval's length-controlled variant lifted Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98.",
+  "id": "alpacaeval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+  "kind": "source-note",
+  "surface": "LMSYS Chatbot Arena",
+  "type": "Dataset",
+  "quote": "AlpacaEval's length-controlled variant lifted Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98.",
+  "id": "lmsys-chatbot-arena",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+  "kind": "source-note",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "GPT-4 held up on more than 60% of order-swapped pairs while weaker judges flipped far more often.",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+  "kind": "source-note",
+  "surface": "Spearman correlation",
+  "type": "Metric",
+  "quote": "AlpacaEval's length-controlled variant lifted Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98.",
+  "id": "spearman-correlation",
   "how": "alias"
  },
  {

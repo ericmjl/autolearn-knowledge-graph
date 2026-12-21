@@ -1,0 +1,54 @@
+{
+ "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1076,
+ "completion_tokens": 910,
+ "reasoning_tokens": 709,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.4,
+ "completion_tokens_all": 910,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Length-control",
+   "relation": "evaluated_on",
+   "target": "LMSYS Chatbot Arena",
+   "verdict": "supported",
+   "reason": "Quote ties length-control to Spearman correlation with LMSYS Chatbot Arena."
+  },
+  {
+   "id": 1,
+   "source": "Length-control",
+   "relation": "measured_by",
+   "target": "Spearman correlation",
+   "verdict": "supported",
+   "reason": "Quote explicitly says length-control lifts Spearman correlation."
+  },
+  {
+   "id": 2,
+   "source": "Style formatting",
+   "relation": "contrasts_with",
+   "target": "Position bias",
+   "verdict": "supported",
+   "reason": "Quote contrasts style formatting with position bias as competing biases."
+  },
+  {
+   "id": 3,
+   "source": "jury of different-family judges",
+   "relation": "contrasts_with",
+   "target": "Self-preference",
+   "verdict": "supported",
+   "reason": "Quote sets jury of judges against single-model self-preference."
+  },
+  {
+   "id": 4,
+   "source": "corrected ranking",
+   "relation": "uses",
+   "target": "bootstrap interval",
+   "verdict": "supported",
+   "reason": "Quote says corrected ranking should be reported with bootstrap interval."
+  }
+ ]
+}

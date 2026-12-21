@@ -53620,6 +53620,54 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "length-control": {
+   "name": "Length-control",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lmsys-chatbot-arena": {
+   "name": "LMSYS Chatbot Arena",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "style-formatting": {
+   "name": "Style formatting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jury-of-different-family-judges": {
+   "name": "jury of different-family judges",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "corrected-ranking": {
+   "name": "corrected ranking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bootstrap-interval": {
+   "name": "bootstrap interval",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "order-swap": {
+   "name": "order swap",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "identity-masking": {
+   "name": "identity-masking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -81215,6 +81263,56 @@
    "string": 0.867,
    "cosine": 0.915,
    "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Length-control",
+   "b": "length-controlled pairs",
+   "b_id": "length-controlled-pairs",
+   "string": 0.778,
+   "cosine": 0.842,
+   "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LMSYS Chatbot Arena",
+   "b": "Chatbot Arena",
+   "b_id": "chatbot-arena",
+   "string": 0.812,
+   "cosine": 0.878,
+   "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "jury of different-family judges",
+   "b": "rotated different-family judges",
+   "b_id": "rotated-different-family-judges",
+   "string": 0.833,
+   "cosine": 0.826,
+   "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "corrected ranking",
+   "b": "Corrective RAG",
+   "b_id": "corrective-rag",
+   "string": 0.774,
+   "cosine": 0.681,
+   "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "identity-masking",
+   "b": "credential masking",
+   "b_id": "credential-masking",
+   "string": 0.765,
+   "cosine": 0.804,
+   "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

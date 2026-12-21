@@ -1,0 +1,138 @@
+{
+ "note": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "ae24ce95f629f117",
+ "extracted_at": "2026-12-21T09:25:46-05:00",
+ "seconds": 467.7,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 6003,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Length-control",
+   "type": "Method",
+   "quote": "Length-control after the fact is the correction with the strongest published backing, lifting Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98."
+  },
+  {
+   "name": "Spearman correlation",
+   "type": "Metric",
+   "quote": "lifting Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98"
+  },
+  {
+   "name": "LMSYS Chatbot Arena",
+   "type": "Dataset",
+   "quote": "lifting Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98"
+  },
+  {
+   "name": "Style formatting",
+   "type": "Concept",
+   "quote": "Style formatting is the largest measured bias, 0.10 to 0.76 across models, above position bias for every judge, so a plain-versus-formatted pass is mandatory."
+  },
+  {
+   "name": "Position bias",
+   "type": "Concept",
+   "quote": "Position bias is the cheapest test to run: show the judge the same pair in both orders and keep only the verdicts that hold both ways."
+  },
+  {
+   "name": "Self-preference",
+   "type": "Concept",
+   "quote": "Self-preference is the bias at the center of the self-label note: the judge's own label and the label of the answer's originator, not the quality of the text, decide what the judge likes."
+  },
+  {
+   "name": "jury of different-family judges",
+   "type": "Method",
+   "quote": "use a jury of different-family judges so no single model's self-preference decides the outcome."
+  },
+  {
+   "name": "corrected ranking",
+   "type": "Concept",
+   "quote": "A corrected ranking should be reported with a bootstrap interval over items and runs"
+  },
+  {
+   "name": "bootstrap interval",
+   "type": "Metric",
+   "quote": "A corrected ranking should be reported with a bootstrap interval over items and runs"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "GPT-4 rated its own answers 10% higher and Claude-v1 25% higher"
+  },
+  {
+   "name": "Claude-v1",
+   "type": "Tool",
+   "quote": "GPT-4 rated its own answers 10% higher and Claude-v1 25% higher"
+  },
+  {
+   "name": "order swap",
+   "type": "Method",
+   "quote": "a pairwise judgment should survive an order swap, and on close pairs a length match and an identity mask, before it is allowed to gate anything."
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "LLM-as-a-judge bias, and the tests that catch it | LatentEval"
+  },
+  {
+   "name": "LatentEval",
+   "type": "Tool",
+   "quote": "LLM-as-a-judge bias, and the tests that catch it | LatentEval"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Length-control",
+   "relation": "evaluated_on",
+   "target": "LMSYS Chatbot Arena",
+   "quote": "Length-control after the fact is the correction with the strongest published backing, lifting Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties length-control to Spearman correlation with LMSYS Chatbot Arena."
+  },
+  {
+   "source": "Length-control",
+   "relation": "measured_by",
+   "target": "Spearman correlation",
+   "quote": "Length-control after the fact is the correction with the strongest published backing, lifting Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says length-control lifts Spearman correlation."
+  },
+  {
+   "source": "Style formatting",
+   "relation": "contrasts_with",
+   "target": "Position bias",
+   "quote": "Style formatting is the largest measured bias, 0.10 to 0.76 across models, above position bias for every judge, so a plain-versus-formatted pass is mandatory.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts style formatting with position bias as competing biases."
+  },
+  {
+   "source": "jury of different-family judges",
+   "relation": "contrasts_with",
+   "target": "Self-preference",
+   "quote": "use a jury of different-family judges so no single model's self-preference decides the outcome.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets jury of judges against single-model self-preference."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 14,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "corrected ranking",
+   "relation": "uses",
+   "target": "bootstrap interval",
+   "quote": "A corrected ranking should be reported with a bootstrap interval over items and runs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says corrected ranking should be reported with bootstrap interval.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

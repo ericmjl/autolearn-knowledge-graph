@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1006,
+ "completion_tokens": 772,
+ "reasoning_tokens": 643,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.2,
+ "completion_tokens_all": 772,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "self-preference bias",
+   "relation": "uses",
+   "target": "identity-masking",
+   "verdict": "supported",
+   "reason": "Quote says the correction for self-preference bias is identity-masking."
+  },
+  {
+   "id": 1,
+   "source": "AlpacaEval",
+   "relation": "measured_by",
+   "target": "Spearman correlation",
+   "verdict": "supported",
+   "reason": "Quote reports AlpacaEval's Spearman correlation with LMSYS Chatbot Arena."
+  },
+  {
+   "id": 2,
+   "source": "style bias",
+   "relation": "contrasts_with",
+   "target": "position bias",
+   "verdict": "supported",
+   "reason": "Quote directly compares style bias against position bias."
+  }
+ ]
+}
