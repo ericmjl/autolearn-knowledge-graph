@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 899,
+ "completion_tokens": 518,
+ "reasoning_tokens": 419,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.2,
+ "completion_tokens_all": 518,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "BenchJack",
+   "relation": "measured_by",
+   "target": "hack rate",
+   "verdict": "co_mention",
+   "reason": "Quote mentions BenchJack and hack rate but does not say BenchJack is measured by it."
+  },
+  {
+   "id": 1,
+   "source": "agentic benchmarks",
+   "relation": "contrasts_with",
+   "target": "static benchmarks",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts agentic benchmarks with static ones on defects per task."
+  }
+ ]
+}

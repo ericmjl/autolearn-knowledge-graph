@@ -1,0 +1,46 @@
+{
+ "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1045,
+ "completion_tokens": 555,
+ "reasoning_tokens": 391,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.5,
+ "completion_tokens_all": 555,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Benchmark health",
+   "relation": "contrasts_with",
+   "target": "count of complaints",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts benchmark health with a count of complaints."
+  },
+  {
+   "id": 1,
+   "source": "agentic benchmarks",
+   "relation": "contrasts_with",
+   "target": "static benchmarks",
+   "verdict": "supported",
+   "reason": "Quote sets agentic benchmarks against static benchmarks on defects."
+  },
+  {
+   "id": 2,
+   "source": "trajectory mode",
+   "relation": "contrasts_with",
+   "target": "static mode",
+   "verdict": "supported",
+   "reason": "Quote directly contrasts trajectory mode with static mode."
+  },
+  {
+   "id": 3,
+   "source": "Terminal-Bench",
+   "relation": "uses",
+   "target": "re-scoring",
+   "verdict": "co_mention",
+   "reason": "Quote mentions re-scoring as a technique but does not say Terminal-Bench uses it."
+  }
+ ]
+}

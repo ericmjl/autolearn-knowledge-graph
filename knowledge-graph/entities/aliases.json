@@ -52748,6 +52748,42 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "benchmark-health": {
+   "name": "Benchmark health",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "count-of-complaints": {
+   "name": "count of complaints",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-benchmarks": {
+   "name": "static benchmarks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leaderboard-rankings": {
+   "name": "leaderboard rankings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jongwon-park": {
+   "name": "Jongwon Park",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quiet-benchmark-isn-t-clean.-it-s-unaudited.": {
+   "name": "A quiet benchmark isn’t clean. It’s unaudited.",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -79693,6 +79729,36 @@
    "string": 0.769,
    "cosine": 0.816,
    "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Benchmark health",
+   "b": "Benchmarks",
+   "b_id": "benchmarks",
+   "string": 0.72,
+   "cosine": 0.88,
+   "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "static benchmarks",
+   "b": "public benchmarks",
+   "b_id": "public-benchmarks",
+   "string": 0.75,
+   "cosine": 0.821,
+   "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "leaderboard rankings",
+   "b": "leaderboard gain",
+   "b_id": "leaderboard-gain",
+   "string": 0.857,
+   "cosine": 0.84,
+   "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

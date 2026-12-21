@@ -1,0 +1,111 @@
+{
+ "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6372597055e95eac",
+ "extracted_at": "2026-12-20T19:20:49-05:00",
+ "prompt_tokens": 1497,
+ "completion_tokens": 5518,
+ "reasoning_tokens": 4603,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 274.7,
+ "completion_tokens_all": 17518,
+ "entities": [
+  {
+   "name": "Benchmark health",
+   "type": "Concept",
+   "quote": "Benchmark health is the discovery-to-fix loop, not a count of complaints."
+  },
+  {
+   "name": "count of complaints",
+   "type": "Concept",
+   "quote": "Benchmark health is the discovery-to-fix loop, not a count of complaints."
+  },
+  {
+   "name": "agentic benchmarks",
+   "type": "Concept",
+   "quote": "Agentic benchmarks carry defects in more places than static ones, in setup, tools and APIs, the environment, the harness, the verifier, and the trajectory, and average about 266 defects per 1,000 tasks against 57 for static benchmarks."
+  },
+  {
+   "name": "static benchmarks",
+   "type": "Concept",
+   "quote": "Agentic benchmarks carry defects in more places than static ones, in setup, tools and APIs, the environment, the harness, the verifier, and the trajectory, and average about 266 defects per 1,000 tasks against 57 for static benchmarks."
+  },
+  {
+   "name": "trajectory mode",
+   "type": "Concept",
+   "quote": "trajectory mode flags 8.5% more major tasks than static mode"
+  },
+  {
+   "name": "static mode",
+   "type": "Concept",
+   "quote": "trajectory mode flags 8.5% more major tasks than static mode"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Tool",
+   "quote": "Terminal-Bench fixed 28 of its 89 tasks and the top agent jumped about 12 points while the ranking largely held, so a fix touching a handful of tasks moves the headline number; re-scoring only the fixed tasks per model keeps the score on the current version without a full re-run."
+  },
+  {
+   "name": "re-scoring",
+   "type": "Method",
+   "quote": "re-scoring only the fixed tasks per model keeps the score on the current version without a full re-run"
+  },
+  {
+   "name": "filtering flagged tasks",
+   "type": "Method",
+   "quote": "filtering flagged tasks shifts leaderboard rankings"
+  },
+  {
+   "name": "leaderboard rankings",
+   "type": "Concept",
+   "quote": "filtering flagged tasks shifts leaderboard rankings"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Benchmark health",
+   "relation": "contrasts_with",
+   "target": "count of complaints",
+   "quote": "Benchmark health is the discovery-to-fix loop, not a count of complaints.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts benchmark health with a count of complaints."
+  },
+  {
+   "source": "agentic benchmarks",
+   "relation": "contrasts_with",
+   "target": "static benchmarks",
+   "quote": "Agentic benchmarks carry defects in more places than static ones, in setup, tools and APIs, the environment, the harness, the verifier, and the trajectory, and average about 266 defects per 1,000 tasks against 57 for static benchmarks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets agentic benchmarks against static benchmarks on defects."
+  },
+  {
+   "source": "trajectory mode",
+   "relation": "contrasts_with",
+   "target": "static mode",
+   "quote": "trajectory mode flags 8.5% more major tasks than static mode",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly contrasts trajectory mode with static mode."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Terminal-Bench",
+   "relation": "uses",
+   "target": "re-scoring",
+   "quote": "Terminal-Bench fixed 28 of its 89 tasks and the top agent jumped about 12 points while the ranking largely held, so a fix touching a handful of tasks moves the headline number; re-scoring only the fixed tasks per model keeps the score on the current version without a full re-run.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions re-scoring as a technique but does not say Terminal-Bench uses it."
+  }
+ ]
+}

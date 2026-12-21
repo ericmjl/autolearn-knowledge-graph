@@ -10737,6 +10737,96 @@
   "how": "alias"
  },
  {
+  "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+  "kind": "evergreen",
+  "surface": "Benchmark health",
+  "type": "Concept",
+  "quote": "Benchmark health is the discovery-to-fix loop, not a count of complaints.",
+  "id": "benchmark-health",
+  "how": "new"
+ },
+ {
+  "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+  "kind": "evergreen",
+  "surface": "count of complaints",
+  "type": "Concept",
+  "quote": "Benchmark health is the discovery-to-fix loop, not a count of complaints.",
+  "id": "count-of-complaints",
+  "how": "new"
+ },
+ {
+  "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+  "kind": "evergreen",
+  "surface": "agentic benchmarks",
+  "type": "Concept",
+  "quote": "Agentic benchmarks carry defects in more places than static ones, in setup, tools and APIs, the environment, the harness, the verifier, and the trajectory, and average about 266 defects per 1,000 tasks against 57 for static benchmarks.",
+  "id": "agentic-benchmarks",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+  "kind": "evergreen",
+  "surface": "static benchmarks",
+  "type": "Concept",
+  "quote": "Agentic benchmarks carry defects in more places than static ones, in setup, tools and APIs, the environment, the harness, the verifier, and the trajectory, and average about 266 defects per 1,000 tasks against 57 for static benchmarks.",
+  "id": "static-benchmarks",
+  "how": "new"
+ },
+ {
+  "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+  "kind": "evergreen",
+  "surface": "trajectory mode",
+  "type": "Concept",
+  "quote": "trajectory mode flags 8.5% more major tasks than static mode",
+  "id": "trajectory-mode",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+  "kind": "evergreen",
+  "surface": "static mode",
+  "type": "Concept",
+  "quote": "trajectory mode flags 8.5% more major tasks than static mode",
+  "id": "static-mode",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+  "kind": "evergreen",
+  "surface": "Terminal-Bench",
+  "type": "Tool",
+  "quote": "Terminal-Bench fixed 28 of its 89 tasks and the top agent jumped about 12 points while the ranking largely held, so a fix touching a handful of tasks moves the headline number; re-scoring only the fixed tasks per model keeps the score on the current version without a full re-run.",
+  "id": "terminal-bench",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+  "kind": "evergreen",
+  "surface": "re-scoring",
+  "type": "Method",
+  "quote": "re-scoring only the fixed tasks per model keeps the score on the current version without a full re-run",
+  "id": "re-scoring",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+  "kind": "evergreen",
+  "surface": "filtering flagged tasks",
+  "type": "Method",
+  "quote": "filtering flagged tasks shifts leaderboard rankings",
+  "id": "filtering-flagged-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
+  "kind": "evergreen",
+  "surface": "leaderboard rankings",
+  "type": "Concept",
+  "quote": "filtering flagged tasks shifts leaderboard rankings",
+  "id": "leaderboard-rankings",
+  "how": "new"
+ },
+ {
   "note": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims",
   "kind": "evergreen",
   "surface": "misalignment",
@@ -23289,7 +23379,7 @@
   "type": "Method",
   "quote": "half-life decay with alpha near 0.7 and a 14-day half-life lifts freshness-sensitive recall from near-zero to near-perfect",
   "id": "half-life-decay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
@@ -23298,7 +23388,7 @@
   "type": "Metric",
   "quote": "half-life decay with alpha near 0.7 and a 14-day half-life lifts freshness-sensitive recall from near-zero to near-perfect",
   "id": "freshness-sensitive-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
@@ -23307,7 +23397,7 @@
   "type": "Method",
   "quote": "a freshness regression slice run against the live production corpus fails the build when freshness recall drops below threshold",
   "id": "freshness-regression-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
@@ -23316,7 +23406,7 @@
   "type": "Metric",
   "quote": "a freshness regression slice run against the live production corpus fails the build when freshness recall drops below threshold",
   "id": "freshness-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
@@ -23325,7 +23415,7 @@
   "type": "Tool",
   "quote": "Propagate changes with CDC connectors, CMS webhooks, or scheduled reconciliation",
   "id": "cdc-connectors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
@@ -23361,7 +23451,7 @@
   "type": "Concept",
   "quote": "the deletion pipeline removes zombie embeddings",
   "id": "zombie-embeddings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
@@ -23370,7 +23460,7 @@
   "type": "Method",
   "quote": "content hashing re-embeds silently diverged versions",
   "id": "content-hashing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
@@ -23379,7 +23469,7 @@
   "type": "Concept",
   "quote": "Log chunk provenance on every retrieval and alert on percentile-age shifts",
   "id": "chunk-provenance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
@@ -35448,6 +35538,78 @@
   "type": "Tool",
   "quote": "statistically significant improvements for Claude-family judges",
   "id": "claude-family-judges",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+  "kind": "source-note",
+  "surface": "benchmark health",
+  "type": "Concept",
+  "quote": "Benchmark health is the discovery-to-fix loop, not a defect count.",
+  "id": "benchmark-health",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+  "kind": "source-note",
+  "surface": "Jongwon Park",
+  "type": "Person",
+  "quote": "A blog post by Jongwon Park on benchmark health",
+  "id": "jongwon-park",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+  "kind": "source-note",
+  "surface": "A quiet benchmark isn’t clean. It’s unaudited.",
+  "type": "Paper",
+  "quote": "Notes on: A quiet benchmark isn’t clean. It’s unaudited.",
+  "id": "quiet-benchmark-isn-t-clean.-it-s-unaudited.",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+  "kind": "source-note",
+  "surface": "BenchJack",
+  "type": "Paper",
+  "quote": "BenchJack (Wang et al., 2026) shows that after one round of patches, re-auditing drives the hack rate back up",
+  "id": "benchjack",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+  "kind": "source-note",
+  "surface": "Terminal-Bench",
+  "type": "Tool",
+  "quote": "Terminal-Bench fixed 28 of its 89 tasks",
+  "id": "terminal-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+  "kind": "source-note",
+  "surface": "agentic benchmarks",
+  "type": "Concept",
+  "quote": "Agentic benchmarks carry far more defects per task than static ones",
+  "id": "agentic-benchmarks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+  "kind": "source-note",
+  "surface": "static benchmarks",
+  "type": "Concept",
+  "quote": "Agentic benchmarks carry far more defects per task than static ones",
+  "id": "static-benchmarks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+  "kind": "source-note",
+  "surface": "hack rate",
+  "type": "Metric",
+  "quote": "re-auditing drives the hack rate back up",
+  "id": "hack-rate",
   "how": "alias"
  },
  {
@@ -90960,7 +91122,7 @@
   "type": "Method",
   "quote": "RAG retrieval is temporally blind: embedding-based retrieval returns the most semantically similar document, not the most recent",
   "id": "rag-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
@@ -90987,7 +91149,7 @@
   "type": "Concept",
   "quote": "Zombie documents need a deletion pipeline, not just a deletion API",
   "id": "zombie-documents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
@@ -90996,7 +91158,7 @@
   "type": "Concept",
   "quote": "Silent version drift compounds gradually. Week one sees both versions semantically close so the new one wins often",
   "id": "silent-version-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
@@ -91005,7 +91167,7 @@
   "type": "Concept",
   "quote": "Embedding model version mismatch degrades silently. After migrating from one OpenAI embedding model to a newer one",
   "id": "embedding-model-version-mismatch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
@@ -91032,7 +91194,7 @@
   "type": "Tool",
   "quote": "CDC connectors (Debezium, Kafka-based)",
   "id": "debezium",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",
@@ -91041,7 +91203,7 @@
   "type": "Tool",
   "quote": "After migrating from one OpenAI embedding model to a newer one",
   "id": "openai-embedding-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co",

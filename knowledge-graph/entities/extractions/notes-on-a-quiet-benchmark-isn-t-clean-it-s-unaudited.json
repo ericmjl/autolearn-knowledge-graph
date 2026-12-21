@@ -1,0 +1,105 @@
+{
+ "note": "notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1d338db5d7721521",
+ "extracted_at": "2026-12-20T19:17:16-05:00",
+ "prompt_tokens": 1677,
+ "completion_tokens": 2309,
+ "reasoning_tokens": 1689,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 65.0,
+ "completion_tokens_all": 2309,
+ "entities": [
+  {
+   "name": "benchmark health",
+   "type": "Concept",
+   "quote": "Benchmark health is the discovery-to-fix loop, not a defect count."
+  },
+  {
+   "name": "Jongwon Park",
+   "type": "Person",
+   "quote": "A blog post by Jongwon Park on benchmark health"
+  },
+  {
+   "name": "A quiet benchmark isn’t clean. It’s unaudited.",
+   "type": "Paper",
+   "quote": "Notes on: A quiet benchmark isn’t clean. It’s unaudited."
+  },
+  {
+   "name": "BenchJack",
+   "type": "Paper",
+   "quote": "BenchJack (Wang et al., 2026) shows that after one round of patches, re-auditing drives the hack rate back up"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Tool",
+   "quote": "Terminal-Bench fixed 28 of its 89 tasks"
+  },
+  {
+   "name": "agentic benchmarks",
+   "type": "Concept",
+   "quote": "Agentic benchmarks carry far more defects per task than static ones"
+  },
+  {
+   "name": "static benchmarks",
+   "type": "Concept",
+   "quote": "Agentic benchmarks carry far more defects per task than static ones"
+  },
+  {
+   "name": "hack rate",
+   "type": "Metric",
+   "quote": "re-auditing drives the hack rate back up"
+  }
+ ],
+ "relations": [
+  {
+   "source": "agentic benchmarks",
+   "relation": "contrasts_with",
+   "target": "static benchmarks",
+   "quote": "Agentic benchmarks carry far more defects per task than static ones",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts agentic benchmarks with static ones on defects per task."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "defect clustering",
+    "type": "Concept",
+    "quote": "Defects cluster after release and do not taper."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "A quiet benchmark isn’t clean. It’s unaudited.",
+    "relation": "proposed_by",
+    "target": "Jongwon Park",
+    "quote": "A blog post by Jongwon Park on benchmark health"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "BenchJack",
+   "relation": "measured_by",
+   "target": "hack rate",
+   "quote": "BenchJack (Wang et al., 2026) shows that after one round of patches, re-auditing drives the hack rate back up",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions BenchJack and hack rate but does not say BenchJack is measured by it."
+  }
+ ]
+}
