@@ -4788,6 +4788,114 @@
   "how": "alias"
  },
  {
+  "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+  "kind": "evergreen",
+  "surface": "stale holdout",
+  "type": "Concept",
+  "quote": "A stale holdout is invisible until a monthly refresh re-anchors it",
+  "id": "stale-holdout",
+  "how": "new"
+ },
+ {
+  "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+  "kind": "evergreen",
+  "surface": "monthly refresh",
+  "type": "Method",
+  "quote": "A stale holdout is invisible until a monthly refresh re-anchors it",
+  "id": "monthly-refresh",
+  "how": "alias"
+ },
+ {
+  "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+  "kind": "evergreen",
+  "surface": "refresh loop",
+  "type": "Method",
+  "quote": "The refresh loop is what keeps the holdout pinned to live traffic. Refresh at least 20% of the golden set monthly from production queries",
+  "id": "refresh-loop",
+  "how": "alias"
+ },
+ {
+  "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+  "kind": "evergreen",
+  "surface": "labeled set",
+  "type": "Dataset",
+  "quote": "Context precision (the fraction of retrieved chunks that are relevant; eight chunks with three relevant gives 0.375) and recall (the fraction of relevant documents appearing anywhere in the retrieved set) run against a labeled set of 50 to 100 queries",
+  "id": "labeled-set",
+  "how": "new"
+ },
+ {
+  "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+  "kind": "evergreen",
+  "surface": "context precision",
+  "type": "Metric",
+  "quote": "Context precision (the fraction of retrieved chunks that are relevant; eight chunks with three relevant gives 0.375) and recall (the fraction of relevant documents appearing anywhere in the retrieved set) run against a labeled set of 50 to 100 queries",
+  "id": "context-precision",
+  "how": "alias"
+ },
+ {
+  "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+  "kind": "evergreen",
+  "surface": "faithfulness",
+  "type": "Metric",
+  "quote": "Sample 5-10% of production traffic weekly and score faithfulness and context precision on it",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+  "kind": "evergreen",
+  "surface": "production traffic",
+  "type": "Dataset",
+  "quote": "Sample 5-10% of production traffic weekly and score faithfulness and context precision on it",
+  "id": "production-traffic",
+  "how": "alias"
+ },
+ {
+  "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "Refresh at least 20% of the golden set monthly from production queries that carried low user satisfaction or support escalations",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+  "kind": "evergreen",
+  "surface": "production queries",
+  "type": "Dataset",
+  "quote": "Refresh at least 20% of the golden set monthly from production queries that carried low user satisfaction or support escalations",
+  "id": "production-queries",
+  "how": "new"
+ },
+ {
+  "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+  "kind": "evergreen",
+  "surface": "accuracy-only scoring",
+  "type": "Concept",
+  "quote": "accuracy-only scoring misleads and holdouts overfit, which is the design failure a refresh loop fixes.",
+  "id": "accuracy-only-scoring",
+  "how": "alias"
+ },
+ {
+  "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+  "kind": "evergreen",
+  "surface": "query distribution shift",
+  "type": "Concept",
+  "quote": "the divergence that matters is faithfulness stable on the eval set while dropping on the production sample, which is query distribution shift talking",
+  "id": "query-distribution-shift",
+  "how": "new"
+ },
+ {
+  "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+  "kind": "evergreen",
+  "surface": "production sample",
+  "type": "Dataset",
+  "quote": "the divergence that matters is faithfulness stable on the eval set while dropping on the production sample, which is query distribution shift talking",
+  "id": "production-sample",
+  "how": "new"
+ },
+ {
   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
   "kind": "evergreen",
   "surface": "standing calibration",
@@ -10878,7 +10986,7 @@
   "type": "Metric",
   "quote": "cutting the hackable-task ratio from near 100% to under 10%",
   "id": "hackable-task-ratio",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
@@ -10887,7 +10995,7 @@
   "type": "Metric",
   "quote": "treat the hackable-task ratio, not the headline score, as the honest readiness measure",
   "id": "headline-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
@@ -10923,7 +11031,7 @@
   "type": "Method",
   "quote": "The generative-adversarial pipeline then patches and re-attacks iteratively",
   "id": "generative-adversarial-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
@@ -10932,7 +11040,7 @@
   "type": "Method",
   "quote": "toward an attack-and-patch loop rather than a one-off inspection",
   "id": "attack-and-patch-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
@@ -10941,7 +11049,7 @@
   "type": "Concept",
   "quote": "toward an attack-and-patch loop rather than a one-off inspection",
   "id": "one-off-inspection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
@@ -56688,7 +56796,7 @@
   "type": "Concept",
   "quote": "derive a taxonomy of eight recurring flaw patterns from past incidents of reward hacks",
   "id": "eight-recurring-flaw-patterns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with",
@@ -67426,6 +67534,114 @@
   "quote": "pinned at temperature 0",
   "id": "temperature-0",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+  "kind": "source-note",
+  "surface": "Context precision",
+  "type": "Metric",
+  "quote": "CI gates on precision and faithfulness catch merge-time regressions. Fail pull requests that drop more than three percentage points in context precision or more than two percentage points in faithfulness",
+  "id": "context-precision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+  "kind": "source-note",
+  "surface": "Recall",
+  "type": "Metric",
+  "quote": "recall is the fraction of relevant documents appearing anywhere in the retrieved set",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+  "kind": "source-note",
+  "surface": "Faithfulness",
+  "type": "Metric",
+  "quote": "Faithfulness scores whether each claim traces to retrieved context; 0.60 means 40% of claims are ungrounded",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+  "kind": "source-note",
+  "surface": "Golden eval sets",
+  "type": "Dataset",
+  "quote": "Golden eval sets drift and must be refreshed monthly.",
+  "id": "golden-eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+  "kind": "source-note",
+  "surface": "RAGAS",
+  "type": "Tool",
+  "quote": "RAGAS or DeepEval LLM-as-judge runs cost under a dollar per 100 queries.",
+  "id": "ragas",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+  "kind": "source-note",
+  "surface": "DeepEval",
+  "type": "Tool",
+  "quote": "RAGAS or DeepEval LLM-as-judge runs cost under a dollar per 100 queries.",
+  "id": "deepeval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+  "kind": "source-note",
+  "surface": "CI gates",
+  "type": "Method",
+  "quote": "CI gates on precision and faithfulness catch merge-time regressions. Fail pull requests that drop more than three percentage points in context precision or more than two percentage points in faithfulness",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+  "kind": "source-note",
+  "surface": "Generation hallucinations",
+  "type": "Concept",
+  "quote": "separate retrieval failures, context-window dilution, generation hallucinations, and stale holdout sets from one another",
+  "id": "generation-hallucinations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+  "kind": "source-note",
+  "surface": "Stale holdout sets",
+  "type": "Concept",
+  "quote": "separate retrieval failures, context-window dilution, generation hallucinations, and stale holdout sets from one another",
+  "id": "stale-holdout-sets",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+  "kind": "source-note",
+  "surface": "Retrieval failures",
+  "type": "Concept",
+  "quote": "separate retrieval failures, context-window dilution, generation hallucinations, and stale holdout sets from one another",
+  "id": "retrieval-failure",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+  "kind": "source-note",
+  "surface": "10decoders",
+  "type": "Organization",
+  "quote": "How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders",
+  "id": "10decoders",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+  "kind": "source-note",
+  "surface": "How to Evaluate Your Enterprise RAG Pipeline",
+  "type": "Paper",
+  "quote": "How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders",
+  "id": "how-to-evaluate-your-enterprise-rag-pipeline",
+  "how": "new"
  },
  {
   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",

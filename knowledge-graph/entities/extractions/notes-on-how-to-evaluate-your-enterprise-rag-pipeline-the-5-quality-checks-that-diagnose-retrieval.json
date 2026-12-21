@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c110b9a6f0d8ea66",
+ "extracted_at": "2026-12-21T08:22:34-05:00",
+ "prompt_tokens": 1842,
+ "completion_tokens": 4942,
+ "reasoning_tokens": 3827,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 140.6,
+ "completion_tokens_all": 4942,
+ "entities": [
+  {
+   "name": "Context precision",
+   "type": "Metric",
+   "quote": "CI gates on precision and faithfulness catch merge-time regressions. Fail pull requests that drop more than three percentage points in context precision or more than two percentage points in faithfulness"
+  },
+  {
+   "name": "Recall",
+   "type": "Metric",
+   "quote": "recall is the fraction of relevant documents appearing anywhere in the retrieved set"
+  },
+  {
+   "name": "Faithfulness",
+   "type": "Metric",
+   "quote": "Faithfulness scores whether each claim traces to retrieved context; 0.60 means 40% of claims are ungrounded"
+  },
+  {
+   "name": "Golden eval sets",
+   "type": "Dataset",
+   "quote": "Golden eval sets drift and must be refreshed monthly."
+  },
+  {
+   "name": "RAGAS",
+   "type": "Tool",
+   "quote": "RAGAS or DeepEval LLM-as-judge runs cost under a dollar per 100 queries."
+  },
+  {
+   "name": "DeepEval",
+   "type": "Tool",
+   "quote": "RAGAS or DeepEval LLM-as-judge runs cost under a dollar per 100 queries."
+  },
+  {
+   "name": "CI gates",
+   "type": "Method",
+   "quote": "CI gates on precision and faithfulness catch merge-time regressions. Fail pull requests that drop more than three percentage points in context precision or more than two percentage points in faithfulness"
+  },
+  {
+   "name": "Generation hallucinations",
+   "type": "Concept",
+   "quote": "separate retrieval failures, context-window dilution, generation hallucinations, and stale holdout sets from one another"
+  },
+  {
+   "name": "Stale holdout sets",
+   "type": "Concept",
+   "quote": "separate retrieval failures, context-window dilution, generation hallucinations, and stale holdout sets from one another"
+  },
+  {
+   "name": "Retrieval failures",
+   "type": "Concept",
+   "quote": "separate retrieval failures, context-window dilution, generation hallucinations, and stale holdout sets from one another"
+  },
+  {
+   "name": "10decoders",
+   "type": "Organization",
+   "quote": "How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders"
+  },
+  {
+   "name": "How to Evaluate Your Enterprise RAG Pipeline",
+   "type": "Paper",
+   "quote": "How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RAGAS",
+   "relation": "contrasts_with",
+   "target": "DeepEval",
+   "quote": "RAGAS or DeepEval LLM-as-judge runs cost under a dollar per 100 queries.",
+   "verifier": "supported",
+   "verifier_reason": "\"RAGAS or DeepEval\" presents them as alternatives."
+  },
+  {
+   "source": "How to Evaluate Your Enterprise RAG Pipeline",
+   "relation": "proposed_by",
+   "target": "10decoders",
+   "quote": "How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders",
+   "verifier": "supported",
+   "verifier_reason": "Title attribution \"| 10decoders\" indicates authorship."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "CI gates",
+   "relation": "uses",
+   "target": "Context precision",
+   "quote": "CI gates on precision and faithfulness catch merge-time regressions. Fail pull requests that drop more than three percentage points in context precision or more than two percentage points in faithfulness",
+   "verifier": "co_mention",
+   "verifier_reason": "Context precision is a metric CI gates on/score by, not a tool it uses.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "CI gates",
+   "relation": "uses",
+   "target": "Faithfulness",
+   "quote": "CI gates on precision and faithfulness catch merge-time regressions. Fail pull requests that drop more than three percentage points in context precision or more than two percentage points in faithfulness",
+   "verifier": "co_mention",
+   "verifier_reason": "Faithfulness is a metric CI gates on/score by, not a tool it uses.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Generation hallucinations",
+   "relation": "contrasts_with",
+   "target": "Retrieval failures",
+   "quote": "separate retrieval failures, context-window dilution, generation hallucinations, and stale holdout sets from one another",
+   "verifier": "co_mention",
+   "verifier_reason": "Listed as separate failure categories, not set against each other."
+  },
+  {
+   "source": "Stale holdout sets",
+   "relation": "contrasts_with",
+   "target": "Retrieval failures",
+   "quote": "separate retrieval failures, context-window dilution, generation hallucinations, and stale holdout sets from one another",
+   "verifier": "co_mention",
+   "verifier_reason": "Listed as separate failure categories, not set against each other."
+  }
+ ]
+}

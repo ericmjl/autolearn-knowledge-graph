@@ -9919,7 +9919,9 @@
   "retrieval-failure": {
    "name": "retrieval failure",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Retrieval failures"
+   ],
    "status": "auto"
   },
   "raw-log-fallback": {
@@ -51476,7 +51478,8 @@
    "name": "golden eval set",
    "type": "Concept",
    "aliases": [
-    "golden eval sets"
+    "golden eval sets",
+    "Golden eval sets"
    ],
    "status": "auto"
   },
@@ -53561,6 +53564,60 @@
   "eight-recurring-flaw-patterns": {
    "name": "eight recurring flaw patterns",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-holdout": {
+   "name": "stale holdout",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "labeled-set": {
+   "name": "labeled set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-queries": {
+   "name": "production queries",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "query-distribution-shift": {
+   "name": "query distribution shift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-sample": {
+   "name": "production sample",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "generation-hallucinations": {
+   "name": "Generation hallucinations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-holdout-sets": {
+   "name": "Stale holdout sets",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "10decoders": {
+   "name": "10decoders",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "how-to-evaluate-your-enterprise-rag-pipeline": {
+   "name": "How to Evaluate Your Enterprise RAG Pipeline",
+   "type": "Paper",
    "aliases": [],
    "status": "auto"
   }
@@ -81098,6 +81155,66 @@
    "string": 0.774,
    "cosine": 0.805,
    "note": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stale holdout",
+   "b": "sealed holdout",
+   "b_id": "sealed-holdout",
+   "string": 0.889,
+   "cosine": 0.871,
+   "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "labeled set",
+   "b": "labeled tickets",
+   "b_id": "labeled-tickets",
+   "string": 0.8,
+   "cosine": 0.78,
+   "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "query distribution shift",
+   "b": "distribution shift",
+   "b_id": "distribution-shift",
+   "string": 0.857,
+   "cosine": 0.889,
+   "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "production sample",
+   "b": "Production prompts",
+   "b_id": "production-prompts",
+   "string": 0.765,
+   "cosine": 0.784,
+   "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Generation hallucinations",
+   "b": "Grade-Hallucination",
+   "b_id": "grade-hallucination",
+   "string": 0.791,
+   "cosine": 0.771,
+   "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Stale holdout sets",
+   "b": "stale holdout",
+   "b_id": "stale-holdout",
+   "string": 0.867,
+   "cosine": 0.915,
+   "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

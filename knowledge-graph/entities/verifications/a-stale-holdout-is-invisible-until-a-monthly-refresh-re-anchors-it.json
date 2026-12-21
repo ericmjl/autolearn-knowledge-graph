@@ -1,0 +1,86 @@
+{
+ "note": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1206,
+ "completion_tokens": 938,
+ "reasoning_tokens": 617,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.3,
+ "completion_tokens_all": 938,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "stale holdout",
+   "relation": "depends_on",
+   "target": "monthly refresh",
+   "verdict": "supported",
+   "reason": "Monthly refresh re-anchors the stale holdout."
+  },
+  {
+   "id": 1,
+   "source": "context precision",
+   "relation": "evaluated_on",
+   "target": "labeled set",
+   "verdict": "supported",
+   "reason": "Context precision runs against a labeled set."
+  },
+  {
+   "id": 2,
+   "source": "faithfulness",
+   "relation": "evaluated_on",
+   "target": "production traffic",
+   "verdict": "supported",
+   "reason": "Faithfulness is scored on sampled production traffic."
+  },
+  {
+   "id": 3,
+   "source": "context precision",
+   "relation": "evaluated_on",
+   "target": "production traffic",
+   "verdict": "supported",
+   "reason": "Context precision is scored on sampled production traffic."
+  },
+  {
+   "id": 4,
+   "source": "golden set",
+   "relation": "depends_on",
+   "target": "production queries",
+   "verdict": "supported",
+   "reason": "Golden set is refreshed from production queries."
+  },
+  {
+   "id": 5,
+   "source": "refresh loop",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Refresh loop refreshes part of the golden set."
+  },
+  {
+   "id": 6,
+   "source": "refresh loop",
+   "relation": "uses",
+   "target": "production queries",
+   "verdict": "supported",
+   "reason": "Refresh loop refreshes golden set from production queries."
+  },
+  {
+   "id": 7,
+   "source": "refresh loop",
+   "relation": "improves_on",
+   "target": "accuracy-only scoring",
+   "verdict": "supported",
+   "reason": "Refresh loop fixes accuracy-only scoring/holdout overfitting failure."
+  },
+  {
+   "id": 8,
+   "source": "faithfulness",
+   "relation": "evaluated_on",
+   "target": "production sample",
+   "verdict": "supported",
+   "reason": "Faithfulness is measured on the production sample."
+  }
+ ]
+}

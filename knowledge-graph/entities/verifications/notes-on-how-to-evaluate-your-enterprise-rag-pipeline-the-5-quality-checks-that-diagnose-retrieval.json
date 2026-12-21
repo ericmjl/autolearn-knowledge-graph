@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1118,
+ "completion_tokens": 1266,
+ "reasoning_tokens": 1007,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 49.5,
+ "completion_tokens_all": 1266,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CI gates",
+   "relation": "uses",
+   "target": "Context precision",
+   "verdict": "co_mention",
+   "reason": "Context precision is a metric CI gates on/score by, not a tool it uses."
+  },
+  {
+   "id": 1,
+   "source": "CI gates",
+   "relation": "uses",
+   "target": "Faithfulness",
+   "verdict": "co_mention",
+   "reason": "Faithfulness is a metric CI gates on/score by, not a tool it uses."
+  },
+  {
+   "id": 2,
+   "source": "RAGAS",
+   "relation": "contrasts_with",
+   "target": "DeepEval",
+   "verdict": "supported",
+   "reason": "\"RAGAS or DeepEval\" presents them as alternatives."
+  },
+  {
+   "id": 3,
+   "source": "Generation hallucinations",
+   "relation": "contrasts_with",
+   "target": "Retrieval failures",
+   "verdict": "co_mention",
+   "reason": "Listed as separate failure categories, not set against each other."
+  },
+  {
+   "id": 4,
+   "source": "Stale holdout sets",
+   "relation": "contrasts_with",
+   "target": "Retrieval failures",
+   "verdict": "co_mention",
+   "reason": "Listed as separate failure categories, not set against each other."
+  },
+  {
+   "id": 5,
+   "source": "How to Evaluate Your Enterprise RAG Pipeline",
+   "relation": "proposed_by",
+   "target": "10decoders",
+   "verdict": "supported",
+   "reason": "Title attribution \"| 10decoders\" indicates authorship."
+  }
+ ]
+}
