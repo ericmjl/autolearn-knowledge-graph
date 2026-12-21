@@ -3912,6 +3912,13 @@
   "publication": "Karim Bhalwani",
   "date": "2026-03-01"
  },
+ "the-compaction-problem": {
+  "title": "The compaction problem",
+  "url": "https://token-optimizer.dev/concepts/compaction-model/",
+  "authors": "",
+  "publication": "Token Optimizer",
+  "date": "2026-12-17"
+ },
  "the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think": {
   "title": "The Coverage Illusion: Why Red-Team Metrics Don't Measure What You Think",
   "url": "https://luminitydigital.com/coverage-illusion-red-team-metrics-architectural-failure-modes/",
