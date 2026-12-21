@@ -315,6 +315,7 @@
 - [[notes-on-a-quiet-benchmark-isn-t-clean-it-s-unaudited|A quiet benchmark isn’t clean. It’s unaudited.]]
 - [[notes-on-evaluation-framework-implementation-vuihoc-ai|Evaluation framework: Implementation | Vuihoc.AI]]
 - [[notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai|Policy-Graded Evaluation of Coding Agents — AgentPatterns.ai]]
+- [[notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement|VERDICT: Training-Free Step-Wise Verification of Multimodal Reasoning via Disagreement-Aware Consensus]]
 
 ## Notes
 
@@ -653,6 +654,7 @@
 - [[a-weekly-drift-cron-is-the-standing-floor-for-a-judge-audit|A weekly drift cron is the standing floor for a judge audit]]
 - [[escalation-bands-re-derive-from-live-long-tail-traffic-not-the-benchmark-distribution|Escalation bands re-derive from live long-tail traffic, not the benchmark distribution]]
 - [[run-the-reference-solution-replay-before-any-agent-executes|Run the reference-solution replay before any agent executes]]
+- [[coupled-consensus-turns-disagreement-into-a-verification-signal|Coupled consensus turns disagreement into a verification signal]]
 
 ## Open questions
 

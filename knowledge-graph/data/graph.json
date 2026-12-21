@@ -38070,6 +38070,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/run-the-reference-solution-replay-before-any-agent-executes.md"
+    },
+    {
+      "id": "raw-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+      "type": "RawArticle",
+      "label": "VERDICT: Training-Free Step-Wise Verification of Multimodal Reasoning via Disagreement-Aware Consensus",
+      "title": "VERDICT: Training-Free Step-Wise Verification of Multimodal Reasoning via Disagreement-Aware Consensus",
+      "url": "https://arxiv.org/html/2608.10665",
+      "hash_sha256": "ecd60521089cec63",
+      "fetched_at": "2026-12-21T07:02:14Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement.md",
+      "created_at": "2026-12-21T07:18:45Z"
+    },
+    {
+      "id": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+      "type": "SourceNote",
+      "label": "Notes on: VERDICT: Training-Free Step-Wise Verification of Multimodal Reasoning via Disagreement-Aware Consensus",
+      "title": "Notes on: VERDICT: Training-Free Step-Wise Verification of Multimodal Reasoning via Disagreement-Aware Consensus",
+      "raw": "verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+      "url": "https://arxiv.org/html/2608.10665",
+      "created_at": "2026-12-21T07:03:15Z",
+      "updated_at": "2026-12-21T07:03:15Z",
+      "path": "source-notes/notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement.md"
+    },
+    {
+      "id": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+      "type": "EvergreenNote",
+      "label": "Coupled consensus turns disagreement into a verification signal",
+      "title": "Coupled consensus turns disagreement into a verification signal",
+      "slug": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+      "inputs": [
+        "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+        "a-same-model-verifier-must-test-disagreement-and-consensus"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2608.10665",
+        "https://www.alphaxiv.org/abs/2610.00972",
+        "https://ai.info/literacy/ai-agents/verifiers-tests-critics-outcomes",
+        "https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/",
+        "https://en.wikipedia.org/wiki/Oversight",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-21T07:14:45Z",
+      "updated_at": "2026-12-21T07:14:45Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/coupled-consensus-turns-disagreement-into-a-verification-signal.md"
     }
   ],
   "edges": [
@@ -57942,6 +57992,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
+      "target": "agent-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "run-the-reference-solution-replay-before-any-agent-executes",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "run-the-reference-solution-replay-before-any-agent-executes",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -60975,6 +61074,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-using-claude-code-dangerously-skip-permissions-safely-vercel",
       "target": "raw-using-claude-code-dangerously-skip-permissions-safely-vercel"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement",
+      "target": "raw-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement"
     },
     {
       "type": "SUMMARIZES",
@@ -64032,6 +64136,16 @@
       "type": "SYNTHESIZES",
       "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
       "target": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+      "target": "notes-on-verdict-training-free-step-wise-verification-of-multimodal-reasoning-via-disagreement"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+      "target": "a-same-model-verifier-must-test-disagreement-and-consensus"
     },
     {
       "type": "SYNTHESIZES",
@@ -70296,50 +70410,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
-      "target": "agent-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
-      "target": "coding-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
-      "target": "agent-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "run-the-reference-solution-replay-before-any-agent-executes",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "run-the-reference-solution-replay-before-any-agent-executes",
-      "target": "tool-calls",
+      "source": "coupled-consensus-turns-disagreement-into-a-verification-signal",
+      "target": "fresh-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
