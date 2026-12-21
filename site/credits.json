@@ -4675,6 +4675,13 @@
   "publication": "Khetwal",
   "date": "2026-02-10"
  },
+ "your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co": {
+  "title": "Your Model Router Was Trained on Your Eval Set, Not Your Traffic - TianPan.co",
+  "url": "https://tianpan.co/blog/2026/04/27/model-router-eval-traffic-mismatch-open-loop",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-04-27"
+ },
  "your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan": {
   "title": "Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co",
   "url": "https://tianpan.co/blog/2026-04-23-oauth-tokens-expire-mid-task-long-running-agents",
