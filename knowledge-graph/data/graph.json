@@ -38595,6 +38595,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/sandbox-lifecycle-is-three-clocks-not-one.md"
+    },
+    {
+      "id": "raw-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+      "type": "RawArticle",
+      "label": "How do agreement-detection agents improve distributed coordination outcomes? \u00b7 research question answered from AI papers",
+      "title": "How do agreement-detection agents improve distributed coordination outcomes? \u00b7 research question answered from AI papers",
+      "url": "https://inquiringlines.com/inquiring-lines/how-do-agreement-detection-agents-improve-distributed-coordination-outcomes/",
+      "hash_sha256": "30736b531f167ab8",
+      "fetched_at": "2026-12-21T17:02:28Z",
+      "fetch_status": "ok",
+      "domain": "inquiringlines.com",
+      "path": "raw/how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research.md",
+      "created_at": "2026-12-21T17:14:54Z"
+    },
+    {
+      "id": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+      "type": "SourceNote",
+      "label": "Notes on: How do agreement-detection agents improve distributed coordination outcomes? \u00b7 research question answered from AI papers",
+      "title": "Notes on: How do agreement-detection agents improve distributed coordination outcomes? \u00b7 research question answered from AI papers",
+      "raw": "how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+      "url": "https://inquiringlines.com/inquiring-lines/how-do-agreement-detection-agents-improve-distributed-coordination-outcomes/",
+      "created_at": "2026-12-21T17:03:07Z",
+      "updated_at": "2026-12-21T17:03:07Z",
+      "path": "source-notes/notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research.md"
+    },
+    {
+      "id": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+      "type": "EvergreenNote",
+      "label": "Agreement detection is a liveness guard as groups grow",
+      "title": "Agreement detection is a liveness guard as groups grow",
+      "slug": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+      "inputs": [
+        "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+        "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+        "debate-on-contested-questions-manufactures-agreement-instead-of-truth"
+      ],
+      "provenance_urls": [
+        "https://inquiringlines.com/inquiring-lines/how-do-agreement-detection-agents-improve-distributed-coordination-outcomes/",
+        "https://inquiringlines.com/notes/dedicated-agreement-detection-agents-in-multi-agent-systems-improve-debate-effic/",
+        "https://inquiringlines.com/inquiring-lines/can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains/",
+        "https://www.alphaxiv.org/abs/2504.13079",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-21T17:11:24Z",
+      "updated_at": "2026-12-21T17:11:24Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/agreement-detection-is-a-liveness-guard-as-groups-grow.md"
     }
   ],
   "edges": [
@@ -60243,6 +60293,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+      "target": "raw-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic",
       "target": "raw-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic"
     },
@@ -63555,6 +63610,21 @@
       "target": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",
       "why": "Each note independently evidences that pooled/aggregate reward-hacking signals hide localized or hard-slice failures.",
       "relation": "supports"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+      "target": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+      "target": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "agreement-detection-is-a-liveness-guard-as-groups-grow",
+      "target": "debate-on-contested-questions-manufactures-agreement-instead-of-truth"
     },
     {
       "type": "SYNTHESIZES",
@@ -71358,6 +71428,13 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research",
+      "target": "agents-fail",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

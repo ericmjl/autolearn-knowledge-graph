@@ -321,6 +321,7 @@
 - [[notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with|Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack]]
 - [[notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval|How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders]]
 - [[notes-on-llm-as-a-judge-bias-and-the-tests-that-catch-it-latenteval|LLM-as-a-judge bias, and the tests that catch it | LatentEval]]
+- [[notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research|How do agreement-detection agents improve distributed coordination outcomes? · research question answered from AI papers]]
 
 ## Notes
 

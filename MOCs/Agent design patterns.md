@@ -96,6 +96,7 @@
 - [[notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks|When Coordination Is Avoidable: A Monotonicity Analysis of Organizational Tasks]]
 - [[notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co|Your Model Router Was Trained on Your Eval Set, Not Your Traffic - TianPan.co]]
 - [[notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action|DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds]]
+- [[notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research|How do agreement-detection agents improve distributed coordination outcomes? · research question answered from AI papers]]
 
 ## Notes
 
@@ -161,6 +162,7 @@
 - [[delegation-breaks-the-single-chain-action-baseline|Delegation breaks the single-chain action baseline]]
 - [[escalation-rate-is-the-canary-that-exposes-a-stale-routing-split|Escalation rate is the canary that exposes a stale routing split]]
 - [[a-task-s-monotonicity-decides-whether-coordination-is-needed|A task's monotonicity decides whether coordination is needed]]
+- [[agreement-detection-is-a-liveness-guard-as-groups-grow|Agreement detection is a liveness guard as groups grow]]
 
 ## Open questions
 
