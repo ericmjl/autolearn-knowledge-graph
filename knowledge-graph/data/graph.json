@@ -40272,6 +40272,79 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier.md"
+    },
+    {
+      "id": "blind-evaluation",
+      "type": "Concept",
+      "label": "Blind Evaluation",
+      "created_at": "2026-12-22T23:15:26.678355Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles",
+        "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
+        "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+        "notes-on-llm-as-judge-calibration",
+        "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges",
+        "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+        "self-and-other-labels-not-output-quality-drive-llm-judge-bias",
+        "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias"
+      ]
+    },
+    {
+      "id": "raw-llm-as-judge-calibration",
+      "type": "RawArticle",
+      "label": "LLM-as-Judge Calibration",
+      "title": "LLM-as-Judge Calibration",
+      "url": "https://eval.qa/learn/llm-judge-calibration",
+      "hash_sha256": "cd98b524ce8ea43c",
+      "fetched_at": "2026-12-22T23:02:07Z",
+      "fetch_status": "ok",
+      "domain": "eval.qa",
+      "path": "raw/llm-as-judge-calibration.md",
+      "created_at": "2026-12-22T23:15:26Z"
+    },
+    {
+      "id": "notes-on-llm-as-judge-calibration",
+      "type": "SourceNote",
+      "label": "Notes on: LLM-as-Judge Calibration",
+      "title": "Notes on: LLM-as-Judge Calibration",
+      "raw": "llm-as-judge-calibration",
+      "url": "https://eval.qa/learn/llm-judge-calibration",
+      "created_at": "2026-12-22T23:02:50Z",
+      "updated_at": "2026-12-22T23:02:50Z",
+      "path": "source-notes/notes-on-llm-as-judge-calibration.md"
+    },
+    {
+      "id": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+      "type": "EvergreenNote",
+      "label": "Monthly gold-set re-scoring turns silent judge drift into an alert event",
+      "title": "Monthly gold-set re-scoring turns silent judge drift into an alert event",
+      "slug": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+      "inputs": [
+        "notes-on-llm-as-judge-calibration",
+        "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
+      ],
+      "provenance_urls": [
+        "https://eval.qa/learn/llm-judge-calibration",
+        "https://pnakhat.com/writing/llm-judge-calibration-ci.html",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-22T23:11:58Z",
+      "updated_at": "2026-12-22T23:11:58Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event.md"
     }
   ],
   "edges": [
@@ -61726,6 +61799,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+      "target": "multi-agent-coordination",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+      "target": "multi-agent-coordination",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -63559,6 +63681,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
       "target": "raw-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-judge-calibration",
+      "target": "raw-llm-as-judge-calibration"
     },
     {
       "type": "SUMMARIZES",
@@ -71003,6 +71130,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+      "target": "notes-on-llm-as-judge-calibration"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+      "target": "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first",
       "target": "notes-on-when-debate-amplifies-risk-social-bias-vulnerabilities-in-multi-agent-safety"
     },
@@ -74700,50 +74837,57 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
-      "target": "output-tokens",
+      "source": "notes-on-llm-as-judge-calibration",
+      "target": "blind-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
-      "target": "token-budget",
+      "source": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges",
+      "target": "blind-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
-      "target": "multi-agent-coordination",
+      "source": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+      "target": "blind-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
-      "target": "token-cost",
+      "source": "capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles",
+      "target": "blind-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
-      "target": "coordination-overhead",
+      "source": "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
+      "target": "blind-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
-      "target": "multi-agent-coordination",
+      "source": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+      "target": "blind-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
-      "target": "token-cost",
+      "source": "self-and-other-labels-not-output-quality-drive-llm-judge-bias",
+      "target": "blind-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias",
+      "target": "blind-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

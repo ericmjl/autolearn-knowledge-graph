@@ -337,6 +337,7 @@
 - [[notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation|Benchmarking LLM-as-a-Judge for Long-Form Output Evaluation]]
 - [[notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production|AI Agent Longitudinal Evaluation: Measuring Capability Drift and Regression in Production | Zylos Research]]
 - [[notes-on-closing-the-audit-gap-in-human-to-agent-delegation|Closing the Audit Gap in Human-to-Agent Delegation]]
+- [[notes-on-llm-as-judge-calibration|LLM-as-Judge Calibration]]
 
 ## Notes
 
@@ -696,6 +697,7 @@
 - [[three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal|Three trigger cadences turn agent quality from a launch-day property into a tracked signal]]
 - [[a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps|A fixed canary with a pinned cross-provider judge isolates silent provider swaps]]
 - [[correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers|Correlation IDs tie human approval checkpoints to agent actions across providers]]
+- [[monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event|Monthly gold-set re-scoring turns silent judge drift into an alert event]]
 
 ## Open questions
 
