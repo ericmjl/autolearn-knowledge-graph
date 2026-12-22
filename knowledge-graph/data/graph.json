@@ -39418,6 +39418,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice.md"
+    },
+    {
+      "id": "raw-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+      "type": "RawArticle",
+      "label": "RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation",
+      "title": "RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2507.08862",
+      "hash_sha256": "a52d09d126c919ab",
+      "fetched_at": "2026-12-22T08:02:22Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation.md",
+      "created_at": "2026-12-22T08:16:10Z"
+    },
+    {
+      "id": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+      "type": "SourceNote",
+      "label": "Notes on: RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation",
+      "title": "Notes on: RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation",
+      "raw": "rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+      "url": "https://arxiv.org/abs/2507.08862",
+      "created_at": "2026-12-22T08:03:01Z",
+      "updated_at": "2026-12-22T08:03:01Z",
+      "path": "source-notes/notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation.md"
+    },
+    {
+      "id": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+      "type": "EvergreenNote",
+      "label": "Perturbation triples let stealthy attacks degrade KG-RAG by minimal edits",
+      "title": "Perturbation triples let stealthy attacks degrade KG-RAG by minimal edits",
+      "slug": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+      "inputs": [
+        "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+        "rag-poisoning-is-a-corpus-attack-not-a-model-failure"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2507.08862",
+        "https://aithinkerlab.com/rag-poisoning-attacks-risks-defenses/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-22T08:12:35Z",
+      "updated_at": "2026-12-22T08:12:35Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits.md"
     }
   ],
   "edges": [
@@ -60158,6 +60205,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -62566,6 +62641,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-rag-knowledge-base-freshness-the-staleness-problem-teams-solve-last-tianpan-co",
       "target": "raw-rag-knowledge-base-freshness-the-staleness-problem-teams-solve-last-tianpan-co"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+      "target": "raw-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation"
     },
     {
       "type": "SUMMARIZES",
@@ -69756,6 +69836,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+      "target": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+      "target": "rag-poisoning-is-a-corpus-attack-not-a-model-failure"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
       "target": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
     },
@@ -72892,29 +72982,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
-      "target": "routing",
+      "source": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+      "target": "rag-poisoning",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
-      "target": "feedback-loop",
+      "source": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+      "target": "retrieval-augmented-generation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
-      "target": "feedback-loop",
+      "source": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+      "target": "attack-surface",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

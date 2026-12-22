@@ -232,6 +232,7 @@
 - [[binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle|Binding reasoning state to its originating context makes replay a rejected handle]]
 - [[measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy|Measure monitor evasion on a held-out monitor, not the proxy]]
 - [[opacity-is-not-security-shared-family-keys-leak-reasoning-blocks|Opacity is not security: shared-family keys leak reasoning blocks]]
+- [[perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits|Perturbation triples let stealthy attacks degrade KG-RAG by minimal edits]]
 
 ## Open questions
 
