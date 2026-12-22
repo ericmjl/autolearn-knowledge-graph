@@ -1497,6 +1497,13 @@
   "publication": "Anthropic",
   "date": "2025-09-29"
  },
+ "embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer": {
+  "title": "Embedding Drift and Stale Vectors: The Silent RAG Pipeline Killer",
+  "url": "https://www.ertas.ai/blog/embedding-drift-stale-vectors-rag-pipeline",
+  "authors": "Ertas AI, Edward Xi Yang",
+  "publication": "Ertas AI",
+  "date": "2026-03-26"
+ },
  "encode-your-ai-evaluation-release-gate-in-ci": {
   "title": "Encode your AI evaluation release gate in CI",
   "url": "https://vectoryai.com/blog/encode-an-evaluation-release-gate-in-ci/",
