@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1016,
+ "completion_tokens": 994,
+ "reasoning_tokens": 800,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.8,
+ "completion_tokens_all": 994,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AutoGen",
+   "relation": "part_of",
+   "target": "agent loop",
+   "verdict": "supported",
+   "reason": "Quote lists AutoGen hook as part of the agent loop."
+  },
+  {
+   "id": 1,
+   "source": "LangGraph",
+   "relation": "part_of",
+   "target": "agent loop",
+   "verdict": "supported",
+   "reason": "Quote lists LangGraph edge as part of the agent loop."
+  },
+  {
+   "id": 2,
+   "source": "plan-and-execute loop",
+   "relation": "uses",
+   "target": "memory retrieval",
+   "verdict": "supported",
+   "reason": "Quote says the loop includes memory retrieval."
+  },
+  {
+   "id": 3,
+   "source": "plan-and-execute loop",
+   "relation": "contrasts_with",
+   "target": "direct query",
+   "verdict": "supported",
+   "reason": "Quote contrasts direct query cost with plan-and-execute loop cost."
+  },
+  {
+   "id": 4,
+   "source": "ceiling state",
+   "relation": "depends_on",
+   "target": "operator-controlled memory",
+   "verdict": "co_mention",
+   "reason": "Quote only says ceiling state is kept in operator-controlled memory."
+  }
+ ]
+}

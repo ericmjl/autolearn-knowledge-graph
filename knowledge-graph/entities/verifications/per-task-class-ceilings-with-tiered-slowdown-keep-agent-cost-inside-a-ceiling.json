@@ -1,0 +1,38 @@
+{
+ "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 949,
+ "completion_tokens": 1050,
+ "reasoning_tokens": 913,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 43.2,
+ "completion_tokens_all": 1050,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AutoGen",
+   "relation": "uses",
+   "target": "is_termination_msg hook",
+   "verdict": "supported",
+   "reason": "AutoGen reads token usage in the is_termination_msg hook, indicating it uses the hook."
+  },
+  {
+   "id": 1,
+   "source": "LangGraph",
+   "relation": "uses",
+   "target": "budget_check edge",
+   "verdict": "supported",
+   "reason": "LangGraph routes each step through the conditional budget_check edge."
+  },
+  {
+   "id": 2,
+   "source": "synthetic stress test",
+   "relation": "measured_by",
+   "target": "overshoot",
+   "verdict": "supported",
+   "reason": "The stress test asserts an overshoot under ~10,500 tokens, scoring with that metric."
+  }
+ ]
+}

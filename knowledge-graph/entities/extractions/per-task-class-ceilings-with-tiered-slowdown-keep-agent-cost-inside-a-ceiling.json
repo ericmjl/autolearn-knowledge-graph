@@ -1,0 +1,117 @@
+{
+ "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9401ad2df2b38bc9",
+ "extracted_at": "2026-12-22T08:16:23-05:00",
+ "prompt_tokens": 1549,
+ "completion_tokens": 4324,
+ "reasoning_tokens": 3442,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.6,
+ "completion_tokens_all": 4324,
+ "entities": [
+  {
+   "name": "per-task-class ceilings",
+   "type": "Concept",
+   "quote": "Per-task-class ceilings, not one global number, keep agent cost inside a per-task ceiling."
+  },
+  {
+   "name": "tiered slowdown",
+   "type": "Concept",
+   "quote": "A tiered slowdown sits above the abort line: Yellow downgrades the remaining steps to a smaller local model, Orange disables enrichment tools, caps memory retrieval to the top-3 chunks, and skips self-critique passes, and Red saves state and returns a partial result instead of aborting clean."
+  },
+  {
+   "name": "AutoGen",
+   "type": "Tool",
+   "quote": "AutoGen reads token usage from the response metadata into a shared counter in the is_termination_msg hook"
+  },
+  {
+   "name": "LangGraph",
+   "type": "Tool",
+   "quote": "LangGraph routes each step through a conditional budget_check edge before deciding whether to continue."
+  },
+  {
+   "name": "is_termination_msg hook",
+   "type": "Method",
+   "quote": "AutoGen reads token usage from the response metadata into a shared counter in the is_termination_msg hook"
+  },
+  {
+   "name": "budget_check edge",
+   "type": "Method",
+   "quote": "LangGraph routes each step through a conditional budget_check edge before deciding whether to continue."
+  },
+  {
+   "name": "budget-status warning",
+   "type": "Concept",
+   "quote": "Once a task crosses 60% of its ceiling, the system prompt carries a budget-status warning urging the agent toward concise output and closing."
+  },
+  {
+   "name": "synthetic stress test",
+   "type": "Method",
+   "quote": "A synthetic stress test in CI forces each tier against a deliberately oversized task and asserts the exit reason, an overshoot under ~10,500 tokens, and preserved partial output."
+  },
+  {
+   "name": "overshoot",
+   "type": "Metric",
+   "quote": "A synthetic stress test in CI forces each tier against a deliberately oversized task and asserts the exit reason, an overshoot under ~10,500 tokens, and preserved partial output."
+  },
+  {
+   "name": "agentic routing",
+   "type": "Concept",
+   "quote": "agentic routing multiplies cost further"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AutoGen",
+   "relation": "uses",
+   "target": "is_termination_msg hook",
+   "quote": "AutoGen reads token usage from the response metadata into a shared counter in the is_termination_msg hook",
+   "verifier": "supported",
+   "verifier_reason": "AutoGen reads token usage in the is_termination_msg hook, indicating it uses the hook.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LangGraph",
+   "relation": "uses",
+   "target": "budget_check edge",
+   "quote": "LangGraph routes each step through a conditional budget_check edge before deciding whether to continue.",
+   "verifier": "supported",
+   "verifier_reason": "LangGraph routes each step through the conditional budget_check edge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "synthetic stress test",
+   "relation": "measured_by",
+   "target": "overshoot",
+   "quote": "A synthetic stress test in CI forces each tier against a deliberately oversized task and asserts the exit reason, an overshoot under ~10,500 tokens, and preserved partial output.",
+   "verifier": "supported",
+   "verifier_reason": "The stress test asserts an overshoot under ~10,500 tokens, scoring with that metric."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "budget-status warning",
+    "relation": "depends_on",
+    "target": "per-task-class ceilings",
+    "quote": "Once a task crosses 60% of its ceiling, the system prompt carries a budget-status warning urging the agent toward concise output and closing."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

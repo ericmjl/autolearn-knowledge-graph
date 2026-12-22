@@ -56763,6 +56763,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+  "kind": "source-note",
+  "surface": "AutoGen",
+  "type": "Tool",
+  "quote": "the agent loop (AutoGen is_termination_msg hook, LangGraph conditional edge budget_check)",
+  "id": "autogen",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+  "kind": "source-note",
+  "surface": "LangGraph",
+  "type": "Tool",
+  "quote": "the agent loop (AutoGen is_termination_msg hook, LangGraph conditional edge budget_check)",
+  "id": "langgraph",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+  "kind": "source-note",
+  "surface": "agent loop",
+  "type": "Concept",
+  "quote": "the agent loop (AutoGen is_termination_msg hook, LangGraph conditional edge budget_check)",
+  "id": "agent-loop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+  "kind": "source-note",
+  "surface": "plan-and-execute loop",
+  "type": "Method",
+  "quote": "a plan-and-execute loop with memory retrieval, tool calls, and self-critique",
+  "id": "plan-and-execute-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+  "kind": "source-note",
+  "surface": "memory retrieval",
+  "type": "Concept",
+  "quote": "a plan-and-execute loop with memory retrieval, tool calls, and self-critique",
+  "id": "memory-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+  "kind": "source-note",
+  "surface": "direct query",
+  "type": "Concept",
+  "quote": "a single task that costs 2,000 tokens as a direct query can cost 2-4 million tokens through a plan-and-execute loop",
+  "id": "direct-query",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+  "kind": "source-note",
+  "surface": "ceiling state",
+  "type": "Concept",
+  "quote": "Ceiling state must live in operator-controlled memory.",
+  "id": "ceiling-state",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+  "kind": "source-note",
+  "surface": "operator-controlled memory",
+  "type": "Concept",
+  "quote": "keep ceiling state in operator-controlled memory, not in-context",
+  "id": "operator-controlled-memory",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+  "kind": "source-note",
+  "surface": "COST_WARNING",
+  "type": "Concept",
+  "quote": "At 60% ceiling consumption the article injects a COST_WARNING into the system prompt",
+  "id": "cost_warning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+  "kind": "source-note",
+  "surface": "CI stress test",
+  "type": "Method",
+  "quote": "Guardrails need a CI stress test.",
+  "id": "ci-stress-test",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+  "kind": "source-note",
+  "surface": "token cost",
+  "type": "Metric",
+  "quote": "Agentic routing multiplies token cost by 1000x-2000x.",
+  "id": "token-cost",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+  "kind": "source-note",
+  "surface": "reflection loop",
+  "type": "Concept",
+  "quote": "a critic-coder reflection loop that never converged and burned roughly 40 million tokens across 72 hours",
+  "id": "reflection-loop",
+  "how": "new"
+ },
+ {
   "note": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
   "kind": "source-note",
   "surface": "Anthropic",
@@ -69666,7 +69774,7 @@
   "type": "Method",
   "quote": "Single-turn scoring (brand alignment per response, A=100%, B=50%, C=0%)",
   "id": "single-turn-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
@@ -69675,7 +69783,7 @@
   "type": "Method",
   "quote": "multi-turn scoring (conversation-level resolution, Yes=100%, No=0%)",
   "id": "multi-turn-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
@@ -69684,7 +69792,7 @@
   "type": "Concept",
   "quote": "Nesting all turns under one conversation trace via a shared span ID",
   "id": "shared-span-id",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
@@ -69693,7 +69801,7 @@
   "type": "Tool",
   "quote": "Topics generates a natural-language summary per conversation",
   "id": "topics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
@@ -69702,7 +69810,7 @@
   "type": "Method",
   "quote": "Online scoring rules in the Logs page under Automations run asynchronously",
   "id": "online-scoring-rules",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
@@ -69711,7 +69819,7 @@
   "type": "Concept",
   "quote": "conversation-level failure modes (dropped context, circular exchanges, unresolved issues)",
   "id": "conversation-level-failure-modes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
@@ -115443,6 +115551,96 @@
   "how": "alias"
  },
  {
+  "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+  "kind": "evergreen",
+  "surface": "per-task-class ceilings",
+  "type": "Concept",
+  "quote": "Per-task-class ceilings, not one global number, keep agent cost inside a per-task ceiling.",
+  "id": "per-task-class-ceilings",
+  "how": "new"
+ },
+ {
+  "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+  "kind": "evergreen",
+  "surface": "tiered slowdown",
+  "type": "Concept",
+  "quote": "A tiered slowdown sits above the abort line: Yellow downgrades the remaining steps to a smaller local model, Orange disables enrichment tools, caps memory retrieval to the top-3 chunks, and skips self-critique passes, and Red saves state and returns a partial result instead of aborting clean.",
+  "id": "tiered-slowdown",
+  "how": "new"
+ },
+ {
+  "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+  "kind": "evergreen",
+  "surface": "AutoGen",
+  "type": "Tool",
+  "quote": "AutoGen reads token usage from the response metadata into a shared counter in the is_termination_msg hook",
+  "id": "autogen",
+  "how": "alias"
+ },
+ {
+  "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+  "kind": "evergreen",
+  "surface": "LangGraph",
+  "type": "Tool",
+  "quote": "LangGraph routes each step through a conditional budget_check edge before deciding whether to continue.",
+  "id": "langgraph",
+  "how": "alias"
+ },
+ {
+  "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+  "kind": "evergreen",
+  "surface": "is_termination_msg hook",
+  "type": "Method",
+  "quote": "AutoGen reads token usage from the response metadata into a shared counter in the is_termination_msg hook",
+  "id": "is_termination_msg-hook",
+  "how": "new"
+ },
+ {
+  "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+  "kind": "evergreen",
+  "surface": "budget_check edge",
+  "type": "Method",
+  "quote": "LangGraph routes each step through a conditional budget_check edge before deciding whether to continue.",
+  "id": "budget_check-edge",
+  "how": "new"
+ },
+ {
+  "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+  "kind": "evergreen",
+  "surface": "budget-status warning",
+  "type": "Concept",
+  "quote": "Once a task crosses 60% of its ceiling, the system prompt carries a budget-status warning urging the agent toward concise output and closing.",
+  "id": "budget-status-warning",
+  "how": "new"
+ },
+ {
+  "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+  "kind": "evergreen",
+  "surface": "synthetic stress test",
+  "type": "Method",
+  "quote": "A synthetic stress test in CI forces each tier against a deliberately oversized task and asserts the exit reason, an overshoot under ~10,500 tokens, and preserved partial output.",
+  "id": "synthetic-stress-test",
+  "how": "new"
+ },
+ {
+  "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+  "kind": "evergreen",
+  "surface": "overshoot",
+  "type": "Metric",
+  "quote": "A synthetic stress test in CI forces each tier against a deliberately oversized task and asserts the exit reason, an overshoot under ~10,500 tokens, and preserved partial output.",
+  "id": "overshoot",
+  "how": "new"
+ },
+ {
+  "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+  "kind": "evergreen",
+  "surface": "agentic routing",
+  "type": "Concept",
+  "quote": "agentic routing multiplies cost further",
+  "id": "agentic-routing",
+  "how": "new"
+ },
+ {
   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
   "kind": "evergreen",
   "surface": "MiCP",
@@ -132396,7 +132594,7 @@
   "type": "Method",
   "quote": "a span-scoped brand-alignment scorer grading each response (A=100%, B=50%, C=0%)",
   "id": "span-scoped-brand-alignment-scorer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
@@ -132405,7 +132603,7 @@
   "type": "Method",
   "quote": "a trace-scoped conversation-quality scorer asking one question, whether the thread resolved the issue (Yes=100%, No=0%)",
   "id": "trace-scoped-conversation-quality-scorer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
@@ -132414,7 +132612,7 @@
   "type": "Concept",
   "quote": "A satisfaction-style 1-5 grade can mask the rough-edged-but-resolved thread",
   "id": "satisfaction-style-1-5-grade",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
@@ -132423,7 +132621,7 @@
   "type": "Concept",
   "quote": "the dual-score pair is the layer that separates them",
   "id": "dual-score-pair",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
@@ -132432,7 +132630,7 @@
   "type": "Concept",
   "quote": "turns per-turn eval scores into an actionable triage loop",
   "id": "triage-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
@@ -132441,7 +132639,7 @@
   "type": "Concept",
   "quote": "an unaggregated trace view stops at debugging",
   "id": "unaggregated-trace-view",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
@@ -132450,7 +132648,7 @@
   "type": "Concept",
   "quote": "Span-level checks miss the conversation-level failures",
   "id": "conversation-level-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",

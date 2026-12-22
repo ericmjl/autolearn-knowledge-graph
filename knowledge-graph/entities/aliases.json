@@ -55263,6 +55263,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "plan-and-execute-loop": {
+   "name": "plan-and-execute loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "memory-retrieval": {
+   "name": "memory retrieval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "direct-query": {
+   "name": "direct query",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ceiling-state": {
+   "name": "ceiling state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "operator-controlled-memory": {
+   "name": "operator-controlled memory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost_warning": {
+   "name": "COST_WARNING",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-stress-test": {
+   "name": "CI stress test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reflection-loop": {
+   "name": "reflection loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-task-class-ceilings": {
+   "name": "per-task-class ceilings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tiered-slowdown": {
+   "name": "tiered slowdown",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "is_termination_msg-hook": {
+   "name": "is_termination_msg hook",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "budget_check-edge": {
+   "name": "budget_check edge",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "budget-status-warning": {
+   "name": "budget-status warning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-stress-test": {
+   "name": "synthetic stress test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "overshoot": {
+   "name": "overshoot",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentic-routing": {
+   "name": "agentic routing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -83988,6 +84084,56 @@
    "string": 0.912,
    "cosine": 0.886,
    "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "memory retrieval",
+   "b": "RAG retrieval",
+   "b_id": "rag-retrieval",
+   "string": 0.759,
+   "cosine": 0.784,
+   "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CI stress test",
+   "b": "Stress testing",
+   "b_id": "stress-testing",
+   "string": 0.786,
+   "cosine": 0.845,
+   "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reflection loop",
+   "b": "selection floor",
+   "b_id": "selection-floor",
+   "string": 0.8,
+   "cosine": 0.609,
+   "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-task-class ceilings",
+   "b": "Per-task ceiling",
+   "b_id": "per-task-ceiling",
+   "string": 0.842,
+   "cosine": 0.913,
+   "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agentic routing",
+   "b": "semantic routing",
+   "b_id": "semantic-routing",
+   "string": 0.839,
+   "cosine": 0.791,
+   "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
