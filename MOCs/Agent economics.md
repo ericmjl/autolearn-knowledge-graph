@@ -74,6 +74,7 @@
 - [[exact-minimum-action-bounds-expose-the-cost-binary-success-hides|Exact minimum-action bounds expose the cost binary success hides]]
 - [[a-cheap-live-judge-turns-weekly-review-into-continuous-coverage|A cheap live judge turns weekly review into continuous coverage]]
 - [[per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling|Per-task-class ceilings with tiered slowdown keep agent cost inside a ceiling]]
+- [[self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier|Self-consistency matches multi-agent coordination on the cost-accuracy frontier]]
 
 ## Open questions
 

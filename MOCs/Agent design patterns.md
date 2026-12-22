@@ -101,6 +101,7 @@
 - [[notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic|How to Decide Whether Your Enterprise AI Workflow Needs an Agent or a Deterministic Pipeline]]
 - [[notes-on-llm-router-quality-degradation-and-silent-user-churn|LLM Router Quality Degradation and Silent User Churn]]
 - [[notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea|Your LLM Got Quietly Dumber Last Week. Your Dashboards Have No Idea.]]
+- [[notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent|Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows]]
 
 ## Notes
 

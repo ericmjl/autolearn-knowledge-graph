@@ -40222,6 +40222,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers.md"
+    },
+    {
+      "id": "raw-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+      "type": "RawArticle",
+      "label": "Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows",
+      "title": "Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows",
+      "url": "https://aipapers.ai/paper/27162806",
+      "hash_sha256": "e53222870502fd1d",
+      "fetched_at": "2026-12-22T22:02:16Z",
+      "fetch_status": "ok",
+      "domain": "aipapers.ai",
+      "path": "raw/sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent.md",
+      "created_at": "2026-12-22T22:12:31Z"
+    },
+    {
+      "id": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+      "type": "SourceNote",
+      "label": "Notes on: Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows",
+      "title": "Notes on: Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows",
+      "raw": "sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+      "url": "https://aipapers.ai/paper/27162806",
+      "created_at": "2026-12-22T22:02:55Z",
+      "updated_at": "2026-12-22T22:02:55Z",
+      "path": "source-notes/notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent.md"
+    },
+    {
+      "id": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+      "type": "EvergreenNote",
+      "label": "Self-consistency matches multi-agent coordination on the cost-accuracy frontier",
+      "title": "Self-consistency matches multi-agent coordination on the cost-accuracy frontier",
+      "slug": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+      "inputs": [
+        "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+        "budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from",
+        "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone"
+      ],
+      "provenance_urls": [
+        "https://aipapers.ai/paper/27162806",
+        "https://arxiv.org/html/2611.17610v1",
+        "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2407.01502",
+        "https://calltothink.com/blog/agent-benchmarks-ignore-cost/"
+      ],
+      "created_at": "2026-12-22T22:09:20Z",
+      "updated_at": "2026-12-22T22:09:20Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier.md"
     }
   ],
   "edges": [
@@ -61669,6 +61719,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -64302,6 +64359,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
       "target": "raw-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+      "target": "raw-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent"
     },
     {
       "type": "SUMMARIZES",
@@ -72773,6 +72835,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+      "target": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+      "target": "budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+      "target": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "self-incrimination-exposes-covert-misbehavior-across-long-tool-using-trajectories",
       "target": "notes-on-training-agents-to-self-report-misbehavior-78bfbc"
     },
@@ -74623,8 +74700,50 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
-      "target": "every-agent",
+      "source": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+      "target": "multi-agent-coordination",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+      "target": "multi-agent-coordination",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+      "target": "token-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
