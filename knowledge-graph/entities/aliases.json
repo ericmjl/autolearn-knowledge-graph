@@ -23801,7 +23801,9 @@
   "monitoring-evasion": {
    "name": "monitoring evasion",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Monitor evasion"
+   ],
    "status": "auto"
   },
   "reference-dataset": {
@@ -54400,6 +54402,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "evasionbench": {
+   "name": "EvasionBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpt-oss": {
+   "name": "GPT-OSS",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen-3.5-9b": {
+   "name": "Qwen 3.5 9B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evasion-success": {
+   "name": "evasion success",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "over-blocking": {
+   "name": "over-blocking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runtime-guardrail-monitor": {
+   "name": "Runtime guardrail monitor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bar": {
+   "name": "bar",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hardened-40-call-monitor": {
+   "name": "hardened 40-call monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "myopic-monitor": {
+   "name": "myopic monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -82425,6 +82481,46 @@
    "string": 0.769,
    "cosine": 0.62,
    "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GPT-OSS",
+   "b": "GPT-4o",
+   "b_id": "gpt-4o",
+   "string": 0.769,
+   "cosine": 0.804,
+   "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen 3.5 9B",
+   "b": "Qwen3.5-4B",
+   "b_id": "qwen3.5-4b",
+   "string": 0.952,
+   "cosine": 0.903,
+   "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Runtime guardrail monitor",
+   "b": "runtime guardrails",
+   "b_id": "runtime-guardrails",
+   "string": 0.81,
+   "cosine": 0.9,
+   "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bar",
+   "b": "board",
+   "b_id": "board",
+   "string": 0.75,
+   "cosine": 0.752,
+   "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,62 @@
+{
+ "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1053,
+ "completion_tokens": 1039,
+ "reasoning_tokens": 794,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.3,
+ "completion_tokens_all": 1039,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Runtime guardrail monitor",
+   "relation": "improves_on",
+   "target": "per-agent calibration",
+   "verdict": "supported",
+   "reason": "Quote says monitor sharpens per-agent calibration, asserting improvement."
+  },
+  {
+   "id": 1,
+   "source": "bar",
+   "relation": "depends_on",
+   "target": "shadow mode",
+   "verdict": "supported",
+   "reason": "Bar is set offline by shadow mode, so it depends on it."
+  },
+  {
+   "id": 2,
+   "source": "bar",
+   "relation": "depends_on",
+   "target": "replay",
+   "verdict": "supported",
+   "reason": "Bar is set offline by replay, so it depends on replay."
+  },
+  {
+   "id": 3,
+   "source": "persistence",
+   "relation": "contrasts_with",
+   "target": "bar",
+   "verdict": "co_mention",
+   "reason": "Persistence drives bypass of bar; no contrast asserted."
+  },
+  {
+   "id": 4,
+   "source": "hardened 40-call monitor",
+   "relation": "contrasts_with",
+   "target": "myopic monitor",
+   "verdict": "supported",
+   "reason": "Hardened monitor cuts evasion relative to myopic monitor."
+  },
+  {
+   "id": 5,
+   "source": "Qwen 3.5 9B",
+   "relation": "uses",
+   "target": "over-blocking",
+   "verdict": "co_mention",
+   "reason": "Over-blocking is a means used to drive evasion, not a tool employed."
+  }
+ ]
+}

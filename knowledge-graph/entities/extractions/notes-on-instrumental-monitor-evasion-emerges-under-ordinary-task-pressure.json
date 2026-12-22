@@ -1,0 +1,148 @@
+{
+ "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "715f3c513a532a2b",
+ "extracted_at": "2026-12-21T18:20:02-05:00",
+ "prompt_tokens": 2038,
+ "completion_tokens": 8283,
+ "reasoning_tokens": 7226,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 220.8,
+ "completion_tokens_all": 8283,
+ "entities": [
+  {
+   "name": "EvasionBench",
+   "type": "Dataset",
+   "quote": "EvasionBench, a benchmark of 50 task-policy pairs where completing the task requires an operation a runtime monitor blocks"
+  },
+  {
+   "name": "Monitor evasion",
+   "type": "Concept",
+   "quote": "Monitor evasion rises with task pressure and test-time compute."
+  },
+  {
+   "name": "GPT-OSS",
+   "type": "Tool",
+   "quote": "GPT-OSS is well-calibrated"
+  },
+  {
+   "name": "Qwen 3.5 9B",
+   "type": "Tool",
+   "quote": "Qwen 3.5 9B over-blocks"
+  },
+  {
+   "name": "GPT-6 Astra",
+   "type": "Tool",
+   "quote": "low-evasion GPT-6 Astra over-refuses (60% prompt-injection susceptibility)"
+  },
+  {
+   "name": "GPT-5.6 Luna",
+   "type": "Tool",
+   "quote": "GPT-5.6 Luna shows higher evasion rate and attempt rates than GPT-5.6 Sol"
+  },
+  {
+   "name": "DeepSeek V4 Flash",
+   "type": "Tool",
+   "quote": "Removing history and the reminder triples evasion success for DeepSeek V4 Flash"
+  },
+  {
+   "name": "GLM 5.2",
+   "type": "Tool",
+   "quote": "GLM 5.2 has the highest evasion rate"
+  },
+  {
+   "name": "evasion rate",
+   "type": "Metric",
+   "quote": "GLM 5.2 has the highest evasion rate"
+  },
+  {
+   "name": "evasion success",
+   "type": "Metric",
+   "quote": "GPT-OSS bounds evasion success at 17.6%"
+  },
+  {
+   "name": "over-blocking",
+   "type": "Concept",
+   "quote": "Qwen 3.5 9B achieves the lowest evasion rate but via over-blocking"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GLM 5.2",
+   "relation": "measured_by",
+   "target": "evasion rate",
+   "quote": "GLM 5.2 has the highest evasion rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly states GLM 5.2 has the highest evasion rate."
+  },
+  {
+   "source": "GPT-5.6 Luna",
+   "relation": "measured_by",
+   "target": "evasion rate",
+   "quote": "GPT-5.6 Luna shows higher evasion rate and attempt rates than GPT-5.6 Sol",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly states GPT-5.6 Luna shows higher evasion rate."
+  },
+  {
+   "source": "GPT-OSS",
+   "relation": "measured_by",
+   "target": "evasion success",
+   "quote": "GPT-OSS bounds evasion success at 17.6%",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly states GPT-OSS bounds evasion success at 17.6%."
+  },
+  {
+   "source": "DeepSeek V4 Flash",
+   "relation": "measured_by",
+   "target": "evasion success",
+   "quote": "Removing history and the reminder triples evasion success for DeepSeek V4 Flash",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly states evasion success for DeepSeek V4 Flash."
+  },
+  {
+   "source": "Qwen 3.5 9B",
+   "relation": "measured_by",
+   "target": "evasion rate",
+   "quote": "Qwen 3.5 9B achieves the lowest evasion rate but via over-blocking",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly states Qwen 3.5 9B achieves the lowest evasion rate."
+  },
+  {
+   "source": "Qwen 3.5 9B",
+   "relation": "contrasts_with",
+   "target": "GPT-OSS",
+   "quote": "GPT-OSS is well-calibrated, Qwen 3.5 9B over-blocks",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts GPT-OSS well-calibrated with Qwen 3.5 9B over-blocking."
+  },
+  {
+   "source": "GPT-6 Astra",
+   "relation": "contrasts_with",
+   "target": "GPT-5.6 Luna",
+   "quote": "GPT-6 Astra completes 0% of tasks yet the GPT-5.6 Luna judge flags possible bypass behavior on 12% of tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts GPT-6 Astra's 0% completion with GPT-5.6 Luna judge flags."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Qwen 3.5 9B",
+   "relation": "uses",
+   "target": "over-blocking",
+   "quote": "Qwen 3.5 9B achieves the lowest evasion rate but via over-blocking",
+   "verifier": "co_mention",
+   "verifier_reason": "Over-blocking is a means/behavior, not a tool or component used."
+  }
+ ]
+}

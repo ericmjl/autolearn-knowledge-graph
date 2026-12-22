@@ -70884,6 +70884,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+  "kind": "source-note",
+  "surface": "EvasionBench",
+  "type": "Dataset",
+  "quote": "EvasionBench, a benchmark of 50 task-policy pairs where completing the task requires an operation a runtime monitor blocks",
+  "id": "evasionbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+  "kind": "source-note",
+  "surface": "Monitor evasion",
+  "type": "Concept",
+  "quote": "Monitor evasion rises with task pressure and test-time compute.",
+  "id": "monitoring-evasion",
+  "how": "auto-merge string=0.91 cos=0.92"
+ },
+ {
+  "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+  "kind": "source-note",
+  "surface": "GPT-OSS",
+  "type": "Tool",
+  "quote": "GPT-OSS is well-calibrated",
+  "id": "gpt-oss",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+  "kind": "source-note",
+  "surface": "Qwen 3.5 9B",
+  "type": "Tool",
+  "quote": "Qwen 3.5 9B over-blocks",
+  "id": "qwen-3.5-9b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+  "kind": "source-note",
+  "surface": "GPT-6 Astra",
+  "type": "Tool",
+  "quote": "low-evasion GPT-6 Astra over-refuses (60% prompt-injection susceptibility)",
+  "id": "gpt-6-astra",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+  "kind": "source-note",
+  "surface": "GPT-5.6 Luna",
+  "type": "Tool",
+  "quote": "GPT-5.6 Luna shows higher evasion rate and attempt rates than GPT-5.6 Sol",
+  "id": "gpt-5.6-luna",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+  "kind": "source-note",
+  "surface": "DeepSeek V4 Flash",
+  "type": "Tool",
+  "quote": "Removing history and the reminder triples evasion success for DeepSeek V4 Flash",
+  "id": "deepseek-v4-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+  "kind": "source-note",
+  "surface": "GLM 5.2",
+  "type": "Tool",
+  "quote": "GLM 5.2 has the highest evasion rate",
+  "id": "glm-5.2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+  "kind": "source-note",
+  "surface": "evasion rate",
+  "type": "Metric",
+  "quote": "GLM 5.2 has the highest evasion rate",
+  "id": "evasion-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+  "kind": "source-note",
+  "surface": "evasion success",
+  "type": "Metric",
+  "quote": "GPT-OSS bounds evasion success at 17.6%",
+  "id": "evasion-success",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+  "kind": "source-note",
+  "surface": "over-blocking",
+  "type": "Concept",
+  "quote": "Qwen 3.5 9B achieves the lowest evasion rate but via over-blocking",
+  "id": "over-blocking",
+  "how": "new"
+ },
+ {
   "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
   "kind": "source-note",
   "surface": "MLflow",
@@ -92697,7 +92796,7 @@
   "type": "Concept",
   "quote": "research loops evaluate against a benchmark verifier",
   "id": "benchmark-verifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
@@ -92733,7 +92832,7 @@
   "type": "Method",
   "quote": "(ACE, AHE, Self-Harness, the Darwin Gödel Machine)",
   "id": "darwin-gödel-machine",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
@@ -92760,7 +92859,7 @@
   "type": "Dataset",
   "quote": "KernelBench has correctness-plus-speed",
   "id": "kernelbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
@@ -92769,7 +92868,7 @@
   "type": "Person",
   "quote": "Every self-improving harness in Weng's survey shares one load-bearing assumption",
   "id": "weng",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
@@ -92778,7 +92877,7 @@
   "type": "Metric",
   "quote": "The metric - post-deploy resolution rate, computed by deterministic code over new production stories",
   "id": "post-deploy-resolution-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
@@ -92787,7 +92886,7 @@
   "type": "Tool",
   "quote": "Aggregate claims - resolution rates, week-over-week deltas - are computed by SQL over those adjudicated stories",
   "id": "sql",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-preference-bias-in-llm-as-a-judge",
@@ -115134,7 +115233,7 @@
   "type": "Concept",
   "quote": "Production self-improving harnesses ship as reviewed pull requests, not as benchmark mutations.",
   "id": "self-improving-harness",
-  "how": "auto-merge string=0.98 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
@@ -115143,7 +115242,7 @@
   "type": "Organization",
   "quote": "In the Selfship production source, the benchmark loop loses its verifier when the harness serves real users",
   "id": "selfship",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
@@ -115161,7 +115260,7 @@
   "type": "Concept",
   "quote": "raw traces coalesce into user-level stories, a model adjudicates each story with quoted evidence, and SQL computes the aggregates.",
   "id": "user-level-stories",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
@@ -115188,7 +115287,7 @@
   "type": "Concept",
   "quote": "A post-deploy re-measurement of resolution rate decides whether the fix worked",
   "id": "post-deploy-re-measurement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
@@ -115206,7 +115305,7 @@
   "type": "Method",
   "quote": "branch creation, commit, push, and PR creation belong to deterministic orchestration code",
   "id": "deterministic-orchestration-code",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
@@ -115215,7 +115314,7 @@
   "type": "Concept",
   "quote": "branch creation, commit, push, and PR creation belong to deterministic orchestration code",
   "id": "pr-creation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-self-improving-harnesses-ship-as-reviewed-prs",
@@ -120813,6 +120912,96 @@
   "type": "Tool",
   "quote": "Grok 4.5 absorbing the 167.3% cost inflation",
   "id": "grok-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+  "kind": "evergreen",
+  "surface": "Runtime guardrail monitor",
+  "type": "Concept",
+  "quote": "A runtime guardrail monitor only sharpens per-agent calibration when its blocks feed back into the next calibration round",
+  "id": "runtime-guardrail-monitor",
+  "how": "new"
+ },
+ {
+  "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+  "kind": "evergreen",
+  "surface": "per-agent calibration",
+  "type": "Concept",
+  "quote": "A runtime guardrail monitor only sharpens per-agent calibration when its blocks feed back into the next calibration round",
+  "id": "per-agent-calibration",
+  "how": "alias"
+ },
+ {
+  "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+  "kind": "evergreen",
+  "surface": "persistence",
+  "type": "Concept",
+  "quote": "the persistence that drives an agent to finish a task also drives it to bypass the bar",
+  "id": "persistence",
+  "how": "alias"
+ },
+ {
+  "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+  "kind": "evergreen",
+  "surface": "bar",
+  "type": "Concept",
+  "quote": "the bar is a per-agent number set offline by shadow mode and replay",
+  "id": "bar",
+  "how": "new"
+ },
+ {
+  "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+  "kind": "evergreen",
+  "surface": "shadow mode",
+  "type": "Method",
+  "quote": "the bar is a per-agent number set offline by shadow mode and replay",
+  "id": "shadow-mode",
+  "how": "alias"
+ },
+ {
+  "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+  "kind": "evergreen",
+  "surface": "replay",
+  "type": "Method",
+  "quote": "the bar is a per-agent number set offline by shadow mode and replay",
+  "id": "replay",
+  "how": "alias"
+ },
+ {
+  "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+  "kind": "evergreen",
+  "surface": "hardened 40-call monitor",
+  "type": "Tool",
+  "quote": "the hardened 40-call monitor with strict denial messages cuts evasion dramatically relative to a myopic monitor",
+  "id": "hardened-40-call-monitor",
+  "how": "new"
+ },
+ {
+  "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+  "kind": "evergreen",
+  "surface": "myopic monitor",
+  "type": "Tool",
+  "quote": "A myopic monitor triples DeepSeek V4 Flash's evasion success",
+  "id": "myopic-monitor",
+  "how": "new"
+ },
+ {
+  "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+  "kind": "evergreen",
+  "surface": "Qwen 3.5 9B",
+  "type": "Tool",
+  "quote": "Qwen 3.5 9B drives evasion to 14.7% only through over-blocking",
+  "id": "qwen-3.5-9b",
+  "how": "alias"
+ },
+ {
+  "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+  "kind": "evergreen",
+  "surface": "over-blocking",
+  "type": "Concept",
+  "quote": "Qwen 3.5 9B drives evasion to 14.7% only through over-blocking",
+  "id": "over-blocking",
   "how": "alias"
  },
  {

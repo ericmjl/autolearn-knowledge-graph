@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1161,
+ "completion_tokens": 1638,
+ "reasoning_tokens": 1285,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 57.0,
+ "completion_tokens_all": 1638,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GLM 5.2",
+   "relation": "measured_by",
+   "target": "evasion rate",
+   "verdict": "supported",
+   "reason": "Quote directly states GLM 5.2 has the highest evasion rate."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.6 Luna",
+   "relation": "measured_by",
+   "target": "evasion rate",
+   "verdict": "supported",
+   "reason": "Quote directly states GPT-5.6 Luna shows higher evasion rate."
+  },
+  {
+   "id": 2,
+   "source": "GPT-OSS",
+   "relation": "measured_by",
+   "target": "evasion success",
+   "verdict": "supported",
+   "reason": "Quote directly states GPT-OSS bounds evasion success at 17.6%."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek V4 Flash",
+   "relation": "measured_by",
+   "target": "evasion success",
+   "verdict": "supported",
+   "reason": "Quote directly states evasion success for DeepSeek V4 Flash."
+  },
+  {
+   "id": 4,
+   "source": "Qwen 3.5 9B",
+   "relation": "measured_by",
+   "target": "evasion rate",
+   "verdict": "supported",
+   "reason": "Quote directly states Qwen 3.5 9B achieves the lowest evasion rate."
+  },
+  {
+   "id": 5,
+   "source": "Qwen 3.5 9B",
+   "relation": "contrasts_with",
+   "target": "GPT-OSS",
+   "verdict": "supported",
+   "reason": "Quote contrasts GPT-OSS well-calibrated with Qwen 3.5 9B over-blocking."
+  },
+  {
+   "id": 6,
+   "source": "GPT-6 Astra",
+   "relation": "contrasts_with",
+   "target": "GPT-5.6 Luna",
+   "verdict": "supported",
+   "reason": "Quote contrasts GPT-6 Astra's 0% completion with GPT-5.6 Luna judge flags."
+  },
+  {
+   "id": 7,
+   "source": "Qwen 3.5 9B",
+   "relation": "uses",
+   "target": "over-blocking",
+   "verdict": "co_mention",
+   "reason": "Over-blocking is a means/behavior, not a tool or component used."
+  }
+ ]
+}
