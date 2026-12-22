@@ -1,0 +1,131 @@
+{
+ "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e18690453845df86",
+ "extracted_at": "2026-12-21T23:19:24-05:00",
+ "prompt_tokens": 1371,
+ "completion_tokens": 4436,
+ "reasoning_tokens": 3438,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 132.3,
+ "completion_tokens_all": 4436,
+ "entities": [
+  {
+   "name": "continuous coverage",
+   "type": "Concept",
+   "quote": "A cheap live judge turns weekly review into continuous coverage"
+  },
+  {
+   "name": "weekly review",
+   "type": "Concept",
+   "quote": "A cheap live judge turns weekly review into continuous coverage"
+  },
+  {
+   "name": "Galileo's Luna",
+   "type": "Tool",
+   "quote": "In the tiny-judge source, Galileo's Luna, a roughly 440-million-parameter model, scores each response in milliseconds"
+  },
+  {
+   "name": "GPT-5.6 Luna",
+   "type": "Tool",
+   "quote": "GPT-5.6 Luna went to $0.20 input / $1.20 output per million tokens on July 30, an 80% cut"
+  },
+  {
+   "name": "Gemini 3.1 Flash-Lite",
+   "type": "Tool",
+   "quote": "undercutting Gemini 3.1 Flash-Lite at $0.25/$1.50"
+  },
+  {
+   "name": "Claude Haiku 4.5",
+   "type": "Tool",
+   "quote": "sitting at one-fifth of Claude Haiku 4.5's $1 input"
+  },
+  {
+   "name": "tuned threshold",
+   "type": "Concept",
+   "quote": "milliseconds per response, a tuned threshold, and sampled traffic"
+  },
+  {
+   "name": "miss rate",
+   "type": "Metric",
+   "quote": "Set the threshold to the miss rate the team can absorb"
+  },
+  {
+   "name": "live traffic",
+   "type": "Concept",
+   "quote": "Wired to a random sample of live traffic, a regression that would otherwise wait for the next scheduled review gets flagged the moment it ships."
+  },
+  {
+   "name": "per-call scoring cost",
+   "type": "Metric",
+   "quote": "per-call scoring cost is the number that flips the cohort layer from gating significant changes to continuous coverage"
+  }
+ ],
+ "relations": [
+  {
+   "source": "continuous coverage",
+   "relation": "improves_on",
+   "target": "weekly review",
+   "quote": "A cheap live judge turns weekly review into continuous coverage",
+   "verifier": "supported",
+   "verifier_reason": "Quote turns weekly review into continuous coverage, implying improvement/extension."
+  },
+  {
+   "source": "Galileo's Luna",
+   "relation": "uses",
+   "target": "live traffic",
+   "quote": "Galileo's Luna, a roughly 440-million-parameter model, scores each response in milliseconds at a fraction of a frontier-model judge's cost. Wired to a random sample of live traffic",
+   "verifier": "supported",
+   "verifier_reason": "Luna is described as wired to a random sample of live traffic.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-5.6 Luna",
+   "relation": "contrasts_with",
+   "target": "Gemini 3.1 Flash-Lite",
+   "quote": "GPT-5.6 Luna went to $0.20 input / $1.20 output per million tokens on July 30, an 80% cut, undercutting Gemini 3.1 Flash-Lite at $0.25/$1.50",
+   "verifier": "supported",
+   "verifier_reason": "Luna is priced undercutting Gemini 3.1 Flash-Lite, setting them against each other."
+  },
+  {
+   "source": "GPT-5.6 Luna",
+   "relation": "contrasts_with",
+   "target": "Claude Haiku 4.5",
+   "quote": "GPT-5.6 Luna went to $0.20 input / $1.20 output per million tokens on July 30, an 80% cut, undercutting Gemini 3.1 Flash-Lite at $0.25/$1.50 and sitting at one-fifth of Claude Haiku 4.5's $1 input.",
+   "verifier": "supported",
+   "verifier_reason": "Luna is compared against Claude Haiku 4.5 on input price."
+  },
+  {
+   "source": "continuous coverage",
+   "relation": "depends_on",
+   "target": "per-call scoring cost",
+   "quote": "per-call scoring cost is the number that flips the cohort layer from gating significant changes to continuous coverage",
+   "verifier": "supported",
+   "verifier_reason": "Per-call scoring cost is the factor enabling continuous coverage."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "tuned threshold",
+    "relation": "depends_on",
+    "target": "miss rate",
+    "quote": "Set the threshold to the miss rate the team can absorb"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

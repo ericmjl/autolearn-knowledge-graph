@@ -495,6 +495,96 @@
   "how": "alias"
  },
  {
+  "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "continuous coverage",
+  "type": "Concept",
+  "quote": "A cheap live judge turns weekly review into continuous coverage",
+  "id": "continuous-coverage",
+  "how": "alias"
+ },
+ {
+  "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "weekly review",
+  "type": "Concept",
+  "quote": "A cheap live judge turns weekly review into continuous coverage",
+  "id": "weekly-review",
+  "how": "new"
+ },
+ {
+  "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "Galileo's Luna",
+  "type": "Tool",
+  "quote": "In the tiny-judge source, Galileo's Luna, a roughly 440-million-parameter model, scores each response in milliseconds",
+  "id": "galileo-s-luna",
+  "how": "new"
+ },
+ {
+  "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "GPT-5.6 Luna",
+  "type": "Tool",
+  "quote": "GPT-5.6 Luna went to $0.20 input / $1.20 output per million tokens on July 30, an 80% cut",
+  "id": "gpt-5.6-luna",
+  "how": "alias"
+ },
+ {
+  "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "Gemini 3.1 Flash-Lite",
+  "type": "Tool",
+  "quote": "undercutting Gemini 3.1 Flash-Lite at $0.25/$1.50",
+  "id": "gemini-3.1-flash-lite",
+  "how": "alias"
+ },
+ {
+  "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "Claude Haiku 4.5",
+  "type": "Tool",
+  "quote": "sitting at one-fifth of Claude Haiku 4.5's $1 input",
+  "id": "claude-haiku-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "tuned threshold",
+  "type": "Concept",
+  "quote": "milliseconds per response, a tuned threshold, and sampled traffic",
+  "id": "tuned-threshold",
+  "how": "new"
+ },
+ {
+  "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "miss rate",
+  "type": "Metric",
+  "quote": "Set the threshold to the miss rate the team can absorb",
+  "id": "miss-rate",
+  "how": "new"
+ },
+ {
+  "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "live traffic",
+  "type": "Concept",
+  "quote": "Wired to a random sample of live traffic, a regression that would otherwise wait for the next scheduled review gets flagged the moment it ships.",
+  "id": "live-traffic",
+  "how": "alias"
+ },
+ {
+  "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "per-call scoring cost",
+  "type": "Metric",
+  "quote": "per-call scoring cost is the number that flips the cohort layer from gating significant changes to continuous coverage",
+  "id": "per-call-scoring-cost",
+  "how": "alias"
+ },
+ {
   "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
   "kind": "evergreen",
   "surface": "checkable goal",
@@ -6864,7 +6954,7 @@
   "type": "Concept",
   "quote": "agent autonomy is added only where the path cannot be predicted",
   "id": "agent-autonomy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
@@ -6873,7 +6963,7 @@
   "type": "Concept",
   "quote": "Deterministic orchestration is the default; agent autonomy is added only where the path cannot be predicted",
   "id": "deterministic-orchestration-code",
-  "how": "auto-merge string=0.92 cos=0.93"
+  "how": "alias"
  },
  {
   "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
@@ -6891,7 +6981,7 @@
   "type": "Method",
   "quote": "a deterministic pipeline, an AI-assisted pipeline, and a bounded agent tested on the same scenarios",
   "id": "ai-assisted-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
@@ -6900,7 +6990,7 @@
   "type": "Method",
   "quote": "promote to a bounded agent only when the baseline comparison shows the gain",
   "id": "bounded-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
@@ -6918,7 +7008,7 @@
   "type": "Tool",
   "quote": "deterministic services holding permission, execution, and consequential actions",
   "id": "deterministic-services",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adversarial-independence-is-three-properties-not-one-frame",
@@ -68532,7 +68622,7 @@
   "type": "Concept",
   "quote": "pick a deterministic pipeline when steps are stable and rules explicit",
   "id": "deterministic-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
@@ -68577,7 +68667,7 @@
   "type": "Concept",
   "quote": "OWASP's LLM security guidance names prompt injection and excessive agency as risks",
   "id": "excessive-agency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
@@ -68586,7 +68676,7 @@
   "type": "Metric",
   "quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior.",
   "id": "end-to-end-task-success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
@@ -68595,7 +68685,7 @@
   "type": "Metric",
   "quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior.",
   "id": "tool-selection-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
@@ -68622,7 +68712,7 @@
   "type": "Metric",
   "quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior.",
   "id": "human-escalation-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
@@ -91699,6 +91789,78 @@
   "quote": "LLM trajectory judges (45.4% to 49.0%) pick no better than chance at the same candidate pool.",
   "id": "llm-trajectory-judges",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+  "kind": "source-note",
+  "surface": "Luna",
+  "type": "Tool",
+  "quote": "Galileo's Luna model runs at roughly 440 million parameters, scores each response in milliseconds, and costs a fraction of what a frontier-model judge would.",
+  "id": "luna",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+  "kind": "source-note",
+  "surface": "GPT-5.6 Luna",
+  "type": "Tool",
+  "quote": "GPT-5.6 Luna went to $0.20 input / $1.20 output per million tokens on July 30.",
+  "id": "gpt-5.6-luna",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+  "kind": "source-note",
+  "surface": "Gemini 3.1 Flash-Lite",
+  "type": "Tool",
+  "quote": "Luna's input now undercuts Gemini 3.1 Flash-Lite ($0.25/$1.50) and sits at one-fifth of Claude Haiku 4.5's $1 input.",
+  "id": "gemini-3.1-flash-lite",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+  "kind": "source-note",
+  "surface": "Claude Haiku 4.5",
+  "type": "Tool",
+  "quote": "Luna's input now undercuts Gemini 3.1 Flash-Lite ($0.25/$1.50) and sits at one-fifth of Claude Haiku 4.5's $1 input.",
+  "id": "claude-haiku-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+  "kind": "source-note",
+  "surface": "random sample of live traffic",
+  "type": "Concept",
+  "quote": "Wire a model like Luna to a random sample of live traffic.",
+  "id": "random-sample-of-live-traffic",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+  "kind": "source-note",
+  "surface": "once-a-week eval",
+  "type": "Concept",
+  "quote": "A once-a-week eval doesn't catch what breaks on a Tuesday.",
+  "id": "once-a-week-eval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+  "kind": "source-note",
+  "surface": "threshold",
+  "type": "Concept",
+  "quote": "The threshold behind the judge is the real work.",
+  "id": "threshold",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+  "kind": "source-note",
+  "surface": "milliseconds",
+  "type": "Metric",
+  "quote": "Galileo's Luna model runs at roughly 440 million parameters, scores each response in milliseconds, and costs a fraction of what a frontier-model judge would.",
+  "id": "milliseconds",
+  "how": "new"
  },
  {
   "note": "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",

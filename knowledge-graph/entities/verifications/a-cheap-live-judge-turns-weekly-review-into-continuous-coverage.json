@@ -1,0 +1,54 @@
+{
+ "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1132,
+ "completion_tokens": 756,
+ "reasoning_tokens": 547,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.6,
+ "completion_tokens_all": 756,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "continuous coverage",
+   "relation": "improves_on",
+   "target": "weekly review",
+   "verdict": "supported",
+   "reason": "Quote turns weekly review into continuous coverage, implying improvement/extension."
+  },
+  {
+   "id": 1,
+   "source": "Galileo's Luna",
+   "relation": "uses",
+   "target": "live traffic",
+   "verdict": "supported",
+   "reason": "Luna is described as wired to a random sample of live traffic."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5.6 Luna",
+   "relation": "contrasts_with",
+   "target": "Gemini 3.1 Flash-Lite",
+   "verdict": "supported",
+   "reason": "Luna is priced undercutting Gemini 3.1 Flash-Lite, setting them against each other."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.6 Luna",
+   "relation": "contrasts_with",
+   "target": "Claude Haiku 4.5",
+   "verdict": "supported",
+   "reason": "Luna is compared against Claude Haiku 4.5 on input price."
+  },
+  {
+   "id": 4,
+   "source": "continuous coverage",
+   "relation": "depends_on",
+   "target": "per-call scoring cost",
+   "verdict": "supported",
+   "reason": "Per-call scoring cost is the factor enabling continuous coverage."
+  }
+ ]
+}

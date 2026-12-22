@@ -15010,7 +15010,8 @@
    "name": "gemini-3.1-flash-lite",
    "type": "Tool",
    "aliases": [
-    "Gemini 3.1 Flash Lite"
+    "Gemini 3.1 Flash Lite",
+    "Gemini 3.1 Flash-Lite"
    ],
    "status": "auto"
   },
@@ -54660,6 +54661,48 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "weekly-review": {
+   "name": "weekly review",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "galileo-s-luna": {
+   "name": "Galileo's Luna",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tuned-threshold": {
+   "name": "tuned threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "miss-rate": {
+   "name": "miss rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "random-sample-of-live-traffic": {
+   "name": "random sample of live traffic",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "once-a-week-eval": {
+   "name": "once-a-week eval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "milliseconds": {
+   "name": "milliseconds",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -82925,6 +82968,26 @@
    "string": 0.833,
    "cosine": 0.919,
    "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tuned threshold",
+   "b": "new threshold",
+   "b_id": "new-threshold",
+   "string": 0.857,
+   "cosine": 0.786,
+   "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "miss rate",
+   "b": "Admission rate",
+   "b_id": "admission-rate",
+   "string": 0.783,
+   "cosine": 0.716,
+   "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

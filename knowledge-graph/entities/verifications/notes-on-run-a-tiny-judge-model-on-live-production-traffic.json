@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1028,
+ "completion_tokens": 1115,
+ "reasoning_tokens": 952,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.3,
+ "completion_tokens_all": 1115,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Luna",
+   "relation": "uses",
+   "target": "random sample of live traffic",
+   "verdict": "supported",
+   "reason": "Quote says Luna is wired to a random sample of live traffic."
+  },
+  {
+   "id": 1,
+   "source": "Luna",
+   "relation": "measured_by",
+   "target": "milliseconds",
+   "verdict": "supported",
+   "reason": "Quote says Luna scores each response in milliseconds."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5.6 Luna",
+   "relation": "improves_on",
+   "target": "Gemini 3.1 Flash-Lite",
+   "verdict": "wrong_type",
+   "reason": "Quote compares price (undercuts), not performance improvement."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.6 Luna",
+   "relation": "contrasts_with",
+   "target": "Claude Haiku 4.5",
+   "verdict": "supported",
+   "reason": "Quote sets Luna against Claude Haiku 4.5 on input price."
+  }
+ ]
+}
