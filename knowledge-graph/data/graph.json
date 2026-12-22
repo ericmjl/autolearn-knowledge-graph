@@ -40084,6 +40084,92 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal.md"
+    },
+    {
+      "id": "retrieval-corpus",
+      "type": "Concept",
+      "label": "Retrieval Corpus",
+      "created_at": "2026-12-22T20:19:06.179149Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+        "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+        "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+        "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+        "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+        "notes-on-retrieval-augmented-generation-rag-security-cheat-sheet",
+        "notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses",
+        "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea"
+      ]
+    },
+    {
+      "id": "raw-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+      "type": "RawArticle",
+      "label": "Your LLM Got Quietly Dumber Last Week. Your Dashboards Have No Idea.",
+      "title": "Your LLM Got Quietly Dumber Last Week. Your Dashboards Have No Idea.",
+      "url": "https://dev.to/gabrielanhaia/your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea-573b",
+      "hash_sha256": "8c8e0370e21a4ddf",
+      "fetched_at": "2026-12-22T20:01:59Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea.md",
+      "created_at": "2026-12-22T20:19:06Z"
+    },
+    {
+      "id": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+      "type": "SourceNote",
+      "label": "Notes on: Your LLM Got Quietly Dumber Last Week. Your Dashboards Have No Idea.",
+      "title": "Notes on: Your LLM Got Quietly Dumber Last Week. Your Dashboards Have No Idea.",
+      "raw": "your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+      "url": "https://dev.to/gabrielanhaia/your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea-573b",
+      "created_at": "2026-12-22T20:03:18Z",
+      "updated_at": "2026-12-22T20:03:18Z",
+      "path": "source-notes/notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea.md"
+    },
+    {
+      "id": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+      "type": "EvergreenNote",
+      "label": "A fixed canary with a pinned cross-provider judge isolates silent provider swaps",
+      "title": "A fixed canary with a pinned cross-provider judge isolates silent provider swaps",
+      "slug": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+      "inputs": [
+        "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+        "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
+        "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output"
+      ],
+      "provenance_urls": [
+        "https://dev.to/gabrielanhaia/your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea-573b",
+        "https://www.shipwithjev.com/blog/judge-drift-monitoring",
+        "https://futureagi.com/blog/llm-as-judge-best-practices-2026/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://tianpan.co/blog/2026/04/10/model-fingerprinting-detecting-silent-llm-swaps",
+        "https://aitechconnect.in/tips/production-drift-detection-llm-evals",
+        "https://www.braintrust.dev/articles/agent-observability-complete-guide-2026",
+        "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.honeyhive.ai/learn/online-vs-offline-evaluation",
+        "https://arize.com/resources/agent-evals-from-traces/",
+        "https://www.evidentlyai.com/blog/how-to-align-llm-judge-with-human-labels",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4"
+      ],
+      "created_at": "2026-12-22T20:15:14Z",
+      "updated_at": "2026-12-22T20:15:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps.md"
     }
   ],
   "edges": [
@@ -61349,6 +61435,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "agent-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-bench-benchmarking-ai-agents-for-the-real-world",
+      "target": "agent-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
+      "target": "agent-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agents-discover-solutions-but-rarely-act-on-them",
+      "target": "agent-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+      "target": "agent-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-live-verification-beats-agent-self-grading",
+      "target": "agent-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-verification-beats-shared-visibility-for-agent-quality",
+      "target": "agent-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved",
+      "target": "agent-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward",
+      "target": "agent-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+      "target": "agent-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -64870,6 +65040,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+      "target": "raw-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
       "target": "raw-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do"
     },
@@ -65121,6 +65296,21 @@
       "target": "grounding-improves-when-hallucination-is-scored-per-failure-mode",
       "why": "A builds on B\u2019s per-failure-mode scoring/regression-set idea and extends it into a living threat-modeling taxonomy with adversarial/operational stakes.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+      "target": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+      "target": "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+      "target": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output"
     },
     {
       "type": "SYNTHESIZES",
@@ -74268,85 +74458,99 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
-      "target": "agent-quality",
+      "source": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+      "target": "retrieval-corpus",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+      "source": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-retrieval-augmented-generation-rag-security-cheat-sheet",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
       "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-bench-benchmarking-ai-agents-for-the-real-world",
-      "target": "agent-quality",
+      "source": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
-      "target": "agent-quality",
+      "source": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+      "target": "retrieval-corpus",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "agents-discover-solutions-but-rarely-act-on-them",
-      "target": "agent-quality",
+      "source": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+      "target": "long-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
-      "target": "agent-quality",
+      "source": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "independent-live-verification-beats-agent-self-grading",
-      "target": "agent-quality",
+      "source": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "independent-verification-beats-shared-visibility-for-agent-quality",
-      "target": "agent-quality",
+      "source": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+      "target": "retrieval-corpus",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved",
-      "target": "agent-quality",
+      "source": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+      "target": "retrieval-corpus",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward",
-      "target": "agent-quality",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
-      "target": "agent-quality",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
-      "target": "tool-descriptions",
+      "source": "golden-sets-age-through-three-drifts-the-re-measured-tolerance-must-refresh",
+      "target": "retrieval-corpus",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

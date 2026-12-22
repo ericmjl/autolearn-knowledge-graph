@@ -693,6 +693,7 @@
 - [[screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense|Screening and high-recall thresholds beat naive penalties in RL reward-hacking defense]]
 - [[long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy|Long-form judge reliability hinges on explicit evaluation anchors, not raw accuracy]]
 - [[three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal|Three trigger cadences turn agent quality from a launch-day property into a tracked signal]]
+- [[a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps|A fixed canary with a pinned cross-provider judge isolates silent provider swaps]]
 
 ## Open questions
 

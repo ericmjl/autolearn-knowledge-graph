@@ -1,0 +1,31 @@
+---
+type: "evergreen"
+title: "A fixed canary with a pinned cross-provider judge isolates silent provider swaps"
+created_at: "2026-12-22T20:15:14Z"
+updated_at: "2026-12-22T20:15:14Z"
+inputs: ["notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea", "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes", "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output"]
+provenance_urls: ["https://dev.to/gabrielanhaia/your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea-573b", "https://www.shipwithjev.com/blog/judge-drift-monitoring", "https://futureagi.com/blog/llm-as-judge-best-practices-2026/", "https://arxiv.org/html/2606.19544v1", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model", "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression", "https://tianpan.co/blog/2026/04/10/model-fingerprinting-detecting-silent-llm-swaps", "https://aitechconnect.in/tips/production-drift-detection-llm-evals", "https://www.braintrust.dev/articles/agent-observability-complete-guide-2026", "https://www.mercor.com/blog/mercor-model-routing-eval-problem/", "https://arxiv.org/abs/2407.01502", "https://blog.anthropic.com/building-effective-agents", "https://www.honeyhive.ai/learn/online-vs-offline-evaluation", "https://arize.com/resources/agent-evals-from-traces/", "https://www.evidentlyai.com/blog/how-to-align-llm-judge-with-human-labels", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of", "https://arxiv.org/html/2604.22891v4"]
+refutation_status: "untested"
+answers_questions: ["How can a silent provider update to a judge model be detected in production before a scheduled re-validation pass?"]
+---
+
+# A fixed canary with a pinned cross-provider judge isolates silent provider swaps
+
+Agent synthesis
+
+A fixed canary of prompts run through the production model path every few minutes catches a silent provider-side model swap before any dashboard or scheduled re-validation pass notices it. The mapping from the model ID the code calls to the artifact the request is actually run against lives on the vendor's side, so latency, error rates, and schema validation all stay green while the content changes. According to [[notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea|the canary source]], four properties make the canary work: fixed prompts keep the input constant so only the response moves; a pinned judge from a different provider avoids self-preference bias; a rolling window treats two consecutive failing runs as signal; and each model ID gets its own canary, because a drop on one model says nothing about another. The alert is four lines: the short-window average sits below the 7-day baseline by more than 0.15 and the most recent run confirms it.
+
+The August 2025 Anthropic cascade is the worked example of what the canary catches. A context-window routing error touched 0.8% of Sonnet 4 requests on August 5 and reached 16% by August 31 after a load-balancer change; a TPU misconfiguration inserted Thai and Chinese characters into English responses; an XLA:TPU top-k miscompile hit Haiku 3.5. None of the three returned an error, and none changed the response shape. In [[notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea|the canary source]], the alert would have fired on August 5 for users routing to the affected Sonnet 4 path, while Anthropic confirmed the issue weeks later. Google's May 2025 redirect of gemini-2.5-pro-preview-03-25 to gemini-2.5-pro-preview-05-06 shows the same failure from the other provider, with Simon Willison's line as the blunt summary: the evaluations ran simply did not capture the degradation users were reporting.
+
+The frozen canary in [[a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes|the frozen-canary note]] settles model drift against input drift in minutes; in [[notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea|the canary source]], the canary becomes a tripwire, with the 0.15 sustained-drop threshold, the cross-provider judge, and the per-model-ID split that makes a drop attributable to one artifact. Distributional fingerprints in [[silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output|the silent-swap evergreen]] watch change across the whole corpus, while the canary watches one fixed input on one model, so the two cover different failure surfaces (see: [[a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes|the frozen canary that separates drift in minutes]]).
+
+What the canary cannot see is its limit. Fixed prompts miss drift in the team's own prompt templates, in the retrieval corpus, and in the user query distribution. Those need an online eval on a sample of live traffic judged against a multi-axis rubric, faithfulness, relevance, safety, and format. The canary is the cheapest first move; the online eval is where the observability stack becomes load-bearing. Pin the judge to a different provider, run the canary per model ID, alert on a 0.15 drop sustained across two consecutive runs, and put the online eval on top for anything the canary is blind to.
+
+## Where it comes from
+
+- [[notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea|Your LLM Got Quietly Dumber Last Week. Your Dashboards Have No Idea.]]
+
+## What this builds on
+
+- [[a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes|A frozen canary settles model drift apart from input drift in minutes]]
+- [[silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output|Silent model swaps hide from infrastructure metrics; production fingerprints output distributions]]

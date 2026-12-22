@@ -100,6 +100,7 @@
 - [[notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent|Beyond Component Strength: Synergistic Integration and Adaptive Calibration in Multi-Agent RAG Systems]]
 - [[notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic|How to Decide Whether Your Enterprise AI Workflow Needs an Agent or a Deterministic Pipeline]]
 - [[notes-on-llm-router-quality-degradation-and-silent-user-churn|LLM Router Quality Degradation and Silent User Churn]]
+- [[notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea|Your LLM Got Quietly Dumber Last Week. Your Dashboards Have No Idea.]]
 
 ## Notes
 
@@ -168,6 +169,7 @@
 - [[agreement-detection-is-a-liveness-guard-as-groups-grow|Agreement detection is a liveness guard as groups grow]]
 - [[add-agent-autonomy-only-where-the-path-cannot-be-predicted|Add agent autonomy only where the path cannot be predicted]]
 - [[per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling|Per-task-class ceilings with tiered slowdown keep agent cost inside a ceiling]]
+- [[a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps|A fixed canary with a pinned cross-provider judge isolates silent provider swaps]]
 
 ## Open questions
 
