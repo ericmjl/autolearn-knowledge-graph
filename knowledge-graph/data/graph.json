@@ -39959,6 +39959,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable.md"
+    },
+    {
+      "id": "raw-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+      "type": "RawArticle",
+      "label": "Embedding Drift and Stale Vectors: The Silent RAG Pipeline Killer",
+      "title": "Embedding Drift and Stale Vectors: The Silent RAG Pipeline Killer",
+      "url": "https://www.ertas.ai/blog/embedding-drift-stale-vectors-rag-pipeline",
+      "hash_sha256": "f711d068d087ac61",
+      "fetched_at": "2026-12-22T18:01:44Z",
+      "fetch_status": "ok",
+      "domain": "www.ertas.ai",
+      "path": "raw/embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer.md",
+      "created_at": "2026-12-22T18:13:51Z"
+    },
+    {
+      "id": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+      "type": "SourceNote",
+      "label": "Notes on: Embedding Drift and Stale Vectors: The Silent RAG Pipeline Killer",
+      "title": "Notes on: Embedding Drift and Stale Vectors: The Silent RAG Pipeline Killer",
+      "raw": "embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+      "url": "https://www.ertas.ai/blog/embedding-drift-stale-vectors-rag-pipeline",
+      "created_at": "2026-12-22T18:02:13Z",
+      "updated_at": "2026-12-22T18:02:13Z",
+      "path": "source-notes/notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer.md"
+    },
+    {
+      "id": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+      "type": "EvergreenNote",
+      "label": "Hashed, version-stamped chunks are the precondition for catching embedding drift",
+      "title": "Hashed, version-stamped chunks are the precondition for catching embedding drift",
+      "slug": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+      "inputs": [
+        "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+        "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests"
+      ],
+      "provenance_urls": [
+        "https://www.ertas.ai/blog/embedding-drift-stale-vectors-rag-pipeline",
+        "https://tianpan.co/blog/2026/04/15/stale-retrieval-rag-data-quality",
+        "https://atlan.com/know/llm-knowledge-base-freshness-scoring/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+      ],
+      "created_at": "2026-12-22T18:10:22Z",
+      "updated_at": "2026-12-22T18:10:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift.md"
     }
   ],
   "edges": [
@@ -61182,6 +61232,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -62250,6 +62335,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-effective-context-engineering-for-ai-agents",
       "target": "raw-effective-context-engineering-for-ai-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+      "target": "raw-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer"
     },
     {
       "type": "SUMMARIZES",
@@ -69276,6 +69366,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+      "target": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+      "target": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
       "target": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks"
     },
@@ -74066,36 +74166,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
-      "target": "agent-cannot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
-      "target": "agent-never",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
-      "target": "every-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
-      "target": "agent-cannot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
-      "target": "tool-calls",
+      "source": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+      "target": "retrieval-quality",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -376,6 +376,7 @@
 - [[mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong|Mid-Harness candidate verification beats trajectory re-runs when the verifier is strong]]
 - [[topics-clustering-turns-per-turn-alignment-scores-into-triage|Topics clustering turns per-turn alignment scores into triage]]
 - [[retention-degrades-as-the-supplied-harness-grows|Retention degrades as the supplied harness grows]]
+- [[hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift|Hashed, version-stamped chunks are the precondition for catching embedding drift]]
 
 ## Open questions
 
