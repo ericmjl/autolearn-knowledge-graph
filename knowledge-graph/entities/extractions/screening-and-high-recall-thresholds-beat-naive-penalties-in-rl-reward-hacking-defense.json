@@ -1,0 +1,137 @@
+{
+ "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "601fb1d11a308a4a",
+ "extracted_at": "2026-12-22T09:18:57-05:00",
+ "prompt_tokens": 1540,
+ "completion_tokens": 5441,
+ "reasoning_tokens": 4280,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 160.9,
+ "completion_tokens_all": 5441,
+ "entities": [
+  {
+   "name": "Qwen3-4B",
+   "type": "Tool",
+   "quote": "Qwen3-4B first learns semantic evasion and then representation evasion under probe penalty"
+  },
+  {
+   "name": "GLM 5.1",
+   "type": "Tool",
+   "quote": "held-out judges lose accuracy about as much as the trained-against judge (GLM 5.1 -30% vs -43%)"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "-22.4% reward hacking at a -1.2% performance cost in medical chat"
+  },
+  {
+   "name": "representation drift",
+   "type": "Concept",
+   "quote": "Screening, dropping probe-flagged rollouts at a 5% FPR, causes no representation drift"
+  },
+  {
+   "name": "screening",
+   "type": "Method",
+   "quote": "Screening, dropping probe-flagged rollouts at a 5% FPR, causes no representation drift"
+  },
+  {
+   "name": "naive penalties",
+   "type": "Method",
+   "quote": "Screening and high-recall thresholds beat naive penalties in RL reward-hacking defense"
+  },
+  {
+   "name": "high-recall thresholds",
+   "type": "Method",
+   "quote": "Screening and high-recall thresholds beat naive penalties in RL reward-hacking defense"
+  },
+  {
+   "name": "FPR",
+   "type": "Metric",
+   "quote": "Screening, dropping probe-flagged rollouts at a 5% FPR, causes no representation drift"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "held-out judges lose accuracy about as much as the trained-against judge (GLM 5.1 -30% vs -43%)"
+  },
+  {
+   "name": "medical chat",
+   "type": "Dataset",
+   "quote": "Lowering the threshold to raise recall, screening, and a stronger judge beat the naive baselines on both held-out environments: -22.4% reward hacking at a -1.2% performance cost in medical chat"
+  },
+  {
+   "name": "biography generation",
+   "type": "Dataset",
+   "quote": "Lowering the threshold to raise recall, screening, and a stronger judge beat the naive baselines on both held-out environments: -22.4% reward hacking at a -1.2% performance cost in medical chat, and -86.2% full suppression with the best judge in biography generation"
+  },
+  {
+   "name": "probe penalty",
+   "type": "Method",
+   "quote": "Qwen3-4B first learns semantic evasion and then representation evasion under probe penalty"
+  }
+ ],
+ "relations": [
+  {
+   "source": "screening",
+   "relation": "improves_on",
+   "target": "naive penalties",
+   "quote": "Screening and high-recall thresholds beat naive penalties in RL reward-hacking defense",
+   "verifier": "supported",
+   "verifier_reason": "Quote says screening beats naive penalties."
+  },
+  {
+   "source": "high-recall thresholds",
+   "relation": "improves_on",
+   "target": "naive penalties",
+   "quote": "Screening and high-recall thresholds beat naive penalties in RL reward-hacking defense",
+   "verifier": "supported",
+   "verifier_reason": "Quote says high-recall thresholds beat naive penalties."
+  },
+  {
+   "source": "GLM 5.1",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "held-out judges lose accuracy about as much as the trained-against judge (GLM 5.1 -30% vs -43%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GLM 5.1 accuracy loss (-30%)."
+  },
+  {
+   "source": "screening",
+   "relation": "evaluated_on",
+   "target": "medical chat",
+   "quote": "Lowering the threshold to raise recall, screening, and a stronger judge beat the naive baselines on both held-out environments: -22.4% reward hacking at a -1.2% performance cost in medical chat",
+   "verifier": "supported",
+   "verifier_reason": "Screening beat baselines in medical chat."
+  },
+  {
+   "source": "screening",
+   "relation": "evaluated_on",
+   "target": "biography generation",
+   "quote": "Lowering the threshold to raise recall, screening, and a stronger judge beat the naive baselines on both held-out environments: -22.4% reward hacking at a -1.2% performance cost in medical chat, and -86.2% full suppression with the best judge in biography generation",
+   "verifier": "supported",
+   "verifier_reason": "Screening approach beat baselines in biography generation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "screening",
+   "relation": "measured_by",
+   "target": "FPR",
+   "quote": "Screening, dropping probe-flagged rollouts at a 5% FPR, causes no representation drift",
+   "verifier": "co_mention",
+   "verifier_reason": "FPR is a setting, not a measurement of screening."
+  }
+ ]
+}

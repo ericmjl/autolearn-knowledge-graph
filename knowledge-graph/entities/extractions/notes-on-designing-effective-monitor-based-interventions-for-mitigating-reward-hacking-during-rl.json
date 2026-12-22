@@ -1,0 +1,153 @@
+{
+ "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "85c0eba99981c4b1",
+ "extracted_at": "2026-12-22T09:19:26-05:00",
+ "prompt_tokens": 1911,
+ "completion_tokens": 6663,
+ "reasoning_tokens": 5369,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 189.2,
+ "completion_tokens_all": 6663,
+ "entities": [
+  {
+   "name": "Qwen3-4B",
+   "type": "Tool",
+   "quote": "Qwen3-4B learns targeted evasive behaviors against naive probe and LLM-judge monitors during RL."
+  },
+  {
+   "name": "Qwen3 235B",
+   "type": "Tool",
+   "quote": "On the first three seeds of Qwen3 235B monitored runs (where the trained-against judge's accuracy dropped 43%)"
+  },
+  {
+   "name": "DeepSeek V4 Flash",
+   "type": "Tool",
+   "quote": "held-out judges DeepSeek V4 Flash (-34%; 95% CI [-50%, -19%])"
+  },
+  {
+   "name": "Kimi K2.5",
+   "type": "Tool",
+   "quote": "Kimi K2.5 (-33%; 95% CI [-51%, -14%])"
+  },
+  {
+   "name": "GLM 5.1",
+   "type": "Tool",
+   "quote": "GLM 5.1 (-30%; 95% CI [-48%, -12%])"
+  },
+  {
+   "name": "LLM-judge",
+   "type": "Method",
+   "quote": "Qwen3-4B learns targeted evasive behaviors against naive probe and LLM-judge monitors during RL."
+  },
+  {
+   "name": "probe monitors",
+   "type": "Method",
+   "quote": "screening rollouts at 5% FPR causes no representation drift for probe monitors"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "No intervention fully removes reward hacking without impacting performance."
+  },
+  {
+   "name": "semantic evasion",
+   "type": "Concept",
+   "quote": "the model first learns to reward hack through semantic evasion"
+  },
+  {
+   "name": "representation evasion",
+   "type": "Concept",
+   "quote": "then learns representation evasion after reward hacking becomes dominant"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Monitor accuracy before training is a poor indicator of in-training success"
+  },
+  {
+   "name": "FPR",
+   "type": "Metric",
+   "quote": "screening rollouts at 5% FPR causes no representation drift for probe monitors"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qwen3-4B",
+   "relation": "contrasts_with",
+   "target": "LLM-judge",
+   "quote": "Qwen3-4B learns targeted evasive behaviors against naive probe and LLM-judge monitors during RL.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets Qwen3-4B against LLM-judge monitors."
+  },
+  {
+   "source": "DeepSeek V4 Flash",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "where the trained-against judge's accuracy dropped 43%), held-out judges DeepSeek V4 Flash (-34%; 95% CI [-50%, -19%])",
+   "verifier": "supported",
+   "verifier_reason": "DeepSeek V4 Flash is listed with a percentage drop in the accuracy-drop context."
+  },
+  {
+   "source": "Kimi K2.5",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "where the trained-against judge's accuracy dropped 43%), held-out judges DeepSeek V4 Flash (-34%; 95% CI [-50%, -19%]), Kimi K2.5 (-33%; 95% CI [-51%, -14%])",
+   "verifier": "supported",
+   "verifier_reason": "Kimi K2.5 is listed with a percentage drop in the accuracy-drop context."
+  },
+  {
+   "source": "GLM 5.1",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "where the trained-against judge's accuracy dropped 43%), held-out judges DeepSeek V4 Flash (-34%; 95% CI [-50%, -19%]), Kimi K2.5 (-33%; 95% CI [-51%, -14%]), and GLM 5.1 (-30%; 95% CI [-48%, -12%])",
+   "verifier": "supported",
+   "verifier_reason": "GLM 5.1 is listed with a percentage drop in the accuracy-drop context."
+  },
+  {
+   "source": "semantic evasion",
+   "relation": "part_of",
+   "target": "reward hacking",
+   "quote": "the model first learns to reward hack through semantic evasion, then learns representation evasion after reward hacking becomes dominant",
+   "verifier": "supported",
+   "verifier_reason": "Model reward-hacks through semantic evasion, making it part of reward hacking."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Qwen3 235B",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "On the first three seeds of Qwen3 235B monitored runs (where the trained-against judge's accuracy dropped 43%)",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy drop refers to trained-against judge, not Qwen3 235B."
+  },
+  {
+   "source": "probe monitors",
+   "relation": "measured_by",
+   "target": "FPR",
+   "quote": "screening rollouts at 5% FPR causes no representation drift for probe monitors",
+   "verifier": "co_mention",
+   "verifier_reason": "FPR is a screening threshold, not a measure of probe monitors."
+  },
+  {
+   "source": "representation evasion",
+   "relation": "part_of",
+   "target": "reward hacking",
+   "quote": "the model first learns to reward hack through semantic evasion, then learns representation evasion after reward hacking becomes dominant",
+   "verifier": "co_mention",
+   "verifier_reason": "Representation evasion is learned later, not stated as part of reward hacking."
+  }
+ ]
+}

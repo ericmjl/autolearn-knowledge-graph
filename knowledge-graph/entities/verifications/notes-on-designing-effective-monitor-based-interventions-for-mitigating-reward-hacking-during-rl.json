@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1308,
+ "completion_tokens": 1847,
+ "reasoning_tokens": 1498,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 49.9,
+ "completion_tokens_all": 1847,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen3-4B",
+   "relation": "contrasts_with",
+   "target": "LLM-judge",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets Qwen3-4B against LLM-judge monitors."
+  },
+  {
+   "id": 1,
+   "source": "Qwen3 235B",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy drop refers to trained-against judge, not Qwen3 235B."
+  },
+  {
+   "id": 2,
+   "source": "DeepSeek V4 Flash",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "DeepSeek V4 Flash is listed with a percentage drop in the accuracy-drop context."
+  },
+  {
+   "id": 3,
+   "source": "Kimi K2.5",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Kimi K2.5 is listed with a percentage drop in the accuracy-drop context."
+  },
+  {
+   "id": 4,
+   "source": "GLM 5.1",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "GLM 5.1 is listed with a percentage drop in the accuracy-drop context."
+  },
+  {
+   "id": 5,
+   "source": "probe monitors",
+   "relation": "measured_by",
+   "target": "FPR",
+   "verdict": "co_mention",
+   "reason": "FPR is a screening threshold, not a measure of probe monitors."
+  },
+  {
+   "id": 6,
+   "source": "semantic evasion",
+   "relation": "part_of",
+   "target": "reward hacking",
+   "verdict": "supported",
+   "reason": "Model reward-hacks through semantic evasion, making it part of reward hacking."
+  },
+  {
+   "id": 7,
+   "source": "representation evasion",
+   "relation": "part_of",
+   "target": "reward hacking",
+   "verdict": "co_mention",
+   "reason": "Representation evasion is learned later, not stated as part of reward hacking."
+  }
+ ]
+}

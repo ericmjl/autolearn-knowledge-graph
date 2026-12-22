@@ -56763,6 +56763,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+  "kind": "source-note",
+  "surface": "Qwen3-4B",
+  "type": "Tool",
+  "quote": "Qwen3-4B learns targeted evasive behaviors against naive probe and LLM-judge monitors during RL.",
+  "id": "qwen3-4b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+  "kind": "source-note",
+  "surface": "Qwen3 235B",
+  "type": "Tool",
+  "quote": "On the first three seeds of Qwen3 235B monitored runs (where the trained-against judge's accuracy dropped 43%)",
+  "id": "qwen3-235b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+  "kind": "source-note",
+  "surface": "DeepSeek V4 Flash",
+  "type": "Tool",
+  "quote": "held-out judges DeepSeek V4 Flash (-34%; 95% CI [-50%, -19%])",
+  "id": "deepseek-v4-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+  "kind": "source-note",
+  "surface": "Kimi K2.5",
+  "type": "Tool",
+  "quote": "Kimi K2.5 (-33%; 95% CI [-51%, -14%])",
+  "id": "kimi-k2.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+  "kind": "source-note",
+  "surface": "GLM 5.1",
+  "type": "Tool",
+  "quote": "GLM 5.1 (-30%; 95% CI [-48%, -12%])",
+  "id": "glm-5.1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+  "kind": "source-note",
+  "surface": "LLM-judge",
+  "type": "Method",
+  "quote": "Qwen3-4B learns targeted evasive behaviors against naive probe and LLM-judge monitors during RL.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+  "kind": "source-note",
+  "surface": "probe monitors",
+  "type": "Method",
+  "quote": "screening rollouts at 5% FPR causes no representation drift for probe monitors",
+  "id": "probe-monitors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+  "kind": "source-note",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "No intervention fully removes reward hacking without impacting performance.",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+  "kind": "source-note",
+  "surface": "semantic evasion",
+  "type": "Concept",
+  "quote": "the model first learns to reward hack through semantic evasion",
+  "id": "semantic-evasion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+  "kind": "source-note",
+  "surface": "representation evasion",
+  "type": "Concept",
+  "quote": "then learns representation evasion after reward hacking becomes dominant",
+  "id": "representation-evasion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Monitor accuracy before training is a poor indicator of in-training success",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+  "kind": "source-note",
+  "surface": "FPR",
+  "type": "Metric",
+  "quote": "screening rollouts at 5% FPR causes no representation drift for probe monitors",
+  "id": "fpr",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
   "kind": "source-note",
   "surface": "AutoGen",
@@ -56796,7 +56904,7 @@
   "type": "Method",
   "quote": "a plan-and-execute loop with memory retrieval, tool calls, and self-critique",
   "id": "plan-and-execute-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
@@ -56805,7 +56913,7 @@
   "type": "Concept",
   "quote": "a plan-and-execute loop with memory retrieval, tool calls, and self-critique",
   "id": "memory-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
@@ -56814,7 +56922,7 @@
   "type": "Concept",
   "quote": "a single task that costs 2,000 tokens as a direct query can cost 2-4 million tokens through a plan-and-execute loop",
   "id": "direct-query",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
@@ -56823,7 +56931,7 @@
   "type": "Concept",
   "quote": "Ceiling state must live in operator-controlled memory.",
   "id": "ceiling-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
@@ -56832,7 +56940,7 @@
   "type": "Concept",
   "quote": "keep ceiling state in operator-controlled memory, not in-context",
   "id": "operator-controlled-memory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
@@ -56841,7 +56949,7 @@
   "type": "Concept",
   "quote": "At 60% ceiling consumption the article injects a COST_WARNING into the system prompt",
   "id": "cost_warning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
@@ -56850,7 +56958,7 @@
   "type": "Method",
   "quote": "Guardrails need a CI stress test.",
   "id": "ci-stress-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
@@ -56868,7 +56976,7 @@
   "type": "Concept",
   "quote": "a critic-coder reflection loop that never converged and burned roughly 40 million tokens across 72 hours",
   "id": "reflection-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
@@ -115557,7 +115665,7 @@
   "type": "Concept",
   "quote": "Per-task-class ceilings, not one global number, keep agent cost inside a per-task ceiling.",
   "id": "per-task-class-ceilings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
@@ -115566,7 +115674,7 @@
   "type": "Concept",
   "quote": "A tiered slowdown sits above the abort line: Yellow downgrades the remaining steps to a smaller local model, Orange disables enrichment tools, caps memory retrieval to the top-3 chunks, and skips self-critique passes, and Red saves state and returns a partial result instead of aborting clean.",
   "id": "tiered-slowdown",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
@@ -115593,7 +115701,7 @@
   "type": "Method",
   "quote": "AutoGen reads token usage from the response metadata into a shared counter in the is_termination_msg hook",
   "id": "is_termination_msg-hook",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
@@ -115602,7 +115710,7 @@
   "type": "Method",
   "quote": "LangGraph routes each step through a conditional budget_check edge before deciding whether to continue.",
   "id": "budget_check-edge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
@@ -115611,7 +115719,7 @@
   "type": "Concept",
   "quote": "Once a task crosses 60% of its ceiling, the system prompt carries a budget-status warning urging the agent toward concise output and closing.",
   "id": "budget-status-warning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
@@ -115620,7 +115728,7 @@
   "type": "Method",
   "quote": "A synthetic stress test in CI forces each tier against a deliberately oversized task and asserts the exit reason, an overshoot under ~10,500 tokens, and preserved partial output.",
   "id": "synthetic-stress-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
@@ -115629,7 +115737,7 @@
   "type": "Metric",
   "quote": "A synthetic stress test in CI forces each tier against a deliberately oversized task and asserts the exit reason, an overshoot under ~10,500 tokens, and preserved partial output.",
   "id": "overshoot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
@@ -115638,7 +115746,7 @@
   "type": "Concept",
   "quote": "agentic routing multiplies cost further",
   "id": "agentic-routing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
@@ -124153,6 +124261,114 @@
   "quote": "from a human-labeled calibration set",
   "id": "human-labeled-calibration-dataset",
   "how": "alias"
+ },
+ {
+  "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+  "kind": "evergreen",
+  "surface": "Qwen3-4B",
+  "type": "Tool",
+  "quote": "Qwen3-4B first learns semantic evasion and then representation evasion under probe penalty",
+  "id": "qwen3-4b",
+  "how": "alias"
+ },
+ {
+  "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+  "kind": "evergreen",
+  "surface": "GLM 5.1",
+  "type": "Tool",
+  "quote": "held-out judges lose accuracy about as much as the trained-against judge (GLM 5.1 -30% vs -43%)",
+  "id": "glm-5.1",
+  "how": "alias"
+ },
+ {
+  "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+  "kind": "evergreen",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "-22.4% reward hacking at a -1.2% performance cost in medical chat",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+  "kind": "evergreen",
+  "surface": "representation drift",
+  "type": "Concept",
+  "quote": "Screening, dropping probe-flagged rollouts at a 5% FPR, causes no representation drift",
+  "id": "representation-drift",
+  "how": "new"
+ },
+ {
+  "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+  "kind": "evergreen",
+  "surface": "screening",
+  "type": "Method",
+  "quote": "Screening, dropping probe-flagged rollouts at a 5% FPR, causes no representation drift",
+  "id": "screening",
+  "how": "new"
+ },
+ {
+  "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+  "kind": "evergreen",
+  "surface": "naive penalties",
+  "type": "Method",
+  "quote": "Screening and high-recall thresholds beat naive penalties in RL reward-hacking defense",
+  "id": "naive-penalties",
+  "how": "new"
+ },
+ {
+  "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+  "kind": "evergreen",
+  "surface": "high-recall thresholds",
+  "type": "Method",
+  "quote": "Screening and high-recall thresholds beat naive penalties in RL reward-hacking defense",
+  "id": "high-recall-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+  "kind": "evergreen",
+  "surface": "FPR",
+  "type": "Metric",
+  "quote": "Screening, dropping probe-flagged rollouts at a 5% FPR, causes no representation drift",
+  "id": "fpr",
+  "how": "alias"
+ },
+ {
+  "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "held-out judges lose accuracy about as much as the trained-against judge (GLM 5.1 -30% vs -43%)",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+  "kind": "evergreen",
+  "surface": "medical chat",
+  "type": "Dataset",
+  "quote": "Lowering the threshold to raise recall, screening, and a stronger judge beat the naive baselines on both held-out environments: -22.4% reward hacking at a -1.2% performance cost in medical chat",
+  "id": "medical-chat",
+  "how": "new"
+ },
+ {
+  "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+  "kind": "evergreen",
+  "surface": "biography generation",
+  "type": "Dataset",
+  "quote": "Lowering the threshold to raise recall, screening, and a stronger judge beat the naive baselines on both held-out environments: -22.4% reward hacking at a -1.2% performance cost in medical chat, and -86.2% full suppression with the best judge in biography generation",
+  "id": "biography-generation",
+  "how": "new"
+ },
+ {
+  "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+  "kind": "evergreen",
+  "surface": "probe penalty",
+  "type": "Method",
+  "quote": "Qwen3-4B first learns semantic evasion and then representation evasion under probe penalty",
+  "id": "probe-penalty",
+  "how": "new"
  },
  {
   "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",

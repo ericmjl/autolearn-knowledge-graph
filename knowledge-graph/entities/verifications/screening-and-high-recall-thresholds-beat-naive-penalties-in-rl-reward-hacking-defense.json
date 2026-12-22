@@ -1,0 +1,62 @@
+{
+ "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1132,
+ "completion_tokens": 1035,
+ "reasoning_tokens": 806,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.2,
+ "completion_tokens_all": 1035,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "screening",
+   "relation": "improves_on",
+   "target": "naive penalties",
+   "verdict": "supported",
+   "reason": "Quote says screening beats naive penalties."
+  },
+  {
+   "id": 1,
+   "source": "high-recall thresholds",
+   "relation": "improves_on",
+   "target": "naive penalties",
+   "verdict": "supported",
+   "reason": "Quote says high-recall thresholds beat naive penalties."
+  },
+  {
+   "id": 2,
+   "source": "screening",
+   "relation": "measured_by",
+   "target": "FPR",
+   "verdict": "co_mention",
+   "reason": "FPR is a setting, not a measurement of screening."
+  },
+  {
+   "id": 3,
+   "source": "GLM 5.1",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports GLM 5.1 accuracy loss (-30%)."
+  },
+  {
+   "id": 4,
+   "source": "screening",
+   "relation": "evaluated_on",
+   "target": "medical chat",
+   "verdict": "supported",
+   "reason": "Screening beat baselines in medical chat."
+  },
+  {
+   "id": 5,
+   "source": "screening",
+   "relation": "evaluated_on",
+   "target": "biography generation",
+   "verdict": "supported",
+   "reason": "Screening approach beat baselines in biography generation."
+  }
+ ]
+}

@@ -8348,7 +8348,9 @@
   "kimi-k2.5": {
    "name": "Kimi-K2.5",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Kimi K2.5"
+   ],
    "status": "auto"
   },
   "glm-5.1": {
@@ -55359,6 +55361,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "qwen3-235b": {
+   "name": "Qwen3 235B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "probe-monitors": {
+   "name": "probe monitors",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-evasion": {
+   "name": "semantic evasion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "representation-evasion": {
+   "name": "representation evasion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "representation-drift": {
+   "name": "representation drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "screening": {
+   "name": "screening",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-penalties": {
+   "name": "naive penalties",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "high-recall-thresholds": {
+   "name": "high-recall thresholds",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "medical-chat": {
+   "name": "medical chat",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "biography-generation": {
+   "name": "biography generation",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "probe-penalty": {
+   "name": "probe penalty",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -84134,6 +84202,66 @@
    "string": 0.839,
    "cosine": 0.791,
    "note": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3 235B",
+   "b": "Qwen3.5-35B",
+   "b_id": "qwen3.5-35b",
+   "string": 0.857,
+   "cosine": 0.868,
+   "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "probe monitors",
+   "b": "Probe-based monitors",
+   "b_id": "probe-based-monitors",
+   "string": 0.812,
+   "cosine": 0.938,
+   "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic evasion",
+   "b": "Semantic Illusion",
+   "b_id": "semantic-illusion",
+   "string": 0.788,
+   "cosine": 0.774,
+   "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "representation drift",
+   "b": "representation evasion",
+   "b_id": "representation-evasion",
+   "string": 0.762,
+   "cosine": 0.769,
+   "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "screening",
+   "b": "scoring pipeline",
+   "b_id": "scoring-pipeline",
+   "string": 0.75,
+   "cosine": 0.68,
+   "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "naive penalties",
+   "b": "Naive retries",
+   "b_id": "naive-retries",
+   "string": 0.769,
+   "cosine": 0.753,
+   "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
