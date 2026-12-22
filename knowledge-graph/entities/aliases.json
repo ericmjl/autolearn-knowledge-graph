@@ -55547,6 +55547,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "audit-chain": {
+   "name": "audit chain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "merkle-chain": {
+   "name": "merkle chain",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fiscalgate": {
+   "name": "fiscalgate",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nono": {
+   "name": "nono",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mnemopay": {
+   "name": "mnemopay",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eu-ai-act-article-12": {
+   "name": "EU AI Act Article 12",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-scan": {
+   "name": "naive scan",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tamper-evident-record": {
+   "name": "tamper-evident record",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "merkleaudit": {
+   "name": "merkleaudit",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cryptographic-proofs": {
+   "name": "cryptographic proofs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-payments": {
+   "name": "agent payments",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-audit-log": {
+   "name": "agent audit log",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -84492,6 +84564,56 @@
    "string": 0.8,
    "cosine": 0.871,
    "note": "retention-degrades-as-the-supplied-harness-grows",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "audit chain",
+   "b": "audit aid",
+   "b_id": "audit-aid",
+   "string": 0.8,
+   "cosine": 0.744,
+   "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fiscalgate",
+   "b": "escalate",
+   "b_id": "escalate",
+   "string": 0.778,
+   "cosine": 0.637,
+   "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "naive scan",
+   "b": "naive log scans",
+   "b_id": "naive-log-scans",
+   "string": 0.833,
+   "cosine": 0.881,
+   "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tamper-evident record",
+   "b": "tamper-evident receipts",
+   "b_id": "tamper-evident-receipts",
+   "string": 0.837,
+   "cosine": 0.88,
+   "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent audit log",
+   "b": "agentic auditors",
+   "b_id": "agentic-auditors",
+   "string": 0.8,
+   "cosine": 0.794,
+   "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

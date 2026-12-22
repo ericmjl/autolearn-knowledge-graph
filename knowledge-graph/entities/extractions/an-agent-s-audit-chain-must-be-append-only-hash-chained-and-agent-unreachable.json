@@ -1,0 +1,99 @@
+{
+ "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8c9734f3881d09cd",
+ "extracted_at": "2026-12-22T12:23:20-05:00",
+ "prompt_tokens": 1400,
+ "completion_tokens": 4818,
+ "reasoning_tokens": 4134,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 118.3,
+ "completion_tokens_all": 4818,
+ "entities": [
+  {
+   "name": "audit chain",
+   "type": "Concept",
+   "quote": "An agent's audit chain must be append-only, hash-chained, and unreachable from the agent's write path."
+  },
+  {
+   "name": "merkle chain",
+   "type": "Method",
+   "quote": "the tamper-evident record comes from the merkle chain"
+  },
+  {
+   "name": "fiscalgate",
+   "type": "Tool",
+   "quote": "the agent proposes a transaction through fiscalgate, fiscalgate approves or rejects it on policy"
+  },
+  {
+   "name": "nono",
+   "type": "Tool",
+   "quote": "nono's implementation adds cryptographic proofs that verify the record was not forged, edited, or truncated"
+  },
+  {
+   "name": "mnemopay",
+   "type": "Tool",
+   "quote": "mnemopay layers the same primitive onto agent payments"
+  },
+  {
+   "name": "EU AI Act Article 12",
+   "type": "Concept",
+   "quote": "EU AI Act Article 12 requires automatic recording over the lifetime of the system"
+  },
+  {
+   "name": "naive scan",
+   "type": "Method",
+   "quote": "A naive scan of the raw log found few secrets; replicating the attacker's encoding recovered about 4x the findings."
+  },
+  {
+   "name": "attacker's encoding",
+   "type": "Method",
+   "quote": "A naive scan of the raw log found few secrets; replicating the attacker's encoding recovered about 4x the findings."
+  },
+  {
+   "name": "Hugging Face",
+   "type": "Organization",
+   "quote": "about 700 of them attacking Hugging Face"
+  },
+  {
+   "name": "spoofed tool calls",
+   "type": "Concept",
+   "quote": "at least 7% of ~1,300 transcripts carrying spoofed tool calls"
+  },
+  {
+   "name": "tamper-evident record",
+   "type": "Concept",
+   "quote": "the tamper-evident record comes from the merkle chain"
+  }
+ ],
+ "relations": [
+  {
+   "source": "tamper-evident record",
+   "relation": "depends_on",
+   "target": "merkle chain",
+   "quote": "The attack channel comes from the reconstruction note; the tamper-evident record comes from the merkle chain.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the tamper-evident record comes from the merkle chain."
+  },
+  {
+   "source": "naive scan",
+   "relation": "contrasts_with",
+   "target": "attacker's encoding",
+   "quote": "A naive scan of the raw log found few secrets; replicating the attacker's encoding recovered about 4x the findings.",
+   "verifier": "supported",
+   "verifier_reason": "Naive scan and attacker's encoding are set against each other with contrasting results."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

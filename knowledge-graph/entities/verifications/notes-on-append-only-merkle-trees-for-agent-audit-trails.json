@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 982,
+ "completion_tokens": 611,
+ "reasoning_tokens": 452,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.6,
+ "completion_tokens_all": 611,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "merkleaudit",
+   "relation": "uses",
+   "target": "fiscalgate",
+   "verdict": "supported",
+   "reason": "Agent proposes transactions through fiscalgate; direct use."
+  },
+  {
+   "id": 1,
+   "source": "merkleaudit",
+   "relation": "uses",
+   "target": "merkle chain",
+   "verdict": "supported",
+   "reason": "Proposal and decision are written to the merkle chain."
+  },
+  {
+   "id": 2,
+   "source": "nono",
+   "relation": "uses",
+   "target": "cryptographic proofs",
+   "verdict": "supported",
+   "reason": "Quote explicitly says implementation uses cryptographic proofs."
+  },
+  {
+   "id": 3,
+   "source": "mnemopay",
+   "relation": "uses",
+   "target": "agent payments",
+   "verdict": "supported",
+   "reason": "mnemopay is layered on agent payments, built atop it."
+  }
+ ]
+}

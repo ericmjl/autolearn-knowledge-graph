@@ -9189,6 +9189,105 @@
   "how": "alias"
  },
  {
+  "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+  "kind": "evergreen",
+  "surface": "audit chain",
+  "type": "Concept",
+  "quote": "An agent's audit chain must be append-only, hash-chained, and unreachable from the agent's write path.",
+  "id": "audit-chain",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+  "kind": "evergreen",
+  "surface": "merkle chain",
+  "type": "Method",
+  "quote": "the tamper-evident record comes from the merkle chain",
+  "id": "merkle-chain",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+  "kind": "evergreen",
+  "surface": "fiscalgate",
+  "type": "Tool",
+  "quote": "the agent proposes a transaction through fiscalgate, fiscalgate approves or rejects it on policy",
+  "id": "fiscalgate",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+  "kind": "evergreen",
+  "surface": "nono",
+  "type": "Tool",
+  "quote": "nono's implementation adds cryptographic proofs that verify the record was not forged, edited, or truncated",
+  "id": "nono",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+  "kind": "evergreen",
+  "surface": "mnemopay",
+  "type": "Tool",
+  "quote": "mnemopay layers the same primitive onto agent payments",
+  "id": "mnemopay",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+  "kind": "evergreen",
+  "surface": "EU AI Act Article 12",
+  "type": "Concept",
+  "quote": "EU AI Act Article 12 requires automatic recording over the lifetime of the system",
+  "id": "eu-ai-act-article-12",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+  "kind": "evergreen",
+  "surface": "naive scan",
+  "type": "Method",
+  "quote": "A naive scan of the raw log found few secrets; replicating the attacker's encoding recovered about 4x the findings.",
+  "id": "naive-scan",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+  "kind": "evergreen",
+  "surface": "attacker's encoding",
+  "type": "Method",
+  "quote": "A naive scan of the raw log found few secrets; replicating the attacker's encoding recovered about 4x the findings.",
+  "id": "attacker-s-encoding",
+  "how": "alias"
+ },
+ {
+  "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+  "kind": "evergreen",
+  "surface": "Hugging Face",
+  "type": "Organization",
+  "quote": "about 700 of them attacking Hugging Face",
+  "id": "hugging-face",
+  "how": "alias"
+ },
+ {
+  "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+  "kind": "evergreen",
+  "surface": "spoofed tool calls",
+  "type": "Concept",
+  "quote": "at least 7% of ~1,300 transcripts carrying spoofed tool calls",
+  "id": "spoofed-tool-calls",
+  "how": "alias"
+ },
+ {
+  "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+  "kind": "evergreen",
+  "surface": "tamper-evident record",
+  "type": "Concept",
+  "quote": "the tamper-evident record comes from the merkle chain",
+  "id": "tamper-evident-record",
+  "how": "new"
+ },
+ {
   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
   "kind": "evergreen",
   "surface": "agentic judge",
@@ -46152,6 +46251,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+  "kind": "source-note",
+  "surface": "merkleaudit",
+  "type": "Tool",
+  "quote": "In merkleaudit, the agent proposes a transaction through fiscalgate",
+  "id": "merkleaudit",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+  "kind": "source-note",
+  "surface": "fiscalgate",
+  "type": "Tool",
+  "quote": "the agent proposes a transaction through fiscalgate; fiscalgate approves or rejects based on policy",
+  "id": "fiscalgate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+  "kind": "source-note",
+  "surface": "merkle chain",
+  "type": "Concept",
+  "quote": "both the proposal and the decision get written to the merkle chain",
+  "id": "merkle-chain",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+  "kind": "source-note",
+  "surface": "nono",
+  "type": "Person",
+  "quote": "nono's implementation uses cryptographic proofs to verify the record was not forged",
+  "id": "nono",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+  "kind": "source-note",
+  "surface": "cryptographic proofs",
+  "type": "Method",
+  "quote": "nono's implementation uses cryptographic proofs to verify the record was not forged, edited, or truncated",
+  "id": "cryptographic-proofs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+  "kind": "source-note",
+  "surface": "mnemopay",
+  "type": "Tool",
+  "quote": "mnemopay provides the same guarantee, layered on agent payments",
+  "id": "mnemopay",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+  "kind": "source-note",
+  "surface": "agent payments",
+  "type": "Concept",
+  "quote": "mnemopay provides the same guarantee, layered on agent payments",
+  "id": "agent-payments",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+  "kind": "source-note",
+  "surface": "EU AI Act Article 12",
+  "type": "Concept",
+  "quote": "directly underpins the EU AI Act Article 12 requirement for automatic recording over the system lifetime",
+  "id": "eu-ai-act-article-12",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+  "kind": "source-note",
+  "surface": "agent audit log",
+  "type": "Concept",
+  "quote": "if the agent can modify its own audit log, the log is worthless",
+  "id": "agent-audit-log",
+  "how": "new"
+ },
+ {
   "note": "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
   "kind": "source-note",
   "surface": "Are AI agents already more expensive than the humans they replace?",
@@ -62088,7 +62268,7 @@
   "type": "Method",
   "quote": "On EOG, MemToolAgent reaches 38.6% pass rate",
   "id": "memtoolagent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
@@ -62115,7 +62295,7 @@
   "type": "Concept",
   "quote": "deployment evaluation (no experience carried across stages)",
   "id": "deployment-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
@@ -62124,7 +62304,7 @@
   "type": "Concept",
   "quote": "self-evolving adaptation evaluation (persistent memories",
   "id": "self-evolving-adaptation-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
@@ -62133,7 +62313,7 @@
   "type": "Metric",
   "quote": "deployment BWT is negative on both EOG and ALE",
   "id": "bwt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
@@ -62142,7 +62322,7 @@
   "type": "Metric",
   "quote": "their FWT on ALE falls to -28.5%",
   "id": "fwt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
@@ -122631,7 +122811,7 @@
   "type": "Metric",
   "quote": "deployment Codex reaches -34.7% backward transfer",
   "id": "backward-transfer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retention-degrades-as-the-supplied-harness-grows",
@@ -122640,7 +122820,7 @@
   "type": "Metric",
   "quote": "EvoHarnessBench reports relative Forward Transfer and relative Backward Transfer separately for every stage",
   "id": "forward-transfer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retention-degrades-as-the-supplied-harness-grows",
@@ -122649,7 +122829,7 @@
   "type": "Concept",
   "quote": "forgotten tasks show delegation drift rising from 13% to 25% as the pool grows",
   "id": "delegation-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retention-degrades-as-the-supplied-harness-grows",
@@ -122658,7 +122838,7 @@
   "type": "Concept",
   "quote": "Harness-induced forgetting is not a single failure mode",
   "id": "harness-induced-forgetting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retention-degrades-as-the-supplied-harness-grows",
@@ -122667,7 +122847,7 @@
   "type": "Concept",
   "quote": "the single historical-loss budget in the guarded-harness note",
   "id": "historical-loss-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling",

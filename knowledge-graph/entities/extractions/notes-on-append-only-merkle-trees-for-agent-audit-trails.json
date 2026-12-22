@@ -1,0 +1,113 @@
+{
+ "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f256579d6baed603",
+ "extracted_at": "2026-12-22T12:22:37-05:00",
+ "prompt_tokens": 1525,
+ "completion_tokens": 3185,
+ "reasoning_tokens": 2503,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 75.3,
+ "completion_tokens_all": 3185,
+ "entities": [
+  {
+   "name": "merkleaudit",
+   "type": "Tool",
+   "quote": "In merkleaudit, the agent proposes a transaction through fiscalgate"
+  },
+  {
+   "name": "fiscalgate",
+   "type": "Tool",
+   "quote": "the agent proposes a transaction through fiscalgate; fiscalgate approves or rejects based on policy"
+  },
+  {
+   "name": "merkle chain",
+   "type": "Concept",
+   "quote": "both the proposal and the decision get written to the merkle chain"
+  },
+  {
+   "name": "nono",
+   "type": "Person",
+   "quote": "nono's implementation uses cryptographic proofs to verify the record was not forged"
+  },
+  {
+   "name": "cryptographic proofs",
+   "type": "Method",
+   "quote": "nono's implementation uses cryptographic proofs to verify the record was not forged, edited, or truncated"
+  },
+  {
+   "name": "mnemopay",
+   "type": "Tool",
+   "quote": "mnemopay provides the same guarantee, layered on agent payments"
+  },
+  {
+   "name": "agent payments",
+   "type": "Concept",
+   "quote": "mnemopay provides the same guarantee, layered on agent payments"
+  },
+  {
+   "name": "EU AI Act Article 12",
+   "type": "Concept",
+   "quote": "directly underpins the EU AI Act Article 12 requirement for automatic recording over the system lifetime"
+  },
+  {
+   "name": "agent audit log",
+   "type": "Concept",
+   "quote": "if the agent can modify its own audit log, the log is worthless"
+  }
+ ],
+ "relations": [
+  {
+   "source": "merkleaudit",
+   "relation": "uses",
+   "target": "fiscalgate",
+   "quote": "In merkleaudit, the agent proposes a transaction through fiscalgate; fiscalgate approves or rejects based on policy",
+   "verifier": "supported",
+   "verifier_reason": "Agent proposes transactions through fiscalgate; direct use.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "merkleaudit",
+   "relation": "uses",
+   "target": "merkle chain",
+   "quote": "In merkleaudit, the agent proposes a transaction through fiscalgate; fiscalgate approves or rejects based on policy; both the proposal and the decision get written to the merkle chain",
+   "verifier": "supported",
+   "verifier_reason": "Proposal and decision are written to the merkle chain.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "nono",
+   "relation": "uses",
+   "target": "cryptographic proofs",
+   "quote": "nono's implementation uses cryptographic proofs to verify the record was not forged, edited, or truncated",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says implementation uses cryptographic proofs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "mnemopay",
+   "relation": "uses",
+   "target": "agent payments",
+   "quote": "mnemopay provides the same guarantee, layered on agent payments",
+   "verifier": "supported",
+   "verifier_reason": "mnemopay is layered on agent payments, built atop it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,30 @@
+{
+ "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 910,
+ "completion_tokens": 351,
+ "reasoning_tokens": 256,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.0,
+ "completion_tokens_all": 351,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "tamper-evident record",
+   "relation": "depends_on",
+   "target": "merkle chain",
+   "verdict": "supported",
+   "reason": "Quote states the tamper-evident record comes from the merkle chain."
+  },
+  {
+   "id": 1,
+   "source": "naive scan",
+   "relation": "contrasts_with",
+   "target": "attacker's encoding",
+   "verdict": "supported",
+   "reason": "Naive scan and attacker's encoding are set against each other with contrasting results."
+  }
+ ]
+}
