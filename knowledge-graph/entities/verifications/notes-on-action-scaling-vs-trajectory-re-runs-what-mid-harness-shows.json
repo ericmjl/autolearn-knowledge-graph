@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1267,
+ "completion_tokens": 993,
+ "reasoning_tokens": 719,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.0,
+ "completion_tokens_all": 993,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Mid-Harness",
+   "relation": "evaluated_on",
+   "target": "TerminalBench-Lite",
+   "verdict": "supported",
+   "reason": "Mid-Harness scored on TerminalBench-Lite."
+  },
+  {
+   "id": 1,
+   "source": "TMAX-9B",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "verdict": "supported",
+   "reason": "TMAX-9B reached 50.00% Pass@1."
+  },
+  {
+   "id": 2,
+   "source": "TMAX-9B",
+   "relation": "uses",
+   "target": "GPT-5.6 Sol",
+   "verdict": "supported",
+   "reason": "TMAX-9B generator used GPT-5.6 Sol verifier."
+  },
+  {
+   "id": 3,
+   "source": "Mid-Harness",
+   "relation": "improves_on",
+   "target": "Best-of-7",
+   "verdict": "supported",
+   "reason": "Mid-Harness scored higher than Best-of-7."
+  },
+  {
+   "id": 4,
+   "source": "TMAX-9B",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "supported",
+   "reason": "TMAX-9B improved on Terminal-Bench 2.1."
+  },
+  {
+   "id": 5,
+   "source": "TMAX-9B",
+   "relation": "evaluated_on",
+   "target": "SWE-bench-Verified Mini",
+   "verdict": "supported",
+   "reason": "TMAX-9B improved on SWE-bench-Verified Mini."
+  },
+  {
+   "id": 6,
+   "source": "verifier-distillation",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "verdict": "supported",
+   "reason": "Verifier-distillation comparison reported Pass@1 gains."
+  }
+ ]
+}

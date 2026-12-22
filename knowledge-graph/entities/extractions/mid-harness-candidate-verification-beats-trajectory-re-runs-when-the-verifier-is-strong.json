@@ -1,0 +1,156 @@
+{
+ "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2a72c8ed699dd9e3",
+ "extracted_at": "2026-12-22T06:21:48-05:00",
+ "prompt_tokens": 1521,
+ "completion_tokens": 3577,
+ "reasoning_tokens": 2451,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 299.0,
+ "completion_tokens_all": 15577,
+ "entities": [
+  {
+   "name": "Mid-Harness",
+   "type": "Method",
+   "quote": "Mid-Harness candidate verification beats trajectory re-runs when the verifier is strong"
+  },
+  {
+   "name": "trajectory re-runs",
+   "type": "Method",
+   "quote": "Mid-Harness candidate verification beats trajectory re-runs when the verifier is strong"
+  },
+  {
+   "name": "verifier",
+   "type": "Concept",
+   "quote": "when the verifier is strong enough to pick the better action"
+  },
+  {
+   "name": "TMAX-9B",
+   "type": "Tool",
+   "quote": "the TMAX-9B generator went from 50.00% Pass@1 to 68.03%"
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "with eight sampled actions and a GPT-5.6 Sol verifier"
+  },
+  {
+   "name": "TerminalBench-Lite",
+   "type": "Dataset",
+   "quote": "On the central TerminalBench-Lite comparison"
+  },
+  {
+   "name": "Pass@1",
+   "type": "Metric",
+   "quote": "went from 50.00% Pass@1 to 68.03%"
+  },
+  {
+   "name": "Best-of-3",
+   "type": "Method",
+   "quote": "Mid-Harness combined with Best-of-3 trajectories reached 66.33%"
+  },
+  {
+   "name": "Best-of-7",
+   "type": "Method",
+   "quote": "against 59.18% for Best-of-7 alone"
+  },
+  {
+   "name": "verifier distillation",
+   "type": "Method",
+   "quote": "verifier distillation moved Pass@1 only from 54.76% to 57.14%"
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "21.72% to 27.34% on Terminal-Bench 2.1"
+  },
+  {
+   "name": "SWE-bench-Verified Mini",
+   "type": "Dataset",
+   "quote": "46.67% to 48.00% on SWE-bench-Verified Mini"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Mid-Harness",
+   "relation": "improves_on",
+   "target": "trajectory re-runs",
+   "quote": "Mid-Harness candidate verification beats trajectory re-runs when the verifier is strong",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Mid-Harness candidate verification beats trajectory re-runs."
+  },
+  {
+   "source": "Mid-Harness",
+   "relation": "depends_on",
+   "target": "verifier",
+   "quote": "Mid-Harness candidate verification beats trajectory re-runs when the verifier is strong",
+   "verifier": "supported",
+   "verifier_reason": "Quote conditions Mid-Harness success on the verifier being strong."
+  },
+  {
+   "source": "TMAX-9B",
+   "relation": "evaluated_on",
+   "target": "TerminalBench-Lite",
+   "quote": "On the central TerminalBench-Lite comparison, the TMAX-9B generator went from 50.00% Pass@1 to 68.03%",
+   "verifier": "supported",
+   "verifier_reason": "Quote places TMAX-9B result on the TerminalBench-Lite comparison."
+  },
+  {
+   "source": "TMAX-9B",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "the TMAX-9B generator went from 50.00% Pass@1 to 68.03%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports TMAX-9B change in Pass@1."
+  },
+  {
+   "source": "TMAX-9B",
+   "relation": "uses",
+   "target": "GPT-5.6 Sol",
+   "quote": "the TMAX-9B generator went from 50.00% Pass@1 to 68.03% with eight sampled actions and a GPT-5.6 Sol verifier",
+   "verifier": "supported",
+   "verifier_reason": "Quote says TMAX-9B used a GPT-5.6 Sol verifier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Mid-Harness",
+   "relation": "uses",
+   "target": "Best-of-3",
+   "quote": "Mid-Harness combined with Best-of-3 trajectories reached 66.33%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Mid-Harness combined with Best-of-3 trajectories.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Best-of-3",
+   "relation": "contrasts_with",
+   "target": "Best-of-7",
+   "quote": "Mid-Harness combined with Best-of-3 trajectories reached 66.33% against 59.18% for Best-of-7 alone",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Best-of-3 result against Best-of-7 alone."
+  },
+  {
+   "source": "verifier distillation",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "verifier distillation moved Pass@1 only from 54.76% to 57.14%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports verifier distillation effect on Pass@1."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

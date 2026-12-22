@@ -55128,6 +55128,62 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "mid-harness": {
+   "name": "Mid-Harness",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trajectory-re-runs": {
+   "name": "trajectory re-runs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tmax-9b": {
+   "name": "TMAX-9B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "terminalbench-lite": {
+   "name": "TerminalBench-Lite",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "best-of-3": {
+   "name": "Best-of-3",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "best-of-7": {
+   "name": "Best-of-7",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verifier-distillation": {
+   "name": "verifier distillation",
+   "type": "Method",
+   "aliases": [
+    "verifier-distillation"
+   ],
+   "status": "auto"
+  },
+  "swe-bench-verified-mini": {
+   "name": "SWE-bench-Verified Mini",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pairwise-self-verification": {
+   "name": "pairwise self-verification",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -83713,6 +83769,76 @@
    "string": 0.8,
    "cosine": 0.889,
    "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Mid-Harness",
+   "b": "fixed harness",
+   "b_id": "fixed-harness",
+   "string": 0.833,
+   "cosine": 0.79,
+   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "trajectory re-runs",
+   "b": "Trajectory mode",
+   "b_id": "trajectory-mode",
+   "string": 0.75,
+   "cosine": 0.783,
+   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "TerminalBench-Lite",
+   "b": "TerminalBench-2",
+   "b_id": "terminalbench-2",
+   "string": 0.848,
+   "cosine": 0.85,
+   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Best-of-3",
+   "b": "Best-of-N",
+   "b_id": "best-of-n",
+   "string": 0.889,
+   "cosine": 0.887,
+   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Best-of-7",
+   "b": "Best-of-3",
+   "b_id": "best-of-3",
+   "string": 0.889,
+   "cosine": 0.883,
+   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "verifier distillation",
+   "b": "Adversarial distillation",
+   "b_id": "adversarial-distillation",
+   "string": 0.756,
+   "cosine": 0.762,
+   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pairwise self-verification",
+   "b": "list-wise verification",
+   "b_id": "list-wise-verification",
+   "string": 0.75,
+   "cosine": 0.799,
+   "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

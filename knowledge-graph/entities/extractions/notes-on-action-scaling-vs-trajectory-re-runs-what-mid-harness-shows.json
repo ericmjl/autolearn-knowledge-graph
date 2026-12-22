@@ -1,0 +1,147 @@
+{
+ "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3e5a9ab1e8471fb1",
+ "extracted_at": "2026-12-22T06:18:19-05:00",
+ "prompt_tokens": 1751,
+ "completion_tokens": 4061,
+ "reasoning_tokens": 2954,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 93.4,
+ "completion_tokens_all": 4061,
+ "entities": [
+  {
+   "name": "Mid-Harness",
+   "type": "Method",
+   "quote": "Mid-Harness verifies candidate actions before execution."
+  },
+  {
+   "name": "TMAX-9B",
+   "type": "Tool",
+   "quote": "The TMAX-9B base agent reached 50.00% Pass@1"
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "a GPT-5.6 Sol verifier reached 68.03%"
+  },
+  {
+   "name": "TerminalBench-Lite",
+   "type": "Dataset",
+   "quote": "In the central TerminalBench-Lite comparison"
+  },
+  {
+   "name": "Pass@1",
+   "type": "Metric",
+   "quote": "reached 68.03% Pass@1"
+  },
+  {
+   "name": "Best-of-7",
+   "type": "Method",
+   "quote": "versus 59.18% for Best-of-7 alone"
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "on Terminal-Bench 2.1 under zero-shot verification"
+  },
+  {
+   "name": "SWE-bench-Verified Mini",
+   "type": "Dataset",
+   "quote": "on the SWE-bench-Verified Mini subset"
+  },
+  {
+   "name": "verifier-distillation",
+   "type": "Method",
+   "quote": "a verifier-distillation comparison"
+  },
+  {
+   "name": "pairwise self-verification",
+   "type": "Method",
+   "quote": "pairwise self-verification performed best"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Mid-Harness",
+   "relation": "evaluated_on",
+   "target": "TerminalBench-Lite",
+   "quote": "On TerminalBench-Lite with TMAX-9B, Mid-Harness combined with Best-of-3 trajectories scored 66.33% Pass@1 versus 59.18% for Best-of-7 alone",
+   "verifier": "supported",
+   "verifier_reason": "Mid-Harness scored on TerminalBench-Lite."
+  },
+  {
+   "source": "TMAX-9B",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "The TMAX-9B base agent reached 50.00% Pass@1; the same generator with eight sampled actions and a GPT-5.6 Sol verifier reached 68.03%.",
+   "verifier": "supported",
+   "verifier_reason": "TMAX-9B reached 50.00% Pass@1."
+  },
+  {
+   "source": "TMAX-9B",
+   "relation": "uses",
+   "target": "GPT-5.6 Sol",
+   "quote": "The TMAX-9B base agent reached 50.00% Pass@1; the same generator with eight sampled actions and a GPT-5.6 Sol verifier reached 68.03%.",
+   "verifier": "supported",
+   "verifier_reason": "TMAX-9B generator used GPT-5.6 Sol verifier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Mid-Harness",
+   "relation": "improves_on",
+   "target": "Best-of-7",
+   "quote": "Mid-Harness combined with Best-of-3 trajectories scored 66.33% Pass@1 versus 59.18% for Best-of-7 alone",
+   "verifier": "supported",
+   "verifier_reason": "Mid-Harness scored higher than Best-of-7."
+  },
+  {
+   "source": "TMAX-9B",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "The paper reports TMAX-9B rising from 21.72% to 27.34% Pass@1 on Terminal-Bench 2.1 under zero-shot verification",
+   "verifier": "supported",
+   "verifier_reason": "TMAX-9B improved on Terminal-Bench 2.1."
+  },
+  {
+   "source": "TMAX-9B",
+   "relation": "evaluated_on",
+   "target": "SWE-bench-Verified Mini",
+   "quote": "The paper reports TMAX-9B rising from 21.72% to 27.34% Pass@1 on Terminal-Bench 2.1 under zero-shot verification, and from 46.67% to 48.00% on the SWE-bench-Verified Mini subset.",
+   "verifier": "supported",
+   "verifier_reason": "TMAX-9B improved on SWE-bench-Verified Mini."
+  },
+  {
+   "source": "verifier-distillation",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "The authors report a verifier-distillation comparison in which Pass@1 rose from 54.76% to 57.14% while the action generator stayed unchanged",
+   "verifier": "supported",
+   "verifier_reason": "Verifier-distillation comparison reported Pass@1 gains."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "pairwise self-verification",
+    "relation": "improves_on",
+    "target": "verifier-distillation",
+    "quote": "pairwise self-verification performed best, distillation closed only part of the gap"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

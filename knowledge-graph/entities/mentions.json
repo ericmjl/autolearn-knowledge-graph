@@ -5613,7 +5613,7 @@
   "type": "Concept",
   "quote": "A tiered evaluation stack, not a single judge, keeps calibration honest and cost-bounded across weekly retrains.",
   "id": "tiered-evaluation-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
@@ -5640,7 +5640,7 @@
   "type": "Concept",
   "quote": "The weekly retrain is the model clock; the monthly kappa check and quarterly gold-set refresh are the instrument clock.",
   "id": "weekly-retraining",
-  "how": "auto-merge string=0.90 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
@@ -5649,7 +5649,7 @@
   "type": "Method",
   "quote": "the monthly calibration loop recomputes Cohen's kappa against human labels and triggers recalibration below 0.6",
   "id": "monthly-calibration-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
@@ -5658,7 +5658,7 @@
   "type": "Concept",
   "quote": "The weekly retrain is the model clock; the monthly kappa check and quarterly gold-set refresh are the instrument clock.",
   "id": "monthly-kappa-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
@@ -5676,7 +5676,7 @@
   "type": "Dataset",
   "quote": "The offline CI gate re-runs the same stack against a versioned, hashed test set of 500-1,500 prompts on every PR",
   "id": "hashed-test-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
@@ -5685,7 +5685,7 @@
   "type": "Concept",
   "quote": "the online stack watches rolling-mean rubric scores per route, per prompt version, per cohort",
   "id": "online-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
@@ -5694,7 +5694,7 @@
   "type": "Metric",
   "quote": "the online stack watches rolling-mean rubric scores per route, per prompt version, per cohort",
   "id": "rolling-mean-rubric-scores",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
@@ -5703,7 +5703,7 @@
   "type": "Metric",
   "quote": "a 200-500 hand-labeled gold-set, labeled by 2-3 humans per trace with inter-annotator agreement tracked",
   "id": "inter-annotator-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
@@ -5712,7 +5712,7 @@
   "type": "Concept",
   "quote": "Cohen's kappa climbed from 0.02 to 0.61, past a 0.60 trust threshold against a human evaluator baseline of 0.69",
   "id": "human-evaluator-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
@@ -35478,6 +35478,114 @@
   "how": "alias"
  },
  {
+  "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+  "kind": "evergreen",
+  "surface": "Mid-Harness",
+  "type": "Method",
+  "quote": "Mid-Harness candidate verification beats trajectory re-runs when the verifier is strong",
+  "id": "mid-harness",
+  "how": "new"
+ },
+ {
+  "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+  "kind": "evergreen",
+  "surface": "trajectory re-runs",
+  "type": "Method",
+  "quote": "Mid-Harness candidate verification beats trajectory re-runs when the verifier is strong",
+  "id": "trajectory-re-runs",
+  "how": "new"
+ },
+ {
+  "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+  "kind": "evergreen",
+  "surface": "verifier",
+  "type": "Concept",
+  "quote": "when the verifier is strong enough to pick the better action",
+  "id": "verifier",
+  "how": "alias"
+ },
+ {
+  "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+  "kind": "evergreen",
+  "surface": "TMAX-9B",
+  "type": "Tool",
+  "quote": "the TMAX-9B generator went from 50.00% Pass@1 to 68.03%",
+  "id": "tmax-9b",
+  "how": "new"
+ },
+ {
+  "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+  "kind": "evergreen",
+  "surface": "GPT-5.6 Sol",
+  "type": "Tool",
+  "quote": "with eight sampled actions and a GPT-5.6 Sol verifier",
+  "id": "gpt-5.6-sol",
+  "how": "alias"
+ },
+ {
+  "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+  "kind": "evergreen",
+  "surface": "TerminalBench-Lite",
+  "type": "Dataset",
+  "quote": "On the central TerminalBench-Lite comparison",
+  "id": "terminalbench-lite",
+  "how": "new"
+ },
+ {
+  "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+  "kind": "evergreen",
+  "surface": "Pass@1",
+  "type": "Metric",
+  "quote": "went from 50.00% Pass@1 to 68.03%",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+  "kind": "evergreen",
+  "surface": "Best-of-3",
+  "type": "Method",
+  "quote": "Mid-Harness combined with Best-of-3 trajectories reached 66.33%",
+  "id": "best-of-3",
+  "how": "new"
+ },
+ {
+  "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+  "kind": "evergreen",
+  "surface": "Best-of-7",
+  "type": "Method",
+  "quote": "against 59.18% for Best-of-7 alone",
+  "id": "best-of-7",
+  "how": "new"
+ },
+ {
+  "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+  "kind": "evergreen",
+  "surface": "verifier distillation",
+  "type": "Method",
+  "quote": "verifier distillation moved Pass@1 only from 54.76% to 57.14%",
+  "id": "verifier-distillation",
+  "how": "new"
+ },
+ {
+  "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+  "kind": "evergreen",
+  "surface": "Terminal-Bench 2.1",
+  "type": "Dataset",
+  "quote": "21.72% to 27.34% on Terminal-Bench 2.1",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+  "kind": "evergreen",
+  "surface": "SWE-bench-Verified Mini",
+  "type": "Dataset",
+  "quote": "46.67% to 48.00% on SWE-bench-Verified Mini",
+  "id": "swe-bench-verified-mini",
+  "how": "new"
+ },
+ {
   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
   "kind": "evergreen",
   "surface": "milestone credit",
@@ -38167,6 +38275,96 @@
   "quote": "A teacher-guided dual-constraint pipeline trains the student to know when to compress and when to refrain",
   "id": "teacher-guided-dual-constraint-pipeline",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+  "kind": "source-note",
+  "surface": "Mid-Harness",
+  "type": "Method",
+  "quote": "Mid-Harness verifies candidate actions before execution.",
+  "id": "mid-harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+  "kind": "source-note",
+  "surface": "TMAX-9B",
+  "type": "Tool",
+  "quote": "The TMAX-9B base agent reached 50.00% Pass@1",
+  "id": "tmax-9b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+  "kind": "source-note",
+  "surface": "GPT-5.6 Sol",
+  "type": "Tool",
+  "quote": "a GPT-5.6 Sol verifier reached 68.03%",
+  "id": "gpt-5.6-sol",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+  "kind": "source-note",
+  "surface": "TerminalBench-Lite",
+  "type": "Dataset",
+  "quote": "In the central TerminalBench-Lite comparison",
+  "id": "terminalbench-lite",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+  "kind": "source-note",
+  "surface": "Pass@1",
+  "type": "Metric",
+  "quote": "reached 68.03% Pass@1",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+  "kind": "source-note",
+  "surface": "Best-of-7",
+  "type": "Method",
+  "quote": "versus 59.18% for Best-of-7 alone",
+  "id": "best-of-7",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+  "kind": "source-note",
+  "surface": "Terminal-Bench 2.1",
+  "type": "Dataset",
+  "quote": "on Terminal-Bench 2.1 under zero-shot verification",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+  "kind": "source-note",
+  "surface": "SWE-bench-Verified Mini",
+  "type": "Dataset",
+  "quote": "on the SWE-bench-Verified Mini subset",
+  "id": "swe-bench-verified-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+  "kind": "source-note",
+  "surface": "verifier-distillation",
+  "type": "Method",
+  "quote": "a verifier-distillation comparison",
+  "id": "verifier-distillation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+  "kind": "source-note",
+  "surface": "pairwise self-verification",
+  "type": "Method",
+  "quote": "pairwise self-verification performed best",
+  "id": "pairwise-self-verification",
+  "how": "new"
  },
  {
   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
@@ -77856,7 +78054,7 @@
   "type": "Concept",
   "quote": "Future AGI's architecture write-up turns evaluation from a single tier into a five-tier stack",
   "id": "five-tier-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
@@ -77910,7 +78108,7 @@
   "type": "Method",
   "quote": "online drift detection runs the same stack on a sample of production traces",
   "id": "online-drift-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
@@ -77919,7 +78117,7 @@
   "type": "Method",
   "quote": "Monthly judge calibration with kappa threshold.",
   "id": "monthly-judge-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
@@ -77928,7 +78126,7 @@
   "type": "Method",
   "quote": "Quarterly gold-set refresh against current distribution.",
   "id": "quarterly-gold-set-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
@@ -77937,7 +78135,7 @@
   "type": "Metric",
   "quote": "online drift detection watches rolling-mean rubric scores on production spans",
   "id": "rolling-mean",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
@@ -77946,7 +78144,7 @@
   "type": "Concept",
   "quote": "Two surfaces, same evaluator stack.",
   "id": "evaluator-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",

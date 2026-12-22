@@ -1,0 +1,78 @@
+{
+ "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1179,
+ "completion_tokens": 1391,
+ "reasoning_tokens": 1070,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.4,
+ "completion_tokens_all": 1391,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Mid-Harness",
+   "relation": "improves_on",
+   "target": "trajectory re-runs",
+   "verdict": "supported",
+   "reason": "Quote says Mid-Harness candidate verification beats trajectory re-runs."
+  },
+  {
+   "id": 1,
+   "source": "Mid-Harness",
+   "relation": "depends_on",
+   "target": "verifier",
+   "verdict": "supported",
+   "reason": "Quote conditions Mid-Harness success on the verifier being strong."
+  },
+  {
+   "id": 2,
+   "source": "TMAX-9B",
+   "relation": "evaluated_on",
+   "target": "TerminalBench-Lite",
+   "verdict": "supported",
+   "reason": "Quote places TMAX-9B result on the TerminalBench-Lite comparison."
+  },
+  {
+   "id": 3,
+   "source": "TMAX-9B",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "verdict": "supported",
+   "reason": "Quote reports TMAX-9B change in Pass@1."
+  },
+  {
+   "id": 4,
+   "source": "TMAX-9B",
+   "relation": "uses",
+   "target": "GPT-5.6 Sol",
+   "verdict": "supported",
+   "reason": "Quote says TMAX-9B used a GPT-5.6 Sol verifier."
+  },
+  {
+   "id": 5,
+   "source": "Mid-Harness",
+   "relation": "uses",
+   "target": "Best-of-3",
+   "verdict": "supported",
+   "reason": "Quote says Mid-Harness combined with Best-of-3 trajectories."
+  },
+  {
+   "id": 6,
+   "source": "Best-of-3",
+   "relation": "contrasts_with",
+   "target": "Best-of-7",
+   "verdict": "supported",
+   "reason": "Quote sets Best-of-3 result against Best-of-7 alone."
+  },
+  {
+   "id": 7,
+   "source": "verifier distillation",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "verdict": "supported",
+   "reason": "Quote reports verifier distillation effect on Pass@1."
+  }
+ ]
+}
