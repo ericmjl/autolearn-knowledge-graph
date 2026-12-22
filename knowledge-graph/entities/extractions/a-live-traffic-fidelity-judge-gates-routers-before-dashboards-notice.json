@@ -1,0 +1,126 @@
+{
+ "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f29e107c93ac2e73",
+ "extracted_at": "2026-12-22T02:14:52-05:00",
+ "prompt_tokens": 1541,
+ "completion_tokens": 5262,
+ "reasoning_tokens": 3602,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 106.6,
+ "completion_tokens_all": 5262,
+ "entities": [
+  {
+   "name": "fidelity judge",
+   "type": "Method",
+   "quote": "A live-traffic fidelity judge gates router quality long before cost and latency dashboards do."
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection."
+  },
+  {
+   "name": "route decision logger",
+   "type": "Method",
+   "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection."
+  },
+  {
+   "name": "asynchronous quality scorer",
+   "type": "Method",
+   "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection."
+  },
+  {
+   "name": "tier gap detector",
+   "type": "Method",
+   "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection."
+  },
+  {
+   "name": "dynamic recalibration feedback loop",
+   "type": "Method",
+   "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection."
+  },
+  {
+   "name": "cost and latency dashboards",
+   "type": "Tool",
+   "quote": "A live-traffic fidelity judge gates router quality long before cost and latency dashboards do."
+  },
+  {
+   "name": "EFL probe",
+   "type": "Method",
+   "quote": "the EFL probe is the horizon check, the fidelity judge is the early alarm"
+  },
+  {
+   "name": "RouteLLM",
+   "type": "Tool",
+   "quote": "classifier-based RouteLLM keeps high mathematical confidence while being wrong on out-of-distribution prompts."
+  },
+  {
+   "name": "router quality",
+   "type": "Concept",
+   "quote": "A live-traffic fidelity judge gates router quality long before cost and latency dashboards do."
+  }
+ ],
+ "relations": [
+  {
+   "source": "fidelity judge",
+   "relation": "contrasts_with",
+   "target": "cost and latency dashboards",
+   "quote": "A live-traffic fidelity judge gates router quality long before cost and latency dashboards do.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets fidelity judge against cost/latency dashboards as earlier vs later."
+  },
+  {
+   "source": "fidelity judge",
+   "relation": "contrasts_with",
+   "target": "EFL probe",
+   "quote": "the EFL probe is the horizon check, the fidelity judge is the early alarm",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts EFL probe (horizon check) with fidelity judge (early alarm)."
+  },
+  {
+   "source": "route decision logger",
+   "relation": "part_of",
+   "target": "LLM-as-a-judge",
+   "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection.",
+   "verifier": "supported",
+   "verifier_reason": "Route decision logger is listed as one of four pillars of the LLM-as-a-judge layer."
+  },
+  {
+   "source": "asynchronous quality scorer",
+   "relation": "part_of",
+   "target": "LLM-as-a-judge",
+   "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection.",
+   "verifier": "supported",
+   "verifier_reason": "Asynchronous quality scorer is listed as one of four pillars of the LLM-as-a-judge layer."
+  },
+  {
+   "source": "tier gap detector",
+   "relation": "part_of",
+   "target": "LLM-as-a-judge",
+   "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection.",
+   "verifier": "supported",
+   "verifier_reason": "Tier gap detector is listed as one of four pillars of the LLM-as-a-judge layer."
+  },
+  {
+   "source": "dynamic recalibration feedback loop",
+   "relation": "part_of",
+   "target": "LLM-as-a-judge",
+   "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection.",
+   "verifier": "supported",
+   "verifier_reason": "Dynamic recalibration feedback loop is listed as one of four pillars of the LLM-as-a-judge layer."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

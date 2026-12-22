@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1170,
+ "completion_tokens": 899,
+ "reasoning_tokens": 616,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.0,
+ "completion_tokens_all": 899,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RouteLLM",
+   "relation": "uses",
+   "target": "arXiv:2406.18665",
+   "verdict": "co_mention",
+   "reason": "arXiv ID is a reference for preference scoring models, not a tool RouteLLM uses."
+  },
+  {
+   "id": 1,
+   "source": "LLM-as-a-judge",
+   "relation": "part_of",
+   "target": "evaluation layer",
+   "verdict": "supported",
+   "reason": "Quote calls it an asynchronous LLM-as-a-judge evaluation layer."
+  },
+  {
+   "id": 2,
+   "source": "Always-small routing",
+   "relation": "part_of",
+   "target": "routing patterns",
+   "verdict": "supported",
+   "reason": "Always-small is listed among four routing patterns."
+  },
+  {
+   "id": 3,
+   "source": "RouteLLM",
+   "relation": "part_of",
+   "target": "routing patterns",
+   "verdict": "supported",
+   "reason": "Classifier-based RouteLLM is listed among four routing patterns."
+  },
+  {
+   "id": 4,
+   "source": "route decision logger",
+   "relation": "part_of",
+   "target": "eval pillars",
+   "verdict": "supported",
+   "reason": "Route decision logger is listed among four eval pillars."
+  },
+  {
+   "id": 5,
+   "source": "async quality scorer",
+   "relation": "part_of",
+   "target": "eval pillars",
+   "verdict": "supported",
+   "reason": "Async quality scorer is listed among four eval pillars."
+  },
+  {
+   "id": 6,
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "semantic fidelity",
+   "verdict": "co_mention",
+   "reason": "Judge calculates semantic fidelity; it is a metric, not a tool used."
+  }
+ ]
+}

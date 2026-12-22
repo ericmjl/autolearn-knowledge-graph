@@ -1,0 +1,62 @@
+{
+ "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1407,
+ "completion_tokens": 572,
+ "reasoning_tokens": 282,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.4,
+ "completion_tokens_all": 572,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "fidelity judge",
+   "relation": "contrasts_with",
+   "target": "cost and latency dashboards",
+   "verdict": "supported",
+   "reason": "Quote sets fidelity judge against cost/latency dashboards as earlier vs later."
+  },
+  {
+   "id": 1,
+   "source": "fidelity judge",
+   "relation": "contrasts_with",
+   "target": "EFL probe",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts EFL probe (horizon check) with fidelity judge (early alarm)."
+  },
+  {
+   "id": 2,
+   "source": "route decision logger",
+   "relation": "part_of",
+   "target": "LLM-as-a-judge",
+   "verdict": "supported",
+   "reason": "Route decision logger is listed as one of four pillars of the LLM-as-a-judge layer."
+  },
+  {
+   "id": 3,
+   "source": "asynchronous quality scorer",
+   "relation": "part_of",
+   "target": "LLM-as-a-judge",
+   "verdict": "supported",
+   "reason": "Asynchronous quality scorer is listed as one of four pillars of the LLM-as-a-judge layer."
+  },
+  {
+   "id": 4,
+   "source": "tier gap detector",
+   "relation": "part_of",
+   "target": "LLM-as-a-judge",
+   "verdict": "supported",
+   "reason": "Tier gap detector is listed as one of four pillars of the LLM-as-a-judge layer."
+  },
+  {
+   "id": 5,
+   "source": "dynamic recalibration feedback loop",
+   "relation": "part_of",
+   "target": "LLM-as-a-judge",
+   "verdict": "supported",
+   "reason": "Dynamic recalibration feedback loop is listed as one of four pillars of the LLM-as-a-judge layer."
+  }
+ ]
+}

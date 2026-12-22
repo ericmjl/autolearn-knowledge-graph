@@ -2391,7 +2391,8 @@
    "name": "routing",
    "type": "Method",
    "aliases": [
-    "routing strategies"
+    "routing strategies",
+    "routing patterns"
    ],
    "status": "auto"
   },
@@ -54871,6 +54872,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "route-decision-logger": {
+   "name": "route decision logger",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "asynchronous-quality-scorer": {
+   "name": "asynchronous quality scorer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tier-gap-detector": {
+   "name": "tier gap detector",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dynamic-recalibration-feedback-loop": {
+   "name": "dynamic recalibration feedback loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-and-latency-dashboards": {
+   "name": "cost and latency dashboards",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "efl-probe": {
+   "name": "EFL probe",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "router-quality": {
+   "name": "router quality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evaluation-layer": {
+   "name": "evaluation layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arxiv-2406.18665": {
+   "name": "arXiv:2406.18665",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "always-small-routing": {
+   "name": "Always-small routing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-pillars": {
+   "name": "eval pillars",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "async-quality-scorer": {
+   "name": "async quality scorer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-fidelity": {
+   "name": "semantic fidelity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-user-churn": {
+   "name": "Silent User Churn",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -83256,6 +83341,66 @@
    "string": 0.812,
    "cosine": 0.718,
    "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tier gap detector",
+   "b": "n-gram detector",
+   "b_id": "n-gram-detector",
+   "string": 0.75,
+   "cosine": 0.706,
+   "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "router quality",
+   "b": "output quality",
+   "b_id": "output-quality",
+   "string": 0.786,
+   "cosine": 0.749,
+   "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evaluation layer",
+   "b": "revalidation layer",
+   "b_id": "revalidation-layer",
+   "string": 0.882,
+   "cosine": 0.779,
+   "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "arXiv:2406.18665",
+   "b": "arXiv 2606.17930",
+   "b_id": "arxiv-2606.17930",
+   "string": 0.688,
+   "cosine": 0.937,
+   "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "eval pillars",
+   "b": "eval layer",
+   "b_id": "eval-layer",
+   "string": 0.762,
+   "cosine": 0.803,
+   "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "async quality scorer",
+   "b": "asynchronous quality scorer",
+   "b_id": "asynchronous-quality-scorer",
+   "string": 0.851,
+   "cosine": 0.919,
+   "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

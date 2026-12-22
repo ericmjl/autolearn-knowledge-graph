@@ -2934,6 +2934,96 @@
   "how": "alias"
  },
  {
+  "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+  "kind": "evergreen",
+  "surface": "fidelity judge",
+  "type": "Method",
+  "quote": "A live-traffic fidelity judge gates router quality long before cost and latency dashboards do.",
+  "id": "fidelity-judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+  "kind": "evergreen",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+  "kind": "evergreen",
+  "surface": "route decision logger",
+  "type": "Method",
+  "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection.",
+  "id": "route-decision-logger",
+  "how": "new"
+ },
+ {
+  "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+  "kind": "evergreen",
+  "surface": "asynchronous quality scorer",
+  "type": "Method",
+  "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection.",
+  "id": "asynchronous-quality-scorer",
+  "how": "new"
+ },
+ {
+  "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+  "kind": "evergreen",
+  "surface": "tier gap detector",
+  "type": "Method",
+  "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection.",
+  "id": "tier-gap-detector",
+  "how": "new"
+ },
+ {
+  "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+  "kind": "evergreen",
+  "surface": "dynamic recalibration feedback loop",
+  "type": "Method",
+  "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection.",
+  "id": "dynamic-recalibration-feedback-loop",
+  "how": "new"
+ },
+ {
+  "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+  "kind": "evergreen",
+  "surface": "cost and latency dashboards",
+  "type": "Tool",
+  "quote": "A live-traffic fidelity judge gates router quality long before cost and latency dashboards do.",
+  "id": "cost-and-latency-dashboards",
+  "how": "new"
+ },
+ {
+  "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+  "kind": "evergreen",
+  "surface": "EFL probe",
+  "type": "Method",
+  "quote": "the EFL probe is the horizon check, the fidelity judge is the early alarm",
+  "id": "efl-probe",
+  "how": "new"
+ },
+ {
+  "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+  "kind": "evergreen",
+  "surface": "RouteLLM",
+  "type": "Tool",
+  "quote": "classifier-based RouteLLM keeps high mathematical confidence while being wrong on out-of-distribution prompts.",
+  "id": "routellm",
+  "how": "alias"
+ },
+ {
+  "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+  "kind": "evergreen",
+  "surface": "router quality",
+  "type": "Concept",
+  "quote": "A live-traffic fidelity judge gates router quality long before cost and latency dashboards do.",
+  "id": "router-quality",
+  "how": "new"
+ },
+ {
   "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
   "kind": "evergreen",
   "surface": "living regression dataset",
@@ -19950,7 +20040,7 @@
   "type": "Concept",
   "quote": "Distribution shift after a bulk corpus import forces recalibration of the evidence gates, not a re-labeling project.",
   "id": "re-labeling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
@@ -19959,7 +20049,7 @@
   "type": "Paper",
   "quote": "In the Conformal Evidence Sets source, calibrated inclusion degrades under transfer",
   "id": "conformal-evidence-sets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
@@ -19977,7 +20067,7 @@
   "type": "Tool",
   "quote": "a weaker roberta-large-mnli scorer keeps support coverage",
   "id": "roberta-large-mnli",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
@@ -19986,7 +20076,7 @@
   "type": "Metric",
   "quote": "keeps support coverage within 1.4 to 3.1 points of nominal",
   "id": "support-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
@@ -19995,7 +20085,7 @@
   "type": "Metric",
   "quote": "drops verdict accuracy from 0.898 to 0.516",
   "id": "verdict-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
@@ -20004,7 +20094,7 @@
   "type": "Method",
   "quote": "group-stratified recalibration by page-name cluster",
   "id": "group-stratified-recalibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
@@ -20022,7 +20112,7 @@
   "type": "Concept",
   "quote": "existential inclusion suits triage of one trustworthy passage",
   "id": "existential-inclusion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
@@ -20031,7 +20121,7 @@
   "type": "Concept",
   "quote": "universal inclusion suits audit and citation rendering",
   "id": "universal-inclusion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
@@ -78678,6 +78768,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+  "kind": "source-note",
+  "surface": "LLM routers",
+  "type": "Concept",
+  "quote": "LLM routers optimized for cost and latency fail silently",
+  "id": "llm-routers",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+  "kind": "source-note",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "The production fix is an asynchronous LLM-as-a-judge evaluation layer.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+  "kind": "source-note",
+  "surface": "evaluation layer",
+  "type": "Concept",
+  "quote": "The production fix is an asynchronous LLM-as-a-judge evaluation layer.",
+  "id": "evaluation-layer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+  "kind": "source-note",
+  "surface": "RouteLLM",
+  "type": "Method",
+  "quote": "Classifier-based RouteLLM routing drifts off-distribution.",
+  "id": "routellm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+  "kind": "source-note",
+  "surface": "arXiv:2406.18665",
+  "type": "Paper",
+  "quote": "Teams train preference scoring models for frontier vs lighter models (arXiv:2406.18665)",
+  "id": "arxiv-2406.18665",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+  "kind": "source-note",
+  "surface": "routing patterns",
+  "type": "Concept",
+  "quote": "It describes four routing patterns (always-small, rule-based, cascade, classifier-based RouteLLM), each with a distinct blind spot",
+  "id": "routing",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+  "kind": "source-note",
+  "surface": "Always-small routing",
+  "type": "Method",
+  "quote": "Always-small routing misroutes complex queries.",
+  "id": "always-small-routing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+  "kind": "source-note",
+  "surface": "eval pillars",
+  "type": "Concept",
+  "quote": "The four eval pillars are a route decision logger, an async quality scorer, a tier gap detector, and a dynamic recalibration loop.",
+  "id": "eval-pillars",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+  "kind": "source-note",
+  "surface": "route decision logger",
+  "type": "Concept",
+  "quote": "The four eval pillars are a route decision logger, an async quality scorer, a tier gap detector, and a dynamic recalibration loop.",
+  "id": "route-decision-logger",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+  "kind": "source-note",
+  "surface": "async quality scorer",
+  "type": "Concept",
+  "quote": "The four eval pillars are a route decision logger, an async quality scorer, a tier gap detector, and a dynamic recalibration loop.",
+  "id": "async-quality-scorer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+  "kind": "source-note",
+  "surface": "semantic fidelity",
+  "type": "Metric",
+  "quote": "passes them to an un-routed LLM judge to calculate semantic fidelity",
+  "id": "semantic-fidelity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+  "kind": "source-note",
+  "surface": "Silent User Churn",
+  "type": "Concept",
+  "quote": "LLM Router Quality Degradation and Silent User Churn",
+  "id": "silent-user-churn",
+  "how": "new"
+ },
+ {
   "note": "notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision",
   "kind": "source-note",
   "surface": "LLM Wiki",
@@ -103425,7 +103623,7 @@
   "type": "Dataset",
   "quote": "On VitaminC, coverage tracks nominal without test exposure.",
   "id": "vitaminc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
@@ -103452,7 +103650,7 @@
   "type": "Tool",
   "quote": "with BM25 top-8 retrieval and Qwen2.5-7B-Instruct decomposition",
   "id": "qwen2.5-1.5b-instruct",
-  "how": "auto-merge string=0.90 cos=0.95"
+  "how": "alias"
  },
  {
   "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
@@ -103488,7 +103686,7 @@
   "type": "Method",
   "quote": "Split-conformal thresholds tau per side give finite-sample inclusion coverage",
   "id": "split-conformal-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
@@ -103515,7 +103713,7 @@
   "type": "Concept",
   "quote": "CES requires a labeled calibration draw from the deployment distribution",
   "id": "labeled-calibration-draw",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",

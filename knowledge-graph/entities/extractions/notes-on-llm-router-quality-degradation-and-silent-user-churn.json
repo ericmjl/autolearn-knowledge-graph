@@ -1,0 +1,146 @@
+{
+ "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "75be2b962dd17b06",
+ "extracted_at": "2026-12-22T02:15:42-05:00",
+ "prompt_tokens": 1793,
+ "completion_tokens": 7417,
+ "reasoning_tokens": 6283,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 156.1,
+ "completion_tokens_all": 7417,
+ "entities": [
+  {
+   "name": "LLM routers",
+   "type": "Concept",
+   "quote": "LLM routers optimized for cost and latency fail silently"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "The production fix is an asynchronous LLM-as-a-judge evaluation layer."
+  },
+  {
+   "name": "evaluation layer",
+   "type": "Concept",
+   "quote": "The production fix is an asynchronous LLM-as-a-judge evaluation layer."
+  },
+  {
+   "name": "RouteLLM",
+   "type": "Method",
+   "quote": "Classifier-based RouteLLM routing drifts off-distribution."
+  },
+  {
+   "name": "arXiv:2406.18665",
+   "type": "Paper",
+   "quote": "Teams train preference scoring models for frontier vs lighter models (arXiv:2406.18665)"
+  },
+  {
+   "name": "routing patterns",
+   "type": "Concept",
+   "quote": "It describes four routing patterns (always-small, rule-based, cascade, classifier-based RouteLLM), each with a distinct blind spot"
+  },
+  {
+   "name": "Always-small routing",
+   "type": "Method",
+   "quote": "Always-small routing misroutes complex queries."
+  },
+  {
+   "name": "eval pillars",
+   "type": "Concept",
+   "quote": "The four eval pillars are a route decision logger, an async quality scorer, a tier gap detector, and a dynamic recalibration loop."
+  },
+  {
+   "name": "route decision logger",
+   "type": "Concept",
+   "quote": "The four eval pillars are a route decision logger, an async quality scorer, a tier gap detector, and a dynamic recalibration loop."
+  },
+  {
+   "name": "async quality scorer",
+   "type": "Concept",
+   "quote": "The four eval pillars are a route decision logger, an async quality scorer, a tier gap detector, and a dynamic recalibration loop."
+  },
+  {
+   "name": "semantic fidelity",
+   "type": "Metric",
+   "quote": "passes them to an un-routed LLM judge to calculate semantic fidelity"
+  },
+  {
+   "name": "Silent User Churn",
+   "type": "Concept",
+   "quote": "LLM Router Quality Degradation and Silent User Churn"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "part_of",
+   "target": "evaluation layer",
+   "quote": "The production fix is an asynchronous LLM-as-a-judge evaluation layer.",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls it an asynchronous LLM-as-a-judge evaluation layer."
+  },
+  {
+   "source": "Always-small routing",
+   "relation": "part_of",
+   "target": "routing patterns",
+   "quote": "It describes four routing patterns (always-small, rule-based, cascade, classifier-based RouteLLM), each with a distinct blind spot",
+   "verifier": "supported",
+   "verifier_reason": "Always-small is listed among four routing patterns."
+  },
+  {
+   "source": "RouteLLM",
+   "relation": "part_of",
+   "target": "routing patterns",
+   "quote": "It describes four routing patterns (always-small, rule-based, cascade, classifier-based RouteLLM), each with a distinct blind spot",
+   "verifier": "supported",
+   "verifier_reason": "Classifier-based RouteLLM is listed among four routing patterns."
+  },
+  {
+   "source": "route decision logger",
+   "relation": "part_of",
+   "target": "eval pillars",
+   "quote": "The four eval pillars are a route decision logger, an async quality scorer, a tier gap detector, and a dynamic recalibration loop.",
+   "verifier": "supported",
+   "verifier_reason": "Route decision logger is listed among four eval pillars."
+  },
+  {
+   "source": "async quality scorer",
+   "relation": "part_of",
+   "target": "eval pillars",
+   "quote": "The four eval pillars are a route decision logger, an async quality scorer, a tier gap detector, and a dynamic recalibration loop.",
+   "verifier": "supported",
+   "verifier_reason": "Async quality scorer is listed among four eval pillars."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "RouteLLM",
+   "relation": "uses",
+   "target": "arXiv:2406.18665",
+   "quote": "Classifier-based RouteLLM routing drifts off-distribution. Teams train preference scoring models for frontier vs lighter models (arXiv:2406.18665)",
+   "verifier": "co_mention",
+   "verifier_reason": "arXiv ID is a reference for preference scoring models, not a tool RouteLLM uses."
+  },
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "semantic fidelity",
+   "quote": "The production fix is an asynchronous LLM-as-a-judge evaluation layer. The eval engine continuously samples live request-response pairs, passes them to an un-routed LLM judge to calculate semantic fidelity",
+   "verifier": "co_mention",
+   "verifier_reason": "Judge calculates semantic fidelity; it is a metric, not a tool used.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}
