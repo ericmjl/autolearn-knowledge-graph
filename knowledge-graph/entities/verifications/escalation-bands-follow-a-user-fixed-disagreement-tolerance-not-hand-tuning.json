@@ -1,0 +1,70 @@
+{
+ "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1094,
+ "completion_tokens": 1167,
+ "reasoning_tokens": 912,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 53.8,
+ "completion_tokens_all": 1167,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "escalation band",
+   "relation": "uses",
+   "target": "disagreement tolerance",
+   "verdict": "supported",
+   "reason": "Escalation band is derived from disagreement tolerance."
+  },
+  {
+   "id": 1,
+   "source": "cascade",
+   "relation": "uses",
+   "target": "Mistral-7B",
+   "verdict": "supported",
+   "reason": "Cascade runs Mistral-7B first."
+  },
+  {
+   "id": 2,
+   "source": "cascade",
+   "relation": "uses",
+   "target": "GPT-3.5",
+   "verdict": "supported",
+   "reason": "Cascade runs GPT-3.5 after Mistral-7B."
+  },
+  {
+   "id": 3,
+   "source": "cascade",
+   "relation": "uses",
+   "target": "GPT-4",
+   "verdict": "supported",
+   "reason": "Cascade runs GPT-4 last."
+  },
+  {
+   "id": 4,
+   "source": "ChatArena",
+   "relation": "measured_by",
+   "target": "human agreement",
+   "verdict": "supported",
+   "reason": "Human agreement is reported on ChatArena."
+  },
+  {
+   "id": 5,
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "expected calibration error",
+   "verdict": "supported",
+   "reason": "Expected calibration error is reported for GPT-4."
+  },
+  {
+   "id": 6,
+   "source": "Simulated Annotators",
+   "relation": "measured_by",
+   "target": "expected calibration error",
+   "verdict": "co_mention",
+   "reason": "ECE is for GPT-4, not Simulated Annotators."
+  }
+ ]
+}

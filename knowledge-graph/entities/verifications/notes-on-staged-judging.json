@@ -1,0 +1,214 @@
+{
+ "note": "notes-on-staged-judging",
+ "verifier_version": "v2",
+ "candidates": 25,
+ "prompt_tokens": 2184,
+ "completion_tokens": 3689,
+ "reasoning_tokens": 2746,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 84.6,
+ "completion_tokens_all": 3689,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Staged Judging",
+   "relation": "uses",
+   "target": "cascade architecture",
+   "verdict": "supported",
+   "reason": "Quote says Staged judging applies cascade architecture."
+  },
+  {
+   "id": 1,
+   "source": "Trust or Escalate",
+   "relation": "proposed_by",
+   "target": "Jaehun Jung",
+   "verdict": "supported",
+   "reason": "Quote lists Jaehun Jung as author of Trust or Escalate."
+  },
+  {
+   "id": 2,
+   "source": "Trust or Escalate",
+   "relation": "proposed_by",
+   "target": "Faeze Brahman",
+   "verdict": "supported",
+   "reason": "Quote lists Faeze Brahman as author of Trust or Escalate."
+  },
+  {
+   "id": 3,
+   "source": "Trust or Escalate",
+   "relation": "proposed_by",
+   "target": "Yejin Choi",
+   "verdict": "supported",
+   "reason": "Quote lists Yejin Choi as author of Trust or Escalate."
+  },
+  {
+   "id": 4,
+   "source": "Trust or Escalate",
+   "relation": "uses",
+   "target": "human-labeled calibration set",
+   "verdict": "supported",
+   "reason": "Quote says thresholds are chosen on a human-labeled calibration set."
+  },
+  {
+   "id": 5,
+   "source": "GEPA",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote says GEPA optimized prompt was better on F1."
+  },
+  {
+   "id": 6,
+   "source": "Staged Judging",
+   "relation": "uses",
+   "target": "cheap judges",
+   "verdict": "supported",
+   "reason": "Quote says cheap judges score the survivors."
+  },
+  {
+   "id": 7,
+   "source": "Staged Judging",
+   "relation": "uses",
+   "target": "expensive LLM judge",
+   "verdict": "supported",
+   "reason": "Quote says disagreement escalates to an expensive LLM judge."
+  },
+  {
+   "id": 8,
+   "source": "Staged Judging",
+   "relation": "uses",
+   "target": "cascade",
+   "verdict": "supported",
+   "reason": "Quote says Staged judging applies cascade architecture."
+  },
+  {
+   "id": 9,
+   "source": "Staged Judging",
+   "relation": "uses",
+   "target": "LLM as Judge",
+   "verdict": "supported",
+   "reason": "Quote says escalation goes to an expensive LLM as Judge."
+  },
+  {
+   "id": 10,
+   "source": "Trust or Escalate",
+   "relation": "depends_on",
+   "target": "human-labelled calibration set",
+   "verdict": "supported",
+   "reason": "Quote says thresholds are set on a human-labelled calibration set."
+  },
+  {
+   "id": 11,
+   "source": "quantized bi-encoder models",
+   "relation": "part_of",
+   "target": "cascade",
+   "verdict": "supported",
+   "reason": "Quote places quantized bi-encoder models in the cascade."
+  },
+  {
+   "id": 12,
+   "source": "Behavioral signals",
+   "relation": "part_of",
+   "target": "cascade",
+   "verdict": "supported",
+   "reason": "Quote places behavioral signals as the cascade's first stage."
+  },
+  {
+   "id": 13,
+   "source": "distilled student model",
+   "relation": "depends_on",
+   "target": "LLM judgments",
+   "verdict": "supported",
+   "reason": "Quote says LLM judgments become training data for the student."
+  },
+  {
+   "id": 14,
+   "source": "distilled student model",
+   "relation": "part_of",
+   "target": "cascade",
+   "verdict": "supported",
+   "reason": "Quote includes distillation of LLM judgments in the cascade."
+  },
+  {
+   "id": 15,
+   "source": "LLM judgments",
+   "relation": "part_of",
+   "target": "cascade",
+   "verdict": "supported",
+   "reason": "Quote includes LLM judgments as part of the cascade."
+  },
+  {
+   "id": 16,
+   "source": "Simulated Annotators",
+   "relation": "measured_by",
+   "target": "expected calibration error",
+   "verdict": "supported",
+   "reason": "Quote says Simulated Annotators halved expected calibration error."
+  },
+  {
+   "id": 17,
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "expected calibration error",
+   "verdict": "co_mention",
+   "reason": "GPT-4 is the model; halving is attributed to Simulated Annotators."
+  },
+  {
+   "id": 18,
+   "source": "ChatArena",
+   "relation": "measured_by",
+   "target": "human agreement",
+   "verdict": "co_mention",
+   "reason": "Quote says the method guaranteed human agreement on ChatArena."
+  },
+  {
+   "id": 19,
+   "source": "Jev GEPA study",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "co_mention",
+   "reason": "Quote mentions F1 headline but says band table matters more."
+  },
+  {
+   "id": 20,
+   "source": "ICLR 2025 method",
+   "relation": "depends_on",
+   "target": "calibration",
+   "verdict": "supported",
+   "reason": "Quote says each stage needs its own calibration."
+  },
+  {
+   "id": 21,
+   "source": "Simulated Annotators",
+   "relation": "improves_on",
+   "target": "over-confidence",
+   "verdict": "supported",
+   "reason": "Quote says Simulated Annotators fix over-confidence."
+  },
+  {
+   "id": 22,
+   "source": "Mistral-7B",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "co_mention",
+   "reason": "Mistral-7B settles covered cases; coverage is the method's metric."
+  },
+  {
+   "id": 23,
+   "source": "Simulated Annotators",
+   "relation": "uses",
+   "target": "GPT-4",
+   "verdict": "supported",
+   "reason": "Quote says Simulated Annotators was applied for GPT-4."
+  },
+  {
+   "id": 24,
+   "source": "ChatArena",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "co_mention",
+   "reason": "Quote says the method reached 79.1% coverage on ChatArena."
+  }
+ ]
+}

@@ -32346,7 +32346,9 @@
   "cheap-judge": {
    "name": "cheap judge",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "cheap judges"
+   ],
    "status": "auto"
   },
   "strong-judge": {
@@ -54701,6 +54703,102 @@
   "milliseconds": {
    "name": "milliseconds",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "disagreement-tolerance": {
+   "name": "disagreement tolerance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chatarena": {
+   "name": "ChatArena",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "simulated-annotators": {
+   "name": "Simulated Annotators",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "staged-judging": {
+   "name": "Staged Judging",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cascade-architecture": {
+   "name": "cascade architecture",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jaehun-jung": {
+   "name": "Jaehun Jung",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "faeze-brahman": {
+   "name": "Faeze Brahman",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "yejin-choi": {
+   "name": "Yejin Choi",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expensive-llm-judge": {
+   "name": "expensive LLM judge",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quantized-bi-encoder-models": {
+   "name": "quantized bi-encoder models",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distilled-student-model": {
+   "name": "distilled student model",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavioral-signals": {
+   "name": "Behavioral signals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-judgments": {
+   "name": "LLM judgments",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jev-gepa-study": {
+   "name": "Jev GEPA study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "iclr-2025-method": {
+   "name": "ICLR 2025 method",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "over-confidence": {
+   "name": "over-confidence",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -82988,6 +83086,76 @@
    "string": 0.783,
    "cosine": 0.716,
    "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "disagreement tolerance",
+   "b": "disagreement resolver",
+   "b_id": "disagreement-resolver",
+   "string": 0.791,
+   "cosine": 0.807,
+   "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ChatArena",
+   "b": "Chatbot Arena",
+   "b_id": "chatbot-arena",
+   "string": 0.818,
+   "cosine": 0.679,
+   "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Staged Judging",
+   "b": "Sampled judging",
+   "b_id": "sampled-judging",
+   "string": 0.828,
+   "cosine": 0.82,
+   "note": "notes-on-staged-judging",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cascade architecture",
+   "b": "Eval architecture",
+   "b_id": "eval-architecture",
+   "string": 0.757,
+   "cosine": 0.73,
+   "note": "notes-on-staged-judging",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Behavioral signals",
+   "b": "Behavioral anomaly",
+   "b_id": "behavioral-anomaly",
+   "string": 0.8,
+   "cosine": 0.779,
+   "note": "notes-on-staged-judging",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM judgments",
+   "b": "LLM-as-a-judge",
+   "b_id": "llm-as-a-judge",
+   "string": 0.857,
+   "cosine": 0.86,
+   "note": "notes-on-staged-judging",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "over-confidence",
+   "b": "low confidence",
+   "b_id": "low-confidence",
+   "string": 0.828,
+   "cosine": 0.779,
+   "note": "notes-on-staged-judging",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,386 @@
+{
+ "note": "notes-on-staged-judging",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "c3860a13e4e9472c",
+ "extracted_at": "2026-12-22T00:39:15-05:00",
+ "seconds": 1253.0,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 29389,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Staged Judging",
+   "type": "Concept",
+   "quote": "Notes on: Staged Judging"
+  },
+  {
+   "name": "cascade architecture",
+   "type": "Concept",
+   "quote": "Staged judging applies cascade architecture to relevance evaluation rather than retrieval"
+  },
+  {
+   "name": "Trust or Escalate",
+   "type": "Paper",
+   "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)"
+  },
+  {
+   "name": "Jaehun Jung",
+   "type": "Person",
+   "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)"
+  },
+  {
+   "name": "Faeze Brahman",
+   "type": "Person",
+   "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)"
+  },
+  {
+   "name": "Yejin Choi",
+   "type": "Person",
+   "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)"
+  },
+  {
+   "name": "GEPA",
+   "type": "Method",
+   "quote": "It also reports a Jev-to-domain study (GEPA) where the optimized prompt was better on F1 (69.1% to 79.7%)"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "the optimized prompt was better on F1 (69.1% to 79.7%)"
+  },
+  {
+   "name": "human-labeled calibration set",
+   "type": "Dataset",
+   "quote": "thresholds are chosen on a small human-labeled calibration set with exact binomial bounds"
+  },
+  {
+   "name": "cheap judges",
+   "type": "Tool",
+   "quote": "cheap judges score the survivors"
+  },
+  {
+   "name": "expensive LLM judge",
+   "type": "Tool",
+   "quote": "only disagreement or low confidence escalates to an expensive LLM judge"
+  },
+  {
+   "name": "cascade",
+   "type": "Concept",
+   "quote": "The cascade: prune first, judge cheap next, escalate disagreement, distill the result."
+  },
+  {
+   "name": "LLM as Judge",
+   "type": "Method",
+   "quote": "only pairs where the cheap judges disagree or express low confidence escalate to an expensive LLM as Judge."
+  },
+  {
+   "name": "quantized bi-encoder models",
+   "type": "Tool",
+   "quote": "quantized bi-encoder models score the survivors at CPU speed"
+  },
+  {
+   "name": "distilled student model",
+   "type": "Tool",
+   "quote": "LLM judgments become training data for a distilled student model"
+  },
+  {
+   "name": "Behavioral signals",
+   "type": "Concept",
+   "quote": "Behavioral signals remove the overwhelming majority of the problem space before any model runs"
+  },
+  {
+   "name": "human-labelled calibration set",
+   "type": "Dataset",
+   "quote": "thresholds are set on a small human-labelled calibration set by testing candidate cutoffs against an exact binomial bound"
+  },
+  {
+   "name": "LLM judgments",
+   "type": "Concept",
+   "quote": "LLM judgments become training data for a distilled student model"
+  },
+  {
+   "name": "Simulated Annotators",
+   "type": "Method",
+   "quote": "Simulated Annotators prompts the judge several times with examples from different real annotators and uses their agreement as confidence"
+  },
+  {
+   "name": "expected calibration error",
+   "type": "Metric",
+   "quote": "for GPT-4 it halved expected calibration error"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "for GPT-4 it halved expected calibration error"
+  },
+  {
+   "name": "ChatArena",
+   "type": "Dataset",
+   "quote": "On ChatArena it guaranteed over 80% human agreement at 79.1% coverage"
+  },
+  {
+   "name": "human agreement",
+   "type": "Metric",
+   "quote": "On ChatArena it guaranteed over 80% human agreement at 79.1% coverage"
+  },
+  {
+   "name": "Jev GEPA study",
+   "type": "Paper",
+   "quote": "The Jev GEPA study shows the band table matters more than the F1 headline."
+  },
+  {
+   "name": "ICLR 2025 method",
+   "type": "Method",
+   "quote": "The ICLR 2025 method sharpens the caveat that each stage needs its own calibration"
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "each stage needs its own calibration"
+  },
+  {
+   "name": "over-confidence",
+   "type": "Concept",
+   "quote": "Simulated Annotators fix over-confidence"
+  },
+  {
+   "name": "coverage",
+   "type": "Metric",
+   "quote": "at 79.1% coverage"
+  },
+  {
+   "name": "Mistral-7B",
+   "type": "Tool",
+   "quote": "with 88.1% of covered cases settled by Mistral-7B or GPT-3.5"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Staged Judging",
+   "relation": "uses",
+   "target": "cascade architecture",
+   "quote": "Staged judging applies cascade architecture to relevance evaluation rather than retrieval",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Staged judging applies cascade architecture.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Trust or Escalate",
+   "relation": "proposed_by",
+   "target": "Jaehun Jung",
+   "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Jaehun Jung as author of Trust or Escalate."
+  },
+  {
+   "source": "Trust or Escalate",
+   "relation": "proposed_by",
+   "target": "Faeze Brahman",
+   "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Faeze Brahman as author of Trust or Escalate."
+  },
+  {
+   "source": "Trust or Escalate",
+   "relation": "proposed_by",
+   "target": "Yejin Choi",
+   "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Yejin Choi as author of Trust or Escalate."
+  },
+  {
+   "source": "Trust or Escalate",
+   "relation": "uses",
+   "target": "human-labeled calibration set",
+   "quote": "Trust or Escalate (ICLR 2025), which makes the escalation step a method with a stated guarantee: the user sets an allowed disagreement rate alpha, thresholds are chosen on a small human-labeled calibration set",
+   "verifier": "supported",
+   "verifier_reason": "Quote says thresholds are chosen on a human-labeled calibration set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GEPA",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Jev-to-domain study (GEPA) where the optimized prompt was better on F1 (69.1% to 79.7%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GEPA optimized prompt was better on F1."
+  },
+  {
+   "source": "Staged Judging",
+   "relation": "uses",
+   "target": "cheap judges",
+   "quote": "Staged judging applies cascade architecture to relevance evaluation rather than retrieval: behavioral signals prune the easy majority of pairs, cheap judges score the survivors",
+   "verifier": "supported",
+   "verifier_reason": "Quote says cheap judges score the survivors.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Staged Judging",
+   "relation": "uses",
+   "target": "expensive LLM judge",
+   "quote": "Staged judging applies cascade architecture to relevance evaluation rather than retrieval: behavioral signals prune the easy majority of pairs, cheap judges score the survivors, only disagreement or low confidence escalates to an expensive LLM judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote says disagreement escalates to an expensive LLM judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Staged Judging",
+   "relation": "uses",
+   "target": "cascade",
+   "quote": "Staged judging applies cascade architecture to relevance evaluation, not retrieval.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Staged judging applies cascade architecture.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Staged Judging",
+   "relation": "uses",
+   "target": "LLM as Judge",
+   "quote": "Staged judging applies cascade architecture to relevance evaluation, not retrieval.** Cheap first-stage judges resolve the large, easy majority of query-document pairs; only pairs where the cheap judges disagree or express low confidence escalate to an expensive LLM as Judge.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says escalation goes to an expensive LLM as Judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Trust or Escalate",
+   "relation": "depends_on",
+   "target": "human-labelled calibration set",
+   "quote": "Trust or Escalate turns escalation into a method with a provable guarantee.** Jaehun Jung, Faeze Brahman, and Yejin Choi (ICLR 2025): a judge gives a verdict only when confidence clears a threshold and abstains otherwise; the user sets the allowed disagreement rate alpha; thresholds are set on a small human-labelled calibration set by testing candidate cutoffs against an exact binomial bound",
+   "verifier": "supported",
+   "verifier_reason": "Quote says thresholds are set on a human-labelled calibration set."
+  },
+  {
+   "source": "quantized bi-encoder models",
+   "relation": "part_of",
+   "target": "cascade",
+   "quote": "The cascade: prune first, judge cheap next, escalate disagreement, distill the result.** Behavioral signals remove the overwhelming majority of the problem space before any model runs; quantized bi-encoder models score the survivors at CPU speed",
+   "verifier": "supported",
+   "verifier_reason": "Quote places quantized bi-encoder models in the cascade."
+  },
+  {
+   "source": "Behavioral signals",
+   "relation": "part_of",
+   "target": "cascade",
+   "quote": "The cascade: prune first, judge cheap next, escalate disagreement, distill the result.** Behavioral signals remove the overwhelming majority of the problem space before any model runs; quantized bi-encoder models score the survivors at CPU speed",
+   "verifier": "supported",
+   "verifier_reason": "Quote places behavioral signals as the cascade's first stage."
+  },
+  {
+   "source": "distilled student model",
+   "relation": "depends_on",
+   "target": "LLM judgments",
+   "quote": "LLM judgments become training data for a distilled student model",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM judgments become training data for the student."
+  },
+  {
+   "source": "distilled student model",
+   "relation": "part_of",
+   "target": "cascade",
+   "quote": "The cascade: prune first, judge cheap next, escalate disagreement, distill the result.** Behavioral signals remove the overwhelming majority of the problem space before any model runs; quantized bi-encoder models score the survivors at CPU speed; only split or uncertain pairs go to the LLM; LLM judgments become training data for a distilled student model.",
+   "verifier": "supported",
+   "verifier_reason": "Quote includes distillation of LLM judgments in the cascade."
+  },
+  {
+   "source": "LLM judgments",
+   "relation": "part_of",
+   "target": "cascade",
+   "quote": "The cascade: prune first, judge cheap next, escalate disagreement, distill the result.** Behavioral signals remove the overwhelming majority of the problem space before any model runs; quantized bi-encoder models score the survivors at CPU speed; only split or uncertain pairs go to the LLM; LLM judgments become training data for a distilled student model.",
+   "verifier": "supported",
+   "verifier_reason": "Quote includes LLM judgments as part of the cascade."
+  },
+  {
+   "source": "Simulated Annotators",
+   "relation": "measured_by",
+   "target": "expected calibration error",
+   "quote": "Simulated Annotators prompts the judge several times with examples from different real annotators and uses their agreement as confidence; for GPT-4 it halved expected calibration error",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Simulated Annotators halved expected calibration error."
+  },
+  {
+   "source": "ICLR 2025 method",
+   "relation": "depends_on",
+   "target": "calibration",
+   "quote": "The ICLR 2025 method sharpens the caveat that each stage needs its own calibration",
+   "verifier": "supported",
+   "verifier_reason": "Quote says each stage needs its own calibration."
+  },
+  {
+   "source": "Simulated Annotators",
+   "relation": "improves_on",
+   "target": "over-confidence",
+   "quote": "Simulated Annotators fix over-confidence",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Simulated Annotators fix over-confidence."
+  },
+  {
+   "source": "Simulated Annotators",
+   "relation": "uses",
+   "target": "GPT-4",
+   "quote": "Simulated Annotators prompts the judge several times with examples from different real annotators and uses their agreement as confidence; for GPT-4 it halved expected calibration error",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Simulated Annotators was applied for GPT-4.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 36,
+  "relations": 29
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "expected calibration error",
+   "quote": "for GPT-4 it halved expected calibration error",
+   "verifier": "co_mention",
+   "verifier_reason": "GPT-4 is the model; halving is attributed to Simulated Annotators."
+  },
+  {
+   "source": "ChatArena",
+   "relation": "measured_by",
+   "target": "human agreement",
+   "quote": "On ChatArena it guaranteed over 80% human agreement at 79.1% coverage",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says the method guaranteed human agreement on ChatArena."
+  },
+  {
+   "source": "Jev GEPA study",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "The Jev GEPA study shows the band table matters more than the F1 headline.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions F1 headline but says band table matters more."
+  },
+  {
+   "source": "Mistral-7B",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "On ChatArena it guaranteed over 80% human agreement at 79.1% coverage, with 88.1% of covered cases settled by Mistral-7B or GPT-3.5.",
+   "verifier": "co_mention",
+   "verifier_reason": "Mistral-7B settles covered cases; coverage is the method's metric."
+  },
+  {
+   "source": "ChatArena",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "On ChatArena it guaranteed over 80% human agreement at 79.1% coverage",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says the method reached 79.1% coverage on ChatArena."
+  }
+ ]
+}

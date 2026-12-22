@@ -1,0 +1,143 @@
+{
+ "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a146d6fa687c4c3a",
+ "extracted_at": "2026-12-22T00:22:33-05:00",
+ "prompt_tokens": 1454,
+ "completion_tokens": 6204,
+ "reasoning_tokens": 5266,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 259.2,
+ "completion_tokens_all": 6204,
+ "entities": [
+  {
+   "name": "escalation band",
+   "type": "Concept",
+   "quote": "An escalation band should be derived from the disagreement tolerance the team fixes, not tuned by hand."
+  },
+  {
+   "name": "disagreement tolerance",
+   "type": "Concept",
+   "quote": "An escalation band should be derived from the disagreement tolerance the team fixes, not tuned by hand."
+  },
+  {
+   "name": "cascade",
+   "type": "Method",
+   "quote": "The mechanism is a cascade with a stated guarantee."
+  },
+  {
+   "name": "Mistral-7B",
+   "type": "Tool",
+   "quote": "the cascade runs Mistral-7B first, then GPT-3.5, then GPT-4"
+  },
+  {
+   "name": "GPT-3.5",
+   "type": "Tool",
+   "quote": "the cascade runs Mistral-7B first, then GPT-3.5, then GPT-4"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "halving expected calibration error for GPT-4"
+  },
+  {
+   "name": "ChatArena",
+   "type": "Dataset",
+   "quote": "On ChatArena, human agreement exceeded 80% at 79.1% coverage"
+  },
+  {
+   "name": "human agreement",
+   "type": "Metric",
+   "quote": "On ChatArena, human agreement exceeded 80% at 79.1% coverage"
+  },
+  {
+   "name": "expected calibration error",
+   "type": "Metric",
+   "quote": "halving expected calibration error for GPT-4"
+  },
+  {
+   "name": "Simulated Annotators",
+   "type": "Method",
+   "quote": "Simulated Annotators prompt the judge several times, each time with few-shot examples from a different real annotator, and use their agreement as the confidence, halving expected calibration error for GPT-4."
+  }
+ ],
+ "relations": [
+  {
+   "source": "escalation band",
+   "relation": "uses",
+   "target": "disagreement tolerance",
+   "quote": "An escalation band should be derived from the disagreement tolerance the team fixes, not tuned by hand.",
+   "verifier": "supported",
+   "verifier_reason": "Escalation band is derived from disagreement tolerance.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "cascade",
+   "relation": "uses",
+   "target": "Mistral-7B",
+   "quote": "the cascade runs Mistral-7B first, then GPT-3.5, then GPT-4",
+   "verifier": "supported",
+   "verifier_reason": "Cascade runs Mistral-7B first.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "cascade",
+   "relation": "uses",
+   "target": "GPT-3.5",
+   "quote": "the cascade runs Mistral-7B first, then GPT-3.5, then GPT-4",
+   "verifier": "supported",
+   "verifier_reason": "Cascade runs GPT-3.5 after Mistral-7B.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "cascade",
+   "relation": "uses",
+   "target": "GPT-4",
+   "quote": "the cascade runs Mistral-7B first, then GPT-3.5, then GPT-4",
+   "verifier": "supported",
+   "verifier_reason": "Cascade runs GPT-4 last.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ChatArena",
+   "relation": "measured_by",
+   "target": "human agreement",
+   "quote": "On ChatArena, human agreement exceeded 80% at 79.1% coverage",
+   "verifier": "supported",
+   "verifier_reason": "Human agreement is reported on ChatArena."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "expected calibration error",
+   "quote": "halving expected calibration error for GPT-4",
+   "verifier": "supported",
+   "verifier_reason": "Expected calibration error is reported for GPT-4."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Simulated Annotators",
+   "relation": "measured_by",
+   "target": "expected calibration error",
+   "quote": "Simulated Annotators prompt the judge several times, each time with few-shot examples from a different real annotator, and use their agreement as the confidence, halving expected calibration error for GPT-4.",
+   "verifier": "co_mention",
+   "verifier_reason": "ECE is for GPT-4, not Simulated Annotators."
+  }
+ ]
+}

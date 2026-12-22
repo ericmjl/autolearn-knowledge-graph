@@ -510,7 +510,7 @@
   "type": "Concept",
   "quote": "A cheap live judge turns weekly review into continuous coverage",
   "id": "weekly-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
@@ -519,7 +519,7 @@
   "type": "Tool",
   "quote": "In the tiny-judge source, Galileo's Luna, a roughly 440-million-parameter model, scores each response in milliseconds",
   "id": "galileo-s-luna",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
@@ -555,7 +555,7 @@
   "type": "Concept",
   "quote": "milliseconds per response, a tuned threshold, and sampled traffic",
   "id": "tuned-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
@@ -564,7 +564,7 @@
   "type": "Metric",
   "quote": "Set the threshold to the miss rate the team can absorb",
   "id": "miss-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
@@ -21508,6 +21508,96 @@
   "quote": "the disagreement resolver and the consensus challenger split the rollout pool's failure modes",
   "id": "consensus-challenger",
   "how": "alias"
+ },
+ {
+  "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+  "kind": "evergreen",
+  "surface": "escalation band",
+  "type": "Concept",
+  "quote": "An escalation band should be derived from the disagreement tolerance the team fixes, not tuned by hand.",
+  "id": "escalation-band",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+  "kind": "evergreen",
+  "surface": "disagreement tolerance",
+  "type": "Concept",
+  "quote": "An escalation band should be derived from the disagreement tolerance the team fixes, not tuned by hand.",
+  "id": "disagreement-tolerance",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+  "kind": "evergreen",
+  "surface": "cascade",
+  "type": "Method",
+  "quote": "The mechanism is a cascade with a stated guarantee.",
+  "id": "cascade",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+  "kind": "evergreen",
+  "surface": "Mistral-7B",
+  "type": "Tool",
+  "quote": "the cascade runs Mistral-7B first, then GPT-3.5, then GPT-4",
+  "id": "mistral-7b",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+  "kind": "evergreen",
+  "surface": "GPT-3.5",
+  "type": "Tool",
+  "quote": "the cascade runs Mistral-7B first, then GPT-3.5, then GPT-4",
+  "id": "gpt-3.5",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+  "kind": "evergreen",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "halving expected calibration error for GPT-4",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+  "kind": "evergreen",
+  "surface": "ChatArena",
+  "type": "Dataset",
+  "quote": "On ChatArena, human agreement exceeded 80% at 79.1% coverage",
+  "id": "chatarena",
+  "how": "new"
+ },
+ {
+  "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+  "kind": "evergreen",
+  "surface": "human agreement",
+  "type": "Metric",
+  "quote": "On ChatArena, human agreement exceeded 80% at 79.1% coverage",
+  "id": "human-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+  "kind": "evergreen",
+  "surface": "expected calibration error",
+  "type": "Metric",
+  "quote": "halving expected calibration error for GPT-4",
+  "id": "expected-calibration-error",
+  "how": "alias"
+ },
+ {
+  "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+  "kind": "evergreen",
+  "surface": "Simulated Annotators",
+  "type": "Method",
+  "quote": "Simulated Annotators prompt the judge several times, each time with few-shot examples from a different real annotator, and use their agreement as the confidence, halving expected calibration error for GPT-4.",
+  "id": "simulated-annotators",
+  "how": "new"
  },
  {
   "note": "escalation-bands-must-report-risk-coverage-segment-by-consequence-and-re-derive-on-change",
@@ -91833,7 +91923,7 @@
   "type": "Concept",
   "quote": "Wire a model like Luna to a random sample of live traffic.",
   "id": "random-sample-of-live-traffic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
@@ -91842,7 +91932,7 @@
   "type": "Concept",
   "quote": "A once-a-week eval doesn't catch what breaks on a Tuesday.",
   "id": "once-a-week-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
@@ -91860,7 +91950,7 @@
   "type": "Metric",
   "quote": "Galileo's Luna model runs at roughly 440 million parameters, scores each response in milliseconds, and costs a fraction of what a frontier-model judge would.",
   "id": "milliseconds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
@@ -95055,6 +95145,267 @@
   "type": "Concept",
   "quote": "Shaping rewards can change the optimal policy. A Coast Runners agent given a shaping reward for hitting green blocks along the track went in circles",
   "id": "shaping-reward",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "Staged Judging",
+  "type": "Concept",
+  "quote": "Notes on: Staged Judging",
+  "id": "staged-judging",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "cascade architecture",
+  "type": "Concept",
+  "quote": "Staged judging applies cascade architecture to relevance evaluation rather than retrieval",
+  "id": "cascade-architecture",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "Trust or Escalate",
+  "type": "Paper",
+  "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)",
+  "id": "trust-or-escalate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "Jaehun Jung",
+  "type": "Person",
+  "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)",
+  "id": "jaehun-jung",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "Faeze Brahman",
+  "type": "Person",
+  "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)",
+  "id": "faeze-brahman",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "Yejin Choi",
+  "type": "Person",
+  "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)",
+  "id": "yejin-choi",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "GEPA",
+  "type": "Method",
+  "quote": "It also reports a Jev-to-domain study (GEPA) where the optimized prompt was better on F1 (69.1% to 79.7%)",
+  "id": "gepa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "the optimized prompt was better on F1 (69.1% to 79.7%)",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "human-labeled calibration set",
+  "type": "Dataset",
+  "quote": "thresholds are chosen on a small human-labeled calibration set with exact binomial bounds",
+  "id": "human-labeled-calibration-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "cheap judges",
+  "type": "Tool",
+  "quote": "cheap judges score the survivors",
+  "id": "cheap-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "expensive LLM judge",
+  "type": "Tool",
+  "quote": "only disagreement or low confidence escalates to an expensive LLM judge",
+  "id": "expensive-llm-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "cascade",
+  "type": "Concept",
+  "quote": "The cascade: prune first, judge cheap next, escalate disagreement, distill the result.",
+  "id": "cascade",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "LLM as Judge",
+  "type": "Method",
+  "quote": "only pairs where the cheap judges disagree or express low confidence escalate to an expensive LLM as Judge.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "quantized bi-encoder models",
+  "type": "Tool",
+  "quote": "quantized bi-encoder models score the survivors at CPU speed",
+  "id": "quantized-bi-encoder-models",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "distilled student model",
+  "type": "Tool",
+  "quote": "LLM judgments become training data for a distilled student model",
+  "id": "distilled-student-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "Behavioral signals",
+  "type": "Concept",
+  "quote": "Behavioral signals remove the overwhelming majority of the problem space before any model runs",
+  "id": "behavioral-signals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "human-labelled calibration set",
+  "type": "Dataset",
+  "quote": "thresholds are set on a small human-labelled calibration set by testing candidate cutoffs against an exact binomial bound",
+  "id": "human-labeled-calibration-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "LLM judgments",
+  "type": "Concept",
+  "quote": "LLM judgments become training data for a distilled student model",
+  "id": "llm-judgments",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "Simulated Annotators",
+  "type": "Method",
+  "quote": "Simulated Annotators prompts the judge several times with examples from different real annotators and uses their agreement as confidence",
+  "id": "simulated-annotators",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "expected calibration error",
+  "type": "Metric",
+  "quote": "for GPT-4 it halved expected calibration error",
+  "id": "expected-calibration-error",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "for GPT-4 it halved expected calibration error",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "ChatArena",
+  "type": "Dataset",
+  "quote": "On ChatArena it guaranteed over 80% human agreement at 79.1% coverage",
+  "id": "chatarena",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "human agreement",
+  "type": "Metric",
+  "quote": "On ChatArena it guaranteed over 80% human agreement at 79.1% coverage",
+  "id": "human-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "Jev GEPA study",
+  "type": "Paper",
+  "quote": "The Jev GEPA study shows the band table matters more than the F1 headline.",
+  "id": "jev-gepa-study",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "ICLR 2025 method",
+  "type": "Method",
+  "quote": "The ICLR 2025 method sharpens the caveat that each stage needs its own calibration",
+  "id": "iclr-2025-method",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "calibration",
+  "type": "Concept",
+  "quote": "each stage needs its own calibration",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "over-confidence",
+  "type": "Concept",
+  "quote": "Simulated Annotators fix over-confidence",
+  "id": "over-confidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "at 79.1% coverage",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-staged-judging",
+  "kind": "source-note",
+  "surface": "Mistral-7B",
+  "type": "Tool",
+  "quote": "with 88.1% of covered cases settled by Mistral-7B or GPT-3.5",
+  "id": "mistral-7b",
   "how": "alias"
  },
  {
