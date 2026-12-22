@@ -39781,6 +39781,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense.md"
+    },
+    {
+      "id": "raw-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+      "type": "RawArticle",
+      "label": "Benchmarking LLM-as-a-Judge for Long-Form Output Evaluation",
+      "title": "Benchmarking LLM-as-a-Judge for Long-Form Output Evaluation",
+      "url": "https://arxiv.org/html/2606.01629",
+      "hash_sha256": "2414e07e642256e8",
+      "fetched_at": "2026-12-22T15:02:00Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/benchmarking-llm-as-a-judge-for-long-form-output-evaluation.md",
+      "created_at": "2026-12-22T15:16:04Z"
+    },
+    {
+      "id": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+      "type": "SourceNote",
+      "label": "Notes on: Benchmarking LLM-as-a-Judge for Long-Form Output Evaluation",
+      "title": "Notes on: Benchmarking LLM-as-a-Judge for Long-Form Output Evaluation",
+      "raw": "benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+      "url": "https://arxiv.org/html/2606.01629",
+      "created_at": "2026-12-22T15:02:57Z",
+      "updated_at": "2026-12-22T15:02:57Z",
+      "path": "source-notes/notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation.md"
+    },
+    {
+      "id": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+      "type": "EvergreenNote",
+      "label": "Long-form judge reliability hinges on explicit evaluation anchors, not raw accuracy",
+      "title": "Long-form judge reliability hinges on explicit evaluation anchors, not raw accuracy",
+      "slug": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+      "inputs": [
+        "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+        "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.01629",
+        "https://arxiv.org/html/2604.16790",
+        "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-22T15:12:18Z",
+      "updated_at": "2026-12-22T15:12:18Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy.md"
     }
   ],
   "edges": [
@@ -61420,6 +61470,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+      "target": "raw-benchmarking-llm-as-a-judge-for-long-form-output-evaluation"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
       "target": "raw-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code"
     },
@@ -69834,6 +69889,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+      "target": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+      "target": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows",
       "target": "notes-on-acm-agentic-context-management-for-long-horizon-tasks"
     },
@@ -73735,6 +73800,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
