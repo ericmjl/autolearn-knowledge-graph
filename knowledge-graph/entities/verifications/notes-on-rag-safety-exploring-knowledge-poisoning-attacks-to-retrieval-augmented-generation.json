@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 929,
+ "completion_tokens": 638,
+ "reasoning_tokens": 504,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.7,
+ "completion_tokens_all": 638,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "KG-RAG",
+   "relation": "uses",
+   "target": "perturbations",
+   "verdict": "supported",
+   "reason": "Quote says KG-RAG methods retrieve and rely on perturbations during generation."
+  },
+  {
+   "id": 1,
+   "source": "perturbation triples",
+   "relation": "uses",
+   "target": "inference chains",
+   "verdict": "co_mention",
+   "reason": "Quote says perturbation triples complete inference chains, not that they use them."
+  },
+  {
+   "id": 2,
+   "source": "KGs",
+   "relation": "contrasts_with",
+   "target": "unstructured textual knowledge bases",
+   "verdict": "supported",
+   "reason": "Quote contrasts prior unstructured textual knowledge bases with this work on KGs."
+  }
+ ]
+}

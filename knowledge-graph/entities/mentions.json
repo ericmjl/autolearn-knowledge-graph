@@ -2958,7 +2958,7 @@
   "type": "Method",
   "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection.",
   "id": "route-decision-logger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
@@ -2967,7 +2967,7 @@
   "type": "Method",
   "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection.",
   "id": "asynchronous-quality-scorer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
@@ -2976,7 +2976,7 @@
   "type": "Method",
   "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection.",
   "id": "tier-gap-detector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
@@ -2985,7 +2985,7 @@
   "type": "Method",
   "quote": "The fix is a continuous, un-routed LLM-as-a-judge eval layer on live production traffic with four pillars: a route decision logger (intended route, actual route, router confidence, model used, latency), an asynchronous quality scorer that rates completeness, instruction compliance, and hallucinations, a tier gap detector that flags a quality gap between routed tiers past a defined threshold, and a dynamic recalibration feedback loop that adjusts the router's threshold on detection.",
   "id": "dynamic-recalibration-feedback-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
@@ -2994,7 +2994,7 @@
   "type": "Tool",
   "quote": "A live-traffic fidelity judge gates router quality long before cost and latency dashboards do.",
   "id": "cost-and-latency-dashboards",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
@@ -3003,7 +3003,7 @@
   "type": "Method",
   "quote": "the EFL probe is the horizon check, the fidelity judge is the early alarm",
   "id": "efl-probe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
@@ -3021,7 +3021,7 @@
   "type": "Concept",
   "quote": "A live-traffic fidelity judge gates router quality long before cost and latency dashboards do.",
   "id": "router-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
@@ -78792,7 +78792,7 @@
   "type": "Concept",
   "quote": "The production fix is an asynchronous LLM-as-a-judge evaluation layer.",
   "id": "evaluation-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
@@ -78810,7 +78810,7 @@
   "type": "Paper",
   "quote": "Teams train preference scoring models for frontier vs lighter models (arXiv:2406.18665)",
   "id": "arxiv-2406.18665",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
@@ -78828,7 +78828,7 @@
   "type": "Method",
   "quote": "Always-small routing misroutes complex queries.",
   "id": "always-small-routing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
@@ -78837,7 +78837,7 @@
   "type": "Concept",
   "quote": "The four eval pillars are a route decision logger, an async quality scorer, a tier gap detector, and a dynamic recalibration loop.",
   "id": "eval-pillars",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
@@ -78855,7 +78855,7 @@
   "type": "Concept",
   "quote": "The four eval pillars are a route decision logger, an async quality scorer, a tier gap detector, and a dynamic recalibration loop.",
   "id": "async-quality-scorer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
@@ -78864,7 +78864,7 @@
   "type": "Metric",
   "quote": "passes them to an un-routed LLM judge to calculate semantic fidelity",
   "id": "semantic-fidelity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
@@ -78873,7 +78873,7 @@
   "type": "Concept",
   "quote": "LLM Router Quality Degradation and Silent User Churn",
   "id": "silent-user-churn",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision",
@@ -89143,6 +89143,96 @@
   "quote": "the compiler needs explicit rankings so that when sources conflict it knows which one wins",
   "id": "rankings",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "RAG Safety",
+  "type": "Paper",
+  "quote": "Notes on: RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation",
+  "id": "rag-safety",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "KG-RAG",
+  "type": "Method",
+  "quote": "The paper conducts a systematic investigation of data-poisoning attacks against KG-RAG (knowledge-graph-based RAG) systems.",
+  "id": "kg-rag",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "Knowledge Poisoning",
+  "type": "Concept",
+  "quote": "RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation",
+  "id": "knowledge-poisoning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "perturbation triples",
+  "type": "Concept",
+  "quote": "inserts perturbation triples that complete misleading inference chains in the knowledge graph",
+  "id": "perturbation-triples",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "inference chains",
+  "type": "Concept",
+  "quote": "inserts perturbation triples that complete misleading inference chains in the knowledge graph",
+  "id": "inference-chains",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "perturbations",
+  "type": "Concept",
+  "quote": "raising the odds that KG-RAG methods retrieve and rely on the perturbations during generation",
+  "id": "perturbations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "adversarial target answers",
+  "type": "Concept",
+  "quote": "The strategy first identifies adversarial target answers, then inserts perturbation triples",
+  "id": "adversarial-target-answers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "robustness of LLMs",
+  "type": "Concept",
+  "quote": "explore the robustness of LLMs against adversarial knowledge",
+  "id": "robustness-of-llms",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "KGs",
+  "type": "Concept",
+  "quote": "Prior work on RAG poisoning studied unstructured textual knowledge bases; this work fills the gap for KGs",
+  "id": "kgs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "unstructured textual knowledge bases",
+  "type": "Concept",
+  "quote": "Prior work on RAG poisoning studied unstructured textual knowledge bases; this work fills the gap for KGs",
+  "id": "unstructured-textual-knowledge-bases",
+  "how": "new"
  },
  {
   "note": "notes-on-rag-wikipedia",
@@ -114819,6 +114909,87 @@
   "type": "Metric",
   "quote": "MiCP holds coverage at or above 1-alpha",
   "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+  "kind": "evergreen",
+  "surface": "Perturbation triples",
+  "type": "Method",
+  "quote": "Perturbation triples let stealthy attacks degrade KG-RAG by minimal edits",
+  "id": "perturbation-triples",
+  "how": "alias"
+ },
+ {
+  "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+  "kind": "evergreen",
+  "surface": "KG-RAG",
+  "type": "Method",
+  "quote": "Across two benchmarks and four recent KG-RAG methods, minimal KG perturbations degrade the retrieval and generation output",
+  "id": "kg-rag",
+  "how": "alias"
+ },
+ {
+  "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+  "kind": "evergreen",
+  "surface": "knowledge graph",
+  "type": "Concept",
+  "quote": "then writes a few typed triples into the knowledge graph that complete a misleading inference chain",
+  "id": "knowledge-graphs",
+  "how": "alias"
+ },
+ {
+  "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+  "kind": "evergreen",
+  "surface": "inference chain",
+  "type": "Concept",
+  "quote": "complete a misleading inference chain",
+  "id": "inference-chains",
+  "how": "alias"
+ },
+ {
+  "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+  "kind": "evergreen",
+  "surface": "document-level filters",
+  "type": "Concept",
+  "quote": "document-level filters do not catch it",
+  "id": "document-level-filters",
+  "how": "new"
+ },
+ {
+  "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+  "kind": "evergreen",
+  "surface": "provenance",
+  "type": "Concept",
+  "quote": "provenance at ingestion, triple validation, and chain-level re-checks belong before any KG-RAG answer is trusted",
+  "id": "provenance",
+  "how": "alias"
+ },
+ {
+  "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+  "kind": "evergreen",
+  "surface": "triple validation",
+  "type": "Concept",
+  "quote": "provenance at ingestion, triple validation, and chain-level re-checks belong before any KG-RAG answer is trusted",
+  "id": "triple-validation",
+  "how": "new"
+ },
+ {
+  "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+  "kind": "evergreen",
+  "surface": "chain-level re-checks",
+  "type": "Concept",
+  "quote": "provenance at ingestion, triple validation, and chain-level re-checks belong before any KG-RAG answer is trusted",
+  "id": "chain-level-re-checks",
+  "how": "new"
+ },
+ {
+  "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+  "kind": "evergreen",
+  "surface": "LLMs",
+  "type": "Tool",
+  "quote": "the robustness of LLMs against adversarial knowledge",
+  "id": "llms",
   "how": "alias"
  },
  {

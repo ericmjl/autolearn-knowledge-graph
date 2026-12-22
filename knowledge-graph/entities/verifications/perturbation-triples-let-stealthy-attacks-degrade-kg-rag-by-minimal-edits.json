@@ -1,0 +1,38 @@
+{
+ "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 956,
+ "completion_tokens": 334,
+ "reasoning_tokens": 201,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.1,
+ "completion_tokens_all": 334,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "KG-RAG",
+   "relation": "depends_on",
+   "target": "provenance",
+   "verdict": "supported",
+   "reason": "Quote says provenance belongs before any KG-RAG answer is trusted."
+  },
+  {
+   "id": 1,
+   "source": "KG-RAG",
+   "relation": "depends_on",
+   "target": "triple validation",
+   "verdict": "supported",
+   "reason": "Quote says triple validation belongs before any KG-RAG answer is trusted."
+  },
+  {
+   "id": 2,
+   "source": "KG-RAG",
+   "relation": "depends_on",
+   "target": "chain-level re-checks",
+   "verdict": "supported",
+   "reason": "Quote says chain-level re-checks belong before any KG-RAG answer is trusted."
+  }
+ ]
+}

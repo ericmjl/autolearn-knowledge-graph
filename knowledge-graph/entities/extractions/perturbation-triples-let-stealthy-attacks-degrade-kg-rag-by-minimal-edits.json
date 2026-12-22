@@ -1,0 +1,97 @@
+{
+ "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "445d66285ea455a7",
+ "extracted_at": "2026-12-22T03:18:43-05:00",
+ "prompt_tokens": 1372,
+ "completion_tokens": 4663,
+ "reasoning_tokens": 4007,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 100.0,
+ "completion_tokens_all": 4663,
+ "entities": [
+  {
+   "name": "Perturbation triples",
+   "type": "Method",
+   "quote": "Perturbation triples let stealthy attacks degrade KG-RAG by minimal edits"
+  },
+  {
+   "name": "KG-RAG",
+   "type": "Method",
+   "quote": "Across two benchmarks and four recent KG-RAG methods, minimal KG perturbations degrade the retrieval and generation output"
+  },
+  {
+   "name": "knowledge graph",
+   "type": "Concept",
+   "quote": "then writes a few typed triples into the knowledge graph that complete a misleading inference chain"
+  },
+  {
+   "name": "inference chain",
+   "type": "Concept",
+   "quote": "complete a misleading inference chain"
+  },
+  {
+   "name": "document-level filters",
+   "type": "Concept",
+   "quote": "document-level filters do not catch it"
+  },
+  {
+   "name": "provenance",
+   "type": "Concept",
+   "quote": "provenance at ingestion, triple validation, and chain-level re-checks belong before any KG-RAG answer is trusted"
+  },
+  {
+   "name": "triple validation",
+   "type": "Concept",
+   "quote": "provenance at ingestion, triple validation, and chain-level re-checks belong before any KG-RAG answer is trusted"
+  },
+  {
+   "name": "chain-level re-checks",
+   "type": "Concept",
+   "quote": "provenance at ingestion, triple validation, and chain-level re-checks belong before any KG-RAG answer is trusted"
+  },
+  {
+   "name": "LLMs",
+   "type": "Tool",
+   "quote": "the robustness of LLMs against adversarial knowledge"
+  }
+ ],
+ "relations": [
+  {
+   "source": "KG-RAG",
+   "relation": "depends_on",
+   "target": "provenance",
+   "quote": "provenance at ingestion, triple validation, and chain-level re-checks belong before any KG-RAG answer is trusted",
+   "verifier": "supported",
+   "verifier_reason": "Quote says provenance belongs before any KG-RAG answer is trusted."
+  },
+  {
+   "source": "KG-RAG",
+   "relation": "depends_on",
+   "target": "triple validation",
+   "quote": "provenance at ingestion, triple validation, and chain-level re-checks belong before any KG-RAG answer is trusted",
+   "verifier": "supported",
+   "verifier_reason": "Quote says triple validation belongs before any KG-RAG answer is trusted."
+  },
+  {
+   "source": "KG-RAG",
+   "relation": "depends_on",
+   "target": "chain-level re-checks",
+   "quote": "provenance at ingestion, triple validation, and chain-level re-checks belong before any KG-RAG answer is trusted",
+   "verifier": "supported",
+   "verifier_reason": "Quote says chain-level re-checks belong before any KG-RAG answer is trusted."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

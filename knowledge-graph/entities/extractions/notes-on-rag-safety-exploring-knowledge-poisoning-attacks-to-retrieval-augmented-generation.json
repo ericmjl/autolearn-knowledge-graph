@@ -1,0 +1,105 @@
+{
+ "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0855b41b9f3ffa66",
+ "extracted_at": "2026-12-22T03:18:56-05:00",
+ "prompt_tokens": 1447,
+ "completion_tokens": 4418,
+ "reasoning_tokens": 3724,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.2,
+ "completion_tokens_all": 4418,
+ "entities": [
+  {
+   "name": "RAG Safety",
+   "type": "Paper",
+   "quote": "Notes on: RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation"
+  },
+  {
+   "name": "KG-RAG",
+   "type": "Method",
+   "quote": "The paper conducts a systematic investigation of data-poisoning attacks against KG-RAG (knowledge-graph-based RAG) systems."
+  },
+  {
+   "name": "Knowledge Poisoning",
+   "type": "Concept",
+   "quote": "RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation"
+  },
+  {
+   "name": "perturbation triples",
+   "type": "Concept",
+   "quote": "inserts perturbation triples that complete misleading inference chains in the knowledge graph"
+  },
+  {
+   "name": "inference chains",
+   "type": "Concept",
+   "quote": "inserts perturbation triples that complete misleading inference chains in the knowledge graph"
+  },
+  {
+   "name": "perturbations",
+   "type": "Concept",
+   "quote": "raising the odds that KG-RAG methods retrieve and rely on the perturbations during generation"
+  },
+  {
+   "name": "adversarial target answers",
+   "type": "Concept",
+   "quote": "The strategy first identifies adversarial target answers, then inserts perturbation triples"
+  },
+  {
+   "name": "robustness of LLMs",
+   "type": "Concept",
+   "quote": "explore the robustness of LLMs against adversarial knowledge"
+  },
+  {
+   "name": "KGs",
+   "type": "Concept",
+   "quote": "Prior work on RAG poisoning studied unstructured textual knowledge bases; this work fills the gap for KGs"
+  },
+  {
+   "name": "unstructured textual knowledge bases",
+   "type": "Concept",
+   "quote": "Prior work on RAG poisoning studied unstructured textual knowledge bases; this work fills the gap for KGs"
+  }
+ ],
+ "relations": [
+  {
+   "source": "KG-RAG",
+   "relation": "uses",
+   "target": "perturbations",
+   "quote": "raising the odds that KG-RAG methods retrieve and rely on the perturbations during generation",
+   "verifier": "supported",
+   "verifier_reason": "Quote says KG-RAG methods retrieve and rely on perturbations during generation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "KGs",
+   "relation": "contrasts_with",
+   "target": "unstructured textual knowledge bases",
+   "quote": "Prior work on RAG poisoning studied unstructured textual knowledge bases; this work fills the gap for KGs",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts prior unstructured textual knowledge bases with this work on KGs."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "perturbation triples",
+   "relation": "uses",
+   "target": "inference chains",
+   "quote": "inserts perturbation triples that complete misleading inference chains in the knowledge graph",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says perturbation triples complete inference chains, not that they use them."
+  }
+ ]
+}

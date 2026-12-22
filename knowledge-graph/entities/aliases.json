@@ -16767,7 +16767,9 @@
   "knowledge-graphs": {
    "name": "knowledge graphs",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "knowledge graph"
+   ],
    "status": "auto"
   },
   "content-age": {
@@ -54956,6 +54958,86 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "rag-safety": {
+   "name": "RAG Safety",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kg-rag": {
+   "name": "KG-RAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "knowledge-poisoning": {
+   "name": "Knowledge Poisoning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "perturbation-triples": {
+   "name": "perturbation triples",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inference-chains": {
+   "name": "inference chains",
+   "type": "Concept",
+   "aliases": [
+    "inference chain"
+   ],
+   "status": "auto"
+  },
+  "perturbations": {
+   "name": "perturbations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-target-answers": {
+   "name": "adversarial target answers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "robustness-of-llms": {
+   "name": "robustness of LLMs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kgs": {
+   "name": "KGs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unstructured-textual-knowledge-bases": {
+   "name": "unstructured textual knowledge bases",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "document-level-filters": {
+   "name": "document-level filters",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "triple-validation": {
+   "name": "triple validation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chain-level-re-checks": {
+   "name": "chain-level re-checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -83401,6 +83483,66 @@
    "string": 0.851,
    "cosine": 0.919,
    "note": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Knowledge Poisoning",
+   "b": "Knowledge Base Poisoning",
+   "b_id": "knowledge-base-poisoning",
+   "string": 0.884,
+   "cosine": 0.894,
+   "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "perturbation triples",
+   "b": "perturbation tests",
+   "b_id": "perturbation-tests",
+   "string": 0.833,
+   "cosine": 0.807,
+   "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "perturbations",
+   "b": "perturbation gap",
+   "b_id": "perturbation-gap",
+   "string": 0.857,
+   "cosine": 0.849,
+   "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "KGs",
+   "b": "KS",
+   "b_id": "ks",
+   "string": 0.8,
+   "cosine": 0.814,
+   "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "triple validation",
+   "b": "re-validation",
+   "b_id": "re-validation",
+   "string": 0.867,
+   "cosine": 0.816,
+   "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "chain-level re-checks",
+   "b": "claim-level checks",
+   "b_id": "claim-level-checks",
+   "string": 0.811,
+   "cosine": 0.78,
+   "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
