@@ -39162,6 +39162,91 @@
       "created_at": "2026-12-22T03:04:53Z",
       "updated_at": "2026-12-22T03:04:53Z",
       "path": "source-notes/notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse.md"
+    },
+    {
+      "id": "judge-cost",
+      "type": "Concept",
+      "label": "Judge Cost",
+      "created_at": "2026-12-22T04:15:37.388544Z",
+      "discovered": true,
+      "discovery_count": 9,
+      "source_notes": [
+        "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+        "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
+        "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
+        "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
+        "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
+        "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+        "notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing",
+        "per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals",
+        "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction"
+      ]
+    },
+    {
+      "id": "million-tokens",
+      "type": "Concept",
+      "label": "Million Tokens",
+      "created_at": "2026-12-22T04:15:37.388544Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+        "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+        "notes-on-anthropic-says-cache-misses-are-production-incidents",
+        "notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk",
+        "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
+        "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+        "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+        "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria"
+      ]
+    },
+    {
+      "id": "raw-run-a-tiny-judge-model-on-live-production-traffic",
+      "type": "RawArticle",
+      "label": "Run a tiny judge model on live production traffic",
+      "title": "Run a tiny judge model on live production traffic",
+      "url": "https://mindpattern.ai/s/2026-07-02-run-a-tiny-fine-tuned-judge-on-live-production-traffic",
+      "hash_sha256": "149105a322c76eae",
+      "fetched_at": "2026-12-22T04:02:39Z",
+      "fetch_status": "ok",
+      "domain": "mindpattern.ai",
+      "path": "raw/run-a-tiny-judge-model-on-live-production-traffic.md",
+      "created_at": "2026-12-22T04:15:37Z"
+    },
+    {
+      "id": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+      "type": "SourceNote",
+      "label": "Notes on: Run a tiny judge model on live production traffic",
+      "title": "Notes on: Run a tiny judge model on live production traffic",
+      "raw": "run-a-tiny-judge-model-on-live-production-traffic",
+      "url": "https://mindpattern.ai/s/2026-07-02-run-a-tiny-fine-tuned-judge-on-live-production-traffic",
+      "created_at": "2026-12-22T04:03:38Z",
+      "updated_at": "2026-12-22T04:03:38Z",
+      "path": "source-notes/notes-on-run-a-tiny-judge-model-on-live-production-traffic.md"
+    },
+    {
+      "id": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+      "type": "EvergreenNote",
+      "label": "A cheap live judge turns weekly review into continuous coverage",
+      "title": "A cheap live judge turns weekly review into continuous coverage",
+      "slug": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+      "inputs": [
+        "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+        "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage"
+      ],
+      "provenance_urls": [
+        "https://mindpattern.ai/s/2026-07-02-run-a-tiny-fine-tuned-judge-on-live-production-traffic",
+        "https://galileo.ai/blog/evaluating-ai-agentic-systems",
+        "https://en.wikipedia.org/wiki/Test",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-22T04:11:55Z",
+      "updated_at": "2026-12-22T04:11:55Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-cheap-live-judge-turns-weekly-review-into-continuous-coverage.md"
     }
   ],
   "edges": [
@@ -59678,6 +59763,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "every-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-effective-context-engineering-for-ai-agents",
+      "target": "every-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "every-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
+      "target": "every-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
+      "target": "every-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "constraint-drift-not-final-output-is-what-sandbox-tests-must-catch",
+      "target": "every-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "context-signals-outrank-context-size",
+      "target": "every-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix",
+      "target": "every-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -62229,6 +62377,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+      "target": "raw-run-a-tiny-judge-model-on-live-production-traffic"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
       "target": "raw-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm"
     },
@@ -63249,6 +63402,16 @@
       "type": "SYNTHESIZES",
       "source": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
       "target": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+      "target": "notes-on-run-a-tiny-judge-model-on-live-production-traffic"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+      "target": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage"
     },
     {
       "type": "SYNTHESIZES",
@@ -72347,64 +72510,141 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
-      "target": "every-token",
+      "source": "notes-on-agent-observability-splunk-ca1da2",
+      "target": "judge-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-effective-context-engineering-for-ai-agents",
-      "target": "every-token",
+      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+      "target": "million-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
-      "target": "every-token",
+      "source": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk",
+      "target": "million-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
       "source": "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
-      "target": "every-token",
+      "target": "million-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
-      "target": "attack-success",
+      "source": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+      "target": "judge-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
-      "target": "every-token",
+      "source": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+      "target": "million-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "constraint-drift-not-final-output-is-what-sandbox-tests-must-catch",
-      "target": "every-token",
+      "source": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+      "target": "million-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "context-signals-outrank-context-size",
-      "target": "every-token",
+      "source": "notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing",
+      "target": "judge-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix",
-      "target": "every-token",
+      "source": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction",
+      "target": "judge-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

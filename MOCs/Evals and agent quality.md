@@ -327,6 +327,7 @@
 - [[notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure|Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure]]
 - [[notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent|Beyond Component Strength: Synergistic Integration and Adaptive Calibration in Multi-Agent RAG Systems]]
 - [[notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right|Your LLM Judge Agrees with Itself. That Does Not Mean It Is Right.]]
+- [[notes-on-run-a-tiny-judge-model-on-live-production-traffic|Run a tiny judge model on live production traffic]]
 
 ## Notes
 
@@ -675,6 +676,7 @@
 - [[probe-transfer-follows-map-geometry-not-validation-fit|Probe transfer follows map geometry, not validation fit]]
 - [[ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem|Ensemble validity is a labelling problem before it is a reliability problem]]
 - [[judge-self-agreement-is-consistency-not-validity|Judge self-agreement is consistency, not validity]]
+- [[a-cheap-live-judge-turns-weekly-review-into-continuous-coverage|A cheap live judge turns weekly review into continuous coverage]]
 
 ## Open questions
 

@@ -29,6 +29,7 @@
 - [[notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield|Cheapest coding agent per solved issue: ten harnesses compared | AgentField]]
 - [[notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap|Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents]]
 - [[notes-on-the-compaction-problem|The compaction problem]]
+- [[notes-on-run-a-tiny-judge-model-on-live-production-traffic|Run a tiny judge model on live production traffic]]
 
 ## Notes
 
@@ -70,6 +71,7 @@
 - [[subsampling-stays-honest-when-budgets-are-cut-per-stratum-not-per-suite|Subsampling stays honest when budgets are cut per-stratum, not per-suite]]
 - [[pairing-specific-failures-and-token-cost-set-the-harness-choice|Pairing-specific failures and token cost set the harness choice]]
 - [[exact-minimum-action-bounds-expose-the-cost-binary-success-hides|Exact minimum-action bounds expose the cost binary success hides]]
+- [[a-cheap-live-judge-turns-weekly-review-into-continuous-coverage|A cheap live judge turns weekly review into continuous coverage]]
 
 ## Open questions
 
