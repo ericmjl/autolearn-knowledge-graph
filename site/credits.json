@@ -4346,6 +4346,13 @@
   "publication": "Agnost AI",
   "date": "2026-10-10"
  },
+ "two-sided-conformal-evidence-sets-for-retrieval-augmented-generation": {
+  "title": "Two-Sided Conformal Evidence Sets for Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/html/2611.10335",
+  "authors": "V Karpukhin, B Oğuz, S Min, P Lewis, L Wu, S Edunov, D Chen, W Yih",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "types-of-multi-agent-system-failures-7-common-failures-splunk": {
   "title": "Types of Multi-Agent System Failures: 7 Common Failures | Splunk",
   "url": "https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-system-failures.html",
