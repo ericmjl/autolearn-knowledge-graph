@@ -4808,6 +4808,13 @@
   "publication": "DEV Community",
   "date": "2026-03-29"
  },
+ "your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right": {
+  "title": "Your LLM Judge Agrees with Itself. That Does Not Mean It Is Right.",
+  "url": "https://layerlens.ai/blog/llm-judge-reliability-kappa-position-bias",
+  "authors": "",
+  "publication": "LayerLens",
+  "date": "2026-08-27"
+ },
  "your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing": {
   "title": "Your LLM Judge Has a Length Bias, a Position Bias, and a Format Bias — and Nobody Is Auditing Yours - TianPan.co",
   "url": "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
