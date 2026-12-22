@@ -3807,6 +3807,13 @@
   "publication": "Google DeepMind",
   "date": "2020-04-21"
  },
+ "staged-judging": {
+  "title": "Staged Judging",
+  "url": "https://frutik.github.io/awesome-search/Concepts/Staged-Judging",
+  "authors": "",
+  "publication": "frutik.github.io",
+  "date": "2026-08-05"
+ },
  "stale-retrieval-the-data-quality-problem-your-rag-pipeline-is-hiding-tianpan-co": {
   "title": "Stale Retrieval: The Data Quality Problem Your RAG Pipeline Is Hiding - TianPan.co",
   "url": "https://tianpan.co/blog/2026/04/15/stale-retrieval-rag-data-quality",
