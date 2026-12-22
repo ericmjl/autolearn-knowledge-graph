@@ -2652,6 +2652,13 @@
   "publication": "Beforeyouship",
   "date": "2026-07-03"
  },
+ "llm-router-quality-degradation-and-silent-user-churn": {
+  "title": "LLM Router Quality Degradation and Silent User Churn",
+  "url": "https://explore.n1n.ai/blog/llm-router-quality-degradation-and-silent-user-churn-2026-10-05",
+  "authors": "Nino",
+  "publication": "Enterprise Unified LLM API Gateway (One Key for All Models) | n1n.ai",
+  "date": "2026-10-05"
+ },
  "llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision": {
   "title": "LLM Wiki Is Not a RAG Replacement - It's a Synthesis-Time Decision",
   "url": "https://ranjankumar.in/llm-wiki-synthesis-time-decision-rag-agentic-memory",
