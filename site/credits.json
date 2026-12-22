@@ -1280,6 +1280,13 @@
   "publication": "Anthropic",
   "date": "2026-01-09"
  },
+ "designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom": {
+  "title": "Designing Spend Guardrails for Agents That Amplify Token Usage — OpenAgent.Mom",
+  "url": "https://openagents.mom/blog/designing-spend-guardrails-for-agents-that-amplify-token-usage",
+  "authors": "",
+  "publication": "OpenAgent.Mom",
+  "date": "2026-11-13"
+ },
  "designing-tools-for-agents-the-agent-computer-interface-agentengineering-org": {
   "title": "Designing Tools for Agents: The Agent-Computer Interface | AgentEngineering.org",
   "url": "https://agentengineering.org/articles/designing-tools-for-agents/",
