@@ -335,6 +335,7 @@
 - [[notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust|How to evaluate multi-turn conversations - Blog - Braintrust]]
 - [[notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl|Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL]]
 - [[notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation|Benchmarking LLM-as-a-Judge for Long-Form Output Evaluation]]
+- [[notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production|AI Agent Longitudinal Evaluation: Measuring Capability Drift and Regression in Production | Zylos Research]]
 
 ## Notes
 
@@ -691,6 +692,7 @@
 - [[topics-clustering-turns-per-turn-alignment-scores-into-triage|Topics clustering turns per-turn alignment scores into triage]]
 - [[screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense|Screening and high-recall thresholds beat naive penalties in RL reward-hacking defense]]
 - [[long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy|Long-form judge reliability hinges on explicit evaluation anchors, not raw accuracy]]
+- [[three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal|Three trigger cadences turn agent quality from a launch-day property into a tracked signal]]
 
 ## Open questions
 
