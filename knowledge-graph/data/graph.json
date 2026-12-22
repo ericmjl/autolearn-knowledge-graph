@@ -39074,6 +39074,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/judge-self-agreement-is-consistency-not-validity.md"
+    },
+    {
+      "id": "raw-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+      "type": "RawArticle",
+      "label": "How to Decide Whether Your Enterprise AI Workflow Needs an Agent or a Deterministic Pipeline",
+      "title": "How to Decide Whether Your Enterprise AI Workflow Needs an Agent or a Deterministic Pipeline",
+      "url": "https://dev.to/olivia-white/how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic-pipeline-4hec",
+      "hash_sha256": "667d93aea9825300",
+      "fetched_at": "2026-12-22T02:01:56Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic.md",
+      "created_at": "2026-12-22T02:12:41Z"
+    },
+    {
+      "id": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+      "type": "SourceNote",
+      "label": "Notes on: How to Decide Whether Your Enterprise AI Workflow Needs an Agent or a Deterministic Pipeline",
+      "title": "Notes on: How to Decide Whether Your Enterprise AI Workflow Needs an Agent or a Deterministic Pipeline",
+      "raw": "how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+      "url": "https://dev.to/olivia-white/how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic-pipeline-4hec",
+      "created_at": "2026-12-22T02:02:55Z",
+      "updated_at": "2026-12-22T02:02:55Z",
+      "path": "source-notes/notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic.md"
+    },
+    {
+      "id": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+      "type": "EvergreenNote",
+      "label": "Add agent autonomy only where the path cannot be predicted",
+      "title": "Add agent autonomy only where the path cannot be predicted",
+      "slug": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+      "inputs": [
+        "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+        "workflows-encode-fixed-paths-agents-need-declarative-criteria"
+      ],
+      "provenance_urls": [
+        "https://dev.to/olivia-white/how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic-pipeline-4hec",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-22T02:09:34Z",
+      "updated_at": "2026-12-22T02:09:34Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/add-agent-autonomy-only-where-the-path-cannot-be-predicted.md"
     }
   ],
   "edges": [
@@ -59541,6 +59587,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+      "target": "test-retest-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "judge-self-agreement-is-consistency-not-validity",
+      "target": "test-retest-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -61009,6 +61076,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
       "target": "raw-how-to-correctly-report-llm-as-a-judge-evaluations"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+      "target": "raw-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic"
     },
     {
       "type": "SUMMARIZES",
@@ -64112,6 +64184,16 @@
       "target": "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
       "why": "Note A builds on Note B\u2019s FoT diversity-over-depth claim by adding an adaptive per-node width/depth mechanism and budget-dependent rule.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+      "target": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+      "target": "workflows-encode-fixed-paths-agents-need-declarative-criteria"
     },
     {
       "type": "SYNTHESIZES",
@@ -72190,22 +72272,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
-      "target": "test-retest-reliability",
+      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+      "target": "tool-selection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
-      "target": "judge-reliability",
+      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "judge-self-agreement-is-consistency-not-validity",
-      "target": "test-retest-reliability",
+      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+      "target": "tool-selection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

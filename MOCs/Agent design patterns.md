@@ -98,6 +98,7 @@
 - [[notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action|DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds]]
 - [[notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research|How do agreement-detection agents improve distributed coordination outcomes? · research question answered from AI papers]]
 - [[notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent|Beyond Component Strength: Synergistic Integration and Adaptive Calibration in Multi-Agent RAG Systems]]
+- [[notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic|How to Decide Whether Your Enterprise AI Workflow Needs an Agent or a Deterministic Pipeline]]
 
 ## Notes
 
@@ -164,6 +165,7 @@
 - [[escalation-rate-is-the-canary-that-exposes-a-stale-routing-split|Escalation rate is the canary that exposes a stale routing split]]
 - [[a-task-s-monotonicity-decides-whether-coordination-is-needed|A task's monotonicity decides whether coordination is needed]]
 - [[agreement-detection-is-a-liveness-guard-as-groups-grow|Agreement detection is a liveness guard as groups grow]]
+- [[add-agent-autonomy-only-where-the-path-cannot-be-predicted|Add agent autonomy only where the path cannot be predicted]]
 
 ## Open questions
 
