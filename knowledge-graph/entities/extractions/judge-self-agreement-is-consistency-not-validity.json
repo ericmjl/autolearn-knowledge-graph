@@ -1,0 +1,135 @@
+{
+ "note": "judge-self-agreement-is-consistency-not-validity",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4569ad70e98ee27b",
+ "extracted_at": "2026-12-21T20:20:10-05:00",
+ "prompt_tokens": 1439,
+ "completion_tokens": 6505,
+ "reasoning_tokens": 5466,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 369.9,
+ "completion_tokens_all": 18505,
+ "entities": [
+  {
+   "name": "self-agreement",
+   "type": "Concept",
+   "quote": "a 0.48 kappa against self-agreement is not the same evidence as a 0.48 kappa against human labels"
+  },
+  {
+   "name": "consistency",
+   "type": "Concept",
+   "quote": "High agreement across repeated runs is a consistency score, not a validity score"
+  },
+  {
+   "name": "validity",
+   "type": "Concept",
+   "quote": "High agreement across repeated runs is a consistency score, not a validity score"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "translated 85% raw agreement on MT-Bench into a Cohen's kappa of roughly 0.48"
+  },
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "translated 85% raw agreement on MT-Bench into a Cohen's kappa of roughly 0.48"
+  },
+  {
+   "name": "LayerLens",
+   "type": "Organization",
+   "quote": "According to the LayerLens source, a June 2026 study of 21 judges and 541,000 judgments"
+  },
+  {
+   "name": "Landis and Koch",
+   "type": "Person",
+   "quote": "the same number reads substantial under Landis and Koch and moderate under McHugh 2012"
+  },
+  {
+   "name": "McHugh 2012",
+   "type": "Paper",
+   "quote": "the same number reads substantial under Landis and Koch and moderate under McHugh 2012"
+  },
+  {
+   "name": "judge-versus-judge pairing",
+   "type": "Concept",
+   "quote": "The judge-versus-judge pairing is a different measurement entirely"
+  },
+  {
+   "name": "judge-versus-human pairing",
+   "type": "Concept",
+   "quote": "does not transfer to the judge-versus-human pairing the same band was written for"
+  }
+ ],
+ "relations": [
+  {
+   "source": "consistency",
+   "relation": "contrasts_with",
+   "target": "validity",
+   "quote": "High agreement across repeated runs is a consistency score, not a validity score",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts consistency score with validity score."
+  },
+  {
+   "source": "self-agreement",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "a 0.48 kappa against self-agreement is not the same evidence as a 0.48 kappa against human labels",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a 0.48 kappa is computed against self-agreement."
+  },
+  {
+   "source": "MT-Bench",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "translated 85% raw agreement on MT-Bench into a Cohen's kappa of roughly 0.48",
+   "verifier": "supported",
+   "verifier_reason": "Quote translates MT-Bench raw agreement into Cohen's kappa."
+  },
+  {
+   "source": "Landis and Koch",
+   "relation": "contrasts_with",
+   "target": "McHugh 2012",
+   "quote": "the same number reads substantial under Landis and Koch and moderate under McHugh 2012",
+   "verifier": "supported",
+   "verifier_reason": "Same number reads substantial under one and moderate under the other."
+  },
+  {
+   "source": "judge-versus-judge pairing",
+   "relation": "contrasts_with",
+   "target": "judge-versus-human pairing",
+   "quote": "The judge-versus-judge pairing is a different measurement entirely, a rater agreeing with itself across trials, and the kappa computed on it does not transfer to the judge-versus-human pairing the same band was written for.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts the two pairings as different measurements."
+  },
+  {
+   "source": "judge-versus-judge pairing",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "The judge-versus-judge pairing is a different measurement entirely, a rater agreeing with itself across trials, and the kappa computed on it does not transfer to the judge-versus-human pairing the same band was written for.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says kappa is computed on the judge-versus-judge pairing."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LayerLens",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "quote": "According to the LayerLens source, a June 2026 study of 21 judges and 541,000 judgments translated 85% raw agreement on MT-Bench into a Cohen's kappa of roughly 0.48",
+   "verifier": "co_mention",
+   "verifier_reason": "LayerLens source is mentioned, but no MT-Bench evaluation is asserted."
+  }
+ ]
+}

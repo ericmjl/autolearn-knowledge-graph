@@ -21057,7 +21057,7 @@
   "type": "Method",
   "quote": "Recall is tuned on the OR rule, not on the soundness of the union.",
   "id": "or-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
@@ -21066,7 +21066,7 @@
   "type": "Method",
   "quote": "query-adaptive thresholds temper that to 0.918",
   "id": "query-adaptive-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
@@ -21075,7 +21075,7 @@
   "type": "Tool",
   "quote": "the integrated full stack cuts abstention from 40% to 2% at 23.4 s latency",
   "id": "integrated-full-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
@@ -21084,7 +21084,7 @@
   "type": "Tool",
   "quote": "labeled abstained by the baseline verifier",
   "id": "baseline-verifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
@@ -21093,7 +21093,7 @@
   "type": "Tool",
   "quote": "unsupported by the ensemble verifier",
   "id": "ensemble-verifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
@@ -21111,7 +21111,7 @@
   "type": "Metric",
   "quote": "grade the OR rule on that rather than on pooled lift",
   "id": "pooled-lift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
@@ -21120,7 +21120,7 @@
   "type": "Concept",
   "quote": "not on the soundness of the union",
   "id": "soundness-of-the-union",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
@@ -21129,7 +21129,7 @@
   "type": "Concept",
   "quote": "an apparent 40% hallucination rate is a labelling artefact rather than fabricated content",
   "id": "labelling-artefact",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
@@ -21138,7 +21138,7 @@
   "type": "Concept",
   "quote": "rather than fabricated content",
   "id": "fabricated-content",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
@@ -31903,6 +31903,96 @@
   "quote": "DeepSeek-V3.2 scores pi=0.82 and beta=0.226",
   "id": "beta",
   "how": "alias"
+ },
+ {
+  "note": "judge-self-agreement-is-consistency-not-validity",
+  "kind": "evergreen",
+  "surface": "self-agreement",
+  "type": "Concept",
+  "quote": "a 0.48 kappa against self-agreement is not the same evidence as a 0.48 kappa against human labels",
+  "id": "self-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "judge-self-agreement-is-consistency-not-validity",
+  "kind": "evergreen",
+  "surface": "consistency",
+  "type": "Concept",
+  "quote": "High agreement across repeated runs is a consistency score, not a validity score",
+  "id": "consistency",
+  "how": "new"
+ },
+ {
+  "note": "judge-self-agreement-is-consistency-not-validity",
+  "kind": "evergreen",
+  "surface": "validity",
+  "type": "Concept",
+  "quote": "High agreement across repeated runs is a consistency score, not a validity score",
+  "id": "validity",
+  "how": "alias"
+ },
+ {
+  "note": "judge-self-agreement-is-consistency-not-validity",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "translated 85% raw agreement on MT-Bench into a Cohen's kappa of roughly 0.48",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "judge-self-agreement-is-consistency-not-validity",
+  "kind": "evergreen",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "translated 85% raw agreement on MT-Bench into a Cohen's kappa of roughly 0.48",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "judge-self-agreement-is-consistency-not-validity",
+  "kind": "evergreen",
+  "surface": "LayerLens",
+  "type": "Organization",
+  "quote": "According to the LayerLens source, a June 2026 study of 21 judges and 541,000 judgments",
+  "id": "layerlens",
+  "how": "new"
+ },
+ {
+  "note": "judge-self-agreement-is-consistency-not-validity",
+  "kind": "evergreen",
+  "surface": "Landis and Koch",
+  "type": "Person",
+  "quote": "the same number reads substantial under Landis and Koch and moderate under McHugh 2012",
+  "id": "landis-and-koch",
+  "how": "alias"
+ },
+ {
+  "note": "judge-self-agreement-is-consistency-not-validity",
+  "kind": "evergreen",
+  "surface": "McHugh 2012",
+  "type": "Paper",
+  "quote": "the same number reads substantial under Landis and Koch and moderate under McHugh 2012",
+  "id": "mchugh-2012",
+  "how": "alias"
+ },
+ {
+  "note": "judge-self-agreement-is-consistency-not-validity",
+  "kind": "evergreen",
+  "surface": "judge-versus-judge pairing",
+  "type": "Concept",
+  "quote": "The judge-versus-judge pairing is a different measurement entirely",
+  "id": "judge-versus-judge-pairing",
+  "how": "new"
+ },
+ {
+  "note": "judge-self-agreement-is-consistency-not-validity",
+  "kind": "evergreen",
+  "surface": "judge-versus-human pairing",
+  "type": "Concept",
+  "quote": "does not transfer to the judge-versus-human pairing the same band was written for",
+  "id": "judge-versus-human-pairing",
+  "how": "new"
  },
  {
   "note": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
@@ -47967,7 +48057,7 @@
   "type": "Method",
   "quote": "Web fallback engaged in 40% of queries",
   "id": "web-fallback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
@@ -47976,7 +48066,7 @@
   "type": "Method",
   "quote": "**Ensemble verification alone shows an apparent 40% hallucination rate that is a labelling artefact.**",
   "id": "ensemble-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
@@ -47994,7 +48084,7 @@
   "type": "Method",
   "quote": "Adaptive thresholding alone calibrates confidence but does not improve abstention.",
   "id": "adaptive-thresholding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
@@ -48003,7 +48093,7 @@
   "type": "Concept",
   "quote": "The integrated full stack reduces abstention 95%.",
   "id": "full-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
@@ -48030,7 +48120,7 @@
   "type": "Metric",
   "quote": "apparent 40% hallucination rate",
   "id": "hallucination-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
@@ -48039,7 +48129,7 @@
   "type": "Metric",
   "quote": "driven by the SelfCheck+AtomicFact hallucination metrics",
   "id": "selfcheck+atomicfact",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
@@ -48057,7 +48147,7 @@
   "type": "Concept",
   "quote": "on adversarial queries it correctly refuses 34%",
   "id": "adversarial-queries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
@@ -110094,6 +110184,114 @@
   "type": "Metric",
   "quote": "weighted voting across the four signals reaches ~AUC 0.93",
   "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+  "kind": "source-note",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "85% raw agreement on MT-Bench translates to Cohen's kappa of approximately 0.48",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "85% raw agreement on MT-Bench translates to Cohen's kappa of approximately 0.48",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+  "kind": "source-note",
+  "surface": "position bias",
+  "type": "Concept",
+  "quote": "Position bias ranged from 0.002 for Gemini 2.5 Pro to 0.192 for Qwen 3 8B across the 21 judges studied.",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+  "kind": "source-note",
+  "surface": "Gemini 2.5 Pro",
+  "type": "Tool",
+  "quote": "Position bias ranged from 0.002 for Gemini 2.5 Pro to 0.192 for Qwen 3 8B across the 21 judges studied.",
+  "id": "gemini-2.5-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+  "kind": "source-note",
+  "surface": "Qwen 3 8B",
+  "type": "Tool",
+  "quote": "Position bias ranged from 0.002 for Gemini 2.5 Pro to 0.192 for Qwen 3 8B across the 21 judges studied.",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+  "kind": "source-note",
+  "surface": "JudgeBiasBench",
+  "type": "Dataset",
+  "quote": "JudgeBiasBench found frontier models fail more than 50% of advanced bias tests",
+  "id": "judgebiasbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+  "kind": "source-note",
+  "surface": "brand bias",
+  "type": "Concept",
+  "quote": "Brand bias (arXiv 2606.17443) inflates scores for recognized models, so stripping model identifiers before judging is a prerequisite",
+  "id": "brand-bias",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+  "kind": "source-note",
+  "surface": "stripping model identifiers",
+  "type": "Method",
+  "quote": "Brand bias (arXiv 2606.17443) inflates scores for recognized models, so stripping model identifiers before judging is a prerequisite",
+  "id": "stripping-model-identifiers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+  "kind": "source-note",
+  "surface": "arXiv 2606.17443",
+  "type": "Paper",
+  "quote": "Brand bias (arXiv 2606.17443) inflates scores for recognized models, so stripping model identifiers before judging is a prerequisite",
+  "id": "arxiv-2606.17443",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+  "kind": "source-note",
+  "surface": "arXiv 2606.17930",
+  "type": "Paper",
+  "quote": "A study (arXiv 2606.17930) found rankings shift when test-time compute budgets change",
+  "id": "arxiv-2606.17930",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+  "kind": "source-note",
+  "surface": "Llama 3.3 70B",
+  "type": "Tool",
+  "quote": "Llama 3.3 70B moved from rank 5 to rank 20",
+  "id": "llama-3.3-70b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+  "kind": "source-note",
+  "surface": "test-retest reliability",
+  "type": "Metric",
+  "quote": "Two production judges achieved test-retest reliability above 0.95 while simultaneously exhibiting position bias above 0.10.",
+  "id": "test-retest-reliability",
   "how": "alias"
  },
  {

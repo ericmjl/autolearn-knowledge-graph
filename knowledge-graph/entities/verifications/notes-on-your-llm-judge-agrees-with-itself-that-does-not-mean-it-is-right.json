@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1033,
+ "completion_tokens": 1597,
+ "reasoning_tokens": 1414,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 64.5,
+ "completion_tokens_all": 1597,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MT-Bench",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Quote says MT-Bench raw agreement translates to Cohen's kappa ~0.48."
+  },
+  {
+   "id": 1,
+   "source": "Gemini 2.5 Pro",
+   "relation": "measured_by",
+   "target": "position bias",
+   "verdict": "supported",
+   "reason": "Quote gives Gemini 2.5 Pro position bias 0.002."
+  },
+  {
+   "id": 2,
+   "source": "Qwen 3 8B",
+   "relation": "measured_by",
+   "target": "position bias",
+   "verdict": "supported",
+   "reason": "Quote gives Qwen 3 8B position bias 0.192."
+  },
+  {
+   "id": 3,
+   "source": "stripping model identifiers",
+   "relation": "depends_on",
+   "target": "brand bias",
+   "verdict": "wrong_type",
+   "reason": "Quote says brand bias motivates stripping as prerequisite, not that stripping depends on brand bias."
+  }
+ ]
+}

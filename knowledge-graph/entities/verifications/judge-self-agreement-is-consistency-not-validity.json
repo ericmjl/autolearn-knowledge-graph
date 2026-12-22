@@ -1,0 +1,70 @@
+{
+ "note": "judge-self-agreement-is-consistency-not-validity",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1190,
+ "completion_tokens": 1189,
+ "reasoning_tokens": 910,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.6,
+ "completion_tokens_all": 1189,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "consistency",
+   "relation": "contrasts_with",
+   "target": "validity",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts consistency score with validity score."
+  },
+  {
+   "id": 1,
+   "source": "self-agreement",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote says a 0.48 kappa is computed against self-agreement."
+  },
+  {
+   "id": 2,
+   "source": "MT-Bench",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote translates MT-Bench raw agreement into Cohen's kappa."
+  },
+  {
+   "id": 3,
+   "source": "LayerLens",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "co_mention",
+   "reason": "LayerLens source is mentioned, but no MT-Bench evaluation is asserted."
+  },
+  {
+   "id": 4,
+   "source": "Landis and Koch",
+   "relation": "contrasts_with",
+   "target": "McHugh 2012",
+   "verdict": "supported",
+   "reason": "Same number reads substantial under one and moderate under the other."
+  },
+  {
+   "id": 5,
+   "source": "judge-versus-judge pairing",
+   "relation": "contrasts_with",
+   "target": "judge-versus-human pairing",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts the two pairings as different measurements."
+  },
+  {
+   "id": 6,
+   "source": "judge-versus-judge pairing",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote says kappa is computed on the judge-versus-judge pairing."
+  }
+ ]
+}

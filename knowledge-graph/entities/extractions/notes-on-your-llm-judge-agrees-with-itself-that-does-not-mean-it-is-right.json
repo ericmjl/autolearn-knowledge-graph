@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0a119305fd126580",
+ "extracted_at": "2026-12-21T20:16:11-05:00",
+ "prompt_tokens": 1726,
+ "completion_tokens": 4652,
+ "reasoning_tokens": 3529,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 134.3,
+ "completion_tokens_all": 4652,
+ "entities": [
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "85% raw agreement on MT-Bench translates to Cohen's kappa of approximately 0.48"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "85% raw agreement on MT-Bench translates to Cohen's kappa of approximately 0.48"
+  },
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "Position bias ranged from 0.002 for Gemini 2.5 Pro to 0.192 for Qwen 3 8B across the 21 judges studied."
+  },
+  {
+   "name": "Gemini 2.5 Pro",
+   "type": "Tool",
+   "quote": "Position bias ranged from 0.002 for Gemini 2.5 Pro to 0.192 for Qwen 3 8B across the 21 judges studied."
+  },
+  {
+   "name": "Qwen 3 8B",
+   "type": "Tool",
+   "quote": "Position bias ranged from 0.002 for Gemini 2.5 Pro to 0.192 for Qwen 3 8B across the 21 judges studied."
+  },
+  {
+   "name": "JudgeBiasBench",
+   "type": "Dataset",
+   "quote": "JudgeBiasBench found frontier models fail more than 50% of advanced bias tests"
+  },
+  {
+   "name": "brand bias",
+   "type": "Concept",
+   "quote": "Brand bias (arXiv 2606.17443) inflates scores for recognized models, so stripping model identifiers before judging is a prerequisite"
+  },
+  {
+   "name": "stripping model identifiers",
+   "type": "Method",
+   "quote": "Brand bias (arXiv 2606.17443) inflates scores for recognized models, so stripping model identifiers before judging is a prerequisite"
+  },
+  {
+   "name": "arXiv 2606.17443",
+   "type": "Paper",
+   "quote": "Brand bias (arXiv 2606.17443) inflates scores for recognized models, so stripping model identifiers before judging is a prerequisite"
+  },
+  {
+   "name": "arXiv 2606.17930",
+   "type": "Paper",
+   "quote": "A study (arXiv 2606.17930) found rankings shift when test-time compute budgets change"
+  },
+  {
+   "name": "Llama 3.3 70B",
+   "type": "Tool",
+   "quote": "Llama 3.3 70B moved from rank 5 to rank 20"
+  },
+  {
+   "name": "test-retest reliability",
+   "type": "Metric",
+   "quote": "Two production judges achieved test-retest reliability above 0.95 while simultaneously exhibiting position bias above 0.10."
+  }
+ ],
+ "relations": [
+  {
+   "source": "MT-Bench",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "85% raw agreement on MT-Bench translates to Cohen's kappa of approximately 0.48",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MT-Bench raw agreement translates to Cohen's kappa ~0.48."
+  },
+  {
+   "source": "Gemini 2.5 Pro",
+   "relation": "measured_by",
+   "target": "position bias",
+   "quote": "Position bias ranged from 0.002 for Gemini 2.5 Pro to 0.192 for Qwen 3 8B across the 21 judges studied.",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Gemini 2.5 Pro position bias 0.002."
+  },
+  {
+   "source": "Qwen 3 8B",
+   "relation": "measured_by",
+   "target": "position bias",
+   "quote": "Position bias ranged from 0.002 for Gemini 2.5 Pro to 0.192 for Qwen 3 8B across the 21 judges studied.",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Qwen 3 8B position bias 0.192."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "brand bias",
+    "relation": "proposed_by",
+    "target": "arXiv 2606.17443",
+    "quote": "Brand bias (arXiv 2606.17443) inflates scores for recognized models, so stripping model identifiers before judging is a prerequisite"
+   },
+   "reason": "proposed_by target is Paper"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "stripping model identifiers",
+   "relation": "depends_on",
+   "target": "brand bias",
+   "quote": "Brand bias (arXiv 2606.17443) inflates scores for recognized models, so stripping model identifiers before judging is a prerequisite",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says brand bias motivates stripping as prerequisite, not that stripping depends on brand bias."
+  }
+ ]
+}

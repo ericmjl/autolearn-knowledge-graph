@@ -54553,6 +54553,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "consistency": {
+   "name": "consistency",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "layerlens": {
+   "name": "LayerLens",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-versus-judge-pairing": {
+   "name": "judge-versus-judge pairing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-versus-human-pairing": {
+   "name": "judge-versus-human pairing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "brand-bias": {
+   "name": "brand bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stripping-model-identifiers": {
+   "name": "stripping model identifiers",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arxiv-2606.17443": {
+   "name": "arXiv 2606.17443",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arxiv-2606.17930": {
+   "name": "arXiv 2606.17930",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -82698,6 +82746,56 @@
    "string": 0.833,
    "cosine": 0.821,
    "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "consistency",
+   "b": "self-consistency",
+   "b_id": "self-consistency",
+   "string": 0.815,
+   "cosine": 0.875,
+   "note": "judge-self-agreement-is-consistency-not-validity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge-versus-judge pairing",
+   "b": "judge-vs-judge calibration",
+   "b_id": "judge-vs-judge-calibration",
+   "string": 0.769,
+   "cosine": 0.817,
+   "note": "judge-self-agreement-is-consistency-not-validity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge-versus-human pairing",
+   "b": "judge-versus-judge pairing",
+   "b_id": "judge-versus-judge-pairing",
+   "string": 0.846,
+   "cosine": 0.929,
+   "note": "judge-self-agreement-is-consistency-not-validity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "arXiv 2606.17443",
+   "b": "arXiv:2601.04170",
+   "b_id": "arxiv-2601.04170",
+   "string": 0.75,
+   "cosine": 0.953,
+   "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "arXiv 2606.17930",
+   "b": "arXiv 2606.17443",
+   "b_id": "arxiv-2606.17443",
+   "string": 0.875,
+   "cosine": 0.955,
+   "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
