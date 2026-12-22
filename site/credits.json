@@ -3373,6 +3373,13 @@
   "publication": "Tianpan_Co",
   "date": "2026-04-20"
  },
+ "rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation": {
+  "title": "RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2507.08862",
+  "authors": "Zhao, Tianzhe, Chen, Jiaoyan, Ru, Yanchi, Zhu, Haiping, Hu, Nan, Liu, Jun, Lin, Qika",
+  "publication": "arXiv.org",
+  "date": "2025-07-09"
+ },
  "rag-wikipedia": {
   "title": "Rag - Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Rag",
