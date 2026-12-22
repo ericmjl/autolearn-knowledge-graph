@@ -39493,6 +39493,79 @@
       "created_at": "2026-12-22T09:07:29Z",
       "updated_at": "2026-12-22T09:07:29Z",
       "path": "source-notes/notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution.md"
+    },
+    {
+      "id": "calibration-loop",
+      "type": "Concept",
+      "label": "Calibration Loop",
+      "created_at": "2026-12-22T10:15:16.745550Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+        "local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges",
+        "notes-on-autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors",
+        "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+        "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge",
+        "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor",
+        "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
+        "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar"
+      ]
+    },
+    {
+      "id": "raw-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+      "type": "RawArticle",
+      "label": "LLM Evaluation Architecture in 2026: The Three-Tier Stack That Scales",
+      "title": "LLM Evaluation Architecture in 2026: The Three-Tier Stack That Scales",
+      "url": "https://futureagi.com/blog/llm-evaluation-architecture-2026/",
+      "hash_sha256": "bb05bd778c2bd0c4",
+      "fetched_at": "2026-12-22T10:02:04Z",
+      "fetch_status": "ok",
+      "domain": "futureagi.com",
+      "path": "raw/llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales.md",
+      "created_at": "2026-12-22T10:15:16Z"
+    },
+    {
+      "id": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Evaluation Architecture in 2026: The Three-Tier Stack That Scales",
+      "title": "Notes on: LLM Evaluation Architecture in 2026: The Three-Tier Stack That Scales",
+      "raw": "llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+      "url": "https://futureagi.com/blog/llm-evaluation-architecture-2026/",
+      "created_at": "2026-12-22T10:02:26Z",
+      "updated_at": "2026-12-22T10:02:26Z",
+      "path": "source-notes/notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales.md"
+    },
+    {
+      "id": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+      "type": "EvergreenNote",
+      "label": "A tiered evaluation stack keeps calibration honest and cost-bounded across weekly retrains",
+      "title": "A tiered evaluation stack keeps calibration honest and cost-bounded across weekly retrains",
+      "slug": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+      "inputs": [
+        "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+        "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap"
+      ],
+      "provenance_urls": [
+        "https://futureagi.com/blog/llm-evaluation-architecture-2026/",
+        "https://dev.to/techlogstack/the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work-3cni",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-22T10:11:37Z",
+      "updated_at": "2026-12-22T10:11:37Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains.md"
     }
   ],
   "edges": [
@@ -60282,6 +60355,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+      "target": "frozen-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -62125,6 +62233,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
       "target": "raw-llm-evals-course-lesson-7-interfaces-for-human-review"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+      "target": "raw-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales"
     },
     {
       "type": "SUMMARIZES",
@@ -64645,6 +64758,16 @@
       "type": "SYNTHESIZES",
       "source": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
       "target": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+      "target": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+      "target": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap"
     },
     {
       "type": "SYNTHESIZES",
@@ -73046,36 +73169,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
-      "target": "test-time-scaling",
+      "source": "notes-on-autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors",
+      "target": "calibration-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
-      "target": "evolved-harness",
+      "source": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+      "target": "calibration-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
-      "target": "overfitting",
+      "source": "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge",
+      "target": "calibration-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
-      "target": "harness-evolution",
+      "source": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+      "target": "calibration-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
-      "target": "frozen-harness",
+      "source": "local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "structured-abstention-rationales-turn-judge-refusal-into-a-coordination-signal",
+      "target": "calibration-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
