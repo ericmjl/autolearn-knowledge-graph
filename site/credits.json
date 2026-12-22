@@ -2092,6 +2092,13 @@
   "publication": "Pimento",
   "date": "2026-11-17"
  },
+ "how-to-evaluate-multi-turn-conversations-blog-braintrust": {
+  "title": "How to evaluate multi-turn conversations - Blog - Braintrust",
+  "url": "https://www.braintrust.dev/blog/multi-turn-scoring",
+  "authors": "Braintrust Team",
+  "publication": "Braintrust",
+  "date": "2026-05-14"
+ },
  "how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse": {
   "title": "How to evaluate RAG faithfulness with LLM-as-a-judge - Langfuse",
   "url": "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
