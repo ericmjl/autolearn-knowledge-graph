@@ -1,0 +1,62 @@
+{
+ "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1108,
+ "completion_tokens": 2218,
+ "reasoning_tokens": 1954,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 72.2,
+ "completion_tokens_all": 2218,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "monthly calibration loop",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Loop recomputes Cohen's kappa and triggers recalibration below threshold; scored by it."
+  },
+  {
+   "id": 1,
+   "source": "offline CI gate",
+   "relation": "uses",
+   "target": "hashed test set",
+   "verdict": "supported",
+   "reason": "CI gate re-runs stack against a versioned, hashed test set on every PR."
+  },
+  {
+   "id": 2,
+   "source": "weekly retrain",
+   "relation": "contrasts_with",
+   "target": "monthly kappa check",
+   "verdict": "supported",
+   "reason": "Weekly retrain (model clock) set against monthly kappa check (instrument clock)."
+  },
+  {
+   "id": 3,
+   "source": "gold-set",
+   "relation": "measured_by",
+   "target": "inter-annotator agreement",
+   "verdict": "supported",
+   "reason": "Gold-set labeled by humans with inter-annotator agreement tracked."
+  },
+  {
+   "id": 4,
+   "source": "online stack",
+   "relation": "uses",
+   "target": "rolling-mean rubric scores",
+   "verdict": "supported",
+   "reason": "Online stack watches rolling-mean rubric scores per route/version/cohort."
+  },
+  {
+   "id": 5,
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "human evaluator baseline",
+   "verdict": "supported",
+   "reason": "Kappa climbed past threshold against a human evaluator baseline of 0.69."
+  }
+ ]
+}

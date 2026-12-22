@@ -15344,7 +15344,9 @@
   "offline-ci-gates": {
    "name": "offline CI gates",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "offline CI gate"
+   ],
    "status": "auto"
   },
   "online-monitoring-triage": {
@@ -16537,7 +16539,9 @@
   "distilled-judges": {
    "name": "distilled judges",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "distilled judge"
+   ],
    "status": "auto"
   },
   "production-llm-cost": {
@@ -43288,7 +43292,9 @@
   "weekly-retraining": {
    "name": "Weekly retraining",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "weekly retrain"
+   ],
    "status": "auto"
   },
   "trial-level-canary": {
@@ -55036,6 +55042,90 @@
   "qwen3.5-0.8b": {
    "name": "Qwen3.5-0.8B",
    "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tiered-evaluation-stack": {
+   "name": "tiered evaluation stack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monthly-calibration-loop": {
+   "name": "monthly calibration loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monthly-kappa-check": {
+   "name": "monthly kappa check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hashed-test-set": {
+   "name": "hashed test set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-stack": {
+   "name": "online stack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rolling-mean-rubric-scores": {
+   "name": "rolling-mean rubric scores",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inter-annotator-agreement": {
+   "name": "inter-annotator agreement",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-evaluator-baseline": {
+   "name": "human evaluator baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "five-tier-stack": {
+   "name": "five-tier stack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-drift-detection": {
+   "name": "online drift detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monthly-judge-calibration": {
+   "name": "monthly judge calibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarterly-gold-set-refresh": {
+   "name": "quarterly gold-set refresh",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rolling-mean": {
+   "name": "rolling-mean",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evaluator-stack": {
+   "name": "evaluator stack",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -83553,6 +83643,76 @@
    "string": 0.818,
    "cosine": 0.94,
    "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tiered evaluation stack",
+   "b": "LLM evaluation stack",
+   "b_id": "llm-evaluation-stack",
+   "string": 0.791,
+   "cosine": 0.787,
+   "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "monthly calibration loop",
+   "b": "calibration loop",
+   "b_id": "calibration-loop",
+   "string": 0.8,
+   "cosine": 0.889,
+   "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human evaluator baseline",
+   "b": "human evaluation baseline",
+   "b_id": "human-evaluation-baseline",
+   "string": 0.939,
+   "cosine": 0.914,
+   "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "online drift detection",
+   "b": "drift detection",
+   "b_id": "drift-detection",
+   "string": 0.811,
+   "cosine": 0.897,
+   "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "monthly judge calibration",
+   "b": "judge calibration",
+   "b_id": "judge-calibration",
+   "string": 0.81,
+   "cosine": 0.897,
+   "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "quarterly gold-set refresh",
+   "b": "gold set refresh",
+   "b_id": "gold-set-refresh",
+   "string": 0.762,
+   "cosine": 0.888,
+   "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evaluator stack",
+   "b": "evaluator suite",
+   "b_id": "evaluator-suite",
+   "string": 0.8,
+   "cosine": 0.889,
+   "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

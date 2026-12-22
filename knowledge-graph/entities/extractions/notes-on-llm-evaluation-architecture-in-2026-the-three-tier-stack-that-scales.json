@@ -1,0 +1,175 @@
+{
+ "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7a31b3c231c22e20",
+ "extracted_at": "2026-12-22T05:20:11-05:00",
+ "prompt_tokens": 1707,
+ "completion_tokens": 7806,
+ "reasoning_tokens": 6240,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 215.9,
+ "completion_tokens_all": 7806,
+ "entities": [
+  {
+   "name": "Future AGI",
+   "type": "Organization",
+   "quote": "Future AGI's architecture write-up turns evaluation from a single tier into a five-tier stack"
+  },
+  {
+   "name": "five-tier stack",
+   "type": "Concept",
+   "quote": "Future AGI's architecture write-up turns evaluation from a single tier into a five-tier stack"
+  },
+  {
+   "name": "distilled judge",
+   "type": "Method",
+   "quote": "Run the distilled judge over the gold-set, compute Cohen's kappa against human labels"
+  },
+  {
+   "name": "frontier judges",
+   "type": "Method",
+   "quote": "Frontier judges are a sanity-check tier, not a production tier."
+  },
+  {
+   "name": "gold-set",
+   "type": "Dataset",
+   "quote": "Tier 5 human gold-set anchors the judge."
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "with inter-annotator agreement (Cohen's kappa or Krippendorff's alpha) tracked."
+  },
+  {
+   "name": "offline CI gates",
+   "type": "Method",
+   "quote": "Offline CI gates run Tiers 1, 2, 3 against a versioned, hashed, dated test set of 500-1,500 prompts on every PR"
+  },
+  {
+   "name": "online drift detection",
+   "type": "Method",
+   "quote": "online drift detection runs the same stack on a sample of production traces"
+  },
+  {
+   "name": "monthly judge calibration",
+   "type": "Method",
+   "quote": "Monthly judge calibration with kappa threshold."
+  },
+  {
+   "name": "quarterly gold-set refresh",
+   "type": "Method",
+   "quote": "Quarterly gold-set refresh against current distribution."
+  },
+  {
+   "name": "rolling-mean",
+   "type": "Metric",
+   "quote": "online drift detection watches rolling-mean rubric scores on production spans"
+  },
+  {
+   "name": "evaluator stack",
+   "type": "Concept",
+   "quote": "Two surfaces, same evaluator stack."
+  }
+ ],
+ "relations": [
+  {
+   "source": "five-tier stack",
+   "relation": "proposed_by",
+   "target": "Future AGI",
+   "quote": "Future AGI's architecture write-up turns evaluation from a single tier into a five-tier stack",
+   "verifier": "supported",
+   "verifier_reason": "Future AGI's write-up turns evaluation into the five-tier stack."
+  },
+  {
+   "source": "gold-set",
+   "relation": "part_of",
+   "target": "five-tier stack",
+   "quote": "Future AGI's architecture write-up turns evaluation from a single tier into a five-tier stack: heuristics and schema validators on every span, small classifiers where a fixed label applies, distilled judges on a 5-20% sample plus 100% of upstream-flagged traces, frontier judges only for calibration runs, canary cohorts and audits, and a 200-500 hand-labeled gold-set refreshed quarterly to anchor the middle tier.",
+   "verifier": "supported",
+   "verifier_reason": "Gold-set is listed as one of the five stack components."
+  },
+  {
+   "source": "frontier judges",
+   "relation": "part_of",
+   "target": "five-tier stack",
+   "quote": "Future AGI's architecture write-up turns evaluation from a single tier into a five-tier stack: heuristics and schema validators on every span, small classifiers where a fixed label applies, distilled judges on a 5-20% sample plus 100% of upstream-flagged traces, frontier judges only for calibration runs, canary cohorts and audits, and a 200-500 hand-labeled gold-set refreshed quarterly to anchor the middle tier.",
+   "verifier": "supported",
+   "verifier_reason": "Frontier judges are listed as a tier in the stack."
+  },
+  {
+   "source": "gold-set",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "Tier 5 human gold-set anchors the judge. 200-500 hand-labeled traces per workload, labeled by 2-3 humans against the rubric, with inter-annotator agreement (Cohen's kappa or Krippendorff's alpha) tracked.",
+   "verifier": "supported",
+   "verifier_reason": "Gold-set inter-annotator agreement is tracked via Cohen's kappa."
+  },
+  {
+   "source": "distilled judge",
+   "relation": "evaluated_on",
+   "target": "gold-set",
+   "quote": "Run the distilled judge over the gold-set, compute Cohen's kappa against human labels",
+   "verifier": "supported",
+   "verifier_reason": "Distilled judge is run over the gold-set."
+  },
+  {
+   "source": "offline CI gates",
+   "relation": "uses",
+   "target": "evaluator stack",
+   "quote": "Two surfaces, same evaluator stack. Offline CI gates run Tiers 1, 2, 3 against a versioned, hashed, dated test set of 500-1,500 prompts on every PR; online drift detection runs the same stack on a sample of production traces with rolling-mean per-rubric per-route watches.",
+   "verifier": "supported",
+   "verifier_reason": "Offline CI gates run Tiers 1-3 of the evaluator stack.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "online drift detection",
+   "relation": "uses",
+   "target": "evaluator stack",
+   "quote": "Two surfaces, same evaluator stack. Offline CI gates run Tiers 1, 2, 3 against a versioned, hashed, dated test set of 500-1,500 prompts on every PR; online drift detection runs the same stack on a sample of production traces with rolling-mean per-rubric per-route watches.",
+   "verifier": "supported",
+   "verifier_reason": "Online drift detection runs the same evaluator stack.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "monthly judge calibration",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "quote": "Monthly judge calibration with kappa threshold. Run the distilled judge over the gold-set, compute Cohen's kappa against human labels, and trigger recalibration if kappa drops below 0.6",
+   "verifier": "supported",
+   "verifier_reason": "Monthly calibration computes Cohen's kappa against human labels.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "online drift detection",
+   "relation": "uses",
+   "target": "rolling-mean",
+   "quote": "online drift detection watches rolling-mean rubric scores on production spans",
+   "verifier": "supported",
+   "verifier_reason": "Online drift detection watches rolling-mean rubric scores.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "quarterly gold-set refresh",
+   "relation": "uses",
+   "target": "gold-set",
+   "quote": "Quarterly gold-set refresh against current distribution. Pull 100-200 fresh production traces, label them, and replace the staler gold-set entries so the gold-set reflects the current workload distribution, not the launch distribution.",
+   "verifier": "co_mention",
+   "verifier_reason": "Refresh replaces gold-set entries; it does not use gold-set as a tool."
+  }
+ ]
+}

@@ -5607,6 +5607,114 @@
   "how": "alias"
  },
  {
+  "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+  "kind": "evergreen",
+  "surface": "tiered evaluation stack",
+  "type": "Concept",
+  "quote": "A tiered evaluation stack, not a single judge, keeps calibration honest and cost-bounded across weekly retrains.",
+  "id": "tiered-evaluation-stack",
+  "how": "new"
+ },
+ {
+  "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+  "kind": "evergreen",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "Cohen's kappa climbed from 0.02 to 0.61, past a 0.60 trust threshold against a human evaluator baseline of 0.69",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+  "kind": "evergreen",
+  "surface": "gold-set",
+  "type": "Dataset",
+  "quote": "a 200-500 hand-labeled gold-set, labeled by 2-3 humans per trace with inter-annotator agreement tracked",
+  "id": "gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+  "kind": "evergreen",
+  "surface": "weekly retrain",
+  "type": "Concept",
+  "quote": "The weekly retrain is the model clock; the monthly kappa check and quarterly gold-set refresh are the instrument clock.",
+  "id": "weekly-retraining",
+  "how": "auto-merge string=0.90 cos=0.97"
+ },
+ {
+  "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+  "kind": "evergreen",
+  "surface": "monthly calibration loop",
+  "type": "Method",
+  "quote": "the monthly calibration loop recomputes Cohen's kappa against human labels and triggers recalibration below 0.6",
+  "id": "monthly-calibration-loop",
+  "how": "new"
+ },
+ {
+  "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+  "kind": "evergreen",
+  "surface": "monthly kappa check",
+  "type": "Concept",
+  "quote": "The weekly retrain is the model clock; the monthly kappa check and quarterly gold-set refresh are the instrument clock.",
+  "id": "monthly-kappa-check",
+  "how": "new"
+ },
+ {
+  "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+  "kind": "evergreen",
+  "surface": "offline CI gate",
+  "type": "Method",
+  "quote": "The offline CI gate re-runs the same stack against a versioned, hashed test set of 500-1,500 prompts on every PR",
+  "id": "offline-ci-gates",
+  "how": "alias"
+ },
+ {
+  "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+  "kind": "evergreen",
+  "surface": "hashed test set",
+  "type": "Dataset",
+  "quote": "The offline CI gate re-runs the same stack against a versioned, hashed test set of 500-1,500 prompts on every PR",
+  "id": "hashed-test-set",
+  "how": "new"
+ },
+ {
+  "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+  "kind": "evergreen",
+  "surface": "online stack",
+  "type": "Concept",
+  "quote": "the online stack watches rolling-mean rubric scores per route, per prompt version, per cohort",
+  "id": "online-stack",
+  "how": "new"
+ },
+ {
+  "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+  "kind": "evergreen",
+  "surface": "rolling-mean rubric scores",
+  "type": "Metric",
+  "quote": "the online stack watches rolling-mean rubric scores per route, per prompt version, per cohort",
+  "id": "rolling-mean-rubric-scores",
+  "how": "new"
+ },
+ {
+  "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+  "kind": "evergreen",
+  "surface": "inter-annotator agreement",
+  "type": "Metric",
+  "quote": "a 200-500 hand-labeled gold-set, labeled by 2-3 humans per trace with inter-annotator agreement tracked",
+  "id": "inter-annotator-agreement",
+  "how": "new"
+ },
+ {
+  "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+  "kind": "evergreen",
+  "surface": "human evaluator baseline",
+  "type": "Concept",
+  "quote": "Cohen's kappa climbed from 0.02 to 0.61, past a 0.60 trust threshold against a human evaluator baseline of 0.69",
+  "id": "human-evaluator-baseline",
+  "how": "new"
+ },
+ {
   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
   "kind": "evergreen",
   "surface": "trial-level canary",
@@ -66138,7 +66246,7 @@
   "type": "Tool",
   "quote": "one Meta-Harness run on Qwen3.5-0.8B used object-location priors and fixed task recipes",
   "id": "qwen3.5-0.8b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
@@ -77731,6 +77839,114 @@
   "quote": "Human review bandwidth is limited to about 100 traces per week.",
   "id": "traces-per-week",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+  "kind": "source-note",
+  "surface": "Future AGI",
+  "type": "Organization",
+  "quote": "Future AGI's architecture write-up turns evaluation from a single tier into a five-tier stack",
+  "id": "future-agi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+  "kind": "source-note",
+  "surface": "five-tier stack",
+  "type": "Concept",
+  "quote": "Future AGI's architecture write-up turns evaluation from a single tier into a five-tier stack",
+  "id": "five-tier-stack",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+  "kind": "source-note",
+  "surface": "distilled judge",
+  "type": "Method",
+  "quote": "Run the distilled judge over the gold-set, compute Cohen's kappa against human labels",
+  "id": "distilled-judges",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+  "kind": "source-note",
+  "surface": "frontier judges",
+  "type": "Method",
+  "quote": "Frontier judges are a sanity-check tier, not a production tier.",
+  "id": "frontier-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+  "kind": "source-note",
+  "surface": "gold-set",
+  "type": "Dataset",
+  "quote": "Tier 5 human gold-set anchors the judge.",
+  "id": "gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "with inter-annotator agreement (Cohen's kappa or Krippendorff's alpha) tracked.",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+  "kind": "source-note",
+  "surface": "offline CI gates",
+  "type": "Method",
+  "quote": "Offline CI gates run Tiers 1, 2, 3 against a versioned, hashed, dated test set of 500-1,500 prompts on every PR",
+  "id": "offline-ci-gates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+  "kind": "source-note",
+  "surface": "online drift detection",
+  "type": "Method",
+  "quote": "online drift detection runs the same stack on a sample of production traces",
+  "id": "online-drift-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+  "kind": "source-note",
+  "surface": "monthly judge calibration",
+  "type": "Method",
+  "quote": "Monthly judge calibration with kappa threshold.",
+  "id": "monthly-judge-calibration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+  "kind": "source-note",
+  "surface": "quarterly gold-set refresh",
+  "type": "Method",
+  "quote": "Quarterly gold-set refresh against current distribution.",
+  "id": "quarterly-gold-set-refresh",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+  "kind": "source-note",
+  "surface": "rolling-mean",
+  "type": "Metric",
+  "quote": "online drift detection watches rolling-mean rubric scores on production spans",
+  "id": "rolling-mean",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales",
+  "kind": "source-note",
+  "surface": "evaluator stack",
+  "type": "Concept",
+  "quote": "Two surfaces, same evaluator stack.",
+  "id": "evaluator-stack",
+  "how": "new"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",

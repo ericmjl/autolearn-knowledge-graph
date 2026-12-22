@@ -1,0 +1,140 @@
+{
+ "note": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cb23b404dc4436bd",
+ "extracted_at": "2026-12-22T05:18:48-05:00",
+ "prompt_tokens": 1582,
+ "completion_tokens": 4449,
+ "reasoning_tokens": 3305,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.7,
+ "completion_tokens_all": 4449,
+ "entities": [
+  {
+   "name": "tiered evaluation stack",
+   "type": "Concept",
+   "quote": "A tiered evaluation stack, not a single judge, keeps calibration honest and cost-bounded across weekly retrains."
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "Cohen's kappa climbed from 0.02 to 0.61, past a 0.60 trust threshold against a human evaluator baseline of 0.69"
+  },
+  {
+   "name": "gold-set",
+   "type": "Dataset",
+   "quote": "a 200-500 hand-labeled gold-set, labeled by 2-3 humans per trace with inter-annotator agreement tracked"
+  },
+  {
+   "name": "weekly retrain",
+   "type": "Concept",
+   "quote": "The weekly retrain is the model clock; the monthly kappa check and quarterly gold-set refresh are the instrument clock."
+  },
+  {
+   "name": "monthly calibration loop",
+   "type": "Method",
+   "quote": "the monthly calibration loop recomputes Cohen's kappa against human labels and triggers recalibration below 0.6"
+  },
+  {
+   "name": "monthly kappa check",
+   "type": "Concept",
+   "quote": "The weekly retrain is the model clock; the monthly kappa check and quarterly gold-set refresh are the instrument clock."
+  },
+  {
+   "name": "offline CI gate",
+   "type": "Method",
+   "quote": "The offline CI gate re-runs the same stack against a versioned, hashed test set of 500-1,500 prompts on every PR"
+  },
+  {
+   "name": "hashed test set",
+   "type": "Dataset",
+   "quote": "The offline CI gate re-runs the same stack against a versioned, hashed test set of 500-1,500 prompts on every PR"
+  },
+  {
+   "name": "online stack",
+   "type": "Concept",
+   "quote": "the online stack watches rolling-mean rubric scores per route, per prompt version, per cohort"
+  },
+  {
+   "name": "rolling-mean rubric scores",
+   "type": "Metric",
+   "quote": "the online stack watches rolling-mean rubric scores per route, per prompt version, per cohort"
+  },
+  {
+   "name": "inter-annotator agreement",
+   "type": "Metric",
+   "quote": "a 200-500 hand-labeled gold-set, labeled by 2-3 humans per trace with inter-annotator agreement tracked"
+  },
+  {
+   "name": "human evaluator baseline",
+   "type": "Concept",
+   "quote": "Cohen's kappa climbed from 0.02 to 0.61, past a 0.60 trust threshold against a human evaluator baseline of 0.69"
+  }
+ ],
+ "relations": [
+  {
+   "source": "monthly calibration loop",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "the monthly calibration loop recomputes Cohen's kappa against human labels and triggers recalibration below 0.6",
+   "verifier": "supported",
+   "verifier_reason": "Loop recomputes Cohen's kappa and triggers recalibration below threshold; scored by it."
+  },
+  {
+   "source": "offline CI gate",
+   "relation": "uses",
+   "target": "hashed test set",
+   "quote": "The offline CI gate re-runs the same stack against a versioned, hashed test set of 500-1,500 prompts on every PR",
+   "verifier": "supported",
+   "verifier_reason": "CI gate re-runs stack against a versioned, hashed test set on every PR.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "weekly retrain",
+   "relation": "contrasts_with",
+   "target": "monthly kappa check",
+   "quote": "The weekly retrain is the model clock; the monthly kappa check and quarterly gold-set refresh are the instrument clock.",
+   "verifier": "supported",
+   "verifier_reason": "Weekly retrain (model clock) set against monthly kappa check (instrument clock)."
+  },
+  {
+   "source": "gold-set",
+   "relation": "measured_by",
+   "target": "inter-annotator agreement",
+   "quote": "a 200-500 hand-labeled gold-set, labeled by 2-3 humans per trace with inter-annotator agreement tracked",
+   "verifier": "supported",
+   "verifier_reason": "Gold-set labeled by humans with inter-annotator agreement tracked."
+  },
+  {
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "human evaluator baseline",
+   "quote": "Cohen's kappa climbed from 0.02 to 0.61, past a 0.60 trust threshold against a human evaluator baseline of 0.69",
+   "verifier": "supported",
+   "verifier_reason": "Kappa climbed past threshold against a human evaluator baseline of 0.69."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "online stack",
+   "relation": "uses",
+   "target": "rolling-mean rubric scores",
+   "quote": "the online stack watches rolling-mean rubric scores per route, per prompt version, per cohort",
+   "verifier": "supported",
+   "verifier_reason": "Online stack watches rolling-mean rubric scores per route/version/cohort.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}
