@@ -373,6 +373,7 @@
 - [[runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar|Runtime blocks close the calibration loop, or persistence bypasses the bar]]
 - [[a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice|A live-traffic fidelity judge gates routers before dashboards notice]]
 - [[mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong|Mid-Harness candidate verification beats trajectory re-runs when the verifier is strong]]
+- [[topics-clustering-turns-per-turn-alignment-scores-into-triage|Topics clustering turns per-turn alignment scores into triage]]
 
 ## Open questions
 

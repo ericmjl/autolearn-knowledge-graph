@@ -39615,6 +39615,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong.md"
+    },
+    {
+      "id": "raw-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+      "type": "RawArticle",
+      "label": "How to evaluate multi-turn conversations - Blog - Braintrust",
+      "title": "How to evaluate multi-turn conversations - Blog - Braintrust",
+      "url": "https://www.braintrust.dev/blog/multi-turn-scoring",
+      "hash_sha256": "5ec7c9d84c9ad494",
+      "fetched_at": "2026-12-22T12:01:35Z",
+      "fetch_status": "ok",
+      "domain": "www.braintrust.dev",
+      "path": "raw/how-to-evaluate-multi-turn-conversations-blog-braintrust.md",
+      "created_at": "2026-12-22T12:15:22Z"
+    },
+    {
+      "id": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+      "type": "SourceNote",
+      "label": "Notes on: How to evaluate multi-turn conversations - Blog - Braintrust",
+      "title": "Notes on: How to evaluate multi-turn conversations - Blog - Braintrust",
+      "raw": "how-to-evaluate-multi-turn-conversations-blog-braintrust",
+      "url": "https://www.braintrust.dev/blog/multi-turn-scoring",
+      "created_at": "2026-12-22T12:01:57Z",
+      "updated_at": "2026-12-22T12:01:57Z",
+      "path": "source-notes/notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust.md"
+    },
+    {
+      "id": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+      "type": "EvergreenNote",
+      "label": "Topics clustering turns per-turn alignment scores into triage",
+      "title": "Topics clustering turns per-turn alignment scores into triage",
+      "slug": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+      "inputs": [
+        "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+        "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss"
+      ],
+      "provenance_urls": [
+        "https://www.braintrust.dev/blog/multi-turn-scoring",
+        "https://montecarlo.ai/blog-optimizing-agents-through-evals",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-22T12:11:38Z",
+      "updated_at": "2026-12-22T12:11:38Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/topics-clustering-turns-per-turn-alignment-scores-into-triage.md"
     }
   ],
   "edges": [
@@ -60502,6 +60551,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -61995,6 +62072,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-evaluate-an-ai-agent-before-production",
       "target": "raw-how-to-evaluate-an-ai-agent-before-production"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+      "target": "raw-how-to-evaluate-multi-turn-conversations-blog-braintrust"
     },
     {
       "type": "SUMMARIZES",
@@ -72692,6 +72774,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+      "target": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+      "target": "whole-conversation-evals-catch-the-frustration-that-span-level-checks-miss"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
       "target": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent"
     },
@@ -73296,29 +73388,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
-      "target": "inference-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
-      "target": "tool-selection",
+      "source": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+      "target": "eval-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

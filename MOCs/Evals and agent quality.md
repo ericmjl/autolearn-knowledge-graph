@@ -332,6 +332,7 @@
 - [[notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation|Two-Sided Conformal Evidence Sets for Retrieval-Augmented Generation]]
 - [[notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution|Harness-Delta Attribution: Dissecting Gains From Harness Evolution]]
 - [[notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales|LLM Evaluation Architecture in 2026: The Three-Tier Stack That Scales]]
+- [[notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust|How to evaluate multi-turn conversations - Blog - Braintrust]]
 
 ## Notes
 
@@ -685,6 +686,7 @@
 - [[distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling|Distribution shift forces recalibration of the evidence gates, not re-labeling]]
 - [[a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice|A live-traffic fidelity judge gates routers before dashboards notice]]
 - [[a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains|A tiered evaluation stack keeps calibration honest and cost-bounded across weekly retrains]]
+- [[topics-clustering-turns-per-turn-alignment-scores-into-triage|Topics clustering turns per-turn alignment scores into triage]]
 
 ## Open questions
 
