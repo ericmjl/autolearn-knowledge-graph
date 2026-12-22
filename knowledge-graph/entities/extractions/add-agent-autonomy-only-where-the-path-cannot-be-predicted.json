@@ -1,0 +1,99 @@
+{
+ "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "02ada6a62cc6adf4",
+ "extracted_at": "2026-12-21T21:15:08-05:00",
+ "prompt_tokens": 1226,
+ "completion_tokens": 2377,
+ "reasoning_tokens": 1811,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 71.3,
+ "completion_tokens_all": 2377,
+ "entities": [
+  {
+   "name": "Agent autonomy",
+   "type": "Concept",
+   "quote": "agent autonomy is added only where the path cannot be predicted"
+  },
+  {
+   "name": "Deterministic orchestration",
+   "type": "Concept",
+   "quote": "Deterministic orchestration is the default; agent autonomy is added only where the path cannot be predicted"
+  },
+  {
+   "name": "Hybrid architecture",
+   "type": "Concept",
+   "quote": "the reference architecture is hybrid, with a model interpreting intent and deterministic services holding permission, execution, and consequential actions"
+  },
+  {
+   "name": "AI-assisted pipeline",
+   "type": "Method",
+   "quote": "a deterministic pipeline, an AI-assisted pipeline, and a bounded agent tested on the same scenarios"
+  },
+  {
+   "name": "Bounded agent",
+   "type": "Method",
+   "quote": "promote to a bounded agent only when the baseline comparison shows the gain"
+  },
+  {
+   "name": "Baseline comparison",
+   "type": "Concept",
+   "quote": "the seven factors and the baseline comparison operationalize the split"
+  },
+  {
+   "name": "Deterministic services",
+   "type": "Tool",
+   "quote": "deterministic services holding permission, execution, and consequential actions"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Agent autonomy",
+   "relation": "contrasts_with",
+   "target": "Deterministic orchestration",
+   "quote": "Deterministic orchestration is the default; agent autonomy is added only where the path cannot be predicted",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts default deterministic orchestration with agent autonomy added only when unpredictable."
+  },
+  {
+   "source": "Bounded agent",
+   "relation": "depends_on",
+   "target": "Baseline comparison",
+   "quote": "promote to a bounded agent only when the baseline comparison shows the gain",
+   "verifier": "supported",
+   "verifier_reason": "Quote makes bounded-agent promotion conditional on baseline comparison showing gain."
+  },
+  {
+   "source": "Hybrid architecture",
+   "relation": "uses",
+   "target": "Deterministic services",
+   "quote": "the reference architecture is hybrid, with a model interpreting intent and deterministic services holding permission, execution, and consequential actions",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes hybrid architecture combining a model with deterministic services.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Deterministic pipeline",
+    "type": "Method",
+    "quote": "a pipeline suits stable steps and explicit rules, while an agent wins when the sequence cannot be planned in advance"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

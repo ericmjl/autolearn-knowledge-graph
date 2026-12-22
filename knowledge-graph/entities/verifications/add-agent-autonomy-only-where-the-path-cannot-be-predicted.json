@@ -1,0 +1,38 @@
+{
+ "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 927,
+ "completion_tokens": 507,
+ "reasoning_tokens": 382,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.0,
+ "completion_tokens_all": 507,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agent autonomy",
+   "relation": "contrasts_with",
+   "target": "Deterministic orchestration",
+   "verdict": "supported",
+   "reason": "Quote contrasts default deterministic orchestration with agent autonomy added only when unpredictable."
+  },
+  {
+   "id": 1,
+   "source": "Bounded agent",
+   "relation": "depends_on",
+   "target": "Baseline comparison",
+   "verdict": "supported",
+   "reason": "Quote makes bounded-agent promotion conditional on baseline comparison showing gain."
+  },
+  {
+   "id": 2,
+   "source": "Hybrid architecture",
+   "relation": "uses",
+   "target": "Deterministic services",
+   "verdict": "supported",
+   "reason": "Quote describes hybrid architecture combining a model with deterministic services."
+  }
+ ]
+}

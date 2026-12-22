@@ -6858,6 +6858,69 @@
   "how": "alias"
  },
  {
+  "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+  "kind": "evergreen",
+  "surface": "Agent autonomy",
+  "type": "Concept",
+  "quote": "agent autonomy is added only where the path cannot be predicted",
+  "id": "agent-autonomy",
+  "how": "new"
+ },
+ {
+  "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+  "kind": "evergreen",
+  "surface": "Deterministic orchestration",
+  "type": "Concept",
+  "quote": "Deterministic orchestration is the default; agent autonomy is added only where the path cannot be predicted",
+  "id": "deterministic-orchestration-code",
+  "how": "auto-merge string=0.92 cos=0.93"
+ },
+ {
+  "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+  "kind": "evergreen",
+  "surface": "Hybrid architecture",
+  "type": "Concept",
+  "quote": "the reference architecture is hybrid, with a model interpreting intent and deterministic services holding permission, execution, and consequential actions",
+  "id": "hybrid-architectures",
+  "how": "alias"
+ },
+ {
+  "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+  "kind": "evergreen",
+  "surface": "AI-assisted pipeline",
+  "type": "Method",
+  "quote": "a deterministic pipeline, an AI-assisted pipeline, and a bounded agent tested on the same scenarios",
+  "id": "ai-assisted-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+  "kind": "evergreen",
+  "surface": "Bounded agent",
+  "type": "Method",
+  "quote": "promote to a bounded agent only when the baseline comparison shows the gain",
+  "id": "bounded-agent",
+  "how": "new"
+ },
+ {
+  "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+  "kind": "evergreen",
+  "surface": "Baseline comparison",
+  "type": "Concept",
+  "quote": "the seven factors and the baseline comparison operationalize the split",
+  "id": "baseline-comparison",
+  "how": "alias"
+ },
+ {
+  "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+  "kind": "evergreen",
+  "surface": "Deterministic services",
+  "type": "Tool",
+  "quote": "deterministic services holding permission, execution, and consequential actions",
+  "id": "deterministic-services",
+  "how": "new"
+ },
+ {
   "note": "adversarial-independence-is-three-properties-not-one-frame",
   "kind": "evergreen",
   "surface": "adversarial independence",
@@ -31920,7 +31983,7 @@
   "type": "Concept",
   "quote": "High agreement across repeated runs is a consistency score, not a validity score",
   "id": "consistency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-self-agreement-is-consistency-not-validity",
@@ -31956,7 +32019,7 @@
   "type": "Organization",
   "quote": "According to the LayerLens source, a June 2026 study of 21 judges and 541,000 judgments",
   "id": "layerlens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-self-agreement-is-consistency-not-validity",
@@ -31983,7 +32046,7 @@
   "type": "Concept",
   "quote": "The judge-versus-judge pairing is a different measurement entirely",
   "id": "judge-versus-judge-pairing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-self-agreement-is-consistency-not-validity",
@@ -31992,7 +32055,7 @@
   "type": "Concept",
   "quote": "does not transfer to the judge-versus-human pairing the same band was written for",
   "id": "judge-versus-human-pairing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
@@ -68460,6 +68523,114 @@
   "type": "Metric",
   "quote": "the corrected estimator reduces bias toward zero for six models and improves ranking recovery",
   "id": "ranking-recovery",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+  "kind": "source-note",
+  "surface": "deterministic pipeline",
+  "type": "Concept",
+  "quote": "pick a deterministic pipeline when steps are stable and rules explicit",
+  "id": "deterministic-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+  "kind": "source-note",
+  "surface": "bounded agent",
+  "type": "Concept",
+  "quote": "pick a bounded agent when the path cannot be predicted",
+  "id": "bounded-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+  "kind": "source-note",
+  "surface": "hybrid",
+  "type": "Concept",
+  "quote": "Hybrid is the reference architecture.",
+  "id": "hybrids",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+  "kind": "source-note",
+  "surface": "OWASP",
+  "type": "Organization",
+  "quote": "OWASP's LLM security guidance names prompt injection and excessive agency as risks",
+  "id": "owasp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+  "kind": "source-note",
+  "surface": "prompt injection",
+  "type": "Concept",
+  "quote": "OWASP's LLM security guidance names prompt injection and excessive agency as risks",
+  "id": "prompt-injection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+  "kind": "source-note",
+  "surface": "excessive agency",
+  "type": "Concept",
+  "quote": "OWASP's LLM security guidance names prompt injection and excessive agency as risks",
+  "id": "excessive-agency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+  "kind": "source-note",
+  "surface": "end-to-end task success",
+  "type": "Metric",
+  "quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior.",
+  "id": "end-to-end-task-success",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+  "kind": "source-note",
+  "surface": "tool selection accuracy",
+  "type": "Metric",
+  "quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior.",
+  "id": "tool-selection-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+  "kind": "source-note",
+  "surface": "latency",
+  "type": "Metric",
+  "quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior.",
+  "id": "latency",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+  "kind": "source-note",
+  "surface": "cost",
+  "type": "Metric",
+  "quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior.",
+  "id": "cost",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+  "kind": "source-note",
+  "surface": "human escalation rate",
+  "type": "Metric",
+  "quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior.",
+  "id": "human-escalation-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+  "kind": "source-note",
+  "surface": "AI-assisted pipeline",
+  "type": "Concept",
+  "quote": "baseline comparisons against a deterministic pipeline, an AI-assisted pipeline, and a bounded agent",
+  "id": "ai-assisted-pipeline",
   "how": "alias"
  },
  {
@@ -110247,7 +110418,7 @@
   "type": "Concept",
   "quote": "Brand bias (arXiv 2606.17443) inflates scores for recognized models, so stripping model identifiers before judging is a prerequisite",
   "id": "brand-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
@@ -110256,7 +110427,7 @@
   "type": "Method",
   "quote": "Brand bias (arXiv 2606.17443) inflates scores for recognized models, so stripping model identifiers before judging is a prerequisite",
   "id": "stripping-model-identifiers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
@@ -110265,7 +110436,7 @@
   "type": "Paper",
   "quote": "Brand bias (arXiv 2606.17443) inflates scores for recognized models, so stripping model identifiers before judging is a prerequisite",
   "id": "arxiv-2606.17443",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
@@ -110274,7 +110445,7 @@
   "type": "Paper",
   "quote": "A study (arXiv 2606.17930) found rankings shift when test-time compute budgets change",
   "id": "arxiv-2606.17930",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",

@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1280,
+ "completion_tokens": 1057,
+ "reasoning_tokens": 707,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.4,
+ "completion_tokens_all": 1057,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "deterministic pipeline",
+   "relation": "contrasts_with",
+   "target": "bounded agent",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts picking deterministic pipeline vs bounded agent."
+  },
+  {
+   "id": 1,
+   "source": "bounded agent",
+   "relation": "part_of",
+   "target": "hybrid",
+   "verdict": "supported",
+   "reason": "Bounded agent planning is listed as a stage in the hybrid stack."
+  },
+  {
+   "id": 2,
+   "source": "bounded agent",
+   "relation": "measured_by",
+   "target": "end-to-end task success",
+   "verdict": "supported",
+   "reason": "Bounded agent is compared and measured on end-to-end task success."
+  },
+  {
+   "id": 3,
+   "source": "bounded agent",
+   "relation": "measured_by",
+   "target": "tool selection accuracy",
+   "verdict": "supported",
+   "reason": "Bounded agent is compared and measured on tool selection accuracy."
+  },
+  {
+   "id": 4,
+   "source": "bounded agent",
+   "relation": "measured_by",
+   "target": "latency",
+   "verdict": "supported",
+   "reason": "Bounded agent is compared and measured on latency."
+  },
+  {
+   "id": 5,
+   "source": "bounded agent",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "supported",
+   "reason": "Bounded agent is compared and measured on cost."
+  },
+  {
+   "id": 6,
+   "source": "bounded agent",
+   "relation": "measured_by",
+   "target": "human escalation rate",
+   "verdict": "supported",
+   "reason": "Bounded agent is compared and measured on human escalation rate."
+  },
+  {
+   "id": 7,
+   "source": "AI-assisted pipeline",
+   "relation": "contrasts_with",
+   "target": "deterministic pipeline",
+   "verdict": "co_mention",
+   "reason": "Both are listed as baselines, but not explicitly set against each other."
+  },
+  {
+   "id": 8,
+   "source": "AI-assisted pipeline",
+   "relation": "measured_by",
+   "target": "end-to-end task success",
+   "verdict": "supported",
+   "reason": "AI-assisted pipeline is compared and measured on end-to-end task success."
+  }
+ ]
+}

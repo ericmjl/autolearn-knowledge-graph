@@ -3954,7 +3954,8 @@
    "name": "hybrids",
    "type": "Concept",
    "aliases": [
-    "hybrid strategy"
+    "hybrid strategy",
+    "hybrid"
    ],
    "status": "auto"
   },
@@ -16834,7 +16835,9 @@
   "hybrid-architectures": {
    "name": "Hybrid architectures",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Hybrid architecture"
+   ],
    "status": "auto"
   },
   "mindstudio": {
@@ -54395,7 +54398,9 @@
   "deterministic-orchestration-code": {
    "name": "deterministic orchestration code",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Deterministic orchestration"
+   ],
    "status": "auto"
   },
   "pr-creation": {
@@ -54599,6 +54604,60 @@
   "arxiv-2606.17930": {
    "name": "arXiv 2606.17930",
    "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-autonomy": {
+   "name": "Agent autonomy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-assisted-pipeline": {
+   "name": "AI-assisted pipeline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bounded-agent": {
+   "name": "Bounded agent",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-services": {
+   "name": "Deterministic services",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-pipeline": {
+   "name": "deterministic pipeline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "excessive-agency": {
+   "name": "excessive agency",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "end-to-end-task-success": {
+   "name": "end-to-end task success",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-selection-accuracy": {
+   "name": "tool selection accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-escalation-rate": {
+   "name": "human escalation rate",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -82796,6 +82855,76 @@
    "string": 0.875,
    "cosine": 0.955,
    "note": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AI-assisted pipeline",
+   "b": "AI assistance",
+   "b_id": "ai-assistance",
+   "string": 0.833,
+   "cosine": 0.805,
+   "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Bounded agent",
+   "b": "bound d",
+   "b_id": "bound-d",
+   "string": 0.857,
+   "cosine": 0.74,
+   "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Deterministic services",
+   "b": "deterministic verifier",
+   "b_id": "deterministic-verifier",
+   "string": 0.837,
+   "cosine": 0.793,
+   "note": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deterministic pipeline",
+   "b": "Deterministic IDs",
+   "b_id": "deterministic-ids",
+   "string": 0.897,
+   "cosine": 0.779,
+   "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "end-to-end task success",
+   "b": "exact-entity task success",
+   "b_id": "exact-entity-task-success",
+   "string": 0.75,
+   "cosine": 0.814,
+   "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool selection accuracy",
+   "b": "selection accuracy",
+   "b_id": "selection-accuracy",
+   "string": 0.878,
+   "cosine": 0.873,
+   "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human escalation rate",
+   "b": "escalation rate",
+   "b_id": "escalation-rate",
+   "string": 0.833,
+   "cosine": 0.919,
+   "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

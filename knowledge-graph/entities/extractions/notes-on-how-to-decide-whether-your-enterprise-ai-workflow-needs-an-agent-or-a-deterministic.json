@@ -1,0 +1,161 @@
+{
+ "note": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "606601b247fc45c4",
+ "extracted_at": "2026-12-21T21:15:34-05:00",
+ "prompt_tokens": 1735,
+ "completion_tokens": 3586,
+ "reasoning_tokens": 2311,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 97.5,
+ "completion_tokens_all": 3586,
+ "entities": [
+  {
+   "name": "deterministic pipeline",
+   "type": "Concept",
+   "quote": "pick a deterministic pipeline when steps are stable and rules explicit"
+  },
+  {
+   "name": "bounded agent",
+   "type": "Concept",
+   "quote": "pick a bounded agent when the path cannot be predicted"
+  },
+  {
+   "name": "hybrid",
+   "type": "Concept",
+   "quote": "Hybrid is the reference architecture."
+  },
+  {
+   "name": "OWASP",
+   "type": "Organization",
+   "quote": "OWASP's LLM security guidance names prompt injection and excessive agency as risks"
+  },
+  {
+   "name": "prompt injection",
+   "type": "Concept",
+   "quote": "OWASP's LLM security guidance names prompt injection and excessive agency as risks"
+  },
+  {
+   "name": "excessive agency",
+   "type": "Concept",
+   "quote": "OWASP's LLM security guidance names prompt injection and excessive agency as risks"
+  },
+  {
+   "name": "end-to-end task success",
+   "type": "Metric",
+   "quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior."
+  },
+  {
+   "name": "tool selection accuracy",
+   "type": "Metric",
+   "quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior."
+  },
+  {
+   "name": "latency",
+   "type": "Metric",
+   "quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior."
+  },
+  {
+   "name": "cost",
+   "type": "Metric",
+   "quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior."
+  },
+  {
+   "name": "human escalation rate",
+   "type": "Metric",
+   "quote": "Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate, and recovery behavior."
+  },
+  {
+   "name": "AI-assisted pipeline",
+   "type": "Concept",
+   "quote": "baseline comparisons against a deterministic pipeline, an AI-assisted pipeline, and a bounded agent"
+  }
+ ],
+ "relations": [
+  {
+   "source": "deterministic pipeline",
+   "relation": "contrasts_with",
+   "target": "bounded agent",
+   "quote": "pick a deterministic pipeline when steps are stable and rules explicit, pick a bounded agent when the path cannot be predicted",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts picking deterministic pipeline vs bounded agent."
+  },
+  {
+   "source": "bounded agent",
+   "relation": "part_of",
+   "target": "hybrid",
+   "quote": "Reference hybrid stack: request intake, intent interpretation, deterministic policy evaluation, bounded agent planning, tool authorization, human approval, deterministic execution, monitoring and audit.",
+   "verifier": "supported",
+   "verifier_reason": "Bounded agent planning is listed as a stage in the hybrid stack."
+  },
+  {
+   "source": "bounded agent",
+   "relation": "measured_by",
+   "target": "end-to-end task success",
+   "quote": "Compare a deterministic pipeline, an AI-assisted pipeline, and a bounded agent on the same scenarios. Measure end-to-end task success",
+   "verifier": "supported",
+   "verifier_reason": "Bounded agent is compared and measured on end-to-end task success."
+  },
+  {
+   "source": "bounded agent",
+   "relation": "measured_by",
+   "target": "tool selection accuracy",
+   "quote": "Compare a deterministic pipeline, an AI-assisted pipeline, and a bounded agent on the same scenarios. Measure end-to-end task success, critical failure rate, tool selection accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Bounded agent is compared and measured on tool selection accuracy."
+  },
+  {
+   "source": "bounded agent",
+   "relation": "measured_by",
+   "target": "latency",
+   "quote": "Compare a deterministic pipeline, an AI-assisted pipeline, and a bounded agent on the same scenarios. Measure end-to-end task success, critical failure rate, tool selection accuracy, latency",
+   "verifier": "supported",
+   "verifier_reason": "Bounded agent is compared and measured on latency."
+  },
+  {
+   "source": "bounded agent",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "Compare a deterministic pipeline, an AI-assisted pipeline, and a bounded agent on the same scenarios. Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost",
+   "verifier": "supported",
+   "verifier_reason": "Bounded agent is compared and measured on cost."
+  },
+  {
+   "source": "bounded agent",
+   "relation": "measured_by",
+   "target": "human escalation rate",
+   "quote": "Compare a deterministic pipeline, an AI-assisted pipeline, and a bounded agent on the same scenarios. Measure end-to-end task success, critical failure rate, tool selection accuracy, latency, cost, human escalation rate",
+   "verifier": "supported",
+   "verifier_reason": "Bounded agent is compared and measured on human escalation rate."
+  },
+  {
+   "source": "AI-assisted pipeline",
+   "relation": "measured_by",
+   "target": "end-to-end task success",
+   "quote": "Compare a deterministic pipeline, an AI-assisted pipeline, and a bounded agent on the same scenarios. Measure end-to-end task success",
+   "verifier": "supported",
+   "verifier_reason": "AI-assisted pipeline is compared and measured on end-to-end task success."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AI-assisted pipeline",
+   "relation": "contrasts_with",
+   "target": "deterministic pipeline",
+   "quote": "baseline comparisons against a deterministic pipeline, an AI-assisted pipeline, and a bounded agent",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are listed as baselines, but not explicitly set against each other."
+  }
+ ]
+}
