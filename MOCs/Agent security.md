@@ -117,6 +117,7 @@
 - [[notes-on-sandbox-session-timeouts-and-cleanup-policies|Sandbox Session Timeouts and Cleanup Policies]]
 - [[notes-on-the-myth-of-opaque-ai-reasoning-tokens|The Myth of Opaque AI Reasoning Tokens]]
 - [[notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure|Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure]]
+- [[notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse|Monitoring Activations for Real-Time Detection of Cyber Misuse]]
 
 ## Notes
 

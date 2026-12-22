@@ -39120,6 +39120,48 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/add-agent-autonomy-only-where-the-path-cannot-be-predicted.md"
+    },
+    {
+      "id": "every-token",
+      "type": "Concept",
+      "label": "Every Token",
+      "created_at": "2026-12-22T03:12:45.115515Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "constraint-drift-not-final-output-is-what-sandbox-tests-must-catch",
+        "context-signals-outrank-context-size",
+        "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+        "notes-on-effective-context-engineering-for-ai-agents",
+        "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+        "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
+        "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
+        "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix"
+      ]
+    },
+    {
+      "id": "raw-monitoring-activations-for-real-time-detection-of-cyber-misuse",
+      "type": "RawArticle",
+      "label": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+      "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+      "url": "https://arxiv.org/html/2611.37857",
+      "hash_sha256": "04ef73acfe3137a9",
+      "fetched_at": "2026-12-22T03:02:38Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/monitoring-activations-for-real-time-detection-of-cyber-misuse.md",
+      "created_at": "2026-12-22T03:12:45Z"
+    },
+    {
+      "id": "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
+      "type": "SourceNote",
+      "label": "Notes on: Monitoring Activations for Real-Time Detection of Cyber Misuse",
+      "title": "Notes on: Monitoring Activations for Real-Time Detection of Cyber Misuse",
+      "raw": "monitoring-activations-for-real-time-detection-of-cyber-misuse",
+      "url": "https://arxiv.org/html/2611.37857",
+      "created_at": "2026-12-22T03:04:53Z",
+      "updated_at": "2026-12-22T03:04:53Z",
+      "path": "source-notes/notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse.md"
     }
   ],
   "edges": [
@@ -59608,6 +59650,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -61681,6 +61751,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
       "target": "raw-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
+      "target": "raw-monitoring-activations-for-real-time-detection-of-cyber-misuse"
     },
     {
       "type": "SUMMARIZES",
@@ -72272,29 +72347,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
-      "target": "tool-selection",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "every-token",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
-      "target": "prompt-injection",
+      "source": "notes-on-effective-context-engineering-for-ai-agents",
+      "target": "every-token",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
-      "target": "routing",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "every-token",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
-      "target": "tool-selection",
+      "source": "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
+      "target": "every-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
+      "target": "every-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "constraint-drift-not-final-output-is-what-sandbox-tests-must-catch",
+      "target": "every-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "context-signals-outrank-context-size",
+      "target": "every-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix",
+      "target": "every-token",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
