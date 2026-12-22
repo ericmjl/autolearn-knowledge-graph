@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1381,
+ "completion_tokens": 1558,
+ "reasoning_tokens": 1211,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 52.8,
+ "completion_tokens_all": 1558,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Hybrid retrieval",
+   "relation": "uses",
+   "target": "Web fallback",
+   "verdict": "supported",
+   "reason": "Quote ties hybrid retrieval to web fallback engagement."
+  },
+  {
+   "id": 1,
+   "source": "Ensemble verification",
+   "relation": "measured_by",
+   "target": "Hallucination rate",
+   "verdict": "supported",
+   "reason": "Quote reports ensemble verification hallucination rate."
+  },
+  {
+   "id": 2,
+   "source": "Ensemble verifier",
+   "relation": "measured_by",
+   "target": "Confidence",
+   "verdict": "supported",
+   "reason": "Quote reports ensemble verifier average confidence."
+  },
+  {
+   "id": 3,
+   "source": "Adaptive thresholding",
+   "relation": "measured_by",
+   "target": "Confidence",
+   "verdict": "supported",
+   "reason": "Quote reports adaptive thresholding average confidence."
+  },
+  {
+   "id": 4,
+   "source": "Full stack",
+   "relation": "depends_on",
+   "target": "SelfCheck+AtomicFact",
+   "verdict": "supported",
+   "reason": "Full stack runtime is driven by SelfCheck+AtomicFact metrics."
+  },
+  {
+   "id": 5,
+   "source": "Ensemble verifier",
+   "relation": "contrasts_with",
+   "target": "Baseline",
+   "verdict": "supported",
+   "reason": "Baseline and ensemble verifier labels are contrasted."
+  },
+  {
+   "id": 6,
+   "source": "Hybrid retrieval",
+   "relation": "part_of",
+   "target": "Full stack",
+   "verdict": "supported",
+   "reason": "Hybrid retrieval is contrasted with full stack gains."
+  },
+  {
+   "id": 7,
+   "source": "Ensemble verification",
+   "relation": "part_of",
+   "target": "Full stack",
+   "verdict": "supported",
+   "reason": "Full stack explicitly combines ensemble verification."
+  },
+  {
+   "id": 8,
+   "source": "Full stack",
+   "relation": "improves_on",
+   "target": "Baseline",
+   "verdict": "supported",
+   "reason": "Full stack shows gains versus baseline-like behavior."
+  },
+  {
+   "id": 9,
+   "source": "Adaptive thresholding",
+   "relation": "measured_by",
+   "target": "Abstention",
+   "verdict": "supported",
+   "reason": "Quote reports adaptive thresholding abstention unchanged."
+  }
+ ]
+}

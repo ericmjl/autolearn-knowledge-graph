@@ -1567,7 +1567,8 @@
    "name": "baselines",
    "type": "Concept",
    "aliases": [
-    "baseline"
+    "baseline",
+    "Baseline"
    ],
    "status": "auto"
   },
@@ -54456,6 +54457,102 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "or-rule": {
+   "name": "OR rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "query-adaptive-thresholds": {
+   "name": "query-adaptive thresholds",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "integrated-full-stack": {
+   "name": "integrated full stack",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baseline-verifier": {
+   "name": "baseline verifier",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ensemble-verifier": {
+   "name": "ensemble verifier",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pooled-lift": {
+   "name": "pooled lift",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "soundness-of-the-union": {
+   "name": "soundness of the union",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "labelling-artefact": {
+   "name": "labelling artefact",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fabricated-content": {
+   "name": "fabricated content",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "web-fallback": {
+   "name": "Web fallback",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ensemble-verification": {
+   "name": "Ensemble verification",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-thresholding": {
+   "name": "Adaptive thresholding",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-stack": {
+   "name": "Full stack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hallucination-rate": {
+   "name": "Hallucination rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selfcheck+atomicfact": {
+   "name": "SelfCheck+AtomicFact",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-queries": {
+   "name": "Adversarial queries",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -82521,6 +82618,86 @@
    "string": 0.75,
    "cosine": 0.752,
    "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "OR rule",
+   "b": "stop rule",
+   "b_id": "stop-rule",
+   "string": 0.75,
+   "cosine": 0.823,
+   "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ensemble verifier",
+   "b": "baseline verifier",
+   "b_id": "baseline-verifier",
+   "string": 0.765,
+   "cosine": 0.781,
+   "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fabricated content",
+   "b": "fabricated citations",
+   "b_id": "fabricated-citations",
+   "string": 0.757,
+   "cosine": 0.802,
+   "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Web fallback",
+   "b": "image fallback",
+   "b_id": "image-fallback",
+   "string": 0.769,
+   "cosine": 0.813,
+   "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Ensemble verification",
+   "b": "Selective verification",
+   "b_id": "selective-verification",
+   "string": 0.791,
+   "cosine": 0.711,
+   "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Adaptive thresholding",
+   "b": "query-adaptive thresholds",
+   "b_id": "query-adaptive-thresholds",
+   "string": 0.8,
+   "cosine": 0.918,
+   "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Full stack",
+   "b": "fused stack",
+   "b_id": "fused-stack",
+   "string": 0.762,
+   "cosine": 0.787,
+   "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Adversarial queries",
+   "b": "adversarial review",
+   "b_id": "adversarial-review",
+   "string": 0.833,
+   "cosine": 0.821,
+   "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

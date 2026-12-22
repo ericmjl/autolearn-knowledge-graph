@@ -21051,6 +21051,114 @@
   "how": "alias"
  },
  {
+  "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+  "kind": "evergreen",
+  "surface": "OR rule",
+  "type": "Method",
+  "quote": "Recall is tuned on the OR rule, not on the soundness of the union.",
+  "id": "or-rule",
+  "how": "new"
+ },
+ {
+  "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+  "kind": "evergreen",
+  "surface": "query-adaptive thresholds",
+  "type": "Method",
+  "quote": "query-adaptive thresholds temper that to 0.918",
+  "id": "query-adaptive-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+  "kind": "evergreen",
+  "surface": "integrated full stack",
+  "type": "Tool",
+  "quote": "the integrated full stack cuts abstention from 40% to 2% at 23.4 s latency",
+  "id": "integrated-full-stack",
+  "how": "new"
+ },
+ {
+  "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+  "kind": "evergreen",
+  "surface": "baseline verifier",
+  "type": "Tool",
+  "quote": "labeled abstained by the baseline verifier",
+  "id": "baseline-verifier",
+  "how": "new"
+ },
+ {
+  "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+  "kind": "evergreen",
+  "surface": "ensemble verifier",
+  "type": "Tool",
+  "quote": "unsupported by the ensemble verifier",
+  "id": "ensemble-verifier",
+  "how": "new"
+ },
+ {
+  "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+  "kind": "evergreen",
+  "surface": "Recall",
+  "type": "Metric",
+  "quote": "Recall is tuned on the OR rule, not on the soundness of the union.",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+  "kind": "evergreen",
+  "surface": "pooled lift",
+  "type": "Metric",
+  "quote": "grade the OR rule on that rather than on pooled lift",
+  "id": "pooled-lift",
+  "how": "new"
+ },
+ {
+  "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+  "kind": "evergreen",
+  "surface": "soundness of the union",
+  "type": "Concept",
+  "quote": "not on the soundness of the union",
+  "id": "soundness-of-the-union",
+  "how": "new"
+ },
+ {
+  "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+  "kind": "evergreen",
+  "surface": "labelling artefact",
+  "type": "Concept",
+  "quote": "an apparent 40% hallucination rate is a labelling artefact rather than fabricated content",
+  "id": "labelling-artefact",
+  "how": "new"
+ },
+ {
+  "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+  "kind": "evergreen",
+  "surface": "fabricated content",
+  "type": "Concept",
+  "quote": "rather than fabricated content",
+  "id": "fabricated-content",
+  "how": "new"
+ },
+ {
+  "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+  "kind": "evergreen",
+  "surface": "confidence",
+  "type": "Metric",
+  "quote": "averaging 0.988 confidence",
+  "id": "confidence",
+  "how": "alias"
+ },
+ {
+  "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+  "kind": "evergreen",
+  "surface": "abstention",
+  "type": "Metric",
+  "quote": "cuts abstention from 40% to 2%",
+  "id": "abstention",
+  "how": "alias"
+ },
+ {
   "note": "environment-grounded-lookahead-distills-search-into-foresight",
   "kind": "evergreen",
   "surface": "Environment-grounded lookahead",
@@ -47844,6 +47952,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+  "kind": "source-note",
+  "surface": "Hybrid retrieval",
+  "type": "Method",
+  "quote": "**Hybrid retrieval alone gives no gain.**",
+  "id": "hybrid-retrieval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+  "kind": "source-note",
+  "surface": "Web fallback",
+  "type": "Method",
+  "quote": "Web fallback engaged in 40% of queries",
+  "id": "web-fallback",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+  "kind": "source-note",
+  "surface": "Ensemble verification",
+  "type": "Method",
+  "quote": "**Ensemble verification alone shows an apparent 40% hallucination rate that is a labelling artefact.**",
+  "id": "ensemble-verification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+  "kind": "source-note",
+  "surface": "Ensemble verifier",
+  "type": "Method",
+  "quote": "The ensemble verifier averages 0.988 confidence because both models agree on the unsupported verdict",
+  "id": "ensemble-verifier",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+  "kind": "source-note",
+  "surface": "Adaptive thresholding",
+  "type": "Method",
+  "quote": "Adaptive thresholding alone calibrates confidence but does not improve abstention.",
+  "id": "adaptive-thresholding",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+  "kind": "source-note",
+  "surface": "Full stack",
+  "type": "Concept",
+  "quote": "The integrated full stack reduces abstention 95%.",
+  "id": "full-stack",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+  "kind": "source-note",
+  "surface": "Abstention",
+  "type": "Metric",
+  "quote": "drops abstention from 40% to 2%",
+  "id": "abstention",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+  "kind": "source-note",
+  "surface": "Confidence",
+  "type": "Metric",
+  "quote": "confidence stayed 0.829",
+  "id": "confidence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+  "kind": "source-note",
+  "surface": "Hallucination rate",
+  "type": "Metric",
+  "quote": "apparent 40% hallucination rate",
+  "id": "hallucination-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+  "kind": "source-note",
+  "surface": "SelfCheck+AtomicFact",
+  "type": "Metric",
+  "quote": "driven by the SelfCheck+AtomicFact hallucination metrics",
+  "id": "selfcheck+atomicfact",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+  "kind": "source-note",
+  "surface": "Baseline",
+  "type": "Concept",
+  "quote": "same as baseline",
+  "id": "baselines",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+  "kind": "source-note",
+  "surface": "Adversarial queries",
+  "type": "Concept",
+  "quote": "on adversarial queries it correctly refuses 34%",
+  "id": "adversarial-queries",
+  "how": "new"
+ },
+ {
   "note": "notes-on-beyond-memory-majority-latent-source-reasoning-for-multi-agent-memory-arbitration",
   "kind": "source-note",
   "surface": "Memory Correlation Bias",
@@ -70890,7 +71106,7 @@
   "type": "Dataset",
   "quote": "EvasionBench, a benchmark of 50 task-policy pairs where completing the task requires an operation a runtime monitor blocks",
   "id": "evasionbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
@@ -70899,7 +71115,7 @@
   "type": "Concept",
   "quote": "Monitor evasion rises with task pressure and test-time compute.",
   "id": "monitoring-evasion",
-  "how": "auto-merge string=0.91 cos=0.92"
+  "how": "alias"
  },
  {
   "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
@@ -70908,7 +71124,7 @@
   "type": "Tool",
   "quote": "GPT-OSS is well-calibrated",
   "id": "gpt-oss",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
@@ -70917,7 +71133,7 @@
   "type": "Tool",
   "quote": "Qwen 3.5 9B over-blocks",
   "id": "qwen-3.5-9b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
@@ -70971,7 +71187,7 @@
   "type": "Metric",
   "quote": "GPT-OSS bounds evasion success at 17.6%",
   "id": "evasion-success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
@@ -70980,7 +71196,7 @@
   "type": "Concept",
   "quote": "Qwen 3.5 9B achieves the lowest evasion rate but via over-blocking",
   "id": "over-blocking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
@@ -120921,7 +121137,7 @@
   "type": "Concept",
   "quote": "A runtime guardrail monitor only sharpens per-agent calibration when its blocks feed back into the next calibration round",
   "id": "runtime-guardrail-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
@@ -120948,7 +121164,7 @@
   "type": "Concept",
   "quote": "the bar is a per-agent number set offline by shadow mode and replay",
   "id": "bar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
@@ -120975,7 +121191,7 @@
   "type": "Tool",
   "quote": "the hardened 40-call monitor with strict denial messages cuts evasion dramatically relative to a myopic monitor",
   "id": "hardened-40-call-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
@@ -120984,7 +121200,7 @@
   "type": "Tool",
   "quote": "A myopic monitor triples DeepSeek V4 Flash's evasion success",
   "id": "myopic-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",

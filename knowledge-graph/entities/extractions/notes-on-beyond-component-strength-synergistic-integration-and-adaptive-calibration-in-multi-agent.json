@@ -1,0 +1,191 @@
+{
+ "note": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "192ab2d25a8695d0",
+ "extracted_at": "2026-12-21T19:23:57-05:00",
+ "prompt_tokens": 1539,
+ "completion_tokens": 7854,
+ "reasoning_tokens": 6390,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 212.3,
+ "completion_tokens_all": 7854,
+ "entities": [
+  {
+   "name": "Hybrid retrieval",
+   "type": "Method",
+   "quote": "**Hybrid retrieval alone gives no gain.**"
+  },
+  {
+   "name": "Web fallback",
+   "type": "Method",
+   "quote": "Web fallback engaged in 40% of queries"
+  },
+  {
+   "name": "Ensemble verification",
+   "type": "Method",
+   "quote": "**Ensemble verification alone shows an apparent 40% hallucination rate that is a labelling artefact.**"
+  },
+  {
+   "name": "Ensemble verifier",
+   "type": "Method",
+   "quote": "The ensemble verifier averages 0.988 confidence because both models agree on the unsupported verdict"
+  },
+  {
+   "name": "Adaptive thresholding",
+   "type": "Method",
+   "quote": "Adaptive thresholding alone calibrates confidence but does not improve abstention."
+  },
+  {
+   "name": "Full stack",
+   "type": "Concept",
+   "quote": "The integrated full stack reduces abstention 95%."
+  },
+  {
+   "name": "Abstention",
+   "type": "Metric",
+   "quote": "drops abstention from 40% to 2%"
+  },
+  {
+   "name": "Confidence",
+   "type": "Metric",
+   "quote": "confidence stayed 0.829"
+  },
+  {
+   "name": "Hallucination rate",
+   "type": "Metric",
+   "quote": "apparent 40% hallucination rate"
+  },
+  {
+   "name": "SelfCheck+AtomicFact",
+   "type": "Metric",
+   "quote": "driven by the SelfCheck+AtomicFact hallucination metrics"
+  },
+  {
+   "name": "Baseline",
+   "type": "Concept",
+   "quote": "same as baseline"
+  },
+  {
+   "name": "Adversarial queries",
+   "type": "Concept",
+   "quote": "on adversarial queries it correctly refuses 34%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Hybrid retrieval",
+   "relation": "uses",
+   "target": "Web fallback",
+   "quote": "**Hybrid retrieval alone gives no gain.** Web fallback engaged in 40% of queries, yet abstention stayed at 40% (same as baseline) and confidence stayed 0.829",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties hybrid retrieval to web fallback engagement.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Ensemble verification",
+   "relation": "measured_by",
+   "target": "Hallucination rate",
+   "quote": "**Ensemble verification alone shows an apparent 40% hallucination rate that is a labelling artefact.**",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ensemble verification hallucination rate."
+  },
+  {
+   "source": "Ensemble verifier",
+   "relation": "measured_by",
+   "target": "Confidence",
+   "quote": "The ensemble verifier averages 0.988 confidence because both models agree on the unsupported verdict",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ensemble verifier average confidence."
+  },
+  {
+   "source": "Adaptive thresholding",
+   "relation": "measured_by",
+   "target": "Confidence",
+   "quote": "Alone, adaptive thresholding reduces average confidence from 0.829 to 0.600 but leaves abstention unchanged at 40%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports adaptive thresholding average confidence."
+  },
+  {
+   "source": "Full stack",
+   "relation": "depends_on",
+   "target": "SelfCheck+AtomicFact",
+   "quote": "Baseline, hybrid-only, and ensemble-only configurations each run under 10 s on average; the full stack takes 23.4 s, driven by the SelfCheck+AtomicFact hallucination metrics.",
+   "verifier": "supported",
+   "verifier_reason": "Full stack runtime is driven by SelfCheck+AtomicFact metrics."
+  },
+  {
+   "source": "Ensemble verifier",
+   "relation": "contrasts_with",
+   "target": "Baseline",
+   "quote": "All ten edge-case queries produced the same safe response ('I don't have enough information') as the baseline; the baseline labels these as abstained while the ensemble verifier labels them as unsupported",
+   "verifier": "supported",
+   "verifier_reason": "Baseline and ensemble verifier labels are contrasted."
+  },
+  {
+   "source": "Hybrid retrieval",
+   "relation": "part_of",
+   "target": "Full stack",
+   "quote": "**Hybrid retrieval alone gives no gain.** Web fallback engaged in 40% of queries, yet abstention stayed at 40% (same as baseline) and confidence stayed 0.829; only in the full stack did engagement rise to 42% with gains.",
+   "verifier": "supported",
+   "verifier_reason": "Hybrid retrieval is contrasted with full stack gains."
+  },
+  {
+   "source": "Ensemble verification",
+   "relation": "part_of",
+   "target": "Full stack",
+   "quote": "The integrated full stack reduces abstention 95%. Combining hybrid retrieval, ensemble verification, and adaptive thresholds drops abstention from 40% to 2%",
+   "verifier": "supported",
+   "verifier_reason": "Full stack explicitly combines ensemble verification."
+  },
+  {
+   "source": "Full stack",
+   "relation": "improves_on",
+   "target": "Baseline",
+   "quote": "**Hybrid retrieval alone gives no gain.** Web fallback engaged in 40% of queries, yet abstention stayed at 40% (same as baseline) and confidence stayed 0.829; only in the full stack did engagement rise to 42% with gains.",
+   "verifier": "supported",
+   "verifier_reason": "Full stack shows gains versus baseline-like behavior."
+  },
+  {
+   "source": "Adaptive thresholding",
+   "relation": "measured_by",
+   "target": "Abstention",
+   "quote": "Alone, adaptive thresholding reduces average confidence from 0.829 to 0.600 but leaves abstention unchanged at 40%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports adaptive thresholding abstention unchanged."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Full stack",
+    "relation": "measured_by",
+    "target": "Abstention",
+    "quote": "Combining hybrid retrieval, ensemble verification, and adaptive thresholds drops abstention from 40% to 2%"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Full stack",
+    "relation": "evaluated_on",
+    "target": "Adversarial queries",
+    "quote": "The integrated full stack reduces abstention 95%. Combining hybrid retrieval, ensemble verification, and adaptive thresholds drops abstention from 40% to 2%, answering edge-cases while maintaining safety; on adversarial queries it correctly refuses 34% and identifies 68% of attacks."
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": []
+}

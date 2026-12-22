@@ -1,0 +1,70 @@
+{
+ "note": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1098,
+ "completion_tokens": 1585,
+ "reasoning_tokens": 1291,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 45.5,
+ "completion_tokens_all": 1585,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OR rule",
+   "relation": "measured_by",
+   "target": "Recall",
+   "verdict": "wrong_direction",
+   "reason": "Quote says Recall is tuned on the OR rule, not OR rule measured by Recall."
+  },
+  {
+   "id": 1,
+   "source": "OR rule",
+   "relation": "contrasts_with",
+   "target": "pooled lift",
+   "verdict": "supported",
+   "reason": "Quote grades OR rule rather than pooled lift, setting them as alternatives."
+  },
+  {
+   "id": 2,
+   "source": "Recall",
+   "relation": "contrasts_with",
+   "target": "soundness of the union",
+   "verdict": "supported",
+   "reason": "Quote contrasts Recall tuned on OR rule with not soundness of the union."
+  },
+  {
+   "id": 3,
+   "source": "baseline verifier",
+   "relation": "contrasts_with",
+   "target": "ensemble verifier",
+   "verdict": "supported",
+   "reason": "Baseline and ensemble verifiers give different labels to same response."
+  },
+  {
+   "id": 4,
+   "source": "labelling artefact",
+   "relation": "contrasts_with",
+   "target": "fabricated content",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts labelling artefact with fabricated content."
+  },
+  {
+   "id": 5,
+   "source": "query-adaptive thresholds",
+   "relation": "measured_by",
+   "target": "confidence",
+   "verdict": "wrong_type",
+   "reason": "Quote says thresholds temper confidence, not that thresholds are measured by confidence."
+  },
+  {
+   "id": 6,
+   "source": "integrated full stack",
+   "relation": "measured_by",
+   "target": "abstention",
+   "verdict": "supported",
+   "reason": "Quote reports stack reducing abstention from 40% to 2%."
+  }
+ ]
+}
