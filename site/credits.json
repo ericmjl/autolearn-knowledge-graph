@@ -1049,6 +1049,13 @@
   "publication": "arXiv",
   "date": "2026-08-22"
  },
+ "closing-the-audit-gap-in-human-to-agent-delegation": {
+  "title": "Closing the Audit Gap in Human-to-Agent Delegation",
+  "url": "https://auth0.com/blog/closing-audit-gap-human-to-agent-delegation/",
+  "authors": "Vivek Kumar Maskara",
+  "publication": "Auth0 - Blog",
+  "date": "2026-07-13"
+ },
  "closing-the-loop-production-drift-detection-for-llm-evals": {
   "title": "Closing the Loop: Production Drift Detection for LLM Evals",
   "url": "https://aitechconnect.in/tips/production-drift-detection-llm-evals",
