@@ -727,6 +727,13 @@
   "publication": "Sarkar-Dipankar (Research Github Org)",
   "date": "2026-10-07"
  },
+ "benchmarking-llm-as-a-judge-for-long-form-output-evaluation": {
+  "title": "Benchmarking LLM-as-a-Judge for Long-Form Output Evaluation",
+  "url": "https://arxiv.org/html/2606.01629",
+  "authors": "Affiliation Department, Technology, Tsinghua University Affiliation Quancheng Laboratory",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code": {
   "title": "Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories",
   "url": "https://arxiv.org/html/2503.03586",
