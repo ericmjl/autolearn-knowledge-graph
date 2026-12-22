@@ -39909,6 +39909,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/retention-degrades-as-the-supplied-harness-grows.md"
+    },
+    {
+      "id": "raw-append-only-merkle-trees-for-agent-audit-trails",
+      "type": "RawArticle",
+      "label": "append-only merkle trees for agent audit trails",
+      "title": "append-only merkle trees for agent audit trails",
+      "url": "https://dev.to/t49qnsx7qtkpanks/append-only-merkle-trees-for-agent-audit-trails-5fbb",
+      "hash_sha256": "a4a6e4203421ac24",
+      "fetched_at": "2026-12-22T17:04:59Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/append-only-merkle-trees-for-agent-audit-trails.md",
+      "created_at": "2026-12-22T17:20:17Z"
+    },
+    {
+      "id": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+      "type": "SourceNote",
+      "label": "Notes on: append-only merkle trees for agent audit trails",
+      "title": "Notes on: append-only merkle trees for agent audit trails",
+      "raw": "append-only-merkle-trees-for-agent-audit-trails",
+      "url": "https://dev.to/t49qnsx7qtkpanks/append-only-merkle-trees-for-agent-audit-trails-5fbb",
+      "created_at": "2026-12-22T17:05:58Z",
+      "updated_at": "2026-12-22T17:05:58Z",
+      "path": "source-notes/notes-on-append-only-merkle-trees-for-agent-audit-trails.md"
+    },
+    {
+      "id": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+      "type": "EvergreenNote",
+      "label": "An agent's audit chain must be append-only, hash-chained, and agent-unreachable",
+      "title": "An agent's audit chain must be append-only, hash-chained, and agent-unreachable",
+      "slug": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+      "inputs": [
+        "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+        "reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log"
+      ],
+      "provenance_urls": [
+        "https://dev.to/t49qnsx7qtkpanks/append-only-merkle-trees-for-agent-audit-trails-5fbb",
+        "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+        "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-22T17:16:35Z",
+      "updated_at": "2026-12-22T17:16:35Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable.md"
     }
   ],
   "edges": [
@@ -61055,6 +61105,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
+      "target": "frontier-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+      "target": "frontier-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work",
+      "target": "frontier-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+      "target": "frontier-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+      "target": "frontier-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+      "target": "frontier-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
+      "target": "frontier-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retention-degrades-as-the-supplied-harness-grows",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retention-degrades-as-the-supplied-harness-grows",
+      "target": "frontier-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -61468,6 +61595,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
       "target": "raw-anthropic-says-cache-misses-are-production-incidents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+      "target": "raw-append-only-merkle-trees-for-agent-audit-trails"
     },
     {
       "type": "SUMMARIZES",
@@ -66024,6 +66156,16 @@
       "type": "SYNTHESIZES",
       "source": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
       "target": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+      "target": "notes-on-append-only-merkle-trees-for-agent-audit-trails"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+      "target": "reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log"
     },
     {
       "type": "SYNTHESIZES",
@@ -73924,78 +74066,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
-      "target": "frontier-agents",
+      "source": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
-      "target": "harness-evolution",
+      "source": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+      "target": "agent-never",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
-      "target": "frontier-agents",
+      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+      "target": "every-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
-      "target": "token-usage",
+      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work",
-      "target": "frontier-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
-      "target": "frontier-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
-      "target": "frontier-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
-      "target": "frontier-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
-      "target": "frontier-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "retention-degrades-as-the-supplied-harness-grows",
-      "target": "harness-itself",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "retention-degrades-as-the-supplied-harness-grows",
-      "target": "frontier-agents",
+      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

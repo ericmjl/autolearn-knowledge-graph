@@ -234,6 +234,7 @@
 - [[measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy|Measure monitor evasion on a held-out monitor, not the proxy]]
 - [[opacity-is-not-security-shared-family-keys-leak-reasoning-blocks|Opacity is not security: shared-family keys leak reasoning blocks]]
 - [[perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits|Perturbation triples let stealthy attacks degrade KG-RAG by minimal edits]]
+- [[an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable|An agent's audit chain must be append-only, hash-chained, and agent-unreachable]]
 
 ## Open questions
 
