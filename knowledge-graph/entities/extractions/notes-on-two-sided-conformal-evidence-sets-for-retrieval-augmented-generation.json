@@ -1,0 +1,178 @@
+{
+ "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b1ff6cf9007c707e",
+ "extracted_at": "2026-12-22T01:25:36-05:00",
+ "prompt_tokens": 2124,
+ "completion_tokens": 4610,
+ "reasoning_tokens": 3303,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 433.2,
+ "completion_tokens_all": 16610,
+ "entities": [
+  {
+   "name": "Conformal Evidence Sets (CES)",
+   "type": "Method",
+   "quote": "The paper introduces Conformal Evidence Sets (CES), a two-sided claim-level grounding framework for RAG"
+  },
+  {
+   "name": "VitaminC",
+   "type": "Dataset",
+   "quote": "On VitaminC, coverage tracks nominal without test exposure."
+  },
+  {
+   "name": "FEVER",
+   "type": "Dataset",
+   "quote": "Distribution shift degrades coverage; group-stratified recalibration helps the support side. Transfer to FEVER under-covers both sides"
+  },
+  {
+   "name": "BM25",
+   "type": "Method",
+   "quote": "with BM25 top-8 retrieval and Qwen2.5-7B-Instruct decomposition"
+  },
+  {
+   "name": "Qwen2.5-7B-Instruct",
+   "type": "Tool",
+   "quote": "with BM25 top-8 retrieval and Qwen2.5-7B-Instruct decomposition"
+  },
+  {
+   "name": "roberta-large-mnli",
+   "type": "Tool",
+   "quote": "Under a weaker roberta-large-mnli scorer"
+  },
+  {
+   "name": "coverage",
+   "type": "Metric",
+   "quote": "coverage tracks nominal without test exposure"
+  },
+  {
+   "name": "verdict accuracy",
+   "type": "Metric",
+   "quote": "verdict accuracy falls from 0.898 to 0.516"
+  },
+  {
+   "name": "Split-conformal thresholds",
+   "type": "Method",
+   "quote": "Split-conformal thresholds tau per side give finite-sample inclusion coverage"
+  },
+  {
+   "name": "Group-stratified recalibration",
+   "type": "Method",
+   "quote": "Group-stratified recalibration by first letter of the Wikipedia page name"
+  },
+  {
+   "name": "fixed threshold",
+   "type": "Method",
+   "quote": "CES matches a test-tuned fixed threshold's coverage-size frontier."
+  },
+  {
+   "name": "labeled calibration draw",
+   "type": "Concept",
+   "quote": "CES requires a labeled calibration draw from the deployment distribution"
+  }
+ ],
+ "relations": [
+  {
+   "source": "VitaminC",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "On VitaminC, coverage tracks nominal without test exposure.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports coverage on VitaminC, so VitaminC is measured by coverage."
+  },
+  {
+   "source": "roberta-large-mnli",
+   "relation": "measured_by",
+   "target": "verdict accuracy",
+   "quote": "Under a weaker roberta-large-mnli scorer, support coverage stays within 1.4-3.1 points of nominal (0.936, 0.877, 0.769) but sets grow (6.71 vs 3.26 passages) and verdict accuracy falls from 0.898 to 0.516",
+   "verifier": "supported",
+   "verifier_reason": "Quote uses verdict accuracy to characterize the roberta-large-mnli scorer."
+  },
+  {
+   "source": "Group-stratified recalibration",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "Group-stratified recalibration by first letter of the Wikipedia page name, with per-group thresholds when at least 30 calibration examples are available, recovers near-nominal support coverage at alpha=0.05",
+   "verifier": "supported",
+   "verifier_reason": "Quote says recalibration recovers near-nominal support coverage, i.e. is measured by coverage."
+  },
+  {
+   "source": "FEVER",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "Distribution shift degrades coverage; group-stratified recalibration helps the support side. Transfer to FEVER under-covers both sides",
+   "verifier": "supported",
+   "verifier_reason": "Quote says transfer to FEVER under-covers both sides, i.e. FEVER is measured by coverage."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Conformal Evidence Sets (CES)",
+    "relation": "uses",
+    "target": "Split-conformal thresholds",
+    "quote": "CES calibrates support and refutation evidence sets separately. Split-conformal thresholds tau per side give finite-sample inclusion coverage"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Conformal Evidence Sets (CES)",
+    "relation": "measured_by",
+    "target": "coverage",
+    "quote": "CES calibrates support and refutation evidence sets separately. Split-conformal thresholds tau per side give finite-sample inclusion coverage"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Conformal Evidence Sets (CES)",
+    "relation": "contrasts_with",
+    "target": "fixed threshold",
+    "quote": "CES achieves this with one calibration draw and a pointwise finite-sample guarantee, while the fixed threshold is an oracle constructed by sweeping theta against evaluation data."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Conformal Evidence Sets (CES)",
+    "relation": "depends_on",
+    "target": "labeled calibration draw",
+    "quote": "CES requires a labeled calibration draw from the deployment distribution"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "BM25",
+   "relation": "evaluated_on",
+   "target": "VitaminC",
+   "quote": "On 60 VitaminC validation claims rephrased as questions with BM25 top-8 retrieval",
+   "verifier": "co_mention",
+   "verifier_reason": "BM25 retrieval is mentioned alongside VitaminC claims, but no evaluation of BM25 on VitaminC is asserted."
+  },
+  {
+   "source": "Qwen2.5-7B-Instruct",
+   "relation": "evaluated_on",
+   "target": "VitaminC",
+   "quote": "On 60 VitaminC validation claims rephrased as questions with BM25 top-8 retrieval and Qwen2.5-7B-Instruct decomposition",
+   "verifier": "co_mention",
+   "verifier_reason": "Qwen2.5-7B-Instruct decomposition is mentioned with VitaminC claims, not as evaluated on it."
+  }
+ ]
+}

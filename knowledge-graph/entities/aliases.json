@@ -1465,7 +1465,9 @@
   "fixed-thresholds": {
    "name": "fixed thresholds",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "fixed threshold"
+   ],
    "status": "auto"
   },
   "proactive-selective-compaction": {
@@ -41453,7 +41455,9 @@
   "qwen2.5-1.5b-instruct": {
    "name": "Qwen2.5-1.5B-Instruct",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Qwen2.5-7B-Instruct"
+   ],
    "status": "auto"
   },
   "lora-evasion-attack": {
@@ -54798,6 +54802,72 @@
   },
   "over-confidence": {
    "name": "over-confidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-labeling": {
+   "name": "re-labeling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conformal-evidence-sets": {
+   "name": "Conformal Evidence Sets",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "roberta-large-mnli": {
+   "name": "roberta-large-mnli",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "support-coverage": {
+   "name": "support coverage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verdict-accuracy": {
+   "name": "verdict accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "group-stratified-recalibration": {
+   "name": "group-stratified recalibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "existential-inclusion": {
+   "name": "existential inclusion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "universal-inclusion": {
+   "name": "universal inclusion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vitaminc": {
+   "name": "VitaminC",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "split-conformal-thresholds": {
+   "name": "Split-conformal thresholds",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "labeled-calibration-draw": {
+   "name": "labeled calibration draw",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -83156,6 +83226,36 @@
    "string": 0.828,
    "cosine": 0.779,
    "note": "notes-on-staged-judging",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-labeling",
+   "b": "re-baselining",
+   "b_id": "re-baselining",
+   "string": 0.75,
+   "cosine": 0.78,
+   "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "roberta-large-mnli",
+   "b": "DeBERTa-large-MNLI",
+   "b_id": "deberta-large-mnli",
+   "string": 0.889,
+   "cosine": 0.75,
+   "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "verdict accuracy",
+   "b": "covered accuracy",
+   "b_id": "covered-accuracy",
+   "string": 0.812,
+   "cosine": 0.718,
+   "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,154 @@
+{
+ "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "702ea2572838e451",
+ "extracted_at": "2026-12-22T01:26:19-05:00",
+ "prompt_tokens": 1575,
+ "completion_tokens": 5905,
+ "reasoning_tokens": 4767,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 475.6,
+ "completion_tokens_all": 17905,
+ "entities": [
+  {
+   "name": "Distribution shift",
+   "type": "Concept",
+   "quote": "Distribution shift after a bulk corpus import forces recalibration of the evidence gates, not a re-labeling project."
+  },
+  {
+   "name": "Recalibration",
+   "type": "Method",
+   "quote": "Recalibration is a quantile computation on the existing labeled evidence, not a re-label of the corpus."
+  },
+  {
+   "name": "re-labeling",
+   "type": "Concept",
+   "quote": "Distribution shift after a bulk corpus import forces recalibration of the evidence gates, not a re-labeling project."
+  },
+  {
+   "name": "Conformal Evidence Sets",
+   "type": "Paper",
+   "quote": "In the Conformal Evidence Sets source, calibrated inclusion degrades under transfer"
+  },
+  {
+   "name": "FEVER",
+   "type": "Dataset",
+   "quote": "on the FEVER side both sets under-cover"
+  },
+  {
+   "name": "roberta-large-mnli",
+   "type": "Tool",
+   "quote": "a weaker roberta-large-mnli scorer keeps support coverage"
+  },
+  {
+   "name": "support coverage",
+   "type": "Metric",
+   "quote": "keeps support coverage within 1.4 to 3.1 points of nominal"
+  },
+  {
+   "name": "verdict accuracy",
+   "type": "Metric",
+   "quote": "drops verdict accuracy from 0.898 to 0.516"
+  },
+  {
+   "name": "group-stratified recalibration",
+   "type": "Method",
+   "quote": "group-stratified recalibration by page-name cluster"
+  },
+  {
+   "name": "exchangeability",
+   "type": "Concept",
+   "quote": "Exchangeability stays a prerequisite"
+  },
+  {
+   "name": "existential inclusion",
+   "type": "Concept",
+   "quote": "existential inclusion suits triage of one trustworthy passage"
+  },
+  {
+   "name": "universal inclusion",
+   "type": "Concept",
+   "quote": "universal inclusion suits audit and citation rendering"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Conformal Evidence Sets",
+   "relation": "evaluated_on",
+   "target": "FEVER",
+   "quote": "In the Conformal Evidence Sets source, calibrated inclusion degrades under transfer: on the FEVER side both sets under-cover",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Conformal Evidence Sets on the FEVER side and reports under-coverage."
+  },
+  {
+   "source": "group-stratified recalibration",
+   "relation": "measured_by",
+   "target": "support coverage",
+   "quote": "group-stratified recalibration by page-name cluster, with per-group support thresholds when at least 30 calibration examples are available, recovers near-nominal support coverage at alpha = 0.05",
+   "verifier": "supported",
+   "verifier_reason": "Quote says recalibration recovers near-nominal support coverage."
+  },
+  {
+   "source": "roberta-large-mnli",
+   "relation": "measured_by",
+   "target": "verdict accuracy",
+   "quote": "a weaker roberta-large-mnli scorer keeps support coverage within 1.4 to 3.1 points of nominal but inflates sets past 6.7 passages and drops verdict accuracy from 0.898 to 0.516",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports roberta-large-mnli dropping verdict accuracy."
+  },
+  {
+   "source": "existential inclusion",
+   "relation": "contrasts_with",
+   "target": "universal inclusion",
+   "quote": "existential inclusion suits triage of one trustworthy passage, while universal inclusion suits audit and citation rendering",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts existential and universal inclusion uses with while."
+  },
+  {
+   "source": "Recalibration",
+   "relation": "contrasts_with",
+   "target": "re-labeling",
+   "quote": "Distribution shift after a bulk corpus import forces recalibration of the evidence gates, not a re-labeling project.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts recalibration with re-labeling."
+  },
+  {
+   "source": "group-stratified recalibration",
+   "relation": "part_of",
+   "target": "Recalibration",
+   "quote": "group-stratified recalibration by page-name cluster",
+   "verifier": "supported",
+   "verifier_reason": "Phrase names group-stratified recalibration as a recalibration variant."
+  },
+  {
+   "source": "Conformal Evidence Sets",
+   "relation": "uses",
+   "target": "group-stratified recalibration",
+   "quote": "In the Conformal Evidence Sets source, group-stratified recalibration by page-name cluster",
+   "verifier": "supported",
+   "verifier_reason": "Quote places group-stratified recalibration within the Conformal Evidence Sets source.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Recalibration",
+   "relation": "measured_by",
+   "target": "support coverage",
+   "quote": "group-stratified recalibration by page-name cluster, with per-group support thresholds when at least 30 calibration examples are available, recovers near-nominal support coverage at alpha = 0.05",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties recalibration to recovery of support coverage."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

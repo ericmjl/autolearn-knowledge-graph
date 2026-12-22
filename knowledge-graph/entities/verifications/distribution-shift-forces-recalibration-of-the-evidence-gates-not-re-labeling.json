@@ -1,0 +1,78 @@
+{
+ "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1223,
+ "completion_tokens": 1414,
+ "reasoning_tokens": 1101,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.2,
+ "completion_tokens_all": 1414,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Conformal Evidence Sets",
+   "relation": "evaluated_on",
+   "target": "FEVER",
+   "verdict": "supported",
+   "reason": "Quote places Conformal Evidence Sets on the FEVER side and reports under-coverage."
+  },
+  {
+   "id": 1,
+   "source": "group-stratified recalibration",
+   "relation": "measured_by",
+   "target": "support coverage",
+   "verdict": "supported",
+   "reason": "Quote says recalibration recovers near-nominal support coverage."
+  },
+  {
+   "id": 2,
+   "source": "roberta-large-mnli",
+   "relation": "measured_by",
+   "target": "verdict accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports roberta-large-mnli dropping verdict accuracy."
+  },
+  {
+   "id": 3,
+   "source": "existential inclusion",
+   "relation": "contrasts_with",
+   "target": "universal inclusion",
+   "verdict": "supported",
+   "reason": "Quote contrasts existential and universal inclusion uses with while."
+  },
+  {
+   "id": 4,
+   "source": "Recalibration",
+   "relation": "contrasts_with",
+   "target": "re-labeling",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts recalibration with re-labeling."
+  },
+  {
+   "id": 5,
+   "source": "group-stratified recalibration",
+   "relation": "part_of",
+   "target": "Recalibration",
+   "verdict": "supported",
+   "reason": "Phrase names group-stratified recalibration as a recalibration variant."
+  },
+  {
+   "id": 6,
+   "source": "Conformal Evidence Sets",
+   "relation": "uses",
+   "target": "group-stratified recalibration",
+   "verdict": "supported",
+   "reason": "Quote places group-stratified recalibration within the Conformal Evidence Sets source."
+  },
+  {
+   "id": 7,
+   "source": "Recalibration",
+   "relation": "measured_by",
+   "target": "support coverage",
+   "verdict": "supported",
+   "reason": "Quote ties recalibration to recovery of support coverage."
+  }
+ ]
+}

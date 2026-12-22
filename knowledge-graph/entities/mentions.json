@@ -19926,6 +19926,114 @@
   "how": "alias"
  },
  {
+  "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+  "kind": "evergreen",
+  "surface": "Distribution shift",
+  "type": "Concept",
+  "quote": "Distribution shift after a bulk corpus import forces recalibration of the evidence gates, not a re-labeling project.",
+  "id": "distribution-shift",
+  "how": "alias"
+ },
+ {
+  "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+  "kind": "evergreen",
+  "surface": "Recalibration",
+  "type": "Method",
+  "quote": "Recalibration is a quantile computation on the existing labeled evidence, not a re-label of the corpus.",
+  "id": "recalibration",
+  "how": "alias"
+ },
+ {
+  "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+  "kind": "evergreen",
+  "surface": "re-labeling",
+  "type": "Concept",
+  "quote": "Distribution shift after a bulk corpus import forces recalibration of the evidence gates, not a re-labeling project.",
+  "id": "re-labeling",
+  "how": "new"
+ },
+ {
+  "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+  "kind": "evergreen",
+  "surface": "Conformal Evidence Sets",
+  "type": "Paper",
+  "quote": "In the Conformal Evidence Sets source, calibrated inclusion degrades under transfer",
+  "id": "conformal-evidence-sets",
+  "how": "new"
+ },
+ {
+  "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+  "kind": "evergreen",
+  "surface": "FEVER",
+  "type": "Dataset",
+  "quote": "on the FEVER side both sets under-cover",
+  "id": "fever",
+  "how": "alias"
+ },
+ {
+  "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+  "kind": "evergreen",
+  "surface": "roberta-large-mnli",
+  "type": "Tool",
+  "quote": "a weaker roberta-large-mnli scorer keeps support coverage",
+  "id": "roberta-large-mnli",
+  "how": "new"
+ },
+ {
+  "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+  "kind": "evergreen",
+  "surface": "support coverage",
+  "type": "Metric",
+  "quote": "keeps support coverage within 1.4 to 3.1 points of nominal",
+  "id": "support-coverage",
+  "how": "new"
+ },
+ {
+  "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+  "kind": "evergreen",
+  "surface": "verdict accuracy",
+  "type": "Metric",
+  "quote": "drops verdict accuracy from 0.898 to 0.516",
+  "id": "verdict-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+  "kind": "evergreen",
+  "surface": "group-stratified recalibration",
+  "type": "Method",
+  "quote": "group-stratified recalibration by page-name cluster",
+  "id": "group-stratified-recalibration",
+  "how": "new"
+ },
+ {
+  "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+  "kind": "evergreen",
+  "surface": "exchangeability",
+  "type": "Concept",
+  "quote": "Exchangeability stays a prerequisite",
+  "id": "exchangeability",
+  "how": "alias"
+ },
+ {
+  "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+  "kind": "evergreen",
+  "surface": "existential inclusion",
+  "type": "Concept",
+  "quote": "existential inclusion suits triage of one trustworthy passage",
+  "id": "existential-inclusion",
+  "how": "new"
+ },
+ {
+  "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+  "kind": "evergreen",
+  "surface": "universal inclusion",
+  "type": "Concept",
+  "quote": "universal inclusion suits audit and citation rendering",
+  "id": "universal-inclusion",
+  "how": "new"
+ },
+ {
   "note": "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
   "kind": "evergreen",
   "surface": "FoT",
@@ -21525,7 +21633,7 @@
   "type": "Concept",
   "quote": "An escalation band should be derived from the disagreement tolerance the team fixes, not tuned by hand.",
   "id": "disagreement-tolerance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
@@ -21570,7 +21678,7 @@
   "type": "Dataset",
   "quote": "On ChatArena, human agreement exceeded 80% at 79.1% coverage",
   "id": "chatarena",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
@@ -21597,7 +21705,7 @@
   "type": "Method",
   "quote": "Simulated Annotators prompt the judge several times, each time with few-shot examples from a different real annotator, and use their agreement as the confidence, halving expected calibration error for GPT-4.",
   "id": "simulated-annotators",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-bands-must-report-risk-coverage-segment-by-consequence-and-re-derive-on-change",
@@ -95154,7 +95262,7 @@
   "type": "Concept",
   "quote": "Notes on: Staged Judging",
   "id": "staged-judging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-staged-judging",
@@ -95163,7 +95271,7 @@
   "type": "Concept",
   "quote": "Staged judging applies cascade architecture to relevance evaluation rather than retrieval",
   "id": "cascade-architecture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-staged-judging",
@@ -95181,7 +95289,7 @@
   "type": "Person",
   "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)",
   "id": "jaehun-jung",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-staged-judging",
@@ -95190,7 +95298,7 @@
   "type": "Person",
   "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)",
   "id": "faeze-brahman",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-staged-judging",
@@ -95199,7 +95307,7 @@
   "type": "Person",
   "quote": "Jaehun Jung, Faeze Brahman, and Yejin Choi's Trust or Escalate (ICLR 2025)",
   "id": "yejin-choi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-staged-judging",
@@ -95244,7 +95352,7 @@
   "type": "Tool",
   "quote": "only disagreement or low confidence escalates to an expensive LLM judge",
   "id": "expensive-llm-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-staged-judging",
@@ -95271,7 +95379,7 @@
   "type": "Tool",
   "quote": "quantized bi-encoder models score the survivors at CPU speed",
   "id": "quantized-bi-encoder-models",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-staged-judging",
@@ -95280,7 +95388,7 @@
   "type": "Tool",
   "quote": "LLM judgments become training data for a distilled student model",
   "id": "distilled-student-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-staged-judging",
@@ -95289,7 +95397,7 @@
   "type": "Concept",
   "quote": "Behavioral signals remove the overwhelming majority of the problem space before any model runs",
   "id": "behavioral-signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-staged-judging",
@@ -95307,7 +95415,7 @@
   "type": "Concept",
   "quote": "LLM judgments become training data for a distilled student model",
   "id": "llm-judgments",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-staged-judging",
@@ -95361,7 +95469,7 @@
   "type": "Paper",
   "quote": "The Jev GEPA study shows the band table matters more than the F1 headline.",
   "id": "jev-gepa-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-staged-judging",
@@ -95370,7 +95478,7 @@
   "type": "Method",
   "quote": "The ICLR 2025 method sharpens the caveat that each stage needs its own calibration",
   "id": "iclr-2025-method",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-staged-judging",
@@ -95388,7 +95496,7 @@
   "type": "Concept",
   "quote": "Simulated Annotators fix over-confidence",
   "id": "over-confidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-staged-judging",
@@ -103300,6 +103408,114 @@
   "quote": "Mocked replay must validate the query, not just return old answers.",
   "id": "mocked-replay",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "Conformal Evidence Sets (CES)",
+  "type": "Method",
+  "quote": "The paper introduces Conformal Evidence Sets (CES), a two-sided claim-level grounding framework for RAG",
+  "id": "conformal-evidence-sets",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "VitaminC",
+  "type": "Dataset",
+  "quote": "On VitaminC, coverage tracks nominal without test exposure.",
+  "id": "vitaminc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "FEVER",
+  "type": "Dataset",
+  "quote": "Distribution shift degrades coverage; group-stratified recalibration helps the support side. Transfer to FEVER under-covers both sides",
+  "id": "fever",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "BM25",
+  "type": "Method",
+  "quote": "with BM25 top-8 retrieval and Qwen2.5-7B-Instruct decomposition",
+  "id": "bm25",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "Qwen2.5-7B-Instruct",
+  "type": "Tool",
+  "quote": "with BM25 top-8 retrieval and Qwen2.5-7B-Instruct decomposition",
+  "id": "qwen2.5-1.5b-instruct",
+  "how": "auto-merge string=0.90 cos=0.95"
+ },
+ {
+  "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "roberta-large-mnli",
+  "type": "Tool",
+  "quote": "Under a weaker roberta-large-mnli scorer",
+  "id": "roberta-large-mnli",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "coverage tracks nominal without test exposure",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "verdict accuracy",
+  "type": "Metric",
+  "quote": "verdict accuracy falls from 0.898 to 0.516",
+  "id": "verdict-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "Split-conformal thresholds",
+  "type": "Method",
+  "quote": "Split-conformal thresholds tau per side give finite-sample inclusion coverage",
+  "id": "split-conformal-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "Group-stratified recalibration",
+  "type": "Method",
+  "quote": "Group-stratified recalibration by first letter of the Wikipedia page name",
+  "id": "group-stratified-recalibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "fixed threshold",
+  "type": "Method",
+  "quote": "CES matches a test-tuned fixed threshold's coverage-size frontier.",
+  "id": "fixed-thresholds",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+  "kind": "source-note",
+  "surface": "labeled calibration draw",
+  "type": "Concept",
+  "quote": "CES requires a labeled calibration draw from the deployment distribution",
+  "id": "labeled-calibration-draw",
+  "how": "new"
  },
  {
   "note": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
