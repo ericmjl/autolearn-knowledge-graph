@@ -2057,6 +2057,13 @@
   "publication": "arXiv",
   "date": "2023-03-30"
  },
+ "how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic": {
+  "title": "How to Decide Whether Your Enterprise AI Workflow Needs an Agent or a Deterministic Pipeline",
+  "url": "https://dev.to/olivia-white/how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic-pipeline-4hec",
+  "authors": "Nancy B Douglas",
+  "publication": "DEV Community",
+  "date": "2026-10-22"
+ },
  "how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless": {
   "title": "How to Detect Evaluation Drift in LLM Test Suites Before Your Scores Become Meaningless",
   "url": "https://aitestingreviews.com/how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless/",
