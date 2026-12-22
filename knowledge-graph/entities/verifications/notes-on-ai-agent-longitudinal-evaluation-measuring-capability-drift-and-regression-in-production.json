@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1219,
+ "completion_tokens": 1862,
+ "reasoning_tokens": 1609,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 55.2,
+ "completion_tokens_all": 1862,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote documents GPT-4 accuracy dropping, i.e. GPT-4 measured by accuracy."
+  },
+  {
+   "id": 1,
+   "source": "prompt regression",
+   "relation": "contrasts_with",
+   "target": "prompt drift",
+   "verdict": "supported",
+   "reason": "Quote explicitly says prompt regression is distinct from prompt drift."
+  },
+  {
+   "id": 2,
+   "source": "prompt regression",
+   "relation": "uses",
+   "target": "CI gate",
+   "verdict": "co_mention",
+   "reason": "CI gate is used to detect regression; regression does not itself employ it."
+  },
+  {
+   "id": 3,
+   "source": "three-trigger cadence",
+   "relation": "part_of",
+   "target": "four-layer evaluation stack",
+   "verdict": "supported",
+   "reason": "Three-trigger cadence is listed as one component of the four-layer stack."
+  },
+  {
+   "id": 4,
+   "source": "feedback loops",
+   "relation": "part_of",
+   "target": "four-layer evaluation stack",
+   "verdict": "co_mention",
+   "reason": "Feedback loops appear inside production monitoring, not as a separate stack layer."
+  },
+  {
+   "id": 5,
+   "source": "LLM-as-judge",
+   "relation": "part_of",
+   "target": "four-layer evaluation stack",
+   "verdict": "supported",
+   "reason": "LLM-as-judge calibration is listed as one of the four stack components."
+  }
+ ]
+}

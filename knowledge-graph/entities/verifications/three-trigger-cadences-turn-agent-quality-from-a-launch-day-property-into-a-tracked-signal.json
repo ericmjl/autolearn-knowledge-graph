@@ -1,0 +1,62 @@
+{
+ "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1133,
+ "completion_tokens": 759,
+ "reasoning_tokens": 520,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.7,
+ "completion_tokens_all": 759,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "commit-triggered suites",
+   "relation": "part_of",
+   "target": "three trigger layers",
+   "verdict": "supported",
+   "reason": "Quote lists commit-triggered suites as one of the three trigger layers."
+  },
+  {
+   "id": 1,
+   "source": "schedule-triggered runs",
+   "relation": "part_of",
+   "target": "three trigger layers",
+   "verdict": "supported",
+   "reason": "Quote lists schedule-triggered runs as one of the three trigger layers."
+  },
+  {
+   "id": 2,
+   "source": "event-triggered runs",
+   "relation": "part_of",
+   "target": "three trigger layers",
+   "verdict": "supported",
+   "reason": "Quote lists event-triggered runs as one of the three trigger layers."
+  },
+  {
+   "id": 3,
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "Spearman correlation",
+   "verdict": "supported",
+   "reason": "Quote states the LLM judge standard is Spearman correlation with humans."
+  },
+  {
+   "id": 4,
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-4 accuracy falling over time."
+  },
+  {
+   "id": 5,
+   "source": "pass@1",
+   "relation": "contrasts_with",
+   "target": "pass^3",
+   "verdict": "supported",
+   "reason": "Quote contrasts stable pass@1 with falling pass^3."
+  }
+ ]
+}

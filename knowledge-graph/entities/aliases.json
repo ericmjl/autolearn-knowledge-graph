@@ -850,7 +850,9 @@
   "feedback-loop": {
    "name": "feedback loop",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "feedback loops"
+   ],
    "status": "auto"
   },
   "supervision-paradox": {
@@ -1556,7 +1558,9 @@
   "human-override-rate": {
    "name": "human override rate",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "human-override rate"
+   ],
    "status": "auto"
   },
   "two-proportion-z-test": {
@@ -52111,7 +52115,9 @@
   "prompt-regressions": {
    "name": "prompt regressions",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "prompt regression"
+   ],
    "status": "auto"
   },
   "model-update": {
@@ -55670,6 +55676,54 @@
   },
   "reindexing-strategy": {
    "name": "reindexing strategy",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-agent-longitudinal-evaluation": {
+   "name": "AI Agent Longitudinal Evaluation",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-layer-evaluation-stack": {
+   "name": "four-layer evaluation stack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-trigger-cadence": {
+   "name": "three-trigger cadence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-quality": {
+   "name": "Agent quality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-trigger-layers": {
+   "name": "three trigger layers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "commit-triggered-suites": {
+   "name": "commit-triggered suites",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "schedule-triggered-runs": {
+   "name": "schedule-triggered runs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "event-triggered-runs": {
+   "name": "event-triggered runs",
    "type": "Method",
    "aliases": [],
    "status": "auto"
@@ -84718,6 +84772,36 @@
    "string": 0.875,
    "cosine": 0.837,
    "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "four-layer evaluation stack",
+   "b": "LLM evaluation stack",
+   "b_id": "llm-evaluation-stack",
+   "string": 0.766,
+   "cosine": 0.766,
+   "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "three trigger layers",
+   "b": "three-trigger cadence",
+   "b_id": "three-trigger-cadence",
+   "string": 0.8,
+   "cosine": 0.814,
+   "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "event-triggered runs",
+   "b": "schedule-triggered runs",
+   "b_id": "schedule-triggered-runs",
+   "string": 0.78,
+   "cosine": 0.892,
+   "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

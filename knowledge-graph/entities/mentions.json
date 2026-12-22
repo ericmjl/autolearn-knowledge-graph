@@ -28923,7 +28923,7 @@
   "type": "Concept",
   "quote": "drift arrives as content drift (source documents change while stored embeddings still reflect the old versions)",
   "id": "content-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
@@ -28941,7 +28941,7 @@
   "type": "Concept",
   "quote": "The freshness rails are indexed_at, source_last_modified, ttl_days, content_hash, and embedding_model_version in every chunk",
   "id": "freshness-rails",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
@@ -28977,7 +28977,7 @@
   "type": "Method",
   "quote": "wire the weekly hash comparison into the freshness gate",
   "id": "weekly-hash-comparison",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
@@ -28986,7 +28986,7 @@
   "type": "Concept",
   "quote": "wire the weekly hash comparison into the freshness gate",
   "id": "freshness-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
@@ -28995,7 +28995,7 @@
   "type": "Method",
   "quote": "The reindexing cadence tracks corpus size",
   "id": "reindexing-cadence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
@@ -29013,7 +29013,7 @@
   "type": "Concept",
   "quote": "the regression slice must also fail on hash mismatches",
   "id": "regression-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
@@ -43944,6 +43944,114 @@
   "type": "Organization",
   "quote": "Google DeepMind's navigation example shows an agent",
   "id": "google-deepmind",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+  "kind": "source-note",
+  "surface": "AI Agent Longitudinal Evaluation",
+  "type": "Paper",
+  "quote": "Notes on: AI Agent Longitudinal Evaluation: Measuring Capability Drift and Regression in Production | Zylos Research",
+  "id": "ai-agent-longitudinal-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+  "kind": "source-note",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "A Stanford/UC Berkeley study documented GPT-4 accuracy dropping from 84% to 51% between March and June 2023 with no communicated version change.",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "A Stanford/UC Berkeley study documented GPT-4 accuracy dropping from 84% to 51% between March and June 2023 with no communicated version change.",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+  "kind": "source-note",
+  "surface": "human override rate",
+  "type": "Metric",
+  "quote": "A human override rate climbing from 5% to 12% over two weeks typically precedes a system-level quality incident within the following week, giving roughly seven days to investigate.",
+  "id": "human-override-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+  "kind": "source-note",
+  "surface": "Spearman correlation",
+  "type": "Metric",
+  "quote": "The production standard is a Spearman correlation of 0.80+ with human evaluators, maintained by monthly recalibration against human-labeled examples and by ensemble judging.",
+  "id": "spearman-correlation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+  "kind": "source-note",
+  "surface": "prompt regression",
+  "type": "Concept",
+  "quote": "Prompt regression is distinct from prompt drift. Regression is caused by a deliberate edit and is detectable with pre/post comparison and a CI gate; drift occurs with no edit, as input distributions shift (e.g., a support bot receiving multilingual inputs).",
+  "id": "prompt-regressions",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+  "kind": "source-note",
+  "surface": "prompt drift",
+  "type": "Concept",
+  "quote": "Prompt regression is distinct from prompt drift. Regression is caused by a deliberate edit and is detectable with pre/post comparison and a CI gate; drift occurs with no edit, as input distributions shift (e.g., a support bot receiving multilingual inputs).",
+  "id": "prompt-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+  "kind": "source-note",
+  "surface": "CI gate",
+  "type": "Method",
+  "quote": "Prompt regression is distinct from prompt drift. Regression is caused by a deliberate edit and is detectable with pre/post comparison and a CI gate; drift occurs with no edit, as input distributions shift (e.g., a support bot receiving multilingual inputs).",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+  "kind": "source-note",
+  "surface": "four-layer evaluation stack",
+  "type": "Concept",
+  "quote": "the four-layer evaluation stack (regression suites with CI gates, a three-trigger cadence of commit, schedule, and event triggers, production monitoring with feedback loops, and LLM-as-judge calibration over time)",
+  "id": "four-layer-evaluation-stack",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+  "kind": "source-note",
+  "surface": "three-trigger cadence",
+  "type": "Concept",
+  "quote": "the four-layer evaluation stack (regression suites with CI gates, a three-trigger cadence of commit, schedule, and event triggers, production monitoring with feedback loops, and LLM-as-judge calibration over time)",
+  "id": "three-trigger-cadence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+  "kind": "source-note",
+  "surface": "feedback loops",
+  "type": "Concept",
+  "quote": "the four-layer evaluation stack (regression suites with CI gates, a three-trigger cadence of commit, schedule, and event triggers, production monitoring with feedback loops, and LLM-as-judge calibration over time)",
+  "id": "feedback-loop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "the four-layer evaluation stack (regression suites with CI gates, a three-trigger cadence of commit, schedule, and event triggers, production monitoring with feedback loops, and LLM-as-judge calibration over time)",
+  "id": "llm-as-a-judge",
   "how": "alias"
  },
  {
@@ -60531,7 +60639,7 @@
   "type": "Tool",
   "quote": "Indexing with text-embedding-ada-002 and later querying with text-embedding-3-small compares vectors from different maps",
   "id": "text-embedding-ada-002",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
@@ -60558,7 +60666,7 @@
   "type": "Metric",
   "quote": "Run a golden set of 50-100 known query-document pairs weekly and track hit rate at top-1/3/5.",
   "id": "hit-rate-at-top-1-3-5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
@@ -60567,7 +60675,7 @@
   "type": "Method",
   "quote": "Reindexing strategy depends on corpus size.",
   "id": "reindexing-strategy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
@@ -132468,6 +132576,123 @@
   "type": "Metric",
   "quote": "Hold the composite above 0.35 as an alarm.",
   "id": "composite",
+  "how": "alias"
+ },
+ {
+  "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+  "kind": "evergreen",
+  "surface": "Agent quality",
+  "type": "Concept",
+  "quote": "Agent quality is a time-varying signal, not a release-day property",
+  "id": "agent-quality",
+  "how": "new"
+ },
+ {
+  "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+  "kind": "evergreen",
+  "surface": "three trigger layers",
+  "type": "Concept",
+  "quote": "The three trigger layers split the work: commit-triggered suites of 50-100 tests gate a pull request against deliberate regressions",
+  "id": "three-trigger-layers",
+  "how": "new"
+ },
+ {
+  "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+  "kind": "evergreen",
+  "surface": "commit-triggered suites",
+  "type": "Method",
+  "quote": "commit-triggered suites of 50-100 tests gate a pull request against deliberate regressions",
+  "id": "commit-triggered-suites",
+  "how": "new"
+ },
+ {
+  "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+  "kind": "evergreen",
+  "surface": "schedule-triggered runs",
+  "type": "Method",
+  "quote": "schedule-triggered daily or weekly runs catch invisible upstream changes",
+  "id": "schedule-triggered-runs",
+  "how": "new"
+ },
+ {
+  "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+  "kind": "evergreen",
+  "surface": "event-triggered runs",
+  "type": "Method",
+  "quote": "event-triggered runs fire on production signals such as error-rate spikes, latency anomalies, and feedback-score drops",
+  "id": "event-triggered-runs",
+  "how": "new"
+ },
+ {
+  "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+  "kind": "evergreen",
+  "surface": "LLM judge",
+  "type": "Tool",
+  "quote": "The production standard for the LLM judge is a Spearman correlation of 0.80 with human evaluators",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+  "kind": "evergreen",
+  "surface": "Spearman correlation",
+  "type": "Metric",
+  "quote": "The production standard for the LLM judge is a Spearman correlation of 0.80 with human evaluators",
+  "id": "spearman-correlation",
+  "how": "alias"
+ },
+ {
+  "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+  "kind": "evergreen",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "GPT-4 accuracy fell from 84% to 51% between March and June 2023",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "GPT-4 accuracy fell from 84% to 51% between March and June 2023",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+  "kind": "evergreen",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "stable pass@1 at 85% but falling pass^3 from 70% to 55% over a month",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+  "kind": "evergreen",
+  "surface": "pass^3",
+  "type": "Metric",
+  "quote": "stable pass@1 at 85% but falling pass^3 from 70% to 55% over a month",
+  "id": "pass-3",
+  "how": "alias"
+ },
+ {
+  "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+  "kind": "evergreen",
+  "surface": "human-override rate",
+  "type": "Metric",
+  "quote": "a human-override rate climbing from 5% to 12% over two weeks typically precedes a system-level incident",
+  "id": "human-override-rate",
+  "how": "alias"
+ },
+ {
+  "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+  "kind": "evergreen",
+  "surface": "golden dataset",
+  "type": "Dataset",
+  "quote": "the golden dataset is versioned with the agent",
+  "id": "golden-dataset",
   "how": "alias"
  },
  {

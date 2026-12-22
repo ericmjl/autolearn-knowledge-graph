@@ -1,0 +1,141 @@
+{
+ "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e8f237d70a6afd7c",
+ "extracted_at": "2026-12-22T14:16:21-05:00",
+ "prompt_tokens": 1520,
+ "completion_tokens": 3962,
+ "reasoning_tokens": 2841,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.0,
+ "completion_tokens_all": 3962,
+ "entities": [
+  {
+   "name": "Agent quality",
+   "type": "Concept",
+   "quote": "Agent quality is a time-varying signal, not a release-day property"
+  },
+  {
+   "name": "three trigger layers",
+   "type": "Concept",
+   "quote": "The three trigger layers split the work: commit-triggered suites of 50-100 tests gate a pull request against deliberate regressions"
+  },
+  {
+   "name": "commit-triggered suites",
+   "type": "Method",
+   "quote": "commit-triggered suites of 50-100 tests gate a pull request against deliberate regressions"
+  },
+  {
+   "name": "schedule-triggered runs",
+   "type": "Method",
+   "quote": "schedule-triggered daily or weekly runs catch invisible upstream changes"
+  },
+  {
+   "name": "event-triggered runs",
+   "type": "Method",
+   "quote": "event-triggered runs fire on production signals such as error-rate spikes, latency anomalies, and feedback-score drops"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Tool",
+   "quote": "The production standard for the LLM judge is a Spearman correlation of 0.80 with human evaluators"
+  },
+  {
+   "name": "Spearman correlation",
+   "type": "Metric",
+   "quote": "The production standard for the LLM judge is a Spearman correlation of 0.80 with human evaluators"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "GPT-4 accuracy fell from 84% to 51% between March and June 2023"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "GPT-4 accuracy fell from 84% to 51% between March and June 2023"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "stable pass@1 at 85% but falling pass^3 from 70% to 55% over a month"
+  },
+  {
+   "name": "pass^3",
+   "type": "Metric",
+   "quote": "stable pass@1 at 85% but falling pass^3 from 70% to 55% over a month"
+  },
+  {
+   "name": "human-override rate",
+   "type": "Metric",
+   "quote": "a human-override rate climbing from 5% to 12% over two weeks typically precedes a system-level incident"
+  },
+  {
+   "name": "golden dataset",
+   "type": "Dataset",
+   "quote": "the golden dataset is versioned with the agent"
+  }
+ ],
+ "relations": [
+  {
+   "source": "commit-triggered suites",
+   "relation": "part_of",
+   "target": "three trigger layers",
+   "quote": "The three trigger layers split the work: commit-triggered suites of 50-100 tests gate a pull request against deliberate regressions",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists commit-triggered suites as one of the three trigger layers."
+  },
+  {
+   "source": "schedule-triggered runs",
+   "relation": "part_of",
+   "target": "three trigger layers",
+   "quote": "The three trigger layers split the work: commit-triggered suites of 50-100 tests gate a pull request against deliberate regressions, schedule-triggered daily or weekly runs catch invisible upstream changes",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists schedule-triggered runs as one of the three trigger layers."
+  },
+  {
+   "source": "event-triggered runs",
+   "relation": "part_of",
+   "target": "three trigger layers",
+   "quote": "The three trigger layers split the work: commit-triggered suites of 50-100 tests gate a pull request against deliberate regressions, schedule-triggered daily or weekly runs catch invisible upstream changes like a silent provider update or a schema shift, and event-triggered runs fire on production signals",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists event-triggered runs as one of the three trigger layers."
+  },
+  {
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "Spearman correlation",
+   "quote": "The production standard for the LLM judge is a Spearman correlation of 0.80 with human evaluators",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the LLM judge standard is Spearman correlation with humans."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "GPT-4 accuracy fell from 84% to 51% between March and June 2023",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-4 accuracy falling over time."
+  },
+  {
+   "source": "pass@1",
+   "relation": "contrasts_with",
+   "target": "pass^3",
+   "quote": "stable pass@1 at 85% but falling pass^3 from 70% to 55% over a month",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts stable pass@1 with falling pass^3."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 13,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

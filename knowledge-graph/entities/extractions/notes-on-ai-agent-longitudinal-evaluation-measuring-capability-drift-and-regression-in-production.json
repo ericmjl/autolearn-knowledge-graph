@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6d472ac543c30706",
+ "extracted_at": "2026-12-22T14:21:01-05:00",
+ "prompt_tokens": 1718,
+ "completion_tokens": 6473,
+ "reasoning_tokens": 5041,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 382.9,
+ "completion_tokens_all": 18473,
+ "entities": [
+  {
+   "name": "AI Agent Longitudinal Evaluation",
+   "type": "Paper",
+   "quote": "Notes on: AI Agent Longitudinal Evaluation: Measuring Capability Drift and Regression in Production | Zylos Research"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "A Stanford/UC Berkeley study documented GPT-4 accuracy dropping from 84% to 51% between March and June 2023 with no communicated version change."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "A Stanford/UC Berkeley study documented GPT-4 accuracy dropping from 84% to 51% between March and June 2023 with no communicated version change."
+  },
+  {
+   "name": "human override rate",
+   "type": "Metric",
+   "quote": "A human override rate climbing from 5% to 12% over two weeks typically precedes a system-level quality incident within the following week, giving roughly seven days to investigate."
+  },
+  {
+   "name": "Spearman correlation",
+   "type": "Metric",
+   "quote": "The production standard is a Spearman correlation of 0.80+ with human evaluators, maintained by monthly recalibration against human-labeled examples and by ensemble judging."
+  },
+  {
+   "name": "prompt regression",
+   "type": "Concept",
+   "quote": "Prompt regression is distinct from prompt drift. Regression is caused by a deliberate edit and is detectable with pre/post comparison and a CI gate; drift occurs with no edit, as input distributions shift (e.g., a support bot receiving multilingual inputs)."
+  },
+  {
+   "name": "prompt drift",
+   "type": "Concept",
+   "quote": "Prompt regression is distinct from prompt drift. Regression is caused by a deliberate edit and is detectable with pre/post comparison and a CI gate; drift occurs with no edit, as input distributions shift (e.g., a support bot receiving multilingual inputs)."
+  },
+  {
+   "name": "CI gate",
+   "type": "Method",
+   "quote": "Prompt regression is distinct from prompt drift. Regression is caused by a deliberate edit and is detectable with pre/post comparison and a CI gate; drift occurs with no edit, as input distributions shift (e.g., a support bot receiving multilingual inputs)."
+  },
+  {
+   "name": "four-layer evaluation stack",
+   "type": "Concept",
+   "quote": "the four-layer evaluation stack (regression suites with CI gates, a three-trigger cadence of commit, schedule, and event triggers, production monitoring with feedback loops, and LLM-as-judge calibration over time)"
+  },
+  {
+   "name": "three-trigger cadence",
+   "type": "Concept",
+   "quote": "the four-layer evaluation stack (regression suites with CI gates, a three-trigger cadence of commit, schedule, and event triggers, production monitoring with feedback loops, and LLM-as-judge calibration over time)"
+  },
+  {
+   "name": "feedback loops",
+   "type": "Concept",
+   "quote": "the four-layer evaluation stack (regression suites with CI gates, a three-trigger cadence of commit, schedule, and event triggers, production monitoring with feedback loops, and LLM-as-judge calibration over time)"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "the four-layer evaluation stack (regression suites with CI gates, a three-trigger cadence of commit, schedule, and event triggers, production monitoring with feedback loops, and LLM-as-judge calibration over time)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "A Stanford/UC Berkeley study documented GPT-4 accuracy dropping from 84% to 51% between March and June 2023 with no communicated version change.",
+   "verifier": "supported",
+   "verifier_reason": "Quote documents GPT-4 accuracy dropping, i.e. GPT-4 measured by accuracy."
+  },
+  {
+   "source": "prompt regression",
+   "relation": "contrasts_with",
+   "target": "prompt drift",
+   "quote": "Prompt regression is distinct from prompt drift. Regression is caused by a deliberate edit and is detectable with pre/post comparison and a CI gate; drift occurs with no edit, as input distributions shift (e.g., a support bot receiving multilingual inputs).",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says prompt regression is distinct from prompt drift."
+  },
+  {
+   "source": "three-trigger cadence",
+   "relation": "part_of",
+   "target": "four-layer evaluation stack",
+   "quote": "the four-layer evaluation stack (regression suites with CI gates, a three-trigger cadence of commit, schedule, and event triggers, production monitoring with feedback loops, and LLM-as-judge calibration over time)",
+   "verifier": "supported",
+   "verifier_reason": "Three-trigger cadence is listed as one component of the four-layer stack."
+  },
+  {
+   "source": "LLM-as-judge",
+   "relation": "part_of",
+   "target": "four-layer evaluation stack",
+   "quote": "the four-layer evaluation stack (regression suites with CI gates, a three-trigger cadence of commit, schedule, and event triggers, production monitoring with feedback loops, and LLM-as-judge calibration over time)",
+   "verifier": "supported",
+   "verifier_reason": "LLM-as-judge calibration is listed as one of the four stack components."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "prompt regression",
+   "relation": "uses",
+   "target": "CI gate",
+   "quote": "Prompt regression is distinct from prompt drift. Regression is caused by a deliberate edit and is detectable with pre/post comparison and a CI gate; drift occurs with no edit, as input distributions shift (e.g., a support bot receiving multilingual inputs).",
+   "verifier": "co_mention",
+   "verifier_reason": "CI gate is used to detect regression; regression does not itself employ it."
+  },
+  {
+   "source": "feedback loops",
+   "relation": "part_of",
+   "target": "four-layer evaluation stack",
+   "quote": "the four-layer evaluation stack (regression suites with CI gates, a three-trigger cadence of commit, schedule, and event triggers, production monitoring with feedback loops, and LLM-as-judge calibration over time)",
+   "verifier": "co_mention",
+   "verifier_reason": "Feedback loops appear inside production monitoring, not as a separate stack layer."
+  }
+ ]
+}
