@@ -99,6 +99,7 @@
 - [[notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research|How do agreement-detection agents improve distributed coordination outcomes? · research question answered from AI papers]]
 - [[notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent|Beyond Component Strength: Synergistic Integration and Adaptive Calibration in Multi-Agent RAG Systems]]
 - [[notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic|How to Decide Whether Your Enterprise AI Workflow Needs an Agent or a Deterministic Pipeline]]
+- [[notes-on-llm-router-quality-degradation-and-silent-user-churn|LLM Router Quality Degradation and Silent User Churn]]
 
 ## Notes
 

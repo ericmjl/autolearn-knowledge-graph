@@ -39366,6 +39366,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling.md"
+    },
+    {
+      "id": "raw-llm-router-quality-degradation-and-silent-user-churn",
+      "type": "RawArticle",
+      "label": "LLM Router Quality Degradation and Silent User Churn",
+      "title": "LLM Router Quality Degradation and Silent User Churn",
+      "url": "https://explore.n1n.ai/blog/llm-router-quality-degradation-and-silent-user-churn-2026-10-05",
+      "hash_sha256": "c3a6453bf890cd3b",
+      "fetched_at": "2026-12-22T07:01:48Z",
+      "fetch_status": "ok",
+      "domain": "explore.n1n.ai",
+      "path": "raw/llm-router-quality-degradation-and-silent-user-churn.md",
+      "created_at": "2026-12-22T07:12:12Z"
+    },
+    {
+      "id": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Router Quality Degradation and Silent User Churn",
+      "title": "Notes on: LLM Router Quality Degradation and Silent User Churn",
+      "raw": "llm-router-quality-degradation-and-silent-user-churn",
+      "url": "https://explore.n1n.ai/blog/llm-router-quality-degradation-and-silent-user-churn-2026-10-05",
+      "created_at": "2026-12-22T07:02:14Z",
+      "updated_at": "2026-12-22T07:02:14Z",
+      "path": "source-notes/notes-on-llm-router-quality-degradation-and-silent-user-churn.md"
+    },
+    {
+      "id": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+      "type": "EvergreenNote",
+      "label": "A live-traffic fidelity judge gates routers before dashboards notice",
+      "title": "A live-traffic fidelity judge gates routers before dashboards notice",
+      "slug": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+      "inputs": [
+        "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+        "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing"
+      ],
+      "provenance_urls": [
+        "https://explore.n1n.ai/blog/llm-router-quality-degradation-and-silent-user-churn-2026-10-05",
+        "https://huggingface.co/papers/2608.16391",
+        "https://arxiv.org/abs/2607.20860",
+        "https://www.fiddler.ai/blog/llm-routers-cost-vs-quality",
+        "https://www.langchain.com/blog/switchyard-agent-routing-benchmark",
+        "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.orcarouter.ai/blog/auto-router"
+      ],
+      "created_at": "2026-12-22T07:08:36Z",
+      "updated_at": "2026-12-22T07:08:36Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice.md"
     }
   ],
   "edges": [
@@ -60092,6 +60144,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+      "target": "retrieval-augmented-generation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -61985,6 +62051,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-model-routing-cost-optimization-without-the-quality-hit",
       "target": "raw-llm-model-routing-cost-optimization-without-the-quality-hit"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+      "target": "raw-llm-router-quality-degradation-and-silent-user-churn"
     },
     {
       "type": "SUMMARIZES",
@@ -64023,6 +64094,16 @@
       "type": "SYNTHESIZES",
       "source": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
       "target": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+      "target": "notes-on-llm-router-quality-degradation-and-silent-user-churn"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+      "target": "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing"
     },
     {
       "type": "SYNTHESIZES",
@@ -72811,15 +72892,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
-      "target": "retrieval-augmented-generation",
+      "source": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+      "source": "notes-on-llm-router-quality-degradation-and-silent-user-churn",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
       "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice",
+      "target": "feedback-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

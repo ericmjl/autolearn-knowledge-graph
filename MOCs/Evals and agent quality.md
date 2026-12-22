@@ -681,6 +681,7 @@
 - [[a-cheap-live-judge-turns-weekly-review-into-continuous-coverage|A cheap live judge turns weekly review into continuous coverage]]
 - [[escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning|Escalation bands follow a user-fixed disagreement tolerance, not hand tuning]]
 - [[distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling|Distribution shift forces recalibration of the evidence gates, not re-labeling]]
+- [[a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice|A live-traffic fidelity judge gates routers before dashboards notice]]
 
 ## Open questions
 
