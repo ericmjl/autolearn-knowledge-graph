@@ -1,0 +1,100 @@
+{
+ "note": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9427deda75a53f43",
+ "extracted_at": "2026-12-22T16:16:23-05:00",
+ "prompt_tokens": 1702,
+ "completion_tokens": 3522,
+ "reasoning_tokens": 2917,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 89.3,
+ "completion_tokens_all": 3522,
+ "entities": [
+  {
+   "name": "audit gap",
+   "type": "Concept",
+   "quote": "Auth0 describes the audit gap that opens when an agent acts on behalf of a user"
+  },
+  {
+   "name": "Auth0",
+   "type": "Organization",
+   "quote": "Auth0 describes the audit gap that opens when an agent acts on behalf of a user"
+  },
+  {
+   "name": "Token Vault",
+   "type": "Tool",
+   "quote": "Auth0 stores provider access and refresh tokens in Token Vault instead of long-lived tokens in the agent backend"
+  },
+  {
+   "name": "CIBA",
+   "type": "Method",
+   "quote": "CIBA (Client-Initiated Backchannel Authentication) lets an agent initiate an authorization request without the user in the same browser session"
+  },
+  {
+   "name": "SIEM",
+   "type": "Tool",
+   "quote": "Log streams forward Auth0 events to a SIEM or data platform"
+  },
+  {
+   "name": "stable ID",
+   "type": "Concept",
+   "quote": "Attach a stable ID (agent run ID, job ID, or workflow ID) to the CIBA initiation"
+  },
+  {
+   "name": "indirect execution",
+   "type": "Concept",
+   "quote": "indirect execution makes a delegated action look like plain user access"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Auth0",
+   "relation": "uses",
+   "target": "Token Vault",
+   "quote": "Auth0 stores provider access and refresh tokens in Token Vault instead of long-lived tokens in the agent backend",
+   "verifier": "supported",
+   "verifier_reason": "Auth0 stores tokens in Token Vault, actively using it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CIBA",
+   "relation": "uses",
+   "target": "stable ID",
+   "quote": "Attach a stable ID (agent run ID, job ID, or workflow ID) to the CIBA initiation and propagate it through internal logs",
+   "verifier": "supported",
+   "verifier_reason": "A stable ID is attached to the CIBA initiation and propagated.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "audit gap",
+   "relation": "depends_on",
+   "target": "indirect execution",
+   "quote": "Auth0 describes the audit gap that opens when an agent acts on behalf of a user: indirect execution makes a delegated action look like plain user access",
+   "verifier": "supported",
+   "verifier_reason": "The audit gap opens via indirect execution making delegated actions look like plain user access."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Auth0",
+   "relation": "uses",
+   "target": "SIEM",
+   "quote": "Log streams forward Auth0 events to a SIEM or data platform",
+   "verifier": "co_mention",
+   "verifier_reason": "Events are forwarded to a SIEM; Auth0 does not itself use SIEM."
+  }
+ ]
+}

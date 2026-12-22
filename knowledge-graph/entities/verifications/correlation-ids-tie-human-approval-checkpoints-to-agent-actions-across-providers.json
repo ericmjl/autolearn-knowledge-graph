@@ -1,0 +1,30 @@
+{
+ "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 895,
+ "completion_tokens": 563,
+ "reasoning_tokens": 458,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.1,
+ "completion_tokens_all": 563,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Token Vault",
+   "relation": "uses",
+   "target": "identity layer",
+   "verdict": "co_mention",
+   "reason": "Identity layer is a location/medium where tokens are centralized, not a tool used."
+  },
+  {
+   "id": 1,
+   "source": "Auth0",
+   "relation": "uses",
+   "target": "CIBA",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Auth0 source and CIBA initiation together but does not assert Auth0 uses CIBA."
+  }
+ ]
+}

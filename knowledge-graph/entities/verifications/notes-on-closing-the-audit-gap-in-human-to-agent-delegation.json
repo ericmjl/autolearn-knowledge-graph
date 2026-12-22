@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 977,
+ "completion_tokens": 812,
+ "reasoning_tokens": 633,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.4,
+ "completion_tokens_all": 812,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Auth0",
+   "relation": "uses",
+   "target": "Token Vault",
+   "verdict": "supported",
+   "reason": "Auth0 stores tokens in Token Vault, actively using it."
+  },
+  {
+   "id": 1,
+   "source": "Auth0",
+   "relation": "uses",
+   "target": "SIEM",
+   "verdict": "co_mention",
+   "reason": "Events are forwarded to a SIEM; Auth0 does not itself use SIEM."
+  },
+  {
+   "id": 2,
+   "source": "CIBA",
+   "relation": "uses",
+   "target": "stable ID",
+   "verdict": "supported",
+   "reason": "A stable ID is attached to the CIBA initiation and propagated."
+  },
+  {
+   "id": 3,
+   "source": "audit gap",
+   "relation": "depends_on",
+   "target": "indirect execution",
+   "verdict": "supported",
+   "reason": "The audit gap opens via indirect execution making delegated actions look like plain user access."
+  }
+ ]
+}

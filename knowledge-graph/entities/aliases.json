@@ -55802,6 +55802,84 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "correlation-id": {
+   "name": "correlation ID",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auth0": {
+   "name": "Auth0",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-vault": {
+   "name": "Token Vault",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ciba": {
+   "name": "CIBA",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "google-drive": {
+   "name": "Google Drive",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "salesforce": {
+   "name": "Salesforce",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "approval-checkpoint": {
+   "name": "approval checkpoint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delegation-record": {
+   "name": "delegation record",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-run-id": {
+   "name": "agent run ID",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "identity-layer": {
+   "name": "identity layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "audit-gap": {
+   "name": "audit gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stable-id": {
+   "name": "stable ID",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "indirect-execution": {
+   "name": "indirect execution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -84937,6 +85015,36 @@
    "string": 0.75,
    "cosine": 0.941,
    "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Auth0",
+   "b": "OAuth",
+   "b_id": "oauth",
+   "string": 0.8,
+   "cosine": 0.774,
+   "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "delegation record",
+   "b": "delegation tree",
+   "b_id": "delegation-tree",
+   "string": 0.812,
+   "cosine": 0.825,
+   "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "audit gap",
+   "b": "audit aid",
+   "b_id": "audit-aid",
+   "string": 0.778,
+   "cosine": 0.735,
+   "note": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

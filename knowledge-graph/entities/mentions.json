@@ -1347,7 +1347,7 @@
   "type": "Method",
   "quote": "A fixed canary with a pinned cross-provider judge isolates silent provider swaps",
   "id": "pinned-cross-provider-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
@@ -1356,7 +1356,7 @@
   "type": "Concept",
   "quote": "A fixed canary with a pinned cross-provider judge isolates silent provider swaps",
   "id": "silent-provider-swaps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
@@ -1365,7 +1365,7 @@
   "type": "Method",
   "quote": "Distributional fingerprints in the silent-swap evergreen watch change across the whole corpus",
   "id": "distributional-fingerprints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
@@ -1383,7 +1383,7 @@
   "type": "Concept",
   "quote": "Those need an online eval on a sample of live traffic judged against a multi-axis rubric, faithfulness, relevance, safety, and format.",
   "id": "multi-axis-rubric",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
@@ -1428,7 +1428,7 @@
   "type": "Tool",
   "quote": "A context-window routing error touched 0.8% of Sonnet 4 requests",
   "id": "sonnet-4",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
@@ -1437,7 +1437,7 @@
   "type": "Metric",
   "quote": "with the 0.15 sustained-drop threshold",
   "id": "0.15-sustained-drop-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fixed-verifier-goes-stale-as-the-harness-evolves",
@@ -17881,6 +17881,105 @@
   "quote": "Adaptive attacks that disperse campaign traces in embedding space cut detection AP from 0.10 to 0.01",
   "id": "adaptive-attacks",
   "how": "alias"
+ },
+ {
+  "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+  "kind": "evergreen",
+  "surface": "correlation ID",
+  "type": "Concept",
+  "quote": "only a correlation ID ties the two together",
+  "id": "correlation-id",
+  "how": "new"
+ },
+ {
+  "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+  "kind": "evergreen",
+  "surface": "Auth0",
+  "type": "Tool",
+  "quote": "The Auth0 source makes the approval side loggable.",
+  "id": "auth0",
+  "how": "new"
+ },
+ {
+  "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+  "kind": "evergreen",
+  "surface": "Token Vault",
+  "type": "Tool",
+  "quote": "Token Vault centralizes provider tokens in the identity layer",
+  "id": "token-vault",
+  "how": "new"
+ },
+ {
+  "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+  "kind": "evergreen",
+  "surface": "CIBA",
+  "type": "Method",
+  "quote": "CIBA creates the approval checkpoint itself",
+  "id": "ciba",
+  "how": "new"
+ },
+ {
+  "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+  "kind": "evergreen",
+  "surface": "Google Drive",
+  "type": "Tool",
+  "quote": "across providers like Google Drive and Salesforce",
+  "id": "google-drive",
+  "how": "new"
+ },
+ {
+  "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+  "kind": "evergreen",
+  "surface": "Salesforce",
+  "type": "Tool",
+  "quote": "across providers like Google Drive and Salesforce",
+  "id": "salesforce",
+  "how": "new"
+ },
+ {
+  "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+  "kind": "evergreen",
+  "surface": "SIEM",
+  "type": "Tool",
+  "quote": "Logs stream to a SIEM or data platform",
+  "id": "siem",
+  "how": "alias"
+ },
+ {
+  "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+  "kind": "evergreen",
+  "surface": "approval checkpoint",
+  "type": "Concept",
+  "quote": "CIBA creates the approval checkpoint itself",
+  "id": "approval-checkpoint",
+  "how": "new"
+ },
+ {
+  "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+  "kind": "evergreen",
+  "surface": "delegation record",
+  "type": "Concept",
+  "quote": "every hop writes a delegation record",
+  "id": "delegation-record",
+  "how": "new"
+ },
+ {
+  "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+  "kind": "evergreen",
+  "surface": "agent run ID",
+  "type": "Concept",
+  "quote": "the scopes granted, the agent run ID, and the downstream access",
+  "id": "agent-run-id",
+  "how": "new"
+ },
+ {
+  "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+  "kind": "evergreen",
+  "surface": "identity layer",
+  "type": "Concept",
+  "quote": "Token Vault centralizes provider tokens in the identity layer",
+  "id": "identity-layer",
+  "how": "new"
  },
  {
   "note": "cost-per-accepted-unit-not-per-token-is-the-number-to-manage",
@@ -53629,6 +53728,69 @@
   "quote": "A registered five-model audit of GSM8K and ARC-Challenge finds no exposure-consistent advantage.",
   "id": "arc-challenge",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+  "kind": "source-note",
+  "surface": "audit gap",
+  "type": "Concept",
+  "quote": "Auth0 describes the audit gap that opens when an agent acts on behalf of a user",
+  "id": "audit-gap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+  "kind": "source-note",
+  "surface": "Auth0",
+  "type": "Organization",
+  "quote": "Auth0 describes the audit gap that opens when an agent acts on behalf of a user",
+  "id": "auth0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+  "kind": "source-note",
+  "surface": "Token Vault",
+  "type": "Tool",
+  "quote": "Auth0 stores provider access and refresh tokens in Token Vault instead of long-lived tokens in the agent backend",
+  "id": "token-vault",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+  "kind": "source-note",
+  "surface": "CIBA",
+  "type": "Method",
+  "quote": "CIBA (Client-Initiated Backchannel Authentication) lets an agent initiate an authorization request without the user in the same browser session",
+  "id": "ciba",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+  "kind": "source-note",
+  "surface": "SIEM",
+  "type": "Tool",
+  "quote": "Log streams forward Auth0 events to a SIEM or data platform",
+  "id": "siem",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+  "kind": "source-note",
+  "surface": "stable ID",
+  "type": "Concept",
+  "quote": "Attach a stable ID (agent run ID, job ID, or workflow ID) to the CIBA initiation",
+  "id": "stable-id",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+  "kind": "source-note",
+  "surface": "indirect execution",
+  "type": "Concept",
+  "quote": "indirect execution makes a delegated action look like plain user access",
+  "id": "indirect-execution",
+  "how": "new"
  },
  {
   "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
@@ -112992,7 +113154,7 @@
   "type": "Concept",
   "quote": "Silent provider drift is the default, not the exception.",
   "id": "silent-provider-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
@@ -113010,7 +113172,7 @@
   "type": "Method",
   "quote": "A canary is a fixed set of prompts through the production model path, judged by a pinned judge.",
   "id": "pinned-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
@@ -113028,7 +113190,7 @@
   "type": "Metric",
   "quote": "emits canary_score, which Prometheus scrapes and Grafana alerts on",
   "id": "canary_score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
@@ -113037,7 +113199,7 @@
   "type": "Tool",
   "quote": "emits canary_score, which Prometheus scrapes and Grafana alerts on",
   "id": "prometheus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
@@ -113046,7 +113208,7 @@
   "type": "Tool",
   "quote": "emits canary_score, which Prometheus scrapes and Grafana alerts on",
   "id": "grafana",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
@@ -113082,7 +113244,7 @@
   "type": "Paper",
   "quote": "a pinned judge from a different provider avoids self-preference bias (arXiv:2410.21819)",
   "id": "arxiv-2410.21819",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",

@@ -1,0 +1,99 @@
+{
+ "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cb511a163a93a9ee",
+ "extracted_at": "2026-12-22T16:16:22-05:00",
+ "prompt_tokens": 1482,
+ "completion_tokens": 3100,
+ "reasoning_tokens": 2534,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.3,
+ "completion_tokens_all": 3100,
+ "entities": [
+  {
+   "name": "correlation ID",
+   "type": "Concept",
+   "quote": "only a correlation ID ties the two together"
+  },
+  {
+   "name": "Auth0",
+   "type": "Tool",
+   "quote": "The Auth0 source makes the approval side loggable."
+  },
+  {
+   "name": "Token Vault",
+   "type": "Tool",
+   "quote": "Token Vault centralizes provider tokens in the identity layer"
+  },
+  {
+   "name": "CIBA",
+   "type": "Method",
+   "quote": "CIBA creates the approval checkpoint itself"
+  },
+  {
+   "name": "Google Drive",
+   "type": "Tool",
+   "quote": "across providers like Google Drive and Salesforce"
+  },
+  {
+   "name": "Salesforce",
+   "type": "Tool",
+   "quote": "across providers like Google Drive and Salesforce"
+  },
+  {
+   "name": "SIEM",
+   "type": "Tool",
+   "quote": "Logs stream to a SIEM or data platform"
+  },
+  {
+   "name": "approval checkpoint",
+   "type": "Concept",
+   "quote": "CIBA creates the approval checkpoint itself"
+  },
+  {
+   "name": "delegation record",
+   "type": "Concept",
+   "quote": "every hop writes a delegation record"
+  },
+  {
+   "name": "agent run ID",
+   "type": "Concept",
+   "quote": "the scopes granted, the agent run ID, and the downstream access"
+  },
+  {
+   "name": "identity layer",
+   "type": "Concept",
+   "quote": "Token Vault centralizes provider tokens in the identity layer"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Token Vault",
+   "relation": "uses",
+   "target": "identity layer",
+   "quote": "Token Vault centralizes provider tokens in the identity layer",
+   "verifier": "co_mention",
+   "verifier_reason": "Identity layer is a location/medium where tokens are centralized, not a tool used."
+  },
+  {
+   "source": "Auth0",
+   "relation": "uses",
+   "target": "CIBA",
+   "quote": "The Auth0 source adds the missing edge at the human boundary: a stable ID (agent run ID, job ID, or workflow ID) attached to the CIBA initiation",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Auth0 source and CIBA initiation together but does not assert Auth0 uses CIBA."
+  }
+ ]
+}
