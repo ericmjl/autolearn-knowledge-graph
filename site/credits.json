@@ -2904,6 +2904,13 @@
   "publication": "Valency Hub",
   "date": "2026-10-21"
  },
+ "monitoring-activations-for-real-time-detection-of-cyber-misuse": {
+  "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+  "url": "https://arxiv.org/html/2611.37857",
+  "authors": "Carlo Alfano † † thanks These authors contributed equally, Ordered Alphabetically",
+  "publication": "arXiv",
+  "date": "2026-11-09"
+ },
  "monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm": {
   "title": "Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations",
   "url": "https://arxiv.org/html/2609.19101v2",
@@ -3561,6 +3568,13 @@
   "authors": "",
   "publication": "lineshogan.github.io",
   "date": "2026-10-10"
+ },
+ "run-a-tiny-judge-model-on-live-production-traffic": {
+  "title": "Run a tiny judge model on live production traffic",
+  "url": "https://mindpattern.ai/s/2026-07-02-run-a-tiny-fine-tuned-judge-on-live-production-traffic",
+  "authors": "",
+  "publication": "MindPattern",
+  "date": "2026-07-02"
  },
  "safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm": {
   "title": "Safe Multi-Agent Behavior Must Be Maintained, Not Merely Asserted: Constraint Drift in LLM-Based Multi-Agent Systems",
