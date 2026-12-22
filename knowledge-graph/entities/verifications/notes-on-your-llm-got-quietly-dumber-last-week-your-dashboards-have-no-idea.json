@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1066,
+ "completion_tokens": 841,
+ "reasoning_tokens": 649,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.4,
+ "completion_tokens_all": 841,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Canary",
+   "relation": "uses",
+   "target": "Pinned judge",
+   "verdict": "supported",
+   "reason": "Quote says canary is judged by a pinned judge."
+  },
+  {
+   "id": 1,
+   "source": "Canary",
+   "relation": "measured_by",
+   "target": "canary_score",
+   "verdict": "co_mention",
+   "reason": "canary_score is emitted output metric, not evaluator of canary."
+  },
+  {
+   "id": 2,
+   "source": "Prometheus",
+   "relation": "uses",
+   "target": "canary_score",
+   "verdict": "supported",
+   "reason": "Prometheus scrapes canary_score."
+  },
+  {
+   "id": 3,
+   "source": "Grafana",
+   "relation": "uses",
+   "target": "canary_score",
+   "verdict": "supported",
+   "reason": "Grafana alerts on canary_score."
+  },
+  {
+   "id": 4,
+   "source": "Canary",
+   "relation": "contrasts_with",
+   "target": "Online eval",
+   "verdict": "supported",
+   "reason": "Canary and online eval are contrasted as alternatives."
+  }
+ ]
+}

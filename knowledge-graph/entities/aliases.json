@@ -5433,7 +5433,10 @@
   "online-evals": {
    "name": "online evals",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "online eval",
+    "Online eval"
+   ],
    "status": "auto"
   },
   "agent-behavior": {
@@ -55727,6 +55730,78 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "pinned-cross-provider-judge": {
+   "name": "pinned cross-provider judge",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-provider-swaps": {
+   "name": "silent provider swaps",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distributional-fingerprints": {
+   "name": "distributional fingerprints",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-axis-rubric": {
+   "name": "multi-axis rubric",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sonnet-4": {
+   "name": "Sonnet 4",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "0.15-sustained-drop-threshold": {
+   "name": "0.15 sustained-drop threshold",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-provider-drift": {
+   "name": "Silent provider drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pinned-judge": {
+   "name": "Pinned judge",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canary_score": {
+   "name": "canary_score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prometheus": {
+   "name": "Prometheus",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grafana": {
+   "name": "Grafana",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arxiv-2410.21819": {
+   "name": "arXiv:2410.21819",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -84802,6 +84877,66 @@
    "string": 0.78,
    "cosine": 0.892,
    "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "silent provider swaps",
+   "b": "Silent model swaps",
+   "b_id": "silent-model-swaps",
+   "string": 0.811,
+   "cosine": 0.821,
+   "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "distributional fingerprints",
+   "b": "stat()-only fingerprint",
+   "b_id": "stat--only-fingerprint",
+   "string": 0.766,
+   "cosine": 0.719,
+   "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Sonnet 4",
+   "b": "Sonnet 5",
+   "b_id": "sonnet-5",
+   "string": 0.875,
+   "cosine": 0.867,
+   "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Silent provider drift",
+   "b": "provider drift",
+   "b_id": "provider-drift",
+   "string": 0.8,
+   "cosine": 0.866,
+   "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Pinned judge",
+   "b": "tuned judge",
+   "b_id": "tuned-judge",
+   "string": 0.783,
+   "cosine": 0.767,
+   "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "arXiv:2410.21819",
+   "b": "arXiv:2406.18665",
+   "b_id": "arxiv-2406.18665",
+   "string": 0.75,
+   "cosine": 0.941,
+   "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

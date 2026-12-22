@@ -1,0 +1,46 @@
+{
+ "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 991,
+ "completion_tokens": 677,
+ "reasoning_tokens": 495,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.5,
+ "completion_tokens_all": 677,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "canary",
+   "relation": "uses",
+   "target": "pinned cross-provider judge",
+   "verdict": "supported",
+   "reason": "Quote says the fixed canary is paired with a pinned cross-provider judge."
+  },
+  {
+   "id": 1,
+   "source": "canary",
+   "relation": "contrasts_with",
+   "target": "distributional fingerprints",
+   "verdict": "supported",
+   "reason": "Quote contrasts corpus-wide fingerprints with the canary's fixed input/model."
+  },
+  {
+   "id": 2,
+   "source": "online eval",
+   "relation": "uses",
+   "target": "multi-axis rubric",
+   "verdict": "supported",
+   "reason": "Quote says live-traffic eval is judged against a multi-axis rubric."
+  },
+  {
+   "id": 3,
+   "source": "canary",
+   "relation": "measured_by",
+   "target": "0.15 sustained-drop threshold",
+   "verdict": "supported",
+   "reason": "Quote describes the canary as a tripwire using the 0.15 sustained-drop threshold."
+  }
+ ]
+}

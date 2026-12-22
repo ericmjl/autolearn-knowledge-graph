@@ -1332,6 +1332,114 @@
   "how": "alias"
  },
  {
+  "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+  "kind": "evergreen",
+  "surface": "canary",
+  "type": "Method",
+  "quote": "A fixed canary of prompts run through the production model path every few minutes catches a silent provider-side model swap",
+  "id": "canary",
+  "how": "alias"
+ },
+ {
+  "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+  "kind": "evergreen",
+  "surface": "pinned cross-provider judge",
+  "type": "Method",
+  "quote": "A fixed canary with a pinned cross-provider judge isolates silent provider swaps",
+  "id": "pinned-cross-provider-judge",
+  "how": "new"
+ },
+ {
+  "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+  "kind": "evergreen",
+  "surface": "silent provider swaps",
+  "type": "Concept",
+  "quote": "A fixed canary with a pinned cross-provider judge isolates silent provider swaps",
+  "id": "silent-provider-swaps",
+  "how": "new"
+ },
+ {
+  "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+  "kind": "evergreen",
+  "surface": "distributional fingerprints",
+  "type": "Method",
+  "quote": "Distributional fingerprints in the silent-swap evergreen watch change across the whole corpus",
+  "id": "distributional-fingerprints",
+  "how": "new"
+ },
+ {
+  "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+  "kind": "evergreen",
+  "surface": "online eval",
+  "type": "Method",
+  "quote": "Those need an online eval on a sample of live traffic judged against a multi-axis rubric",
+  "id": "online-evals",
+  "how": "alias"
+ },
+ {
+  "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+  "kind": "evergreen",
+  "surface": "multi-axis rubric",
+  "type": "Concept",
+  "quote": "Those need an online eval on a sample of live traffic judged against a multi-axis rubric, faithfulness, relevance, safety, and format.",
+  "id": "multi-axis-rubric",
+  "how": "new"
+ },
+ {
+  "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+  "kind": "evergreen",
+  "surface": "self-preference bias",
+  "type": "Concept",
+  "quote": "a pinned judge from a different provider avoids self-preference bias",
+  "id": "self-preference-bias",
+  "how": "alias"
+ },
+ {
+  "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "The August 2025 Anthropic cascade is the worked example of what the canary catches.",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+  "kind": "evergreen",
+  "surface": "Google",
+  "type": "Organization",
+  "quote": "Google's May 2025 redirect of gemini-2.5-pro-preview-03-25 to gemini-2.5-pro-preview-05-06 shows the same failure",
+  "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+  "kind": "evergreen",
+  "surface": "Simon Willison",
+  "type": "Person",
+  "quote": "with Simon Willison's line as the blunt summary",
+  "id": "simon-willison",
+  "how": "alias"
+ },
+ {
+  "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+  "kind": "evergreen",
+  "surface": "Sonnet 4",
+  "type": "Tool",
+  "quote": "A context-window routing error touched 0.8% of Sonnet 4 requests",
+  "id": "sonnet-4",
+  "how": "new"
+ },
+ {
+  "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+  "kind": "evergreen",
+  "surface": "0.15 sustained-drop threshold",
+  "type": "Metric",
+  "quote": "with the 0.15 sustained-drop threshold",
+  "id": "0.15-sustained-drop-threshold",
+  "how": "new"
+ },
+ {
   "note": "a-fixed-verifier-goes-stale-as-the-harness-evolves",
   "kind": "evergreen",
   "surface": "UCoE",
@@ -43953,7 +44061,7 @@
   "type": "Paper",
   "quote": "Notes on: AI Agent Longitudinal Evaluation: Measuring Capability Drift and Regression in Production | Zylos Research",
   "id": "ai-agent-longitudinal-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
@@ -44025,7 +44133,7 @@
   "type": "Concept",
   "quote": "the four-layer evaluation stack (regression suites with CI gates, a three-trigger cadence of commit, schedule, and event triggers, production monitoring with feedback loops, and LLM-as-judge calibration over time)",
   "id": "four-layer-evaluation-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
@@ -44034,7 +44142,7 @@
   "type": "Concept",
   "quote": "the four-layer evaluation stack (regression suites with CI gates, a three-trigger cadence of commit, schedule, and event triggers, production monitoring with feedback loops, and LLM-as-judge calibration over time)",
   "id": "three-trigger-cadence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
@@ -112878,6 +112986,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+  "kind": "source-note",
+  "surface": "Silent provider drift",
+  "type": "Concept",
+  "quote": "Silent provider drift is the default, not the exception.",
+  "id": "silent-provider-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+  "kind": "source-note",
+  "surface": "Canary",
+  "type": "Method",
+  "quote": "A canary is a fixed set of prompts through the production model path, judged by a pinned judge.",
+  "id": "canary",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+  "kind": "source-note",
+  "surface": "Pinned judge",
+  "type": "Method",
+  "quote": "A canary is a fixed set of prompts through the production model path, judged by a pinned judge.",
+  "id": "pinned-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+  "kind": "source-note",
+  "surface": "Self-preference bias",
+  "type": "Concept",
+  "quote": "a pinned judge from a different provider avoids self-preference bias (arXiv:2410.21819)",
+  "id": "self-preference-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+  "kind": "source-note",
+  "surface": "canary_score",
+  "type": "Metric",
+  "quote": "emits canary_score, which Prometheus scrapes and Grafana alerts on",
+  "id": "canary_score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+  "kind": "source-note",
+  "surface": "Prometheus",
+  "type": "Tool",
+  "quote": "emits canary_score, which Prometheus scrapes and Grafana alerts on",
+  "id": "prometheus",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+  "kind": "source-note",
+  "surface": "Grafana",
+  "type": "Tool",
+  "quote": "emits canary_score, which Prometheus scrapes and Grafana alerts on",
+  "id": "grafana",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+  "kind": "source-note",
+  "surface": "Simon Willison",
+  "type": "Person",
+  "quote": "Simon Willison's take on the postmortem: 'The evaluations Anthropic ran simply didn't capture the degradation users were reporting.'",
+  "id": "simon-willison",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic's August 2025 cascade had no server-side error.",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+  "kind": "source-note",
+  "surface": "Google",
+  "type": "Organization",
+  "quote": "Google's May 2025 silent redirect of gemini-2.5-pro-preview-03-25 to preview-05-06",
+  "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+  "kind": "source-note",
+  "surface": "arXiv:2410.21819",
+  "type": "Paper",
+  "quote": "a pinned judge from a different provider avoids self-preference bias (arXiv:2410.21819)",
+  "id": "arxiv-2410.21819",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+  "kind": "source-note",
+  "surface": "Online eval",
+  "type": "Method",
+  "quote": "those need an online eval on a sample of live production traffic",
+  "id": "online-evals",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
   "kind": "source-note",
   "surface": "Your LLM Is Lying to You Silently",
@@ -132585,7 +132801,7 @@
   "type": "Concept",
   "quote": "Agent quality is a time-varying signal, not a release-day property",
   "id": "agent-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
@@ -132594,7 +132810,7 @@
   "type": "Concept",
   "quote": "The three trigger layers split the work: commit-triggered suites of 50-100 tests gate a pull request against deliberate regressions",
   "id": "three-trigger-layers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
@@ -132603,7 +132819,7 @@
   "type": "Method",
   "quote": "commit-triggered suites of 50-100 tests gate a pull request against deliberate regressions",
   "id": "commit-triggered-suites",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
@@ -132612,7 +132828,7 @@
   "type": "Method",
   "quote": "schedule-triggered daily or weekly runs catch invisible upstream changes",
   "id": "schedule-triggered-runs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",
@@ -132621,7 +132837,7 @@
   "type": "Method",
   "quote": "event-triggered runs fire on production signals such as error-rate spikes, latency anomalies, and feedback-score drops",
   "id": "event-triggered-runs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "three-trigger-cadences-turn-agent-quality-from-a-launch-day-property-into-a-tracked-signal",

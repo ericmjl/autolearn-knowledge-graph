@@ -1,0 +1,133 @@
+{
+ "note": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "725237725852075a",
+ "extracted_at": "2026-12-22T15:22:31-05:00",
+ "prompt_tokens": 1896,
+ "completion_tokens": 4641,
+ "reasoning_tokens": 3670,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 127.3,
+ "completion_tokens_all": 4641,
+ "entities": [
+  {
+   "name": "Silent provider drift",
+   "type": "Concept",
+   "quote": "Silent provider drift is the default, not the exception."
+  },
+  {
+   "name": "Canary",
+   "type": "Method",
+   "quote": "A canary is a fixed set of prompts through the production model path, judged by a pinned judge."
+  },
+  {
+   "name": "Pinned judge",
+   "type": "Method",
+   "quote": "A canary is a fixed set of prompts through the production model path, judged by a pinned judge."
+  },
+  {
+   "name": "Self-preference bias",
+   "type": "Concept",
+   "quote": "a pinned judge from a different provider avoids self-preference bias (arXiv:2410.21819)"
+  },
+  {
+   "name": "canary_score",
+   "type": "Metric",
+   "quote": "emits canary_score, which Prometheus scrapes and Grafana alerts on"
+  },
+  {
+   "name": "Prometheus",
+   "type": "Tool",
+   "quote": "emits canary_score, which Prometheus scrapes and Grafana alerts on"
+  },
+  {
+   "name": "Grafana",
+   "type": "Tool",
+   "quote": "emits canary_score, which Prometheus scrapes and Grafana alerts on"
+  },
+  {
+   "name": "Simon Willison",
+   "type": "Person",
+   "quote": "Simon Willison's take on the postmortem: 'The evaluations Anthropic ran simply didn't capture the degradation users were reporting.'"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's August 2025 cascade had no server-side error."
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Google's May 2025 silent redirect of gemini-2.5-pro-preview-03-25 to preview-05-06"
+  },
+  {
+   "name": "arXiv:2410.21819",
+   "type": "Paper",
+   "quote": "a pinned judge from a different provider avoids self-preference bias (arXiv:2410.21819)"
+  },
+  {
+   "name": "Online eval",
+   "type": "Method",
+   "quote": "those need an online eval on a sample of live production traffic"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Canary",
+   "relation": "uses",
+   "target": "Pinned judge",
+   "quote": "A canary is a fixed set of prompts through the production model path, judged by a pinned judge.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says canary is judged by a pinned judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Canary",
+   "relation": "contrasts_with",
+   "target": "Online eval",
+   "quote": "Drift in own prompt templates, in the retrieval corpus, and in the user query distribution is invisible to a canary with 15 fixed prompts; those need an online eval on a sample of live production traffic",
+   "verifier": "supported",
+   "verifier_reason": "Canary and online eval are contrasted as alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Canary",
+   "relation": "measured_by",
+   "target": "canary_score",
+   "quote": "A 30-line hourly canary with a four-line alert. Ten to twenty narrow, verifiable, deterministic prompts run through the production path hourly; a pinned OpenAI judge scores each against a known-good baseline and emits canary_score",
+   "verifier": "co_mention",
+   "verifier_reason": "canary_score is emitted output metric, not evaluator of canary."
+  },
+  {
+   "source": "Prometheus",
+   "relation": "uses",
+   "target": "canary_score",
+   "quote": "emits canary_score, which Prometheus scrapes and Grafana alerts on",
+   "verifier": "supported",
+   "verifier_reason": "Prometheus scrapes canary_score.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Grafana",
+   "relation": "uses",
+   "target": "canary_score",
+   "quote": "emits canary_score, which Prometheus scrapes and Grafana alerts on",
+   "verifier": "supported",
+   "verifier_reason": "Grafana alerts on canary_score.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}
