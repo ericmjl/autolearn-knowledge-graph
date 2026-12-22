@@ -55427,6 +55427,66 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "longjudgebench": {
+   "name": "LongJudgeBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dr-bench": {
+   "name": "DR-Bench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "realdr": {
+   "name": "RealDR",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ma": {
+   "name": "MA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wp-bench": {
+   "name": "WP-Bench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reference-based-judging": {
+   "name": "reference-based judging",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vanilla-prompting": {
+   "name": "vanilla prompting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3-max": {
+   "name": "Qwen3-Max",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reference": {
+   "name": "Reference",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vanilla": {
+   "name": "Vanilla",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -84262,6 +84322,66 @@
    "string": 0.769,
    "cosine": 0.753,
    "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LongJudgeBench",
+   "b": "JudgeBench",
+   "b_id": "judgebench",
+   "string": 0.833,
+   "cosine": 0.782,
+   "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "DR-Bench",
+   "b": "3DSRBench",
+   "b_id": "3dsrbench",
+   "string": 0.824,
+   "cosine": 0.635,
+   "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "WP-Bench",
+   "b": "SWE-Bench Verified",
+   "b_id": "swe-bench-verified",
+   "string": 0.824,
+   "cosine": 0.741,
+   "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3-Max",
+   "b": "Qwen 3.8 Max",
+   "b_id": "qwen-3.8-max",
+   "string": 0.857,
+   "cosine": 0.9,
+   "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Reference",
+   "b": "self-reference",
+   "b_id": "self-reference",
+   "string": 0.783,
+   "cosine": 0.847,
+   "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Vanilla",
+   "b": "vanilla RAG",
+   "b_id": "vanilla-rag",
+   "string": 0.778,
+   "cosine": 0.812,
+   "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

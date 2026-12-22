@@ -1,0 +1,135 @@
+{
+ "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ad718edaf1b72f66",
+ "extracted_at": "2026-12-22T10:19:35-05:00",
+ "prompt_tokens": 1590,
+ "completion_tokens": 5122,
+ "reasoning_tokens": 4146,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 146.9,
+ "completion_tokens_all": 5122,
+ "entities": [
+  {
+   "name": "LongJudgeBench",
+   "type": "Dataset",
+   "quote": "The best-performing configuration reaches 0.6744 average accuracy in LongJudgeBench"
+  },
+  {
+   "name": "Verify",
+   "type": "Dataset",
+   "quote": "Verify reaches 0.6742"
+  },
+  {
+   "name": "DR-Bench",
+   "type": "Dataset",
+   "quote": "DR-Bench 0.6464"
+  },
+  {
+   "name": "RealDR",
+   "type": "Dataset",
+   "quote": "RealDR 0.4460"
+  },
+  {
+   "name": "MA",
+   "type": "Dataset",
+   "quote": "MA 0.4983"
+  },
+  {
+   "name": "WP-Bench",
+   "type": "Dataset",
+   "quote": "WP-Bench 0.5776"
+  },
+  {
+   "name": "reference-based judging",
+   "type": "Method",
+   "quote": "reference-based judging lifts the overall score"
+  },
+  {
+   "name": "vanilla prompting",
+   "type": "Method",
+   "quote": "under vanilla prompting to 0.5866"
+  },
+  {
+   "name": "Rubric",
+   "type": "Method",
+   "quote": "Rubric helps defined report tasks"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "average accuracy in LongJudgeBench"
+  }
+ ],
+ "relations": [
+  {
+   "source": "reference-based judging",
+   "relation": "improves_on",
+   "target": "vanilla prompting",
+   "quote": "reference-based judging lifts the overall score from 0.5334 under vanilla prompting to 0.5866",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says reference-based judging lifts score from vanilla prompting."
+  },
+  {
+   "source": "reference-based judging",
+   "relation": "evaluated_on",
+   "target": "Verify",
+   "quote": "reference-based judging lifts the overall score from 0.5334 under vanilla prompting to 0.5866, with the largest gain on Verify (0.5491 to 0.8169)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Verify scores (0.5491 to 0.8169), indicating evaluation on Verify."
+  },
+  {
+   "source": "Rubric",
+   "relation": "evaluated_on",
+   "target": "DR-Bench",
+   "quote": "Rubric helps defined report tasks (DR-Bench from 0.5479 to 0.7075)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives DR-Bench score improvement (0.5479 to 0.7075) for Rubric."
+  },
+  {
+   "source": "Verify",
+   "relation": "contrasts_with",
+   "target": "RealDR",
+   "quote": "Scenarios with structured anchors hold up well: Verify reaches 0.6742 and DR-Bench 0.6464. Subjective and domain-heavy scenarios sit far below: RealDR 0.4460, MA 0.4983, WP-Bench 0.5776.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts structured-anchor Verify with subjective RealDR."
+  },
+  {
+   "source": "DR-Bench",
+   "relation": "contrasts_with",
+   "target": "RealDR",
+   "quote": "Scenarios with structured anchors hold up well: Verify reaches 0.6742 and DR-Bench 0.6464. Subjective and domain-heavy scenarios sit far below: RealDR 0.4460, MA 0.4983, WP-Bench 0.5776.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts structured-anchor DR-Bench with subjective RealDR."
+  },
+  {
+   "source": "Verify",
+   "relation": "contrasts_with",
+   "target": "MA",
+   "quote": "Scenarios with structured anchors hold up well: Verify reaches 0.6742 and DR-Bench 0.6464. Subjective and domain-heavy scenarios sit far below: RealDR 0.4460, MA 0.4983, WP-Bench 0.5776.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts structured-anchor Verify with subjective MA."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LongJudgeBench",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "The best-performing configuration reaches 0.6744 average accuracy in LongJudgeBench",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions LongJudgeBench and accuracy, but attributes accuracy to the configuration, not the benchmark."
+  }
+ ]
+}

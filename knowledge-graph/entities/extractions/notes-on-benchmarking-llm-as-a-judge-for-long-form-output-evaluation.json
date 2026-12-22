@@ -1,0 +1,193 @@
+{
+ "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bd3a75c50c3dffce",
+ "extracted_at": "2026-12-22T10:19:27-05:00",
+ "prompt_tokens": 1795,
+ "completion_tokens": 5838,
+ "reasoning_tokens": 4430,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 138.8,
+ "completion_tokens_all": 5838,
+ "entities": [
+  {
+   "name": "LongJudgeBench",
+   "type": "Dataset",
+   "quote": "LongJudgeBench benchmarks LLM-as-a-judge reliability on long-form outputs."
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "LongJudgeBench benchmarks LLM-as-a-judge reliability on long-form outputs."
+  },
+  {
+   "name": "Qwen3-Max",
+   "type": "Tool",
+   "quote": "The best configuration, Qwen3-Max with reference, reaches an average accuracy of 0.6744"
+  },
+  {
+   "name": "DeepSeek-V4-Flash",
+   "type": "Tool",
+   "quote": "DeepSeek-V4-Flash + Reference 0.6650"
+  },
+  {
+   "name": "GLM-5.1",
+   "type": "Tool",
+   "quote": "GLM-5.1 + Reference 0.6496"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "reaches an average accuracy of 0.6744"
+  },
+  {
+   "name": "DR-Bench",
+   "type": "Dataset",
+   "quote": "DR-Bench improves from 0.5479 (Vanilla) to 0.7075 (Rubric)"
+  },
+  {
+   "name": "RealDR",
+   "type": "Dataset",
+   "quote": "RealDR from 0.4179 to 0.4787"
+  },
+  {
+   "name": "Verify",
+   "type": "Dataset",
+   "quote": "Verify reaches 0.6742"
+  },
+  {
+   "name": "Reference",
+   "type": "Method",
+   "quote": "Reference raises the overall score from 0.5334 under Vanilla to 0.5866"
+  },
+  {
+   "name": "Vanilla",
+   "type": "Method",
+   "quote": "Reference raises the overall score from 0.5334 under Vanilla to 0.5866"
+  },
+  {
+   "name": "Rubric",
+   "type": "Method",
+   "quote": "DR-Bench improves from 0.5479 (Vanilla) to 0.7075 (Rubric)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "evaluated_on",
+   "target": "LongJudgeBench",
+   "quote": "LongJudgeBench benchmarks LLM-as-a-judge reliability on long-form outputs.",
+   "verifier": "supported",
+   "verifier_reason": "LongJudgeBench benchmarks LLM-as-a-judge reliability."
+  },
+  {
+   "source": "Qwen3-Max",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "The best configuration, Qwen3-Max with reference, reaches an average accuracy of 0.6744",
+   "verifier": "supported",
+   "verifier_reason": "Qwen3-Max with reference reaches average accuracy 0.6744."
+  },
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "The best configuration, Qwen3-Max with reference, reaches an average accuracy of 0.6744 (DeepSeek-V4-Flash + Reference 0.6650, GLM-5.1 + Reference 0.6496).",
+   "verifier": "supported",
+   "verifier_reason": "DeepSeek-V4-Flash + Reference is listed with score 0.6650."
+  },
+  {
+   "source": "GLM-5.1",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "The best configuration, Qwen3-Max with reference, reaches an average accuracy of 0.6744 (DeepSeek-V4-Flash + Reference 0.6650, GLM-5.1 + Reference 0.6496).",
+   "verifier": "supported",
+   "verifier_reason": "GLM-5.1 + Reference is listed with score 0.6496."
+  },
+  {
+   "source": "Reference",
+   "relation": "improves_on",
+   "target": "Vanilla",
+   "quote": "Reference raises the overall score from 0.5334 under Vanilla to 0.5866",
+   "verifier": "supported",
+   "verifier_reason": "Reference raises score from 0.5334 under Vanilla to 0.5866."
+  },
+  {
+   "source": "DR-Bench",
+   "relation": "improves_on",
+   "target": "Vanilla",
+   "quote": "DR-Bench improves from 0.5479 (Vanilla) to 0.7075 (Rubric)",
+   "verifier": "supported",
+   "verifier_reason": "DR-Bench improves from 0.5479 (Vanilla) to 0.7075 (Rubric)."
+  },
+  {
+   "source": "Verify",
+   "relation": "contrasts_with",
+   "target": "RealDR",
+   "quote": "Verify reaches 0.6742 and DR-Bench 0.6464, while RealDR (0.4460), MA (0.4983), and WP-Bench (0.5776) sit lower",
+   "verifier": "supported",
+   "verifier_reason": "Verify is contrasted with RealDR, which sits lower."
+  },
+  {
+   "source": "Qwen3-Max",
+   "relation": "uses",
+   "target": "Reference",
+   "quote": "The best configuration, Qwen3-Max with reference, reaches an average accuracy of 0.6744",
+   "verifier": "supported",
+   "verifier_reason": "Qwen3-Max is configured with reference.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "uses",
+   "target": "Reference",
+   "quote": "DeepSeek-V4-Flash + Reference 0.6650",
+   "verifier": "supported",
+   "verifier_reason": "DeepSeek-V4-Flash + Reference is explicitly stated.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GLM-5.1",
+   "relation": "uses",
+   "target": "Reference",
+   "quote": "GLM-5.1 + Reference 0.6496",
+   "verifier": "supported",
+   "verifier_reason": "GLM-5.1 + Reference is explicitly stated.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DR-Bench",
+   "relation": "uses",
+   "target": "Rubric",
+   "quote": "DR-Bench improves from 0.5479 (Vanilla) to 0.7075 (Rubric)",
+   "verifier": "supported",
+   "verifier_reason": "DR-Bench improves to 0.7075 under Rubric.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "RealDR",
+   "relation": "improves_on",
+   "target": "Vanilla",
+   "quote": "DR-Bench improves from 0.5479 (Vanilla) to 0.7075 (Rubric) and RealDR from 0.4179 to 0.4787",
+   "verifier": "co_mention",
+   "verifier_reason": "RealDR improves from 0.4179 to 0.4787; Vanilla not tied to RealDR."
+  }
+ ]
+}

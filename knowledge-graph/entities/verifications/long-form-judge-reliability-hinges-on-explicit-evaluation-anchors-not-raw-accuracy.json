@@ -1,0 +1,70 @@
+{
+ "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1244,
+ "completion_tokens": 1563,
+ "reasoning_tokens": 1262,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 52.8,
+ "completion_tokens_all": 1563,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LongJudgeBench",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Quote mentions LongJudgeBench and accuracy, but attributes accuracy to the configuration, not the benchmark."
+  },
+  {
+   "id": 1,
+   "source": "reference-based judging",
+   "relation": "improves_on",
+   "target": "vanilla prompting",
+   "verdict": "supported",
+   "reason": "Quote explicitly says reference-based judging lifts score from vanilla prompting."
+  },
+  {
+   "id": 2,
+   "source": "reference-based judging",
+   "relation": "evaluated_on",
+   "target": "Verify",
+   "verdict": "supported",
+   "reason": "Quote gives Verify scores (0.5491 to 0.8169), indicating evaluation on Verify."
+  },
+  {
+   "id": 3,
+   "source": "Rubric",
+   "relation": "evaluated_on",
+   "target": "DR-Bench",
+   "verdict": "supported",
+   "reason": "Quote gives DR-Bench score improvement (0.5479 to 0.7075) for Rubric."
+  },
+  {
+   "id": 4,
+   "source": "Verify",
+   "relation": "contrasts_with",
+   "target": "RealDR",
+   "verdict": "supported",
+   "reason": "Quote contrasts structured-anchor Verify with subjective RealDR."
+  },
+  {
+   "id": 5,
+   "source": "DR-Bench",
+   "relation": "contrasts_with",
+   "target": "RealDR",
+   "verdict": "supported",
+   "reason": "Quote contrasts structured-anchor DR-Bench with subjective RealDR."
+  },
+  {
+   "id": 6,
+   "source": "Verify",
+   "relation": "contrasts_with",
+   "target": "MA",
+   "verdict": "supported",
+   "reason": "Quote contrasts structured-anchor Verify with subjective MA."
+  }
+ ]
+}

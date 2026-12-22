@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1385,
+ "completion_tokens": 1953,
+ "reasoning_tokens": 1457,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 54.7,
+ "completion_tokens_all": 1953,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-as-a-judge",
+   "relation": "evaluated_on",
+   "target": "LongJudgeBench",
+   "verdict": "supported",
+   "reason": "LongJudgeBench benchmarks LLM-as-a-judge reliability."
+  },
+  {
+   "id": 1,
+   "source": "Qwen3-Max",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Qwen3-Max with reference reaches average accuracy 0.6744."
+  },
+  {
+   "id": 2,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "DeepSeek-V4-Flash + Reference is listed with score 0.6650."
+  },
+  {
+   "id": 3,
+   "source": "GLM-5.1",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "GLM-5.1 + Reference is listed with score 0.6496."
+  },
+  {
+   "id": 4,
+   "source": "Reference",
+   "relation": "improves_on",
+   "target": "Vanilla",
+   "verdict": "supported",
+   "reason": "Reference raises score from 0.5334 under Vanilla to 0.5866."
+  },
+  {
+   "id": 5,
+   "source": "DR-Bench",
+   "relation": "improves_on",
+   "target": "Vanilla",
+   "verdict": "supported",
+   "reason": "DR-Bench improves from 0.5479 (Vanilla) to 0.7075 (Rubric)."
+  },
+  {
+   "id": 6,
+   "source": "RealDR",
+   "relation": "improves_on",
+   "target": "Vanilla",
+   "verdict": "co_mention",
+   "reason": "RealDR improves from 0.4179 to 0.4787; Vanilla not tied to RealDR."
+  },
+  {
+   "id": 7,
+   "source": "Verify",
+   "relation": "contrasts_with",
+   "target": "RealDR",
+   "verdict": "supported",
+   "reason": "Verify is contrasted with RealDR, which sits lower."
+  },
+  {
+   "id": 8,
+   "source": "Qwen3-Max",
+   "relation": "uses",
+   "target": "Reference",
+   "verdict": "supported",
+   "reason": "Qwen3-Max is configured with reference."
+  },
+  {
+   "id": 9,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "uses",
+   "target": "Reference",
+   "verdict": "supported",
+   "reason": "DeepSeek-V4-Flash + Reference is explicitly stated."
+  },
+  {
+   "id": 10,
+   "source": "GLM-5.1",
+   "relation": "uses",
+   "target": "Reference",
+   "verdict": "supported",
+   "reason": "GLM-5.1 + Reference is explicitly stated."
+  },
+  {
+   "id": 11,
+   "source": "DR-Bench",
+   "relation": "uses",
+   "target": "Rubric",
+   "verdict": "supported",
+   "reason": "DR-Bench improves to 0.7075 under Rubric."
+  }
+ ]
+}

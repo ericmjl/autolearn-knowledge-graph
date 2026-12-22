@@ -34317,6 +34317,96 @@
   "how": "alias"
  },
  {
+  "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+  "kind": "evergreen",
+  "surface": "LongJudgeBench",
+  "type": "Dataset",
+  "quote": "The best-performing configuration reaches 0.6744 average accuracy in LongJudgeBench",
+  "id": "longjudgebench",
+  "how": "new"
+ },
+ {
+  "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+  "kind": "evergreen",
+  "surface": "Verify",
+  "type": "Dataset",
+  "quote": "Verify reaches 0.6742",
+  "id": "verify",
+  "how": "alias"
+ },
+ {
+  "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+  "kind": "evergreen",
+  "surface": "DR-Bench",
+  "type": "Dataset",
+  "quote": "DR-Bench 0.6464",
+  "id": "dr-bench",
+  "how": "new"
+ },
+ {
+  "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+  "kind": "evergreen",
+  "surface": "RealDR",
+  "type": "Dataset",
+  "quote": "RealDR 0.4460",
+  "id": "realdr",
+  "how": "new"
+ },
+ {
+  "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+  "kind": "evergreen",
+  "surface": "MA",
+  "type": "Dataset",
+  "quote": "MA 0.4983",
+  "id": "ma",
+  "how": "new"
+ },
+ {
+  "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+  "kind": "evergreen",
+  "surface": "WP-Bench",
+  "type": "Dataset",
+  "quote": "WP-Bench 0.5776",
+  "id": "wp-bench",
+  "how": "new"
+ },
+ {
+  "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+  "kind": "evergreen",
+  "surface": "reference-based judging",
+  "type": "Method",
+  "quote": "reference-based judging lifts the overall score",
+  "id": "reference-based-judging",
+  "how": "new"
+ },
+ {
+  "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+  "kind": "evergreen",
+  "surface": "vanilla prompting",
+  "type": "Method",
+  "quote": "under vanilla prompting to 0.5866",
+  "id": "vanilla-prompting",
+  "how": "new"
+ },
+ {
+  "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+  "kind": "evergreen",
+  "surface": "Rubric",
+  "type": "Method",
+  "quote": "Rubric helps defined report tasks",
+  "id": "rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "average accuracy in LongJudgeBench",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
   "note": "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows",
   "kind": "evergreen",
   "surface": "ACM-Post-Trained",
@@ -48348,6 +48438,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+  "kind": "source-note",
+  "surface": "LongJudgeBench",
+  "type": "Dataset",
+  "quote": "LongJudgeBench benchmarks LLM-as-a-judge reliability on long-form outputs.",
+  "id": "longjudgebench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+  "kind": "source-note",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "LongJudgeBench benchmarks LLM-as-a-judge reliability on long-form outputs.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+  "kind": "source-note",
+  "surface": "Qwen3-Max",
+  "type": "Tool",
+  "quote": "The best configuration, Qwen3-Max with reference, reaches an average accuracy of 0.6744",
+  "id": "qwen3-max",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+  "kind": "source-note",
+  "surface": "DeepSeek-V4-Flash",
+  "type": "Tool",
+  "quote": "DeepSeek-V4-Flash + Reference 0.6650",
+  "id": "deepseek-v4-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+  "kind": "source-note",
+  "surface": "GLM-5.1",
+  "type": "Tool",
+  "quote": "GLM-5.1 + Reference 0.6496",
+  "id": "glm-5.1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "reaches an average accuracy of 0.6744",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+  "kind": "source-note",
+  "surface": "DR-Bench",
+  "type": "Dataset",
+  "quote": "DR-Bench improves from 0.5479 (Vanilla) to 0.7075 (Rubric)",
+  "id": "dr-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+  "kind": "source-note",
+  "surface": "RealDR",
+  "type": "Dataset",
+  "quote": "RealDR from 0.4179 to 0.4787",
+  "id": "realdr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+  "kind": "source-note",
+  "surface": "Verify",
+  "type": "Dataset",
+  "quote": "Verify reaches 0.6742",
+  "id": "verify",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+  "kind": "source-note",
+  "surface": "Reference",
+  "type": "Method",
+  "quote": "Reference raises the overall score from 0.5334 under Vanilla to 0.5866",
+  "id": "reference",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+  "kind": "source-note",
+  "surface": "Vanilla",
+  "type": "Method",
+  "quote": "Reference raises the overall score from 0.5334 under Vanilla to 0.5866",
+  "id": "vanilla",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+  "kind": "source-note",
+  "surface": "Rubric",
+  "type": "Method",
+  "quote": "DR-Bench improves from 0.5479 (Vanilla) to 0.7075 (Rubric)",
+  "id": "rubrics",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
   "kind": "source-note",
   "surface": "JitVul",
@@ -56778,7 +56976,7 @@
   "type": "Tool",
   "quote": "On the first three seeds of Qwen3 235B monitored runs (where the trained-against judge's accuracy dropped 43%)",
   "id": "qwen3-235b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
@@ -56823,7 +57021,7 @@
   "type": "Method",
   "quote": "screening rollouts at 5% FPR causes no representation drift for probe monitors",
   "id": "probe-monitors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
@@ -56841,7 +57039,7 @@
   "type": "Concept",
   "quote": "the model first learns to reward hack through semantic evasion",
   "id": "semantic-evasion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
@@ -56850,7 +57048,7 @@
   "type": "Concept",
   "quote": "then learns representation evasion after reward hacking becomes dominant",
   "id": "representation-evasion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
@@ -124296,7 +124494,7 @@
   "type": "Concept",
   "quote": "Screening, dropping probe-flagged rollouts at a 5% FPR, causes no representation drift",
   "id": "representation-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
@@ -124305,7 +124503,7 @@
   "type": "Method",
   "quote": "Screening, dropping probe-flagged rollouts at a 5% FPR, causes no representation drift",
   "id": "screening",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
@@ -124314,7 +124512,7 @@
   "type": "Method",
   "quote": "Screening and high-recall thresholds beat naive penalties in RL reward-hacking defense",
   "id": "naive-penalties",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
@@ -124323,7 +124521,7 @@
   "type": "Method",
   "quote": "Screening and high-recall thresholds beat naive penalties in RL reward-hacking defense",
   "id": "high-recall-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
@@ -124350,7 +124548,7 @@
   "type": "Dataset",
   "quote": "Lowering the threshold to raise recall, screening, and a stronger judge beat the naive baselines on both held-out environments: -22.4% reward hacking at a -1.2% performance cost in medical chat",
   "id": "medical-chat",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
@@ -124359,7 +124557,7 @@
   "type": "Dataset",
   "quote": "Lowering the threshold to raise recall, screening, and a stronger judge beat the naive baselines on both held-out environments: -22.4% reward hacking at a -1.2% performance cost in medical chat, and -86.2% full suppression with the best judge in biography generation",
   "id": "biography-generation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
@@ -124368,7 +124566,7 @@
   "type": "Method",
   "quote": "Qwen3-4B first learns semantic evasion and then representation evasion under probe penalty",
   "id": "probe-penalty",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
