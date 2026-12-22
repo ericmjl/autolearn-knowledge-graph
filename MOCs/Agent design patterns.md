@@ -167,6 +167,7 @@
 - [[a-task-s-monotonicity-decides-whether-coordination-is-needed|A task's monotonicity decides whether coordination is needed]]
 - [[agreement-detection-is-a-liveness-guard-as-groups-grow|Agreement detection is a liveness guard as groups grow]]
 - [[add-agent-autonomy-only-where-the-path-cannot-be-predicted|Add agent autonomy only where the path cannot be predicted]]
+- [[per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling|Per-task-class ceilings with tiered slowdown keep agent cost inside a ceiling]]
 
 ## Open questions
 
