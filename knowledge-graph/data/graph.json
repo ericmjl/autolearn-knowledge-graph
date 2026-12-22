@@ -39566,6 +39566,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains.md"
+    },
+    {
+      "id": "raw-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+      "type": "RawArticle",
+      "label": "Action Scaling vs. Trajectory Re-Runs: What Mid-Harness Shows",
+      "title": "Action Scaling vs. Trajectory Re-Runs: What Mid-Harness Shows",
+      "url": "https://www.itechguides.com/action-scaling-at-the-harness-boundary-when-it-beats-trajectory-re-runs/",
+      "hash_sha256": "4fec94e5715876aa",
+      "fetched_at": "2026-12-22T11:02:15Z",
+      "fetch_status": "ok",
+      "domain": "www.itechguides.com",
+      "path": "raw/action-scaling-vs-trajectory-re-runs-what-mid-harness-shows.md",
+      "created_at": "2026-12-22T11:15:30Z"
+    },
+    {
+      "id": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+      "type": "SourceNote",
+      "label": "Notes on: Action Scaling vs. Trajectory Re-Runs: What Mid-Harness Shows",
+      "title": "Notes on: Action Scaling vs. Trajectory Re-Runs: What Mid-Harness Shows",
+      "raw": "action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+      "url": "https://www.itechguides.com/action-scaling-at-the-harness-boundary-when-it-beats-trajectory-re-runs/",
+      "created_at": "2026-12-22T11:02:43Z",
+      "updated_at": "2026-12-22T11:02:43Z",
+      "path": "source-notes/notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows.md"
+    },
+    {
+      "id": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+      "type": "EvergreenNote",
+      "label": "Mid-Harness candidate verification beats trajectory re-runs when the verifier is strong",
+      "title": "Mid-Harness candidate verification beats trajectory re-runs when the verifier is strong",
+      "slug": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+      "inputs": [
+        "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+        "tool-selection-is-a-selectivity-problem-not-a-coverage-problem"
+      ],
+      "provenance_urls": [
+        "https://www.itechguides.com/action-scaling-at-the-harness-boundary-when-it-beats-trajectory-re-runs/",
+        "https://iclr-blogposts.github.io/2026/blog/2026/bits-over-random/",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "https://www.anthropic.com/research/advanced-tool-use",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-22T11:12:03Z",
+      "updated_at": "2026-12-22T11:12:03Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong.md"
     }
   ],
   "edges": [
@@ -60390,6 +60439,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "structured-abstention-rationales-turn-judge-refusal-into-a-coordination-signal",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -60458,6 +60570,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
       "target": "raw-acm-agentic-context-management-for-long-horizon-tasks"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+      "target": "raw-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows"
     },
     {
       "type": "SUMMARIZES",
@@ -69453,6 +69570,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+      "target": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+      "target": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
       "target": "notes-on-milestone-based-agent-evaluation-snorkel-research"
     },
@@ -73169,64 +73296,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors",
-      "target": "calibration-loop",
+      "source": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+      "target": "inference-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-read-and-interpret-classical-llm-metrics-vs-llm-judge-metrics",
-      "target": "calibration-loop",
+      "source": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+      "target": "token-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge",
-      "target": "calibration-loop",
+      "source": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+      "target": "token-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
-      "target": "calibration-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges",
-      "target": "calibration-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor",
-      "target": "calibration-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
-      "target": "calibration-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar",
-      "target": "calibration-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "structured-abstention-rationales-turn-judge-refusal-into-a-coordination-signal",
-      "target": "calibration-loop",
+      "source": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+      "target": "tool-selection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

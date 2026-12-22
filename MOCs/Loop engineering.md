@@ -185,6 +185,7 @@
 - [[notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one|Self-Improving Harnesses Need a Verifier. Production Doesn't Have One.]]
 - [[notes-on-llm-router-quality-degradation-and-silent-user-churn|LLM Router Quality Degradation and Silent User Churn]]
 - [[notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution|Harness-Delta Attribution: Dissecting Gains From Harness Evolution]]
+- [[notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows|Action Scaling vs. Trajectory Re-Runs: What Mid-Harness Shows]]
 
 ## Notes
 
@@ -371,6 +372,7 @@
 - [[production-self-improving-harnesses-ship-as-reviewed-prs|Production self-improving harnesses ship as reviewed PRs]]
 - [[runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar|Runtime blocks close the calibration loop, or persistence bypasses the bar]]
 - [[a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice|A live-traffic fidelity judge gates routers before dashboards notice]]
+- [[mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong|Mid-Harness candidate verification beats trajectory re-runs when the verifier is strong]]
 
 ## Open questions
 
