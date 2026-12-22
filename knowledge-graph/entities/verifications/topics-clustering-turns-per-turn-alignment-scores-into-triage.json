@@ -1,0 +1,70 @@
+{
+ "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1225,
+ "completion_tokens": 1091,
+ "reasoning_tokens": 808,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.0,
+ "completion_tokens_all": 1091,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Braintrust",
+   "relation": "uses",
+   "target": "shared span ID",
+   "verdict": "supported",
+   "reason": "Quote places shared span ID within the Braintrust source structure."
+  },
+  {
+   "id": 1,
+   "source": "Topics",
+   "relation": "part_of",
+   "target": "triage loop",
+   "verdict": "supported",
+   "reason": "Topics clustering is paired with scoring to form the triage loop."
+  },
+  {
+   "id": 2,
+   "source": "Topics",
+   "relation": "contrasts_with",
+   "target": "unaggregated trace view",
+   "verdict": "supported",
+   "reason": "Unaggregated trace view is set against the Topics/triage approach."
+  },
+  {
+   "id": 3,
+   "source": "span-scoped brand-alignment scorer",
+   "relation": "uses",
+   "target": "shared span ID",
+   "verdict": "supported",
+   "reason": "Span-scoped scorer runs over the shared span ID structure."
+  },
+  {
+   "id": 4,
+   "source": "trace-scoped conversation-quality scorer",
+   "relation": "uses",
+   "target": "shared span ID",
+   "verdict": "supported",
+   "reason": "Trace-scoped scorer also runs over the shared span ID structure."
+  },
+  {
+   "id": 5,
+   "source": "satisfaction-style 1-5 grade",
+   "relation": "contrasts_with",
+   "target": "dual-score pair",
+   "verdict": "supported",
+   "reason": "1-5 grade is contrasted with the dual-score pair."
+  },
+  {
+   "id": 6,
+   "source": "Topics",
+   "relation": "uses",
+   "target": "Braintrust",
+   "verdict": "co_mention",
+   "reason": "Quote says triage layer comes from Braintrust source; does not say Topics uses it."
+  }
+ ]
+}

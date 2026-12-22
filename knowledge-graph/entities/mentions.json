@@ -35484,7 +35484,7 @@
   "type": "Method",
   "quote": "Mid-Harness candidate verification beats trajectory re-runs when the verifier is strong",
   "id": "mid-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
@@ -35493,7 +35493,7 @@
   "type": "Method",
   "quote": "Mid-Harness candidate verification beats trajectory re-runs when the verifier is strong",
   "id": "trajectory-re-runs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
@@ -35511,7 +35511,7 @@
   "type": "Tool",
   "quote": "the TMAX-9B generator went from 50.00% Pass@1 to 68.03%",
   "id": "tmax-9b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
@@ -35529,7 +35529,7 @@
   "type": "Dataset",
   "quote": "On the central TerminalBench-Lite comparison",
   "id": "terminalbench-lite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
@@ -35547,7 +35547,7 @@
   "type": "Method",
   "quote": "Mid-Harness combined with Best-of-3 trajectories reached 66.33%",
   "id": "best-of-3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
@@ -35556,7 +35556,7 @@
   "type": "Method",
   "quote": "against 59.18% for Best-of-7 alone",
   "id": "best-of-7",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
@@ -35565,7 +35565,7 @@
   "type": "Method",
   "quote": "verifier distillation moved Pass@1 only from 54.76% to 57.14%",
   "id": "verifier-distillation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
@@ -35583,7 +35583,7 @@
   "type": "Dataset",
   "quote": "46.67% to 48.00% on SWE-bench-Verified Mini",
   "id": "swe-bench-verified-mini",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
@@ -38364,7 +38364,7 @@
   "type": "Method",
   "quote": "pairwise self-verification performed best",
   "id": "pairwise-self-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
@@ -69630,6 +69630,96 @@
   "type": "Organization",
   "quote": "Anthropic advises starting with 20-50 simple tasks drawn from real failures.",
   "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+  "kind": "source-note",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "both LLM-as-a-judge",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+  "kind": "source-note",
+  "surface": "GPT-5 Mini",
+  "type": "Tool",
+  "quote": "GPT-5 Mini against a GPT-4o chatbot",
+  "id": "gpt-5-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+  "kind": "source-note",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "GPT-5 Mini against a GPT-4o chatbot",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+  "kind": "source-note",
+  "surface": "single-turn scoring",
+  "type": "Method",
+  "quote": "Single-turn scoring (brand alignment per response, A=100%, B=50%, C=0%)",
+  "id": "single-turn-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+  "kind": "source-note",
+  "surface": "multi-turn scoring",
+  "type": "Method",
+  "quote": "multi-turn scoring (conversation-level resolution, Yes=100%, No=0%)",
+  "id": "multi-turn-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+  "kind": "source-note",
+  "surface": "shared span ID",
+  "type": "Concept",
+  "quote": "Nesting all turns under one conversation trace via a shared span ID",
+  "id": "shared-span-id",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+  "kind": "source-note",
+  "surface": "Topics",
+  "type": "Tool",
+  "quote": "Topics generates a natural-language summary per conversation",
+  "id": "topics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+  "kind": "source-note",
+  "surface": "online scoring rules",
+  "type": "Method",
+  "quote": "Online scoring rules in the Logs page under Automations run asynchronously",
+  "id": "online-scoring-rules",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+  "kind": "source-note",
+  "surface": "conversation-level failure modes",
+  "type": "Concept",
+  "quote": "conversation-level failure modes (dropped context, circular exchanges, unresolved issues)",
+  "id": "conversation-level-failure-modes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+  "kind": "source-note",
+  "surface": "Braintrust",
+  "type": "Organization",
+  "quote": "Braintrust's guidance on evaluating multi-turn conversations",
+  "id": "braintrust",
   "how": "alias"
  },
  {
@@ -132271,6 +132361,96 @@
   "quote": "Names and descriptions are the selection surface, and once every tool rests on that surface the visible pool stops identifying the right tool.",
   "id": "selection-surface",
   "how": "alias"
+ },
+ {
+  "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+  "kind": "evergreen",
+  "surface": "Topics",
+  "type": "Tool",
+  "quote": "Topics generates a natural-language summary per conversation",
+  "id": "topics",
+  "how": "alias"
+ },
+ {
+  "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+  "kind": "evergreen",
+  "surface": "Braintrust",
+  "type": "Organization",
+  "quote": "In the Braintrust source, a shared span ID nests every turn under one conversation trace",
+  "id": "braintrust",
+  "how": "alias"
+ },
+ {
+  "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+  "kind": "evergreen",
+  "surface": "shared span ID",
+  "type": "Concept",
+  "quote": "a shared span ID nests every turn under one conversation trace",
+  "id": "shared-span-id",
+  "how": "alias"
+ },
+ {
+  "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+  "kind": "evergreen",
+  "surface": "span-scoped brand-alignment scorer",
+  "type": "Method",
+  "quote": "a span-scoped brand-alignment scorer grading each response (A=100%, B=50%, C=0%)",
+  "id": "span-scoped-brand-alignment-scorer",
+  "how": "new"
+ },
+ {
+  "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+  "kind": "evergreen",
+  "surface": "trace-scoped conversation-quality scorer",
+  "type": "Method",
+  "quote": "a trace-scoped conversation-quality scorer asking one question, whether the thread resolved the issue (Yes=100%, No=0%)",
+  "id": "trace-scoped-conversation-quality-scorer",
+  "how": "new"
+ },
+ {
+  "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+  "kind": "evergreen",
+  "surface": "satisfaction-style 1-5 grade",
+  "type": "Concept",
+  "quote": "A satisfaction-style 1-5 grade can mask the rough-edged-but-resolved thread",
+  "id": "satisfaction-style-1-5-grade",
+  "how": "new"
+ },
+ {
+  "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+  "kind": "evergreen",
+  "surface": "dual-score pair",
+  "type": "Concept",
+  "quote": "the dual-score pair is the layer that separates them",
+  "id": "dual-score-pair",
+  "how": "new"
+ },
+ {
+  "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+  "kind": "evergreen",
+  "surface": "triage loop",
+  "type": "Concept",
+  "quote": "turns per-turn eval scores into an actionable triage loop",
+  "id": "triage-loop",
+  "how": "new"
+ },
+ {
+  "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+  "kind": "evergreen",
+  "surface": "unaggregated trace view",
+  "type": "Concept",
+  "quote": "an unaggregated trace view stops at debugging",
+  "id": "unaggregated-trace-view",
+  "how": "new"
+ },
+ {
+  "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+  "kind": "evergreen",
+  "surface": "conversation-level failures",
+  "type": "Concept",
+  "quote": "Span-level checks miss the conversation-level failures",
+  "id": "conversation-level-failures",
+  "how": "new"
  },
  {
   "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",

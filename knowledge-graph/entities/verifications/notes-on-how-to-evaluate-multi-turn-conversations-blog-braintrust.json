@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1019,
+ "completion_tokens": 1778,
+ "reasoning_tokens": 1597,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.7,
+ "completion_tokens_all": 1778,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "GPT-5 Mini",
+   "verdict": "supported",
+   "reason": "Quote identifies LLM-as-a-judge as GPT-5 Mini against a GPT-4o chatbot."
+  },
+  {
+   "id": 1,
+   "source": "multi-turn scoring",
+   "relation": "depends_on",
+   "target": "shared span ID",
+   "verdict": "supported",
+   "reason": "Shared span ID makes multi-turn scoring possible, implying dependence."
+  },
+  {
+   "id": 2,
+   "source": "single-turn scoring",
+   "relation": "contrasts_with",
+   "target": "multi-turn scoring",
+   "verdict": "supported",
+   "reason": "Single-turn and multi-turn scoring are contrasted as measuring different things."
+  },
+  {
+   "id": 3,
+   "source": "online scoring rules",
+   "relation": "uses",
+   "target": "LLM-as-a-judge",
+   "verdict": "supported",
+   "reason": "LLM-as-a-judge is run as online scoring rules, indicating online rules use it."
+  }
+ ]
+}

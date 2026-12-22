@@ -9131,7 +9131,8 @@
    "aliases": [
     "gpt-5.4-mini",
     "GPT-5.4-mini",
-    "GPT-5.4 mini"
+    "GPT-5.4 mini",
+    "GPT-5 Mini"
    ],
    "status": "auto"
   },
@@ -55184,6 +55185,84 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "single-turn-scoring": {
+   "name": "single-turn scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-turn-scoring": {
+   "name": "multi-turn scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-span-id": {
+   "name": "shared span ID",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "topics": {
+   "name": "Topics",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-scoring-rules": {
+   "name": "online scoring rules",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conversation-level-failure-modes": {
+   "name": "conversation-level failure modes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "span-scoped-brand-alignment-scorer": {
+   "name": "span-scoped brand-alignment scorer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trace-scoped-conversation-quality-scorer": {
+   "name": "trace-scoped conversation-quality scorer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "satisfaction-style-1-5-grade": {
+   "name": "satisfaction-style 1-5 grade",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dual-score-pair": {
+   "name": "dual-score pair",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "triage-loop": {
+   "name": "triage loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unaggregated-trace-view": {
+   "name": "unaggregated trace view",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conversation-level-failures": {
+   "name": "conversation-level failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -83839,6 +83918,76 @@
    "string": 0.75,
    "cosine": 0.799,
    "note": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single-turn scoring",
+   "b": "single-run scoring",
+   "b_id": "single-run-scoring",
+   "string": 0.919,
+   "cosine": 0.852,
+   "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-turn scoring",
+   "b": "multi-turn session",
+   "b_id": "multi-turn-session",
+   "string": 0.778,
+   "cosine": 0.848,
+   "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "shared span ID",
+   "b": "shared semantics",
+   "b_id": "shared-semantics",
+   "string": 0.759,
+   "cosine": 0.737,
+   "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "conversation-level failure modes",
+   "b": "conversation-level evals",
+   "b_id": "conversation-level-evals",
+   "string": 0.778,
+   "cosine": 0.722,
+   "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "triage loop",
+   "b": "agent loop",
+   "b_id": "agent-loop",
+   "string": 0.762,
+   "cosine": 0.747,
+   "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "unaggregated trace view",
+   "b": "aggregate view",
+   "b_id": "aggregate-view",
+   "string": 0.757,
+   "cosine": 0.71,
+   "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "conversation-level failures",
+   "b": "conversation-level failure modes",
+   "b_id": "conversation-level-failure-modes",
+   "string": 0.912,
+   "cosine": 0.886,
+   "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

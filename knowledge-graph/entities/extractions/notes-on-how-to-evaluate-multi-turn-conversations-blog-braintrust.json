@@ -1,0 +1,125 @@
+{
+ "note": "notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c92fe28380ada2a5",
+ "extracted_at": "2026-12-22T07:22:21-05:00",
+ "prompt_tokens": 1539,
+ "completion_tokens": 3323,
+ "reasoning_tokens": 2492,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 342.3,
+ "completion_tokens_all": 15323,
+ "entities": [
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "both LLM-as-a-judge"
+  },
+  {
+   "name": "GPT-5 Mini",
+   "type": "Tool",
+   "quote": "GPT-5 Mini against a GPT-4o chatbot"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "GPT-5 Mini against a GPT-4o chatbot"
+  },
+  {
+   "name": "single-turn scoring",
+   "type": "Method",
+   "quote": "Single-turn scoring (brand alignment per response, A=100%, B=50%, C=0%)"
+  },
+  {
+   "name": "multi-turn scoring",
+   "type": "Method",
+   "quote": "multi-turn scoring (conversation-level resolution, Yes=100%, No=0%)"
+  },
+  {
+   "name": "shared span ID",
+   "type": "Concept",
+   "quote": "Nesting all turns under one conversation trace via a shared span ID"
+  },
+  {
+   "name": "Topics",
+   "type": "Tool",
+   "quote": "Topics generates a natural-language summary per conversation"
+  },
+  {
+   "name": "online scoring rules",
+   "type": "Method",
+   "quote": "Online scoring rules in the Logs page under Automations run asynchronously"
+  },
+  {
+   "name": "conversation-level failure modes",
+   "type": "Concept",
+   "quote": "conversation-level failure modes (dropped context, circular exchanges, unresolved issues)"
+  },
+  {
+   "name": "Braintrust",
+   "type": "Organization",
+   "quote": "Braintrust's guidance on evaluating multi-turn conversations"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "GPT-5 Mini",
+   "quote": "Both scorers use LLM-as-a-judge (GPT-5 Mini against a GPT-4o chatbot)",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies LLM-as-a-judge as GPT-5 Mini against a GPT-4o chatbot.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "multi-turn scoring",
+   "relation": "depends_on",
+   "target": "shared span ID",
+   "quote": "Nesting all turns under one conversation trace via a shared span ID makes multi-turn scoring possible",
+   "verifier": "supported",
+   "verifier_reason": "Shared span ID makes multi-turn scoring possible, implying dependence."
+  },
+  {
+   "source": "single-turn scoring",
+   "relation": "contrasts_with",
+   "target": "multi-turn scoring",
+   "quote": "Single-turn scoring (brand alignment per response, A=100%, B=50%, C=0%) and multi-turn scoring (conversation-level resolution, Yes=100%, No=0%) measure different things and can diverge in either direction.",
+   "verifier": "supported",
+   "verifier_reason": "Single-turn and multi-turn scoring are contrasted as measuring different things."
+  },
+  {
+   "source": "online scoring rules",
+   "relation": "uses",
+   "target": "LLM-as-a-judge",
+   "quote": "both LLM-as-a-judge, run offline or as online scoring rules",
+   "verifier": "supported",
+   "verifier_reason": "LLM-as-a-judge is run as online scoring rules, indicating online rules use it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Topics",
+    "relation": "uses",
+    "target": "shared span ID",
+    "quote": "Logging uses a shared span id nesting turns under one trace, with both a span-scoped brand-alignment scorer and a trace-scoped conversation-quality scorer"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

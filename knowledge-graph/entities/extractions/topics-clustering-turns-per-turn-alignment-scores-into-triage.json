@@ -1,0 +1,152 @@
+{
+ "note": "topics-clustering-turns-per-turn-alignment-scores-into-triage",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "04bb6fb61d8a95a3",
+ "extracted_at": "2026-12-22T07:18:51-05:00",
+ "prompt_tokens": 1426,
+ "completion_tokens": 5478,
+ "reasoning_tokens": 4355,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 135.3,
+ "completion_tokens_all": 5478,
+ "entities": [
+  {
+   "name": "Topics",
+   "type": "Tool",
+   "quote": "Topics generates a natural-language summary per conversation"
+  },
+  {
+   "name": "Braintrust",
+   "type": "Organization",
+   "quote": "In the Braintrust source, a shared span ID nests every turn under one conversation trace"
+  },
+  {
+   "name": "shared span ID",
+   "type": "Concept",
+   "quote": "a shared span ID nests every turn under one conversation trace"
+  },
+  {
+   "name": "span-scoped brand-alignment scorer",
+   "type": "Method",
+   "quote": "a span-scoped brand-alignment scorer grading each response (A=100%, B=50%, C=0%)"
+  },
+  {
+   "name": "trace-scoped conversation-quality scorer",
+   "type": "Method",
+   "quote": "a trace-scoped conversation-quality scorer asking one question, whether the thread resolved the issue (Yes=100%, No=0%)"
+  },
+  {
+   "name": "satisfaction-style 1-5 grade",
+   "type": "Concept",
+   "quote": "A satisfaction-style 1-5 grade can mask the rough-edged-but-resolved thread"
+  },
+  {
+   "name": "dual-score pair",
+   "type": "Concept",
+   "quote": "the dual-score pair is the layer that separates them"
+  },
+  {
+   "name": "triage loop",
+   "type": "Concept",
+   "quote": "turns per-turn eval scores into an actionable triage loop"
+  },
+  {
+   "name": "unaggregated trace view",
+   "type": "Concept",
+   "quote": "an unaggregated trace view stops at debugging"
+  },
+  {
+   "name": "conversation-level failures",
+   "type": "Concept",
+   "quote": "Span-level checks miss the conversation-level failures"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Braintrust",
+   "relation": "uses",
+   "target": "shared span ID",
+   "quote": "In the Braintrust source, a shared span ID nests every turn under one conversation trace",
+   "verifier": "supported",
+   "verifier_reason": "Quote places shared span ID within the Braintrust source structure.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Topics",
+   "relation": "part_of",
+   "target": "triage loop",
+   "quote": "Topics clustering paired with trace-level conversation quality scoring turns per-turn eval scores into an actionable triage loop",
+   "verifier": "supported",
+   "verifier_reason": "Topics clustering is paired with scoring to form the triage loop."
+  },
+  {
+   "source": "Topics",
+   "relation": "contrasts_with",
+   "target": "unaggregated trace view",
+   "quote": "Topics clustering paired with trace-level conversation quality scoring turns per-turn eval scores into an actionable triage loop, because a per-turn brand-alignment grade says nothing about resolution and an unaggregated trace view stops at debugging.",
+   "verifier": "supported",
+   "verifier_reason": "Unaggregated trace view is set against the Topics/triage approach."
+  },
+  {
+   "source": "span-scoped brand-alignment scorer",
+   "relation": "uses",
+   "target": "shared span ID",
+   "quote": "a shared span ID nests every turn under one conversation trace, and two scorers run over that structure: a span-scoped brand-alignment scorer grading each response",
+   "verifier": "supported",
+   "verifier_reason": "Span-scoped scorer runs over the shared span ID structure.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "trace-scoped conversation-quality scorer",
+   "relation": "uses",
+   "target": "shared span ID",
+   "quote": "a shared span ID nests every turn under one conversation trace, and two scorers run over that structure: a span-scoped brand-alignment scorer grading each response (A=100%, B=50%, C=0%) and a trace-scoped conversation-quality scorer asking one question",
+   "verifier": "supported",
+   "verifier_reason": "Trace-scoped scorer also runs over the shared span ID structure.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "satisfaction-style 1-5 grade",
+   "relation": "contrasts_with",
+   "target": "dual-score pair",
+   "quote": "A satisfaction-style 1-5 grade can mask the rough-edged-but-resolved thread and the politeness-without-progress thread alike; the dual-score pair is the layer that separates them.",
+   "verifier": "supported",
+   "verifier_reason": "1-5 grade is contrasted with the dual-score pair."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "span-scoped brand-alignment scorer",
+    "relation": "contrasts_with",
+    "target": "conversation-level failures",
+    "quote": "Span-level checks miss the conversation-level failures"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Topics",
+   "relation": "uses",
+   "target": "Braintrust",
+   "quote": "That triage layer comes from the Braintrust source: Topics generates a natural-language summary per conversation, buckets the summaries into digestible clusters",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says triage layer comes from Braintrust source; does not say Topics uses it."
+  }
+ ]
+}
