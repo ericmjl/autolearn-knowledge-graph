@@ -97,6 +97,7 @@
 - [[notes-on-your-model-router-was-trained-on-your-eval-set-not-your-traffic-tianpan-co|Your Model Router Was Trained on Your Eval Set, Not Your Traffic - TianPan.co]]
 - [[notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action|DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds]]
 - [[notes-on-how-do-agreement-detection-agents-improve-distributed-coordination-outcomes-research|How do agreement-detection agents improve distributed coordination outcomes? · research question answered from AI papers]]
+- [[notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent|Beyond Component Strength: Synergistic Integration and Adaptive Calibration in Multi-Agent RAG Systems]]
 
 ## Notes
 

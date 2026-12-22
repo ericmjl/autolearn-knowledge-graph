@@ -38973,6 +38973,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/runtime-blocks-close-the-calibration-loop-or-persistence-bypasses-the-bar.md"
+    },
+    {
+      "id": "raw-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+      "type": "RawArticle",
+      "label": "Beyond Component Strength: Synergistic Integration and Adaptive Calibration in Multi-Agent RAG Systems",
+      "title": "Beyond Component Strength: Synergistic Integration and Adaptive Calibration in Multi-Agent RAG Systems",
+      "url": "https://arxiv.org/html/2511.21729",
+      "hash_sha256": "8ac61148c4b8247f",
+      "fetched_at": "2026-12-22T00:01:45Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent.md",
+      "created_at": "2026-12-22T00:19:18Z"
+    },
+    {
+      "id": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+      "type": "SourceNote",
+      "label": "Notes on: Beyond Component Strength: Synergistic Integration and Adaptive Calibration in Multi-Agent RAG Systems",
+      "title": "Notes on: Beyond Component Strength: Synergistic Integration and Adaptive Calibration in Multi-Agent RAG Systems",
+      "raw": "beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+      "url": "https://arxiv.org/html/2511.21729",
+      "created_at": "2026-12-22T00:02:16Z",
+      "updated_at": "2026-12-22T00:02:16Z",
+      "path": "source-notes/notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent.md"
+    },
+    {
+      "id": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+      "type": "EvergreenNote",
+      "label": "Ensemble validity is a labelling problem before it is a reliability problem",
+      "title": "Ensemble validity is a labelling problem before it is a reliability problem",
+      "slug": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+      "inputs": [
+        "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+        "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2511.21729",
+        "https://ape.socialcatalystlab.org/verify",
+        "https://www.ai21.com/blog/you-need-a-verifier/",
+        "https://en.wikipedia.org/wiki/Oversight",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-22T00:16:01Z",
+      "updated_at": "2026-12-22T00:16:01Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem.md"
     }
   ],
   "edges": [
@@ -59405,6 +59454,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+      "target": "precision-recall",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -59938,6 +60015,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
       "target": "raw-benchmarks-are-surprisingly-compaction-friendly"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+      "target": "raw-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent"
     },
     {
       "type": "SUMMARIZES",
@@ -66158,6 +66240,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+      "target": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem",
+      "target": "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "environment-grounded-lookahead-distills-search-into-foresight",
       "target": "notes-on-proact-agentic-lookahead-in-interactive-environments"
     },
@@ -72024,29 +72116,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
-      "target": "production-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
-      "target": "precision-recall",
+      "source": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+      "target": "hybrid-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
