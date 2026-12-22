@@ -3688,6 +3688,13 @@
   "publication": "Toloka",
   "date": "2026-12-10"
  },
+ "sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent": {
+  "title": "Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows",
+  "url": "https://aipapers.ai/paper/27162806",
+  "authors": "",
+  "publication": "AIPapers.ai",
+  "date": "2026-11-25"
+ },
  "sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026": {
   "title": "Sandbox Cold Start Bake-Off: Daytona, E2B, Modal, Vercel, Cloudflare — April 2026",
   "url": "https://www.getqpro.com/blog/sandbox-startup-benchmark-2026",
