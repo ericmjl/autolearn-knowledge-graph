@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1006,
+ "completion_tokens": 740,
+ "reasoning_tokens": 591,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.2,
+ "completion_tokens_all": 740,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Harness-Delta Attribution",
+   "relation": "uses",
+   "target": "Harness evolution",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both, but only says HDA decomposes harness evolution's gain."
+  },
+  {
+   "id": 1,
+   "source": "Meta-Harness",
+   "relation": "uses",
+   "target": "Qwen3.5-0.8B",
+   "verdict": "supported",
+   "reason": "Quote says a Meta-Harness run on Qwen3.5-0.8B used priors/recipes."
+  },
+  {
+   "id": 2,
+   "source": "ALFWorld",
+   "relation": "contrasts_with",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Quote sets ALFWorld and SWE-bench Verified against different dominating behaviors."
+  }
+ ]
+}

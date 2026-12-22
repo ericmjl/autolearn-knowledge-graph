@@ -27992,37 +27992,10 @@
  {
   "note": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
   "kind": "evergreen",
-  "surface": "HDA",
+  "surface": "Harness-Delta Attribution (HDA)",
   "type": "Method",
   "quote": "Harness-Delta Attribution (HDA) decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual",
-  "id": "hda",
-  "how": "alias"
- },
- {
-  "note": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
-  "kind": "evergreen",
-  "surface": "overfitting",
-  "type": "Concept",
-  "quote": "Harness-Delta Attribution (HDA) decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual",
-  "id": "overfitting",
-  "how": "alias"
- },
- {
-  "note": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
-  "kind": "evergreen",
-  "surface": "test-time scaling",
-  "type": "Concept",
-  "quote": "Harness-Delta Attribution (HDA) decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual",
-  "id": "test-time-scaling",
-  "how": "alias"
- },
- {
-  "note": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
-  "kind": "evergreen",
-  "surface": "residual",
-  "type": "Concept",
-  "quote": "Harness-Delta Attribution (HDA) decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual",
-  "id": "residual",
+  "id": "harness-delta-attribution",
   "how": "alias"
  },
  {
@@ -28066,7 +28039,7 @@
   "kind": "evergreen",
   "surface": "Qwen3-4B-Instruct-2507",
   "type": "Tool",
-  "quote": "The validation-selected Qwen3-4B-Instruct-2507 harness lifts held-out test from 4% to 22%",
+  "quote": "The validation-selected Qwen3-4B-Instruct-2507 harness lifts held-out test from 4% to 22% (HDA: 62% residual, 15% overfitting, 23% test-time scaling)",
   "id": "qwen3-4b-instruct-2507",
   "how": "alias"
  },
@@ -28075,8 +28048,17 @@
   "kind": "evergreen",
   "surface": "Qwen3-30B-A3B-Instruct-2507",
   "type": "Tool",
-  "quote": "Qwen3-30B-A3B-Instruct-2507 is cleaner: train-selected held-out test rises from 12% to 26%",
+  "quote": "Qwen3-30B-A3B-Instruct-2507 is cleaner: train-selected held-out test rises from 12% to 26% with 0% overfitting, 6% test-time scaling, and 94% residual",
   "id": "qwen3-30b-a3b-instruct-2507",
+  "how": "alias"
+ },
+ {
+  "note": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+  "kind": "evergreen",
+  "surface": "Qwen3.6-27B",
+  "type": "Tool",
+  "quote": "Qwen3.6-27B rises from 77% to 85% on training but from 66% to 64% on test",
+  "id": "qwen3.8-27b",
   "how": "alias"
  },
  {
@@ -28095,6 +28077,24 @@
   "type": "Tool",
   "quote": "even outperforms the evolved harness for Qwen3.6-35B-A3B",
   "id": "qwen3.6-35b-a3b",
+  "how": "alias"
+ },
+ {
+  "note": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+  "kind": "evergreen",
+  "surface": "overfitting",
+  "type": "Concept",
+  "quote": "HDA attributes 98% of the aggregate gain to overfitting",
+  "id": "overfitting",
+  "how": "alias"
+ },
+ {
+  "note": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+  "kind": "evergreen",
+  "surface": "test-time scaling",
+  "type": "Concept",
+  "quote": "overfitting and test-time scaling average 54% and 14% of the gain",
+  "id": "test-time-scaling",
   "how": "alias"
  },
  {
@@ -66069,6 +66069,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+  "kind": "source-note",
+  "surface": "Harness-Delta Attribution",
+  "type": "Method",
+  "quote": "The authors introduce Harness-Delta Attribution (HDA), which decomposes the observed gain into artifact-driven overfitting, test-time scaling, and a residual",
+  "id": "harness-delta-attribution",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+  "kind": "source-note",
+  "surface": "Harness evolution",
+  "type": "Concept",
+  "quote": "Harness evolution optimizes the prompts, tools, skills, memory, and orchestration code around a fixed-weight model against a search set",
+  "id": "harness-evolution",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+  "kind": "source-note",
+  "surface": "ALFWorld",
+  "type": "Dataset",
+  "quote": "Overfitting dominates ALFWorld and LiveMath",
+  "id": "alfworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+  "kind": "source-note",
+  "surface": "LiveMath",
+  "type": "Dataset",
+  "quote": "Overfitting dominates ALFWorld and LiveMath",
+  "id": "livemath",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+  "kind": "source-note",
+  "surface": "CREATE",
+  "type": "Dataset",
+  "quote": "test-time scaling dominates CREATE",
+  "id": "create",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+  "kind": "source-note",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "SWE-bench Verified shows the largest residuals",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+  "kind": "source-note",
+  "surface": "Meta-Harness",
+  "type": "Tool",
+  "quote": "Validation-based selection, tried in 16 Meta-Harness settings",
+  "id": "meta-harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+  "kind": "source-note",
+  "surface": "Qwen3.5-0.8B",
+  "type": "Tool",
+  "quote": "one Meta-Harness run on Qwen3.5-0.8B used object-location priors and fixed task recipes",
+  "id": "qwen3.5-0.8b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+  "kind": "source-note",
+  "surface": "overfitting",
+  "type": "Concept",
+  "quote": "overfitting accounts for an average of 54% of the gain",
+  "id": "overfitting",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+  "kind": "source-note",
+  "surface": "test-time scaling",
+  "type": "Concept",
+  "quote": "test-time scaling for 14%",
+  "id": "test-time-scaling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+  "kind": "source-note",
+  "surface": "residual",
+  "type": "Concept",
+  "quote": "the remaining gap between neutralized evolved and compute-matched baseline is the residual G",
+  "id": "residual",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+  "kind": "source-note",
+  "surface": "held-out evaluation",
+  "type": "Concept",
+  "quote": "The authors recommend pairing attribution with held-out evaluation",
+  "id": "held-out-evaluation",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution",
   "kind": "source-note",
   "surface": "Harness-Delta Attribution",
@@ -89151,7 +89259,7 @@
   "type": "Paper",
   "quote": "Notes on: RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation",
   "id": "rag-safety",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
@@ -89160,7 +89268,7 @@
   "type": "Method",
   "quote": "The paper conducts a systematic investigation of data-poisoning attacks against KG-RAG (knowledge-graph-based RAG) systems.",
   "id": "kg-rag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
@@ -89169,7 +89277,7 @@
   "type": "Concept",
   "quote": "RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation",
   "id": "knowledge-poisoning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
@@ -89178,7 +89286,7 @@
   "type": "Concept",
   "quote": "inserts perturbation triples that complete misleading inference chains in the knowledge graph",
   "id": "perturbation-triples",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
@@ -89187,7 +89295,7 @@
   "type": "Concept",
   "quote": "inserts perturbation triples that complete misleading inference chains in the knowledge graph",
   "id": "inference-chains",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
@@ -89196,7 +89304,7 @@
   "type": "Concept",
   "quote": "raising the odds that KG-RAG methods retrieve and rely on the perturbations during generation",
   "id": "perturbations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
@@ -89205,7 +89313,7 @@
   "type": "Concept",
   "quote": "The strategy first identifies adversarial target answers, then inserts perturbation triples",
   "id": "adversarial-target-answers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
@@ -89214,7 +89322,7 @@
   "type": "Concept",
   "quote": "explore the robustness of LLMs against adversarial knowledge",
   "id": "robustness-of-llms",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
@@ -89223,7 +89331,7 @@
   "type": "Concept",
   "quote": "Prior work on RAG poisoning studied unstructured textual knowledge bases; this work fills the gap for KGs",
   "id": "kgs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
@@ -89232,7 +89340,7 @@
   "type": "Concept",
   "quote": "Prior work on RAG poisoning studied unstructured textual knowledge bases; this work fills the gap for KGs",
   "id": "unstructured-textual-knowledge-bases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-wikipedia",
@@ -114954,7 +115062,7 @@
   "type": "Concept",
   "quote": "document-level filters do not catch it",
   "id": "document-level-filters",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
@@ -114972,7 +115080,7 @@
   "type": "Concept",
   "quote": "provenance at ingestion, triple validation, and chain-level re-checks belong before any KG-RAG answer is trusted",
   "id": "triple-validation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
@@ -114981,7 +115089,7 @@
   "type": "Concept",
   "quote": "provenance at ingestion, triple validation, and chain-level re-checks belong before any KG-RAG answer is trusted",
   "id": "chain-level-re-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",

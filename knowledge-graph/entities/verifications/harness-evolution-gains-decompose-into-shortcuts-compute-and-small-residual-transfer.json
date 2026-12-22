@@ -2,45 +2,45 @@
  "note": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
  "verifier_version": "v2",
  "candidates": 7,
- "prompt_tokens": 1242,
- "completion_tokens": 1052,
- "reasoning_tokens": 734,
+ "prompt_tokens": 1254,
+ "completion_tokens": 1204,
+ "reasoning_tokens": 893,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 22.9,
- "completion_tokens_all": 1052,
+ "seconds": 28.9,
+ "completion_tokens_all": 1204,
  "judgments": [
   {
    "id": 0,
    "source": "overfitting",
    "relation": "part_of",
-   "target": "HDA",
+   "target": "Harness-Delta Attribution (HDA)",
    "verdict": "supported",
-   "reason": "HDA decomposes gap into overfitting, test-time scaling, residual; overfitting is a component."
+   "reason": "HDA decomposes the gap into overfitting, test-time scaling, residual."
   },
   {
    "id": 1,
    "source": "test-time scaling",
    "relation": "part_of",
-   "target": "HDA",
+   "target": "Harness-Delta Attribution (HDA)",
    "verdict": "supported",
-   "reason": "Same decomposition quote lists test-time scaling as an HDA component."
+   "reason": "HDA decomposes the gap into overfitting, test-time scaling, residual."
   },
   {
    "id": 2,
-   "source": "residual",
-   "relation": "part_of",
-   "target": "HDA",
-   "verdict": "supported",
-   "reason": "Same decomposition quote lists residual as an HDA component."
-  },
-  {
-   "id": 3,
-   "source": "HDA",
+   "source": "overfitting",
    "relation": "evaluated_on",
    "target": "ALFWorld",
    "verdict": "co_mention",
-   "reason": "HDA is applied to ALFWorld results, not itself tested/measured on ALFWorld."
+   "reason": "ALFWorld and overfitting are mentioned, but no evaluation relation is asserted."
+  },
+  {
+   "id": 3,
+   "source": "overfitting",
+   "relation": "evaluated_on",
+   "target": "LiveMath",
+   "verdict": "co_mention",
+   "reason": "Overfitting dominates LiveMath, but no evaluated_on relation is asserted."
   },
   {
    "id": 4,
@@ -48,7 +48,7 @@
    "relation": "evaluated_on",
    "target": "SWE-bench Verified",
    "verdict": "supported",
-   "reason": "Quote places Qwen3-4B-Instruct-2507 harness on SWE-bench Verified with held-out test gains."
+   "reason": "Qwen3-4B-Instruct-2507 harness lifts held-out test on SWE-bench Verified."
   },
   {
    "id": 5,
@@ -56,7 +56,7 @@
    "relation": "evaluated_on",
    "target": "CREATE",
    "verdict": "supported",
-   "reason": "Quote places Claude Haiku 4.5 in CREATE with gain recovery measured there."
+   "reason": "Claude Haiku 4.5 gain is discussed in CREATE context."
   },
   {
    "id": 6,
@@ -64,7 +64,7 @@
    "relation": "evaluated_on",
    "target": "CREATE",
    "verdict": "supported",
-   "reason": "Quote places Qwen3.6-35B-A3B in CREATE with evolved harness comparison."
+   "reason": "Qwen3.6-35B-A3B is discussed in CREATE context."
   }
  ]
 }

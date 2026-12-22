@@ -4,34 +4,19 @@
  "prompt_version": "e3",
  "model": "inkling-2-mini",
  "mode": "whole",
- "note_sha": "d94ad181d435e27f",
- "extracted_at": "2026-12-04T14:38:38-05:00",
- "prompt_tokens": 1935,
- "completion_tokens": 5855,
- "reasoning_tokens": 4366,
+ "note_sha": "9eb24cf924f8430e",
+ "extracted_at": "2026-12-22T04:22:55-05:00",
+ "prompt_tokens": 2193,
+ "completion_tokens": 5493,
+ "reasoning_tokens": 3794,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 116.0,
- "completion_tokens_all": 5855,
+ "seconds": 134.8,
+ "completion_tokens_all": 5493,
  "entities": [
   {
-   "name": "HDA",
+   "name": "Harness-Delta Attribution (HDA)",
    "type": "Method",
-   "quote": "Harness-Delta Attribution (HDA) decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual"
-  },
-  {
-   "name": "overfitting",
-   "type": "Concept",
-   "quote": "Harness-Delta Attribution (HDA) decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual"
-  },
-  {
-   "name": "test-time scaling",
-   "type": "Concept",
-   "quote": "Harness-Delta Attribution (HDA) decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual"
-  },
-  {
-   "name": "residual",
-   "type": "Concept",
    "quote": "Harness-Delta Attribution (HDA) decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual"
   },
   {
@@ -57,12 +42,17 @@
   {
    "name": "Qwen3-4B-Instruct-2507",
    "type": "Tool",
-   "quote": "The validation-selected Qwen3-4B-Instruct-2507 harness lifts held-out test from 4% to 22%"
+   "quote": "The validation-selected Qwen3-4B-Instruct-2507 harness lifts held-out test from 4% to 22% (HDA: 62% residual, 15% overfitting, 23% test-time scaling)"
   },
   {
    "name": "Qwen3-30B-A3B-Instruct-2507",
    "type": "Tool",
-   "quote": "Qwen3-30B-A3B-Instruct-2507 is cleaner: train-selected held-out test rises from 12% to 26%"
+   "quote": "Qwen3-30B-A3B-Instruct-2507 is cleaner: train-selected held-out test rises from 12% to 26% with 0% overfitting, 6% test-time scaling, and 94% residual"
+  },
+  {
+   "name": "Qwen3.6-27B",
+   "type": "Tool",
+   "quote": "Qwen3.6-27B rises from 77% to 85% on training but from 66% to 64% on test"
   },
   {
    "name": "Claude Haiku 4.5",
@@ -73,32 +63,34 @@
    "name": "Qwen3.6-35B-A3B",
    "type": "Tool",
    "quote": "even outperforms the evolved harness for Qwen3.6-35B-A3B"
+  },
+  {
+   "name": "overfitting",
+   "type": "Concept",
+   "quote": "HDA attributes 98% of the aggregate gain to overfitting"
+  },
+  {
+   "name": "test-time scaling",
+   "type": "Concept",
+   "quote": "overfitting and test-time scaling average 54% and 14% of the gain"
   }
  ],
  "relations": [
   {
    "source": "overfitting",
    "relation": "part_of",
-   "target": "HDA",
+   "target": "Harness-Delta Attribution (HDA)",
    "quote": "Harness-Delta Attribution (HDA) decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual",
    "verifier": "supported",
-   "verifier_reason": "HDA decomposes gap into overfitting, test-time scaling, residual; overfitting is a component."
+   "verifier_reason": "HDA decomposes the gap into overfitting, test-time scaling, residual."
   },
   {
    "source": "test-time scaling",
    "relation": "part_of",
-   "target": "HDA",
+   "target": "Harness-Delta Attribution (HDA)",
    "quote": "Harness-Delta Attribution (HDA) decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual",
    "verifier": "supported",
-   "verifier_reason": "Same decomposition quote lists test-time scaling as an HDA component."
-  },
-  {
-   "source": "residual",
-   "relation": "part_of",
-   "target": "HDA",
-   "quote": "Harness-Delta Attribution (HDA) decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual",
-   "verifier": "supported",
-   "verifier_reason": "Same decomposition quote lists residual as an HDA component."
+   "verifier_reason": "HDA decomposes the gap into overfitting, test-time scaling, residual."
   },
   {
    "source": "Qwen3-4B-Instruct-2507",
@@ -106,7 +98,7 @@
    "target": "SWE-bench Verified",
    "quote": "SWE-bench Verified is where evolution produces the most faithful gains, mainly for weaker executors with headroom. The validation-selected Qwen3-4B-Instruct-2507 harness lifts held-out test from 4% to 22%",
    "verifier": "supported",
-   "verifier_reason": "Quote places Qwen3-4B-Instruct-2507 harness on SWE-bench Verified with held-out test gains."
+   "verifier_reason": "Qwen3-4B-Instruct-2507 harness lifts held-out test on SWE-bench Verified."
   },
   {
    "source": "Claude Haiku 4.5",
@@ -114,7 +106,7 @@
    "target": "CREATE",
    "quote": "In CREATE, much of the gain is extra inference compute, and a call-matched baseline recovers 49% of the gain for Claude Haiku 4.5",
    "verifier": "supported",
-   "verifier_reason": "Quote places Claude Haiku 4.5 in CREATE with gain recovery measured there."
+   "verifier_reason": "Claude Haiku 4.5 gain is discussed in CREATE context."
   },
   {
    "source": "Qwen3.6-35B-A3B",
@@ -122,10 +114,20 @@
    "target": "CREATE",
    "quote": "In CREATE, much of the gain is extra inference compute, and a call-matched baseline recovers 49% of the gain for Claude Haiku 4.5 and even outperforms the evolved harness for Qwen3.6-35B-A3B.",
    "verifier": "supported",
-   "verifier_reason": "Quote places Qwen3.6-35B-A3B in CREATE with evolved harness comparison."
+   "verifier_reason": "Qwen3.6-35B-A3B is discussed in CREATE context."
   }
  ],
  "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Harness-Delta Attribution (HDA)",
+    "relation": "evaluated_on",
+    "target": "ALFWorld",
+    "quote": "In ALFWorld, all five models reach 100% training success yet HDA attributes 98% of the aggregate gain to overfitting"
+   },
+   "reason": "quote does not name both endpoints"
+  },
   {
    "kind": "relation",
    "item": {
@@ -135,23 +137,40 @@
     "quote": "SWE-bench Verified is where evolution produces the most faithful gains, mainly for weaker executors with headroom. Qwen3-30B-A3B-Instruct-2507 is cleaner: train-selected held-out test rises from 12% to 26%"
    },
    "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Qwen3.6-27B",
+    "relation": "evaluated_on",
+    "target": "SWE-bench Verified",
+    "quote": "SWE-bench Verified is where evolution produces the most faithful gains, mainly for weaker executors with headroom. Strong executors barely improve despite honest scaffolding: Qwen3.6-27B rises from 77% to 85% on training but from 66% to 64% on test"
+   },
+   "reason": "quote not in note"
   }
  ],
  "direction_flipped": [],
  "retyped": [],
  "raw_counts": {
   "entities": 12,
-  "relations": 8
+  "relations": 10
  },
  "rejected_by_verifier": [
   {
-   "source": "HDA",
+   "source": "overfitting",
    "relation": "evaluated_on",
    "target": "ALFWorld",
    "quote": "In ALFWorld, all five models reach 100% training success yet HDA attributes 98% of the aggregate gain to overfitting",
    "verifier": "co_mention",
-   "verifier_reason": "HDA is applied to ALFWorld results, not itself tested/measured on ALFWorld."
+   "verifier_reason": "ALFWorld and overfitting are mentioned, but no evaluation relation is asserted."
+  },
+  {
+   "source": "overfitting",
+   "relation": "evaluated_on",
+   "target": "LiveMath",
+   "quote": "overfitting dominates ALFWorld and LiveMath, test-time scaling dominates CREATE, and SWE-bench Verified shows the largest residuals.",
+   "verifier": "co_mention",
+   "verifier_reason": "Overfitting dominates LiveMath, but no evaluated_on relation is asserted."
   }
- ],
- "note_sha_before_style_rewrite": "865c9e2670abcf89"
+ ]
 }

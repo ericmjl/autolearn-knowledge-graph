@@ -7032,12 +7032,6 @@
    "aliases": [],
    "status": "auto"
   },
-  "hda": {
-   "name": "HDA",
-   "type": "Method",
-   "aliases": [],
-   "status": "auto"
-  },
   "overfitting": {
    "name": "overfitting",
    "type": "Concept",
@@ -55038,6 +55032,12 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "qwen3.5-0.8b": {
+   "name": "Qwen3.5-0.8B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -83543,6 +83543,16 @@
    "string": 0.811,
    "cosine": 0.78,
    "note": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3.5-0.8B",
+   "b": "Qwen3.5-4B",
+   "b_id": "qwen3.5-4b",
+   "string": 0.818,
+   "cosine": 0.94,
+   "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,146 @@
+{
+ "note": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4bfb4345ae6b8d7f",
+ "extracted_at": "2026-12-22T04:22:30-05:00",
+ "prompt_tokens": 1821,
+ "completion_tokens": 3658,
+ "reasoning_tokens": 2659,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 109.7,
+ "completion_tokens_all": 3658,
+ "entities": [
+  {
+   "name": "Harness-Delta Attribution",
+   "type": "Method",
+   "quote": "The authors introduce Harness-Delta Attribution (HDA), which decomposes the observed gain into artifact-driven overfitting, test-time scaling, and a residual"
+  },
+  {
+   "name": "Harness evolution",
+   "type": "Concept",
+   "quote": "Harness evolution optimizes the prompts, tools, skills, memory, and orchestration code around a fixed-weight model against a search set"
+  },
+  {
+   "name": "ALFWorld",
+   "type": "Dataset",
+   "quote": "Overfitting dominates ALFWorld and LiveMath"
+  },
+  {
+   "name": "LiveMath",
+   "type": "Dataset",
+   "quote": "Overfitting dominates ALFWorld and LiveMath"
+  },
+  {
+   "name": "CREATE",
+   "type": "Dataset",
+   "quote": "test-time scaling dominates CREATE"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "SWE-bench Verified shows the largest residuals"
+  },
+  {
+   "name": "Meta-Harness",
+   "type": "Tool",
+   "quote": "Validation-based selection, tried in 16 Meta-Harness settings"
+  },
+  {
+   "name": "Qwen3.5-0.8B",
+   "type": "Tool",
+   "quote": "one Meta-Harness run on Qwen3.5-0.8B used object-location priors and fixed task recipes"
+  },
+  {
+   "name": "overfitting",
+   "type": "Concept",
+   "quote": "overfitting accounts for an average of 54% of the gain"
+  },
+  {
+   "name": "test-time scaling",
+   "type": "Concept",
+   "quote": "test-time scaling for 14%"
+  },
+  {
+   "name": "residual",
+   "type": "Concept",
+   "quote": "the remaining gap between neutralized evolved and compute-matched baseline is the residual G"
+  },
+  {
+   "name": "held-out evaluation",
+   "type": "Concept",
+   "quote": "The authors recommend pairing attribution with held-out evaluation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Meta-Harness",
+   "relation": "uses",
+   "target": "Qwen3.5-0.8B",
+   "quote": "one Meta-Harness run on Qwen3.5-0.8B used object-location priors and fixed task recipes",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a Meta-Harness run on Qwen3.5-0.8B used priors/recipes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ALFWorld",
+   "relation": "contrasts_with",
+   "target": "SWE-bench Verified",
+   "quote": "Overfitting dominates ALFWorld and LiveMath, test-time scaling dominates CREATE, and SWE-bench Verified shows the largest residuals.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets ALFWorld and SWE-bench Verified against different dominating behaviors."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "overfitting",
+    "relation": "part_of",
+    "target": "Harness-Delta Attribution",
+    "quote": "HDA decomposes the gain into overfitting, test-time scaling, and a residual"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "test-time scaling",
+    "relation": "part_of",
+    "target": "Harness-Delta Attribution",
+    "quote": "HDA decomposes the gain into overfitting, test-time scaling, and a residual"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "residual",
+    "relation": "part_of",
+    "target": "Harness-Delta Attribution",
+    "quote": "HDA decomposes the gain into overfitting, test-time scaling, and a residual"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Harness-Delta Attribution",
+   "relation": "uses",
+   "target": "Harness evolution",
+   "quote": "Harness evolution optimizes the prompts, tools, skills, memory, and orchestration code around a fixed-weight model against a search set, but the score gain it reports does not say why the harness improved. The authors introduce Harness-Delta Attribution (HDA), which decomposes the observed gain",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both, but only says HDA decomposes harness evolution's gain."
+  }
+ ]
+}
