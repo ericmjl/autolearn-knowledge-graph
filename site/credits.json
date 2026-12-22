@@ -2568,6 +2568,13 @@
   "publication": "Future AGI",
   "date": "2025-12-08"
  },
+ "llm-as-judge-calibration": {
+  "title": "LLM-as-Judge Calibration",
+  "url": "https://eval.qa/learn/llm-judge-calibration",
+  "authors": "Eval Qa",
+  "publication": "eval.qa Learn",
+  "date": "2026-02-20"
+ },
  "llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co": {
   "title": "LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co",
   "url": "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression",
