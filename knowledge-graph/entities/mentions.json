@@ -34323,7 +34323,7 @@
   "type": "Dataset",
   "quote": "The best-performing configuration reaches 0.6744 average accuracy in LongJudgeBench",
   "id": "longjudgebench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
@@ -34341,7 +34341,7 @@
   "type": "Dataset",
   "quote": "DR-Bench 0.6464",
   "id": "dr-bench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
@@ -34350,7 +34350,7 @@
   "type": "Dataset",
   "quote": "RealDR 0.4460",
   "id": "realdr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
@@ -34359,7 +34359,7 @@
   "type": "Dataset",
   "quote": "MA 0.4983",
   "id": "ma",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
@@ -34368,7 +34368,7 @@
   "type": "Dataset",
   "quote": "WP-Bench 0.5776",
   "id": "wp-bench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
@@ -34377,7 +34377,7 @@
   "type": "Method",
   "quote": "reference-based judging lifts the overall score",
   "id": "reference-based-judging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
@@ -34386,7 +34386,7 @@
   "type": "Method",
   "quote": "under vanilla prompting to 0.5866",
   "id": "vanilla-prompting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
@@ -48462,7 +48462,7 @@
   "type": "Tool",
   "quote": "The best configuration, Qwen3-Max with reference, reaches an average accuracy of 0.6744",
   "id": "qwen3-max",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
@@ -48525,7 +48525,7 @@
   "type": "Method",
   "quote": "Reference raises the overall score from 0.5334 under Vanilla to 0.5866",
   "id": "reference",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
@@ -48534,7 +48534,7 @@
   "type": "Method",
   "quote": "Reference raises the overall score from 0.5334 under Vanilla to 0.5866",
   "id": "vanilla",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
@@ -62043,6 +62043,114 @@
   "type": "Metric",
   "quote": "the strongest refusal F1 (71.5)",
   "id": "refusal-f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+  "kind": "source-note",
+  "surface": "EvoHarnessBench",
+  "type": "Dataset",
+  "quote": "EvoHarnessBench evaluates agents under outer harness evolution",
+  "id": "evoharnessbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+  "kind": "source-note",
+  "surface": "EnterpriseOps-Gym",
+  "type": "Dataset",
+  "quote": "from EnterpriseOps-Gym and Agents' Last Exam",
+  "id": "enterpriseops-gym",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+  "kind": "source-note",
+  "surface": "Agents' Last Exam",
+  "type": "Dataset",
+  "quote": "from EnterpriseOps-Gym and Agents' Last Exam",
+  "id": "agents-last-exam",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+  "kind": "source-note",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "representative frontier agents (ReAct, Codex) lose competence",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+  "kind": "source-note",
+  "surface": "MemToolAgent",
+  "type": "Method",
+  "quote": "On EOG, MemToolAgent reaches 38.6% pass rate",
+  "id": "memtoolagent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+  "kind": "source-note",
+  "surface": "Meta-Harness",
+  "type": "Method",
+  "quote": "Meta-Harness (35.2%)",
+  "id": "meta-harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+  "kind": "source-note",
+  "surface": "GEPA",
+  "type": "Method",
+  "quote": "GEPA and Meta-Harness achieve positive BWT over the tools axis",
+  "id": "gepa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+  "kind": "source-note",
+  "surface": "deployment evaluation",
+  "type": "Concept",
+  "quote": "deployment evaluation (no experience carried across stages)",
+  "id": "deployment-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+  "kind": "source-note",
+  "surface": "self-evolving adaptation evaluation",
+  "type": "Concept",
+  "quote": "self-evolving adaptation evaluation (persistent memories",
+  "id": "self-evolving-adaptation-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+  "kind": "source-note",
+  "surface": "BWT",
+  "type": "Metric",
+  "quote": "deployment BWT is negative on both EOG and ALE",
+  "id": "bwt",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+  "kind": "source-note",
+  "surface": "FWT",
+  "type": "Metric",
+  "quote": "their FWT on ALE falls to -28.5%",
+  "id": "fwt",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+  "kind": "source-note",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "MemToolAgent reaches 38.6% pass rate",
+  "id": "pass-rate",
   "how": "alias"
  },
  {
@@ -122479,6 +122587,87 @@
   "quote": "while on Mistral they mostly fire after the onset and work better as detectors",
   "id": "mistral",
   "how": "alias"
+ },
+ {
+  "note": "retention-degrades-as-the-supplied-harness-grows",
+  "kind": "evergreen",
+  "surface": "EvoHarnessBench",
+  "type": "Dataset",
+  "quote": "In the EvoHarnessBench source, frontier agents lose competence on previously solved tasks simply because the harness expands",
+  "id": "evoharnessbench",
+  "how": "alias"
+ },
+ {
+  "note": "retention-degrades-as-the-supplied-harness-grows",
+  "kind": "evergreen",
+  "surface": "GEPA",
+  "type": "Method",
+  "quote": "The EvoHarnessBench source reports that GEPA and Meta-Harness push backward transfer positive on the tools axis",
+  "id": "gepa",
+  "how": "alias"
+ },
+ {
+  "note": "retention-degrades-as-the-supplied-harness-grows",
+  "kind": "evergreen",
+  "surface": "Meta-Harness",
+  "type": "Method",
+  "quote": "The EvoHarnessBench source reports that GEPA and Meta-Harness push backward transfer positive on the tools axis",
+  "id": "meta-harness",
+  "how": "alias"
+ },
+ {
+  "note": "retention-degrades-as-the-supplied-harness-grows",
+  "kind": "evergreen",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "deployment Codex reaches -34.7% backward transfer",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "retention-degrades-as-the-supplied-harness-grows",
+  "kind": "evergreen",
+  "surface": "backward transfer",
+  "type": "Metric",
+  "quote": "deployment Codex reaches -34.7% backward transfer",
+  "id": "backward-transfer",
+  "how": "new"
+ },
+ {
+  "note": "retention-degrades-as-the-supplied-harness-grows",
+  "kind": "evergreen",
+  "surface": "Forward Transfer",
+  "type": "Metric",
+  "quote": "EvoHarnessBench reports relative Forward Transfer and relative Backward Transfer separately for every stage",
+  "id": "forward-transfer",
+  "how": "new"
+ },
+ {
+  "note": "retention-degrades-as-the-supplied-harness-grows",
+  "kind": "evergreen",
+  "surface": "delegation drift",
+  "type": "Concept",
+  "quote": "forgotten tasks show delegation drift rising from 13% to 25% as the pool grows",
+  "id": "delegation-drift",
+  "how": "new"
+ },
+ {
+  "note": "retention-degrades-as-the-supplied-harness-grows",
+  "kind": "evergreen",
+  "surface": "Harness-induced forgetting",
+  "type": "Concept",
+  "quote": "Harness-induced forgetting is not a single failure mode",
+  "id": "harness-induced-forgetting",
+  "how": "new"
+ },
+ {
+  "note": "retention-degrades-as-the-supplied-harness-grows",
+  "kind": "evergreen",
+  "surface": "historical-loss budget",
+  "type": "Concept",
+  "quote": "the single historical-loss budget in the guarded-harness note",
+  "id": "historical-loss-budget",
+  "how": "new"
  },
  {
   "note": "retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling",

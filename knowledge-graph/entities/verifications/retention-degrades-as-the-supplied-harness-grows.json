@@ -1,0 +1,46 @@
+{
+ "note": "retention-degrades-as-the-supplied-harness-grows",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 963,
+ "completion_tokens": 839,
+ "reasoning_tokens": 674,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.3,
+ "completion_tokens_all": 839,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GEPA",
+   "relation": "evaluated_on",
+   "target": "EvoHarnessBench",
+   "verdict": "supported",
+   "reason": "EvoHarnessBench source reports GEPA results on the tools axis."
+  },
+  {
+   "id": 1,
+   "source": "Meta-Harness",
+   "relation": "evaluated_on",
+   "target": "EvoHarnessBench",
+   "verdict": "supported",
+   "reason": "EvoHarnessBench source reports Meta-Harness results on the tools axis."
+  },
+  {
+   "id": 2,
+   "source": "Codex",
+   "relation": "measured_by",
+   "target": "backward transfer",
+   "verdict": "supported",
+   "reason": "Codex reaches -34.7% backward transfer, a measured metric."
+  },
+  {
+   "id": 3,
+   "source": "EvoHarnessBench",
+   "relation": "measured_by",
+   "target": "Forward Transfer",
+   "verdict": "wrong_type",
+   "reason": "EvoHarnessBench reports Forward Transfer; it is not measured by it."
+  }
+ ]
+}

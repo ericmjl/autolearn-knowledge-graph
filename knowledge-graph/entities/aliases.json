@@ -55487,6 +55487,66 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "memtoolagent": {
+   "name": "MemToolAgent",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deployment-evaluation": {
+   "name": "deployment evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-evolving-adaptation-evaluation": {
+   "name": "self-evolving adaptation evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bwt": {
+   "name": "BWT",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fwt": {
+   "name": "FWT",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "backward-transfer": {
+   "name": "backward transfer",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "forward-transfer": {
+   "name": "Forward Transfer",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delegation-drift": {
+   "name": "delegation drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-induced-forgetting": {
+   "name": "Harness-induced forgetting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "historical-loss-budget": {
+   "name": "historical-loss budget",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -84382,6 +84442,56 @@
    "string": 0.778,
    "cosine": 0.812,
    "note": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MemToolAgent",
+   "b": "SmoLAgents",
+   "b_id": "smolagents",
+   "string": 0.762,
+   "cosine": 0.62,
+   "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deployment evaluation",
+   "b": "Meta-evaluation",
+   "b_id": "meta-evaluation",
+   "string": 0.778,
+   "cosine": 0.751,
+   "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Forward Transfer",
+   "b": "backward transfer",
+   "b_id": "backward-transfer",
+   "string": 0.788,
+   "cosine": 0.89,
+   "note": "retention-degrades-as-the-supplied-harness-grows",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "delegation drift",
+   "b": "evaluation drift",
+   "b_id": "evaluation-drift",
+   "string": 0.812,
+   "cosine": 0.85,
+   "note": "retention-degrades-as-the-supplied-harness-grows",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Harness-induced forgetting",
+   "b": "harness-level forgetting",
+   "b_id": "harness-level-forgetting",
+   "string": 0.8,
+   "cosine": 0.871,
+   "note": "retention-degrades-as-the-supplied-harness-grows",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

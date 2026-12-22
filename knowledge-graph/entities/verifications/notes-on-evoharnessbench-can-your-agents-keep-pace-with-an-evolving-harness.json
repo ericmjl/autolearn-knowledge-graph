@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1185,
+ "completion_tokens": 1122,
+ "reasoning_tokens": 798,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.8,
+ "completion_tokens_all": 1122,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "deployment evaluation",
+   "relation": "contrasts_with",
+   "target": "self-evolving adaptation evaluation",
+   "verdict": "supported",
+   "reason": "Quote sets the two settings against each other with contrasting carried-experience properties."
+  },
+  {
+   "id": 1,
+   "source": "Codex",
+   "relation": "measured_by",
+   "target": "BWT",
+   "verdict": "supported",
+   "reason": "Quote states deployment Codex reaches -34.7% BWT."
+  },
+  {
+   "id": 2,
+   "source": "GEPA",
+   "relation": "measured_by",
+   "target": "BWT",
+   "verdict": "supported",
+   "reason": "Quote states GEPA achieves positive BWT."
+  },
+  {
+   "id": 3,
+   "source": "Meta-Harness",
+   "relation": "measured_by",
+   "target": "BWT",
+   "verdict": "supported",
+   "reason": "Quote states Meta-Harness achieves positive BWT."
+  },
+  {
+   "id": 4,
+   "source": "GEPA",
+   "relation": "measured_by",
+   "target": "FWT",
+   "verdict": "supported",
+   "reason": "Quote gives GEPA FWT of -28.5% on ALE."
+  },
+  {
+   "id": 5,
+   "source": "Meta-Harness",
+   "relation": "measured_by",
+   "target": "FWT",
+   "verdict": "supported",
+   "reason": "Quote gives Meta-Harness FWT of -11.1% on ALE."
+  },
+  {
+   "id": 6,
+   "source": "MemToolAgent",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Quote states MemToolAgent reaches 38.6% pass rate on EOG."
+  },
+  {
+   "id": 7,
+   "source": "Meta-Harness",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Quote lists Meta-Harness at 35.2% pass rate on EOG."
+  }
+ ]
+}

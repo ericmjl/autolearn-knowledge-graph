@@ -1,0 +1,152 @@
+{
+ "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "da50ce90594ded70",
+ "extracted_at": "2026-12-22T11:16:21-05:00",
+ "prompt_tokens": 1817,
+ "completion_tokens": 4870,
+ "reasoning_tokens": 3816,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.9,
+ "completion_tokens_all": 4870,
+ "entities": [
+  {
+   "name": "EvoHarnessBench",
+   "type": "Dataset",
+   "quote": "EvoHarnessBench evaluates agents under outer harness evolution"
+  },
+  {
+   "name": "EnterpriseOps-Gym",
+   "type": "Dataset",
+   "quote": "from EnterpriseOps-Gym and Agents' Last Exam"
+  },
+  {
+   "name": "Agents' Last Exam",
+   "type": "Dataset",
+   "quote": "from EnterpriseOps-Gym and Agents' Last Exam"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "representative frontier agents (ReAct, Codex) lose competence"
+  },
+  {
+   "name": "MemToolAgent",
+   "type": "Method",
+   "quote": "On EOG, MemToolAgent reaches 38.6% pass rate"
+  },
+  {
+   "name": "Meta-Harness",
+   "type": "Method",
+   "quote": "Meta-Harness (35.2%)"
+  },
+  {
+   "name": "GEPA",
+   "type": "Method",
+   "quote": "GEPA and Meta-Harness achieve positive BWT over the tools axis"
+  },
+  {
+   "name": "deployment evaluation",
+   "type": "Concept",
+   "quote": "deployment evaluation (no experience carried across stages)"
+  },
+  {
+   "name": "self-evolving adaptation evaluation",
+   "type": "Concept",
+   "quote": "self-evolving adaptation evaluation (persistent memories"
+  },
+  {
+   "name": "BWT",
+   "type": "Metric",
+   "quote": "deployment BWT is negative on both EOG and ALE"
+  },
+  {
+   "name": "FWT",
+   "type": "Metric",
+   "quote": "their FWT on ALE falls to -28.5%"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "MemToolAgent reaches 38.6% pass rate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "deployment evaluation",
+   "relation": "contrasts_with",
+   "target": "self-evolving adaptation evaluation",
+   "quote": "Two complementary settings expose the central challenges: deployment evaluation (no experience carried across stages) and self-evolving adaptation evaluation (persistent memories, skills, or prompts carried across stages and evaluated on a held-out split).",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two settings against each other with contrasting carried-experience properties."
+  },
+  {
+   "source": "Codex",
+   "relation": "measured_by",
+   "target": "BWT",
+   "quote": "deployment Codex reaches -34.7% BWT from agent-pool expansion alone",
+   "verifier": "supported",
+   "verifier_reason": "Quote states deployment Codex reaches -34.7% BWT."
+  },
+  {
+   "source": "GEPA",
+   "relation": "measured_by",
+   "target": "BWT",
+   "quote": "GEPA and Meta-Harness achieve positive BWT over the tools axis",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GEPA achieves positive BWT."
+  },
+  {
+   "source": "Meta-Harness",
+   "relation": "measured_by",
+   "target": "BWT",
+   "quote": "GEPA and Meta-Harness achieve positive BWT over the tools axis",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Meta-Harness achieves positive BWT."
+  },
+  {
+   "source": "GEPA",
+   "relation": "measured_by",
+   "target": "FWT",
+   "quote": "GEPA and Meta-Harness achieve positive BWT over the tools axis but their FWT on ALE falls to -28.5% and -11.1% respectively",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives GEPA FWT of -28.5% on ALE."
+  },
+  {
+   "source": "Meta-Harness",
+   "relation": "measured_by",
+   "target": "FWT",
+   "quote": "GEPA and Meta-Harness achieve positive BWT over the tools axis but their FWT on ALE falls to -28.5% and -11.1% respectively",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Meta-Harness FWT of -11.1% on ALE."
+  },
+  {
+   "source": "MemToolAgent",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "quote": "On EOG, MemToolAgent reaches 38.6% pass rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote states MemToolAgent reaches 38.6% pass rate on EOG."
+  },
+  {
+   "source": "Meta-Harness",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "quote": "On EOG, MemToolAgent reaches 38.6% pass rate, followed by ReasoningBank (36.9%) and Meta-Harness (35.2%), versus 30.2% without adaptation",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Meta-Harness at 35.2% pass rate on EOG."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

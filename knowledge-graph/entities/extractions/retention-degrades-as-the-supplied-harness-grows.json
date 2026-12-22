@@ -1,0 +1,106 @@
+{
+ "note": "retention-degrades-as-the-supplied-harness-grows",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "45013611ad2cdb6f",
+ "extracted_at": "2026-12-22T11:17:11-05:00",
+ "prompt_tokens": 1403,
+ "completion_tokens": 5615,
+ "reasoning_tokens": 4950,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 183.9,
+ "completion_tokens_all": 5615,
+ "entities": [
+  {
+   "name": "EvoHarnessBench",
+   "type": "Dataset",
+   "quote": "In the EvoHarnessBench source, frontier agents lose competence on previously solved tasks simply because the harness expands"
+  },
+  {
+   "name": "GEPA",
+   "type": "Method",
+   "quote": "The EvoHarnessBench source reports that GEPA and Meta-Harness push backward transfer positive on the tools axis"
+  },
+  {
+   "name": "Meta-Harness",
+   "type": "Method",
+   "quote": "The EvoHarnessBench source reports that GEPA and Meta-Harness push backward transfer positive on the tools axis"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "deployment Codex reaches -34.7% backward transfer"
+  },
+  {
+   "name": "backward transfer",
+   "type": "Metric",
+   "quote": "deployment Codex reaches -34.7% backward transfer"
+  },
+  {
+   "name": "Forward Transfer",
+   "type": "Metric",
+   "quote": "EvoHarnessBench reports relative Forward Transfer and relative Backward Transfer separately for every stage"
+  },
+  {
+   "name": "delegation drift",
+   "type": "Concept",
+   "quote": "forgotten tasks show delegation drift rising from 13% to 25% as the pool grows"
+  },
+  {
+   "name": "Harness-induced forgetting",
+   "type": "Concept",
+   "quote": "Harness-induced forgetting is not a single failure mode"
+  },
+  {
+   "name": "historical-loss budget",
+   "type": "Concept",
+   "quote": "the single historical-loss budget in the guarded-harness note"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GEPA",
+   "relation": "evaluated_on",
+   "target": "EvoHarnessBench",
+   "quote": "The EvoHarnessBench source reports that GEPA and Meta-Harness push backward transfer positive on the tools axis",
+   "verifier": "supported",
+   "verifier_reason": "EvoHarnessBench source reports GEPA results on the tools axis."
+  },
+  {
+   "source": "Meta-Harness",
+   "relation": "evaluated_on",
+   "target": "EvoHarnessBench",
+   "quote": "The EvoHarnessBench source reports that GEPA and Meta-Harness push backward transfer positive on the tools axis",
+   "verifier": "supported",
+   "verifier_reason": "EvoHarnessBench source reports Meta-Harness results on the tools axis."
+  },
+  {
+   "source": "Codex",
+   "relation": "measured_by",
+   "target": "backward transfer",
+   "quote": "deployment Codex reaches -34.7% backward transfer",
+   "verifier": "supported",
+   "verifier_reason": "Codex reaches -34.7% backward transfer, a measured metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "EvoHarnessBench",
+   "relation": "measured_by",
+   "target": "Forward Transfer",
+   "quote": "EvoHarnessBench reports relative Forward Transfer and relative Backward Transfer separately for every stage",
+   "verifier": "wrong_type",
+   "verifier_reason": "EvoHarnessBench reports Forward Transfer; it is not measured by it."
+  }
+ ]
+}
