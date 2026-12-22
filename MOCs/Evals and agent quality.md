@@ -333,6 +333,7 @@
 - [[notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution|Harness-Delta Attribution: Dissecting Gains From Harness Evolution]]
 - [[notes-on-llm-evaluation-architecture-in-2026-the-three-tier-stack-that-scales|LLM Evaluation Architecture in 2026: The Three-Tier Stack That Scales]]
 - [[notes-on-how-to-evaluate-multi-turn-conversations-blog-braintrust|How to evaluate multi-turn conversations - Blog - Braintrust]]
+- [[notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl|Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL]]
 
 ## Notes
 
@@ -687,6 +688,7 @@
 - [[a-live-traffic-fidelity-judge-gates-routers-before-dashboards-notice|A live-traffic fidelity judge gates routers before dashboards notice]]
 - [[a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains|A tiered evaluation stack keeps calibration honest and cost-bounded across weekly retrains]]
 - [[topics-clustering-turns-per-turn-alignment-scores-into-triage|Topics clustering turns per-turn alignment scores into triage]]
+- [[screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense|Screening and high-recall thresholds beat naive penalties in RL reward-hacking defense]]
 
 ## Open questions
 

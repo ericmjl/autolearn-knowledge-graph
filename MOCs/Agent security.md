@@ -118,6 +118,7 @@
 - [[notes-on-the-myth-of-opaque-ai-reasoning-tokens|The Myth of Opaque AI Reasoning Tokens]]
 - [[notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure|Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure]]
 - [[notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse|Monitoring Activations for Real-Time Detection of Cyber Misuse]]
+- [[notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl|Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL]]
 
 ## Notes
 

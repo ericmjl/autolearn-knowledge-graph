@@ -39730,6 +39730,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling.md"
+    },
+    {
+      "id": "raw-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+      "type": "RawArticle",
+      "label": "Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL",
+      "title": "Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL",
+      "url": "https://arxiv.org/html/2611.09828",
+      "hash_sha256": "0f0069d764bb624a",
+      "fetched_at": "2026-12-22T14:02:01Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl.md",
+      "created_at": "2026-12-22T14:15:16Z"
+    },
+    {
+      "id": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+      "type": "SourceNote",
+      "label": "Notes on: Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL",
+      "title": "Notes on: Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL",
+      "raw": "designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+      "url": "https://arxiv.org/html/2611.09828",
+      "created_at": "2026-12-22T14:02:59Z",
+      "updated_at": "2026-12-22T14:02:59Z",
+      "path": "source-notes/notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl.md"
+    },
+    {
+      "id": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+      "type": "EvergreenNote",
+      "label": "Screening and high-recall thresholds beat naive penalties in RL reward-hacking defense",
+      "title": "Screening and high-recall thresholds beat naive penalties in RL reward-hacking defense",
+      "slug": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+      "inputs": [
+        "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+        "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2611.09828",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+      ],
+      "created_at": "2026-12-22T14:12:00Z",
+      "updated_at": "2026-12-22T14:12:00Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense.md"
     }
   ],
   "edges": [
@@ -60652,6 +60703,202 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-coding-is-a-trap-lars-faye",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+      "target": "agent-reads",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agentic-spend-is-engineered-not-priced-by-the-token",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agentic-workflows-trade-latency-and-cost-for-performance",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agents-underestimate-their-own-token-cost-before-execution",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -61565,6 +61812,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-demystifying-evals-for-ai-agents",
       "target": "raw-demystifying-evals-for-ai-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
+      "target": "raw-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl"
     },
     {
       "type": "SUMMARIZES",
@@ -71530,6 +71782,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+      "target": "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "screening-and-high-recall-thresholds-beat-naive-penalties-in-rl-reward-hacking-defense",
+      "target": "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
       "target": "notes-on-harness-affects-cost-more-than-correctness"
     },
@@ -73473,202 +73735,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agentic-coding-is-a-trap-lars-faye",
-      "target": "agentic-workflows",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
-      "target": "agent-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
-      "target": "token-usage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
-      "target": "agent-reads",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
-      "target": "human-in-the-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
-      "target": "agentic-workflows",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
-      "target": "langgraph",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
-      "target": "million-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
-      "target": "agentic-workflows",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
-      "target": "agentic-workflows",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agentic-spend-is-engineered-not-priced-by-the-token",
-      "target": "agentic-workflows",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agentic-workflows-trade-latency-and-cost-for-performance",
-      "target": "agentic-workflows",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agents-underestimate-their-own-token-cost-before-execution",
-      "target": "agentic-workflows",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
-      "target": "agent-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
-      "target": "token-usage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
-      "target": "langgraph",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
-      "target": "agent-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
-      "target": "million-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
-      "target": "code-review",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
-      "target": "agentic-workflows",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
