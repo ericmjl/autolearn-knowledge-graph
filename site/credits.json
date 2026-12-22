@@ -1280,6 +1280,13 @@
   "publication": "Anthropic",
   "date": "2026-01-09"
  },
+ "designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl": {
+  "title": "Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL",
+  "url": "https://arxiv.org/html/2611.09828",
+  "authors": "Aria Wong Affiliation MATS Joshua Engels Neel Nanda Affiliation Google DeepMind",
+  "publication": "arXiv",
+  "date": "2026-05-05"
+ },
  "designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom": {
   "title": "Designing Spend Guardrails for Agents That Amplify Token Usage — OpenAgent.Mom",
   "url": "https://openagents.mom/blog/designing-spend-guardrails-for-agents-that-amplify-token-usage",
