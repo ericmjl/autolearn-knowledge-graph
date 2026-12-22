@@ -9195,7 +9195,7 @@
   "type": "Concept",
   "quote": "An agent's audit chain must be append-only, hash-chained, and unreachable from the agent's write path.",
   "id": "audit-chain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
@@ -9204,7 +9204,7 @@
   "type": "Method",
   "quote": "the tamper-evident record comes from the merkle chain",
   "id": "merkle-chain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
@@ -9213,7 +9213,7 @@
   "type": "Tool",
   "quote": "the agent proposes a transaction through fiscalgate, fiscalgate approves or rejects it on policy",
   "id": "fiscalgate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
@@ -9222,7 +9222,7 @@
   "type": "Tool",
   "quote": "nono's implementation adds cryptographic proofs that verify the record was not forged, edited, or truncated",
   "id": "nono",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
@@ -9231,7 +9231,7 @@
   "type": "Tool",
   "quote": "mnemopay layers the same primitive onto agent payments",
   "id": "mnemopay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
@@ -9240,7 +9240,7 @@
   "type": "Concept",
   "quote": "EU AI Act Article 12 requires automatic recording over the lifetime of the system",
   "id": "eu-ai-act-article-12",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
@@ -9249,7 +9249,7 @@
   "type": "Method",
   "quote": "A naive scan of the raw log found few secrets; replicating the attacker's encoding recovered about 4x the findings.",
   "id": "naive-scan",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
@@ -9285,7 +9285,7 @@
   "type": "Concept",
   "quote": "the tamper-evident record comes from the merkle chain",
   "id": "tamper-evident-record",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
@@ -28908,6 +28908,114 @@
   "how": "alias"
  },
  {
+  "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+  "kind": "evergreen",
+  "surface": "embedding drift",
+  "type": "Concept",
+  "quote": "Hashed and model-versioned chunks are the precondition for catching embedding drift.",
+  "id": "embedding-drift",
+  "how": "alias"
+ },
+ {
+  "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+  "kind": "evergreen",
+  "surface": "content drift",
+  "type": "Concept",
+  "quote": "drift arrives as content drift (source documents change while stored embeddings still reflect the old versions)",
+  "id": "content-drift",
+  "how": "new"
+ },
+ {
+  "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+  "kind": "evergreen",
+  "surface": "model drift",
+  "type": "Concept",
+  "quote": "and as model drift (the indexing model is replaced and new embeddings land in an incompatible vector space",
+  "id": "model-drift",
+  "how": "alias"
+ },
+ {
+  "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+  "kind": "evergreen",
+  "surface": "freshness rails",
+  "type": "Concept",
+  "quote": "The freshness rails are indexed_at, source_last_modified, ttl_days, content_hash, and embedding_model_version in every chunk",
+  "id": "freshness-rails",
+  "how": "new"
+ },
+ {
+  "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+  "kind": "evergreen",
+  "surface": "content hash",
+  "type": "Concept",
+  "quote": "A stored content hash catches a missed reindexing that a TTL alone misses",
+  "id": "content-hash",
+  "how": "alias"
+ },
+ {
+  "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+  "kind": "evergreen",
+  "surface": "TTL",
+  "type": "Concept",
+  "quote": "A stored content hash catches a missed reindexing that a TTL alone misses",
+  "id": "ttl",
+  "how": "alias"
+ },
+ {
+  "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "so the re-embed decision becomes an event measured against a golden set, not a calendar guess.",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+  "kind": "evergreen",
+  "surface": "weekly hash comparison",
+  "type": "Method",
+  "quote": "wire the weekly hash comparison into the freshness gate",
+  "id": "weekly-hash-comparison",
+  "how": "new"
+ },
+ {
+  "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+  "kind": "evergreen",
+  "surface": "freshness gate",
+  "type": "Concept",
+  "quote": "wire the weekly hash comparison into the freshness gate",
+  "id": "freshness-gate",
+  "how": "new"
+ },
+ {
+  "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+  "kind": "evergreen",
+  "surface": "reindexing cadence",
+  "type": "Method",
+  "quote": "The reindexing cadence tracks corpus size",
+  "id": "reindexing-cadence",
+  "how": "new"
+ },
+ {
+  "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+  "kind": "evergreen",
+  "surface": "half-life",
+  "type": "Concept",
+  "quote": "a half-life cannot save the 40% that drifted",
+  "id": "half-life",
+  "how": "alias"
+ },
+ {
+  "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+  "kind": "evergreen",
+  "surface": "regression slice",
+  "type": "Concept",
+  "quote": "the regression slice must also fail on hash mismatches",
+  "id": "regression-slice",
+  "how": "new"
+ },
+ {
   "note": "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
   "kind": "evergreen",
   "surface": "pass^k",
@@ -46257,7 +46365,7 @@
   "type": "Tool",
   "quote": "In merkleaudit, the agent proposes a transaction through fiscalgate",
   "id": "merkleaudit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
@@ -46293,7 +46401,7 @@
   "type": "Method",
   "quote": "nono's implementation uses cryptographic proofs to verify the record was not forged, edited, or truncated",
   "id": "cryptographic-proofs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
@@ -46311,7 +46419,7 @@
   "type": "Concept",
   "quote": "mnemopay provides the same guarantee, layered on agent payments",
   "id": "agent-payments",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
@@ -46329,7 +46437,7 @@
   "type": "Concept",
   "quote": "if the agent can modify its own audit log, the log is worthless",
   "id": "agent-audit-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
@@ -60387,6 +60495,87 @@
   "type": "Metric",
   "quote": "Compaction should maximize recall, then precision.",
   "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+  "kind": "source-note",
+  "surface": "Embedding drift",
+  "type": "Concept",
+  "quote": "Ertas AI describes embedding drift as the gradual divergence between stored vector representations and the meaning of the content they represent.",
+  "id": "embedding-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+  "kind": "source-note",
+  "surface": "Content drift",
+  "type": "Concept",
+  "quote": "Content drift: source documents changed but stored embeddings still reflect the old versions.",
+  "id": "content-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+  "kind": "source-note",
+  "surface": "Model drift",
+  "type": "Concept",
+  "quote": "Model drift: embeddings from a newer model live in an incompatible vector space.",
+  "id": "model-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+  "kind": "source-note",
+  "surface": "text-embedding-ada-002",
+  "type": "Tool",
+  "quote": "Indexing with text-embedding-ada-002 and later querying with text-embedding-3-small compares vectors from different maps",
+  "id": "text-embedding-ada-002",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+  "kind": "source-note",
+  "surface": "text-embedding-3-small",
+  "type": "Tool",
+  "quote": "Indexing with text-embedding-ada-002 and later querying with text-embedding-3-small compares vectors from different maps",
+  "id": "text-embedding-3-small",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+  "kind": "source-note",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "Run a golden set of 50-100 known query-document pairs weekly and track hit rate at top-1/3/5.",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+  "kind": "source-note",
+  "surface": "hit rate at top-1/3/5",
+  "type": "Metric",
+  "quote": "Run a golden set of 50-100 known query-document pairs weekly and track hit rate at top-1/3/5.",
+  "id": "hit-rate-at-top-1-3-5",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+  "kind": "source-note",
+  "surface": "reindexing strategy",
+  "type": "Method",
+  "quote": "Reindexing strategy depends on corpus size.",
+  "id": "reindexing-strategy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+  "kind": "source-note",
+  "surface": "corpus size",
+  "type": "Concept",
+  "quote": "Reindexing strategy depends on corpus size.",
+  "id": "corpus-size",
   "how": "alias"
  },
  {

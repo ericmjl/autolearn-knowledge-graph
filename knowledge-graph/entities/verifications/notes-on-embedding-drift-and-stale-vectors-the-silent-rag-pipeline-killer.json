@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1141,
+ "completion_tokens": 1360,
+ "reasoning_tokens": 1112,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.8,
+ "completion_tokens_all": 1360,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Content drift",
+   "relation": "part_of",
+   "target": "Embedding drift",
+   "verdict": "supported",
+   "reason": "Quote states embedding drift has two forms, content drift being one."
+  },
+  {
+   "id": 1,
+   "source": "Model drift",
+   "relation": "part_of",
+   "target": "Embedding drift",
+   "verdict": "supported",
+   "reason": "Quote states embedding drift has two forms, model drift being one."
+  },
+  {
+   "id": 2,
+   "source": "Content drift",
+   "relation": "contrasts_with",
+   "target": "Model drift",
+   "verdict": "co_mention",
+   "reason": "Both are named as two forms of embedding drift, not set against each other."
+  },
+  {
+   "id": 3,
+   "source": "text-embedding-ada-002",
+   "relation": "contrasts_with",
+   "target": "text-embedding-3-small",
+   "verdict": "co_mention",
+   "reason": "Both models are used together in one indexing/querying scenario, not contrasted."
+  },
+  {
+   "id": 4,
+   "source": "golden set",
+   "relation": "measured_by",
+   "target": "hit rate at top-1/3/5",
+   "verdict": "supported",
+   "reason": "Quote says run golden set and track hit rate at top-1/3/5."
+  },
+  {
+   "id": 5,
+   "source": "reindexing strategy",
+   "relation": "depends_on",
+   "target": "corpus size",
+   "verdict": "supported",
+   "reason": "Quote directly states reindexing strategy depends on corpus size."
+  }
+ ]
+}

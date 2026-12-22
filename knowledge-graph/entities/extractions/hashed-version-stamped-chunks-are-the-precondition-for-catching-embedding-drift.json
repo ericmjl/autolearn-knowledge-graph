@@ -1,0 +1,113 @@
+{
+ "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1313fbbde01fb147",
+ "extracted_at": "2026-12-22T13:18:12-05:00",
+ "prompt_tokens": 1519,
+ "completion_tokens": 4504,
+ "reasoning_tokens": 3768,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 179.9,
+ "completion_tokens_all": 4504,
+ "entities": [
+  {
+   "name": "embedding drift",
+   "type": "Concept",
+   "quote": "Hashed and model-versioned chunks are the precondition for catching embedding drift."
+  },
+  {
+   "name": "content drift",
+   "type": "Concept",
+   "quote": "drift arrives as content drift (source documents change while stored embeddings still reflect the old versions)"
+  },
+  {
+   "name": "model drift",
+   "type": "Concept",
+   "quote": "and as model drift (the indexing model is replaced and new embeddings land in an incompatible vector space"
+  },
+  {
+   "name": "freshness rails",
+   "type": "Concept",
+   "quote": "The freshness rails are indexed_at, source_last_modified, ttl_days, content_hash, and embedding_model_version in every chunk"
+  },
+  {
+   "name": "content hash",
+   "type": "Concept",
+   "quote": "A stored content hash catches a missed reindexing that a TTL alone misses"
+  },
+  {
+   "name": "TTL",
+   "type": "Concept",
+   "quote": "A stored content hash catches a missed reindexing that a TTL alone misses"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "so the re-embed decision becomes an event measured against a golden set, not a calendar guess."
+  },
+  {
+   "name": "weekly hash comparison",
+   "type": "Method",
+   "quote": "wire the weekly hash comparison into the freshness gate"
+  },
+  {
+   "name": "freshness gate",
+   "type": "Concept",
+   "quote": "wire the weekly hash comparison into the freshness gate"
+  },
+  {
+   "name": "reindexing cadence",
+   "type": "Method",
+   "quote": "The reindexing cadence tracks corpus size"
+  },
+  {
+   "name": "half-life",
+   "type": "Concept",
+   "quote": "a half-life cannot save the 40% that drifted"
+  },
+  {
+   "name": "regression slice",
+   "type": "Concept",
+   "quote": "the regression slice must also fail on hash mismatches"
+  }
+ ],
+ "relations": [
+  {
+   "source": "content hash",
+   "relation": "improves_on",
+   "target": "TTL",
+   "quote": "A stored content hash catches a missed reindexing that a TTL alone misses",
+   "verifier": "supported",
+   "verifier_reason": "Quote says content hash catches what TTL alone misses."
+  },
+  {
+   "source": "weekly hash comparison",
+   "relation": "part_of",
+   "target": "freshness gate",
+   "quote": "wire the weekly hash comparison into the freshness gate",
+   "verifier": "supported",
+   "verifier_reason": "Quote says wire weekly hash comparison into freshness gate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "half-life",
+   "relation": "contrasts_with",
+   "target": "regression slice",
+   "quote": "a half-life cannot save the 40% that drifted; the regression slice must also fail on hash mismatches",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear, but no explicit contrast or alternative relation asserted."
+  }
+ ]
+}

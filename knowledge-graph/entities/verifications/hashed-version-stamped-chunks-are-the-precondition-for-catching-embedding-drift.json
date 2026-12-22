@@ -1,0 +1,38 @@
+{
+ "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 923,
+ "completion_tokens": 451,
+ "reasoning_tokens": 328,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.5,
+ "completion_tokens_all": 451,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "content hash",
+   "relation": "improves_on",
+   "target": "TTL",
+   "verdict": "supported",
+   "reason": "Quote says content hash catches what TTL alone misses."
+  },
+  {
+   "id": 1,
+   "source": "weekly hash comparison",
+   "relation": "part_of",
+   "target": "freshness gate",
+   "verdict": "supported",
+   "reason": "Quote says wire weekly hash comparison into freshness gate."
+  },
+  {
+   "id": 2,
+   "source": "half-life",
+   "relation": "contrasts_with",
+   "target": "regression slice",
+   "verdict": "co_mention",
+   "reason": "Both appear, but no explicit contrast or alternative relation asserted."
+  }
+ ]
+}

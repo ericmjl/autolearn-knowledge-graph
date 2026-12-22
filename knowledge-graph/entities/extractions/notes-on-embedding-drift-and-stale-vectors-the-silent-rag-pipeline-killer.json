@@ -1,0 +1,122 @@
+{
+ "note": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "efc12e21dc5920f6",
+ "extracted_at": "2026-12-22T13:21:43-05:00",
+ "prompt_tokens": 1796,
+ "completion_tokens": 4856,
+ "reasoning_tokens": 3918,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 387.6,
+ "completion_tokens_all": 16856,
+ "entities": [
+  {
+   "name": "Embedding drift",
+   "type": "Concept",
+   "quote": "Ertas AI describes embedding drift as the gradual divergence between stored vector representations and the meaning of the content they represent."
+  },
+  {
+   "name": "Content drift",
+   "type": "Concept",
+   "quote": "Content drift: source documents changed but stored embeddings still reflect the old versions."
+  },
+  {
+   "name": "Model drift",
+   "type": "Concept",
+   "quote": "Model drift: embeddings from a newer model live in an incompatible vector space."
+  },
+  {
+   "name": "text-embedding-ada-002",
+   "type": "Tool",
+   "quote": "Indexing with text-embedding-ada-002 and later querying with text-embedding-3-small compares vectors from different maps"
+  },
+  {
+   "name": "text-embedding-3-small",
+   "type": "Tool",
+   "quote": "Indexing with text-embedding-ada-002 and later querying with text-embedding-3-small compares vectors from different maps"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "Run a golden set of 50-100 known query-document pairs weekly and track hit rate at top-1/3/5."
+  },
+  {
+   "name": "hit rate at top-1/3/5",
+   "type": "Metric",
+   "quote": "Run a golden set of 50-100 known query-document pairs weekly and track hit rate at top-1/3/5."
+  },
+  {
+   "name": "reindexing strategy",
+   "type": "Method",
+   "quote": "Reindexing strategy depends on corpus size."
+  },
+  {
+   "name": "corpus size",
+   "type": "Concept",
+   "quote": "Reindexing strategy depends on corpus size."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Content drift",
+   "relation": "part_of",
+   "target": "Embedding drift",
+   "quote": "Ertas AI describes embedding drift as the gradual divergence between stored vector representations and the meaning of the content they represent. It has two distinct forms: content drift (source documents changed but the vector store keeps old embeddings) and model drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote states embedding drift has two forms, content drift being one."
+  },
+  {
+   "source": "Model drift",
+   "relation": "part_of",
+   "target": "Embedding drift",
+   "quote": "Ertas AI describes embedding drift as the gradual divergence between stored vector representations and the meaning of the content they represent. It has two distinct forms: content drift (source documents changed but the vector store keeps old embeddings) and model drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote states embedding drift has two forms, model drift being one."
+  },
+  {
+   "source": "golden set",
+   "relation": "measured_by",
+   "target": "hit rate at top-1/3/5",
+   "quote": "Run a golden set of 50-100 known query-document pairs weekly and track hit rate at top-1/3/5.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says run golden set and track hit rate at top-1/3/5."
+  },
+  {
+   "source": "reindexing strategy",
+   "relation": "depends_on",
+   "target": "corpus size",
+   "quote": "Reindexing strategy depends on corpus size.",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly states reindexing strategy depends on corpus size."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Content drift",
+   "relation": "contrasts_with",
+   "target": "Model drift",
+   "quote": "It has two distinct forms: content drift (source documents changed but the vector store keeps old embeddings) and model drift (the embedding model was updated and new embeddings exist in an incompatible vector space).",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are named as two forms of embedding drift, not set against each other."
+  },
+  {
+   "source": "text-embedding-ada-002",
+   "relation": "contrasts_with",
+   "target": "text-embedding-3-small",
+   "quote": "Indexing with text-embedding-ada-002 and later querying with text-embedding-3-small compares vectors from different maps",
+   "verifier": "co_mention",
+   "verifier_reason": "Both models are used together in one indexing/querying scenario, not contrasted."
+  }
+ ]
+}

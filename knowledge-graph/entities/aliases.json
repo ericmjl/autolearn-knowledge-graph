@@ -55619,6 +55619,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "content-drift": {
+   "name": "content drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "freshness-rails": {
+   "name": "freshness rails",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-hash-comparison": {
+   "name": "weekly hash comparison",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "freshness-gate": {
+   "name": "freshness gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reindexing-cadence": {
+   "name": "reindexing cadence",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression-slice": {
+   "name": "regression slice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "text-embedding-ada-002": {
+   "name": "text-embedding-ada-002",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hit-rate-at-top-1-3-5": {
+   "name": "hit rate at top-1/3/5",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reindexing-strategy": {
+   "name": "reindexing strategy",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -84614,6 +84668,56 @@
    "string": 0.8,
    "cosine": 0.794,
    "note": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "content drift",
+   "b": "context drift",
+   "b_id": "context-drift",
+   "string": 0.923,
+   "cosine": 0.876,
+   "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "freshness rails",
+   "b": "Freshness",
+   "b_id": "freshness",
+   "string": 0.783,
+   "cosine": 0.812,
+   "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "freshness gate",
+   "b": "freshness rails",
+   "b_id": "freshness-rails",
+   "string": 0.786,
+   "cosine": 0.773,
+   "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reindexing cadence",
+   "b": "re-grounding cadence",
+   "b_id": "re-grounding-cadence",
+   "string": 0.789,
+   "cosine": 0.817,
+   "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "regression slice",
+   "b": "regression suite",
+   "b_id": "regression-suite",
+   "string": 0.875,
+   "cosine": 0.837,
+   "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
