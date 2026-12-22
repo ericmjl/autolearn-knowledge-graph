@@ -17889,7 +17889,7 @@
   "type": "Concept",
   "quote": "only a correlation ID ties the two together",
   "id": "correlation-id",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
@@ -17898,7 +17898,7 @@
   "type": "Tool",
   "quote": "The Auth0 source makes the approval side loggable.",
   "id": "auth0",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
@@ -17907,7 +17907,7 @@
   "type": "Tool",
   "quote": "Token Vault centralizes provider tokens in the identity layer",
   "id": "token-vault",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
@@ -17916,7 +17916,7 @@
   "type": "Method",
   "quote": "CIBA creates the approval checkpoint itself",
   "id": "ciba",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
@@ -17925,7 +17925,7 @@
   "type": "Tool",
   "quote": "across providers like Google Drive and Salesforce",
   "id": "google-drive",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
@@ -17934,7 +17934,7 @@
   "type": "Tool",
   "quote": "across providers like Google Drive and Salesforce",
   "id": "salesforce",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
@@ -17952,7 +17952,7 @@
   "type": "Concept",
   "quote": "CIBA creates the approval checkpoint itself",
   "id": "approval-checkpoint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
@@ -17961,7 +17961,7 @@
   "type": "Concept",
   "quote": "every hop writes a delegation record",
   "id": "delegation-record",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
@@ -17970,7 +17970,7 @@
   "type": "Concept",
   "quote": "the scopes granted, the agent run ID, and the downstream access",
   "id": "agent-run-id",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
@@ -17979,7 +17979,7 @@
   "type": "Concept",
   "quote": "Token Vault centralizes provider tokens in the identity layer",
   "id": "identity-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cost-per-accepted-unit-not-per-token-is-the-number-to-manage",
@@ -53736,7 +53736,7 @@
   "type": "Concept",
   "quote": "Auth0 describes the audit gap that opens when an agent acts on behalf of a user",
   "id": "audit-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
@@ -53781,7 +53781,7 @@
   "type": "Concept",
   "quote": "Attach a stable ID (agent run ID, job ID, or workflow ID) to the CIBA initiation",
   "id": "stable-id",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
@@ -53790,7 +53790,7 @@
   "type": "Concept",
   "quote": "indirect execution makes a delegated action look like plain user access",
   "id": "indirect-execution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
@@ -94545,6 +94545,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+  "kind": "source-note",
+  "surface": "Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows",
+  "type": "Paper",
+  "quote": "Notes on: Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows",
+  "id": "sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent-workflows",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+  "kind": "source-note",
+  "surface": "self-consistency (SC)",
+  "type": "Method",
+  "quote": "against self-consistency (SC) and single-call baselines",
+  "id": "self-consistency",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+  "kind": "source-note",
+  "surface": "debate",
+  "type": "Method",
+  "quote": "debate used 3.1 times the tokens of the cheapest SC configuration",
+  "id": "debate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+  "kind": "source-note",
+  "surface": "generator-evaluator",
+  "type": "Method",
+  "quote": "multi-agent coordination workflows (debate, generator-evaluator, planner-executor)",
+  "id": "generator-evaluator",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+  "kind": "source-note",
+  "surface": "planner-executor",
+  "type": "Method",
+  "quote": "multi-agent coordination workflows (debate, generator-evaluator, planner-executor)",
+  "id": "planner-executor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+  "kind": "source-note",
+  "surface": "single-call baseline",
+  "type": "Method",
+  "quote": "against self-consistency (SC) and single-call baselines",
+  "id": "single-call-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+  "kind": "source-note",
+  "surface": "Qwen2.5-3B-Instruct",
+  "type": "Tool",
+  "quote": "On Qwen2.5-3B-Instruct (4-bit, local) across GSM8K, MATH, MMLU, MMLU-Pro engineering and HumanEval",
+  "id": "qwen2.5-1.5b-instruct",
+  "how": "auto-merge string=0.95 cos=0.96"
+ },
+ {
+  "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+  "kind": "source-note",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "On Qwen2.5-3B-Instruct (4-bit, local) across GSM8K, MATH, MMLU, MMLU-Pro engineering and HumanEval",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+  "kind": "source-note",
+  "surface": "MATH",
+  "type": "Dataset",
+  "quote": "On Qwen2.5-3B-Instruct (4-bit, local) across GSM8K, MATH, MMLU, MMLU-Pro engineering and HumanEval",
+  "id": "math",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+  "kind": "source-note",
+  "surface": "tokens",
+  "type": "Concept",
+  "quote": "debate used 3.1 times the tokens of the cheapest SC configuration",
+  "id": "tokens",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+  "kind": "source-note",
+  "surface": "cost-matched dominance test",
+  "type": "Method",
+  "quote": "The authors release a cost-matched dominance test for any cost unit",
+  "id": "cost-matched-dominance-test",
+  "how": "new"
+ },
+ {
   "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
   "kind": "source-note",
   "surface": "Daytona",
@@ -126322,6 +126421,105 @@
   "quote": "since automated detection there is insufficient",
   "id": "automated-detection",
   "how": "alias"
+ },
+ {
+  "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "Self-consistency",
+  "type": "Method",
+  "quote": "Self-consistency sampling matches or beats multi-agent coordination for homogeneous small models at equal token cost.",
+  "id": "self-consistency",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "multi-agent coordination",
+  "type": "Concept",
+  "quote": "Self-consistency sampling matches or beats multi-agent coordination for homogeneous small models at equal token cost.",
+  "id": "multi-agent-coordination",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "budget accounting",
+  "type": "Concept",
+  "quote": "The mechanism is budget accounting: repeated single-model samples with a majority vote",
+  "id": "budget-accounting",
+  "how": "new"
+ },
+ {
+  "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "majority vote",
+  "type": "Method",
+  "quote": "repeated single-model samples with a majority vote buy the variance reduction",
+  "id": "majority-vote",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "on GSM8K, MATH, MMLU, MMLU-Pro engineering and HumanEval",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "MATH",
+  "type": "Dataset",
+  "quote": "on GSM8K and MATH, debate used 3.1 times the tokens",
+  "id": "math",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "HumanEval",
+  "type": "Dataset",
+  "quote": "on GSM8K, MATH, MMLU, MMLU-Pro engineering and HumanEval",
+  "id": "humaneval",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "debate",
+  "type": "Method",
+  "quote": "on GSM8K and MATH, debate used 3.1 times the tokens of the cheapest at-least-as-accurate self-consistency configuration",
+  "id": "debate",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "generator-evaluator",
+  "type": "Method",
+  "quote": "no debate, generator-evaluator or planner-executor workflow beat the best self-consistency",
+  "id": "generator-evaluator",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "planner-executor",
+  "type": "Method",
+  "quote": "no debate, generator-evaluator or planner-executor workflow beat the best self-consistency",
+  "id": "planner-executor",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "total-token cost",
+  "type": "Metric",
+  "quote": "at equal or lower total-token cost",
+  "id": "total-token-cost",
+  "how": "new"
  },
  {
   "note": "self-incrimination-exposes-covert-misbehavior-across-long-tool-using-trajectories",

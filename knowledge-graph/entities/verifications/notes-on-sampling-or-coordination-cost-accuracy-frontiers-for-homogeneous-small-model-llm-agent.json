@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1185,
+ "completion_tokens": 999,
+ "reasoning_tokens": 720,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.0,
+ "completion_tokens_all": 999,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "debate",
+   "relation": "contrasts_with",
+   "target": "self-consistency (SC)",
+   "verdict": "supported",
+   "reason": "Quote compares debate against self-consistency."
+  },
+  {
+   "id": 1,
+   "source": "generator-evaluator",
+   "relation": "contrasts_with",
+   "target": "self-consistency (SC)",
+   "verdict": "supported",
+   "reason": "Quote compares generator-evaluator against self-consistency."
+  },
+  {
+   "id": 2,
+   "source": "planner-executor",
+   "relation": "contrasts_with",
+   "target": "self-consistency (SC)",
+   "verdict": "supported",
+   "reason": "Quote compares planner-executor against self-consistency."
+  },
+  {
+   "id": 3,
+   "source": "self-consistency (SC)",
+   "relation": "contrasts_with",
+   "target": "single-call baseline",
+   "verdict": "co_mention",
+   "reason": "SC and single-call baselines are both comparators, not contrasted with each other."
+  },
+  {
+   "id": 4,
+   "source": "Qwen2.5-3B-Instruct",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "verdict": "supported",
+   "reason": "Quote says Qwen2.5-3B-Instruct across GSM8K."
+  },
+  {
+   "id": 5,
+   "source": "Qwen2.5-3B-Instruct",
+   "relation": "evaluated_on",
+   "target": "MATH",
+   "verdict": "supported",
+   "reason": "Quote says Qwen2.5-3B-Instruct across MATH."
+  },
+  {
+   "id": 6,
+   "source": "debate",
+   "relation": "measured_by",
+   "target": "tokens",
+   "verdict": "supported",
+   "reason": "Quote reports debate's token usage relative to SC."
+  }
+ ]
+}

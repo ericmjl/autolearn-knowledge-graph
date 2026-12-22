@@ -1,0 +1,94 @@
+{
+ "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1374,
+ "completion_tokens": 1794,
+ "reasoning_tokens": 1422,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 49.3,
+ "completion_tokens_all": 1794,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Self-consistency",
+   "relation": "improves_on",
+   "target": "multi-agent coordination",
+   "verdict": "supported",
+   "reason": "Quote says self-consistency matches or beats multi-agent coordination."
+  },
+  {
+   "id": 1,
+   "source": "Self-consistency",
+   "relation": "uses",
+   "target": "majority vote",
+   "verdict": "supported",
+   "reason": "Quote states the mechanism uses repeated samples with majority vote."
+  },
+  {
+   "id": 2,
+   "source": "Self-consistency",
+   "relation": "depends_on",
+   "target": "budget accounting",
+   "verdict": "wrong_type",
+   "reason": "Quote says mechanism is budget accounting, closer to uses than depends_on."
+  },
+  {
+   "id": 3,
+   "source": "Self-consistency",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "verdict": "supported",
+   "reason": "Quote places self-consistency configuration on GSM8K."
+  },
+  {
+   "id": 4,
+   "source": "Self-consistency",
+   "relation": "evaluated_on",
+   "target": "MATH",
+   "verdict": "supported",
+   "reason": "Quote places self-consistency configuration on MATH."
+  },
+  {
+   "id": 5,
+   "source": "Self-consistency",
+   "relation": "evaluated_on",
+   "target": "HumanEval",
+   "verdict": "supported",
+   "reason": "Quote places self-consistency configuration on HumanEval."
+  },
+  {
+   "id": 6,
+   "source": "Self-consistency",
+   "relation": "measured_by",
+   "target": "total-token cost",
+   "verdict": "supported",
+   "reason": "Quote compares configurations at equal or lower total-token cost."
+  },
+  {
+   "id": 7,
+   "source": "debate",
+   "relation": "contrasts_with",
+   "target": "Self-consistency",
+   "verdict": "supported",
+   "reason": "Quote contrasts debate token use with self-consistency."
+  },
+  {
+   "id": 8,
+   "source": "generator-evaluator",
+   "relation": "contrasts_with",
+   "target": "Self-consistency",
+   "verdict": "supported",
+   "reason": "Quote sets generator-evaluator against self-consistency."
+  },
+  {
+   "id": 9,
+   "source": "planner-executor",
+   "relation": "contrasts_with",
+   "target": "Self-consistency",
+   "verdict": "supported",
+   "reason": "Quote sets planner-executor against self-consistency."
+  }
+ ]
+}

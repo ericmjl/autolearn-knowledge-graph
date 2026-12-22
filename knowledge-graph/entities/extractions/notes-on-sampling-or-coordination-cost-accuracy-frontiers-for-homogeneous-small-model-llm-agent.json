@@ -1,0 +1,157 @@
+{
+ "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2827977d1fbbe7e8",
+ "extracted_at": "2026-12-22T17:15:34-05:00",
+ "prompt_tokens": 1502,
+ "completion_tokens": 4334,
+ "reasoning_tokens": 2903,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 117.5,
+ "completion_tokens_all": 4334,
+ "entities": [
+  {
+   "name": "Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows",
+   "type": "Paper",
+   "quote": "Notes on: Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows"
+  },
+  {
+   "name": "self-consistency (SC)",
+   "type": "Method",
+   "quote": "against self-consistency (SC) and single-call baselines"
+  },
+  {
+   "name": "debate",
+   "type": "Method",
+   "quote": "debate used 3.1 times the tokens of the cheapest SC configuration"
+  },
+  {
+   "name": "generator-evaluator",
+   "type": "Method",
+   "quote": "multi-agent coordination workflows (debate, generator-evaluator, planner-executor)"
+  },
+  {
+   "name": "planner-executor",
+   "type": "Method",
+   "quote": "multi-agent coordination workflows (debate, generator-evaluator, planner-executor)"
+  },
+  {
+   "name": "single-call baseline",
+   "type": "Method",
+   "quote": "against self-consistency (SC) and single-call baselines"
+  },
+  {
+   "name": "Qwen2.5-3B-Instruct",
+   "type": "Tool",
+   "quote": "On Qwen2.5-3B-Instruct (4-bit, local) across GSM8K, MATH, MMLU, MMLU-Pro engineering and HumanEval"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "On Qwen2.5-3B-Instruct (4-bit, local) across GSM8K, MATH, MMLU, MMLU-Pro engineering and HumanEval"
+  },
+  {
+   "name": "MATH",
+   "type": "Dataset",
+   "quote": "On Qwen2.5-3B-Instruct (4-bit, local) across GSM8K, MATH, MMLU, MMLU-Pro engineering and HumanEval"
+  },
+  {
+   "name": "tokens",
+   "type": "Concept",
+   "quote": "debate used 3.1 times the tokens of the cheapest SC configuration"
+  },
+  {
+   "name": "cost-matched dominance test",
+   "type": "Method",
+   "quote": "The authors release a cost-matched dominance test for any cost unit"
+  }
+ ],
+ "relations": [
+  {
+   "source": "debate",
+   "relation": "contrasts_with",
+   "target": "self-consistency (SC)",
+   "quote": "compare multi-agent coordination workflows (debate, generator-evaluator, planner-executor) against self-consistency (SC) and single-call baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares debate against self-consistency."
+  },
+  {
+   "source": "generator-evaluator",
+   "relation": "contrasts_with",
+   "target": "self-consistency (SC)",
+   "quote": "compare multi-agent coordination workflows (debate, generator-evaluator, planner-executor) against self-consistency (SC) and single-call baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares generator-evaluator against self-consistency."
+  },
+  {
+   "source": "planner-executor",
+   "relation": "contrasts_with",
+   "target": "self-consistency (SC)",
+   "quote": "compare multi-agent coordination workflows (debate, generator-evaluator, planner-executor) against self-consistency (SC) and single-call baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares planner-executor against self-consistency."
+  },
+  {
+   "source": "Qwen2.5-3B-Instruct",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "quote": "On Qwen2.5-3B-Instruct (4-bit, local) across GSM8K, MATH, MMLU, MMLU-Pro engineering and HumanEval",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Qwen2.5-3B-Instruct across GSM8K."
+  },
+  {
+   "source": "Qwen2.5-3B-Instruct",
+   "relation": "evaluated_on",
+   "target": "MATH",
+   "quote": "On Qwen2.5-3B-Instruct (4-bit, local) across GSM8K, MATH, MMLU, MMLU-Pro engineering and HumanEval",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Qwen2.5-3B-Instruct across MATH."
+  },
+  {
+   "source": "debate",
+   "relation": "measured_by",
+   "target": "tokens",
+   "quote": "debate used 3.1 times the tokens of the cheapest SC configuration",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports debate's token usage relative to SC."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "self-consistency (SC)",
+    "relation": "measured_by",
+    "target": "tokens",
+    "quote": "debate used 3.1 times the tokens of the cheapest SC configuration"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "self-consistency (SC)",
+   "relation": "contrasts_with",
+   "target": "single-call baseline",
+   "quote": "against self-consistency (SC) and single-call baselines",
+   "verifier": "co_mention",
+   "verifier_reason": "SC and single-call baselines are both comparators, not contrasted with each other."
+  }
+ ]
+}

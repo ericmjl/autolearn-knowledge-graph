@@ -41467,7 +41467,8 @@
    "name": "Qwen2.5-1.5B-Instruct",
    "type": "Tool",
    "aliases": [
-    "Qwen2.5-7B-Instruct"
+    "Qwen2.5-7B-Instruct",
+    "Qwen2.5-3B-Instruct"
    ],
    "status": "auto"
   },
@@ -55878,6 +55879,48 @@
   "indirect-execution": {
    "name": "indirect execution",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent-workflows": {
+   "name": "Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "generator-evaluator": {
+   "name": "generator-evaluator",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "planner-executor": {
+   "name": "planner-executor",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-call-baseline": {
+   "name": "single-call baseline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-matched-dominance-test": {
+   "name": "cost-matched dominance test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "budget-accounting": {
+   "name": "budget accounting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "total-token-cost": {
+   "name": "total-token cost",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -85045,6 +85088,36 @@
    "string": 0.778,
    "cosine": 0.735,
    "note": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "generator-evaluator",
+   "b": "trajectory evaluator",
+   "b_id": "trajectory-evaluator",
+   "string": 0.769,
+   "cosine": 0.775,
+   "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single-call baseline",
+   "b": "single-chain baseline",
+   "b_id": "single-chain-baseline",
+   "string": 0.878,
+   "cosine": 0.82,
+   "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "total-token cost",
+   "b": "total token consumption",
+   "b_id": "total-token-consumption",
+   "string": 0.821,
+   "cosine": 0.815,
+   "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
