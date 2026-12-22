@@ -580,6 +580,13 @@
   "publication": "Implicator.ai",
   "date": "2026-02-20"
  },
+ "append-only-merkle-trees-for-agent-audit-trails": {
+  "title": "append-only merkle trees for agent audit trails",
+  "url": "https://dev.to/t49qnsx7qtkpanks/append-only-merkle-trees-for-agent-audit-trails-5fbb",
+  "authors": "T",
+  "publication": "DEV Community",
+  "date": "2026-05-09"
+ },
  "are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog": {
   "title": "Are AI agents already more expensive than the humans they replace? | Managed Code Blog",
   "url": "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans",
