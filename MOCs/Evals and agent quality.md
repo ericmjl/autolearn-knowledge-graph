@@ -328,6 +328,7 @@
 - [[notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent|Beyond Component Strength: Synergistic Integration and Adaptive Calibration in Multi-Agent RAG Systems]]
 - [[notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right|Your LLM Judge Agrees with Itself. That Does Not Mean It Is Right.]]
 - [[notes-on-run-a-tiny-judge-model-on-live-production-traffic|Run a tiny judge model on live production traffic]]
+- [[notes-on-staged-judging|Staged Judging]]
 
 ## Notes
 
@@ -677,6 +678,7 @@
 - [[ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem|Ensemble validity is a labelling problem before it is a reliability problem]]
 - [[judge-self-agreement-is-consistency-not-validity|Judge self-agreement is consistency, not validity]]
 - [[a-cheap-live-judge-turns-weekly-review-into-continuous-coverage|A cheap live judge turns weekly review into continuous coverage]]
+- [[escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning|Escalation bands follow a user-fixed disagreement tolerance, not hand tuning]]
 
 ## Open questions
 

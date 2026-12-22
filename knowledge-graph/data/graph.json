@@ -39247,6 +39247,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-cheap-live-judge-turns-weekly-review-into-continuous-coverage.md"
+    },
+    {
+      "id": "raw-staged-judging",
+      "type": "RawArticle",
+      "label": "Staged Judging",
+      "title": "Staged Judging",
+      "url": "https://frutik.github.io/awesome-search/Concepts/Staged-Judging",
+      "hash_sha256": "72af62108fa4a988",
+      "fetched_at": "2026-12-22T05:02:13Z",
+      "fetch_status": "ok",
+      "domain": "frutik.github.io",
+      "path": "raw/staged-judging.md",
+      "created_at": "2026-12-22T05:16:38Z"
+    },
+    {
+      "id": "notes-on-staged-judging",
+      "type": "SourceNote",
+      "label": "Notes on: Staged Judging",
+      "title": "Notes on: Staged Judging",
+      "raw": "staged-judging",
+      "url": "https://frutik.github.io/awesome-search/Concepts/Staged-Judging",
+      "created_at": "2026-12-22T05:03:22Z",
+      "updated_at": "2026-12-22T05:03:22Z",
+      "path": "source-notes/notes-on-staged-judging.md"
+    },
+    {
+      "id": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+      "type": "EvergreenNote",
+      "label": "Escalation bands follow a user-fixed disagreement tolerance, not hand tuning",
+      "title": "Escalation bands follow a user-fixed disagreement tolerance, not hand tuning",
+      "slug": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+      "inputs": [
+        "notes-on-staged-judging",
+        "costly-per-call-judges-should-escalate-only-miscalibrated-cases"
+      ],
+      "provenance_urls": [
+        "https://frutik.github.io/awesome-search/Concepts/Staged-Judging",
+        "https://trueiq.si/guides/llm-judge-model",
+        "https://eugeneyan.com/writing/evals/",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-22T05:13:07Z",
+      "updated_at": "2026-12-22T05:13:07Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning.md"
     }
   ],
   "edges": [
@@ -59826,6 +59875,146 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-ca1da2",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria",
+      "target": "million-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -62544,6 +62733,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-specification-gaming-the-flip-side-of-ai-ingenuity",
       "target": "raw-specification-gaming-the-flip-side-of-ai-ingenuity"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-staged-judging",
+      "target": "raw-staged-judging"
     },
     {
       "type": "SUMMARIZES",
@@ -66651,6 +66845,16 @@
       "type": "SYNTHESIZES",
       "source": "error-coherence-not-error-rate-gates-whether-majority-vote-replaces-verification",
       "target": "a-same-model-verifier-must-test-disagreement-and-consensus"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+      "target": "notes-on-staged-judging"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+      "target": "costly-per-call-judges-should-escalate-only-miscalibrated-cases"
     },
     {
       "type": "SYNTHESIZES",
@@ -72510,141 +72714,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-splunk-ca1da2",
-      "target": "judge-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
-      "target": "million-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
-      "target": "judge-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
-      "target": "judge-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
-      "target": "judge-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
-      "target": "judge-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk",
-      "target": "million-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse",
-      "target": "million-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
-      "target": "judge-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
-      "target": "million-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
-      "target": "million-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing",
-      "target": "judge-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
-      "target": "million-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
-      "target": "judge-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
-      "target": "judge-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
-      "target": "million-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "full-fidelity-tracing-turns-production-failures-into-their-cause",
-      "target": "judge-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals",
-      "target": "judge-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria",
-      "target": "million-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction",
-      "target": "judge-cost",
+      "source": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+      "target": "guardrails",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
