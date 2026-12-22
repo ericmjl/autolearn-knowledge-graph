@@ -39296,6 +39296,76 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning.md"
+    },
+    {
+      "id": "generation-source",
+      "type": "Concept",
+      "label": "Generation Source",
+      "created_at": "2026-12-22T06:17:02.572167Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation",
+        "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+        "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
+        "notes-on-page-rag-provenance-aware-graph-evidence-promotion-for-fixed-budget-multi-hop-retrieval",
+        "notes-on-question-decomposition-for-retrieval-augmented-generation",
+        "notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval",
+        "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+        "notes-on-verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code"
+      ]
+    },
+    {
+      "id": "raw-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+      "type": "RawArticle",
+      "label": "Two-Sided Conformal Evidence Sets for Retrieval-Augmented Generation",
+      "title": "Two-Sided Conformal Evidence Sets for Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/html/2611.10335",
+      "hash_sha256": "97bbc63b688897cc",
+      "fetched_at": "2026-12-22T06:01:49Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/two-sided-conformal-evidence-sets-for-retrieval-augmented-generation.md",
+      "created_at": "2026-12-22T06:17:02Z"
+    },
+    {
+      "id": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+      "type": "SourceNote",
+      "label": "Notes on: Two-Sided Conformal Evidence Sets for Retrieval-Augmented Generation",
+      "title": "Notes on: Two-Sided Conformal Evidence Sets for Retrieval-Augmented Generation",
+      "raw": "two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+      "url": "https://arxiv.org/html/2611.10335",
+      "created_at": "2026-12-22T06:02:37Z",
+      "updated_at": "2026-12-22T06:02:37Z",
+      "path": "source-notes/notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation.md"
+    },
+    {
+      "id": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+      "type": "EvergreenNote",
+      "label": "Distribution shift forces recalibration of the evidence gates, not re-labeling",
+      "title": "Distribution shift forces recalibration of the evidence gates, not re-labeling",
+      "slug": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+      "inputs": [
+        "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+        "corpus-growth-re-gates-a-fused-retriever",
+        "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2611.10335",
+        "https://berktugberke.com/blogs/measuring-retrieval-quality-without-vanity-metrics",
+        "https://www.infoq.com/articles/vector-search-hybrid-retrieval-rag/",
+        "https://atlan.com/know/llm-wiki-vs-rag-knowledge-base/",
+        "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://arxiv.org/html/2607.10491",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-22T06:12:55Z",
+      "updated_at": "2026-12-22T06:12:55Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling.md"
     }
   ],
   "edges": [
@@ -60015,6 +60085,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -63118,6 +63195,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
       "target": "raw-turn-production-ai-agent-failures-into-regression-tests"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+      "target": "raw-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation"
     },
     {
       "type": "SUMMARIZES",
@@ -66637,6 +66719,21 @@
       "type": "SYNTHESIZES",
       "source": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
       "target": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+      "target": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+      "target": "corpus-growth-re-gates-a-fused-retriever"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+      "target": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal"
     },
     {
       "type": "SYNTHESIZES",
@@ -72714,8 +72811,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
-      "target": "guardrails",
+      "source": "notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation",
+      "target": "retrieval-augmented-generation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -83,6 +83,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval|How to Evaluate Your Enterprise RAG Pipeline: The 5 Quality Checks That Diagnose Retrieval, Context, and Generation Failures | 10decoders]]
 - [[notes-on-duplicate-vector-search-chunks-deterministic-ids-beat-random-ids-during-ingestion|Duplicate Vector Search Chunks: Deterministic IDs Beat Random IDs During Ingestion]]
 - [[notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records|GitHub - RuneLabAI/linear-probe-transfer: Code, verified metrics, and pre-registration records for "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer" (RuneLab.ai & Boğaziçi University)]]
+- [[notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation|Two-Sided Conformal Evidence Sets for Retrieval-Augmented Generation]]
 
 ## Notes
 
@@ -145,6 +146,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests|Freshness requires a pipeline of metadata, decay, and regression tests]]
 - [[cross-session-memory-decay-is-an-evidence-use-failure|Cross-session memory decay is an evidence-use failure]]
 - [[deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole|Deterministic vector IDs and cardinality asserts close the ingestion-side dedup hole]]
+- [[distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling|Distribution shift forces recalibration of the evidence gates, not re-labeling]]
 
 ## See also
 

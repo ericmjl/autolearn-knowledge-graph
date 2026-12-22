@@ -329,6 +329,7 @@
 - [[notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right|Your LLM Judge Agrees with Itself. That Does Not Mean It Is Right.]]
 - [[notes-on-run-a-tiny-judge-model-on-live-production-traffic|Run a tiny judge model on live production traffic]]
 - [[notes-on-staged-judging|Staged Judging]]
+- [[notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation|Two-Sided Conformal Evidence Sets for Retrieval-Augmented Generation]]
 
 ## Notes
 
@@ -679,6 +680,7 @@
 - [[judge-self-agreement-is-consistency-not-validity|Judge self-agreement is consistency, not validity]]
 - [[a-cheap-live-judge-turns-weekly-review-into-continuous-coverage|A cheap live judge turns weekly review into continuous coverage]]
 - [[escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning|Escalation bands follow a user-fixed disagreement tolerance, not hand tuning]]
+- [[distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling|Distribution shift forces recalibration of the evidence gates, not re-labeling]]
 
 ## Open questions
 
