@@ -40170,6 +40170,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps.md"
+    },
+    {
+      "id": "raw-closing-the-audit-gap-in-human-to-agent-delegation",
+      "type": "RawArticle",
+      "label": "Closing the Audit Gap in Human-to-Agent Delegation",
+      "title": "Closing the Audit Gap in Human-to-Agent Delegation",
+      "url": "https://auth0.com/blog/closing-audit-gap-human-to-agent-delegation/",
+      "hash_sha256": "f98899ca836bcf3f",
+      "fetched_at": "2026-12-22T21:02:01Z",
+      "fetch_status": "ok",
+      "domain": "auth0.com",
+      "path": "raw/closing-the-audit-gap-in-human-to-agent-delegation.md",
+      "created_at": "2026-12-22T21:14:00Z"
+    },
+    {
+      "id": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+      "type": "SourceNote",
+      "label": "Notes on: Closing the Audit Gap in Human-to-Agent Delegation",
+      "title": "Notes on: Closing the Audit Gap in Human-to-Agent Delegation",
+      "raw": "closing-the-audit-gap-in-human-to-agent-delegation",
+      "url": "https://auth0.com/blog/closing-audit-gap-human-to-agent-delegation/",
+      "created_at": "2026-12-22T21:02:25Z",
+      "updated_at": "2026-12-22T21:02:25Z",
+      "path": "source-notes/notes-on-closing-the-audit-gap-in-human-to-agent-delegation.md"
+    },
+    {
+      "id": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+      "type": "EvergreenNote",
+      "label": "Correlation IDs tie human approval checkpoints to agent actions across providers",
+      "title": "Correlation IDs tie human approval checkpoints to agent actions across providers",
+      "slug": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+      "inputs": [
+        "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+        "append-only-delegation-records-make-the-full-agent-chain-auditable"
+      ],
+      "provenance_urls": [
+        "https://auth0.com/blog/closing-audit-gap-human-to-agent-delegation/",
+        "https://datatracker.ietf.org/doc/draft-kuehlewind-audit-architecture/01/",
+        "https://arxiv.org/html/2611.17041",
+        "https://arxiv.org/html/2606.02060",
+        "https://arxiv.org/html/2609.17930v1",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-22T21:10:37Z",
+      "updated_at": "2026-12-22T21:10:37Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers.md"
     }
   ],
   "edges": [
@@ -61519,6 +61571,104 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-retrieval-augmented-generation-rag-security-cheat-sheet",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "golden-sets-age-through-three-drifts-the-re-measured-tolerance-must-refresh",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -62267,6 +62417,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
       "target": "raw-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+      "target": "raw-closing-the-audit-gap-in-human-to-agent-delegation"
     },
     {
       "type": "SUMMARIZES",
@@ -67875,6 +68030,16 @@
       "type": "SYNTHESIZES",
       "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
       "target": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+      "target": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
+      "target": "append-only-delegation-records-make-the-full-agent-chain-auditable"
     },
     {
       "type": "SYNTHESIZES",
@@ -74458,99 +74623,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
-      "target": "retrieval-corpus",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
-      "target": "retrieval-corpus",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-eval-data-drift-detection-three-drifts-that-age-your-golden-set",
-      "target": "retrieval-corpus",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-retrieval-augmented-generation-rag-security-cheat-sheet",
-      "target": "retrieval-corpus",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses",
-      "target": "retrieval-corpus",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
-      "target": "retrieval-corpus",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
-      "target": "retrieval-corpus",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
-      "target": "retrieval-corpus",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "golden-sets-age-through-three-drifts-the-re-measured-tolerance-must-refresh",
-      "target": "retrieval-corpus",
+      "source": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+      "target": "every-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
