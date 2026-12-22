@@ -39831,6 +39831,84 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy.md"
+    },
+    {
+      "id": "frontier-agents",
+      "type": "Concept",
+      "label": "Frontier Agents",
+      "created_at": "2026-12-22T16:12:45.587663Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+        "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
+        "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
+        "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+        "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work",
+        "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+        "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+        "retention-degrades-as-the-supplied-harness-grows"
+      ]
+    },
+    {
+      "id": "raw-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+      "type": "RawArticle",
+      "label": "EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?",
+      "title": "EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?",
+      "url": "https://arxiv.org/html/2609.04280",
+      "hash_sha256": "3077ebb16adb0fd9",
+      "fetched_at": "2026-12-22T16:01:48Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness.md",
+      "created_at": "2026-12-22T16:12:45Z"
+    },
+    {
+      "id": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+      "type": "SourceNote",
+      "label": "Notes on: EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?",
+      "title": "Notes on: EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?",
+      "raw": "evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+      "url": "https://arxiv.org/html/2609.04280",
+      "created_at": "2026-12-22T16:02:48Z",
+      "updated_at": "2026-12-22T16:02:48Z",
+      "path": "source-notes/notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness.md"
+    },
+    {
+      "id": "retention-degrades-as-the-supplied-harness-grows",
+      "type": "EvergreenNote",
+      "label": "Retention degrades as the supplied harness grows",
+      "title": "Retention degrades as the supplied harness grows",
+      "slug": "retention-degrades-as-the-supplied-harness-grows",
+      "inputs": [
+        "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+        "guarded-harness-evolution-trades-adaptation-for-retention"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.04280",
+        "https://arxiv.org/html/2608.19013",
+        "https://arxiv.org/html/2609.02889",
+        "https://arxiv.org/html/2608.08466",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3",
+        "https://arxiv.org/html/2610.41216v1"
+      ],
+      "created_at": "2026-12-22T16:09:25Z",
+      "updated_at": "2026-12-22T16:09:25Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/retention-degrades-as-the-supplied-harness-grows.md"
     }
   ],
   "edges": [
@@ -60949,6 +61027,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -62107,6 +62213,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
       "target": "raw-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+      "target": "raw-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness"
     },
     {
       "type": "SUMMARIZES",
@@ -71547,6 +71658,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "retention-degrades-as-the-supplied-harness-grows",
+      "target": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "retention-degrades-as-the-supplied-harness-grows",
+      "target": "guarded-harness-evolution-trades-adaptation-for-retention"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling",
       "target": "notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag"
     },
@@ -73803,29 +73924,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
-      "target": "context-window",
+      "source": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
+      "target": "frontier-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
-      "target": "judge-reliability",
+      "source": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+      "target": "harness-evolution",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
-      "target": "code-review",
+      "source": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+      "target": "frontier-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy",
-      "target": "judge-reliability",
+      "source": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work",
+      "target": "frontier-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+      "target": "frontier-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+      "target": "frontier-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+      "target": "frontier-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
+      "target": "frontier-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retention-degrades-as-the-supplied-harness-grows",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retention-degrades-as-the-supplied-harness-grows",
+      "target": "frontier-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
