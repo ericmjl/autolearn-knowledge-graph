@@ -330,6 +330,7 @@
 - [[notes-on-run-a-tiny-judge-model-on-live-production-traffic|Run a tiny judge model on live production traffic]]
 - [[notes-on-staged-judging|Staged Judging]]
 - [[notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation|Two-Sided Conformal Evidence Sets for Retrieval-Augmented Generation]]
+- [[notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution|Harness-Delta Attribution: Dissecting Gains From Harness Evolution]]
 
 ## Notes
 

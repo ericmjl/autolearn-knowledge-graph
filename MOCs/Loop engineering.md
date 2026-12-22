@@ -184,6 +184,7 @@
 - [[notes-on-github-runelabai-linear-probe-transfer-code-verified-metrics-and-pre-registration-records|GitHub - RuneLabAI/linear-probe-transfer: Code, verified metrics, and pre-registration records for "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer" (RuneLab.ai & Boğaziçi University)]]
 - [[notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one|Self-Improving Harnesses Need a Verifier. Production Doesn't Have One.]]
 - [[notes-on-llm-router-quality-degradation-and-silent-user-churn|LLM Router Quality Degradation and Silent User Churn]]
+- [[notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution|Harness-Delta Attribution: Dissecting Gains From Harness Evolution]]
 
 ## Notes
 

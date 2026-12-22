@@ -15884,7 +15884,9 @@
       "slug": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
       "inputs": [
         "notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution",
-        "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
+        "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
+        "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+        "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not"
       ],
       "provenance_urls": [
         "https://wenwen-d.github.io/blog/harness-delta-attribution/",
@@ -15899,10 +15901,12 @@
         "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
         "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
         "https://en.wikipedia.org/wiki/Software_agent",
-        "https://arxiv.org/html/2607.08124v3"
+        "https://arxiv.org/html/2607.08124v3",
+        "https://www.alphaxiv.org/abs/2610.22466",
+        "https://arxiv.org/html/2610.41216v1"
       ],
       "created_at": "2026-12-04T07:02:57Z",
-      "updated_at": "2026-12-04T07:02:57Z",
+      "updated_at": "2026-12-22T09:15:22Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -39465,6 +39469,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits.md"
+    },
+    {
+      "id": "raw-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "type": "RawArticle",
+      "label": "Harness-Delta Attribution: Dissecting Gains From Harness Evolution",
+      "title": "Harness-Delta Attribution: Dissecting Gains From Harness Evolution",
+      "url": "https://www.alphaxiv.org/abs/2610.22466",
+      "hash_sha256": "48b22995a59b2471",
+      "fetched_at": "2026-12-22T09:01:55Z",
+      "fetch_status": "ok",
+      "domain": "www.alphaxiv.org",
+      "path": "raw/harness-delta-attribution-dissecting-gains-from-harness-evolution.md",
+      "created_at": "2026-12-22T09:19:22Z"
+    },
+    {
+      "id": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "type": "SourceNote",
+      "label": "Notes on: Harness-Delta Attribution: Dissecting Gains From Harness Evolution",
+      "title": "Notes on: Harness-Delta Attribution: Dissecting Gains From Harness Evolution",
+      "raw": "harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "url": "https://www.alphaxiv.org/abs/2610.22466",
+      "created_at": "2026-12-22T09:07:29Z",
+      "updated_at": "2026-12-22T09:07:29Z",
+      "path": "source-notes/notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution.md"
     }
   ],
   "edges": [
@@ -60233,6 +60261,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+      "target": "rag-poisoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
+      "target": "retrieval-augmented-generation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+      "target": "attack-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -61576,6 +61625,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
       "target": "raw-harness-continual-learning-continual-adaptation-beyond-model-parameters"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "target": "raw-harness-delta-attribution-dissecting-gains-from-harness-evolution"
     },
     {
       "type": "SUMMARIZES",
@@ -68162,6 +68216,16 @@
       "target": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
     },
     {
+      "type": "SYNTHESIZES",
+      "source": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+      "target": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+      "target": "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not"
+    },
+    {
       "type": "EXTENDS",
       "source": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
       "target": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
@@ -72982,22 +73046,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
-      "target": "rag-poisoning",
+      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "target": "test-time-scaling",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation",
-      "target": "retrieval-augmented-generation",
+      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "target": "evolved-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
-      "target": "attack-surface",
+      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+      "target": "frozen-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
