@@ -1623,6 +1623,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness": {
+  "title": "EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?",
+  "url": "https://arxiv.org/html/2609.04280",
+  "authors": "Sarath Shekkizhar Anurag Koul Jiayu Wang Xuan Phi Nguyen",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "faithfulness-evaluator": {
   "title": "Faithfulness evaluator",
   "url": "https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/faithfulness_evaluator/",
