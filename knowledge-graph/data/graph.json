@@ -39022,6 +39022,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem.md"
+    },
+    {
+      "id": "raw-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+      "type": "RawArticle",
+      "label": "Your LLM Judge Agrees with Itself. That Does Not Mean It Is Right.",
+      "title": "Your LLM Judge Agrees with Itself. That Does Not Mean It Is Right.",
+      "url": "https://layerlens.ai/blog/llm-judge-reliability-kappa-position-bias",
+      "hash_sha256": "79a984277c803524",
+      "fetched_at": "2026-12-22T01:01:41Z",
+      "fetch_status": "ok",
+      "domain": "layerlens.ai",
+      "path": "raw/your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right.md",
+      "created_at": "2026-12-22T01:12:30Z"
+    },
+    {
+      "id": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+      "type": "SourceNote",
+      "label": "Notes on: Your LLM Judge Agrees with Itself. That Does Not Mean It Is Right.",
+      "title": "Notes on: Your LLM Judge Agrees with Itself. That Does Not Mean It Is Right.",
+      "raw": "your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+      "url": "https://layerlens.ai/blog/llm-judge-reliability-kappa-position-bias",
+      "created_at": "2026-12-22T01:02:21Z",
+      "updated_at": "2026-12-22T01:02:21Z",
+      "path": "source-notes/notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right.md"
+    },
+    {
+      "id": "judge-self-agreement-is-consistency-not-validity",
+      "type": "EvergreenNote",
+      "label": "Judge self-agreement is consistency, not validity",
+      "title": "Judge self-agreement is consistency, not validity",
+      "slug": "judge-self-agreement-is-consistency-not-validity",
+      "inputs": [
+        "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+        "kappa-pass-lines-are-conventions-not-standards"
+      ],
+      "provenance_urls": [
+        "https://layerlens.ai/blog/llm-judge-reliability-kappa-position-bias",
+        "https://latenteval.ai/research/kappa-thresholds-for-llm-judges",
+        "https://dev.to/maya_andersson_dev/calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory-d1d",
+        "https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-22T01:09:12Z",
+      "updated_at": "2026-12-22T01:09:12Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/judge-self-agreement-is-consistency-not-validity.md"
     }
   ],
   "edges": [
@@ -59482,6 +59534,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
+      "target": "hybrid-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -62915,6 +62974,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
       "target": "raw-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+      "target": "raw-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right"
     },
     {
       "type": "SUMMARIZES",
@@ -67981,6 +68045,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "judge-self-agreement-is-consistency-not-validity",
+      "target": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-self-agreement-is-consistency-not-validity",
+      "target": "kappa-pass-lines-are-conventions-not-standards"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
       "target": "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow"
     },
@@ -72116,8 +72190,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent",
-      "target": "hybrid-retrieval",
+      "source": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+      "target": "test-retest-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "judge-self-agreement-is-consistency-not-validity",
+      "target": "test-retest-reliability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

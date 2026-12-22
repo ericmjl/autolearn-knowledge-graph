@@ -326,6 +326,7 @@
 - [[notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one|Self-Improving Harnesses Need a Verifier. Production Doesn't Have One.]]
 - [[notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure|Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure]]
 - [[notes-on-beyond-component-strength-synergistic-integration-and-adaptive-calibration-in-multi-agent|Beyond Component Strength: Synergistic Integration and Adaptive Calibration in Multi-Agent RAG Systems]]
+- [[notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right|Your LLM Judge Agrees with Itself. That Does Not Mean It Is Right.]]
 
 ## Notes
 
@@ -673,6 +674,7 @@
 - [[judge-variance-is-a-named-component-budget-problem-not-a-temperature-problem|Judge variance is a named-component budget problem, not a temperature problem]]
 - [[probe-transfer-follows-map-geometry-not-validation-fit|Probe transfer follows map geometry, not validation fit]]
 - [[ensemble-validity-is-a-labelling-problem-before-it-is-a-reliability-problem|Ensemble validity is a labelling problem before it is a reliability problem]]
+- [[judge-self-agreement-is-consistency-not-validity|Judge self-agreement is consistency, not validity]]
 
 ## Open questions
 
