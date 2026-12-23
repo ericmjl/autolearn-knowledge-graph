@@ -10392,7 +10392,7 @@
   "type": "Method",
   "quote": "In the ARC-KV source, one value-aware indexer trained per frozen base model",
   "id": "arc-kv",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context",
@@ -10401,7 +10401,7 @@
   "type": "Method",
   "quote": "replacing iterative OMP-based anchor search",
   "id": "omp-based-anchor-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context",
@@ -24217,6 +24217,114 @@
   "quote": "A funnel metric closes the loop: candidates detected, candidates reviewed, cases accepted, duplicates rejected, cases retired.",
   "id": "funnel-metric",
   "how": "alias"
+ },
+ {
+  "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+  "kind": "evergreen",
+  "surface": "failure-space analysis",
+  "type": "Concept",
+  "quote": "failure-space analysis converts four signal families (judge-output artifacts, evidence and reference quality, task and input strata, answer-rubric alignment) into a residual-risk score",
+  "id": "failure-space-analysis",
+  "how": "new"
+ },
+ {
+  "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+  "kind": "evergreen",
+  "surface": "Active Statistical Inference",
+  "type": "Method",
+  "quote": "Active Statistical Inference turns that score into inclusion probabilities",
+  "id": "active-statistical-inference",
+  "how": "new"
+ },
+ {
+  "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+  "kind": "evergreen",
+  "surface": "residual-risk score",
+  "type": "Concept",
+  "quote": "into a residual-risk score, and Active Statistical Inference turns that score into inclusion probabilities",
+  "id": "residual-risk-score",
+  "how": "new"
+ },
+ {
+  "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+  "kind": "evergreen",
+  "surface": "AutoFA",
+  "type": "Dataset",
+  "quote": "with uniform mixing of tau 0.40 on AutoFA and tau 0.55 on RAGTruth",
+  "id": "autofa",
+  "how": "new"
+ },
+ {
+  "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+  "kind": "evergreen",
+  "surface": "RAGTruth",
+  "type": "Dataset",
+  "quote": "with uniform mixing of tau 0.40 on AutoFA and tau 0.55 on RAGTruth",
+  "id": "ragtruth",
+  "how": "alias"
+ },
+ {
+  "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+  "kind": "evergreen",
+  "surface": "effective-sample-size",
+  "type": "Metric",
+  "quote": "Reported effective-sample-size gains reach 40.3% on AutoFA and 27.1% on RAGTruth",
+  "id": "effective-sample-size",
+  "how": "new"
+ },
+ {
+  "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+  "kind": "evergreen",
+  "surface": "confidence-only ASI",
+  "type": "Method",
+  "quote": "against 17.0% and 22.6% for confidence-only ASI and 13.3% and 11.3% for uniform ASI",
+  "id": "confidence-only-asi",
+  "how": "new"
+ },
+ {
+  "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+  "kind": "evergreen",
+  "surface": "uniform ASI",
+  "type": "Method",
+  "quote": "against 17.0% and 22.6% for confidence-only ASI and 13.3% and 11.3% for uniform ASI",
+  "id": "uniform-asi",
+  "how": "new"
+ },
+ {
+  "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+  "kind": "evergreen",
+  "surface": "ref-support-strength",
+  "type": "Concept",
+  "quote": "one feature (ref-support-strength) beats the all-features model",
+  "id": "ref-support-strength",
+  "how": "new"
+ },
+ {
+  "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+  "kind": "evergreen",
+  "surface": "all-features model",
+  "type": "Concept",
+  "quote": "one feature (ref-support-strength) beats the all-features model",
+  "id": "all-features-model",
+  "how": "new"
+ },
+ {
+  "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+  "kind": "evergreen",
+  "surface": "partial-verification records",
+  "type": "Concept",
+  "quote": "partial-verification records carry a 2.58x lift against 1.29x for time-sensitive queries",
+  "id": "partial-verification-records",
+  "how": "new"
+ },
+ {
+  "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+  "kind": "evergreen",
+  "surface": "time-sensitive queries",
+  "type": "Concept",
+  "quote": "partial-verification records carry a 2.58x lift against 1.29x for time-sensitive queries",
+  "id": "time-sensitive-queries",
+  "how": "new"
  },
  {
   "note": "faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them",
@@ -47283,7 +47391,7 @@
   "type": "Method",
   "quote": "Root-mean-square (RMS) pooling of per-query scores beats mean and max pooling",
   "id": "root-mean-square-pooling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
@@ -47301,7 +47409,7 @@
   "type": "Metric",
   "quote": "reducing reported per-sample compaction time from 959.8 s to 37.3 s",
   "id": "compaction-time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
@@ -73087,6 +73195,114 @@
   "quote": "The core insight is that flaky tests are expensive for humans to fix for two reasons",
   "id": "flaky-tests",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+  "kind": "source-note",
+  "surface": "Human-Anchored Factuality Evaluation with Strategic Annotation",
+  "type": "Paper",
+  "quote": "Notes on: Human-Anchored Factuality Evaluation with Strategic Annotation",
+  "id": "human-anchored-factuality-evaluation-with-strategic-annotation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+  "kind": "source-note",
+  "surface": "Active Statistical Inference",
+  "type": "Method",
+  "quote": "Active Statistical Inference combines both to recover the human-defined Factual Accuracy Rate with valid coverage.",
+  "id": "active-statistical-inference",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+  "kind": "source-note",
+  "surface": "failure-space analysis (FSA)",
+  "type": "Method",
+  "quote": "they introduce failure-space analysis (FSA) to derive signals from judge artifacts, evidence quality, task strata, and answer-rubric alignment, converting them into sampling probabilities.",
+  "id": "failure-space-analysis",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+  "kind": "source-note",
+  "surface": "FSA-guided ASI",
+  "type": "Method",
+  "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%.",
+  "id": "fsa-guided-asi",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+  "kind": "source-note",
+  "surface": "AutoFA",
+  "type": "Dataset",
+  "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%.",
+  "id": "autofa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+  "kind": "source-note",
+  "surface": "RAGTruth",
+  "type": "Dataset",
+  "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%.",
+  "id": "ragtruth",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+  "kind": "source-note",
+  "surface": "Factual Accuracy Rate",
+  "type": "Metric",
+  "quote": "Active Statistical Inference combines both to recover the human-defined Factual Accuracy Rate with valid coverage.",
+  "id": "factual-accuracy-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+  "kind": "source-note",
+  "surface": "effective sample size",
+  "type": "Metric",
+  "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%.",
+  "id": "effective-sample-size",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+  "kind": "source-note",
+  "surface": "judge-human misalignment",
+  "type": "Concept",
+  "quote": "judge-human misalignment is structured, not uniformly random",
+  "id": "judge-human-misalignment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+  "kind": "source-note",
+  "surface": "over-rejection",
+  "type": "Concept",
+  "quote": "Judge disagreement is dominated by over-rejection.",
+  "id": "over-rejection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+  "kind": "source-note",
+  "surface": "uniform sampling",
+  "type": "Method",
+  "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%.",
+  "id": "uniform-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+  "kind": "source-note",
+  "surface": "confidence-based sampling",
+  "type": "Method",
+  "quote": "while confidence-based sampling gains only 17.0% and 22.6%",
+  "id": "confidence-based-sampling",
+  "how": "new"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",

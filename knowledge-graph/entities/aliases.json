@@ -56605,6 +56605,110 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "failure-space-analysis": {
+   "name": "failure-space analysis",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "active-statistical-inference": {
+   "name": "Active Statistical Inference",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "residual-risk-score": {
+   "name": "residual-risk score",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "autofa": {
+   "name": "AutoFA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "effective-sample-size": {
+   "name": "effective-sample-size",
+   "type": "Metric",
+   "aliases": [
+    "effective sample size"
+   ],
+   "status": "auto"
+  },
+  "confidence-only-asi": {
+   "name": "confidence-only ASI",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uniform-asi": {
+   "name": "uniform ASI",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ref-support-strength": {
+   "name": "ref-support-strength",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "all-features-model": {
+   "name": "all-features model",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "partial-verification-records": {
+   "name": "partial-verification records",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "time-sensitive-queries": {
+   "name": "time-sensitive queries",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-anchored-factuality-evaluation-with-strategic-annotation": {
+   "name": "Human-Anchored Factuality Evaluation with Strategic Annotation",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fsa-guided-asi": {
+   "name": "FSA-guided ASI",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "factual-accuracy-rate": {
+   "name": "Factual Accuracy Rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-human-misalignment": {
+   "name": "judge-human misalignment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "over-rejection": {
+   "name": "over-rejection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confidence-based-sampling": {
+   "name": "confidence-based sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -86290,6 +86394,26 @@
    "string": 0.8,
    "cosine": 0.882,
    "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge-human misalignment",
+   "b": "Human alignment",
+   "b_id": "human-alignment",
+   "string": 0.769,
+   "cosine": 0.787,
+   "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "confidence-based sampling",
+   "b": "confidence-based escalation",
+   "b_id": "confidence-based-escalation",
+   "string": 0.846,
+   "cosine": 0.786,
+   "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

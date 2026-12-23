@@ -1,0 +1,138 @@
+{
+ "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8deaf09ef6e2a294",
+ "extracted_at": "2026-12-23T07:18:04-05:00",
+ "prompt_tokens": 1683,
+ "completion_tokens": 5467,
+ "reasoning_tokens": 4042,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 275.5,
+ "completion_tokens_all": 5467,
+ "entities": [
+  {
+   "name": "Human-Anchored Factuality Evaluation with Strategic Annotation",
+   "type": "Paper",
+   "quote": "Notes on: Human-Anchored Factuality Evaluation with Strategic Annotation"
+  },
+  {
+   "name": "Active Statistical Inference",
+   "type": "Method",
+   "quote": "Active Statistical Inference combines both to recover the human-defined Factual Accuracy Rate with valid coverage."
+  },
+  {
+   "name": "failure-space analysis (FSA)",
+   "type": "Method",
+   "quote": "they introduce failure-space analysis (FSA) to derive signals from judge artifacts, evidence quality, task strata, and answer-rubric alignment, converting them into sampling probabilities."
+  },
+  {
+   "name": "FSA-guided ASI",
+   "type": "Method",
+   "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%."
+  },
+  {
+   "name": "AutoFA",
+   "type": "Dataset",
+   "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%."
+  },
+  {
+   "name": "RAGTruth",
+   "type": "Dataset",
+   "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%."
+  },
+  {
+   "name": "Factual Accuracy Rate",
+   "type": "Metric",
+   "quote": "Active Statistical Inference combines both to recover the human-defined Factual Accuracy Rate with valid coverage."
+  },
+  {
+   "name": "effective sample size",
+   "type": "Metric",
+   "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%."
+  },
+  {
+   "name": "judge-human misalignment",
+   "type": "Concept",
+   "quote": "judge-human misalignment is structured, not uniformly random"
+  },
+  {
+   "name": "over-rejection",
+   "type": "Concept",
+   "quote": "Judge disagreement is dominated by over-rejection."
+  },
+  {
+   "name": "uniform sampling",
+   "type": "Method",
+   "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%."
+  },
+  {
+   "name": "confidence-based sampling",
+   "type": "Method",
+   "quote": "while confidence-based sampling gains only 17.0% and 22.6%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "FSA-guided ASI",
+   "relation": "improves_on",
+   "target": "uniform sampling",
+   "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says FSA-guided ASI improves over uniform sampling."
+  },
+  {
+   "source": "FSA-guided ASI",
+   "relation": "evaluated_on",
+   "target": "AutoFA",
+   "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places FSA-guided ASI results on internal AutoFA system."
+  },
+  {
+   "source": "FSA-guided ASI",
+   "relation": "evaluated_on",
+   "target": "RAGTruth",
+   "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places FSA-guided ASI results on public RAGTruth benchmark."
+  },
+  {
+   "source": "FSA-guided ASI",
+   "relation": "measured_by",
+   "target": "effective sample size",
+   "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports improvement in effective sample size as the metric."
+  },
+  {
+   "source": "FSA-guided ASI",
+   "relation": "improves_on",
+   "target": "confidence-based sampling",
+   "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts FSA-guided ASI gains with lower confidence-based sampling gains."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Active Statistical Inference",
+   "relation": "uses",
+   "target": "Factual Accuracy Rate",
+   "quote": "Active Statistical Inference combines both to recover the human-defined Factual Accuracy Rate with valid coverage.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says ASI recovers Factual Accuracy Rate, not that it uses it.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

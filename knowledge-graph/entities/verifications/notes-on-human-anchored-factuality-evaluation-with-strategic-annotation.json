@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1275,
+ "completion_tokens": 861,
+ "reasoning_tokens": 608,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 51.6,
+ "completion_tokens_all": 861,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Active Statistical Inference",
+   "relation": "uses",
+   "target": "Factual Accuracy Rate",
+   "verdict": "co_mention",
+   "reason": "Quote says ASI recovers Factual Accuracy Rate, not that it uses it."
+  },
+  {
+   "id": 1,
+   "source": "FSA-guided ASI",
+   "relation": "improves_on",
+   "target": "uniform sampling",
+   "verdict": "supported",
+   "reason": "Quote explicitly says FSA-guided ASI improves over uniform sampling."
+  },
+  {
+   "id": 2,
+   "source": "FSA-guided ASI",
+   "relation": "evaluated_on",
+   "target": "AutoFA",
+   "verdict": "supported",
+   "reason": "Quote places FSA-guided ASI results on internal AutoFA system."
+  },
+  {
+   "id": 3,
+   "source": "FSA-guided ASI",
+   "relation": "evaluated_on",
+   "target": "RAGTruth",
+   "verdict": "supported",
+   "reason": "Quote places FSA-guided ASI results on public RAGTruth benchmark."
+  },
+  {
+   "id": 4,
+   "source": "FSA-guided ASI",
+   "relation": "measured_by",
+   "target": "effective sample size",
+   "verdict": "supported",
+   "reason": "Quote reports improvement in effective sample size as the metric."
+  },
+  {
+   "id": 5,
+   "source": "FSA-guided ASI",
+   "relation": "improves_on",
+   "target": "confidence-based sampling",
+   "verdict": "supported",
+   "reason": "Quote contrasts FSA-guided ASI gains with lower confidence-based sampling gains."
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a05d3d4f9582ceeb",
+ "extracted_at": "2026-12-23T07:18:23-05:00",
+ "prompt_tokens": 1424,
+ "completion_tokens": 6748,
+ "reasoning_tokens": 5029,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 294.3,
+ "completion_tokens_all": 6748,
+ "entities": [
+  {
+   "name": "failure-space analysis",
+   "type": "Concept",
+   "quote": "failure-space analysis converts four signal families (judge-output artifacts, evidence and reference quality, task and input strata, answer-rubric alignment) into a residual-risk score"
+  },
+  {
+   "name": "Active Statistical Inference",
+   "type": "Method",
+   "quote": "Active Statistical Inference turns that score into inclusion probabilities"
+  },
+  {
+   "name": "residual-risk score",
+   "type": "Concept",
+   "quote": "into a residual-risk score, and Active Statistical Inference turns that score into inclusion probabilities"
+  },
+  {
+   "name": "AutoFA",
+   "type": "Dataset",
+   "quote": "with uniform mixing of tau 0.40 on AutoFA and tau 0.55 on RAGTruth"
+  },
+  {
+   "name": "RAGTruth",
+   "type": "Dataset",
+   "quote": "with uniform mixing of tau 0.40 on AutoFA and tau 0.55 on RAGTruth"
+  },
+  {
+   "name": "effective-sample-size",
+   "type": "Metric",
+   "quote": "Reported effective-sample-size gains reach 40.3% on AutoFA and 27.1% on RAGTruth"
+  },
+  {
+   "name": "confidence-only ASI",
+   "type": "Method",
+   "quote": "against 17.0% and 22.6% for confidence-only ASI and 13.3% and 11.3% for uniform ASI"
+  },
+  {
+   "name": "uniform ASI",
+   "type": "Method",
+   "quote": "against 17.0% and 22.6% for confidence-only ASI and 13.3% and 11.3% for uniform ASI"
+  },
+  {
+   "name": "ref-support-strength",
+   "type": "Concept",
+   "quote": "one feature (ref-support-strength) beats the all-features model"
+  },
+  {
+   "name": "all-features model",
+   "type": "Concept",
+   "quote": "one feature (ref-support-strength) beats the all-features model"
+  },
+  {
+   "name": "partial-verification records",
+   "type": "Concept",
+   "quote": "partial-verification records carry a 2.58x lift against 1.29x for time-sensitive queries"
+  },
+  {
+   "name": "time-sensitive queries",
+   "type": "Concept",
+   "quote": "partial-verification records carry a 2.58x lift against 1.29x for time-sensitive queries"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Active Statistical Inference",
+   "relation": "uses",
+   "target": "residual-risk score",
+   "quote": "failure-space analysis converts four signal families (judge-output artifacts, evidence and reference quality, task and input strata, answer-rubric alignment) into a residual-risk score, and Active Statistical Inference turns that score into inclusion probabilities",
+   "verifier": "supported",
+   "verifier_reason": "ASI turns the residual-risk score into inclusion probabilities.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Active Statistical Inference",
+   "relation": "evaluated_on",
+   "target": "AutoFA",
+   "quote": "Active Statistical Inference turns that score into inclusion probabilities, with uniform mixing of tau 0.40 on AutoFA and tau 0.55 on RAGTruth",
+   "verifier": "supported",
+   "verifier_reason": "Quote places ASI's uniform mixing on AutoFA."
+  },
+  {
+   "source": "Active Statistical Inference",
+   "relation": "evaluated_on",
+   "target": "RAGTruth",
+   "quote": "Active Statistical Inference turns that score into inclusion probabilities, with uniform mixing of tau 0.40 on AutoFA and tau 0.55 on RAGTruth",
+   "verifier": "supported",
+   "verifier_reason": "Quote places ASI's uniform mixing on RAGTruth."
+  },
+  {
+   "source": "Active Statistical Inference",
+   "relation": "measured_by",
+   "target": "effective-sample-size",
+   "quote": "Active Statistical Inference turns that score into inclusion probabilities, with uniform mixing of tau 0.40 on AutoFA and tau 0.55 on RAGTruth, to concentrate labels where the judge is likely to disagree with humans. Reported effective-sample-size gains reach 40.3% on AutoFA and 27.1% on RAGTruth",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports effective-sample-size gains for ASI."
+  },
+  {
+   "source": "confidence-only ASI",
+   "relation": "contrasts_with",
+   "target": "uniform ASI",
+   "quote": "against 17.0% and 22.6% for confidence-only ASI and 13.3% and 11.3% for uniform ASI",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts confidence-only ASI with uniform ASI."
+  },
+  {
+   "source": "ref-support-strength",
+   "relation": "improves_on",
+   "target": "all-features model",
+   "quote": "on AutoFA, one feature (ref-support-strength) beats the all-features model (+40.5% vs +24.7% ESS)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ref-support-strength beats all-features model."
+  },
+  {
+   "source": "partial-verification records",
+   "relation": "contrasts_with",
+   "target": "time-sensitive queries",
+   "quote": "partial-verification records carry a 2.58x lift against 1.29x for time-sensitive queries",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets partial-verification records against time-sensitive queries."
+  },
+  {
+   "source": "AutoFA",
+   "relation": "measured_by",
+   "target": "effective-sample-size",
+   "quote": "Reported effective-sample-size gains reach 40.3% on AutoFA and 27.1% on RAGTruth",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ESS gains on AutoFA."
+  },
+  {
+   "source": "RAGTruth",
+   "relation": "measured_by",
+   "target": "effective-sample-size",
+   "quote": "Reported effective-sample-size gains reach 40.3% on AutoFA and 27.1% on RAGTruth",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ESS gains on RAGTruth."
+  },
+  {
+   "source": "ref-support-strength",
+   "relation": "evaluated_on",
+   "target": "AutoFA",
+   "quote": "on AutoFA, one feature (ref-support-strength) beats the all-features model (+40.5% vs +24.7% ESS)",
+   "verifier": "supported",
+   "verifier_reason": "Quote evaluates ref-support-strength on AutoFA."
+  },
+  {
+   "source": "all-features model",
+   "relation": "evaluated_on",
+   "target": "AutoFA",
+   "quote": "on AutoFA, one feature (ref-support-strength) beats the all-features model (+40.5% vs +24.7% ESS)",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares all-features model on AutoFA."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "failure-space analysis",
+   "relation": "contrasts_with",
+   "target": "confidence-only ASI",
+   "quote": "failure-space analysis converts four signal families (judge-output artifacts, evidence and reference quality, task and input strata, answer-rubric alignment) into a residual-risk score, and Active Statistical Inference turns that score into inclusion probabilities, with uniform mixing of tau 0.40 on AutoFA and tau 0.55 on RAGTruth, to concentrate labels where the judge is likely to disagree with humans. Reported effective-sample-size gains reach 40.3% on AutoFA and 27.1% on RAGTruth, against 17.0% and 22.6% for confidence-only ASI",
+   "verifier": "co_mention",
+   "verifier_reason": "Failure-space analysis is upstream; contrast is ASI vs confidence-only ASI."
+  }
+ ]
+}
