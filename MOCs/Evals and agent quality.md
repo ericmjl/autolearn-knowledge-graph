@@ -340,6 +340,7 @@
 - [[notes-on-llm-as-judge-calibration|LLM-as-Judge Calibration]]
 - [[notes-on-rag-abstention-thresholds-balancing-errors-and-refusals|RAG Abstention Thresholds: Balancing Errors and Refusals]]
 - [[notes-on-ai-quality-drift-fairness-continuous-evaluation|AI Quality, Drift & Fairness: continuous evaluation]]
+- [[notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources|Uncertainty-Aware Decision Making in Multimodal Large Language Models: A Survey of Sources, Signals, Calibration, and Actions]]
 
 ## Notes
 
@@ -702,6 +703,7 @@
 - [[monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event|Monthly gold-set re-scoring turns silent judge drift into an alert event]]
 - [[sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers|Sequential support gates keep agreeing sources from shipping unsupported answers]]
 - [[drift-monitoring-cannot-stand-in-for-a-fresh-golden-set|Drift monitoring cannot stand in for a fresh golden set]]
+- [[source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate|Source-aware uncertainty routing decides when an agent should answer, abstain, or escalate]]
 
 ## Open questions
 

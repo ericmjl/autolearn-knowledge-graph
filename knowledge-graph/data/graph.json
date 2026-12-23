@@ -40556,6 +40556,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/benchmark-price-falls-fastest-at-sota-debut.md"
+    },
+    {
+      "id": "raw-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources",
+      "type": "RawArticle",
+      "label": "Uncertainty-Aware Decision Making in Multimodal Large Language Models: A Survey of Sources, Signals, Calibration, and Actions",
+      "title": "Uncertainty-Aware Decision Making in Multimodal Large Language Models: A Survey of Sources, Signals, Calibration, and Actions",
+      "url": "https://arxiv.org/html/2608.17084v1",
+      "hash_sha256": "a388a67e38a2ced7",
+      "fetched_at": "2026-12-23T04:01:33Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources.md",
+      "created_at": "2026-12-23T04:11:24Z"
+    },
+    {
+      "id": "notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources",
+      "type": "SourceNote",
+      "label": "Notes on: Uncertainty-Aware Decision Making in Multimodal Large Language Models: A Survey of Sources, Signals, Calibration, and Actions",
+      "title": "Notes on: Uncertainty-Aware Decision Making in Multimodal Large Language Models: A Survey of Sources, Signals, Calibration, and Actions",
+      "raw": "uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources",
+      "url": "https://arxiv.org/html/2608.17084v1",
+      "created_at": "2026-12-23T04:02:13Z",
+      "updated_at": "2026-12-23T04:02:13Z",
+      "path": "source-notes/notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources.md"
+    },
+    {
+      "id": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
+      "type": "EvergreenNote",
+      "label": "Source-aware uncertainty routing decides when an agent should answer, abstain, or escalate",
+      "title": "Source-aware uncertainty routing decides when an agent should answer, abstain, or escalate",
+      "slug": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
+      "inputs": [
+        "notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources",
+        "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2608.17084v1",
+        "https://arxiv.org/html/2607.10491",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-23T04:08:00Z",
+      "updated_at": "2026-12-23T04:08:00Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate.md"
     }
   ],
   "edges": [
@@ -62150,6 +62197,97 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-public-evals-work-and-fail-and-what-should-change",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-measuring-beyond-accuracy-saturation",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-plunging-price-of-thought",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-plunging-price-of-thought",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-plunging-price-of-thought",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "benchmark-price-falls-fastest-at-sota-debut",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "benchmark-price-falls-fastest-at-sota-debut",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "benchmark-price-falls-fastest-at-sota-debut",
+      "target": "joint-optimization",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -65368,6 +65506,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models",
       "target": "raw-ulterior-motives-detecting-misaligned-reasoning-in-continuous-thought-models"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources",
+      "target": "raw-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources"
     },
     {
       "type": "SUMMARIZES",
@@ -73765,6 +73908,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
+      "target": "notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
+      "target": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
       "target": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie"
     },
@@ -75199,92 +75352,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
-      "target": "dollar-cost",
+      "source": "notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-public-evals-work-and-fail-and-what-should-change",
-      "target": "dollar-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-measuring-beyond-accuracy-saturation",
-      "target": "dollar-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
-      "target": "dollar-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-plunging-price-of-thought",
-      "target": "dollar-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-plunging-price-of-thought",
-      "target": "five-benchmarks",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-plunging-price-of-thought",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
-      "target": "dollar-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "benchmark-price-falls-fastest-at-sota-debut",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "benchmark-price-falls-fastest-at-sota-debut",
-      "target": "five-benchmarks",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "benchmark-price-falls-fastest-at-sota-debut",
-      "target": "joint-optimization",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
-      "target": "dollar-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
-      "target": "dollar-cost",
+      "source": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
