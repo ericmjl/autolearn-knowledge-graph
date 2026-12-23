@@ -120,6 +120,7 @@
 - [[notes-on-monitoring-activations-for-real-time-detection-of-cyber-misuse|Monitoring Activations for Real-Time Detection of Cyber Misuse]]
 - [[notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl|Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL]]
 - [[notes-on-five-basic-questions-about-reward-hacking-on-metr-tasks|Five Basic Questions About Reward Hacking on METR Tasks]]
+- [[notes-on-compaction-artifact-spoofing-when-the-context-summary-lies|Compaction Artifact Spoofing: When the Context Summary Lies]]
 
 ## Notes
 
@@ -236,6 +237,7 @@
 - [[opacity-is-not-security-shared-family-keys-leak-reasoning-blocks|Opacity is not security: shared-family keys leak reasoning blocks]]
 - [[perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits|Perturbation triples let stealthy attacks degrade KG-RAG by minimal edits]]
 - [[an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable|An agent's audit chain must be append-only, hash-chained, and agent-unreachable]]
+- [[compaction-artifacts-carry-authority-by-appearance|Compaction artifacts carry authority by appearance]]
 
 ## Open questions
 

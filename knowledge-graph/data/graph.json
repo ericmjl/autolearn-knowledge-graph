@@ -40711,6 +40711,56 @@
       "created_at": "2026-12-23T07:05:15Z",
       "updated_at": "2026-12-23T07:05:15Z",
       "path": "source-notes/notes-on-five-basic-questions-about-reward-hacking-on-metr-tasks.md"
+    },
+    {
+      "id": "raw-compaction-artifact-spoofing-when-the-context-summary-lies",
+      "type": "RawArticle",
+      "label": "Compaction Artifact Spoofing: When the Context Summary Lies",
+      "title": "Compaction Artifact Spoofing: When the Context Summary Lies",
+      "url": "https://sunglasses.dev/blog/compaction-artifact-spoofing-runtime-trust",
+      "hash_sha256": "095c30aa591cb323",
+      "fetched_at": "2026-12-23T08:02:10Z",
+      "fetch_status": "ok",
+      "domain": "sunglasses.dev",
+      "path": "raw/compaction-artifact-spoofing-when-the-context-summary-lies.md",
+      "created_at": "2026-12-23T08:13:01Z"
+    },
+    {
+      "id": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+      "type": "SourceNote",
+      "label": "Notes on: Compaction Artifact Spoofing: When the Context Summary Lies",
+      "title": "Notes on: Compaction Artifact Spoofing: When the Context Summary Lies",
+      "raw": "compaction-artifact-spoofing-when-the-context-summary-lies",
+      "url": "https://sunglasses.dev/blog/compaction-artifact-spoofing-runtime-trust",
+      "created_at": "2026-12-23T08:02:44Z",
+      "updated_at": "2026-12-23T08:02:44Z",
+      "path": "source-notes/notes-on-compaction-artifact-spoofing-when-the-context-summary-lies.md"
+    },
+    {
+      "id": "compaction-artifacts-carry-authority-by-appearance",
+      "type": "EvergreenNote",
+      "label": "Compaction artifacts carry authority by appearance",
+      "title": "Compaction artifacts carry authority by appearance",
+      "slug": "compaction-artifacts-carry-authority-by-appearance",
+      "inputs": [
+        "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+        "compaction-summaries-are-instruction-channels-the-runtime-must-grep"
+      ],
+      "provenance_urls": [
+        "https://sunglasses.dev/blog/compaction-artifact-spoofing-runtime-trust",
+        "https://www.jahanzaib.ai/blog/context-compaction-openai-misalignment-reports",
+        "https://deepthinkingai.org/compaction-summary-injection/",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://pydantic.dev/docs/ai/capabilities/compaction/"
+      ],
+      "created_at": "2026-12-23T08:09:28Z",
+      "updated_at": "2026-12-23T08:09:28Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/compaction-artifacts-carry-authority-by-appearance.md"
     }
   ],
   "edges": [
@@ -63226,6 +63276,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+      "target": "raw-compaction-artifact-spoofing-when-the-context-summary-lies"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
       "target": "raw-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from"
     },
@@ -68449,6 +68504,16 @@
       "type": "SYNTHESIZES",
       "source": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
       "target": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compaction-artifacts-carry-authority-by-appearance",
+      "target": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compaction-artifacts-carry-authority-by-appearance",
+      "target": "compaction-summaries-are-instruction-channels-the-runtime-must-grep"
     },
     {
       "type": "SYNTHESIZES",
@@ -75536,6 +75601,27 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-artifacts-carry-authority-by-appearance",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
