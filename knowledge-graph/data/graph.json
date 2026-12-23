@@ -40345,6 +40345,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event.md"
+    },
+    {
+      "id": "raw-rag-abstention-thresholds-balancing-errors-and-refusals",
+      "type": "RawArticle",
+      "label": "RAG Abstention Thresholds: Balancing Errors and Refusals",
+      "title": "RAG Abstention Thresholds: Balancing Errors and Refusals",
+      "url": "https://hokstadconsulting.com/blog/rag-abstention-thresholds-balancing-errors-refusals",
+      "hash_sha256": "003ab86818f340e3",
+      "fetched_at": "2026-12-23T00:02:25Z",
+      "fetch_status": "ok",
+      "domain": "hokstadconsulting.com",
+      "path": "raw/rag-abstention-thresholds-balancing-errors-and-refusals.md",
+      "created_at": "2026-12-23T00:15:58Z"
+    },
+    {
+      "id": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+      "type": "SourceNote",
+      "label": "Notes on: RAG Abstention Thresholds: Balancing Errors and Refusals",
+      "title": "Notes on: RAG Abstention Thresholds: Balancing Errors and Refusals",
+      "raw": "rag-abstention-thresholds-balancing-errors-and-refusals",
+      "url": "https://hokstadconsulting.com/blog/rag-abstention-thresholds-balancing-errors-refusals",
+      "created_at": "2026-12-23T00:02:51Z",
+      "updated_at": "2026-12-23T00:02:51Z",
+      "path": "source-notes/notes-on-rag-abstention-thresholds-balancing-errors-and-refusals.md"
+    },
+    {
+      "id": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+      "type": "EvergreenNote",
+      "label": "Sequential support gates keep agreeing sources from shipping unsupported answers",
+      "title": "Sequential support gates keep agreeing sources from shipping unsupported answers",
+      "slug": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+      "inputs": [
+        "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+        "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal"
+      ],
+      "provenance_urls": [
+        "https://hokstadconsulting.com/blog/rag-abstention-thresholds-balancing-errors-refusals",
+        "https://arxiv.org/html/2607.10491",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-23T00:12:19Z",
+      "updated_at": "2026-12-23T00:12:19Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers.md"
     }
   ],
   "edges": [
@@ -61848,6 +61895,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-calibration",
+      "target": "blind-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges",
+      "target": "blind-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
+      "target": "blind-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles",
+      "target": "blind-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
+      "target": "blind-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+      "target": "blind-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "self-and-other-labels-not-output-quality-drive-llm-judge-bias",
+      "target": "blind-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias",
+      "target": "blind-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -64311,6 +64414,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-question-decomposition-for-retrieval-augmented-generation",
       "target": "raw-question-decomposition-for-retrieval-augmented-generation"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+      "target": "raw-rag-abstention-thresholds-balancing-errors-and-refusals"
     },
     {
       "type": "SUMMARIZES",
@@ -73111,6 +73219,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+      "target": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+      "target": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "server-side-binding-controls-close-replayable-encrypted-reasoning",
       "target": "notes-on-disrupting-a-coordinated-model-distillation-campaign"
     },
@@ -74837,57 +74955,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-as-judge-calibration",
-      "target": "blind-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges",
-      "target": "blind-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-llm-judge-agrees-with-itself-that-does-not-mean-it-is-right",
-      "target": "blind-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles",
-      "target": "blind-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
-      "target": "blind-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
-      "target": "blind-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "self-and-other-labels-not-output-quality-drive-llm-judge-bias",
-      "target": "blind-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias",
-      "target": "blind-evaluation",
+      "source": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

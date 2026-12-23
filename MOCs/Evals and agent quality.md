@@ -338,6 +338,7 @@
 - [[notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production|AI Agent Longitudinal Evaluation: Measuring Capability Drift and Regression in Production | Zylos Research]]
 - [[notes-on-closing-the-audit-gap-in-human-to-agent-delegation|Closing the Audit Gap in Human-to-Agent Delegation]]
 - [[notes-on-llm-as-judge-calibration|LLM-as-Judge Calibration]]
+- [[notes-on-rag-abstention-thresholds-balancing-errors-and-refusals|RAG Abstention Thresholds: Balancing Errors and Refusals]]
 
 ## Notes
 
@@ -698,6 +699,7 @@
 - [[a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps|A fixed canary with a pinned cross-provider judge isolates silent provider swaps]]
 - [[correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers|Correlation IDs tie human approval checkpoints to agent actions across providers]]
 - [[monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event|Monthly gold-set re-scoring turns silent judge drift into an alert event]]
+- [[sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers|Sequential support gates keep agreeing sources from shipping unsupported answers]]
 
 ## Open questions
 
