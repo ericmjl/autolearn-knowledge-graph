@@ -72,6 +72,7 @@
 - [[notes-on-compaction-at-a-token-threshold|Compaction at a token threshold]]
 - [[notes-on-sandbox-session-timeouts-and-cleanup-policies|Sandbox Session Timeouts and Cleanup Policies]]
 - [[notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89|Prompt caching: how Viktor runs threads 80% cheaper]]
+- [[notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction|ARC-KV: Amortizing Anchor Search for Reconstruction-Based KV Cache Compaction]]
 
 ## Notes
 
@@ -130,6 +131,7 @@
 - [[standing-rules-must-live-in-files-re-injected-after-compaction|Standing rules must live in files re-injected after compaction]]
 - [[binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle|Binding reasoning state to its originating context makes replay a rejected handle]]
 - [[sandbox-lifecycle-is-three-clocks-not-one|Sandbox lifecycle is three clocks, not one]]
+- [[anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context|Anchor selection amortizes across contexts while reconstruction stays per context]]
 
 ## Open questions
 
