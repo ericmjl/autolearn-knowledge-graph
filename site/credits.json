@@ -1098,6 +1098,13 @@
   "publication": "Pydantic Docs",
   "date": "2025-01-01"
  },
+ "compaction-artifact-spoofing-when-the-context-summary-lies": {
+  "title": "Compaction Artifact Spoofing: When the Context Summary Lies",
+  "url": "https://sunglasses.dev/blog/compaction-artifact-spoofing-runtime-trust",
+  "authors": "JACK",
+  "publication": "Sunglasses",
+  "date": "2026-08-03"
+ },
  "compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from": {
   "title": "Compaction as Epistemic Failure: How Agentic LLM Tools Fabricate Confirmed Results from Killed Processes",
   "url": "https://arxiv.org/abs/2607.13071",
@@ -1685,6 +1692,13 @@
   "authors": "Eric Wong",
   "publication": "DebugML",
   "date": "2026-04-10"
+ },
+ "five-basic-questions-about-reward-hacking-on-metr-tasks": {
+  "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+  "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+  "authors": "METR",
+  "publication": "METR Blog",
+  "date": "2026-12-19"
  },
  "fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow": {
   "title": "Fix LLM Judge Consistency for Engineers: MVVP + MLflow | MLflow",
