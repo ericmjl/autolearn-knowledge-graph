@@ -102,6 +102,7 @@
 - [[notes-on-llm-router-quality-degradation-and-silent-user-churn|LLM Router Quality Degradation and Silent User Churn]]
 - [[notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea|Your LLM Got Quietly Dumber Last Week. Your Dashboards Have No Idea.]]
 - [[notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent|Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows]]
+- [[notes-on-single-vs-multi-agent-architecture-framework|Single vs Multi-Agent Architecture: Framework]]
 
 ## Notes
 

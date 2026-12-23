@@ -34925,16 +34925,18 @@
       "slug": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
       "inputs": [
         "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
-        "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
+        "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+        "notes-on-single-vs-multi-agent-architecture-framework"
       ],
       "provenance_urls": [
         "https://www.alphaxiv.org/abs/2607.16133",
         "https://claude.com/resources/articles/multi-agent-coordination-patterns",
         "https://en.wikipedia.org/wiki/Multi-agent_system",
-        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://vector-labs.ai/insights/single-agent-or-multi-agent-how-to-make-the-architectural-call-before-you-overbuild"
       ],
       "created_at": "2026-12-18T19:09:33Z",
-      "updated_at": "2026-12-18T19:09:33Z",
+      "updated_at": "2026-12-23T17:08:28Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -41142,6 +41144,48 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route.md"
+    },
+    {
+      "id": "shared-context",
+      "type": "Concept",
+      "label": "Shared Context",
+      "created_at": "2026-12-23T17:12:14.887346Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+        "independent-oversight-roles-not-shared-visibility-keep-agents-honest",
+        "independent-verification-beats-shared-visibility-for-agent-quality",
+        "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+        "notes-on-harness-design-for-long-running-apps",
+        "notes-on-single-vs-multi-agent-architecture-framework",
+        "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+        "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse"
+      ]
+    },
+    {
+      "id": "raw-single-vs-multi-agent-architecture-framework",
+      "type": "RawArticle",
+      "label": "Single vs Multi-Agent Architecture: Framework",
+      "title": "Single vs Multi-Agent Architecture: Framework",
+      "url": "https://vector-labs.ai/insights/single-agent-or-multi-agent-how-to-make-the-architectural-call-before-you-overbuild",
+      "hash_sha256": "574ec3b5071ad914",
+      "fetched_at": "2026-12-23T17:01:50Z",
+      "fetch_status": "ok",
+      "domain": "vector-labs.ai",
+      "path": "raw/single-vs-multi-agent-architecture-framework.md",
+      "created_at": "2026-12-23T17:12:14Z"
+    },
+    {
+      "id": "notes-on-single-vs-multi-agent-architecture-framework",
+      "type": "SourceNote",
+      "label": "Notes on: Single vs Multi-Agent Architecture: Framework",
+      "title": "Notes on: Single vs Multi-Agent Architecture: Framework",
+      "raw": "single-vs-multi-agent-architecture-framework",
+      "url": "https://vector-labs.ai/insights/single-agent-or-multi-agent-how-to-make-the-architectural-call-before-you-overbuild",
+      "created_at": "2026-12-23T17:02:17Z",
+      "updated_at": "2026-12-23T17:02:17Z",
+      "path": "source-notes/notes-on-single-vs-multi-agent-architecture-framework.md"
     }
   ],
   "edges": [
@@ -62995,6 +63039,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+      "target": "retrieval-metrics",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -65816,6 +65881,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "raw-single-vs-multi-agent-architecture-framework"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai",
       "target": "raw-skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai"
     },
@@ -68612,6 +68682,11 @@
       "type": "SYNTHESIZES",
       "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
       "target": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "notes-on-single-vs-multi-agent-architecture-framework"
     },
     {
       "type": "SYNTHESIZES",
@@ -76229,22 +76304,106 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
-      "target": "routing",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "shared-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
-      "target": "retrieval-metrics",
+      "source": "notes-on-harness-design-for-long-running-apps",
+      "target": "shared-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
-      "target": "routing",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "shared-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "target": "shared-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "shared-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-oversight-roles-not-shared-visibility-keep-agents-honest",
+      "target": "shared-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-verification-beats-shared-visibility-for-agent-quality",
+      "target": "shared-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+      "target": "shared-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
