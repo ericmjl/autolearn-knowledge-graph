@@ -1,0 +1,78 @@
+{
+ "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1285,
+ "completion_tokens": 1248,
+ "reasoning_tokens": 916,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.6,
+ "completion_tokens_all": 1248,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "deterministic orchestration",
+   "relation": "improves_on",
+   "target": "agentic loop",
+   "verdict": "supported",
+   "reason": "Quote says deterministic orchestration beats the agentic loop."
+  },
+  {
+   "id": 1,
+   "source": "deterministic orchestration",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote says it scores higher on accuracy."
+  },
+  {
+   "id": 2,
+   "source": "invoice-extraction article",
+   "relation": "uses",
+   "target": "single-shot JSON-schema call",
+   "verdict": "supported",
+   "reason": "Quote says the team replaced the loop with a single-shot JSON-schema call."
+  },
+  {
+   "id": 3,
+   "source": "invoice-extraction article",
+   "relation": "evaluated_on",
+   "target": "5,000 invoices",
+   "verdict": "supported",
+   "reason": "Quote places the evaluation on a held-out set of 5,000 invoices."
+  },
+  {
+   "id": 4,
+   "source": "single-shot JSON-schema call",
+   "relation": "depends_on",
+   "target": "rule-based repair",
+   "verdict": "supported",
+   "reason": "Quote says the call is gated by rule-based repair."
+  },
+  {
+   "id": 5,
+   "source": "correction drift",
+   "relation": "part_of",
+   "target": "agentic loop",
+   "verdict": "co_mention",
+   "reason": "Correction drift is described as an aspect of the loop, not a component/stage."
+  },
+  {
+   "id": 6,
+   "source": "5,000 invoices",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "co_mention",
+   "reason": "Cost falls on the invoice set; invoices are not measured by cost."
+  },
+  {
+   "id": 7,
+   "source": "5,000 invoices",
+   "relation": "measured_by",
+   "target": "latency",
+   "verdict": "co_mention",
+   "reason": "Latency falls on the invoice set; invoices are not measured by latency."
+  }
+ ]
+}

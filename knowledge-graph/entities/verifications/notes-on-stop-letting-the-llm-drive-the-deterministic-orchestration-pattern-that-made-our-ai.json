@@ -1,0 +1,22 @@
+{
+ "note": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 856,
+ "completion_tokens": 162,
+ "reasoning_tokens": 108,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.0,
+ "completion_tokens_all": 162,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Deterministic orchestration pattern",
+   "relation": "contrasts_with",
+   "target": "LLM-driven agentic loop",
+   "verdict": "supported",
+   "reason": "Quote sets deterministic pattern as replacement for LLM-driven loop, i.e. alternatives."
+  }
+ ]
+}

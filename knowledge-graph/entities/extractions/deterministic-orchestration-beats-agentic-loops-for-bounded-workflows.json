@@ -1,0 +1,150 @@
+{
+ "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6be1855bbee658ab",
+ "extracted_at": "2026-12-23T14:18:12-05:00",
+ "prompt_tokens": 1499,
+ "completion_tokens": 7740,
+ "reasoning_tokens": 6528,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 218.7,
+ "completion_tokens_all": 7740,
+ "entities": [
+  {
+   "name": "deterministic orchestration",
+   "type": "Concept",
+   "quote": "Deterministic orchestration beats the agentic loop for bounded, high-volume workflows"
+  },
+  {
+   "name": "agentic loop",
+   "type": "Concept",
+   "quote": "Deterministic orchestration beats the agentic loop for bounded, high-volume workflows"
+  },
+  {
+   "name": "correction drift",
+   "type": "Concept",
+   "quote": "the agentic loop's correction drift, where the model would \"fix\" correct fields and get confused by its own intermediate hallucinations, disappeared"
+  },
+  {
+   "name": "single-shot JSON-schema call",
+   "type": "Method",
+   "quote": "the team replaced a 12-step loop with a single-shot JSON-schema call at temperature 0"
+  },
+  {
+   "name": "rule-based repair",
+   "type": "Method",
+   "quote": "gated by a 0.8 confidence threshold and rule-based repair"
+  },
+  {
+   "name": "invoice-extraction article",
+   "type": "Paper",
+   "quote": "In the invoice-extraction article, the team replaced a 12-step loop with a single-shot JSON-schema call at temperature 0"
+  },
+  {
+   "name": "5,000 invoices",
+   "type": "Dataset",
+   "quote": "On a held-out set of 5,000 invoices, cost fell from $0.42 to $0.0042 per document"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "and it scores higher on accuracy"
+  },
+  {
+   "name": "cost",
+   "type": "Metric",
+   "quote": "cost fell from $0.42 to $0.0042 per document"
+  },
+  {
+   "name": "latency",
+   "type": "Metric",
+   "quote": "latency from 8.4s to 6.1s"
+  },
+  {
+   "name": "95/5 two-tier architecture",
+   "type": "Concept",
+   "quote": "with a 95/5 two-tier architecture as the reference shape"
+  }
+ ],
+ "relations": [
+  {
+   "source": "deterministic orchestration",
+   "relation": "improves_on",
+   "target": "agentic loop",
+   "quote": "Deterministic orchestration beats the agentic loop for bounded, high-volume workflows",
+   "verifier": "supported",
+   "verifier_reason": "Quote says deterministic orchestration beats the agentic loop."
+  },
+  {
+   "source": "deterministic orchestration",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Deterministic orchestration beats the agentic loop for bounded, high-volume workflows: a fixed pipeline with the LLM demoted to a leaf-node tool costs roughly 100x less and runs 27% faster than an iterative agent, and it scores higher on accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it scores higher on accuracy."
+  },
+  {
+   "source": "invoice-extraction article",
+   "relation": "uses",
+   "target": "single-shot JSON-schema call",
+   "quote": "In the invoice-extraction article, the team replaced a 12-step loop with a single-shot JSON-schema call at temperature 0",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the team replaced the loop with a single-shot JSON-schema call.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "invoice-extraction article",
+   "relation": "evaluated_on",
+   "target": "5,000 invoices",
+   "quote": "In the invoice-extraction article, the team replaced a 12-step loop with a single-shot JSON-schema call at temperature 0, gated by a 0.8 confidence threshold and rule-based repair. On a held-out set of 5,000 invoices",
+   "verifier": "supported",
+   "verifier_reason": "Quote places the evaluation on a held-out set of 5,000 invoices."
+  },
+  {
+   "source": "single-shot JSON-schema call",
+   "relation": "depends_on",
+   "target": "rule-based repair",
+   "quote": "single-shot JSON-schema call at temperature 0, gated by a 0.8 confidence threshold and rule-based repair",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the call is gated by rule-based repair."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "correction drift",
+   "relation": "part_of",
+   "target": "agentic loop",
+   "quote": "the agentic loop's correction drift, where the model would \"fix\" correct fields and get confused by its own intermediate hallucinations, disappeared",
+   "verifier": "co_mention",
+   "verifier_reason": "Correction drift is described as an aspect of the loop, not a component/stage."
+  },
+  {
+   "source": "5,000 invoices",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "On a held-out set of 5,000 invoices, cost fell from $0.42 to $0.0042 per document",
+   "verifier": "co_mention",
+   "verifier_reason": "Cost falls on the invoice set; invoices are not measured by cost."
+  },
+  {
+   "source": "5,000 invoices",
+   "relation": "measured_by",
+   "target": "latency",
+   "quote": "On a held-out set of 5,000 invoices, cost fell from $0.42 to $0.0042 per document and latency from 8.4s to 6.1s",
+   "verifier": "co_mention",
+   "verifier_reason": "Latency falls on the invoice set; invoices are not measured by latency."
+  }
+ ]
+}

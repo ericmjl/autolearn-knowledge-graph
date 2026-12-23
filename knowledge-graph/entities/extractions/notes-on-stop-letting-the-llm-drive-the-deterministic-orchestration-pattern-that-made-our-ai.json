@@ -1,0 +1,111 @@
+{
+ "note": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "78e8f4b07c1ebec1",
+ "extracted_at": "2026-12-23T14:16:35-05:00",
+ "prompt_tokens": 1873,
+ "completion_tokens": 3154,
+ "reasoning_tokens": 2511,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 121.8,
+ "completion_tokens_all": 3154,
+ "entities": [
+  {
+   "name": "Deterministic orchestration pattern",
+   "type": "Method",
+   "quote": "replaced its LLM-driven agentic loop with a deterministic orchestration pattern"
+  },
+  {
+   "name": "LLM-driven agentic loop",
+   "type": "Method",
+   "quote": "replaced its LLM-driven agentic loop with a deterministic orchestration pattern"
+  },
+  {
+   "name": "cost",
+   "type": "Metric",
+   "quote": "Deterministic orchestration cut cost ~100x and latency 27% while improving accuracy 4.1 points."
+  },
+  {
+   "name": "latency",
+   "type": "Metric",
+   "quote": "Deterministic orchestration cut cost ~100x and latency 27% while improving accuracy 4.1 points."
+  },
+  {
+   "name": "confidence thresholds",
+   "type": "Concept",
+   "quote": "confidence thresholds gate repair or human escalation"
+  },
+  {
+   "name": "correction drift",
+   "type": "Concept",
+   "quote": "The agentic loop's multi-step reasoning caused 'correction drift'"
+  },
+  {
+   "name": "two-tier hybrid",
+   "type": "Method",
+   "quote": "The best architecture is a two-tier hybrid."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Deterministic orchestration pattern",
+   "relation": "contrasts_with",
+   "target": "LLM-driven agentic loop",
+   "quote": "replaced its LLM-driven agentic loop with a deterministic orchestration pattern",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets deterministic pattern as replacement for LLM-driven loop, i.e. alternatives."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "extraction accuracy",
+    "type": "Metric",
+    "quote": "Deterministic orchestration cut cost ~100x and latency 27% while improving accuracy 4.1 points."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Deterministic orchestration pattern",
+    "relation": "measured_by",
+    "target": "cost",
+    "quote": "Deterministic orchestration cut cost ~100x and latency 27% while improving accuracy 4.1 points."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Deterministic orchestration pattern",
+    "relation": "measured_by",
+    "target": "latency",
+    "quote": "Deterministic orchestration cut cost ~100x and latency 27% while improving accuracy 4.1 points."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Deterministic orchestration pattern",
+    "relation": "measured_by",
+    "target": "extraction accuracy",
+    "quote": "Deterministic orchestration cut cost ~100x and latency 27% while improving accuracy 4.1 points."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

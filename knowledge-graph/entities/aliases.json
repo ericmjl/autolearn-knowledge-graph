@@ -17356,7 +17356,8 @@
    "name": "confidence threshold",
    "type": "Concept",
    "aliases": [
-    "Confidence thresholding"
+    "Confidence thresholding",
+    "confidence thresholds"
    ],
    "status": "auto"
   },
@@ -54421,7 +54422,9 @@
    "name": "deterministic orchestration code",
    "type": "Method",
    "aliases": [
-    "Deterministic orchestration"
+    "Deterministic orchestration",
+    "deterministic orchestration",
+    "Deterministic orchestration pattern"
    ],
    "status": "auto"
   },
@@ -57342,6 +57345,54 @@
   "median-3x-speed-gain": {
    "name": "median 3x speed gain",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "correction-drift": {
+   "name": "correction drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-shot-json-schema-call": {
+   "name": "single-shot JSON-schema call",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rule-based-repair": {
+   "name": "rule-based repair",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "invoice-extraction-article": {
+   "name": "invoice-extraction article",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "5-000-invoices": {
+   "name": "5,000 invoices",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "95-5-two-tier-architecture": {
+   "name": "95/5 two-tier architecture",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-driven-agentic-loop": {
+   "name": "LLM-driven agentic loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-tier-hybrid": {
+   "name": "two-tier hybrid",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -87529,6 +87580,16 @@
    "string": 0.789,
    "cosine": 0.918,
    "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "correction drift",
+   "b": "prediction drift",
+   "b_id": "prediction-drift",
+   "string": 0.812,
+   "cosine": 0.858,
+   "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

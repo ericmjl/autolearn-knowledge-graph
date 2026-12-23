@@ -20700,6 +20700,105 @@
   "how": "alias"
  },
  {
+  "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+  "kind": "evergreen",
+  "surface": "deterministic orchestration",
+  "type": "Concept",
+  "quote": "Deterministic orchestration beats the agentic loop for bounded, high-volume workflows",
+  "id": "deterministic-orchestration-code",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+  "kind": "evergreen",
+  "surface": "agentic loop",
+  "type": "Concept",
+  "quote": "Deterministic orchestration beats the agentic loop for bounded, high-volume workflows",
+  "id": "agentic-loop",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+  "kind": "evergreen",
+  "surface": "correction drift",
+  "type": "Concept",
+  "quote": "the agentic loop's correction drift, where the model would \"fix\" correct fields and get confused by its own intermediate hallucinations, disappeared",
+  "id": "correction-drift",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+  "kind": "evergreen",
+  "surface": "single-shot JSON-schema call",
+  "type": "Method",
+  "quote": "the team replaced a 12-step loop with a single-shot JSON-schema call at temperature 0",
+  "id": "single-shot-json-schema-call",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+  "kind": "evergreen",
+  "surface": "rule-based repair",
+  "type": "Method",
+  "quote": "gated by a 0.8 confidence threshold and rule-based repair",
+  "id": "rule-based-repair",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+  "kind": "evergreen",
+  "surface": "invoice-extraction article",
+  "type": "Paper",
+  "quote": "In the invoice-extraction article, the team replaced a 12-step loop with a single-shot JSON-schema call at temperature 0",
+  "id": "invoice-extraction-article",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+  "kind": "evergreen",
+  "surface": "5,000 invoices",
+  "type": "Dataset",
+  "quote": "On a held-out set of 5,000 invoices, cost fell from $0.42 to $0.0042 per document",
+  "id": "5-000-invoices",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "and it scores higher on accuracy",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+  "kind": "evergreen",
+  "surface": "cost",
+  "type": "Metric",
+  "quote": "cost fell from $0.42 to $0.0042 per document",
+  "id": "cost",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+  "kind": "evergreen",
+  "surface": "latency",
+  "type": "Metric",
+  "quote": "latency from 8.4s to 6.1s",
+  "id": "latency",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+  "kind": "evergreen",
+  "surface": "95/5 two-tier architecture",
+  "type": "Concept",
+  "quote": "with a 95/5 two-tier architecture as the reference shape",
+  "id": "95-5-two-tier-architecture",
+  "how": "new"
+ },
+ {
   "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
   "kind": "evergreen",
   "surface": "Deterministic replay",
@@ -84813,7 +84912,7 @@
   "type": "Concept",
   "quote": "METR's follow-up to its AI coding slowdown…",
   "id": "ai-coding-slowdown",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84822,7 +84921,7 @@
   "type": "Organization",
   "quote": "Link: <https://deniz.in/metr-s-follow-up-to-its-ai-coding-slowdown-study-faltered-when-developers-refuse>",
   "id": "deniz.in",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84831,7 +84930,7 @@
   "type": "Person",
   "quote": "The dev.to post by Deniz Genc reports that METR's February 2026 follow-up",
   "id": "deniz-genc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84840,7 +84939,7 @@
   "type": "Paper",
   "quote": "The dev.to post by Deniz Genc reports that METR's February 2026 follow-up",
   "id": "dev.to-post",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84849,7 +84948,7 @@
   "type": "Concept",
   "quote": "METR's February 2026 follow-up to its 2025 AI coding slowdown trial",
   "id": "ai-coding-slowdown-trial",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84858,7 +84957,7 @@
   "type": "Concept",
   "quote": "stopwatch-style measurement is eroding as AI becomes embedded",
   "id": "stopwatch-style-measurement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84867,7 +84966,7 @@
   "type": "Concept",
   "quote": "outcome-level tracking (merged, dropped and reverted PRs) is closer to honest evidence",
   "id": "outcome-level-tracking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84876,7 +84975,7 @@
   "type": "Tool",
   "quote": "METR published its findings in February 2026, concluding its own dataset could not reliably estimate the current productivity effect of AI coding tools.",
   "id": "ai-coding-tools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84885,7 +84984,7 @@
   "type": "Concept",
   "quote": "The original 2025 trial: 16 experienced maintainers, $150/hour, 246 real issues, tasks took 19% longer with AI (95% CI +2% to +39%)",
   "id": "2025-trial",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84894,7 +84993,7 @@
   "type": "Concept",
   "quote": "The follow-up lost its no-AI control group.",
   "id": "follow-up",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84921,7 +85020,7 @@
   "type": "Metric",
   "quote": "Follow-up estimates lean the other way but cross zero. Returning developers showed a speedup of -18% with a confidence interval from -38% to +9%",
   "id": "speedup",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84939,7 +85038,7 @@
   "type": "Method",
   "quote": "**Parallel-agent workflows make per-task timing ambiguous.**",
   "id": "parallel-agent-workflows",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84948,7 +85047,7 @@
   "type": "Concept",
   "quote": "**Parallel-agent workflows make per-task timing ambiguous.**",
   "id": "per-task-timing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84957,7 +85056,7 @@
   "type": "Concept",
   "quote": "The follow-up lost its no-AI control group.",
   "id": "no-ai-control-group",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84966,7 +85065,7 @@
   "type": "Concept",
   "quote": "Pay drop introduced a selection effect. Pay dropped from $150 to $50 an hour, which METR suspects introduced an additional selection effect.",
   "id": "selection-effect",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84984,7 +85083,7 @@
   "type": "Concept",
   "quote": "the failed replication matters more than any single estimate",
   "id": "failed-replication",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -84993,7 +85092,7 @@
   "type": "Concept",
   "quote": "Outcome-level tracking may outlast stopwatch measurement",
   "id": "stopwatch-measurement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -85002,7 +85101,7 @@
   "type": "Concept",
   "quote": "merged, dropped and reverted pull requests",
   "id": "pull-requests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
@@ -85011,7 +85110,7 @@
   "type": "Concept",
   "quote": "the skepticism is concentrated in METR staff",
   "id": "skepticism",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
@@ -101518,6 +101617,69 @@
   "quote": "time-series tracking of false blocks, regressions missed, inconclusive rate, and repeat cost",
   "id": "inconclusive-rate",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+  "kind": "source-note",
+  "surface": "Deterministic orchestration pattern",
+  "type": "Method",
+  "quote": "replaced its LLM-driven agentic loop with a deterministic orchestration pattern",
+  "id": "deterministic-orchestration-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+  "kind": "source-note",
+  "surface": "LLM-driven agentic loop",
+  "type": "Method",
+  "quote": "replaced its LLM-driven agentic loop with a deterministic orchestration pattern",
+  "id": "llm-driven-agentic-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+  "kind": "source-note",
+  "surface": "cost",
+  "type": "Metric",
+  "quote": "Deterministic orchestration cut cost ~100x and latency 27% while improving accuracy 4.1 points.",
+  "id": "cost",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+  "kind": "source-note",
+  "surface": "latency",
+  "type": "Metric",
+  "quote": "Deterministic orchestration cut cost ~100x and latency 27% while improving accuracy 4.1 points.",
+  "id": "latency",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+  "kind": "source-note",
+  "surface": "confidence thresholds",
+  "type": "Concept",
+  "quote": "confidence thresholds gate repair or human escalation",
+  "id": "confidence-threshold",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+  "kind": "source-note",
+  "surface": "correction drift",
+  "type": "Concept",
+  "quote": "The agentic loop's multi-step reasoning caused 'correction drift'",
+  "id": "correction-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+  "kind": "source-note",
+  "surface": "two-tier hybrid",
+  "type": "Method",
+  "quote": "The best architecture is a two-tier hybrid.",
+  "id": "two-tier-hybrid",
+  "how": "new"
  },
  {
   "note": "notes-on-stop-summarizing-your-context-start-querying-it",
@@ -120606,7 +120768,7 @@
   "type": "Concept",
   "quote": "Track merged, dropped, and reverted PR rates as the durable productivity signal, and stop quoting stopwatch-based uplift numbers from a trial whose unassisted arm no longer forms.",
   "id": "stopwatch-based-uplift-numbers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
@@ -120615,7 +120777,7 @@
   "type": "Concept",
   "quote": "Track merged, dropped, and reverted PR rates as the durable productivity signal",
   "id": "merged-dropped-and-reverted-pr-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
@@ -120624,7 +120786,7 @@
   "type": "Concept",
   "quote": "outcome-level tracking: merged, dropped, and reverted pull requests",
   "id": "merged-dropped-and-reverted-pull-requests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
@@ -120633,7 +120795,7 @@
   "type": "Concept",
   "quote": "with enough refusals to lose the no-AI control condition",
   "id": "no-ai-control-condition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
@@ -120651,7 +120813,7 @@
   "type": "Concept",
   "quote": "the missing counterfactual is the hardest data point to collect",
   "id": "missing-counterfactual",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
@@ -120678,7 +120840,7 @@
   "type": "Metric",
   "quote": "reported a median 3x speed gain and a median 29% salary sacrifice",
   "id": "median-3x-speed-gain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
