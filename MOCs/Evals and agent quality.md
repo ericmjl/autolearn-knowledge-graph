@@ -341,6 +341,7 @@
 - [[notes-on-rag-abstention-thresholds-balancing-errors-and-refusals|RAG Abstention Thresholds: Balancing Errors and Refusals]]
 - [[notes-on-ai-quality-drift-fairness-continuous-evaluation|AI Quality, Drift & Fairness: continuous evaluation]]
 - [[notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources|Uncertainty-Aware Decision Making in Multimodal Large Language Models: A Survey of Sources, Signals, Calibration, and Actions]]
+- [[notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani|What Is Slice-Based Evaluation? Why Aggregate Accuracy Numbers Lie | Alpesh Nakrani]]
 
 ## Notes
 
@@ -704,6 +705,7 @@
 - [[sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers|Sequential support gates keep agreeing sources from shipping unsupported answers]]
 - [[drift-monitoring-cannot-stand-in-for-a-fresh-golden-set|Drift monitoring cannot stand in for a fresh golden set]]
 - [[source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate|Source-aware uncertainty routing decides when an agent should answer, abstain, or escalate]]
+- [[slice-gates-and-graduating-traces-keep-the-deployment-gate-live|Slice gates and graduating traces keep the deployment gate live]]
 
 ## Open questions
 
