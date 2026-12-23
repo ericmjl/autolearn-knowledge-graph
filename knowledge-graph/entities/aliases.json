@@ -30974,7 +30974,9 @@
   "confidence-intervals": {
    "name": "Confidence Intervals",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "confidence interval"
+   ],
    "status": "auto"
   },
   "confidence-intervals-for-llm-eval-release-gates": {
@@ -42632,7 +42634,9 @@
   "self-reported-gain": {
    "name": "self-reported gain",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "Self-reported gains"
+   ],
    "status": "auto"
   },
   "metr-s-own-staff": {
@@ -57188,6 +57192,156 @@
   "compressibility": {
    "name": "compressibility",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-coding-slowdown": {
+   "name": "AI coding slowdown",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deniz.in": {
+   "name": "deniz.in",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deniz-genc": {
+   "name": "Deniz Genc",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dev.to-post": {
+   "name": "dev.to post",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-coding-slowdown-trial": {
+   "name": "AI coding slowdown trial",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stopwatch-style-measurement": {
+   "name": "stopwatch-style measurement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "outcome-level-tracking": {
+   "name": "outcome-level tracking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-coding-tools": {
+   "name": "AI coding tools",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "2025-trial": {
+   "name": "2025 trial",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "follow-up": {
+   "name": "follow-up",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "speedup": {
+   "name": "speedup",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parallel-agent-workflows": {
+   "name": "parallel-agent workflows",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-task-timing": {
+   "name": "per-task timing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "no-ai-control-group": {
+   "name": "no-AI control group",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selection-effect": {
+   "name": "selection effect",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failed-replication": {
+   "name": "failed replication",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stopwatch-measurement": {
+   "name": "stopwatch measurement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pull-requests": {
+   "name": "pull requests",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "skepticism": {
+   "name": "skepticism",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stopwatch-based-uplift-numbers": {
+   "name": "stopwatch-based uplift numbers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "merged-dropped-and-reverted-pr-rates": {
+   "name": "merged, dropped, and reverted PR rates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "merged-dropped-and-reverted-pull-requests": {
+   "name": "merged, dropped, and reverted pull requests",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "no-ai-control-condition": {
+   "name": "no-AI control condition",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "missing-counterfactual": {
+   "name": "missing counterfactual",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "median-3x-speed-gain": {
+   "name": "median 3x speed gain",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -87295,6 +87449,86 @@
    "string": 0.774,
    "cosine": 0.559,
    "note": "notes-on-single-vs-multi-agent-architecture-framework",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AI coding slowdown trial",
+   "b": "AI coding slowdown",
+   "b_id": "ai-coding-slowdown",
+   "string": 0.857,
+   "cosine": 0.909,
+   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "outcome-level tracking",
+   "b": "outcome-level evals",
+   "b_id": "outcome-level-evals",
+   "string": 0.75,
+   "cosine": 0.815,
+   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "speedup",
+   "b": "24% speedup",
+   "b_id": "24-speedup",
+   "string": 0.824,
+   "cosine": 0.797,
+   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "parallel-agent workflows",
+   "b": "three-agent workflow",
+   "b_id": "three-agent-workflow",
+   "string": 0.791,
+   "cosine": 0.833,
+   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-task timing",
+   "b": "Per-task ceiling",
+   "b_id": "per-task-ceiling",
+   "string": 0.839,
+   "cosine": 0.829,
+   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stopwatch measurement",
+   "b": "stopwatch-style measurement",
+   "b_id": "stopwatch-style-measurement",
+   "string": 0.875,
+   "cosine": 0.931,
+   "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "merged, dropped, and reverted pull requests",
+   "b": "merged, dropped, and reverted PR rates",
+   "b_id": "merged-dropped-and-reverted-pr-rates",
+   "string": 0.853,
+   "cosine": 0.824,
+   "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "no-AI control condition",
+   "b": "no-AI condition",
+   "b_id": "no-ai-condition",
+   "string": 0.789,
+   "cosine": 0.918,
+   "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

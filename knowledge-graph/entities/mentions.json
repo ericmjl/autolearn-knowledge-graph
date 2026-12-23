@@ -12525,7 +12525,7 @@
   "type": "Paper",
   "quote": "In the information-bottleneck paper, single-agent systems hold the full reasoning trace in one shared context while multi-agent systems keep isolated local contexts joined by bounded relay messages",
   "id": "information-bottleneck-paper",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
@@ -12561,7 +12561,7 @@
   "type": "Method",
   "quote": "the architectural call is a pre-build test: can the information each downstream step strictly requires be expressed independently of the full upstream trace?",
   "id": "pre-build-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
@@ -12570,7 +12570,7 @@
   "type": "Tool",
   "quote": "In the vector-labs framework, the architectural call is a pre-build test",
   "id": "vector-labs-framework",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
@@ -12579,7 +12579,7 @@
   "type": "Concept",
   "quote": "Tasks where the relevant signal is dense, separable and survives compression favor multi-agent decomposition",
   "id": "multi-agent-decomposition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
@@ -12606,7 +12606,7 @@
   "type": "Concept",
   "quote": "a second agent at the specific bottleneck where context noise drives failure",
   "id": "context-noise",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
@@ -84798,6 +84798,222 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "METR's follow-up to its AI coding slowdown…",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "AI coding slowdown",
+  "type": "Concept",
+  "quote": "METR's follow-up to its AI coding slowdown…",
+  "id": "ai-coding-slowdown",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "deniz.in",
+  "type": "Organization",
+  "quote": "Link: <https://deniz.in/metr-s-follow-up-to-its-ai-coding-slowdown-study-faltered-when-developers-refuse>",
+  "id": "deniz.in",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "Deniz Genc",
+  "type": "Person",
+  "quote": "The dev.to post by Deniz Genc reports that METR's February 2026 follow-up",
+  "id": "deniz-genc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "dev.to post",
+  "type": "Paper",
+  "quote": "The dev.to post by Deniz Genc reports that METR's February 2026 follow-up",
+  "id": "dev.to-post",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "AI coding slowdown trial",
+  "type": "Concept",
+  "quote": "METR's February 2026 follow-up to its 2025 AI coding slowdown trial",
+  "id": "ai-coding-slowdown-trial",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "stopwatch-style measurement",
+  "type": "Concept",
+  "quote": "stopwatch-style measurement is eroding as AI becomes embedded",
+  "id": "stopwatch-style-measurement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "outcome-level tracking",
+  "type": "Concept",
+  "quote": "outcome-level tracking (merged, dropped and reverted PRs) is closer to honest evidence",
+  "id": "outcome-level-tracking",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "AI coding tools",
+  "type": "Tool",
+  "quote": "METR published its findings in February 2026, concluding its own dataset could not reliably estimate the current productivity effect of AI coding tools.",
+  "id": "ai-coding-tools",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "2025 trial",
+  "type": "Concept",
+  "quote": "The original 2025 trial: 16 experienced maintainers, $150/hour, 246 real issues, tasks took 19% longer with AI (95% CI +2% to +39%)",
+  "id": "2025-trial",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "follow-up",
+  "type": "Concept",
+  "quote": "The follow-up lost its no-AI control group.",
+  "id": "follow-up",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "95% CI",
+  "type": "Metric",
+  "quote": "The original 2025 trial: 16 experienced maintainers, $150/hour, 246 real issues, tasks took 19% longer with AI (95% CI +2% to +39%)",
+  "id": "95-ci",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "confidence interval",
+  "type": "Metric",
+  "quote": "Follow-up estimates lean the other way but cross zero. Returning developers showed a speedup of -18% with a confidence interval from -38% to +9%",
+  "id": "confidence-intervals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "speedup",
+  "type": "Metric",
+  "quote": "Follow-up estimates lean the other way but cross zero. Returning developers showed a speedup of -18% with a confidence interval from -38% to +9%",
+  "id": "speedup",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "246 real issues",
+  "type": "Dataset",
+  "quote": "In early 2025, METR recruited 16 experienced open-source maintainers, paid them $150 an hour, and had them resolve 246 real issues in large repositories",
+  "id": "246-real-issues",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "parallel-agent workflows",
+  "type": "Method",
+  "quote": "**Parallel-agent workflows make per-task timing ambiguous.**",
+  "id": "parallel-agent-workflows",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "per-task timing",
+  "type": "Concept",
+  "quote": "**Parallel-agent workflows make per-task timing ambiguous.**",
+  "id": "per-task-timing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "no-AI control group",
+  "type": "Concept",
+  "quote": "The follow-up lost its no-AI control group.",
+  "id": "no-ai-control-group",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "selection effect",
+  "type": "Concept",
+  "quote": "Pay drop introduced a selection effect. Pay dropped from $150 to $50 an hour, which METR suspects introduced an additional selection effect.",
+  "id": "selection-effect",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "Self-reported gains",
+  "type": "Concept",
+  "quote": "Self-reported gains are unreliable and the skepticism is concentrated in METR staff",
+  "id": "self-reported-gain",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "failed replication",
+  "type": "Concept",
+  "quote": "the failed replication matters more than any single estimate",
+  "id": "failed-replication",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "stopwatch measurement",
+  "type": "Concept",
+  "quote": "Outcome-level tracking may outlast stopwatch measurement",
+  "id": "stopwatch-measurement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "pull requests",
+  "type": "Concept",
+  "quote": "merged, dropped and reverted pull requests",
+  "id": "pull-requests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+  "kind": "source-note",
+  "surface": "skepticism",
+  "type": "Concept",
+  "quote": "the skepticism is concentrated in METR staff",
+  "id": "skepticism",
+  "how": "new"
+ },
+ {
   "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
   "kind": "source-note",
   "surface": "snapshot-restore",
@@ -98880,7 +99096,7 @@
   "type": "Concept",
   "quote": "Notes on: Single vs Multi-Agent Architecture: Framework",
   "id": "single-vs-multi-agent-architecture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-vs-multi-agent-architecture-framework",
@@ -98889,7 +99105,7 @@
   "type": "Paper",
   "quote": "Link: <https://vector-labs.ai/insights/single-agent-or-multi-agent-how-to-make-the-architectural-call-before-you-overbuild>",
   "id": "single-agent-or-multi-agent-how-to-make-the-architectural-call-before-you-overbuild",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-vs-multi-agent-architecture-framework",
@@ -98898,7 +99114,7 @@
   "type": "Concept",
   "quote": "treats single vs multi-agent architecture as an information-transmission problem",
   "id": "information-transmission-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-vs-multi-agent-architecture-framework",
@@ -98907,7 +99123,7 @@
   "type": "Concept",
   "quote": "not an orchestration problem",
   "id": "orchestration-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-vs-multi-agent-architecture-framework",
@@ -98916,7 +99132,7 @@
   "type": "Concept",
   "quote": "so multi-agent design only gains anything when relays are bounded",
   "id": "multi-agent-design",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-vs-multi-agent-architecture-framework",
@@ -98925,7 +99141,7 @@
   "type": "Concept",
   "quote": "when relays are bounded and compression is forced",
   "id": "relays",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-vs-multi-agent-architecture-framework",
@@ -98934,7 +99150,7 @@
   "type": "Concept",
   "quote": "check context redundancy",
   "id": "context-redundancy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-vs-multi-agent-architecture-framework",
@@ -98943,7 +99159,7 @@
   "type": "Concept",
   "quote": "check the model capability tier",
   "id": "model-capability-tier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-vs-multi-agent-architecture-framework",
@@ -98952,7 +99168,7 @@
   "type": "Concept",
   "quote": "The framework ends with a pre-build checklist",
   "id": "pre-build-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-vs-multi-agent-architecture-framework",
@@ -98988,7 +99204,7 @@
   "type": "Concept",
   "quote": "Infinite relay bandwidth erases the multi-agent advantage",
   "id": "relay-bandwidth",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-vs-multi-agent-architecture-framework",
@@ -99006,7 +99222,7 @@
   "type": "Concept",
   "quote": "Task selection hinges on compressibility, not complexity",
   "id": "compressibility",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-vs-multi-agent-architecture-framework",
@@ -120382,6 +120598,87 @@
   "quote": "harness evolution is one half of a joint system",
   "id": "joint-system",
   "how": "alias"
+ },
+ {
+  "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+  "kind": "evergreen",
+  "surface": "stopwatch-based uplift numbers",
+  "type": "Concept",
+  "quote": "Track merged, dropped, and reverted PR rates as the durable productivity signal, and stop quoting stopwatch-based uplift numbers from a trial whose unassisted arm no longer forms.",
+  "id": "stopwatch-based-uplift-numbers",
+  "how": "new"
+ },
+ {
+  "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+  "kind": "evergreen",
+  "surface": "merged, dropped, and reverted PR rates",
+  "type": "Concept",
+  "quote": "Track merged, dropped, and reverted PR rates as the durable productivity signal",
+  "id": "merged-dropped-and-reverted-pr-rates",
+  "how": "new"
+ },
+ {
+  "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+  "kind": "evergreen",
+  "surface": "merged, dropped, and reverted pull requests",
+  "type": "Concept",
+  "quote": "outcome-level tracking: merged, dropped, and reverted pull requests",
+  "id": "merged-dropped-and-reverted-pull-requests",
+  "how": "new"
+ },
+ {
+  "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+  "kind": "evergreen",
+  "surface": "no-AI control condition",
+  "type": "Concept",
+  "quote": "with enough refusals to lose the no-AI control condition",
+  "id": "no-ai-control-condition",
+  "how": "new"
+ },
+ {
+  "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+  "kind": "evergreen",
+  "surface": "August 2025 follow-up",
+  "type": "Dataset",
+  "quote": "ran the August 2025 follow-up, published February 2026",
+  "id": "august-2025-follow-up",
+  "how": "alias"
+ },
+ {
+  "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+  "kind": "evergreen",
+  "surface": "missing counterfactual",
+  "type": "Concept",
+  "quote": "the missing counterfactual is the hardest data point to collect",
+  "id": "missing-counterfactual",
+  "how": "new"
+ },
+ {
+  "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+  "kind": "evergreen",
+  "surface": "outcome-level tracking",
+  "type": "Concept",
+  "quote": "What survives instead is outcome-level tracking: merged, dropped, and reverted pull requests",
+  "id": "outcome-level-tracking",
+  "how": "alias"
+ },
+ {
+  "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+  "kind": "evergreen",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "METR called the dataset unreliable",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+  "kind": "evergreen",
+  "surface": "median 3x speed gain",
+  "type": "Metric",
+  "quote": "reported a median 3x speed gain and a median 29% salary sacrifice",
+  "id": "median-3x-speed-gain",
+  "how": "new"
  },
  {
   "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",

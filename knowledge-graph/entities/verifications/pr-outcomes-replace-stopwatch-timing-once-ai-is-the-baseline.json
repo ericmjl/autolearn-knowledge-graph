@@ -1,0 +1,38 @@
+{
+ "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 973,
+ "completion_tokens": 423,
+ "reasoning_tokens": 287,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.2,
+ "completion_tokens_all": 423,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "merged, dropped, and reverted PR rates",
+   "relation": "contrasts_with",
+   "target": "stopwatch-based uplift numbers",
+   "verdict": "supported",
+   "reason": "Quote sets PR rates as durable signal against stopwatch-based uplift numbers."
+  },
+  {
+   "id": 1,
+   "source": "missing counterfactual",
+   "relation": "contrasts_with",
+   "target": "outcome-level tracking",
+   "verdict": "supported",
+   "reason": "Quote contrasts missing counterfactual with what survives instead: outcome-level tracking."
+  },
+  {
+   "id": 2,
+   "source": "merged, dropped, and reverted pull requests",
+   "relation": "part_of",
+   "target": "outcome-level tracking",
+   "verdict": "supported",
+   "reason": "Quote defines outcome-level tracking as merged, dropped, and reverted pull requests."
+  }
+ ]
+}

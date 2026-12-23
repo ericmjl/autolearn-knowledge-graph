@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1360,
+ "completion_tokens": 1860,
+ "reasoning_tokens": 1350,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.0,
+ "completion_tokens_all": 1860,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AI coding slowdown",
+   "relation": "proposed_by",
+   "target": "METR",
+   "verdict": "co_mention",
+   "reason": "Quote mentions METR and AI coding slowdown but does not assert METR proposed it."
+  },
+  {
+   "id": 1,
+   "source": "dev.to post",
+   "relation": "proposed_by",
+   "target": "Deniz Genc",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the dev.to post is by Deniz Genc."
+  },
+  {
+   "id": 2,
+   "source": "outcome-level tracking",
+   "relation": "contrasts_with",
+   "target": "stopwatch-style measurement",
+   "verdict": "supported",
+   "reason": "Quote sets stopwatch-style measurement against outcome-level tracking."
+  },
+  {
+   "id": 3,
+   "source": "METR",
+   "relation": "part_of",
+   "target": "AI coding slowdown trial",
+   "verdict": "co_mention",
+   "reason": "Quote links METR to the trial but does not say METR is part of it."
+  },
+  {
+   "id": 4,
+   "source": "METR",
+   "relation": "evaluated_on",
+   "target": "246 real issues",
+   "verdict": "co_mention",
+   "reason": "Quote describes METR recruiting maintainers to resolve issues, not evaluation on them."
+  },
+  {
+   "id": 5,
+   "source": "2025 trial",
+   "relation": "measured_by",
+   "target": "95% CI",
+   "verdict": "supported",
+   "reason": "Quote reports the 2025 trial result with a 95% CI."
+  },
+  {
+   "id": 6,
+   "source": "follow-up",
+   "relation": "measured_by",
+   "target": "confidence interval",
+   "verdict": "supported",
+   "reason": "Quote reports follow-up speedup with a confidence interval."
+  },
+  {
+   "id": 7,
+   "source": "follow-up",
+   "relation": "measured_by",
+   "target": "speedup",
+   "verdict": "supported",
+   "reason": "Quote reports follow-up speedup of -18%."
+  },
+  {
+   "id": 8,
+   "source": "parallel-agent workflows",
+   "relation": "contrasts_with",
+   "target": "per-task timing",
+   "verdict": "co_mention",
+   "reason": "Quote says parallel-agent workflows make per-task timing ambiguous, not contrast."
+  },
+  {
+   "id": 9,
+   "source": "METR",
+   "relation": "evaluated_on",
+   "target": "AI coding tools",
+   "verdict": "co_mention",
+   "reason": "Quote mentions METR and AI coding tools but does not assert evaluation on them."
+  },
+  {
+   "id": 10,
+   "source": "outcome-level tracking",
+   "relation": "improves_on",
+   "target": "stopwatch measurement",
+   "verdict": "co_mention",
+   "reason": "Quote says outcome-level tracking may outlast stopwatch measurement, not that it improves on it."
+  },
+  {
+   "id": 11,
+   "source": "skepticism",
+   "relation": "part_of",
+   "target": "METR",
+   "verdict": "co_mention",
+   "reason": "Quote says skepticism is concentrated in METR staff, not that it is part of METR."
+  }
+ ]
+}

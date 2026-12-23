@@ -1,0 +1,254 @@
+{
+ "note": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "67da95ed698c9576",
+ "extracted_at": "2026-12-23T13:32:52-05:00",
+ "seconds": 881.9,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 27858,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR's follow-up to its AI coding slowdown…"
+  },
+  {
+   "name": "AI coding slowdown",
+   "type": "Concept",
+   "quote": "METR's follow-up to its AI coding slowdown…"
+  },
+  {
+   "name": "deniz.in",
+   "type": "Organization",
+   "quote": "Link: <https://deniz.in/metr-s-follow-up-to-its-ai-coding-slowdown-study-faltered-when-developers-refuse>"
+  },
+  {
+   "name": "Deniz Genc",
+   "type": "Person",
+   "quote": "The dev.to post by Deniz Genc reports that METR's February 2026 follow-up"
+  },
+  {
+   "name": "dev.to post",
+   "type": "Paper",
+   "quote": "The dev.to post by Deniz Genc reports that METR's February 2026 follow-up"
+  },
+  {
+   "name": "AI coding slowdown trial",
+   "type": "Concept",
+   "quote": "METR's February 2026 follow-up to its 2025 AI coding slowdown trial"
+  },
+  {
+   "name": "stopwatch-style measurement",
+   "type": "Concept",
+   "quote": "stopwatch-style measurement is eroding as AI becomes embedded"
+  },
+  {
+   "name": "outcome-level tracking",
+   "type": "Concept",
+   "quote": "outcome-level tracking (merged, dropped and reverted PRs) is closer to honest evidence"
+  },
+  {
+   "name": "AI coding tools",
+   "type": "Tool",
+   "quote": "METR published its findings in February 2026, concluding its own dataset could not reliably estimate the current productivity effect of AI coding tools."
+  },
+  {
+   "name": "2025 trial",
+   "type": "Concept",
+   "quote": "The original 2025 trial: 16 experienced maintainers, $150/hour, 246 real issues, tasks took 19% longer with AI (95% CI +2% to +39%)"
+  },
+  {
+   "name": "follow-up",
+   "type": "Concept",
+   "quote": "The follow-up lost its no-AI control group."
+  },
+  {
+   "name": "95% CI",
+   "type": "Metric",
+   "quote": "The original 2025 trial: 16 experienced maintainers, $150/hour, 246 real issues, tasks took 19% longer with AI (95% CI +2% to +39%)"
+  },
+  {
+   "name": "confidence interval",
+   "type": "Metric",
+   "quote": "Follow-up estimates lean the other way but cross zero. Returning developers showed a speedup of -18% with a confidence interval from -38% to +9%"
+  },
+  {
+   "name": "speedup",
+   "type": "Metric",
+   "quote": "Follow-up estimates lean the other way but cross zero. Returning developers showed a speedup of -18% with a confidence interval from -38% to +9%"
+  },
+  {
+   "name": "246 real issues",
+   "type": "Dataset",
+   "quote": "In early 2025, METR recruited 16 experienced open-source maintainers, paid them $150 an hour, and had them resolve 246 real issues in large repositories"
+  },
+  {
+   "name": "parallel-agent workflows",
+   "type": "Method",
+   "quote": "**Parallel-agent workflows make per-task timing ambiguous.**"
+  },
+  {
+   "name": "per-task timing",
+   "type": "Concept",
+   "quote": "**Parallel-agent workflows make per-task timing ambiguous.**"
+  },
+  {
+   "name": "no-AI control group",
+   "type": "Concept",
+   "quote": "The follow-up lost its no-AI control group."
+  },
+  {
+   "name": "selection effect",
+   "type": "Concept",
+   "quote": "Pay drop introduced a selection effect. Pay dropped from $150 to $50 an hour, which METR suspects introduced an additional selection effect."
+  },
+  {
+   "name": "Self-reported gains",
+   "type": "Concept",
+   "quote": "Self-reported gains are unreliable and the skepticism is concentrated in METR staff"
+  },
+  {
+   "name": "failed replication",
+   "type": "Concept",
+   "quote": "the failed replication matters more than any single estimate"
+  },
+  {
+   "name": "stopwatch measurement",
+   "type": "Concept",
+   "quote": "Outcome-level tracking may outlast stopwatch measurement"
+  },
+  {
+   "name": "pull requests",
+   "type": "Concept",
+   "quote": "merged, dropped and reverted pull requests"
+  },
+  {
+   "name": "skepticism",
+   "type": "Concept",
+   "quote": "the skepticism is concentrated in METR staff"
+  }
+ ],
+ "relations": [
+  {
+   "source": "dev.to post",
+   "relation": "proposed_by",
+   "target": "Deniz Genc",
+   "quote": "The dev.to post by Deniz Genc reports that METR's February 2026 follow-up",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the dev.to post is by Deniz Genc."
+  },
+  {
+   "source": "outcome-level tracking",
+   "relation": "contrasts_with",
+   "target": "stopwatch-style measurement",
+   "quote": "stopwatch-style measurement is eroding as AI becomes embedded, and outcome-level tracking (merged, dropped and reverted PRs) is closer to honest evidence",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets stopwatch-style measurement against outcome-level tracking."
+  },
+  {
+   "source": "2025 trial",
+   "relation": "measured_by",
+   "target": "95% CI",
+   "quote": "The original 2025 trial: 16 experienced maintainers, $150/hour, 246 real issues, tasks took 19% longer with AI (95% CI +2% to +39%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the 2025 trial result with a 95% CI."
+  },
+  {
+   "source": "follow-up",
+   "relation": "measured_by",
+   "target": "confidence interval",
+   "quote": "Follow-up estimates lean the other way but cross zero. Returning developers showed a speedup of -18% with a confidence interval from -38% to +9%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports follow-up speedup with a confidence interval."
+  },
+  {
+   "source": "follow-up",
+   "relation": "measured_by",
+   "target": "speedup",
+   "quote": "Follow-up estimates lean the other way but cross zero. Returning developers showed a speedup of -18% with a confidence interval from -38% to +9%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports follow-up speedup of -18%."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "follow-up",
+    "relation": "contrasts_with",
+    "target": "2025 trial",
+    "quote": "Follow-up estimates lean the other way but cross zero. Returning developers showed a speedup of -18% with a confidence interval from -38% to +9%; newly recruited developers showed -4% with an interval from -15% to +9%; on METR's scale a negative figure means tasks took less time with AI, so both results lean opposite to the 2025 finding, though both intervals cross zero."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 28,
+  "relations": 13
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AI coding slowdown",
+   "relation": "proposed_by",
+   "target": "METR",
+   "quote": "METR's follow-up to its AI coding slowdown…",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions METR and AI coding slowdown but does not assert METR proposed it."
+  },
+  {
+   "source": "METR",
+   "relation": "part_of",
+   "target": "AI coding slowdown trial",
+   "quote": "METR's February 2026 follow-up to its 2025 AI coding slowdown trial",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote links METR to the trial but does not say METR is part of it."
+  },
+  {
+   "source": "METR",
+   "relation": "evaluated_on",
+   "target": "246 real issues",
+   "quote": "In early 2025, METR recruited 16 experienced open-source maintainers, paid them $150 an hour, and had them resolve 246 real issues in large repositories",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote describes METR recruiting maintainers to resolve issues, not evaluation on them."
+  },
+  {
+   "source": "parallel-agent workflows",
+   "relation": "contrasts_with",
+   "target": "per-task timing",
+   "quote": "**Parallel-agent workflows make per-task timing ambiguous.**",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says parallel-agent workflows make per-task timing ambiguous, not contrast."
+  },
+  {
+   "source": "METR",
+   "relation": "evaluated_on",
+   "target": "AI coding tools",
+   "quote": "METR published its findings in February 2026, concluding its own dataset could not reliably estimate the current productivity effect of AI coding tools.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions METR and AI coding tools but does not assert evaluation on them."
+  },
+  {
+   "source": "outcome-level tracking",
+   "relation": "improves_on",
+   "target": "stopwatch measurement",
+   "quote": "Outcome-level tracking may outlast stopwatch measurement",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says outcome-level tracking may outlast stopwatch measurement, not that it improves on it."
+  },
+  {
+   "source": "skepticism",
+   "relation": "part_of",
+   "target": "METR",
+   "quote": "the skepticism is concentrated in METR staff",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says skepticism is concentrated in METR staff, not that it is part of METR."
+  }
+ ]
+}

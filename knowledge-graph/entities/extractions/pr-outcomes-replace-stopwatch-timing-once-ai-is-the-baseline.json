@@ -1,0 +1,97 @@
+{
+ "note": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cfd44a31b8ea16e1",
+ "extracted_at": "2026-12-23T13:24:04-05:00",
+ "prompt_tokens": 1414,
+ "completion_tokens": 6318,
+ "reasoning_tokens": 5632,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 359.6,
+ "completion_tokens_all": 18318,
+ "entities": [
+  {
+   "name": "stopwatch-based uplift numbers",
+   "type": "Concept",
+   "quote": "Track merged, dropped, and reverted PR rates as the durable productivity signal, and stop quoting stopwatch-based uplift numbers from a trial whose unassisted arm no longer forms."
+  },
+  {
+   "name": "merged, dropped, and reverted PR rates",
+   "type": "Concept",
+   "quote": "Track merged, dropped, and reverted PR rates as the durable productivity signal"
+  },
+  {
+   "name": "merged, dropped, and reverted pull requests",
+   "type": "Concept",
+   "quote": "outcome-level tracking: merged, dropped, and reverted pull requests"
+  },
+  {
+   "name": "no-AI control condition",
+   "type": "Concept",
+   "quote": "with enough refusals to lose the no-AI control condition"
+  },
+  {
+   "name": "August 2025 follow-up",
+   "type": "Dataset",
+   "quote": "ran the August 2025 follow-up, published February 2026"
+  },
+  {
+   "name": "missing counterfactual",
+   "type": "Concept",
+   "quote": "the missing counterfactual is the hardest data point to collect"
+  },
+  {
+   "name": "outcome-level tracking",
+   "type": "Concept",
+   "quote": "What survives instead is outcome-level tracking: merged, dropped, and reverted pull requests"
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR called the dataset unreliable"
+  },
+  {
+   "name": "median 3x speed gain",
+   "type": "Metric",
+   "quote": "reported a median 3x speed gain and a median 29% salary sacrifice"
+  }
+ ],
+ "relations": [
+  {
+   "source": "merged, dropped, and reverted PR rates",
+   "relation": "contrasts_with",
+   "target": "stopwatch-based uplift numbers",
+   "quote": "Track merged, dropped, and reverted PR rates as the durable productivity signal, and stop quoting stopwatch-based uplift numbers from a trial whose unassisted arm no longer forms.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets PR rates as durable signal against stopwatch-based uplift numbers."
+  },
+  {
+   "source": "missing counterfactual",
+   "relation": "contrasts_with",
+   "target": "outcome-level tracking",
+   "quote": "the missing counterfactual is the hardest data point to collect. What survives instead is outcome-level tracking",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts missing counterfactual with what survives instead: outcome-level tracking."
+  },
+  {
+   "source": "merged, dropped, and reverted pull requests",
+   "relation": "part_of",
+   "target": "outcome-level tracking",
+   "quote": "outcome-level tracking: merged, dropped, and reverted pull requests",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines outcome-level tracking as merged, dropped, and reverted pull requests."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}
