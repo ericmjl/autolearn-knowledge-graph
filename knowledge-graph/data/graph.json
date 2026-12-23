@@ -41364,6 +41364,75 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/cheap-output-checks-match-internal-probes-on-verifiable-rewards.md"
+    },
+    {
+      "id": "raw-multi-turn-llm-evaluation-techniques-2026",
+      "type": "RawArticle",
+      "label": "Multi-Turn LLM Evaluation Techniques 2026",
+      "title": "Multi-Turn LLM Evaluation Techniques 2026",
+      "url": "https://scorable.ai/post/multi-turn-llm-evaluation-techniques-2026",
+      "hash_sha256": "62bc29cafb8c8780",
+      "fetched_at": "2026-12-23T21:02:30Z",
+      "fetch_status": "ok",
+      "domain": "scorable.ai",
+      "path": "raw/multi-turn-llm-evaluation-techniques-2026.md",
+      "created_at": "2026-12-23T21:15:29Z"
+    },
+    {
+      "id": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+      "type": "SourceNote",
+      "label": "Notes on: Multi-Turn LLM Evaluation Techniques 2026",
+      "title": "Notes on: Multi-Turn LLM Evaluation Techniques 2026",
+      "raw": "multi-turn-llm-evaluation-techniques-2026",
+      "url": "https://scorable.ai/post/multi-turn-llm-evaluation-techniques-2026",
+      "created_at": "2026-12-23T21:03:16Z",
+      "updated_at": "2026-12-23T21:03:16Z",
+      "path": "source-notes/notes-on-multi-turn-llm-evaluation-techniques-2026.md"
+    },
+    {
+      "id": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+      "type": "EvergreenNote",
+      "label": "Judge drift is found by re-running the unchanged calibration set, not by the headline regression",
+      "title": "Judge drift is found by re-running the unchanged calibration set, not by the headline regression",
+      "slug": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+      "inputs": [
+        "notes-on-multi-turn-llm-evaluation-techniques-2026",
+        "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
+        "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+      ],
+      "provenance_urls": [
+        "https://scorable.ai/post/multi-turn-llm-evaluation-techniques-2026",
+        "https://latenteval.ai/research/llm-as-a-judge-bias",
+        "https://aclanthology.org/2026.findings-emnlp.1571/",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://futureagi.com/blog/llm-as-judge-best-practices-2026/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://aitechconnect.in/tips/production-drift-detection-llm-evals",
+        "https://www.braintrust.dev/articles/agent-observability-complete-guide-2026",
+        "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.honeyhive.ai/learn/online-vs-offline-evaluation",
+        "https://arize.com/resources/agent-evals-from-traces/",
+        "https://www.evidentlyai.com/blog/how-to-align-llm-judge-with-human-labels",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4"
+      ],
+      "created_at": "2026-12-23T21:12:05Z",
+      "updated_at": "2026-12-23T21:12:05Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline.md"
     }
   ],
   "edges": [
@@ -65703,6 +65772,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+      "target": "raw-multi-turn-llm-evaluation-techniques-2026"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani",
       "target": "raw-my-llm-coding-workflow-going-into-2026-addy-osmani"
     },
@@ -72304,6 +72378,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+      "target": "notes-on-multi-turn-llm-evaluation-techniques-2026"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+      "target": "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+      "target": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
       "target": "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards"
     },
@@ -76718,6 +76807,27 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

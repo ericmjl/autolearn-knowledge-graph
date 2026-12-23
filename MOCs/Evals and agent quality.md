@@ -344,6 +344,7 @@
 - [[notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani|What Is Slice-Based Evaluation? Why Aggregate Accuracy Numbers Lie | Alpesh Nakrani]]
 - [[notes-on-human-anchored-factuality-evaluation-with-strategic-annotation|Human-Anchored Factuality Evaluation with Strategic Annotation]]
 - [[notes-on-metr-s-follow-up-to-its-ai-coding-slowdown|METR's follow-up to its AI coding slowdown…]]
+- [[notes-on-multi-turn-llm-evaluation-techniques-2026|Multi-Turn LLM Evaluation Techniques 2026]]
 
 ## Notes
 
@@ -711,6 +712,7 @@
 - [[failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets|Failure-space signals beat confidence-only sampling for human annotation budgets]]
 - [[end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap|End-to-end red-team injection quantifies async monitoring's false-negative gap]]
 - [[pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline|PR outcomes replace stopwatch timing once AI is the baseline]]
+- [[judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline|Judge drift is found by re-running the unchanged calibration set, not by the headline regression]]
 
 ## Open questions
 
