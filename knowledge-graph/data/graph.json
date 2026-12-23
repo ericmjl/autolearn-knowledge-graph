@@ -40996,6 +40996,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap.md"
+    },
+    {
+      "id": "raw-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+      "type": "RawArticle",
+      "label": "Distributed Tracing Across Agent Service Boundaries: The Context Propagation Gap - TianPan.co",
+      "title": "Distributed Tracing Across Agent Service Boundaries: The Context Propagation Gap - TianPan.co",
+      "url": "https://tianpan.co/blog/2026-04-19-distributed-tracing-agent-service-boundaries",
+      "hash_sha256": "73e4b612c1c54759",
+      "fetched_at": "2026-12-23T14:03:15Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co.md",
+      "created_at": "2026-12-23T14:15:55Z"
+    },
+    {
+      "id": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+      "type": "SourceNote",
+      "label": "Notes on: Distributed Tracing Across Agent Service Boundaries: The Context Propagation Gap - TianPan.co",
+      "title": "Notes on: Distributed Tracing Across Agent Service Boundaries: The Context Propagation Gap - TianPan.co",
+      "raw": "distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+      "url": "https://tianpan.co/blog/2026-04-19-distributed-tracing-agent-service-boundaries",
+      "created_at": "2026-12-23T14:04:07Z",
+      "updated_at": "2026-12-23T14:04:07Z",
+      "path": "source-notes/notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co.md"
+    },
+    {
+      "id": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "type": "EvergreenNote",
+      "label": "Agent boundaries break W3C tracing unless context travels inside the message",
+      "title": "Agent boundaries break W3C tracing unless context travels inside the message",
+      "slug": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "inputs": [
+        "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+        "delegation-breaks-the-single-chain-action-baseline"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026-04-19-distributed-tracing-agent-service-boundaries",
+        "https://arxiv.org/html/2602.09433",
+        "https://www.armosec.io/blog/detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data/",
+        "https://arxiv.org/abs/2601.04170",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://arxiv.org/html/2505.24201v1"
+      ],
+      "created_at": "2026-12-23T14:12:01Z",
+      "updated_at": "2026-12-23T14:12:01Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message.md"
     }
   ],
   "edges": [
@@ -63819,6 +63869,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+      "target": "raw-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
       "target": "raw-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure"
     },
@@ -67624,6 +67679,16 @@
       "type": "SYNTHESIZES",
       "source": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
       "target": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "target": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "target": "delegation-breaks-the-single-chain-action-baseline"
     },
     {
       "type": "SYNTHESIZES",
@@ -75979,6 +76044,41 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "target": "agent-starts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
