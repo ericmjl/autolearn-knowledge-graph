@@ -3450,6 +3450,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "rag-abstention-thresholds-balancing-errors-and-refusals": {
+  "title": "RAG Abstention Thresholds: Balancing Errors and Refusals",
+  "url": "https://hokstadconsulting.com/blog/rag-abstention-thresholds-balancing-errors-refusals",
+  "authors": "",
+  "publication": "hokstadconsulting.com",
+  "date": "2026-11-02"
+ },
  "rag-is-read-only-memory": {
   "title": "RAG Is Read-Only Memory",
   "url": "https://dev.to/david_aronchick_ea415de50/rag-is-read-only-memory-d80",
