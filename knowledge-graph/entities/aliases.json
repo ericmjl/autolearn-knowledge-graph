@@ -903,7 +903,9 @@
   "kendall-tau_b": {
    "name": "Kendall tau_b",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "Kendall tau"
+   ],
    "status": "auto"
   },
   "multi-agent-traces": {
@@ -57506,6 +57508,96 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "dial": {
+   "name": "DIAL",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dial-ada": {
+   "name": "DIAL-Ada",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dial-anc": {
+   "name": "DIAL-Anc",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gacv": {
+   "name": "GACV",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pandalm": {
+   "name": "PandaLM",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ollama": {
+   "name": "Ollama",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bradley-terry": {
+   "name": "Bradley-Terry",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "atc": {
+   "name": "AtC",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "position-debiasing": {
+   "name": "Position debiasing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-anchored-calibration": {
+   "name": "Human-anchored calibration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-judge-panels": {
+   "name": "Multi-judge panels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "graph-cycle-criterion": {
+   "name": "Graph-cycle criterion",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-estimator": {
+   "name": "Adaptive estimator",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "order-agnostic-pooling": {
+   "name": "Order-agnostic pooling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-ranking-agreement": {
+   "name": "Held-out ranking agreement",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -87801,6 +87893,86 @@
    "string": 0.774,
    "cosine": 0.813,
    "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "DIAL-Ada",
+   "b": "DIAL",
+   "b_id": "dial",
+   "string": 0.667,
+   "cosine": 0.86,
+   "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "DIAL-Anc",
+   "b": "DIAL-Ada",
+   "b_id": "dial-ada",
+   "string": 0.75,
+   "cosine": 0.784,
+   "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Ollama",
+   "b": "Llama",
+   "b_id": "llama",
+   "string": 0.909,
+   "cosine": 0.708,
+   "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AtC",
+   "b": "Batch",
+   "b_id": "batch",
+   "string": 0.75,
+   "cosine": 0.648,
+   "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Position debiasing",
+   "b": "Position bias",
+   "b_id": "position-bias",
+   "string": 0.8,
+   "cosine": 0.761,
+   "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Human-anchored calibration",
+   "b": "human-labels calibration",
+   "b_id": "human-labels-calibration",
+   "string": 0.8,
+   "cosine": 0.841,
+   "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Multi-judge panels",
+   "b": "multi-judge ensembles",
+   "b_id": "multi-judge-ensembles",
+   "string": 0.811,
+   "cosine": 0.888,
+   "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Adaptive estimator",
+   "b": "naive estimator",
+   "b_id": "naive-estimator",
+   "string": 0.848,
+   "cosine": 0.804,
+   "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,149 @@
+{
+ "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2e42102bcb823b05",
+ "extracted_at": "2026-12-23T17:20:42-05:00",
+ "prompt_tokens": 1779,
+ "completion_tokens": 4751,
+ "reasoning_tokens": 3458,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 245.2,
+ "completion_tokens_all": 16751,
+ "entities": [
+  {
+   "name": "DIAL",
+   "type": "Method",
+   "quote": "DIAL is a unified framework for position debiasing and human-preference calibration in multi-judge evaluation."
+  },
+  {
+   "name": "DIAL-Ada",
+   "type": "Method",
+   "quote": "without tuning, the anchored estimator plateaus under LLM misspecification while DIAL-Ada keeps improving."
+  },
+  {
+   "name": "DIAL-Anc",
+   "type": "Method",
+   "quote": "DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau even at small human-label budgets"
+  },
+  {
+   "name": "GACV",
+   "type": "Method",
+   "quote": "The LLM-human weight is tuned by GACV, approximating leave-one-human-out loss while retaining all LLM comparisons"
+  },
+  {
+   "name": "Kendall tau",
+   "type": "Metric",
+   "quote": "DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau even at small human-label budgets"
+  },
+  {
+   "name": "Chatbot Arena",
+   "type": "Dataset",
+   "quote": "across Chatbot Arena, MT-Bench, and PandaLM, DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau"
+  },
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "across Chatbot Arena, MT-Bench, and PandaLM, DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau"
+  },
+  {
+   "name": "PandaLM",
+   "type": "Dataset",
+   "quote": "across Chatbot Arena, MT-Bench, and PandaLM, DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau"
+  },
+  {
+   "name": "Ollama",
+   "type": "Tool",
+   "quote": "On 21 judges (18 open-weight via Ollama, 3 commercial) across Chatbot Arena"
+  },
+  {
+   "name": "Bradley-Terry",
+   "type": "Method",
+   "quote": "the resulting averaged probabilities are not exactly representable by a single Bradley-Terry score vector"
+  },
+  {
+   "name": "AtC",
+   "type": "Method",
+   "quote": "AtC gains only 0.017-0.056 tau over Human and stays within 0.013 of DIAL-Ada"
+  }
+ ],
+ "relations": [
+  {
+   "source": "DIAL-Ada",
+   "relation": "uses",
+   "target": "GACV",
+   "quote": "The LLM-human weight is tuned by GACV, approximating leave-one-human-out loss while retaining all LLM comparisons; without tuning, the anchored estimator plateaus under LLM misspecification while DIAL-Ada keeps improving.",
+   "verifier": "supported",
+   "verifier_reason": "GACV tunes the LLM-human weight; DIAL-Ada keeps improving with tuning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DIAL-Ada",
+   "relation": "measured_by",
+   "target": "Kendall tau",
+   "quote": "DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau even at small human-label budgets",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DIAL-Ada achieves strong held-out Kendall tau."
+  },
+  {
+   "source": "DIAL-Anc",
+   "relation": "measured_by",
+   "target": "Kendall tau",
+   "quote": "DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau even at small human-label budgets",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DIAL-Anc achieves strong held-out Kendall tau."
+  },
+  {
+   "source": "DIAL-Ada",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "quote": "On 21 judges (18 open-weight via Ollama, 3 commercial) across Chatbot Arena, MT-Bench, and PandaLM, DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau",
+   "verifier": "supported",
+   "verifier_reason": "DIAL-Ada is evaluated across Chatbot Arena among other benchmarks."
+  },
+  {
+   "source": "DIAL-Ada",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "quote": "On 21 judges (18 open-weight via Ollama, 3 commercial) across Chatbot Arena, MT-Bench, and PandaLM, DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau",
+   "verifier": "supported",
+   "verifier_reason": "DIAL-Ada is evaluated across MT-Bench among other benchmarks."
+  },
+  {
+   "source": "DIAL-Ada",
+   "relation": "evaluated_on",
+   "target": "PandaLM",
+   "quote": "On 21 judges (18 open-weight via Ollama, 3 commercial) across Chatbot Arena, MT-Bench, and PandaLM, DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau",
+   "verifier": "supported",
+   "verifier_reason": "DIAL-Ada is evaluated across PandaLM among other benchmarks."
+  },
+  {
+   "source": "DIAL-Anc",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "quote": "On 21 judges (18 open-weight via Ollama, 3 commercial) across Chatbot Arena, MT-Bench, and PandaLM, DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau",
+   "verifier": "supported",
+   "verifier_reason": "DIAL-Anc is evaluated across Chatbot Arena among other benchmarks."
+  },
+  {
+   "source": "DIAL-Ada",
+   "relation": "contrasts_with",
+   "target": "AtC",
+   "quote": "AtC gains only 0.017-0.056 tau over Human and stays within 0.013 of DIAL-Ada",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares AtC's gains and closeness to DIAL-Ada."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

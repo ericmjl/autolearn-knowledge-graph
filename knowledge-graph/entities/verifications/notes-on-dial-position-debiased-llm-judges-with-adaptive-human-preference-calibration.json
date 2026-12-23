@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1306,
+ "completion_tokens": 1347,
+ "reasoning_tokens": 1011,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.3,
+ "completion_tokens_all": 1347,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DIAL-Ada",
+   "relation": "uses",
+   "target": "GACV",
+   "verdict": "supported",
+   "reason": "GACV tunes the LLM-human weight; DIAL-Ada keeps improving with tuning."
+  },
+  {
+   "id": 1,
+   "source": "DIAL-Ada",
+   "relation": "measured_by",
+   "target": "Kendall tau",
+   "verdict": "supported",
+   "reason": "Quote says DIAL-Ada achieves strong held-out Kendall tau."
+  },
+  {
+   "id": 2,
+   "source": "DIAL-Anc",
+   "relation": "measured_by",
+   "target": "Kendall tau",
+   "verdict": "supported",
+   "reason": "Quote says DIAL-Anc achieves strong held-out Kendall tau."
+  },
+  {
+   "id": 3,
+   "source": "DIAL-Ada",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "verdict": "supported",
+   "reason": "DIAL-Ada is evaluated across Chatbot Arena among other benchmarks."
+  },
+  {
+   "id": 4,
+   "source": "DIAL-Ada",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "supported",
+   "reason": "DIAL-Ada is evaluated across MT-Bench among other benchmarks."
+  },
+  {
+   "id": 5,
+   "source": "DIAL-Ada",
+   "relation": "evaluated_on",
+   "target": "PandaLM",
+   "verdict": "supported",
+   "reason": "DIAL-Ada is evaluated across PandaLM among other benchmarks."
+  },
+  {
+   "id": 6,
+   "source": "DIAL-Anc",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "verdict": "supported",
+   "reason": "DIAL-Anc is evaluated across Chatbot Arena among other benchmarks."
+  },
+  {
+   "id": 7,
+   "source": "DIAL-Ada",
+   "relation": "contrasts_with",
+   "target": "AtC",
+   "verdict": "supported",
+   "reason": "Quote compares AtC's gains and closeness to DIAL-Ada."
+  }
+ ]
+}

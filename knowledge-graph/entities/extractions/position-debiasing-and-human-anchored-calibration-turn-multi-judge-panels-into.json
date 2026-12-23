@@ -1,0 +1,148 @@
+{
+ "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "600f0620461dbcf8",
+ "extracted_at": "2026-12-23T17:18:12-05:00",
+ "prompt_tokens": 1422,
+ "completion_tokens": 5105,
+ "reasoning_tokens": 4078,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 98.1,
+ "completion_tokens_all": 5105,
+ "entities": [
+  {
+   "name": "Position debiasing",
+   "type": "Concept",
+   "quote": "Position debiasing recovers the latent preference behind a judge's verdict"
+  },
+  {
+   "name": "Human-anchored calibration",
+   "type": "Concept",
+   "quote": "human-anchored calibration ties the recovered structure to a held-out human ranking"
+  },
+  {
+   "name": "Multi-judge panels",
+   "type": "Concept",
+   "quote": "Position debiasing and human-anchored calibration turn multi-judge panels into measurements"
+  },
+  {
+   "name": "Graph-cycle criterion",
+   "type": "Method",
+   "quote": "order effects are identified per judge through a graph-cycle criterion"
+  },
+  {
+   "name": "GACV",
+   "type": "Method",
+   "quote": "the LLM-human weight is tuned by GACV"
+  },
+  {
+   "name": "Adaptive estimator",
+   "type": "Method",
+   "quote": "the adaptive estimator reached strong held-out ranking agreement"
+  },
+  {
+   "name": "Order-agnostic pooling",
+   "type": "Method",
+   "quote": "while order-agnostic pooling deteriorated"
+  },
+  {
+   "name": "Chatbot Arena",
+   "type": "Dataset",
+   "quote": "over 410K judgments across Chatbot Arena, MT-Bench, and PandaLM"
+  },
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "over 410K judgments across Chatbot Arena, MT-Bench, and PandaLM"
+  },
+  {
+   "name": "Held-out ranking agreement",
+   "type": "Metric",
+   "quote": "reached strong held-out ranking agreement"
+  },
+  {
+   "name": "Authorship labels",
+   "type": "Concept",
+   "quote": "authorship labels, not output quality, shift judge scores bidirectionally"
+  },
+  {
+   "name": "Output quality",
+   "type": "Concept",
+   "quote": "authorship labels, not output quality, shift judge scores bidirectionally"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Multi-judge panels",
+   "relation": "uses",
+   "target": "Position debiasing",
+   "quote": "Position debiasing and human-anchored calibration turn multi-judge panels into measurements",
+   "verifier": "supported",
+   "verifier_reason": "Quote says position debiasing turns multi-judge panels into measurements.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Multi-judge panels",
+   "relation": "uses",
+   "target": "Human-anchored calibration",
+   "quote": "Position debiasing and human-anchored calibration turn multi-judge panels into measurements",
+   "verifier": "supported",
+   "verifier_reason": "Quote says human-anchored calibration turns multi-judge panels into measurements.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Adaptive estimator",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "quote": "On 21 judges queried in both display orders, over 410K judgments across Chatbot Arena, MT-Bench, and PandaLM, the adaptive estimator reached strong held-out ranking agreement",
+   "verifier": "supported",
+   "verifier_reason": "Quote places adaptive estimator judgments across Chatbot Arena."
+  },
+  {
+   "source": "Adaptive estimator",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "quote": "On 21 judges queried in both display orders, over 410K judgments across Chatbot Arena, MT-Bench, and PandaLM, the adaptive estimator reached strong held-out ranking agreement",
+   "verifier": "supported",
+   "verifier_reason": "Quote places adaptive estimator judgments across MT-Bench."
+  },
+  {
+   "source": "Adaptive estimator",
+   "relation": "measured_by",
+   "target": "Held-out ranking agreement",
+   "quote": "the adaptive estimator reached strong held-out ranking agreement",
+   "verifier": "supported",
+   "verifier_reason": "Quote says estimator reached strong held-out ranking agreement."
+  },
+  {
+   "source": "Adaptive estimator",
+   "relation": "improves_on",
+   "target": "Order-agnostic pooling",
+   "quote": "the adaptive estimator reached strong held-out ranking agreement at small human budgets where the unrestricted human-only fit was not finite in every split, while order-agnostic pooling deteriorated",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts strong estimator agreement with order-agnostic pooling deterioration."
+  },
+  {
+   "source": "Authorship labels",
+   "relation": "contrasts_with",
+   "target": "Output quality",
+   "quote": "authorship labels, not output quality, shift judge scores bidirectionally",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets authorship labels against output quality."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

@@ -33000,7 +33000,7 @@
   "type": "Dataset",
   "quote": "Re-running a frozen ground-truth calibration set separates judge drift from model regression.",
   "id": "frozen-ground-truth-calibration-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
@@ -33045,7 +33045,7 @@
   "type": "Concept",
   "quote": "Order-swap, length-match, and identity mask stay the front-gate checks.",
   "id": "front-gate-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
@@ -33054,7 +33054,7 @@
   "type": "Dataset",
   "quote": "re-scoring the unchanged set showed the new model's recovery against human labels at 0.65 versus the judge's reported 0.61",
   "id": "unchanged-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
@@ -33072,7 +33072,7 @@
   "type": "Method",
   "quote": "re-anchoring the prompt on recovery restored agreement to 82 percent",
   "id": "re-anchoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
@@ -60496,6 +60496,105 @@
   "quote": "Exhaustive search yields the exact full-information minimum-action bound L_o with a replayable witness",
   "id": "exhaustive-search",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+  "kind": "source-note",
+  "surface": "DIAL",
+  "type": "Method",
+  "quote": "DIAL is a unified framework for position debiasing and human-preference calibration in multi-judge evaluation.",
+  "id": "dial",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+  "kind": "source-note",
+  "surface": "DIAL-Ada",
+  "type": "Method",
+  "quote": "without tuning, the anchored estimator plateaus under LLM misspecification while DIAL-Ada keeps improving.",
+  "id": "dial-ada",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+  "kind": "source-note",
+  "surface": "DIAL-Anc",
+  "type": "Method",
+  "quote": "DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau even at small human-label budgets",
+  "id": "dial-anc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+  "kind": "source-note",
+  "surface": "GACV",
+  "type": "Method",
+  "quote": "The LLM-human weight is tuned by GACV, approximating leave-one-human-out loss while retaining all LLM comparisons",
+  "id": "gacv",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+  "kind": "source-note",
+  "surface": "Kendall tau",
+  "type": "Metric",
+  "quote": "DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau even at small human-label budgets",
+  "id": "kendall-tau_b",
+  "how": "auto-merge string=0.92 cos=0.94"
+ },
+ {
+  "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+  "kind": "source-note",
+  "surface": "Chatbot Arena",
+  "type": "Dataset",
+  "quote": "across Chatbot Arena, MT-Bench, and PandaLM, DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau",
+  "id": "chatbot-arena",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+  "kind": "source-note",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "across Chatbot Arena, MT-Bench, and PandaLM, DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+  "kind": "source-note",
+  "surface": "PandaLM",
+  "type": "Dataset",
+  "quote": "across Chatbot Arena, MT-Bench, and PandaLM, DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau",
+  "id": "pandalm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+  "kind": "source-note",
+  "surface": "Ollama",
+  "type": "Tool",
+  "quote": "On 21 judges (18 open-weight via Ollama, 3 commercial) across Chatbot Arena",
+  "id": "ollama",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+  "kind": "source-note",
+  "surface": "Bradley-Terry",
+  "type": "Method",
+  "quote": "the resulting averaged probabilities are not exactly representable by a single Bradley-Terry score vector",
+  "id": "bradley-terry",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+  "kind": "source-note",
+  "surface": "AtC",
+  "type": "Method",
+  "quote": "AtC gains only 0.017-0.056 tau over Human and stays within 0.013 of DIAL-Ada",
+  "id": "atc",
+  "how": "new"
  },
  {
   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
@@ -87936,7 +88035,7 @@
   "type": "Method",
   "quote": "Sliding-window scoring caps judge cost and context-length penalty.",
   "id": "sliding-window-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
@@ -87945,7 +88044,7 @@
   "type": "Concept",
   "quote": "Turn-level metrics (relevance, faithfulness, persona-at-turn, tool-call correctness) miss goal-coherence failures",
   "id": "turn-level-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
@@ -87963,7 +88062,7 @@
   "type": "Method",
   "quote": "Judge prompting reduces variance through four patterns.",
   "id": "judge-prompting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
@@ -87972,7 +88071,7 @@
   "type": "Method",
   "quote": "Conversation simulation covers paths production never exercised.",
   "id": "conversation-simulation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
@@ -87999,7 +88098,7 @@
   "type": "Dataset",
   "quote": "Maintain a versioned ground-truth dataset of human-labeled conversations across the dimensions scored",
   "id": "ground-truth-dataset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
@@ -88035,7 +88134,7 @@
   "type": "Tool",
   "quote": "A simulator LLM acts as a user with a persona, goal, and constraints",
   "id": "simulator-llm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani",
@@ -121056,6 +121155,114 @@
   "type": "Concept",
   "quote": "hands every weaker sibling in the family a decryption oracle",
   "id": "decryption-oracle",
+  "how": "alias"
+ },
+ {
+  "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+  "kind": "evergreen",
+  "surface": "Position debiasing",
+  "type": "Concept",
+  "quote": "Position debiasing recovers the latent preference behind a judge's verdict",
+  "id": "position-debiasing",
+  "how": "new"
+ },
+ {
+  "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+  "kind": "evergreen",
+  "surface": "Human-anchored calibration",
+  "type": "Concept",
+  "quote": "human-anchored calibration ties the recovered structure to a held-out human ranking",
+  "id": "human-anchored-calibration",
+  "how": "new"
+ },
+ {
+  "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+  "kind": "evergreen",
+  "surface": "Multi-judge panels",
+  "type": "Concept",
+  "quote": "Position debiasing and human-anchored calibration turn multi-judge panels into measurements",
+  "id": "multi-judge-panels",
+  "how": "new"
+ },
+ {
+  "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+  "kind": "evergreen",
+  "surface": "Graph-cycle criterion",
+  "type": "Method",
+  "quote": "order effects are identified per judge through a graph-cycle criterion",
+  "id": "graph-cycle-criterion",
+  "how": "new"
+ },
+ {
+  "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+  "kind": "evergreen",
+  "surface": "GACV",
+  "type": "Method",
+  "quote": "the LLM-human weight is tuned by GACV",
+  "id": "gacv",
+  "how": "alias"
+ },
+ {
+  "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+  "kind": "evergreen",
+  "surface": "Adaptive estimator",
+  "type": "Method",
+  "quote": "the adaptive estimator reached strong held-out ranking agreement",
+  "id": "adaptive-estimator",
+  "how": "new"
+ },
+ {
+  "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+  "kind": "evergreen",
+  "surface": "Order-agnostic pooling",
+  "type": "Method",
+  "quote": "while order-agnostic pooling deteriorated",
+  "id": "order-agnostic-pooling",
+  "how": "new"
+ },
+ {
+  "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+  "kind": "evergreen",
+  "surface": "Chatbot Arena",
+  "type": "Dataset",
+  "quote": "over 410K judgments across Chatbot Arena, MT-Bench, and PandaLM",
+  "id": "chatbot-arena",
+  "how": "alias"
+ },
+ {
+  "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+  "kind": "evergreen",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "over 410K judgments across Chatbot Arena, MT-Bench, and PandaLM",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+  "kind": "evergreen",
+  "surface": "Held-out ranking agreement",
+  "type": "Metric",
+  "quote": "reached strong held-out ranking agreement",
+  "id": "held-out-ranking-agreement",
+  "how": "new"
+ },
+ {
+  "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+  "kind": "evergreen",
+  "surface": "Authorship labels",
+  "type": "Concept",
+  "quote": "authorship labels, not output quality, shift judge scores bidirectionally",
+  "id": "authorship-labels",
+  "how": "alias"
+ },
+ {
+  "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+  "kind": "evergreen",
+  "surface": "Output quality",
+  "type": "Concept",
+  "quote": "authorship labels, not output quality, shift judge scores bidirectionally",
+  "id": "output-quality",
   "how": "alias"
  },
  {

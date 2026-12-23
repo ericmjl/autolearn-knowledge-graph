@@ -1,0 +1,70 @@
+{
+ "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1140,
+ "completion_tokens": 1655,
+ "reasoning_tokens": 1388,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 47.3,
+ "completion_tokens_all": 1655,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Multi-judge panels",
+   "relation": "uses",
+   "target": "Position debiasing",
+   "verdict": "supported",
+   "reason": "Quote says position debiasing turns multi-judge panels into measurements."
+  },
+  {
+   "id": 1,
+   "source": "Multi-judge panels",
+   "relation": "uses",
+   "target": "Human-anchored calibration",
+   "verdict": "supported",
+   "reason": "Quote says human-anchored calibration turns multi-judge panels into measurements."
+  },
+  {
+   "id": 2,
+   "source": "Adaptive estimator",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "verdict": "supported",
+   "reason": "Quote places adaptive estimator judgments across Chatbot Arena."
+  },
+  {
+   "id": 3,
+   "source": "Adaptive estimator",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "supported",
+   "reason": "Quote places adaptive estimator judgments across MT-Bench."
+  },
+  {
+   "id": 4,
+   "source": "Adaptive estimator",
+   "relation": "measured_by",
+   "target": "Held-out ranking agreement",
+   "verdict": "supported",
+   "reason": "Quote says estimator reached strong held-out ranking agreement."
+  },
+  {
+   "id": 5,
+   "source": "Adaptive estimator",
+   "relation": "improves_on",
+   "target": "Order-agnostic pooling",
+   "verdict": "supported",
+   "reason": "Quote contrasts strong estimator agreement with order-agnostic pooling deterioration."
+  },
+  {
+   "id": 6,
+   "source": "Authorship labels",
+   "relation": "contrasts_with",
+   "target": "Output quality",
+   "verdict": "supported",
+   "reason": "Quote sets authorship labels against output quality."
+  }
+ ]
+}
