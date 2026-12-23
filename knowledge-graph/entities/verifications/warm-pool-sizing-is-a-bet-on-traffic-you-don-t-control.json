@@ -1,0 +1,54 @@
+{
+ "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1041,
+ "completion_tokens": 720,
+ "reasoning_tokens": 523,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.7,
+ "completion_tokens_all": 720,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Firecracker",
+   "relation": "measured_by",
+   "target": "median",
+   "verdict": "supported",
+   "reason": "Quote reports Firecracker cold boot timing at the median."
+  },
+  {
+   "id": 1,
+   "source": "Lambda SnapStart",
+   "relation": "measured_by",
+   "target": "p50",
+   "verdict": "supported",
+   "reason": "Quote states Lambda SnapStart reports roughly 3ms at p50."
+  },
+  {
+   "id": 2,
+   "source": "Firecracker",
+   "relation": "contrasts_with",
+   "target": "Lambda SnapStart",
+   "verdict": "supported",
+   "reason": "Quote contrasts Firecracker cold boot with Lambda SnapStart snapshot restore."
+  },
+  {
+   "id": 3,
+   "source": "warm pool",
+   "relation": "contrasts_with",
+   "target": "flat pool",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts warm pool with flat pool."
+  },
+  {
+   "id": 4,
+   "source": "snapshot-restore",
+   "relation": "contrasts_with",
+   "target": "cold path",
+   "verdict": "supported",
+   "reason": "Quote sets snapshot-restore against tolerating the cold path."
+  }
+ ]
+}

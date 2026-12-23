@@ -44129,7 +44129,9 @@
   "snapshot-restore": {
    "name": "snapshot-restore",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Snapshot restore"
+   ],
    "status": "auto"
   },
   "restore": {
@@ -56072,6 +56074,72 @@
   "fairness": {
    "name": "fairness",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cold-boot": {
+   "name": "Cold boot",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "overlayfs": {
+   "name": "OverlayFS",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lambda-snapstart": {
+   "name": "Lambda SnapStart",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "duration-aware-bin-packing": {
+   "name": "Duration-aware bin-packing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cold-path": {
+   "name": "cold path",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fingerprint-cache": {
+   "name": "fingerprint cache",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flat-pool": {
+   "name": "flat pool",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "median": {
+   "name": "median",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "burst-failure-mode": {
+   "name": "burst-failure mode",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "environment-fingerprint": {
+   "name": "environment fingerprint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drain-rate": {
+   "name": "drain rate",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -85409,6 +85477,56 @@
    "string": 0.8,
    "cosine": 0.679,
    "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fingerprint cache",
+   "b": "fingerprint",
+   "b_id": "fingerprint",
+   "string": 0.786,
+   "cosine": 0.853,
+   "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "median",
+   "b": "mean",
+   "b_id": "mean",
+   "string": 0.8,
+   "cosine": 0.734,
+   "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "burst-failure mode",
+   "b": "Silent Failure Mode",
+   "b_id": "silent-failure-mode",
+   "string": 0.811,
+   "cosine": 0.796,
+   "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "environment fingerprint",
+   "b": "content fingerprint",
+   "b_id": "content-fingerprint",
+   "string": 0.81,
+   "cosine": 0.792,
+   "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drain rate",
+   "b": "drift rate",
+   "b_id": "drift-rate",
+   "string": 0.8,
+   "cosine": 0.808,
+   "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

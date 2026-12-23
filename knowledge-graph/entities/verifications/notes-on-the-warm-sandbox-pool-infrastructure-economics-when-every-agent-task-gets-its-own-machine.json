@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1127,
+ "completion_tokens": 959,
+ "reasoning_tokens": 691,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.0,
+ "completion_tokens_all": 959,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "warm pools",
+   "relation": "uses",
+   "target": "Snapshot restore",
+   "verdict": "co_mention",
+   "reason": "Warm pools buy the fast end, but quote does not say they use snapshot restore."
+  },
+  {
+   "id": 1,
+   "source": "Snapshot restore",
+   "relation": "improves_on",
+   "target": "Cold boot",
+   "verdict": "supported",
+   "reason": "Snapshot restore is explicitly preferred over cold boot, with much faster timing."
+  },
+  {
+   "id": 2,
+   "source": "Copy-on-write",
+   "relation": "uses",
+   "target": "OverlayFS",
+   "verdict": "supported",
+   "reason": "Copy-on-write layering is described as using OverlayFS as the workhorse."
+  },
+  {
+   "id": 3,
+   "source": "Daytona",
+   "relation": "contrasts_with",
+   "target": "E2B",
+   "verdict": "supported",
+   "reason": "Daytona's filesystem-only snapshots are set against E2B's memory-plus-filesystem snapshots."
+  },
+  {
+   "id": 4,
+   "source": "Duration-aware bin-packing",
+   "relation": "contrasts_with",
+   "target": "Kubernetes",
+   "verdict": "supported",
+   "reason": "Duration-aware bin-packing is said to replace Kubernetes lore, an alternative."
+  },
+  {
+   "id": 5,
+   "source": "Lambda SnapStart",
+   "relation": "measured_by",
+   "target": "p50",
+   "verdict": "supported",
+   "reason": "Lambda SnapStart reports around 3ms at p50, a reported metric."
+  }
+ ]
+}

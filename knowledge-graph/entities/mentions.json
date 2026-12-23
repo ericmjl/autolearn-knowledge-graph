@@ -20823,7 +20823,7 @@
   "type": "Concept",
   "quote": "Drift monitoring is a triage trigger, not a substitute for a fresh golden set.",
   "id": "fresh-golden-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
@@ -20832,7 +20832,7 @@
   "type": "Concept",
   "quote": "Semantic caching is the instrument to watch: the uncached sample is the only honest input to both the drift signal and the tolerance readout.",
   "id": "semantic-caching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
@@ -20841,7 +20841,7 @@
   "type": "Concept",
   "quote": "Semantic caching is the instrument to watch: the uncached sample is the only honest input to both the drift signal and the tolerance readout.",
   "id": "uncached-sample",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
@@ -20859,7 +20859,7 @@
   "type": "Metric",
   "quote": "judge-human agreement drifts as prompts, data, and model versions change",
   "id": "human-judge-agreement",
-  "how": "auto-merge string=1.00 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
@@ -20886,7 +20886,7 @@
   "type": "Metric",
   "quote": "answer relevance 0.85",
   "id": "answer-relevance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
@@ -20895,7 +20895,7 @@
   "type": "Metric",
   "quote": "a fairness-delta max of 0.03",
   "id": "fairness-delta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-thresholds-route-the-shadow-set-intake",
@@ -45240,7 +45240,7 @@
   "type": "Concept",
   "quote": "Silent degradation is the most common quality failure.",
   "id": "silent-degradation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
@@ -45276,7 +45276,7 @@
   "type": "Method",
   "quote": "Fairness needs an attribute-swap test, not a dashboard metric.",
   "id": "attribute-swap-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
@@ -45303,7 +45303,7 @@
   "type": "Person",
   "quote": "In the Kovcheg case, the system started inventing loan terms and treating one region's applications more strictly, surfacing months later as a complaints spike and a compliance question.",
   "id": "kovcheg",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
@@ -45339,7 +45339,7 @@
   "type": "Concept",
   "quote": "Fairness needs an attribute-swap test, not a dashboard metric.",
   "id": "fairness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
@@ -104499,6 +104499,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+  "kind": "source-note",
+  "surface": "warm pools",
+  "type": "Concept",
+  "quote": "warm pools buy the fast end at the cost of idle memory",
+  "id": "warm-pools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+  "kind": "source-note",
+  "surface": "Snapshot restore",
+  "type": "Method",
+  "quote": "Cold starts are solved by snapshot restore (single-digit milliseconds) over cold boot (tens of seconds)",
+  "id": "snapshot-restore",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+  "kind": "source-note",
+  "surface": "Cold boot",
+  "type": "Concept",
+  "quote": "Cold boot is 110-200ms median, p99 past 300ms; a realistic cold environment is tens of seconds.",
+  "id": "cold-boot",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+  "kind": "source-note",
+  "surface": "Copy-on-write",
+  "type": "Method",
+  "quote": "Copy-on-write layering is the filesystem answer.",
+  "id": "copy-on-write",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+  "kind": "source-note",
+  "surface": "OverlayFS",
+  "type": "Tool",
+  "quote": "OverlayFS is the workhorse",
+  "id": "overlayfs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+  "kind": "source-note",
+  "surface": "Firecracker",
+  "type": "Tool",
+  "quote": "A Firecracker microVM cold boot lands around 110-200ms at the median",
+  "id": "firecracker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+  "kind": "source-note",
+  "surface": "Lambda SnapStart",
+  "type": "Tool",
+  "quote": "Lambda SnapStart reports around 3ms at p50",
+  "id": "lambda-snapstart",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+  "kind": "source-note",
+  "surface": "Daytona",
+  "type": "Tool",
+  "quote": "Filesystem-only snapshots (Daytona's model) restore files instantly",
+  "id": "daytona",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+  "kind": "source-note",
+  "surface": "E2B",
+  "type": "Tool",
+  "quote": "Memory-plus-filesystem snapshots (E2B, Modal, Together) restore running processes",
+  "id": "e2b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+  "kind": "source-note",
+  "surface": "Kubernetes",
+  "type": "Tool",
+  "quote": "Duration-aware bin-packing replaces Kubernetes lore.",
+  "id": "kubernetes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+  "kind": "source-note",
+  "surface": "Duration-aware bin-packing",
+  "type": "Method",
+  "quote": "Duration-aware bin-packing replaces Kubernetes lore.",
+  "id": "duration-aware-bin-packing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+  "kind": "source-note",
+  "surface": "p50",
+  "type": "Metric",
+  "quote": "Lambda SnapStart reports around 3ms at p50",
+  "id": "p50",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-think-again-or-think-longer-selective-verification-for-budget-aware-reasoning",
   "kind": "source-note",
   "surface": "SeVRA",
@@ -137653,6 +137761,114 @@
   "quote": "extrapolates the 166-page paper to about 132,800 person-hours by hand",
   "id": "166-page-paper",
   "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+  "kind": "evergreen",
+  "surface": "warm pool",
+  "type": "Concept",
+  "quote": "The warm pool works as a fingerprint cache, not a flat pool.",
+  "id": "warm-pools",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+  "kind": "evergreen",
+  "surface": "cold path",
+  "type": "Concept",
+  "quote": "a burst that outgrows the pool falls through to the cold path",
+  "id": "cold-path",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+  "kind": "evergreen",
+  "surface": "fingerprint cache",
+  "type": "Concept",
+  "quote": "The warm pool works as a fingerprint cache, not a flat pool.",
+  "id": "fingerprint-cache",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+  "kind": "evergreen",
+  "surface": "flat pool",
+  "type": "Concept",
+  "quote": "The warm pool works as a fingerprint cache, not a flat pool.",
+  "id": "flat-pool",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+  "kind": "evergreen",
+  "surface": "Firecracker",
+  "type": "Tool",
+  "quote": "a Firecracker microVM cold boot lands around 110-200ms at the median (p99 past 300ms)",
+  "id": "firecracker",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+  "kind": "evergreen",
+  "surface": "Lambda SnapStart",
+  "type": "Tool",
+  "quote": "with Lambda SnapStart reporting roughly 3ms at p50",
+  "id": "lambda-snapstart",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+  "kind": "evergreen",
+  "surface": "median",
+  "type": "Metric",
+  "quote": "a Firecracker microVM cold boot lands around 110-200ms at the median (p99 past 300ms)",
+  "id": "median",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+  "kind": "evergreen",
+  "surface": "p50",
+  "type": "Metric",
+  "quote": "with Lambda SnapStart reporting roughly 3ms at p50",
+  "id": "p50",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+  "kind": "evergreen",
+  "surface": "snapshot-restore",
+  "type": "Method",
+  "quote": "the honest fix is snapshot-restore or tolerating the cold path",
+  "id": "snapshot-restore",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+  "kind": "evergreen",
+  "surface": "burst-failure mode",
+  "type": "Concept",
+  "quote": "The burst-failure mode adds the missing layer",
+  "id": "burst-failure-mode",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+  "kind": "evergreen",
+  "surface": "environment fingerprint",
+  "type": "Concept",
+  "quote": "which means keying the cache by environment fingerprint",
+  "id": "environment-fingerprint",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+  "kind": "evergreen",
+  "surface": "drain rate",
+  "type": "Metric",
+  "quote": "Measure the burst shape and the pool's drain rate",
+  "id": "drain-rate",
+  "how": "new"
  },
  {
   "note": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity",

@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "141b2db6fc26e119",
+ "extracted_at": "2026-12-22T21:15:41-05:00",
+ "prompt_tokens": 2090,
+ "completion_tokens": 4900,
+ "reasoning_tokens": 3900,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 111.1,
+ "completion_tokens_all": 4900,
+ "entities": [
+  {
+   "name": "warm pools",
+   "type": "Concept",
+   "quote": "warm pools buy the fast end at the cost of idle memory"
+  },
+  {
+   "name": "Snapshot restore",
+   "type": "Method",
+   "quote": "Cold starts are solved by snapshot restore (single-digit milliseconds) over cold boot (tens of seconds)"
+  },
+  {
+   "name": "Cold boot",
+   "type": "Concept",
+   "quote": "Cold boot is 110-200ms median, p99 past 300ms; a realistic cold environment is tens of seconds."
+  },
+  {
+   "name": "Copy-on-write",
+   "type": "Method",
+   "quote": "Copy-on-write layering is the filesystem answer."
+  },
+  {
+   "name": "OverlayFS",
+   "type": "Tool",
+   "quote": "OverlayFS is the workhorse"
+  },
+  {
+   "name": "Firecracker",
+   "type": "Tool",
+   "quote": "A Firecracker microVM cold boot lands around 110-200ms at the median"
+  },
+  {
+   "name": "Lambda SnapStart",
+   "type": "Tool",
+   "quote": "Lambda SnapStart reports around 3ms at p50"
+  },
+  {
+   "name": "Daytona",
+   "type": "Tool",
+   "quote": "Filesystem-only snapshots (Daytona's model) restore files instantly"
+  },
+  {
+   "name": "E2B",
+   "type": "Tool",
+   "quote": "Memory-plus-filesystem snapshots (E2B, Modal, Together) restore running processes"
+  },
+  {
+   "name": "Kubernetes",
+   "type": "Tool",
+   "quote": "Duration-aware bin-packing replaces Kubernetes lore."
+  },
+  {
+   "name": "Duration-aware bin-packing",
+   "type": "Method",
+   "quote": "Duration-aware bin-packing replaces Kubernetes lore."
+  },
+  {
+   "name": "p50",
+   "type": "Metric",
+   "quote": "Lambda SnapStart reports around 3ms at p50"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Snapshot restore",
+   "relation": "improves_on",
+   "target": "Cold boot",
+   "quote": "Cold starts are solved by snapshot restore (single-digit milliseconds) over cold boot (tens of seconds)",
+   "verifier": "supported",
+   "verifier_reason": "Snapshot restore is explicitly preferred over cold boot, with much faster timing."
+  },
+  {
+   "source": "Copy-on-write",
+   "relation": "uses",
+   "target": "OverlayFS",
+   "quote": "Copy-on-write layering is the filesystem answer. A read-only base image holds the OS, toolchain, and dependency tree; each sandbox gets a thin writable overlay capturing only what that task changes. OverlayFS is the workhorse",
+   "verifier": "supported",
+   "verifier_reason": "Copy-on-write layering is described as using OverlayFS as the workhorse.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Daytona",
+   "relation": "contrasts_with",
+   "target": "E2B",
+   "quote": "Filesystem-only snapshots (Daytona's model) restore files instantly but rebuild process state - the language server re-indexes, the REPL restarts. Memory-plus-filesystem snapshots (E2B, Modal, Together) restore running processes",
+   "verifier": "supported",
+   "verifier_reason": "Daytona's filesystem-only snapshots are set against E2B's memory-plus-filesystem snapshots."
+  },
+  {
+   "source": "Duration-aware bin-packing",
+   "relation": "contrasts_with",
+   "target": "Kubernetes",
+   "quote": "Duration-aware bin-packing replaces Kubernetes lore.",
+   "verifier": "supported",
+   "verifier_reason": "Duration-aware bin-packing is said to replace Kubernetes lore, an alternative."
+  },
+  {
+   "source": "Lambda SnapStart",
+   "relation": "measured_by",
+   "target": "p50",
+   "quote": "Lambda SnapStart reports around 3ms at p50",
+   "verifier": "supported",
+   "verifier_reason": "Lambda SnapStart reports around 3ms at p50, a reported metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "warm pools",
+   "relation": "uses",
+   "target": "Snapshot restore",
+   "quote": "Cold starts are solved by snapshot restore (single-digit milliseconds) over cold boot (tens of seconds), three orders of magnitude apart, and warm pools buy the fast end at the cost of idle memory",
+   "verifier": "co_mention",
+   "verifier_reason": "Warm pools buy the fast end, but quote does not say they use snapshot restore."
+  }
+ ]
+}

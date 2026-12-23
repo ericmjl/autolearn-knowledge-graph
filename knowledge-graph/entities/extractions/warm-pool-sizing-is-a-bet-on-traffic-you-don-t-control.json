@@ -1,0 +1,128 @@
+{
+ "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "121eaafc54e2d2c1",
+ "extracted_at": "2026-12-22T21:19:27-05:00",
+ "prompt_tokens": 1523,
+ "completion_tokens": 4490,
+ "reasoning_tokens": 3607,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 333.9,
+ "completion_tokens_all": 16490,
+ "entities": [
+  {
+   "name": "warm pool",
+   "type": "Concept",
+   "quote": "The warm pool works as a fingerprint cache, not a flat pool."
+  },
+  {
+   "name": "cold path",
+   "type": "Concept",
+   "quote": "a burst that outgrows the pool falls through to the cold path"
+  },
+  {
+   "name": "fingerprint cache",
+   "type": "Concept",
+   "quote": "The warm pool works as a fingerprint cache, not a flat pool."
+  },
+  {
+   "name": "flat pool",
+   "type": "Concept",
+   "quote": "The warm pool works as a fingerprint cache, not a flat pool."
+  },
+  {
+   "name": "Firecracker",
+   "type": "Tool",
+   "quote": "a Firecracker microVM cold boot lands around 110-200ms at the median (p99 past 300ms)"
+  },
+  {
+   "name": "Lambda SnapStart",
+   "type": "Tool",
+   "quote": "with Lambda SnapStart reporting roughly 3ms at p50"
+  },
+  {
+   "name": "median",
+   "type": "Metric",
+   "quote": "a Firecracker microVM cold boot lands around 110-200ms at the median (p99 past 300ms)"
+  },
+  {
+   "name": "p50",
+   "type": "Metric",
+   "quote": "with Lambda SnapStart reporting roughly 3ms at p50"
+  },
+  {
+   "name": "snapshot-restore",
+   "type": "Method",
+   "quote": "the honest fix is snapshot-restore or tolerating the cold path"
+  },
+  {
+   "name": "burst-failure mode",
+   "type": "Concept",
+   "quote": "The burst-failure mode adds the missing layer"
+  },
+  {
+   "name": "environment fingerprint",
+   "type": "Concept",
+   "quote": "which means keying the cache by environment fingerprint"
+  },
+  {
+   "name": "drain rate",
+   "type": "Metric",
+   "quote": "Measure the burst shape and the pool's drain rate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Firecracker",
+   "relation": "measured_by",
+   "target": "median",
+   "quote": "a Firecracker microVM cold boot lands around 110-200ms at the median (p99 past 300ms)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Firecracker cold boot timing at the median."
+  },
+  {
+   "source": "Lambda SnapStart",
+   "relation": "measured_by",
+   "target": "p50",
+   "quote": "with Lambda SnapStart reporting roughly 3ms at p50",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Lambda SnapStart reports roughly 3ms at p50."
+  },
+  {
+   "source": "Firecracker",
+   "relation": "contrasts_with",
+   "target": "Lambda SnapStart",
+   "quote": "a Firecracker microVM cold boot lands around 110-200ms at the median (p99 past 300ms), a realistic cold environment is tens of seconds, and a memory-snapshot restore lands in single-digit milliseconds, with Lambda SnapStart reporting roughly 3ms at p50",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Firecracker cold boot with Lambda SnapStart snapshot restore."
+  },
+  {
+   "source": "warm pool",
+   "relation": "contrasts_with",
+   "target": "flat pool",
+   "quote": "The warm pool works as a fingerprint cache, not a flat pool.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts warm pool with flat pool."
+  },
+  {
+   "source": "snapshot-restore",
+   "relation": "contrasts_with",
+   "target": "cold path",
+   "quote": "the honest fix is snapshot-restore or tolerating the cold path",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets snapshot-restore against tolerating the cold path."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}
