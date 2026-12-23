@@ -1,0 +1,287 @@
+{
+ "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "a0c142b165952789",
+ "extracted_at": "2026-12-23T11:22:57-05:00",
+ "seconds": 570.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 12185,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA",
+   "type": "Paper",
+   "quote": "Notes on: Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA"
+  },
+  {
+   "name": "Regime-Conditional Retrieval",
+   "type": "Concept",
+   "quote": "Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA"
+  },
+  {
+   "name": "Transferable Router",
+   "type": "Method",
+   "quote": "Theory and a Transferable Router for Two-Hop QA"
+  },
+  {
+   "name": "Two-Hop QA",
+   "type": "Dataset",
+   "quote": "Transferable Router for Two-Hop QA"
+  },
+  {
+   "name": "Regime-conditional retrieval theory",
+   "type": "Concept",
+   "quote": "Regime-conditional retrieval theory shows that two-hop QA queries split into two regimes"
+  },
+  {
+   "name": "Q-dominant queries",
+   "type": "Concept",
+   "quote": "Q-dominant queries (where the hop-2 target entity is named in the question) benefit from question-only retrieval"
+  },
+  {
+   "name": "B-dominant queries",
+   "type": "Concept",
+   "quote": "B-dominant queries (where the bridge passage names the hop-2 entity) benefit from fusing a relation-bearing sentence sentence into the retrieval score"
+  },
+  {
+   "name": "RegimeRouter",
+   "type": "Tool",
+   "quote": "RegimeRouter is a five-feature, CPU-only binary router trained on 2WikiMultiHopQA"
+  },
+  {
+   "name": "2WikiMultiHopQA",
+   "type": "Dataset",
+   "quote": "trained on 2WikiMultiHopQA"
+  },
+  {
+   "name": "MuSiQue",
+   "type": "Dataset",
+   "quote": "+5.3 pp zero-shot on MuSiQue"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "+1.1 pp (non-significant) on HotpotQA"
+  },
+  {
+   "name": "R@5",
+   "type": "Metric",
+   "quote": "+5.6 pp R@5 in-domain"
+  },
+  {
+   "name": "fixed conservative alpha=0.25 deployment rule",
+   "type": "Concept",
+   "quote": "A fixed conservative alpha=0.25 deployment rule, rather than a P-weighted adaptive value"
+  },
+  {
+   "name": "P-weighted adaptive value",
+   "type": "Concept",
+   "quote": "A fixed conservative alpha=0.25 deployment rule, rather than a P-weighted adaptive value"
+  },
+  {
+   "name": "Q-dominant",
+   "type": "Concept",
+   "quote": "Whether the hop-2 target entity is explicitly named in the question (Q-dominant, P1=True) or only in the bridge passage (B-dominant, P1=False, P2=True)"
+  },
+  {
+   "name": "B-dominant",
+   "type": "Concept",
+   "quote": "Whether the hop-2 target entity is explicitly named in the question (Q-dominant, P1=True) or only in the bridge passage (B-dominant, P1=False, P2=True)"
+  },
+  {
+   "name": "per-query AUC",
+   "type": "Metric",
+   "quote": "Per-query AUC is a monotone function of the cosine separation margin."
+  },
+  {
+   "name": "cosine separation margin",
+   "type": "Concept",
+   "quote": "Per-query AUC is a monotone function of the cosine separation margin."
+  },
+  {
+   "name": "relation-bearing sentence",
+   "type": "Concept",
+   "quote": "The bridge advantage comes from the relation-bearing sentence, not the entity name."
+  },
+  {
+   "name": "entity name",
+   "type": "Concept",
+   "quote": "The bridge advantage comes from the relation-bearing sentence, not the entity name."
+  },
+  {
+   "name": "fixed conservative alpha",
+   "type": "Concept",
+   "quote": "A fixed conservative alpha is more robust than an adaptive rule."
+  },
+  {
+   "name": "adaptive rule",
+   "type": "Method",
+   "quote": "A fixed conservative alpha is more robust than an adaptive rule."
+  },
+  {
+   "name": "routing accuracy",
+   "type": "Metric",
+   "quote": "Routing accuracy, not sentence extraction, is the bottleneck."
+  },
+  {
+   "name": "sentence extraction",
+   "type": "Method",
+   "quote": "Routing accuracy, not sentence extraction, is the bottleneck."
+  },
+  {
+   "name": "Aggregate statistics",
+   "type": "Concept",
+   "quote": "Aggregate statistics reverse the per-regime law."
+  },
+  {
+   "name": "Comparison queries",
+   "type": "Concept",
+   "quote": "Comparison queries dominate aggregate retrieval metrics (+0.650 delta)"
+  },
+  {
+   "name": "aggregate retrieval metrics",
+   "type": "Metric",
+   "quote": "Comparison queries dominate aggregate retrieval metrics (+0.650 delta)"
+  },
+  {
+   "name": "B-dominant regime",
+   "type": "Concept",
+   "quote": "masking the B-dominant regime where the bridge outperforms the question"
+  },
+  {
+   "name": "bridge",
+   "type": "Concept",
+   "quote": "where the bridge outperforms the question"
+  },
+  {
+   "name": "question",
+   "type": "Concept",
+   "quote": "where the bridge outperforms the question"
+  },
+  {
+   "name": "type- or predicate-stratified analysis",
+   "type": "Method",
+   "quote": "type- or predicate-stratified analysis is required"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Q-dominant queries",
+   "relation": "contrasts_with",
+   "target": "B-dominant queries",
+   "quote": "Q-dominant queries (where the hop-2 target entity is named in the question) benefit from question-only retrieval, while B-dominant queries (where the bridge passage names the hop-2 entity)",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Q-dominant and B-dominant regimes against each other with \"while\"."
+  },
+  {
+   "source": "RegimeRouter",
+   "relation": "uses",
+   "target": "2WikiMultiHopQA",
+   "quote": "RegimeRouter is a five-feature, CPU-only binary router trained on 2WikiMultiHopQA",
+   "verifier": "supported",
+   "verifier_reason": "Quote states RegimeRouter is trained on 2WikiMultiHopQA.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RegimeRouter",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "quote": "RegimeRouter is a five-feature, CPU-only binary router trained on 2WikiMultiHopQA that routes between these strategies with no oracle labels and no LLM at query time, achieving +5.6 pp R@5 in-domain, +5.3 pp zero-shot on MuSiQue",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports zero-shot performance on MuSiQue."
+  },
+  {
+   "source": "RegimeRouter",
+   "relation": "measured_by",
+   "target": "R@5",
+   "quote": "RegimeRouter is a five-feature, CPU-only binary router trained on 2WikiMultiHopQA that routes between these strategies with no oracle labels and no LLM at query time, achieving +5.6 pp R@5 in-domain",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports R@5 in-domain performance."
+  },
+  {
+   "source": "fixed conservative alpha=0.25 deployment rule",
+   "relation": "contrasts_with",
+   "target": "P-weighted adaptive value",
+   "quote": "A fixed conservative alpha=0.25 deployment rule, rather than a P-weighted adaptive value, is what keeps the router robust zero-shot.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts fixed rule with P-weighted adaptive value."
+  },
+  {
+   "source": "Q-dominant",
+   "relation": "part_of",
+   "target": "Two-Hop QA",
+   "quote": "Two-hop QA splits into Q-dominant and B-dominant regimes.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Two-hop QA splits into Q-dominant and B-dominant regimes."
+  },
+  {
+   "source": "B-dominant",
+   "relation": "part_of",
+   "target": "Two-Hop QA",
+   "quote": "Two-hop QA splits into Q-dominant and B-dominant regimes.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Two-hop QA splits into Q-dominant and B-dominant regimes."
+  },
+  {
+   "source": "Q-dominant",
+   "relation": "contrasts_with",
+   "target": "B-dominant",
+   "quote": "Whether the hop-2 target entity is explicitly named in the question (Q-dominant, P1=True) or only in the bridge passage (B-dominant, P1=False, P2=True)",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents Q-dominant and B-dominant as alternatives."
+  },
+  {
+   "source": "per-query AUC",
+   "relation": "depends_on",
+   "target": "cosine separation margin",
+   "quote": "Per-query AUC is a monotone function of the cosine separation margin.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says per-query AUC is a monotone function of the margin."
+  },
+  {
+   "source": "relation-bearing sentence",
+   "relation": "contrasts_with",
+   "target": "entity name",
+   "quote": "The bridge advantage comes from the relation-bearing sentence, not the entity name.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts relation-bearing sentence with entity name."
+  },
+  {
+   "source": "fixed conservative alpha",
+   "relation": "improves_on",
+   "target": "adaptive rule",
+   "quote": "A fixed conservative alpha is more robust than an adaptive rule.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says fixed conservative alpha is more robust than adaptive rule."
+  },
+  {
+   "source": "routing accuracy",
+   "relation": "contrasts_with",
+   "target": "sentence extraction",
+   "quote": "Routing accuracy, not sentence extraction, is the bottleneck.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts routing accuracy with sentence extraction."
+  },
+  {
+   "source": "bridge",
+   "relation": "improves_on",
+   "target": "question",
+   "quote": "where the bridge outperforms the question",
+   "verifier": "supported",
+   "verifier_reason": "Quote says bridge outperforms question."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 33,
+  "relations": 13
+ },
+ "rejected_by_verifier": []
+}

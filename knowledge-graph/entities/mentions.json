@@ -4956,7 +4956,7 @@
   "type": "Method",
   "quote": "The new mechanism is per-thread tracking: one budget tracker per active thread, rolled up into a session total",
   "id": "per-thread-tracking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
@@ -4965,7 +4965,7 @@
   "type": "Tool",
   "quote": "The new mechanism is per-thread tracking: one budget tracker per active thread, rolled up into a session total",
   "id": "budget-tracker",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
@@ -4974,7 +4974,7 @@
   "type": "Organization",
   "quote": "In the EngineersOfAI lesson, a coordinator spawning three subagents with 15-20 tool calls each spends four context windows, not one",
   "id": "engineersofai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
@@ -4992,7 +4992,7 @@
   "type": "Concept",
   "quote": "the ceiling is the authoritative contract, and per-thread ledgers are the instrument that proves the contract holds",
   "id": "authoritative-contract",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
@@ -5001,7 +5001,7 @@
   "type": "Method",
   "quote": "the ceiling is the authoritative contract, and per-thread ledgers are the instrument that proves the contract holds",
   "id": "per-thread-ledgers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
@@ -5010,7 +5010,7 @@
   "type": "Concept",
   "quote": "A shared per-task ceiling does not hold on its own once a coordinator delegates",
   "id": "shared-per-task-ceiling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
@@ -56967,7 +56967,7 @@
   "type": "Concept",
   "quote": "each subagent has its own context window, cache lineage and cost profile",
   "id": "cache-lineage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
@@ -56994,7 +56994,7 @@
   "type": "Concept",
   "quote": "Cache_read_input_tokens of zero is the bug signal.",
   "id": "cache_read_input_tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
@@ -57012,7 +57012,7 @@
   "type": "Concept",
   "quote": "Fan-out requests cannot read a cache that is not written yet.",
   "id": "fan-out-requests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
@@ -57021,7 +57021,7 @@
   "type": "Concept",
   "quote": "Silent cache misses cost real money with no error.",
   "id": "silent-cache-misses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
@@ -93616,6 +93616,285 @@
   "quote": "At 5% false alarms, the extreme tail no longer sets the threshold, and a new threshold won back 96% or more in every run with an output loss.",
   "id": "new-threshold",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA",
+  "type": "Paper",
+  "quote": "Notes on: Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA",
+  "id": "regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "Regime-Conditional Retrieval",
+  "type": "Concept",
+  "quote": "Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA",
+  "id": "regime-conditional-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "Transferable Router",
+  "type": "Method",
+  "quote": "Theory and a Transferable Router for Two-Hop QA",
+  "id": "transferable-router",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "Two-Hop QA",
+  "type": "Dataset",
+  "quote": "Transferable Router for Two-Hop QA",
+  "id": "two-hop-qa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "Regime-conditional retrieval theory",
+  "type": "Concept",
+  "quote": "Regime-conditional retrieval theory shows that two-hop QA queries split into two regimes",
+  "id": "regime-conditional-retrieval-theory",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "Q-dominant queries",
+  "type": "Concept",
+  "quote": "Q-dominant queries (where the hop-2 target entity is named in the question) benefit from question-only retrieval",
+  "id": "q-dominant-queries",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "B-dominant queries",
+  "type": "Concept",
+  "quote": "B-dominant queries (where the bridge passage names the hop-2 entity) benefit from fusing a relation-bearing sentence sentence into the retrieval score",
+  "id": "b-dominant-queries",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "RegimeRouter",
+  "type": "Tool",
+  "quote": "RegimeRouter is a five-feature, CPU-only binary router trained on 2WikiMultiHopQA",
+  "id": "regimerouter",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "2WikiMultiHopQA",
+  "type": "Dataset",
+  "quote": "trained on 2WikiMultiHopQA",
+  "id": "2wikimultihopqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "MuSiQue",
+  "type": "Dataset",
+  "quote": "+5.3 pp zero-shot on MuSiQue",
+  "id": "musique",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "+1.1 pp (non-significant) on HotpotQA",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "R@5",
+  "type": "Metric",
+  "quote": "+5.6 pp R@5 in-domain",
+  "id": "r-5",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "fixed conservative alpha=0.25 deployment rule",
+  "type": "Concept",
+  "quote": "A fixed conservative alpha=0.25 deployment rule, rather than a P-weighted adaptive value",
+  "id": "fixed-conservative-alpha-0.25-deployment-rule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "P-weighted adaptive value",
+  "type": "Concept",
+  "quote": "A fixed conservative alpha=0.25 deployment rule, rather than a P-weighted adaptive value",
+  "id": "p-weighted-adaptive-value",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "Q-dominant",
+  "type": "Concept",
+  "quote": "Whether the hop-2 target entity is explicitly named in the question (Q-dominant, P1=True) or only in the bridge passage (B-dominant, P1=False, P2=True)",
+  "id": "q-dominant",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "B-dominant",
+  "type": "Concept",
+  "quote": "Whether the hop-2 target entity is explicitly named in the question (Q-dominant, P1=True) or only in the bridge passage (B-dominant, P1=False, P2=True)",
+  "id": "b-dominant",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "per-query AUC",
+  "type": "Metric",
+  "quote": "Per-query AUC is a monotone function of the cosine separation margin.",
+  "id": "per-query-auc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "cosine separation margin",
+  "type": "Concept",
+  "quote": "Per-query AUC is a monotone function of the cosine separation margin.",
+  "id": "cosine-separation-margin",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "relation-bearing sentence",
+  "type": "Concept",
+  "quote": "The bridge advantage comes from the relation-bearing sentence, not the entity name.",
+  "id": "relation-bearing-sentence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "entity name",
+  "type": "Concept",
+  "quote": "The bridge advantage comes from the relation-bearing sentence, not the entity name.",
+  "id": "entity-name",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "fixed conservative alpha",
+  "type": "Concept",
+  "quote": "A fixed conservative alpha is more robust than an adaptive rule.",
+  "id": "fixed-conservative-alpha",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "adaptive rule",
+  "type": "Method",
+  "quote": "A fixed conservative alpha is more robust than an adaptive rule.",
+  "id": "adaptive-rule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "routing accuracy",
+  "type": "Metric",
+  "quote": "Routing accuracy, not sentence extraction, is the bottleneck.",
+  "id": "routing-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "sentence extraction",
+  "type": "Method",
+  "quote": "Routing accuracy, not sentence extraction, is the bottleneck.",
+  "id": "sentence-extraction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "Aggregate statistics",
+  "type": "Concept",
+  "quote": "Aggregate statistics reverse the per-regime law.",
+  "id": "aggregate-statistics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "Comparison queries",
+  "type": "Concept",
+  "quote": "Comparison queries dominate aggregate retrieval metrics (+0.650 delta)",
+  "id": "comparison-queries",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "aggregate retrieval metrics",
+  "type": "Metric",
+  "quote": "Comparison queries dominate aggregate retrieval metrics (+0.650 delta)",
+  "id": "aggregate-retrieval-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "B-dominant regime",
+  "type": "Concept",
+  "quote": "masking the B-dominant regime where the bridge outperforms the question",
+  "id": "b-dominant-regime",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "bridge",
+  "type": "Concept",
+  "quote": "where the bridge outperforms the question",
+  "id": "bridge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "question",
+  "type": "Concept",
+  "quote": "where the bridge outperforms the question",
+  "id": "question",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+  "kind": "source-note",
+  "surface": "type- or predicate-stratified analysis",
+  "type": "Method",
+  "quote": "type- or predicate-stratified analysis is required",
+  "id": "type--or-predicate-stratified-analysis",
+  "how": "new"
  },
  {
   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
@@ -134502,6 +134781,96 @@
   "type": "Concept",
   "quote": "decontamination lives on both sides",
   "id": "decontamination",
+  "how": "alias"
+ },
+ {
+  "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+  "kind": "evergreen",
+  "surface": "surface text",
+  "type": "Concept",
+  "quote": "a cheap router over surface text can route each query instead of re-encoding the bridge for every one",
+  "id": "surface-text",
+  "how": "new"
+ },
+ {
+  "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+  "kind": "evergreen",
+  "surface": "five-feature logistic regression",
+  "type": "Method",
+  "quote": "that router is a five-feature logistic regression over comparison words, yes/no openers, question entity count, novel bridge entities and the relation-sentence fraction",
+  "id": "five-feature-logistic-regression",
+  "how": "new"
+ },
+ {
+  "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+  "kind": "evergreen",
+  "surface": "2Wiki",
+  "type": "Dataset",
+  "quote": "On 2Wiki that improves R@5 by 5.6 pp (p<0.001)",
+  "id": "2wiki",
+  "how": "new"
+ },
+ {
+  "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+  "kind": "evergreen",
+  "surface": "MuSiQue",
+  "type": "Dataset",
+  "quote": "on MuSiQue zero-shot by 5.3 pp (p=0.002)",
+  "id": "musique",
+  "how": "alias"
+ },
+ {
+  "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+  "kind": "evergreen",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "on HotpotQA, near-ceiling and Q-dominant, by 1.1 pp (p=0.143)",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+  "kind": "evergreen",
+  "surface": "R@5",
+  "type": "Metric",
+  "quote": "improves R@5 by 5.6 pp",
+  "id": "r-5",
+  "how": "alias"
+ },
+ {
+  "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+  "kind": "evergreen",
+  "surface": "frozen rule",
+  "type": "Concept",
+  "quote": "so the frozen rule is the robust zero-shot choice",
+  "id": "frozen-rule",
+  "how": "new"
+ },
+ {
+  "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+  "kind": "evergreen",
+  "surface": "adaptive alpha",
+  "type": "Concept",
+  "quote": "the adaptive alpha that helps in-domain (+6.6 pp) degrades MuSiQue to +2.6 pp",
+  "id": "adaptive-alpha",
+  "how": "new"
+ },
+ {
+  "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+  "kind": "evergreen",
+  "surface": "oracle router",
+  "type": "Concept",
+  "quote": "The gap to the oracle router is 4.6 pp of routing accuracy",
+  "id": "oracle-router",
+  "how": "new"
+ },
+ {
+  "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+  "kind": "evergreen",
+  "surface": "sufficiency-gate",
+  "type": "Concept",
+  "quote": "This extends the sufficiency-gate evergreen",
+  "id": "sufficiency-gates",
   "how": "alias"
  },
  {

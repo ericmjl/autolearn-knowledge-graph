@@ -1,0 +1,118 @@
+{
+ "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+ "verifier_version": "v2",
+ "candidates": 13,
+ "prompt_tokens": 1425,
+ "completion_tokens": 1464,
+ "reasoning_tokens": 964,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.8,
+ "completion_tokens_all": 1464,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Q-dominant queries",
+   "relation": "contrasts_with",
+   "target": "B-dominant queries",
+   "verdict": "supported",
+   "reason": "Quote sets Q-dominant and B-dominant regimes against each other with \"while\"."
+  },
+  {
+   "id": 1,
+   "source": "RegimeRouter",
+   "relation": "uses",
+   "target": "2WikiMultiHopQA",
+   "verdict": "supported",
+   "reason": "Quote states RegimeRouter is trained on 2WikiMultiHopQA."
+  },
+  {
+   "id": 2,
+   "source": "RegimeRouter",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Quote reports zero-shot performance on MuSiQue."
+  },
+  {
+   "id": 3,
+   "source": "RegimeRouter",
+   "relation": "measured_by",
+   "target": "R@5",
+   "verdict": "supported",
+   "reason": "Quote reports R@5 in-domain performance."
+  },
+  {
+   "id": 4,
+   "source": "fixed conservative alpha=0.25 deployment rule",
+   "relation": "contrasts_with",
+   "target": "P-weighted adaptive value",
+   "verdict": "supported",
+   "reason": "Quote contrasts fixed rule with P-weighted adaptive value."
+  },
+  {
+   "id": 5,
+   "source": "Q-dominant",
+   "relation": "part_of",
+   "target": "Two-Hop QA",
+   "verdict": "supported",
+   "reason": "Quote says Two-hop QA splits into Q-dominant and B-dominant regimes."
+  },
+  {
+   "id": 6,
+   "source": "B-dominant",
+   "relation": "part_of",
+   "target": "Two-Hop QA",
+   "verdict": "supported",
+   "reason": "Quote says Two-hop QA splits into Q-dominant and B-dominant regimes."
+  },
+  {
+   "id": 7,
+   "source": "Q-dominant",
+   "relation": "contrasts_with",
+   "target": "B-dominant",
+   "verdict": "supported",
+   "reason": "Quote presents Q-dominant and B-dominant as alternatives."
+  },
+  {
+   "id": 8,
+   "source": "per-query AUC",
+   "relation": "depends_on",
+   "target": "cosine separation margin",
+   "verdict": "supported",
+   "reason": "Quote says per-query AUC is a monotone function of the margin."
+  },
+  {
+   "id": 9,
+   "source": "relation-bearing sentence",
+   "relation": "contrasts_with",
+   "target": "entity name",
+   "verdict": "supported",
+   "reason": "Quote contrasts relation-bearing sentence with entity name."
+  },
+  {
+   "id": 10,
+   "source": "fixed conservative alpha",
+   "relation": "improves_on",
+   "target": "adaptive rule",
+   "verdict": "supported",
+   "reason": "Quote says fixed conservative alpha is more robust than adaptive rule."
+  },
+  {
+   "id": 11,
+   "source": "routing accuracy",
+   "relation": "contrasts_with",
+   "target": "sentence extraction",
+   "verdict": "supported",
+   "reason": "Quote contrasts routing accuracy with sentence extraction."
+  },
+  {
+   "id": 12,
+   "source": "bridge",
+   "relation": "improves_on",
+   "target": "question",
+   "verdict": "supported",
+   "reason": "Quote says bridge outperforms question."
+  }
+ ]
+}

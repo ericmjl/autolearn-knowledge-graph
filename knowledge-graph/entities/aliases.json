@@ -56895,6 +56895,204 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa": {
+   "name": "Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regime-conditional-retrieval": {
+   "name": "Regime-Conditional Retrieval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transferable-router": {
+   "name": "Transferable Router",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-hop-qa": {
+   "name": "Two-Hop QA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regime-conditional-retrieval-theory": {
+   "name": "Regime-conditional retrieval theory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "q-dominant-queries": {
+   "name": "Q-dominant queries",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "b-dominant-queries": {
+   "name": "B-dominant queries",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regimerouter": {
+   "name": "RegimeRouter",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "r-5": {
+   "name": "R@5",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-conservative-alpha-0.25-deployment-rule": {
+   "name": "fixed conservative alpha=0.25 deployment rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "p-weighted-adaptive-value": {
+   "name": "P-weighted adaptive value",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "q-dominant": {
+   "name": "Q-dominant",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "b-dominant": {
+   "name": "B-dominant",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-query-auc": {
+   "name": "per-query AUC",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cosine-separation-margin": {
+   "name": "cosine separation margin",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "relation-bearing-sentence": {
+   "name": "relation-bearing sentence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "entity-name": {
+   "name": "entity name",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-conservative-alpha": {
+   "name": "fixed conservative alpha",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-rule": {
+   "name": "adaptive rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sentence-extraction": {
+   "name": "sentence extraction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggregate-statistics": {
+   "name": "Aggregate statistics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "comparison-queries": {
+   "name": "Comparison queries",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggregate-retrieval-metrics": {
+   "name": "aggregate retrieval metrics",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "b-dominant-regime": {
+   "name": "B-dominant regime",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bridge": {
+   "name": "bridge",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "question": {
+   "name": "question",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "type--or-predicate-stratified-analysis": {
+   "name": "type- or predicate-stratified analysis",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "surface-text": {
+   "name": "surface text",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "five-feature-logistic-regression": {
+   "name": "five-feature logistic regression",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "2wiki": {
+   "name": "2Wiki",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-rule": {
+   "name": "frozen rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-alpha": {
+   "name": "adaptive alpha",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "oracle-router": {
+   "name": "oracle router",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -86700,6 +86898,196 @@
    "string": 0.759,
    "cosine": 0.864,
    "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Two-Hop QA",
+   "b": "Multi-Hop QA",
+   "b_id": "multi-hop-qa",
+   "string": 0.727,
+   "cosine": 0.902,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Regime-conditional retrieval theory",
+   "b": "Regime-Conditional Retrieval",
+   "b_id": "regime-conditional-retrieval",
+   "string": 0.889,
+   "cosine": 0.932,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "B-dominant queries",
+   "b": "Q-dominant queries",
+   "b_id": "q-dominant-queries",
+   "string": 0.941,
+   "cosine": 0.851,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "R@5",
+   "b": "R@4",
+   "b_id": "r-4",
+   "string": 0.667,
+   "cosine": 0.884,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Q-dominant",
+   "b": "Q-dominant queries",
+   "b_id": "q-dominant-queries",
+   "string": 0.741,
+   "cosine": 0.902,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "B-dominant",
+   "b": "Q-dominant",
+   "b_id": "q-dominant",
+   "string": 0.9,
+   "cosine": 0.815,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-query AUC",
+   "b": "per-query cost",
+   "b_id": "per-query-cost",
+   "string": 0.815,
+   "cosine": 0.807,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fixed conservative alpha",
+   "b": "fixed alpha",
+   "b_id": "fixed-alpha",
+   "string": 0.667,
+   "cosine": 0.904,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adaptive rule",
+   "b": "adaptive RAG",
+   "b_id": "adaptive-rag",
+   "string": 0.8,
+   "cosine": 0.792,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Aggregate statistics",
+   "b": "aggregate state",
+   "b_id": "aggregate-state",
+   "string": 0.824,
+   "cosine": 0.848,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Comparison queries",
+   "b": "comparison judge",
+   "b_id": "comparison-judge",
+   "string": 0.788,
+   "cosine": 0.813,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "aggregate retrieval metrics",
+   "b": "retrieval metrics",
+   "b_id": "retrieval-metrics",
+   "string": 0.762,
+   "cosine": 0.905,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "B-dominant regime",
+   "b": "B-dominant queries",
+   "b_id": "b-dominant-queries",
+   "string": 0.765,
+   "cosine": 0.803,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bridge",
+   "b": "Ridge",
+   "b_id": "ridge",
+   "string": 0.909,
+   "cosine": 0.67,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "question",
+   "b": "question type",
+   "b_id": "question-type",
+   "string": 0.762,
+   "cosine": 0.857,
+   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "five-feature logistic regression",
+   "b": "online logistic regression",
+   "b_id": "online-logistic-regression",
+   "string": 0.759,
+   "cosine": 0.774,
+   "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen rule",
+   "b": "frozen core",
+   "b_id": "frozen-core",
+   "string": 0.818,
+   "cosine": 0.771,
+   "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adaptive alpha",
+   "b": "adaptive RAG",
+   "b_id": "adaptive-rag",
+   "string": 0.769,
+   "cosine": 0.812,
+   "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "oracle router",
+   "b": "oracle rot",
+   "b_id": "oracle-rot",
+   "string": 0.87,
+   "cosine": 0.742,
+   "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

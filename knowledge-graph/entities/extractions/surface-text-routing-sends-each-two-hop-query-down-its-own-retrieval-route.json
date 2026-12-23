@@ -1,0 +1,96 @@
+{
+ "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f05bb53d809a049a",
+ "extracted_at": "2026-12-23T11:16:03-05:00",
+ "prompt_tokens": 1409,
+ "completion_tokens": 7056,
+ "reasoning_tokens": 6380,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 163.0,
+ "completion_tokens_all": 7056,
+ "entities": [
+  {
+   "name": "surface text",
+   "type": "Concept",
+   "quote": "a cheap router over surface text can route each query instead of re-encoding the bridge for every one"
+  },
+  {
+   "name": "five-feature logistic regression",
+   "type": "Method",
+   "quote": "that router is a five-feature logistic regression over comparison words, yes/no openers, question entity count, novel bridge entities and the relation-sentence fraction"
+  },
+  {
+   "name": "2Wiki",
+   "type": "Dataset",
+   "quote": "On 2Wiki that improves R@5 by 5.6 pp (p<0.001)"
+  },
+  {
+   "name": "MuSiQue",
+   "type": "Dataset",
+   "quote": "on MuSiQue zero-shot by 5.3 pp (p=0.002)"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "on HotpotQA, near-ceiling and Q-dominant, by 1.1 pp (p=0.143)"
+  },
+  {
+   "name": "R@5",
+   "type": "Metric",
+   "quote": "improves R@5 by 5.6 pp"
+  },
+  {
+   "name": "frozen rule",
+   "type": "Concept",
+   "quote": "so the frozen rule is the robust zero-shot choice"
+  },
+  {
+   "name": "adaptive alpha",
+   "type": "Concept",
+   "quote": "the adaptive alpha that helps in-domain (+6.6 pp) degrades MuSiQue to +2.6 pp"
+  },
+  {
+   "name": "oracle router",
+   "type": "Concept",
+   "quote": "The gap to the oracle router is 4.6 pp of routing accuracy"
+  },
+  {
+   "name": "sufficiency-gate",
+   "type": "Concept",
+   "quote": "This extends the sufficiency-gate evergreen"
+  }
+ ],
+ "relations": [
+  {
+   "source": "five-feature logistic regression",
+   "relation": "uses",
+   "target": "surface text",
+   "quote": "a cheap router over surface text can route each query instead of re-encoding the bridge for every one. In the regime-conditional-retrieval source, that router is a five-feature logistic regression",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the router (five-feature logistic regression) routes over surface text.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "frozen rule",
+   "relation": "contrasts_with",
+   "target": "adaptive alpha",
+   "quote": "the adaptive alpha that helps in-domain (+6.6 pp) degrades MuSiQue to +2.6 pp and HotpotQA to -0.2 pp, so the frozen rule is the robust zero-shot choice",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts adaptive alpha (degrades) with frozen rule (robust choice)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

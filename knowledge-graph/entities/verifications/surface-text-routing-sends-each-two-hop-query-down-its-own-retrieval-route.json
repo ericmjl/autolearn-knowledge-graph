@@ -1,0 +1,30 @@
+{
+ "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 941,
+ "completion_tokens": 293,
+ "reasoning_tokens": 199,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.8,
+ "completion_tokens_all": 293,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "five-feature logistic regression",
+   "relation": "uses",
+   "target": "surface text",
+   "verdict": "supported",
+   "reason": "Quote says the router (five-feature logistic regression) routes over surface text."
+  },
+  {
+   "id": 1,
+   "source": "frozen rule",
+   "relation": "contrasts_with",
+   "target": "adaptive alpha",
+   "verdict": "supported",
+   "reason": "Quote contrasts adaptive alpha (degrades) with frozen rule (robust choice)."
+  }
+ ]
+}
