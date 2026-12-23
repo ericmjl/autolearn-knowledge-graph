@@ -55923,6 +55923,48 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "monthly-re-score": {
+   "name": "monthly re-score",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "diverse-judges": {
+   "name": "diverse judges",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval.qa": {
+   "name": "eval.qa",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "event-driven-gate": {
+   "name": "event-driven gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alert-event": {
+   "name": "alert event",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-evaluator": {
+   "name": "human evaluator",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-validation-set": {
+   "name": "calibration validation set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -85118,6 +85160,56 @@
    "string": 0.821,
    "cosine": 0.815,
    "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "monthly re-score",
+   "b": "monthly refresh",
+   "b_id": "monthly-refresh",
+   "string": 0.774,
+   "cosine": 0.788,
+   "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "eval.qa",
+   "b": "evals",
+   "b_id": "evals",
+   "string": 0.727,
+   "cosine": 0.882,
+   "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "event-driven gate",
+   "b": "Event-driven handoffs",
+   "b_id": "event-driven-handoffs",
+   "string": 0.757,
+   "cosine": 0.752,
+   "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human evaluator",
+   "b": "Human Evaluation",
+   "b_id": "human-evaluation",
+   "string": 0.903,
+   "cosine": 0.886,
+   "note": "notes-on-llm-as-judge-calibration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibration validation set",
+   "b": "calibration set",
+   "b_id": "calibration-set",
+   "string": 0.732,
+   "cosine": 0.896,
+   "note": "notes-on-llm-as-judge-calibration",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

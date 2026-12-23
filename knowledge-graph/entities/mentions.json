@@ -36477,6 +36477,96 @@
   "how": "alias"
  },
  {
+  "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+  "kind": "evergreen",
+  "surface": "validation set",
+  "type": "Dataset",
+  "quote": "The mechanism is a 50-100 example validation set with gold-standard human ratings re-scored every month, tracked on Spearman correlation",
+  "id": "validation-set",
+  "how": "alias"
+ },
+ {
+  "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+  "kind": "evergreen",
+  "surface": "Spearman",
+  "type": "Metric",
+  "quote": "tracked on Spearman correlation",
+  "id": "spearman",
+  "how": "alias"
+ },
+ {
+  "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+  "kind": "evergreen",
+  "surface": "drift",
+  "type": "Concept",
+  "quote": "A judge that passes its launch calibration still drifts",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+  "kind": "evergreen",
+  "surface": "monthly re-score",
+  "type": "Method",
+  "quote": "a monthly re-score of a gold-rated validation set",
+  "id": "monthly-re-score",
+  "how": "new"
+ },
+ {
+  "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+  "kind": "evergreen",
+  "surface": "bias",
+  "type": "Metric",
+  "quote": "bias across response types",
+  "id": "bias",
+  "how": "alias"
+ },
+ {
+  "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+  "kind": "evergreen",
+  "surface": "agreement",
+  "type": "Metric",
+  "quote": "agreement on 5-star and 1-star outputs",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+  "kind": "evergreen",
+  "surface": "diverse judges",
+  "type": "Method",
+  "quote": "Ensembles of 3-5 diverse judges cancel individual bias",
+  "id": "diverse-judges",
+  "how": "new"
+ },
+ {
+  "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+  "kind": "evergreen",
+  "surface": "eval.qa",
+  "type": "Tool",
+  "quote": "the eval.qa page supplies the fixed-schedule telemetry that catches the drift those event triggers miss",
+  "id": "eval.qa",
+  "how": "new"
+ },
+ {
+  "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+  "kind": "evergreen",
+  "surface": "event-driven gate",
+  "type": "Concept",
+  "quote": "the event-driven gate moves the score when something changes",
+  "id": "event-driven-gate",
+  "how": "new"
+ },
+ {
+  "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+  "kind": "evergreen",
+  "surface": "alert event",
+  "type": "Concept",
+  "quote": "turns silent judge drift into an alert event",
+  "id": "alert-event",
+  "how": "new"
+ },
+ {
   "note": "multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first",
   "kind": "evergreen",
   "surface": "Multi-agent debate",
@@ -78084,6 +78174,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-llm-as-judge-calibration",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Method",
+  "quote": "an untested LLM judge claiming 0.95 accuracy",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-calibration",
+  "kind": "source-note",
+  "surface": "human evaluator",
+  "type": "Concept",
+  "quote": "A carefully calibrated human evaluator achieving 0.75 kappa agreement",
+  "id": "human-evaluator",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-calibration",
+  "kind": "source-note",
+  "surface": "calibration",
+  "type": "Concept",
+  "quote": "distinguishes calibration (agreement with human judgment) from alignment",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-calibration",
+  "kind": "source-note",
+  "surface": "alignment",
+  "type": "Concept",
+  "quote": "distinguishes calibration (agreement with human judgment) from alignment (correct values)",
+  "id": "alignment",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-calibration",
+  "kind": "source-note",
+  "surface": "drift",
+  "type": "Concept",
+  "quote": "Drift is caught by re-scoring a validation set monthly.",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-calibration",
+  "kind": "source-note",
+  "surface": "Spearman correlation",
+  "type": "Metric",
+  "quote": "Track Spearman correlation (should stay 0.70+)",
+  "id": "spearman-correlation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-calibration",
+  "kind": "source-note",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "achieving 0.75 kappa agreement",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-calibration",
+  "kind": "source-note",
+  "surface": "calibration validation set",
+  "type": "Dataset",
+  "quote": "Maintain a calibration validation set of 50-100 examples with gold-standard human ratings",
+  "id": "calibration-validation-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-calibration",
+  "kind": "source-note",
+  "surface": "position bias",
+  "type": "Concept",
+  "quote": "A 20-pair position test with known ground truth measures position bias",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-calibration",
+  "kind": "source-note",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "GPT-4 +0.15 to +0.25",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-calibration",
+  "kind": "source-note",
+  "surface": "Claude",
+  "type": "Tool",
+  "quote": "Claude +0.10 to +0.20",
+  "id": "claude",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-calibration",
+  "kind": "source-note",
+  "surface": "Llama",
+  "type": "Tool",
+  "quote": "Llama +0.20 to +0.35",
+  "id": "llama",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
   "kind": "source-note",
   "surface": "baseline judge",
@@ -94551,7 +94749,7 @@
   "type": "Paper",
   "quote": "Notes on: Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows",
   "id": "sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent-workflows",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
@@ -94578,7 +94776,7 @@
   "type": "Method",
   "quote": "multi-agent coordination workflows (debate, generator-evaluator, planner-executor)",
   "id": "generator-evaluator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
@@ -94587,7 +94785,7 @@
   "type": "Method",
   "quote": "multi-agent coordination workflows (debate, generator-evaluator, planner-executor)",
   "id": "planner-executor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
@@ -94596,7 +94794,7 @@
   "type": "Method",
   "quote": "against self-consistency (SC) and single-call baselines",
   "id": "single-call-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
@@ -94605,7 +94803,7 @@
   "type": "Tool",
   "quote": "On Qwen2.5-3B-Instruct (4-bit, local) across GSM8K, MATH, MMLU, MMLU-Pro engineering and HumanEval",
   "id": "qwen2.5-1.5b-instruct",
-  "how": "auto-merge string=0.95 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent",
@@ -94641,7 +94839,7 @@
   "type": "Method",
   "quote": "The authors release a cost-matched dominance test for any cost unit",
   "id": "cost-matched-dominance-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
@@ -126447,7 +126645,7 @@
   "type": "Concept",
   "quote": "The mechanism is budget accounting: repeated single-model samples with a majority vote",
   "id": "budget-accounting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier",
@@ -126519,7 +126717,7 @@
   "type": "Metric",
   "quote": "at equal or lower total-token cost",
   "id": "total-token-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-incrimination-exposes-covert-misbehavior-across-long-tool-using-trajectories",

@@ -1,0 +1,140 @@
+{
+ "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "34f1821b08a4aa09",
+ "extracted_at": "2026-12-22T18:23:43-05:00",
+ "prompt_tokens": 1505,
+ "completion_tokens": 5875,
+ "reasoning_tokens": 4938,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 409.4,
+ "completion_tokens_all": 17875,
+ "entities": [
+  {
+   "name": "validation set",
+   "type": "Dataset",
+   "quote": "The mechanism is a 50-100 example validation set with gold-standard human ratings re-scored every month, tracked on Spearman correlation"
+  },
+  {
+   "name": "Spearman",
+   "type": "Metric",
+   "quote": "tracked on Spearman correlation"
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "A judge that passes its launch calibration still drifts"
+  },
+  {
+   "name": "monthly re-score",
+   "type": "Method",
+   "quote": "a monthly re-score of a gold-rated validation set"
+  },
+  {
+   "name": "bias",
+   "type": "Metric",
+   "quote": "bias across response types"
+  },
+  {
+   "name": "agreement",
+   "type": "Metric",
+   "quote": "agreement on 5-star and 1-star outputs"
+  },
+  {
+   "name": "diverse judges",
+   "type": "Method",
+   "quote": "Ensembles of 3-5 diverse judges cancel individual bias"
+  },
+  {
+   "name": "eval.qa",
+   "type": "Tool",
+   "quote": "the eval.qa page supplies the fixed-schedule telemetry that catches the drift those event triggers miss"
+  },
+  {
+   "name": "event-driven gate",
+   "type": "Concept",
+   "quote": "the event-driven gate moves the score when something changes"
+  },
+  {
+   "name": "alert event",
+   "type": "Concept",
+   "quote": "turns silent judge drift into an alert event"
+  }
+ ],
+ "relations": [
+  {
+   "source": "validation set",
+   "relation": "measured_by",
+   "target": "Spearman",
+   "quote": "The mechanism is a 50-100 example validation set with gold-standard human ratings re-scored every month, tracked on Spearman correlation",
+   "verifier": "supported",
+   "verifier_reason": "Validation set is explicitly tracked on Spearman correlation."
+  },
+  {
+   "source": "monthly re-score",
+   "relation": "uses",
+   "target": "validation set",
+   "quote": "a monthly re-score of a gold-rated validation set turns that drift into three breaches",
+   "verifier": "supported",
+   "verifier_reason": "Monthly re-score is described as operating on a gold-rated validation set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "monthly re-score",
+   "relation": "measured_by",
+   "target": "Spearman",
+   "quote": "a monthly re-score of a gold-rated validation set turns that drift into three breaches: Spearman below 0.65",
+   "verifier": "supported",
+   "verifier_reason": "Monthly re-score is tied to Spearman breaches below 0.65."
+  },
+  {
+   "source": "diverse judges",
+   "relation": "measured_by",
+   "target": "Spearman",
+   "quote": "Ensembles of 3-5 diverse judges cancel individual bias: single-judge agreement runs 0.52-0.65 Spearman, three judges give 0.68-0.72, five give 0.71-0.76",
+   "verifier": "supported",
+   "verifier_reason": "Judge ensembles are quantified by Spearman agreement ranges."
+  },
+  {
+   "source": "monthly re-score",
+   "relation": "contrasts_with",
+   "target": "event-driven gate",
+   "quote": "the event-driven gate moves the score when something changes, and the monthly re-score catches what no event ever logged",
+   "verifier": "supported",
+   "verifier_reason": "Event-driven gate and monthly re-score are set against each other."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "single judge",
+    "type": "Concept",
+    "quote": "single-judge agreement runs 0.52-0.65 Spearman"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "diverse judges",
+    "relation": "improves_on",
+    "target": "single judge",
+    "quote": "Ensembles of 3-5 diverse judges cancel individual bias: single-judge agreement runs 0.52-0.65 Spearman, three judges give 0.68-0.72, five give 0.71-0.76"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

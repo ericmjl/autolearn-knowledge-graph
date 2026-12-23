@@ -1,0 +1,136 @@
+{
+ "note": "notes-on-llm-as-judge-calibration",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "83701683327ab02d",
+ "extracted_at": "2026-12-22T18:19:10-05:00",
+ "prompt_tokens": 1632,
+ "completion_tokens": 4146,
+ "reasoning_tokens": 3225,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 139.6,
+ "completion_tokens_all": 4146,
+ "entities": [
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "an untested LLM judge claiming 0.95 accuracy"
+  },
+  {
+   "name": "human evaluator",
+   "type": "Concept",
+   "quote": "A carefully calibrated human evaluator achieving 0.75 kappa agreement"
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "distinguishes calibration (agreement with human judgment) from alignment"
+  },
+  {
+   "name": "alignment",
+   "type": "Concept",
+   "quote": "distinguishes calibration (agreement with human judgment) from alignment (correct values)"
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "Drift is caught by re-scoring a validation set monthly."
+  },
+  {
+   "name": "Spearman correlation",
+   "type": "Metric",
+   "quote": "Track Spearman correlation (should stay 0.70+)"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "achieving 0.75 kappa agreement"
+  },
+  {
+   "name": "calibration validation set",
+   "type": "Dataset",
+   "quote": "Maintain a calibration validation set of 50-100 examples with gold-standard human ratings"
+  },
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "A 20-pair position test with known ground truth measures position bias"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "GPT-4 +0.15 to +0.25"
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "Claude +0.10 to +0.20"
+  },
+  {
+   "name": "Llama",
+   "type": "Tool",
+   "quote": "Llama +0.20 to +0.35"
+  }
+ ],
+ "relations": [
+  {
+   "source": "human evaluator",
+   "relation": "improves_on",
+   "target": "LLM judge",
+   "quote": "A carefully calibrated human evaluator achieving 0.75 kappa agreement is far superior to an untested LLM judge claiming 0.95 accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says human evaluator is far superior to LLM judge."
+  },
+  {
+   "source": "calibration",
+   "relation": "contrasts_with",
+   "target": "alignment",
+   "quote": "distinguishes calibration (agreement with human judgment) from alignment (correct values)",
+   "verifier": "supported",
+   "verifier_reason": "Quote distinguishes calibration from alignment, setting them against each other."
+  },
+  {
+   "source": "calibration",
+   "relation": "measured_by",
+   "target": "Spearman correlation",
+   "quote": "Calibration means the judge agrees with human judgments (Spearman correlation 0.75+).",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines calibration via Spearman correlation 0.75+."
+  },
+  {
+   "source": "calibration validation set",
+   "relation": "measured_by",
+   "target": "Spearman correlation",
+   "quote": "Maintain a calibration validation set of 50-100 examples with gold-standard human ratings and re-evaluate it monthly. Track Spearman correlation (should stay 0.70+)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to track Spearman correlation for the calibration validation set."
+  },
+  {
+   "source": "drift",
+   "relation": "depends_on",
+   "target": "calibration validation set",
+   "quote": "Drift is caught by re-scoring a validation set monthly. Maintain a calibration validation set of 50-100 examples with gold-standard human ratings and re-evaluate it monthly.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says drift is caught by re-scoring the calibration validation set."
+  },
+  {
+   "source": "human evaluator",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "A carefully calibrated human evaluator achieving 0.75 kappa agreement is far superior to an untested LLM judge claiming 0.95 accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says human evaluator achieves 0.75 kappa agreement."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

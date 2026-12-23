@@ -1,0 +1,54 @@
+{
+ "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1070,
+ "completion_tokens": 759,
+ "reasoning_tokens": 551,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.5,
+ "completion_tokens_all": 759,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "validation set",
+   "relation": "measured_by",
+   "target": "Spearman",
+   "verdict": "supported",
+   "reason": "Validation set is explicitly tracked on Spearman correlation."
+  },
+  {
+   "id": 1,
+   "source": "monthly re-score",
+   "relation": "uses",
+   "target": "validation set",
+   "verdict": "supported",
+   "reason": "Monthly re-score is described as operating on a gold-rated validation set."
+  },
+  {
+   "id": 2,
+   "source": "monthly re-score",
+   "relation": "measured_by",
+   "target": "Spearman",
+   "verdict": "supported",
+   "reason": "Monthly re-score is tied to Spearman breaches below 0.65."
+  },
+  {
+   "id": 3,
+   "source": "diverse judges",
+   "relation": "measured_by",
+   "target": "Spearman",
+   "verdict": "supported",
+   "reason": "Judge ensembles are quantified by Spearman agreement ranges."
+  },
+  {
+   "id": 4,
+   "source": "monthly re-score",
+   "relation": "contrasts_with",
+   "target": "event-driven gate",
+   "verdict": "supported",
+   "reason": "Event-driven gate and monthly re-score are set against each other."
+  }
+ ]
+}

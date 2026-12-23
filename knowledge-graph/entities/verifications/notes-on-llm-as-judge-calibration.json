@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-llm-as-judge-calibration",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1099,
+ "completion_tokens": 803,
+ "reasoning_tokens": 565,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.8,
+ "completion_tokens_all": 803,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "human evaluator",
+   "relation": "improves_on",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Quote explicitly says human evaluator is far superior to LLM judge."
+  },
+  {
+   "id": 1,
+   "source": "calibration",
+   "relation": "contrasts_with",
+   "target": "alignment",
+   "verdict": "supported",
+   "reason": "Quote distinguishes calibration from alignment, setting them against each other."
+  },
+  {
+   "id": 2,
+   "source": "calibration",
+   "relation": "measured_by",
+   "target": "Spearman correlation",
+   "verdict": "supported",
+   "reason": "Quote defines calibration via Spearman correlation 0.75+."
+  },
+  {
+   "id": 3,
+   "source": "calibration validation set",
+   "relation": "measured_by",
+   "target": "Spearman correlation",
+   "verdict": "supported",
+   "reason": "Quote says to track Spearman correlation for the calibration validation set."
+  },
+  {
+   "id": 4,
+   "source": "drift",
+   "relation": "depends_on",
+   "target": "calibration validation set",
+   "verdict": "supported",
+   "reason": "Quote says drift is caught by re-scoring the calibration validation set."
+  },
+  {
+   "id": 5,
+   "source": "human evaluator",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote says human evaluator achieves 0.75 kappa agreement."
+  }
+ ]
+}
