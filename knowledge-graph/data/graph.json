@@ -30219,7 +30219,8 @@
       "slug": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
       "inputs": [
         "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
-        "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
+        "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
+        "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89"
       ],
       "provenance_urls": [
         "https://viktor.com/blog/how-we-built-viktor-around-prompt-caching",
@@ -30227,10 +30228,11 @@
         "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
         "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
         "https://addyosmani.com/blog/ai-coding-workflow/",
-        "https://blog.anthropic.com/building-effective-agents"
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://viktor.com/research/how-we-built-viktor-around-prompt-caching"
       ],
       "created_at": "2026-12-15T03:14:27Z",
-      "updated_at": "2026-12-15T03:14:27Z",
+      "updated_at": "2026-12-23T10:06:30Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -40810,6 +40812,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate.md"
+    },
+    {
+      "id": "raw-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+      "type": "RawArticle",
+      "label": "Prompt caching: how Viktor runs threads 80% cheaper",
+      "title": "Prompt caching: how Viktor runs threads 80% cheaper",
+      "url": "https://viktor.com/research/how-we-built-viktor-around-prompt-caching",
+      "hash_sha256": "b5ad8902516ac836",
+      "fetched_at": "2026-12-23T10:02:09Z",
+      "fetch_status": "ok",
+      "domain": "viktor.com",
+      "path": "raw/prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89.md",
+      "created_at": "2026-12-23T10:10:30Z"
+    },
+    {
+      "id": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+      "type": "SourceNote",
+      "label": "Notes on: Prompt caching: how Viktor runs threads 80% cheaper",
+      "title": "Notes on: Prompt caching: how Viktor runs threads 80% cheaper",
+      "raw": "prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+      "url": "https://viktor.com/research/how-we-built-viktor-around-prompt-caching",
+      "created_at": "2026-12-23T10:05:59Z",
+      "updated_at": "2026-12-23T10:05:59Z",
+      "path": "source-notes/notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89.md"
     }
   ],
   "edges": [
@@ -62565,6 +62591,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -65003,6 +65036,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
       "target": "raw-production-ai-agent-eval-suite-ci-cd-gates-eval-suites"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+      "target": "raw-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89"
     },
     {
       "type": "SUMMARIZES",
@@ -68579,6 +68617,11 @@
       "type": "SYNTHESIZES",
       "source": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
       "target": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+      "target": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89"
     },
     {
       "type": "SYNTHESIZES",
@@ -75694,8 +75737,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
-      "target": "feedback-loop",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+      "target": "tool-definitions",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

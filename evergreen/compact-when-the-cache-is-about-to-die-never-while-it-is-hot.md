@@ -2,11 +2,11 @@
 type: "evergreen"
 title: "Compact when the cache is about to die, never while it is hot"
 created_at: "2026-12-15T03:14:27Z"
-updated_at: "2026-12-15T03:14:27Z"
-inputs: ["notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper", "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"]
-provenance_urls: ["https://viktor.com/blog/how-we-built-viktor-around-prompt-caching", "https://www.ahood.dev/blog/model-managed-context-compaction", "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
+updated_at: "2026-12-23T10:06:30Z"
+inputs: ["notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper", "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger", "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89"]
+provenance_urls: ["https://viktor.com/blog/how-we-built-viktor-around-prompt-caching", "https://www.ahood.dev/blog/model-managed-context-compaction", "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents", "https://viktor.com/research/how-we-built-viktor-around-prompt-caching"]
 refutation_status: "untested"
-answers_questions: ["How does KV-cache invalidation change the cost model of model-driven compaction versus harness-driven compaction?"]
+answers_questions: ["How does KV-cache invalidation change the cost model of model-driven compaction versus harness-driven compaction?", "What does the cache-breakpoint mechanism cost and does it hold when the system prompt is itself long and compacted many times?"]
 ---
 
 # Compact when the cache is about to die, never while it is hot
@@ -22,6 +22,7 @@ In [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|th
 ## Where it comes from
 
 - [[notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper|Prompt caching: how Viktor runs threads 80% cheaper]]
+- [[notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89|Prompt caching: how Viktor runs threads 80% cheaper]]
 
 ## What this builds on
 

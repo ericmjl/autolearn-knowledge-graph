@@ -71,6 +71,7 @@
 - [[notes-on-github-salehsquared-autocontext|GitHub - salehsquared/autocontext]]
 - [[notes-on-compaction-at-a-token-threshold|Compaction at a token threshold]]
 - [[notes-on-sandbox-session-timeouts-and-cleanup-policies|Sandbox Session Timeouts and Cleanup Policies]]
+- [[notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89|Prompt caching: how Viktor runs threads 80% cheaper]]
 
 ## Notes
 
