@@ -1,0 +1,62 @@
+{
+ "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1041,
+ "completion_tokens": 2342,
+ "reasoning_tokens": 2110,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 47.9,
+ "completion_tokens_all": 2342,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge drift",
+   "relation": "contrasts_with",
+   "target": "model regression",
+   "verdict": "supported",
+   "reason": "Quote separates judge drift from model regression."
+  },
+  {
+   "id": 1,
+   "source": "faithfulness",
+   "relation": "measured_by",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "Agreement is reported on faithfulness."
+  },
+  {
+   "id": 2,
+   "source": "recovery",
+   "relation": "measured_by",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "Agreement is reported on recovery."
+  },
+  {
+   "id": 3,
+   "source": "order-swap",
+   "relation": "part_of",
+   "target": "front-gate checks",
+   "verdict": "supported",
+   "reason": "Order-swap is listed among front-gate checks."
+  },
+  {
+   "id": 4,
+   "source": "unchanged set",
+   "relation": "depends_on",
+   "target": "human labels",
+   "verdict": "wrong_type",
+   "reason": "Unchanged set is re-scored against human labels, not dependent on them."
+  },
+  {
+   "id": 5,
+   "source": "re-anchoring",
+   "relation": "improves_on",
+   "target": "agreement",
+   "verdict": "wrong_type",
+   "reason": "Re-anchoring restores agreement; it does not improve on agreement."
+  }
+ ]
+}

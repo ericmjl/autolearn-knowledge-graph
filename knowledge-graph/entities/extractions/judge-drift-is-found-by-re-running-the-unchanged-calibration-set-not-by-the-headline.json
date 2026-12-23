@@ -1,0 +1,132 @@
+{
+ "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f11285b6423beca8",
+ "extracted_at": "2026-12-23T16:21:18-05:00",
+ "prompt_tokens": 1359,
+ "completion_tokens": 4781,
+ "reasoning_tokens": 3858,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 266.7,
+ "completion_tokens_all": 16781,
+ "entities": [
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "Re-running a frozen ground-truth calibration set separates judge drift from model regression."
+  },
+  {
+   "name": "model regression",
+   "type": "Concept",
+   "quote": "Re-running a frozen ground-truth calibration set separates judge drift from model regression."
+  },
+  {
+   "name": "frozen ground-truth calibration set",
+   "type": "Dataset",
+   "quote": "Re-running a frozen ground-truth calibration set separates judge drift from model regression."
+  },
+  {
+   "name": "agreement",
+   "type": "Metric",
+   "quote": "a model swap cut suite agreement from 83 percent to 74 percent on faithfulness and recovery"
+  },
+  {
+   "name": "faithfulness",
+   "type": "Metric",
+   "quote": "a model swap cut suite agreement from 83 percent to 74 percent on faithfulness and recovery"
+  },
+  {
+   "name": "recovery",
+   "type": "Metric",
+   "quote": "a model swap cut suite agreement from 83 percent to 74 percent on faithfulness and recovery"
+  },
+  {
+   "name": "order-swap",
+   "type": "Method",
+   "quote": "Order-swap, length-match, and identity mask stay the front-gate checks."
+  },
+  {
+   "name": "front-gate checks",
+   "type": "Concept",
+   "quote": "Order-swap, length-match, and identity mask stay the front-gate checks."
+  },
+  {
+   "name": "unchanged set",
+   "type": "Dataset",
+   "quote": "re-scoring the unchanged set showed the new model's recovery against human labels at 0.65 versus the judge's reported 0.61"
+  },
+  {
+   "name": "human labels",
+   "type": "Concept",
+   "quote": "re-scoring the unchanged set showed the new model's recovery against human labels at 0.65 versus the judge's reported 0.61"
+  },
+  {
+   "name": "re-anchoring",
+   "type": "Method",
+   "quote": "re-anchoring the prompt on recovery restored agreement to 82 percent"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge drift",
+   "relation": "contrasts_with",
+   "target": "model regression",
+   "quote": "Re-running a frozen ground-truth calibration set separates judge drift from model regression.",
+   "verifier": "supported",
+   "verifier_reason": "Quote separates judge drift from model regression."
+  },
+  {
+   "source": "faithfulness",
+   "relation": "measured_by",
+   "target": "agreement",
+   "quote": "a model swap cut suite agreement from 83 percent to 74 percent on faithfulness and recovery",
+   "verifier": "supported",
+   "verifier_reason": "Agreement is reported on faithfulness."
+  },
+  {
+   "source": "recovery",
+   "relation": "measured_by",
+   "target": "agreement",
+   "quote": "a model swap cut suite agreement from 83 percent to 74 percent on faithfulness and recovery",
+   "verifier": "supported",
+   "verifier_reason": "Agreement is reported on recovery."
+  },
+  {
+   "source": "order-swap",
+   "relation": "part_of",
+   "target": "front-gate checks",
+   "quote": "Order-swap, length-match, and identity mask stay the front-gate checks.",
+   "verifier": "supported",
+   "verifier_reason": "Order-swap is listed among front-gate checks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "unchanged set",
+   "relation": "depends_on",
+   "target": "human labels",
+   "quote": "re-scoring the unchanged set showed the new model's recovery against human labels at 0.65 versus the judge's reported 0.61",
+   "verifier": "wrong_type",
+   "verifier_reason": "Unchanged set is re-scored against human labels, not dependent on them."
+  },
+  {
+   "source": "re-anchoring",
+   "relation": "improves_on",
+   "target": "agreement",
+   "quote": "re-anchoring the prompt on recovery restored agreement to 82 percent",
+   "verifier": "wrong_type",
+   "verifier_reason": "Re-anchoring restores agreement; it does not improve on agreement."
+  }
+ ]
+}

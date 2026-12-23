@@ -8774,7 +8774,8 @@
    "name": "human-versus-judge agreement",
    "type": "Metric",
    "aliases": [
-    "judge-versus-human agreement"
+    "judge-versus-human agreement",
+    "Judge-versus-human agreement"
    ],
    "status": "auto"
   },
@@ -53701,7 +53702,9 @@
   "order-swap": {
    "name": "order swap",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "order-swap"
+   ],
    "status": "auto"
   },
   "identity-masking": {
@@ -57441,6 +57444,66 @@
   "output-checks": {
    "name": "output checks",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-ground-truth-calibration-set": {
+   "name": "frozen ground-truth calibration set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "front-gate-checks": {
+   "name": "front-gate checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unchanged-set": {
+   "name": "unchanged set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-anchoring": {
+   "name": "re-anchoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sliding-window-scoring": {
+   "name": "Sliding-window scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "turn-level-metrics": {
+   "name": "Turn-level metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-prompting": {
+   "name": "Judge prompting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conversation-simulation": {
+   "name": "Conversation simulation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ground-truth-dataset": {
+   "name": "Ground-truth dataset",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "simulator-llm": {
+   "name": "Simulator LLM",
+   "type": "Tool",
    "aliases": [],
    "status": "auto"
   }
@@ -87688,6 +87751,56 @@
    "string": 0.828,
    "cosine": 0.907,
    "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen ground-truth calibration set",
+   "b": "frozen calibration set",
+   "b_id": "frozen-calibration-set",
+   "string": 0.772,
+   "cosine": 0.881,
+   "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-anchoring",
+   "b": "eval anchoring",
+   "b_id": "eval-anchoring",
+   "string": 0.846,
+   "cosine": 0.781,
+   "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Sliding-window scoring",
+   "b": "SWiM sliding-window smoothing",
+   "b_id": "swim-sliding-window-smoothing",
+   "string": 0.784,
+   "cosine": 0.795,
+   "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Turn-level metrics",
+   "b": "Response-level metrics",
+   "b_id": "response-level-metrics",
+   "string": 0.789,
+   "cosine": 0.76,
+   "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Judge prompting",
+   "b": "Direct prompting",
+   "b_id": "direct-prompting",
+   "string": 0.774,
+   "cosine": 0.813,
+   "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

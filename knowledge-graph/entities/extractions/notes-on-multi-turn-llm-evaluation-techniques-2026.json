@@ -1,0 +1,194 @@
+{
+ "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b6c1dec9201ab0de",
+ "extracted_at": "2026-12-23T16:18:36-05:00",
+ "prompt_tokens": 1680,
+ "completion_tokens": 5665,
+ "reasoning_tokens": 4256,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 106.8,
+ "completion_tokens_all": 5665,
+ "entities": [
+  {
+   "name": "Sliding-window scoring",
+   "type": "Method",
+   "quote": "Sliding-window scoring caps judge cost and context-length penalty."
+  },
+  {
+   "name": "Turn-level metrics",
+   "type": "Concept",
+   "quote": "Turn-level metrics (relevance, faithfulness, persona-at-turn, tool-call correctness) miss goal-coherence failures"
+  },
+  {
+   "name": "Trajectory-level metrics",
+   "type": "Concept",
+   "quote": "trajectory-level metrics (completeness, knowledge retention, recovery) hide which turn caused drift"
+  },
+  {
+   "name": "Judge prompting",
+   "type": "Method",
+   "quote": "Judge prompting reduces variance through four patterns."
+  },
+  {
+   "name": "Conversation simulation",
+   "type": "Method",
+   "quote": "Conversation simulation covers paths production never exercised."
+  },
+  {
+   "name": "Calibration",
+   "type": "Concept",
+   "quote": "Calibration is versioned and continuously monitored."
+  },
+  {
+   "name": "Judge drift",
+   "type": "Concept",
+   "quote": "Judge drift hides real model regression."
+  },
+  {
+   "name": "Ground-truth dataset",
+   "type": "Dataset",
+   "quote": "Maintain a versioned ground-truth dataset of human-labeled conversations across the dimensions scored"
+  },
+  {
+   "name": "Judge-versus-human agreement",
+   "type": "Metric",
+   "quote": "report judge-versus-human agreement on a fixed schedule (weekly or per release)"
+  },
+  {
+   "name": "Faithfulness",
+   "type": "Metric",
+   "quote": "A model swap dropped suite-wide agreement from 83 percent to 74 percent on faithfulness and recovery."
+  },
+  {
+   "name": "Recovery",
+   "type": "Metric",
+   "quote": "the new model's recovery score against human labels was 0.65 versus the judge's reported 0.61"
+  },
+  {
+   "name": "Simulator LLM",
+   "type": "Tool",
+   "quote": "A simulator LLM acts as a user with a persona, goal, and constraints"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Turn-level metrics",
+   "relation": "contrasts_with",
+   "target": "Trajectory-level metrics",
+   "quote": "Turn-level and trajectory-level metrics are not interchangeable.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts turn-level and trajectory-level metrics as not interchangeable."
+  },
+  {
+   "source": "Calibration",
+   "relation": "measured_by",
+   "target": "Judge-versus-human agreement",
+   "quote": "Calibration is versioned and continuously monitored. Maintain a versioned ground-truth dataset of human-labeled conversations across the dimensions scored, and report judge-versus-human agreement on a fixed schedule (weekly or per release).",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to report judge-versus-human agreement for calibration."
+  },
+  {
+   "source": "Conversation simulation",
+   "relation": "uses",
+   "target": "Simulator LLM",
+   "quote": "Conversation simulation covers paths production never exercised. A simulator LLM acts as a user with a persona, goal, and constraints",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a simulator LLM acts as a user in conversation simulation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Sliding-window scoring",
+   "relation": "part_of",
+   "target": "Calibration",
+   "quote": "sliding-window scoring, turn-level versus trajectory-level metrics, judge prompting patterns, and conversation simulation, composed under one discipline of versioned calibration.",
+   "verifier": "supported",
+   "verifier_reason": "Sliding-window scoring is listed as composed under versioned calibration."
+  },
+  {
+   "source": "Judge prompting",
+   "relation": "part_of",
+   "target": "Calibration",
+   "quote": "sliding-window scoring, turn-level versus trajectory-level metrics, judge prompting patterns, and conversation simulation, composed under one discipline of versioned calibration.",
+   "verifier": "supported",
+   "verifier_reason": "Judge prompting patterns are listed under versioned calibration."
+  },
+  {
+   "source": "Conversation simulation",
+   "relation": "part_of",
+   "target": "Calibration",
+   "quote": "sliding-window scoring, turn-level versus trajectory-level metrics, judge prompting patterns, and conversation simulation, composed under one discipline of versioned calibration.",
+   "verifier": "supported",
+   "verifier_reason": "Conversation simulation is listed under versioned calibration."
+  },
+  {
+   "source": "Trajectory-level metrics",
+   "relation": "part_of",
+   "target": "Calibration",
+   "quote": "sliding-window scoring, turn-level versus trajectory-level metrics, judge prompting patterns, and conversation simulation, composed under one discipline of versioned calibration.",
+   "verifier": "supported",
+   "verifier_reason": "Trajectory-level metrics are listed under versioned calibration."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Judge drift",
+    "relation": "measured_by",
+    "target": "Judge-versus-human agreement",
+    "quote": "Judge drift hides real model regression. A model swap dropped suite-wide agreement from 83 percent to 74 percent on faithfulness and recovery."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Faithfulness",
+    "relation": "measured_by",
+    "target": "Judge-versus-human agreement",
+    "quote": "A model swap dropped suite-wide agreement from 83 percent to 74 percent on faithfulness and recovery."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Recovery",
+    "relation": "measured_by",
+    "target": "Judge-versus-human agreement",
+    "quote": "A model swap dropped suite-wide agreement from 83 percent to 74 percent on faithfulness and recovery."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Calibration",
+   "relation": "depends_on",
+   "target": "Ground-truth dataset",
+   "quote": "Calibration is versioned and continuously monitored. Maintain a versioned ground-truth dataset of human-labeled conversations across the dimensions scored",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions calibration and ground-truth dataset but does not explicitly state dependency."
+  },
+  {
+   "source": "Ground-truth dataset",
+   "relation": "part_of",
+   "target": "Calibration",
+   "quote": "Calibration is versioned and continuously monitored. Maintain a versioned ground-truth dataset of human-labeled conversations across the dimensions scored",
+   "verifier": "co_mention",
+   "verifier_reason": "Ground-truth dataset is mentioned with calibration but not as a component."
+  }
+ ]
+}

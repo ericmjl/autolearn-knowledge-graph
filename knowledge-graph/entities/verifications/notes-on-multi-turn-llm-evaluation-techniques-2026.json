@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1265,
+ "completion_tokens": 1138,
+ "reasoning_tokens": 785,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.9,
+ "completion_tokens_all": 1138,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Turn-level metrics",
+   "relation": "contrasts_with",
+   "target": "Trajectory-level metrics",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts turn-level and trajectory-level metrics as not interchangeable."
+  },
+  {
+   "id": 1,
+   "source": "Calibration",
+   "relation": "depends_on",
+   "target": "Ground-truth dataset",
+   "verdict": "co_mention",
+   "reason": "Quote mentions calibration and ground-truth dataset but does not explicitly state dependency."
+  },
+  {
+   "id": 2,
+   "source": "Calibration",
+   "relation": "measured_by",
+   "target": "Judge-versus-human agreement",
+   "verdict": "supported",
+   "reason": "Quote says to report judge-versus-human agreement for calibration."
+  },
+  {
+   "id": 3,
+   "source": "Conversation simulation",
+   "relation": "uses",
+   "target": "Simulator LLM",
+   "verdict": "supported",
+   "reason": "Quote says a simulator LLM acts as a user in conversation simulation."
+  },
+  {
+   "id": 4,
+   "source": "Sliding-window scoring",
+   "relation": "part_of",
+   "target": "Calibration",
+   "verdict": "supported",
+   "reason": "Sliding-window scoring is listed as composed under versioned calibration."
+  },
+  {
+   "id": 5,
+   "source": "Judge prompting",
+   "relation": "part_of",
+   "target": "Calibration",
+   "verdict": "supported",
+   "reason": "Judge prompting patterns are listed under versioned calibration."
+  },
+  {
+   "id": 6,
+   "source": "Conversation simulation",
+   "relation": "part_of",
+   "target": "Calibration",
+   "verdict": "supported",
+   "reason": "Conversation simulation is listed under versioned calibration."
+  },
+  {
+   "id": 7,
+   "source": "Ground-truth dataset",
+   "relation": "part_of",
+   "target": "Calibration",
+   "verdict": "co_mention",
+   "reason": "Ground-truth dataset is mentioned with calibration but not as a component."
+  },
+  {
+   "id": 8,
+   "source": "Trajectory-level metrics",
+   "relation": "part_of",
+   "target": "Calibration",
+   "verdict": "supported",
+   "reason": "Trajectory-level metrics are listed under versioned calibration."
+  }
+ ]
+}

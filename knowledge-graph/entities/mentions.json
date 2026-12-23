@@ -13776,7 +13776,7 @@
   "type": "Concept",
   "quote": "On verifiable rewards, a quick regex on the completion matches the internal probes that foretell hack onset",
   "id": "verifiable-rewards",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
@@ -13794,7 +13794,7 @@
   "type": "Tool",
   "quote": "a GRPO run on Qwen2.5-0.5B with a planted loophole",
   "id": "qwen2.5-0.5b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
@@ -13812,7 +13812,7 @@
   "type": "Method",
   "quote": "string matching on the output matched the same performance",
   "id": "string-matching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
@@ -13821,7 +13821,7 @@
   "type": "Method",
   "quote": "the authors recommend skipping probe-based detection for verifiable rewards in favor of cheap output checks",
   "id": "cheap-output-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
@@ -13848,7 +13848,7 @@
   "type": "Paper",
   "quote": "while the Sonto setup has one verifiable reward and one visible, single-value hack",
   "id": "sonto",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
@@ -13875,7 +13875,7 @@
   "type": "Method",
   "quote": "keep the internal probe as a triage layer",
   "id": "internal-probe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "checkable-goals-replace-imperative-steps-for-agents",
@@ -32974,6 +32974,105 @@
   "quote": "Wire production traffic into an Evaluation API so recent queries are scored continuously",
   "id": "evaluation-api",
   "how": "alias"
+ },
+ {
+  "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+  "kind": "evergreen",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "Re-running a frozen ground-truth calibration set separates judge drift from model regression.",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+  "kind": "evergreen",
+  "surface": "model regression",
+  "type": "Concept",
+  "quote": "Re-running a frozen ground-truth calibration set separates judge drift from model regression.",
+  "id": "model-regression",
+  "how": "alias"
+ },
+ {
+  "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+  "kind": "evergreen",
+  "surface": "frozen ground-truth calibration set",
+  "type": "Dataset",
+  "quote": "Re-running a frozen ground-truth calibration set separates judge drift from model regression.",
+  "id": "frozen-ground-truth-calibration-set",
+  "how": "new"
+ },
+ {
+  "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+  "kind": "evergreen",
+  "surface": "agreement",
+  "type": "Metric",
+  "quote": "a model swap cut suite agreement from 83 percent to 74 percent on faithfulness and recovery",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+  "kind": "evergreen",
+  "surface": "faithfulness",
+  "type": "Metric",
+  "quote": "a model swap cut suite agreement from 83 percent to 74 percent on faithfulness and recovery",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+  "kind": "evergreen",
+  "surface": "recovery",
+  "type": "Metric",
+  "quote": "a model swap cut suite agreement from 83 percent to 74 percent on faithfulness and recovery",
+  "id": "recovery",
+  "how": "alias"
+ },
+ {
+  "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+  "kind": "evergreen",
+  "surface": "order-swap",
+  "type": "Method",
+  "quote": "Order-swap, length-match, and identity mask stay the front-gate checks.",
+  "id": "order-swap",
+  "how": "alias"
+ },
+ {
+  "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+  "kind": "evergreen",
+  "surface": "front-gate checks",
+  "type": "Concept",
+  "quote": "Order-swap, length-match, and identity mask stay the front-gate checks.",
+  "id": "front-gate-checks",
+  "how": "new"
+ },
+ {
+  "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+  "kind": "evergreen",
+  "surface": "unchanged set",
+  "type": "Dataset",
+  "quote": "re-scoring the unchanged set showed the new model's recovery against human labels at 0.65 versus the judge's reported 0.61",
+  "id": "unchanged-set",
+  "how": "new"
+ },
+ {
+  "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+  "kind": "evergreen",
+  "surface": "human labels",
+  "type": "Concept",
+  "quote": "re-scoring the unchanged set showed the new model's recovery against human labels at 0.65 versus the judge's reported 0.61",
+  "id": "human-labels",
+  "how": "alias"
+ },
+ {
+  "note": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline",
+  "kind": "evergreen",
+  "surface": "re-anchoring",
+  "type": "Method",
+  "quote": "re-anchoring the prompt on recovery restored agreement to 82 percent",
+  "id": "re-anchoring",
+  "how": "new"
  },
  {
   "note": "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
@@ -77685,7 +77784,7 @@
   "type": "Method",
   "quote": "The authors recommend skipping probe-based detection for verifiable rewards and relying on cheap output checks instead.",
   "id": "probe-based-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
@@ -77694,7 +77793,7 @@
   "type": "Method",
   "quote": "The authors recommend skipping probe-based detection for verifiable rewards and relying on cheap output checks instead.",
   "id": "output-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
@@ -87829,6 +87928,114 @@
   "quote": "gain about 5 points",
   "id": "points",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+  "kind": "source-note",
+  "surface": "Sliding-window scoring",
+  "type": "Method",
+  "quote": "Sliding-window scoring caps judge cost and context-length penalty.",
+  "id": "sliding-window-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+  "kind": "source-note",
+  "surface": "Turn-level metrics",
+  "type": "Concept",
+  "quote": "Turn-level metrics (relevance, faithfulness, persona-at-turn, tool-call correctness) miss goal-coherence failures",
+  "id": "turn-level-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+  "kind": "source-note",
+  "surface": "Trajectory-level metrics",
+  "type": "Concept",
+  "quote": "trajectory-level metrics (completeness, knowledge retention, recovery) hide which turn caused drift",
+  "id": "trajectory-level-metrics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+  "kind": "source-note",
+  "surface": "Judge prompting",
+  "type": "Method",
+  "quote": "Judge prompting reduces variance through four patterns.",
+  "id": "judge-prompting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+  "kind": "source-note",
+  "surface": "Conversation simulation",
+  "type": "Method",
+  "quote": "Conversation simulation covers paths production never exercised.",
+  "id": "conversation-simulation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+  "kind": "source-note",
+  "surface": "Calibration",
+  "type": "Concept",
+  "quote": "Calibration is versioned and continuously monitored.",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+  "kind": "source-note",
+  "surface": "Judge drift",
+  "type": "Concept",
+  "quote": "Judge drift hides real model regression.",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+  "kind": "source-note",
+  "surface": "Ground-truth dataset",
+  "type": "Dataset",
+  "quote": "Maintain a versioned ground-truth dataset of human-labeled conversations across the dimensions scored",
+  "id": "ground-truth-dataset",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+  "kind": "source-note",
+  "surface": "Judge-versus-human agreement",
+  "type": "Metric",
+  "quote": "report judge-versus-human agreement on a fixed schedule (weekly or per release)",
+  "id": "human-versus-judge-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+  "kind": "source-note",
+  "surface": "Faithfulness",
+  "type": "Metric",
+  "quote": "A model swap dropped suite-wide agreement from 83 percent to 74 percent on faithfulness and recovery.",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+  "kind": "source-note",
+  "surface": "Recovery",
+  "type": "Metric",
+  "quote": "the new model's recovery score against human labels was 0.65 versus the judge's reported 0.61",
+  "id": "recovery",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+  "kind": "source-note",
+  "surface": "Simulator LLM",
+  "type": "Tool",
+  "quote": "A simulator LLM acts as a user with a persona, goal, and constraints",
+  "id": "simulator-llm",
+  "how": "new"
  },
  {
   "note": "notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani",
