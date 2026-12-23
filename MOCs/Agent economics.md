@@ -32,6 +32,7 @@
 - [[notes-on-run-a-tiny-judge-model-on-live-production-traffic|Run a tiny judge model on live production traffic]]
 - [[notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom|Designing Spend Guardrails for Agents That Amplify Token Usage — OpenAgent.Mom]]
 - [[notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine|The Warm Sandbox Pool: Infrastructure Economics When Every Agent Task Gets Its Own Machine - TianPan.co]]
+- [[notes-on-the-plunging-price-of-thought|The plunging price of thought]]
 
 ## Notes
 
@@ -77,6 +78,7 @@
 - [[per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling|Per-task-class ceilings with tiered slowdown keep agent cost inside a ceiling]]
 - [[self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier|Self-consistency matches multi-agent coordination on the cost-accuracy frontier]]
 - [[warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control|Warm-pool sizing is a bet on traffic you don't control]]
+- [[benchmark-price-falls-fastest-at-sota-debut|Benchmark price falls fastest at SOTA debut]]
 
 ## Open questions
 

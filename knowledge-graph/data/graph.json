@@ -40491,6 +40491,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control.md"
+    },
+    {
+      "id": "dollar-cost",
+      "type": "Concept",
+      "label": "Dollar Cost",
+      "created_at": "2026-12-23T03:15:34.565799Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+        "notes-on-how-public-evals-work-and-fail-and-what-should-change",
+        "notes-on-measuring-beyond-accuracy-saturation",
+        "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
+        "notes-on-the-plunging-price-of-thought",
+        "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
+        "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
+        "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits"
+      ]
+    },
+    {
+      "id": "raw-the-plunging-price-of-thought",
+      "type": "RawArticle",
+      "label": "The plunging price of thought",
+      "title": "The plunging price of thought",
+      "url": "https://epoch.ai/publications/the-plunging-price-of-thought",
+      "hash_sha256": "ad60761842a96514",
+      "fetched_at": "2026-12-23T03:01:54Z",
+      "fetch_status": "ok",
+      "domain": "epoch.ai",
+      "path": "raw/the-plunging-price-of-thought.md",
+      "created_at": "2026-12-23T03:15:34Z"
+    },
+    {
+      "id": "notes-on-the-plunging-price-of-thought",
+      "type": "SourceNote",
+      "label": "Notes on: The plunging price of thought",
+      "title": "Notes on: The plunging price of thought",
+      "raw": "the-plunging-price-of-thought",
+      "url": "https://epoch.ai/publications/the-plunging-price-of-thought",
+      "created_at": "2026-12-23T03:02:45Z",
+      "updated_at": "2026-12-23T03:02:45Z",
+      "path": "source-notes/notes-on-the-plunging-price-of-thought.md"
+    },
+    {
+      "id": "benchmark-price-falls-fastest-at-sota-debut",
+      "type": "EvergreenNote",
+      "label": "Benchmark price falls fastest at SOTA debut",
+      "title": "Benchmark price falls fastest at SOTA debut",
+      "slug": "benchmark-price-falls-fastest-at-sota-debut",
+      "inputs": [
+        "notes-on-the-plunging-price-of-thought",
+        "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone"
+      ],
+      "provenance_urls": [
+        "https://epoch.ai/publications/the-plunging-price-of-thought",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://calltothink.com/blog/agent-benchmarks-ignore-cost/"
+      ],
+      "created_at": "2026-12-23T03:11:53Z",
+      "updated_at": "2026-12-23T03:11:53Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/benchmark-price-falls-fastest-at-sota-debut.md"
     }
   ],
   "edges": [
@@ -62071,6 +62136,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+      "target": "exfiltration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -65137,6 +65216,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-the-plunging-price-of-thought",
+      "target": "raw-the-plunging-price-of-thought"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
       "target": "raw-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates"
     },
@@ -67499,6 +67583,16 @@
       "type": "SYNTHESIZES",
       "source": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
       "target": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "benchmark-price-falls-fastest-at-sota-debut",
+      "target": "notes-on-the-plunging-price-of-thought"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "benchmark-price-falls-fastest-at-sota-debut",
+      "target": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone"
     },
     {
       "type": "SYNTHESIZES",
@@ -75105,15 +75199,92 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
-      "target": "exfiltration",
+      "source": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
+      "target": "dollar-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
-      "target": "every-agent",
+      "source": "notes-on-how-public-evals-work-and-fail-and-what-should-change",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-measuring-beyond-accuracy-saturation",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-plunging-price-of-thought",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-plunging-price-of-thought",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-plunging-price-of-thought",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "benchmark-price-falls-fastest-at-sota-debut",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "benchmark-price-falls-fastest-at-sota-debut",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "benchmark-price-falls-fastest-at-sota-debut",
+      "target": "joint-optimization",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
+      "target": "dollar-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
+      "target": "dollar-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
