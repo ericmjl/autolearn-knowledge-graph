@@ -74,6 +74,7 @@
 - [[notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89|Prompt caching: how Viktor runs threads 80% cheaper]]
 - [[notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction|ARC-KV: Amortizing Anchor Search for Reconstruction-Based KV Cache Compaction]]
 - [[notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co|Distributed Tracing Across Agent Service Boundaries: The Context Propagation Gap - TianPan.co]]
+- [[notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers|Context Window Economics and Budgeting | EngineersOfAI - Technical Education for AI Engineers]]
 
 ## Notes
 
@@ -134,6 +135,7 @@
 - [[sandbox-lifecycle-is-three-clocks-not-one|Sandbox lifecycle is three clocks, not one]]
 - [[anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context|Anchor selection amortizes across contexts while reconstruction stays per context]]
 - [[agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message|Agent boundaries break W3C tracing unless context travels inside the message]]
+- [[a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend|A shared ceiling leaks unless each sub-agent thread tracks its own spend]]
 
 ## Open questions
 

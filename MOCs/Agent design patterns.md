@@ -171,6 +171,7 @@
 - [[add-agent-autonomy-only-where-the-path-cannot-be-predicted|Add agent autonomy only where the path cannot be predicted]]
 - [[per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling|Per-task-class ceilings with tiered slowdown keep agent cost inside a ceiling]]
 - [[a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps|A fixed canary with a pinned cross-provider judge isolates silent provider swaps]]
+- [[a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend|A shared ceiling leaks unless each sub-agent thread tracks its own spend]]
 
 ## Open questions
 

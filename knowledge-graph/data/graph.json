@@ -41046,6 +41046,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message.md"
+    },
+    {
+      "id": "raw-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+      "type": "RawArticle",
+      "label": "Context Window Economics and Budgeting | EngineersOfAI - Technical Education for AI Engineers",
+      "title": "Context Window Economics and Budgeting | EngineersOfAI - Technical Education for AI Engineers",
+      "url": "https://engineersofai.com/docs/agentic-ai/context-engineering/context-window-economics-and-budgeting",
+      "hash_sha256": "51ce564db19b37b0",
+      "fetched_at": "2026-12-23T15:02:09Z",
+      "fetch_status": "ok",
+      "domain": "engineersofai.com",
+      "path": "raw/context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers.md",
+      "created_at": "2026-12-23T15:14:35Z"
+    },
+    {
+      "id": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+      "type": "SourceNote",
+      "label": "Notes on: Context Window Economics and Budgeting | EngineersOfAI - Technical Education for AI Engineers",
+      "title": "Notes on: Context Window Economics and Budgeting | EngineersOfAI - Technical Education for AI Engineers",
+      "raw": "context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+      "url": "https://engineersofai.com/docs/agentic-ai/context-engineering/context-window-economics-and-budgeting",
+      "created_at": "2026-12-23T15:03:25Z",
+      "updated_at": "2026-12-23T15:03:25Z",
+      "path": "source-notes/notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers.md"
+    },
+    {
+      "id": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+      "type": "EvergreenNote",
+      "label": "A shared ceiling leaks unless each sub-agent thread tracks its own spend",
+      "title": "A shared ceiling leaks unless each sub-agent thread tracks its own spend",
+      "slug": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+      "inputs": [
+        "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+        "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling"
+      ],
+      "provenance_urls": [
+        "https://engineersofai.com/docs/agentic-ai/context-engineering/context-window-economics-and-budgeting",
+        "https://lenvanderhof.com/en/blog/agent-runtime-budget/",
+        "https://arxiv.org/html/2604.22750v3",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-23T15:11:07Z",
+      "updated_at": "2026-12-23T15:11:07Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend.md"
     }
   ],
   "edges": [
@@ -62843,6 +62891,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+      "target": "context-loss",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "target": "agent-starts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -63716,6 +63799,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance",
       "target": "raw-context-rot-how-increasing-input-tokens-impacts-llm-performance"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+      "target": "raw-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers"
     },
     {
       "type": "SUMMARIZES",
@@ -67277,6 +67365,16 @@
       "target": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
       "why": "A\u2019s live-traffic shadow set and calendar-blindness argument independently evidence B\u2019s claim that calendar re-checks are inadequate and trigger-based re-audits are needed.",
       "relation": "supports"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+      "target": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+      "target": "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling"
     },
     {
       "type": "SYNTHESIZES",
@@ -76047,36 +76145,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
-      "target": "mcp-server",
+      "source": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
-      "target": "context-loss",
+      "source": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
-      "target": "agent-starts",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
-      "target": "mcp-server",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
-      "target": "agent-cannot",
+      "source": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
