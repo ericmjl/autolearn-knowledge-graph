@@ -1427,6 +1427,13 @@
   "publication": "arXiv",
   "date": "2026-11-07"
  },
+ "dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration": {
+  "title": "DIAL: Position-Debiased LLM Judges with Adaptive Human Preference Calibration",
+  "url": "https://arxiv.org/html/2609.31215",
+  "authors": "Zesheng Cai Affiliation The University",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and": {
   "title": "Did an AI Model Upgrade Change Your Research Results? Audit Drift with Frozen Tasks and Paired Retests | WeJot Knowledge Base",
   "url": "https://wj.pro/en-US/knowledge/ai-model-version-drift-evaluation",
