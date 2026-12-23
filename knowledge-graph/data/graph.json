@@ -40392,6 +40392,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers.md"
+    },
+    {
+      "id": "raw-ai-quality-drift-fairness-continuous-evaluation",
+      "type": "RawArticle",
+      "label": "AI Quality, Drift & Fairness: continuous evaluation",
+      "title": "AI Quality, Drift & Fairness: continuous evaluation",
+      "url": "https://www.dobryakov.net/blog/186/",
+      "hash_sha256": "cc7b613f2f51c8da",
+      "fetched_at": "2026-12-23T01:02:36Z",
+      "fetch_status": "ok",
+      "domain": "www.dobryakov.net",
+      "path": "raw/ai-quality-drift-fairness-continuous-evaluation.md",
+      "created_at": "2026-12-23T01:15:56Z"
+    },
+    {
+      "id": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+      "type": "SourceNote",
+      "label": "Notes on: AI Quality, Drift & Fairness: continuous evaluation",
+      "title": "Notes on: AI Quality, Drift & Fairness: continuous evaluation",
+      "raw": "ai-quality-drift-fairness-continuous-evaluation",
+      "url": "https://www.dobryakov.net/blog/186/",
+      "created_at": "2026-12-23T01:03:10Z",
+      "updated_at": "2026-12-23T01:03:10Z",
+      "path": "source-notes/notes-on-ai-quality-drift-fairness-continuous-evaluation.md"
+    },
+    {
+      "id": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+      "type": "EvergreenNote",
+      "label": "Drift monitoring cannot stand in for a fresh golden set",
+      "title": "Drift monitoring cannot stand in for a fresh golden set",
+      "slug": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+      "inputs": [
+        "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+        "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number"
+      ],
+      "provenance_urls": [
+        "https://www.dobryakov.net/blog/186/",
+        "https://www.splunk.com/en_us/blog/artificial-intelligence/introducing-evaluation-engine.html",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://galileo.ai/blog/multi-agent-ai-system-failure-recovery",
+        "https://en.wikipedia.org/wiki/Test",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.composo.ai/post/eval-drift/"
+      ],
+      "created_at": "2026-12-23T01:12:40Z",
+      "updated_at": "2026-12-23T01:12:40Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/drift-monitoring-cannot-stand-in-for-a-fresh-golden-set.md"
     }
   ],
   "edges": [
@@ -61951,6 +62003,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -62319,6 +62378,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
       "target": "raw-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+      "target": "raw-ai-quality-drift-fairness-continuous-evaluation"
     },
     {
       "type": "SUMMARIZES",
@@ -68783,6 +68847,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+      "target": "notes-on-ai-quality-drift-fairness-continuous-evaluation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+      "target": "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "drift-thresholds-route-the-shadow-set-intake",
       "target": "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia"
     },
@@ -74955,8 +75029,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
-      "target": "routing",
+      "source": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+      "target": "continuous-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

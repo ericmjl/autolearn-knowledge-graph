@@ -339,6 +339,7 @@
 - [[notes-on-closing-the-audit-gap-in-human-to-agent-delegation|Closing the Audit Gap in Human-to-Agent Delegation]]
 - [[notes-on-llm-as-judge-calibration|LLM-as-Judge Calibration]]
 - [[notes-on-rag-abstention-thresholds-balancing-errors-and-refusals|RAG Abstention Thresholds: Balancing Errors and Refusals]]
+- [[notes-on-ai-quality-drift-fairness-continuous-evaluation|AI Quality, Drift & Fairness: continuous evaluation]]
 
 ## Notes
 
@@ -700,6 +701,7 @@
 - [[correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers|Correlation IDs tie human approval checkpoints to agent actions across providers]]
 - [[monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event|Monthly gold-set re-scoring turns silent judge drift into an alert event]]
 - [[sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers|Sequential support gates keep agreeing sources from shipping unsupported answers]]
+- [[drift-monitoring-cannot-stand-in-for-a-fresh-golden-set|Drift monitoring cannot stand in for a fresh golden set]]
 
 ## Open questions
 
