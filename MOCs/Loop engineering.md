@@ -380,6 +380,7 @@
 - [[hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift|Hashed, version-stamped chunks are the precondition for catching embedding drift]]
 - [[warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control|Warm-pool sizing is a bet on traffic you don't control]]
 - [[slice-gates-and-graduating-traces-keep-the-deployment-gate-live|Slice gates and graduating traces keep the deployment gate live]]
+- [[warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate|Warm pool sizing is a control loop over burst shape, cost, and drain rate]]
 
 ## Open questions
 

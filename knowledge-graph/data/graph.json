@@ -40761,6 +40761,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/compaction-artifacts-carry-authority-by-appearance.md"
+    },
+    {
+      "id": "raw-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+      "type": "RawArticle",
+      "label": "Sandbox Warm Pool Sizing for Bursty Agent Workloads",
+      "title": "Sandbox Warm Pool Sizing for Bursty Agent Workloads",
+      "url": "https://sandboxreview.com/posts/sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+      "hash_sha256": "56e611921ba24722",
+      "fetched_at": "2026-12-23T09:01:39Z",
+      "fetch_status": "ok",
+      "domain": "sandboxreview.com",
+      "path": "raw/sandbox-warm-pool-sizing-for-bursty-agent-workloads.md",
+      "created_at": "2026-12-23T09:13:08Z"
+    },
+    {
+      "id": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+      "type": "SourceNote",
+      "label": "Notes on: Sandbox Warm Pool Sizing for Bursty Agent Workloads",
+      "title": "Notes on: Sandbox Warm Pool Sizing for Bursty Agent Workloads",
+      "raw": "sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+      "url": "https://sandboxreview.com/posts/sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+      "created_at": "2026-12-23T09:02:15Z",
+      "updated_at": "2026-12-23T09:02:15Z",
+      "path": "source-notes/notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads.md"
+    },
+    {
+      "id": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+      "type": "EvergreenNote",
+      "label": "Warm pool sizing is a control loop over burst shape, cost, and drain rate",
+      "title": "Warm pool sizing is a control loop over burst shape, cost, and drain rate",
+      "slug": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+      "inputs": [
+        "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+        "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+        "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot"
+      ],
+      "provenance_urls": [
+        "https://sandboxreview.com/posts/sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+        "https://tianpan.co/blog/2026/07/02/the-warm-sandbox-pool",
+        "https://www.getqpro.com/blog/sandbox-startup-benchmark-2026",
+        "https://docs.openhands.dev/cookbook/warm-sandbox-pool",
+        "https://dev.to/aiagentengineering/how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies-14pk"
+      ],
+      "created_at": "2026-12-23T09:09:15Z",
+      "updated_at": "2026-12-23T09:09:15Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate.md"
     }
   ],
   "edges": [
@@ -62495,6 +62544,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-artifacts-carry-authority-by-appearance",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -65168,6 +65238,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-sandbox-session-timeouts-and-cleanup-policies",
       "target": "raw-sandbox-session-timeouts-and-cleanup-policies"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+      "target": "raw-sandbox-warm-pool-sizing-for-bursty-agent-workloads"
     },
     {
       "type": "SUMMARIZES",
@@ -75426,6 +75501,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+      "target": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+      "target": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+      "target": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity",
       "target": "notes-on-warm-sandbox-pool-openhands-docs"
     },
@@ -75604,22 +75694,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-artifacts-carry-authority-by-appearance",
-      "target": "tool-output",
+      "source": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+      "target": "feedback-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

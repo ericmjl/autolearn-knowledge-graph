@@ -33,6 +33,7 @@
 - [[notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom|Designing Spend Guardrails for Agents That Amplify Token Usage — OpenAgent.Mom]]
 - [[notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine|The Warm Sandbox Pool: Infrastructure Economics When Every Agent Task Gets Its Own Machine - TianPan.co]]
 - [[notes-on-the-plunging-price-of-thought|The plunging price of thought]]
+- [[notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads|Sandbox Warm Pool Sizing for Bursty Agent Workloads]]
 
 ## Notes
 
@@ -79,6 +80,7 @@
 - [[self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier|Self-consistency matches multi-agent coordination on the cost-accuracy frontier]]
 - [[warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control|Warm-pool sizing is a bet on traffic you don't control]]
 - [[benchmark-price-falls-fastest-at-sota-debut|Benchmark price falls fastest at SOTA debut]]
+- [[warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate|Warm pool sizing is a control loop over burst shape, cost, and drain rate]]
 
 ## Open questions
 
