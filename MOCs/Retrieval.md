@@ -88,6 +88,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer|Embedding Drift and Stale Vectors: The Silent RAG Pipeline Killer]]
 - [[notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba|Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation]]
 - [[notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction|ARC-KV: Amortizing Anchor Search for Reconstruction-Based KV Cache Compaction]]
+- [[notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa|Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA]]
 
 ## Notes
 
@@ -151,6 +152,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[cross-session-memory-decay-is-an-evidence-use-failure|Cross-session memory decay is an evidence-use failure]]
 - [[deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole|Deterministic vector IDs and cardinality asserts close the ingestion-side dedup hole]]
 - [[distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling|Distribution shift forces recalibration of the evidence gates, not re-labeling]]
+- [[surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route|Surface-text routing sends each two-hop query down its own retrieval route]]
 
 ## See also
 
