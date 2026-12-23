@@ -15293,46 +15293,28 @@
  {
   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
   "kind": "evergreen",
-  "surface": "Compaction",
-  "type": "Method",
-  "quote": "Compaction timing follows the cache lifecycle",
-  "id": "compaction",
-  "how": "alias"
+  "surface": "compaction timing",
+  "type": "Concept",
+  "quote": "Compaction timing follows the cache lifecycle: never rewrite a prefix while the thread is hot",
+  "id": "compaction-timing",
+  "how": "new"
  },
  {
   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
   "kind": "evergreen",
-  "surface": "Cache lifecycle",
+  "surface": "cache lifecycle",
   "type": "Concept",
-  "quote": "Compaction timing follows the cache lifecycle",
+  "quote": "Compaction timing follows the cache lifecycle: never rewrite a prefix while the thread is hot",
   "id": "cache-lifecycle",
   "how": "alias"
  },
  {
   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
   "kind": "evergreen",
-  "surface": "Operating rule",
-  "type": "Concept",
-  "quote": "The combined rule is an operating rule, not a constant",
-  "id": "operating-rule",
-  "how": "alias"
- },
- {
-  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
-  "kind": "evergreen",
-  "surface": "tau",
-  "type": "Metric",
-  "quote": "tau, the share of budget in use at the first call",
-  "id": "tau",
-  "how": "alias"
- },
- {
-  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
-  "kind": "evergreen",
-  "surface": "Compression",
-  "type": "Metric",
-  "quote": "the compression factor Tin(rk)/Tin(rk+1)",
-  "id": "compression",
+  "surface": "compaction",
+  "type": "Method",
+  "quote": "In the Viktor source, a compaction that replaces older turns rewrites the prompt prefix near the beginning",
+  "id": "compaction",
   "how": "alias"
  },
  {
@@ -15347,10 +15329,19 @@
  {
   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
   "kind": "evergreen",
-  "surface": "81.8% reduction",
+  "surface": "tau",
   "type": "Metric",
-  "quote": "an 81.8% reduction",
-  "id": "81.8-reduction",
+  "quote": "the trigger is measured per model: tau, the share of budget in use at the first call",
+  "id": "tau",
+  "how": "alias"
+ },
+ {
+  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+  "kind": "evergreen",
+  "surface": "compression factor",
+  "type": "Metric",
+  "quote": "the compression factor Tin(rk)/Tin(rk+1), each differing across models",
+  "id": "compression-factor",
   "how": "alias"
  },
  {
@@ -15365,28 +15356,28 @@
  {
   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
   "kind": "evergreen",
-  "surface": "Append-only log",
-  "type": "Method",
-  "quote": "every thread run as an append-only log",
-  "id": "append-only-log",
+  "surface": "Viktor",
+  "type": "Organization",
+  "quote": "In the Viktor source, a compaction that replaces older turns rewrites the prompt prefix near the beginning",
+  "id": "viktor",
   "how": "alias"
  },
  {
   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
   "kind": "evergreen",
-  "surface": "Summarization",
-  "type": "Method",
-  "quote": "Summarization rides the thread's own cache rather than a fresh call",
-  "id": "summarization",
+  "surface": "verbatim tail",
+  "type": "Concept",
+  "quote": "compact late on a hot thread, compact early against the TTL on an idle one, and keep the verbatim tail",
+  "id": "verbatim-tail",
   "how": "alias"
  },
  {
   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
   "kind": "evergreen",
-  "surface": "GPT",
-  "type": "Tool",
-  "quote": "GPT 3.7x",
-  "id": "gpt",
+  "surface": "81.8% reduction",
+  "type": "Metric",
+  "quote": "the example thread drops from $11.35 to $2.07 on Claude Opus 4.8, an 81.8% reduction",
+  "id": "81.8-reduction",
   "how": "alias"
  },
  {
@@ -90738,6 +90729,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+  "kind": "source-note",
+  "surface": "Prompt caching",
+  "type": "Concept",
+  "quote": "how its thread engine turns provider prompt caching into a lifecycle component",
+  "id": "prompt-caching",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+  "kind": "source-note",
+  "surface": "Viktor",
+  "type": "Organization",
+  "quote": "The Viktor article walks through how its thread engine turns provider prompt caching into a lifecycle component",
+  "id": "viktor",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+  "kind": "source-note",
+  "surface": "Thread engine",
+  "type": "Method",
+  "quote": "how its thread engine turns provider prompt caching into a lifecycle component",
+  "id": "thread-engine",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.8",
+  "type": "Tool",
+  "quote": "On Claude Opus 4.8 a 25% premium writes a prefix into the cache",
+  "id": "claude-opus-4-8",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic uses explicit breakpoints, a 1.25x write premium, and a 5-minute sliding TTL",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI caches automatically and bills 0.1x with no breakpoints",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+  "kind": "source-note",
+  "surface": "Compaction",
+  "type": "Method",
+  "quote": "Compaction rides the thread's own cache.",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+  "kind": "source-note",
+  "surface": "cache",
+  "type": "Concept",
+  "quote": "Compaction rides the thread's own cache.",
+  "id": "cache",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+  "kind": "source-note",
+  "surface": "5-minute sliding TTL",
+  "type": "Concept",
+  "quote": "a 5-minute sliding TTL tuned for the 3-minute idle clock",
+  "id": "5-minute-sliding-ttl",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+  "kind": "source-note",
+  "surface": "cache breakpoints",
+  "type": "Concept",
+  "quote": "places cache breakpoints on the system prompt, the tool block, and the last two user messages",
+  "id": "cache-breakpoints",
+  "how": "new"
+ },
+ {
   "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
   "kind": "source-note",
   "surface": "Viktor",
@@ -95721,7 +95802,7 @@
   "type": "Concept",
   "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate.",
   "id": "warm-pool-sizing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
@@ -95730,7 +95811,7 @@
   "type": "Concept",
   "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate.",
   "id": "burst-shape",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
@@ -95739,7 +95820,7 @@
   "type": "Concept",
   "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate.",
   "id": "provisioning-latency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
@@ -95748,7 +95829,7 @@
   "type": "Concept",
   "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate.",
   "id": "sandbox-cost-per-unit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
@@ -95766,7 +95847,7 @@
   "type": "Metric",
   "quote": "Warm Pool Efficiency (ratio of allocations served from warm vs cold start) is the clearest health signal",
   "id": "warm-pool-efficiency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
@@ -95775,7 +95856,7 @@
   "type": "Tool",
   "quote": "GKE Agent Sandbox warm pools handle 300 allocations per second per cluster, 90% inside 200ms.",
   "id": "gke-agent-sandbox",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
@@ -95793,7 +95874,7 @@
   "type": "Method",
   "quote": "Blaxel's resume path (under 25ms with full state) only works because the platform was built around that resume path from day one",
   "id": "resume-path",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
@@ -95811,7 +95892,7 @@
   "type": "Concept",
   "quote": "Heavy isolation (gVisor user-space kernel, Firecracker microVMs with 125ms boot and <5MiB overhead, confidential computing) buys stronger guarantees",
   "id": "heavy-isolation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
@@ -95820,7 +95901,7 @@
   "type": "Concept",
   "quote": "Deterministic teardown is the security property warm pools must preserve.",
   "id": "deterministic-teardown",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
@@ -95847,7 +95928,7 @@
   "type": "Person",
   "quote": "Tomás Echeverría's 2026-09-18 piece argues that warm pool sizing is an engineering discipline",
   "id": "tomás-echeverría",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-scaling-test-time-compute-for-llm-agents",
@@ -138867,7 +138948,7 @@
   "type": "Concept",
   "quote": "The warm/cold/on-demand split is where the arithmetic lands.",
   "id": "warm-cold-on-demand-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
@@ -138876,7 +138957,7 @@
   "type": "Concept",
   "quote": "The warm tier is sized to absorb the p99 burst with zero cold starts",
   "id": "warm-tier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
@@ -138885,7 +138966,7 @@
   "type": "Concept",
   "quote": "Isolation tier sets the floor this pool cannot move: Firecracker microVMs boot in 125ms with under 5 MiB overhead",
   "id": "isolation-tier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",

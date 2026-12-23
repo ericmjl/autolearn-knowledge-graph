@@ -1,46 +1,30 @@
 {
  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
  "verifier_version": "v2",
- "candidates": 4,
- "prompt_tokens": 966,
- "completion_tokens": 1280,
- "reasoning_tokens": 1107,
+ "candidates": 2,
+ "prompt_tokens": 911,
+ "completion_tokens": 947,
+ "reasoning_tokens": 849,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 33.3,
- "completion_tokens_all": 1280,
+ "seconds": 32.2,
+ "completion_tokens_all": 947,
  "judgments": [
   {
    "id": 0,
-   "source": "Compaction",
+   "source": "compaction timing",
    "relation": "depends_on",
-   "target": "Cache lifecycle",
+   "target": "cache lifecycle",
    "verdict": "supported",
    "reason": "Quote says compaction timing follows the cache lifecycle."
   },
   {
    "id": 1,
-   "source": "Operating rule",
-   "relation": "uses",
-   "target": "tau",
-   "verdict": "co_mention",
-   "reason": "Tau is mentioned as something to measure, not used by the rule."
-  },
-  {
-   "id": 2,
-   "source": "Operating rule",
-   "relation": "uses",
-   "target": "Compression",
-   "verdict": "co_mention",
-   "reason": "Compression is mentioned as something to measure, not used by the rule."
-  },
-  {
-   "id": 3,
    "source": "Claude Opus 4.8",
    "relation": "measured_by",
    "target": "81.8% reduction",
    "verdict": "co_mention",
-   "reason": "Reduction is reported for the example thread, not for Claude Opus 4.8."
+   "reason": "Quote reports an example-thread cost drop on Claude Opus 4.8, not the model measured by the reduction."
   }
  ]
 }

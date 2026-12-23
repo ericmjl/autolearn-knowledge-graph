@@ -4,40 +4,30 @@
  "prompt_version": "e3",
  "model": "inkling-2-mini",
  "mode": "whole",
- "note_sha": "b34295416347b130",
- "extracted_at": "2026-12-14T22:28:54-05:00",
- "prompt_tokens": 1589,
- "completion_tokens": 5234,
- "reasoning_tokens": 4381,
+ "note_sha": "ae3d53b67c96822f",
+ "extracted_at": "2026-12-23T05:22:13-05:00",
+ "prompt_tokens": 1632,
+ "completion_tokens": 4053,
+ "reasoning_tokens": 3382,
  "finish_reason": "stop",
  "attempts": 2,
- "seconds": 558.4,
- "completion_tokens_all": 17234,
+ "seconds": 582.6,
+ "completion_tokens_all": 16053,
  "entities": [
   {
-   "name": "Compaction",
+   "name": "compaction timing",
+   "type": "Concept",
+   "quote": "Compaction timing follows the cache lifecycle: never rewrite a prefix while the thread is hot"
+  },
+  {
+   "name": "cache lifecycle",
+   "type": "Concept",
+   "quote": "Compaction timing follows the cache lifecycle: never rewrite a prefix while the thread is hot"
+  },
+  {
+   "name": "compaction",
    "type": "Method",
-   "quote": "Compaction timing follows the cache lifecycle"
-  },
-  {
-   "name": "Cache lifecycle",
-   "type": "Concept",
-   "quote": "Compaction timing follows the cache lifecycle"
-  },
-  {
-   "name": "Operating rule",
-   "type": "Concept",
-   "quote": "The combined rule is an operating rule, not a constant"
-  },
-  {
-   "name": "tau",
-   "type": "Metric",
-   "quote": "tau, the share of budget in use at the first call"
-  },
-  {
-   "name": "Compression",
-   "type": "Metric",
-   "quote": "the compression factor Tin(rk)/Tin(rk+1)"
+   "quote": "In the Viktor source, a compaction that replaces older turns rewrites the prompt prefix near the beginning"
   },
   {
    "name": "Claude Opus 4.8",
@@ -45,9 +35,14 @@
    "quote": "the example thread drops from $11.35 to $2.07 on Claude Opus 4.8"
   },
   {
-   "name": "81.8% reduction",
+   "name": "tau",
    "type": "Metric",
-   "quote": "an 81.8% reduction"
+   "quote": "the trigger is measured per model: tau, the share of budget in use at the first call"
+  },
+  {
+   "name": "compression factor",
+   "type": "Metric",
+   "quote": "the compression factor Tin(rk)/Tin(rk+1), each differing across models"
   },
   {
    "name": "Anthropic",
@@ -55,84 +50,46 @@
    "quote": "inside the 5-minute Anthropic TTL that closes at minute 5"
   },
   {
-   "name": "Append-only log",
-   "type": "Method",
-   "quote": "every thread run as an append-only log"
+   "name": "Viktor",
+   "type": "Organization",
+   "quote": "In the Viktor source, a compaction that replaces older turns rewrites the prompt prefix near the beginning"
   },
   {
-   "name": "Summarization",
-   "type": "Method",
-   "quote": "Summarization rides the thread's own cache rather than a fresh call"
+   "name": "verbatim tail",
+   "type": "Concept",
+   "quote": "compact late on a hot thread, compact early against the TTL on an idle one, and keep the verbatim tail"
   },
   {
-   "name": "GPT",
-   "type": "Tool",
-   "quote": "GPT 3.7x"
+   "name": "81.8% reduction",
+   "type": "Metric",
+   "quote": "the example thread drops from $11.35 to $2.07 on Claude Opus 4.8, an 81.8% reduction"
   }
  ],
  "relations": [
   {
-   "source": "Compaction",
+   "source": "compaction timing",
    "relation": "depends_on",
-   "target": "Cache lifecycle",
-   "quote": "Compaction timing follows the cache lifecycle",
+   "target": "cache lifecycle",
+   "quote": "Compaction timing follows the cache lifecycle: never rewrite a prefix while the thread is hot",
    "verifier": "supported",
    "verifier_reason": "Quote says compaction timing follows the cache lifecycle."
   }
  ],
- "dropped": [
-  {
-   "kind": "entity",
-   "item": {
-    "name": "Verbatim tail",
-    "type": "Concept",
-    "quote": "the newest ~13,000 tokens always surviving verbatim"
-   },
-   "reason": "quote does not name the entity"
-  },
-  {
-   "kind": "relation",
-   "item": {
-    "source": "Operating rule",
-    "relation": "uses",
-    "target": "Verbatim tail",
-    "quote": "The combined rule is an operating rule, not a constant: measure tau and compression per model, then ask the cache-lifecycle question before the trigger fires, compact late on a hot thread, compact early against the TTL on an idle one, and keep the verbatim tail."
-   },
-   "reason": "endpoint not an extracted entity"
-  }
- ],
+ "dropped": [],
  "direction_flipped": [],
  "retyped": [],
  "raw_counts": {
-  "entities": 12,
-  "relations": 5
+  "entities": 10,
+  "relations": 2
  },
  "rejected_by_verifier": [
-  {
-   "source": "Operating rule",
-   "relation": "uses",
-   "target": "tau",
-   "quote": "The combined rule is an operating rule, not a constant: measure tau and compression per model",
-   "verifier": "co_mention",
-   "verifier_reason": "Tau is mentioned as something to measure, not used by the rule.",
-   "rule": "uses with Metric object dropped"
-  },
-  {
-   "source": "Operating rule",
-   "relation": "uses",
-   "target": "Compression",
-   "quote": "The combined rule is an operating rule, not a constant: measure tau and compression per model",
-   "verifier": "co_mention",
-   "verifier_reason": "Compression is mentioned as something to measure, not used by the rule.",
-   "rule": "uses with Metric object dropped"
-  },
   {
    "source": "Claude Opus 4.8",
    "relation": "measured_by",
    "target": "81.8% reduction",
    "quote": "the example thread drops from $11.35 to $2.07 on Claude Opus 4.8, an 81.8% reduction",
    "verifier": "co_mention",
-   "verifier_reason": "Reduction is reported for the example thread, not for Claude Opus 4.8."
+   "verifier_reason": "Quote reports an example-thread cost drop on Claude Opus 4.8, not the model measured by the reduction."
   }
  ]
 }

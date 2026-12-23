@@ -42673,21 +42673,9 @@
    "aliases": [],
    "status": "auto"
   },
-  "operating-rule": {
-   "name": "Operating rule",
-   "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
   "81.8-reduction": {
    "name": "81.8% reduction",
    "type": "Metric",
-   "aliases": [],
-   "status": "auto"
-  },
-  "append-only-log": {
-   "name": "Append-only log",
-   "type": "Method",
    "aliases": [],
    "status": "auto"
   },
@@ -56565,6 +56553,30 @@
   },
   "isolation-tier": {
    "name": "Isolation tier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-timing": {
+   "name": "compaction timing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thread-engine": {
+   "name": "Thread engine",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cache": {
+   "name": "cache",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cache-breakpoints": {
+   "name": "cache breakpoints",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -86223,6 +86235,36 @@
    "string": 0.762,
    "cosine": 0.771,
    "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compaction timing",
+   "b": "compaction item",
+   "b_id": "compaction-item",
+   "string": 0.812,
+   "cosine": 0.796,
+   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cache",
+   "b": "KV cache",
+   "b_id": "kv-cache",
+   "string": 0.769,
+   "cosine": 0.807,
+   "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cache breakpoints",
+   "b": "cache_control breakpoint",
+   "b_id": "cache_control-breakpoint",
+   "string": 0.8,
+   "cosine": 0.882,
+   "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
