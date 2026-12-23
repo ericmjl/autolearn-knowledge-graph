@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 871,
+ "completion_tokens": 215,
+ "reasoning_tokens": 121,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.2,
+ "completion_tokens_all": 215,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "uncertainty",
+   "relation": "contrasts_with",
+   "target": "confidence",
+   "verdict": "supported",
+   "reason": "Quote sets uncertainty against confidence (\"not just report confidence\")."
+  },
+  {
+   "id": 1,
+   "source": "action quality",
+   "relation": "contrasts_with",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote sets action quality against accuracy (\"not accuracy alone\")."
+  }
+ ]
+}

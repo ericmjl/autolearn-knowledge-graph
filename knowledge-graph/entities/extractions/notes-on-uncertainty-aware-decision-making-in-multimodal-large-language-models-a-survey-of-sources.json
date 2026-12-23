@@ -1,0 +1,109 @@
+{
+ "note": "notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "69b0b121029a9c11",
+ "extracted_at": "2026-12-22T23:17:37-05:00",
+ "prompt_tokens": 1818,
+ "completion_tokens": 3570,
+ "reasoning_tokens": 2921,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 306.9,
+ "completion_tokens_all": 15570,
+ "entities": [
+  {
+   "name": "Uncertainty-Aware Decision Making in Multimodal Large Language Models",
+   "type": "Paper",
+   "quote": "Notes on: Uncertainty-Aware Decision Making in Multimodal Large Language Models: A Survey of Sources, Signals, Calibration, and Actions"
+  },
+  {
+   "name": "uncertainty",
+   "type": "Concept",
+   "quote": "Uncertainty is useful when it changes what the system does."
+  },
+  {
+   "name": "confidence",
+   "type": "Concept",
+   "quote": "Uncertainty should drive behavior, not just report confidence."
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "Calibration should preserve enough source information to guide action, rather than collapsing perception, grounding, reasoning, and answerability into one value."
+  },
+  {
+   "name": "abstention",
+   "type": "Concept",
+   "quote": "Abstention is a calibrated decision, not a reflex."
+  },
+  {
+   "name": "action quality",
+   "type": "Metric",
+   "quote": "Evaluation should score action quality, not accuracy alone."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Evaluation should score action quality, not accuracy alone."
+  },
+  {
+   "name": "IDK",
+   "type": "Concept",
+   "quote": "if the action is IDK, the target is evidence sufficiency or answerability"
+  },
+  {
+   "name": "verbalized confidence",
+   "type": "Method",
+   "quote": "Black-box systems must rely on sampling, verbalized confidence, external verifiers, judge scores, and user interaction."
+  }
+ ],
+ "relations": [
+  {
+   "source": "uncertainty",
+   "relation": "contrasts_with",
+   "target": "confidence",
+   "quote": "Uncertainty should drive behavior, not just report confidence.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets uncertainty against confidence (\"not just report confidence\")."
+  },
+  {
+   "source": "action quality",
+   "relation": "contrasts_with",
+   "target": "accuracy",
+   "quote": "Evaluation should score action quality, not accuracy alone.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets action quality against accuracy (\"not accuracy alone\")."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "AbstainEQA",
+    "type": "Dataset",
+    "quote": "AbstainEQA-style embodied settings show IDK is an interaction policy under partial evidence"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "AbstainEQA",
+    "relation": "uses",
+    "target": "IDK",
+    "quote": "AbstainEQA-style embodied settings show IDK is an interaction policy under partial evidence"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

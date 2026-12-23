@@ -1,0 +1,86 @@
+{
+ "note": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "00539b67ff66424d",
+ "extracted_at": "2026-12-22T23:14:55-05:00",
+ "prompt_tokens": 1340,
+ "completion_tokens": 5845,
+ "reasoning_tokens": 5354,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 148.1,
+ "completion_tokens_all": 5845,
+ "entities": [
+  {
+   "name": "source-aware uncertainty routing",
+   "type": "Concept",
+   "quote": "Source-aware uncertainty routing decides when an agent should answer, abstain, or escalate"
+  },
+  {
+   "name": "uncertainty-aware decision-making survey",
+   "type": "Paper",
+   "quote": "According to the uncertainty-aware decision-making survey, uncertainty enters an agent through distinct sources"
+  },
+  {
+   "name": "confidence quality",
+   "type": "Concept",
+   "quote": "the survey evaluates behavior under uncertainty rather than confidence quality alone"
+  },
+  {
+   "name": "source-aware pipeline",
+   "type": "Concept",
+   "quote": "the abstain decision becomes one node in a source-aware pipeline, not a prompt detail"
+  },
+  {
+   "name": "abstain decision",
+   "type": "Concept",
+   "quote": "the abstain decision becomes one node in a source-aware pipeline, not a prompt detail"
+  },
+  {
+   "name": "calibration and risk control",
+   "type": "Concept",
+   "quote": "Calibration and risk control attach these actions to an explicit operating point"
+  },
+  {
+   "name": "explicit operating point",
+   "type": "Concept",
+   "quote": "Calibration and risk control attach these actions to an explicit operating point"
+  },
+  {
+   "name": "action quality",
+   "type": "Metric",
+   "quote": "evaluated on action quality"
+  }
+ ],
+ "relations": [
+  {
+   "source": "abstain decision",
+   "relation": "part_of",
+   "target": "source-aware pipeline",
+   "quote": "the abstain decision becomes one node in a source-aware pipeline, not a prompt detail",
+   "verifier": "supported",
+   "verifier_reason": "Quote says abstain decision becomes one node in the source-aware pipeline."
+  },
+  {
+   "source": "calibration and risk control",
+   "relation": "uses",
+   "target": "explicit operating point",
+   "quote": "Calibration and risk control attach these actions to an explicit operating point",
+   "verifier": "supported",
+   "verifier_reason": "Quote says calibration and risk control attach actions to an explicit operating point.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

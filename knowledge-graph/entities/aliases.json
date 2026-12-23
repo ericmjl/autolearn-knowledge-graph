@@ -56226,6 +56226,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "uncertainty-aware-decision-making-in-multimodal-large-language-models": {
+   "name": "Uncertainty-Aware Decision Making in Multimodal Large Language Models",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-quality": {
+   "name": "action quality",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "idk": {
+   "name": "IDK",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "source-aware-uncertainty-routing": {
+   "name": "source-aware uncertainty routing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uncertainty-aware-decision-making-survey": {
+   "name": "uncertainty-aware decision-making survey",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confidence-quality": {
+   "name": "confidence quality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "source-aware-pipeline": {
+   "name": "source-aware pipeline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstain-decision": {
+   "name": "abstain decision",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-and-risk-control": {
+   "name": "calibration and risk control",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "explicit-operating-point": {
+   "name": "explicit operating point",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -85661,6 +85721,26 @@
    "string": 0.75,
    "cosine": 0.817,
    "note": "notes-on-the-plunging-price-of-thought",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "action quality",
+   "b": "decision quality",
+   "b_id": "decision-quality",
+   "string": 0.8,
+   "cosine": 0.826,
+   "note": "notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "abstain decision",
+   "b": "baseline decision",
+   "b_id": "baseline-decision",
+   "string": 0.788,
+   "cosine": 0.777,
+   "note": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

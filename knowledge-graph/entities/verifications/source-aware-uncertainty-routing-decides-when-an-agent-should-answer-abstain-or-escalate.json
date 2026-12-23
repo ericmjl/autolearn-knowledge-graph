@@ -1,0 +1,30 @@
+{
+ "note": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 886,
+ "completion_tokens": 379,
+ "reasoning_tokens": 288,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.9,
+ "completion_tokens_all": 379,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "abstain decision",
+   "relation": "part_of",
+   "target": "source-aware pipeline",
+   "verdict": "supported",
+   "reason": "Quote says abstain decision becomes one node in the source-aware pipeline."
+  },
+  {
+   "id": 1,
+   "source": "calibration and risk control",
+   "relation": "uses",
+   "target": "explicit operating point",
+   "verdict": "supported",
+   "reason": "Quote says calibration and risk control attach actions to an explicit operating point."
+  }
+ ]
+}
