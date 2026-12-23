@@ -4290,6 +4290,13 @@
   "publication": "Morteza Bahmani",
   "date": "2026-11-09"
  },
+ "the-plunging-price-of-thought": {
+  "title": "The plunging price of thought",
+  "url": "https://epoch.ai/publications/the-plunging-price-of-thought",
+  "authors": "Luke Emberson, David Roodman",
+  "publication": "Epoch AI",
+  "date": "2026-09-22"
+ },
  "the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates": {
   "title": "The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co",
   "url": "https://tianpan.co/blog/2026/06/03/the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
