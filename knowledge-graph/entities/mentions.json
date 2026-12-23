@@ -10386,6 +10386,51 @@
   "how": "alias"
  },
  {
+  "note": "anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context",
+  "kind": "evergreen",
+  "surface": "ARC-KV",
+  "type": "Method",
+  "quote": "In the ARC-KV source, one value-aware indexer trained per frozen base model",
+  "id": "arc-kv",
+  "how": "new"
+ },
+ {
+  "note": "anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context",
+  "kind": "evergreen",
+  "surface": "OMP-based anchor search",
+  "type": "Method",
+  "quote": "replacing iterative OMP-based anchor search",
+  "id": "omp-based-anchor-search",
+  "how": "new"
+ },
+ {
+  "note": "anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context",
+  "kind": "evergreen",
+  "surface": "QuALITY",
+  "type": "Dataset",
+  "quote": "At 10% retention on QuALITY",
+  "id": "quality-system",
+  "how": "alias"
+ },
+ {
+  "note": "anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context",
+  "kind": "evergreen",
+  "surface": "Qwen3-8B",
+  "type": "Tool",
+  "quote": "0.5034 on QuALITY with Qwen3-8B",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context",
+  "kind": "evergreen",
+  "surface": "Gemma-3-12B-IT",
+  "type": "Tool",
+  "quote": "0.6846 with Gemma-3-12B-IT",
+  "id": "gemma-3-12b-it",
+  "how": "alias"
+ },
+ {
   "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
   "kind": "evergreen",
   "surface": "judge drift",
@@ -15297,7 +15342,7 @@
   "type": "Concept",
   "quote": "Compaction timing follows the cache lifecycle: never rewrite a prefix while the thread is hot",
   "id": "compaction-timing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
@@ -47194,6 +47239,69 @@
   "quote": "if the agent can modify its own audit log, the log is worthless",
   "id": "agent-audit-log",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
+  "kind": "source-note",
+  "surface": "ARC-KV",
+  "type": "Method",
+  "quote": "ARC-KV splits KV-cache compaction into an amortized value-aware indexer",
+  "id": "arc-kv",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
+  "kind": "source-note",
+  "surface": "QuALITY",
+  "type": "Dataset",
+  "quote": "across QuALITY, RULER, and LongBench v1",
+  "id": "quality-system",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
+  "kind": "source-note",
+  "surface": "RULER",
+  "type": "Dataset",
+  "quote": "across QuALITY, RULER, and LongBench v1",
+  "id": "ruler",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
+  "kind": "source-note",
+  "surface": "LongBench v1",
+  "type": "Dataset",
+  "quote": "across QuALITY, RULER, and LongBench v1",
+  "id": "longbench-v1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
+  "kind": "source-note",
+  "surface": "Root-mean-square (RMS) pooling",
+  "type": "Method",
+  "quote": "Root-mean-square (RMS) pooling of per-query scores beats mean and max pooling",
+  "id": "root-mean-square-pooling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "ARC-KV beats OMP-based Attention Matching on accuracy and speed",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
+  "kind": "source-note",
+  "surface": "compaction time",
+  "type": "Metric",
+  "quote": "reducing reported per-sample compaction time from 959.8 s to 37.3 s",
+  "id": "compaction-time",
+  "how": "new"
  },
  {
   "note": "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
@@ -90753,7 +90861,7 @@
   "type": "Method",
   "quote": "how its thread engine turns provider prompt caching into a lifecycle component",
   "id": "thread-engine",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
@@ -90798,7 +90906,7 @@
   "type": "Concept",
   "quote": "Compaction rides the thread's own cache.",
   "id": "cache",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper-b5ad89",
@@ -90816,7 +90924,7 @@
   "type": "Concept",
   "quote": "places cache breakpoints on the system prompt, the tool block, and the last two user messages",
   "id": "cache-breakpoints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",

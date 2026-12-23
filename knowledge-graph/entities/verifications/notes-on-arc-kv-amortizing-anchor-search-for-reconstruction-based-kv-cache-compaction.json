@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1212,
+ "completion_tokens": 750,
+ "reasoning_tokens": 506,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.6,
+ "completion_tokens_all": 750,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ARC-KV",
+   "relation": "evaluated_on",
+   "target": "QuALITY",
+   "verdict": "supported",
+   "reason": "Quote ranks ARC-KV across QuALITY benchmark-retention settings."
+  },
+  {
+   "id": 1,
+   "source": "ARC-KV",
+   "relation": "evaluated_on",
+   "target": "RULER",
+   "verdict": "supported",
+   "reason": "Quote ranks ARC-KV across RULER benchmark-retention settings."
+  },
+  {
+   "id": 2,
+   "source": "ARC-KV",
+   "relation": "evaluated_on",
+   "target": "LongBench v1",
+   "verdict": "supported",
+   "reason": "Quote ranks ARC-KV across LongBench v1 settings."
+  },
+  {
+   "id": 3,
+   "source": "ARC-KV",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote compares ARC-KV against Attention Matching on accuracy."
+  },
+  {
+   "id": 4,
+   "source": "ARC-KV",
+   "relation": "measured_by",
+   "target": "compaction time",
+   "verdict": "supported",
+   "reason": "Quote reports ARC-KV reducing per-sample compaction time."
+  },
+  {
+   "id": 5,
+   "source": "Root-mean-square (RMS) pooling",
+   "relation": "evaluated_on",
+   "target": "QuALITY",
+   "verdict": "supported",
+   "reason": "Quote compares RMS pooling on QuALITY."
+  }
+ ]
+}

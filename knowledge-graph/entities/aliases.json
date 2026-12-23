@@ -38051,7 +38051,8 @@
    "name": "Quality system",
    "type": "Concept",
    "aliases": [
-    "quality"
+    "quality",
+    "QuALITY"
    ],
    "status": "auto"
   },
@@ -56578,6 +56579,30 @@
   "cache-breakpoints": {
    "name": "cache breakpoints",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arc-kv": {
+   "name": "ARC-KV",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "omp-based-anchor-search": {
+   "name": "OMP-based anchor search",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "root-mean-square-pooling": {
+   "name": "Root-mean-square (RMS) pooling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-time": {
+   "name": "compaction time",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }

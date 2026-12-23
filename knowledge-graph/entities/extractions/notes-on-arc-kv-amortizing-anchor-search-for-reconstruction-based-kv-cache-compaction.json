@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7d61116f80a3e2f2",
+ "extracted_at": "2026-12-23T06:20:31-05:00",
+ "prompt_tokens": 2056,
+ "completion_tokens": 5756,
+ "reasoning_tokens": 4752,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 220.0,
+ "completion_tokens_all": 5756,
+ "entities": [
+  {
+   "name": "ARC-KV",
+   "type": "Method",
+   "quote": "ARC-KV splits KV-cache compaction into an amortized value-aware indexer"
+  },
+  {
+   "name": "QuALITY",
+   "type": "Dataset",
+   "quote": "across QuALITY, RULER, and LongBench v1"
+  },
+  {
+   "name": "RULER",
+   "type": "Dataset",
+   "quote": "across QuALITY, RULER, and LongBench v1"
+  },
+  {
+   "name": "LongBench v1",
+   "type": "Dataset",
+   "quote": "across QuALITY, RULER, and LongBench v1"
+  },
+  {
+   "name": "Root-mean-square (RMS) pooling",
+   "type": "Method",
+   "quote": "Root-mean-square (RMS) pooling of per-query scores beats mean and max pooling"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "ARC-KV beats OMP-based Attention Matching on accuracy and speed"
+  },
+  {
+   "name": "compaction time",
+   "type": "Metric",
+   "quote": "reducing reported per-sample compaction time from 959.8 s to 37.3 s"
+  }
+ ],
+ "relations": [
+  {
+   "source": "ARC-KV",
+   "relation": "evaluated_on",
+   "target": "QuALITY",
+   "quote": "On Llama-3.1-8B-Instruct, ARC-KV ranks first among the reported compacted methods in 13 of 15 benchmark-retention settings across QuALITY, RULER, and LongBench v1",
+   "verifier": "supported",
+   "verifier_reason": "Quote ranks ARC-KV across QuALITY benchmark-retention settings."
+  },
+  {
+   "source": "ARC-KV",
+   "relation": "evaluated_on",
+   "target": "RULER",
+   "quote": "On Llama-3.1-8B-Instruct, ARC-KV ranks first among the reported compacted methods in 13 of 15 benchmark-retention settings across QuALITY, RULER, and LongBench v1",
+   "verifier": "supported",
+   "verifier_reason": "Quote ranks ARC-KV across RULER benchmark-retention settings."
+  },
+  {
+   "source": "ARC-KV",
+   "relation": "evaluated_on",
+   "target": "LongBench v1",
+   "quote": "On Llama-3.1-8B-Instruct, ARC-KV ranks first among the reported compacted methods in 13 of 15 benchmark-retention settings across QuALITY, RULER, and LongBench v1",
+   "verifier": "supported",
+   "verifier_reason": "Quote ranks ARC-KV across LongBench v1 settings."
+  },
+  {
+   "source": "ARC-KV",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "ARC-KV beats OMP-based Attention Matching on accuracy and speed",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares ARC-KV against Attention Matching on accuracy."
+  },
+  {
+   "source": "ARC-KV",
+   "relation": "measured_by",
+   "target": "compaction time",
+   "quote": "At 10% retention, ARC-KV improves over Attention Matching from 0.6409 to 0.6474 on QuALITY while reducing reported per-sample compaction time from 959.8 s to 37.3 s (25.73x).",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ARC-KV reducing per-sample compaction time."
+  },
+  {
+   "source": "Root-mean-square (RMS) pooling",
+   "relation": "evaluated_on",
+   "target": "QuALITY",
+   "quote": "Root-mean-square (RMS) pooling of per-query scores beats mean and max pooling by 4.59-8.95 points on QuALITY at or below 5% retention",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares RMS pooling on QuALITY."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "OMP-based Attention Matching",
+    "type": "Method",
+    "quote": "ARC-KV improves over OMP-based Attention Matching (0.6409 to 0.6474)"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "ARC-KV",
+    "relation": "improves_on",
+    "target": "OMP-based Attention Matching",
+    "quote": "ARC-KV improves over OMP-based Attention Matching (0.6409 to 0.6474)"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}
