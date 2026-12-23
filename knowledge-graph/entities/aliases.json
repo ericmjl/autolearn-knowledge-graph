@@ -16270,7 +16270,8 @@
    "aliases": [
     "single agents",
     "single-agent systems",
-    "single-agent system"
+    "single-agent system",
+    "Single-agent systems"
    ],
    "status": "auto"
   },
@@ -57093,6 +57094,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "information-bottleneck-paper": {
+   "name": "information-bottleneck paper",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-build-test": {
+   "name": "pre-build test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vector-labs-framework": {
+   "name": "vector-labs framework",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-agent-decomposition": {
+   "name": "multi-agent decomposition",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-noise": {
+   "name": "context noise",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-vs-multi-agent-architecture": {
+   "name": "Single vs Multi-Agent Architecture",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-agent-or-multi-agent-how-to-make-the-architectural-call-before-you-overbuild": {
+   "name": "single-agent-or-multi-agent-how-to-make-the-architectural-call-before-you-overbuild",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "information-transmission-problem": {
+   "name": "information-transmission problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orchestration-problem": {
+   "name": "orchestration problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-agent-design": {
+   "name": "multi-agent design",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "relays": {
+   "name": "relays",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-redundancy": {
+   "name": "context redundancy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-capability-tier": {
+   "name": "model capability tier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-build-checklist": {
+   "name": "pre-build checklist",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "relay-bandwidth": {
+   "name": "relay bandwidth",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compressibility": {
+   "name": "compressibility",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -87088,6 +87185,116 @@
    "string": 0.87,
    "cosine": 0.742,
    "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "vector-labs framework",
+   "b": "Vector RAG",
+   "b_id": "vector-rag",
+   "string": 0.8,
+   "cosine": 0.755,
+   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-agent decomposition",
+   "b": "multi-agent coordination",
+   "b_id": "multi-agent-coordination",
+   "string": 0.816,
+   "cosine": 0.805,
+   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context noise",
+   "b": "context size",
+   "b_id": "context-size",
+   "string": 0.8,
+   "cosine": 0.801,
+   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Single vs Multi-Agent Architecture",
+   "b": "multi-agent architectures",
+   "b_id": "multi-agent-architectures",
+   "string": 0.828,
+   "cosine": 0.856,
+   "note": "notes-on-single-vs-multi-agent-architecture-framework",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "orchestration problem",
+   "b": "orchestration layers",
+   "b_id": "orchestration-layers",
+   "string": 0.75,
+   "cosine": 0.801,
+   "note": "notes-on-single-vs-multi-agent-architecture-framework",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-agent design",
+   "b": "multi-agent decomposition",
+   "b_id": "multi-agent-decomposition",
+   "string": 0.791,
+   "cosine": 0.827,
+   "note": "notes-on-single-vs-multi-agent-architecture-framework",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "relays",
+   "b": "replay",
+   "b_id": "replay",
+   "string": 0.909,
+   "cosine": 0.739,
+   "note": "notes-on-single-vs-multi-agent-architecture-framework",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context redundancy",
+   "b": "component redundancy",
+   "b_id": "component-redundancy",
+   "string": 0.842,
+   "cosine": 0.831,
+   "note": "notes-on-single-vs-multi-agent-architecture-framework",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model capability tier",
+   "b": "model capability",
+   "b_id": "model-capability",
+   "string": 0.865,
+   "cosine": 0.891,
+   "note": "notes-on-single-vs-multi-agent-architecture-framework",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pre-build checklist",
+   "b": "pre-build test",
+   "b_id": "pre-build-test",
+   "string": 0.788,
+   "cosine": 0.861,
+   "note": "notes-on-single-vs-multi-agent-architecture-framework",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compressibility",
+   "b": "score visibility",
+   "b_id": "score-visibility",
+   "string": 0.774,
+   "cosine": 0.559,
+   "note": "notes-on-single-vs-multi-agent-architecture-framework",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

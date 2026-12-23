@@ -1,0 +1,190 @@
+{
+ "note": "notes-on-single-vs-multi-agent-architecture-framework",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "edf877bc429076f0",
+ "extracted_at": "2026-12-23T12:24:56-05:00",
+ "seconds": 683.1,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 9308,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Single vs Multi-Agent Architecture",
+   "type": "Concept",
+   "quote": "Notes on: Single vs Multi-Agent Architecture: Framework"
+  },
+  {
+   "name": "single-agent-or-multi-agent-how-to-make-the-architectural-call-before-you-overbuild",
+   "type": "Paper",
+   "quote": "Link: <https://vector-labs.ai/insights/single-agent-or-multi-agent-how-to-make-the-architectural-call-before-you-overbuild>"
+  },
+  {
+   "name": "information-transmission problem",
+   "type": "Concept",
+   "quote": "treats single vs multi-agent architecture as an information-transmission problem"
+  },
+  {
+   "name": "orchestration problem",
+   "type": "Concept",
+   "quote": "not an orchestration problem"
+  },
+  {
+   "name": "multi-agent design",
+   "type": "Concept",
+   "quote": "so multi-agent design only gains anything when relays are bounded"
+  },
+  {
+   "name": "relays",
+   "type": "Concept",
+   "quote": "when relays are bounded and compression is forced"
+  },
+  {
+   "name": "context redundancy",
+   "type": "Concept",
+   "quote": "check context redundancy"
+  },
+  {
+   "name": "model capability tier",
+   "type": "Concept",
+   "quote": "check the model capability tier"
+  },
+  {
+   "name": "pre-build checklist",
+   "type": "Concept",
+   "quote": "The framework ends with a pre-build checklist"
+  },
+  {
+   "name": "Single-agent systems",
+   "type": "Concept",
+   "quote": "Single-agent systems accumulate the full reasoning trace in one shared context"
+  },
+  {
+   "name": "multi-agent",
+   "type": "Concept",
+   "quote": "multi-agent systems connect isolated local contexts through bounded relay messages"
+  },
+  {
+   "name": "Bounded relay messages",
+   "type": "Concept",
+   "quote": "multi-agent systems connect isolated local contexts through bounded relay messages"
+  },
+  {
+   "name": "relay bandwidth",
+   "type": "Concept",
+   "quote": "Infinite relay bandwidth erases the multi-agent advantage"
+  },
+  {
+   "name": "frontier models",
+   "type": "Concept",
+   "quote": "the bar for multi-agent is higher for frontier models"
+  },
+  {
+   "name": "compressibility",
+   "type": "Concept",
+   "quote": "Task selection hinges on compressibility, not complexity"
+  },
+  {
+   "name": "single-agent baseline",
+   "type": "Concept",
+   "quote": "Run a clean single-agent baseline first"
+  },
+  {
+   "name": "context window",
+   "type": "Concept",
+   "quote": "a single agent with a large context window"
+  }
+ ],
+ "relations": [
+  {
+   "source": "information-transmission problem",
+   "relation": "contrasts_with",
+   "target": "orchestration problem",
+   "quote": "treats single vs multi-agent architecture as an information-transmission problem, not an orchestration problem",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts information-transmission problem with orchestration problem."
+  },
+  {
+   "source": "multi-agent design",
+   "relation": "depends_on",
+   "target": "relays",
+   "quote": "multi-agent design only gains anything when relays are bounded and compression is forced",
+   "verifier": "supported",
+   "verifier_reason": "Multi-agent design gains only when relays are bounded."
+  },
+  {
+   "source": "pre-build checklist",
+   "relation": "uses",
+   "target": "context redundancy",
+   "quote": "The framework ends with a pre-build checklist: define what each downstream step needs, check context redundancy, and check the model capability tier.",
+   "verifier": "supported",
+   "verifier_reason": "Checklist explicitly checks context redundancy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pre-build checklist",
+   "relation": "uses",
+   "target": "model capability tier",
+   "quote": "The framework ends with a pre-build checklist: define what each downstream step needs, check context redundancy, and check the model capability tier.",
+   "verifier": "supported",
+   "verifier_reason": "Checklist explicitly checks the model capability tier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "multi-agent",
+   "relation": "contrasts_with",
+   "target": "Single-agent systems",
+   "quote": "Single-agent systems accumulate the full reasoning trace in one shared context; multi-agent systems connect isolated local contexts through bounded relay messages.",
+   "verifier": "supported",
+   "verifier_reason": "Single-agent and multi-agent systems are set against each other."
+  },
+  {
+   "source": "multi-agent",
+   "relation": "uses",
+   "target": "Bounded relay messages",
+   "quote": "multi-agent systems connect isolated local contexts through bounded relay messages.",
+   "verifier": "supported",
+   "verifier_reason": "Multi-agent systems connect contexts through bounded relay messages.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "frontier models",
+   "relation": "contrasts_with",
+   "target": "multi-agent",
+   "quote": "Stronger models extract useful signal from redundant or noisy context, so the compression benefit that drives multi-agent gains is less valuable to them; the bar for multi-agent is higher for frontier models.",
+   "verifier": "supported",
+   "verifier_reason": "Frontier models are contrasted with multi-agent gains/bar."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 18,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Single vs Multi-Agent Architecture",
+   "relation": "contrasts_with",
+   "target": "orchestration problem",
+   "quote": "treats single vs multi-agent architecture as an information-transmission problem, not an orchestration problem",
+   "verifier": "co_mention",
+   "verifier_reason": "Architecture is equated with information-transmission, not set against orchestration."
+  },
+  {
+   "source": "relay bandwidth",
+   "relation": "contrasts_with",
+   "target": "multi-agent",
+   "quote": "Infinite relay bandwidth erases the multi-agent advantage.",
+   "verifier": "co_mention",
+   "verifier_reason": "Bandwidth erases multi-agent advantage; not a contrast."
+  }
+ ]
+}

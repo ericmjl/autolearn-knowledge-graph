@@ -12521,18 +12521,18 @@
  {
   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
   "kind": "evergreen",
-  "surface": "bounded relays",
-  "type": "Concept",
-  "quote": "multi-agent systems keep isolated local contexts joined by bounded relay messages",
-  "id": "bounded-relays",
-  "how": "alias"
+  "surface": "information-bottleneck paper",
+  "type": "Paper",
+  "quote": "In the information-bottleneck paper, single-agent systems hold the full reasoning trace in one shared context while multi-agent systems keep isolated local contexts joined by bounded relay messages",
+  "id": "information-bottleneck-paper",
+  "how": "new"
  },
  {
   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
   "kind": "evergreen",
   "surface": "multi-agent systems",
   "type": "Concept",
-  "quote": "multi-agent systems keep isolated local contexts joined by bounded relay messages",
+  "quote": "single-agent systems hold the full reasoning trace in one shared context while multi-agent systems keep isolated local contexts joined by bounded relay messages",
   "id": "multi-agent-systems",
   "how": "alias"
  },
@@ -12541,9 +12541,45 @@
   "kind": "evergreen",
   "surface": "single-agent systems",
   "type": "Concept",
-  "quote": "single-agent systems hold the full reasoning trace in one shared context while multi-agent systems keep isolated local contexts",
+  "quote": "single-agent systems hold the full reasoning trace in one shared context while multi-agent systems keep isolated local contexts joined by bounded relay messages",
   "id": "single-agent",
   "how": "alias"
+ },
+ {
+  "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+  "kind": "evergreen",
+  "surface": "bounded relays",
+  "type": "Concept",
+  "quote": "with infinite relay bandwidth any single-agent design can be simulated by a multi-agent one, so the nontrivial advantage of multi-agent design comes only under bounded relays",
+  "id": "bounded-relays",
+  "how": "alias"
+ },
+ {
+  "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+  "kind": "evergreen",
+  "surface": "pre-build test",
+  "type": "Method",
+  "quote": "the architectural call is a pre-build test: can the information each downstream step strictly requires be expressed independently of the full upstream trace?",
+  "id": "pre-build-test",
+  "how": "new"
+ },
+ {
+  "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+  "kind": "evergreen",
+  "surface": "vector-labs framework",
+  "type": "Tool",
+  "quote": "In the vector-labs framework, the architectural call is a pre-build test",
+  "id": "vector-labs-framework",
+  "how": "new"
+ },
+ {
+  "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+  "kind": "evergreen",
+  "surface": "multi-agent decomposition",
+  "type": "Concept",
+  "quote": "Tasks where the relevant signal is dense, separable and survives compression favor multi-agent decomposition",
+  "id": "multi-agent-decomposition",
+  "how": "new"
  },
  {
   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
@@ -12562,6 +12598,15 @@
   "quote": "treat model capability as the variable that sets when coordination pays off",
   "id": "model-capability",
   "how": "alias"
+ },
+ {
+  "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+  "kind": "evergreen",
+  "surface": "context noise",
+  "type": "Concept",
+  "quote": "a second agent at the specific bottleneck where context noise drives failure",
+  "id": "context-noise",
+  "how": "new"
  },
  {
   "note": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
@@ -93624,7 +93669,7 @@
   "type": "Paper",
   "quote": "Notes on: Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA",
   "id": "regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93633,7 +93678,7 @@
   "type": "Concept",
   "quote": "Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA",
   "id": "regime-conditional-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93642,7 +93687,7 @@
   "type": "Method",
   "quote": "Theory and a Transferable Router for Two-Hop QA",
   "id": "transferable-router",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93651,7 +93696,7 @@
   "type": "Dataset",
   "quote": "Transferable Router for Two-Hop QA",
   "id": "two-hop-qa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93660,7 +93705,7 @@
   "type": "Concept",
   "quote": "Regime-conditional retrieval theory shows that two-hop QA queries split into two regimes",
   "id": "regime-conditional-retrieval-theory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93669,7 +93714,7 @@
   "type": "Concept",
   "quote": "Q-dominant queries (where the hop-2 target entity is named in the question) benefit from question-only retrieval",
   "id": "q-dominant-queries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93678,7 +93723,7 @@
   "type": "Concept",
   "quote": "B-dominant queries (where the bridge passage names the hop-2 entity) benefit from fusing a relation-bearing sentence sentence into the retrieval score",
   "id": "b-dominant-queries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93687,7 +93732,7 @@
   "type": "Tool",
   "quote": "RegimeRouter is a five-feature, CPU-only binary router trained on 2WikiMultiHopQA",
   "id": "regimerouter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93723,7 +93768,7 @@
   "type": "Metric",
   "quote": "+5.6 pp R@5 in-domain",
   "id": "r-5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93732,7 +93777,7 @@
   "type": "Concept",
   "quote": "A fixed conservative alpha=0.25 deployment rule, rather than a P-weighted adaptive value",
   "id": "fixed-conservative-alpha-0.25-deployment-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93741,7 +93786,7 @@
   "type": "Concept",
   "quote": "A fixed conservative alpha=0.25 deployment rule, rather than a P-weighted adaptive value",
   "id": "p-weighted-adaptive-value",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93750,7 +93795,7 @@
   "type": "Concept",
   "quote": "Whether the hop-2 target entity is explicitly named in the question (Q-dominant, P1=True) or only in the bridge passage (B-dominant, P1=False, P2=True)",
   "id": "q-dominant",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93759,7 +93804,7 @@
   "type": "Concept",
   "quote": "Whether the hop-2 target entity is explicitly named in the question (Q-dominant, P1=True) or only in the bridge passage (B-dominant, P1=False, P2=True)",
   "id": "b-dominant",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93768,7 +93813,7 @@
   "type": "Metric",
   "quote": "Per-query AUC is a monotone function of the cosine separation margin.",
   "id": "per-query-auc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93777,7 +93822,7 @@
   "type": "Concept",
   "quote": "Per-query AUC is a monotone function of the cosine separation margin.",
   "id": "cosine-separation-margin",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93786,7 +93831,7 @@
   "type": "Concept",
   "quote": "The bridge advantage comes from the relation-bearing sentence, not the entity name.",
   "id": "relation-bearing-sentence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93795,7 +93840,7 @@
   "type": "Concept",
   "quote": "The bridge advantage comes from the relation-bearing sentence, not the entity name.",
   "id": "entity-name",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93804,7 +93849,7 @@
   "type": "Concept",
   "quote": "A fixed conservative alpha is more robust than an adaptive rule.",
   "id": "fixed-conservative-alpha",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93813,7 +93858,7 @@
   "type": "Method",
   "quote": "A fixed conservative alpha is more robust than an adaptive rule.",
   "id": "adaptive-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93831,7 +93876,7 @@
   "type": "Method",
   "quote": "Routing accuracy, not sentence extraction, is the bottleneck.",
   "id": "sentence-extraction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93840,7 +93885,7 @@
   "type": "Concept",
   "quote": "Aggregate statistics reverse the per-regime law.",
   "id": "aggregate-statistics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93849,7 +93894,7 @@
   "type": "Concept",
   "quote": "Comparison queries dominate aggregate retrieval metrics (+0.650 delta)",
   "id": "comparison-queries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93858,7 +93903,7 @@
   "type": "Metric",
   "quote": "Comparison queries dominate aggregate retrieval metrics (+0.650 delta)",
   "id": "aggregate-retrieval-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93867,7 +93912,7 @@
   "type": "Concept",
   "quote": "masking the B-dominant regime where the bridge outperforms the question",
   "id": "b-dominant-regime",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93876,7 +93921,7 @@
   "type": "Concept",
   "quote": "where the bridge outperforms the question",
   "id": "bridge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93885,7 +93930,7 @@
   "type": "Concept",
   "quote": "where the bridge outperforms the question",
   "id": "question",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -93894,7 +93939,7 @@
   "type": "Method",
   "quote": "type- or predicate-stratified analysis is required",
   "id": "type--or-predicate-stratified-analysis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
@@ -98826,6 +98871,159 @@
   "type": "Method",
   "quote": "five MAS architectures (Sequential, Subtask-parallel, Parallel-roles, Debate, Ensemble)",
   "id": "sequential",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "Single vs Multi-Agent Architecture",
+  "type": "Concept",
+  "quote": "Notes on: Single vs Multi-Agent Architecture: Framework",
+  "id": "single-vs-multi-agent-architecture",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "single-agent-or-multi-agent-how-to-make-the-architectural-call-before-you-overbuild",
+  "type": "Paper",
+  "quote": "Link: <https://vector-labs.ai/insights/single-agent-or-multi-agent-how-to-make-the-architectural-call-before-you-overbuild>",
+  "id": "single-agent-or-multi-agent-how-to-make-the-architectural-call-before-you-overbuild",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "information-transmission problem",
+  "type": "Concept",
+  "quote": "treats single vs multi-agent architecture as an information-transmission problem",
+  "id": "information-transmission-problem",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "orchestration problem",
+  "type": "Concept",
+  "quote": "not an orchestration problem",
+  "id": "orchestration-problem",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "multi-agent design",
+  "type": "Concept",
+  "quote": "so multi-agent design only gains anything when relays are bounded",
+  "id": "multi-agent-design",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "relays",
+  "type": "Concept",
+  "quote": "when relays are bounded and compression is forced",
+  "id": "relays",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "context redundancy",
+  "type": "Concept",
+  "quote": "check context redundancy",
+  "id": "context-redundancy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "model capability tier",
+  "type": "Concept",
+  "quote": "check the model capability tier",
+  "id": "model-capability-tier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "pre-build checklist",
+  "type": "Concept",
+  "quote": "The framework ends with a pre-build checklist",
+  "id": "pre-build-checklist",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "Single-agent systems",
+  "type": "Concept",
+  "quote": "Single-agent systems accumulate the full reasoning trace in one shared context",
+  "id": "single-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "multi-agent",
+  "type": "Concept",
+  "quote": "multi-agent systems connect isolated local contexts through bounded relay messages",
+  "id": "multi-agent-systems",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "Bounded relay messages",
+  "type": "Concept",
+  "quote": "multi-agent systems connect isolated local contexts through bounded relay messages",
+  "id": "bounded-relay-messages",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "relay bandwidth",
+  "type": "Concept",
+  "quote": "Infinite relay bandwidth erases the multi-agent advantage",
+  "id": "relay-bandwidth",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "frontier models",
+  "type": "Concept",
+  "quote": "the bar for multi-agent is higher for frontier models",
+  "id": "frontier-models",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "compressibility",
+  "type": "Concept",
+  "quote": "Task selection hinges on compressibility, not complexity",
+  "id": "compressibility",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "single-agent baseline",
+  "type": "Concept",
+  "quote": "Run a clean single-agent baseline first",
+  "id": "single-agent-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-single-vs-multi-agent-architecture-framework",
+  "kind": "source-note",
+  "surface": "context window",
+  "type": "Concept",
+  "quote": "a single agent with a large context window",
+  "id": "context-window",
   "how": "alias"
  },
  {
@@ -134790,7 +134988,7 @@
   "type": "Concept",
   "quote": "a cheap router over surface text can route each query instead of re-encoding the bridge for every one",
   "id": "surface-text",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
@@ -134799,7 +134997,7 @@
   "type": "Method",
   "quote": "that router is a five-feature logistic regression over comparison words, yes/no openers, question entity count, novel bridge entities and the relation-sentence fraction",
   "id": "five-feature-logistic-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
@@ -134808,7 +135006,7 @@
   "type": "Dataset",
   "quote": "On 2Wiki that improves R@5 by 5.6 pp (p<0.001)",
   "id": "2wiki",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
@@ -134844,7 +135042,7 @@
   "type": "Concept",
   "quote": "so the frozen rule is the robust zero-shot choice",
   "id": "frozen-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
@@ -134853,7 +135051,7 @@
   "type": "Concept",
   "quote": "the adaptive alpha that helps in-domain (+6.6 pp) degrades MuSiQue to +2.6 pp",
   "id": "adaptive-alpha",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",
@@ -134862,7 +135060,7 @@
   "type": "Concept",
   "quote": "The gap to the oracle router is 4.6 pp of routing accuracy",
   "id": "oracle-router",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route",

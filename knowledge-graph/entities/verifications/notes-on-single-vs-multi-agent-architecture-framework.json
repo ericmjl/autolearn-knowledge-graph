@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-single-vs-multi-agent-architecture-framework",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1203,
+ "completion_tokens": 1755,
+ "reasoning_tokens": 1415,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.6,
+ "completion_tokens_all": 1755,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Single vs Multi-Agent Architecture",
+   "relation": "contrasts_with",
+   "target": "orchestration problem",
+   "verdict": "co_mention",
+   "reason": "Architecture is equated with information-transmission, not set against orchestration."
+  },
+  {
+   "id": 1,
+   "source": "information-transmission problem",
+   "relation": "contrasts_with",
+   "target": "orchestration problem",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts information-transmission problem with orchestration problem."
+  },
+  {
+   "id": 2,
+   "source": "multi-agent design",
+   "relation": "depends_on",
+   "target": "relays",
+   "verdict": "supported",
+   "reason": "Multi-agent design gains only when relays are bounded."
+  },
+  {
+   "id": 3,
+   "source": "pre-build checklist",
+   "relation": "uses",
+   "target": "context redundancy",
+   "verdict": "supported",
+   "reason": "Checklist explicitly checks context redundancy."
+  },
+  {
+   "id": 4,
+   "source": "pre-build checklist",
+   "relation": "uses",
+   "target": "model capability tier",
+   "verdict": "supported",
+   "reason": "Checklist explicitly checks the model capability tier."
+  },
+  {
+   "id": 5,
+   "source": "multi-agent",
+   "relation": "contrasts_with",
+   "target": "Single-agent systems",
+   "verdict": "supported",
+   "reason": "Single-agent and multi-agent systems are set against each other."
+  },
+  {
+   "id": 6,
+   "source": "multi-agent",
+   "relation": "uses",
+   "target": "Bounded relay messages",
+   "verdict": "supported",
+   "reason": "Multi-agent systems connect contexts through bounded relay messages."
+  },
+  {
+   "id": 7,
+   "source": "frontier models",
+   "relation": "contrasts_with",
+   "target": "multi-agent",
+   "verdict": "supported",
+   "reason": "Frontier models are contrasted with multi-agent gains/bar."
+  },
+  {
+   "id": 8,
+   "source": "relay bandwidth",
+   "relation": "contrasts_with",
+   "target": "multi-agent",
+   "verdict": "co_mention",
+   "reason": "Bandwidth erases multi-agent advantage; not a contrast."
+  }
+ ]
+}

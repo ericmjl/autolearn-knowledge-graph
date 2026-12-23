@@ -3,31 +3,49 @@
  "kind": "evergreen",
  "prompt_version": "e3",
  "model": "inkling-2-mini",
- "mode": "whole",
- "note_sha": "44294ad7336cfbfb",
- "extracted_at": "2026-12-18T14:14:20-05:00",
- "prompt_tokens": 1303,
- "completion_tokens": 2431,
- "reasoning_tokens": 1921,
- "finish_reason": "stop",
- "attempts": 1,
- "seconds": 56.1,
- "completion_tokens_all": 2431,
+ "mode": "chunked",
+ "note_sha": "ecf8454fadf9e059",
+ "extracted_at": "2026-12-23T12:23:25-05:00",
+ "seconds": 591.5,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5632,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
  "entities": [
   {
-   "name": "bounded relays",
-   "type": "Concept",
-   "quote": "multi-agent systems keep isolated local contexts joined by bounded relay messages"
+   "name": "information-bottleneck paper",
+   "type": "Paper",
+   "quote": "In the information-bottleneck paper, single-agent systems hold the full reasoning trace in one shared context while multi-agent systems keep isolated local contexts joined by bounded relay messages"
   },
   {
    "name": "multi-agent systems",
    "type": "Concept",
-   "quote": "multi-agent systems keep isolated local contexts joined by bounded relay messages"
+   "quote": "single-agent systems hold the full reasoning trace in one shared context while multi-agent systems keep isolated local contexts joined by bounded relay messages"
   },
   {
    "name": "single-agent systems",
    "type": "Concept",
-   "quote": "single-agent systems hold the full reasoning trace in one shared context while multi-agent systems keep isolated local contexts"
+   "quote": "single-agent systems hold the full reasoning trace in one shared context while multi-agent systems keep isolated local contexts joined by bounded relay messages"
+  },
+  {
+   "name": "bounded relays",
+   "type": "Concept",
+   "quote": "with infinite relay bandwidth any single-agent design can be simulated by a multi-agent one, so the nontrivial advantage of multi-agent design comes only under bounded relays"
+  },
+  {
+   "name": "pre-build test",
+   "type": "Method",
+   "quote": "the architectural call is a pre-build test: can the information each downstream step strictly requires be expressed independently of the full upstream trace?"
+  },
+  {
+   "name": "vector-labs framework",
+   "type": "Tool",
+   "quote": "In the vector-labs framework, the architectural call is a pre-build test"
+  },
+  {
+   "name": "multi-agent decomposition",
+   "type": "Concept",
+   "quote": "Tasks where the relevant signal is dense, separable and survives compression favor multi-agent decomposition"
   },
   {
    "name": "interdependent-detail loss",
@@ -40,6 +58,11 @@
    "quote": "treat model capability as the variable that sets when coordination pays off"
   },
   {
+   "name": "context noise",
+   "type": "Concept",
+   "quote": "a second agent at the specific bottleneck where context noise drives failure"
+  },
+  {
    "name": "relay budget",
    "type": "Concept",
    "quote": "Use the relay budget where it preserves task-relevant state"
@@ -48,49 +71,50 @@
  "relations": [
   {
    "source": "multi-agent systems",
+   "relation": "contrasts_with",
+   "target": "single-agent systems",
+   "quote": "single-agent systems hold the full reasoning trace in one shared context while multi-agent systems keep isolated local contexts joined by bounded relay messages",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets single-agent and multi-agent systems against each other with \"while\"."
+  },
+  {
+   "source": "multi-agent systems",
    "relation": "uses",
    "target": "bounded relays",
    "quote": "multi-agent systems keep isolated local contexts joined by bounded relay messages",
    "verifier": "supported",
-   "verifier_reason": "Quote says multi-agent systems join isolated contexts via bounded relay messages.",
+   "verifier_reason": "Quote says multi-agent systems keep contexts joined by bounded relay messages.",
    "quarantined": true,
    "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
   },
   {
-   "source": "multi-agent systems",
-   "relation": "contrasts_with",
-   "target": "single-agent systems",
-   "quote": "single-agent systems hold the full reasoning trace in one shared context while multi-agent systems keep isolated local contexts",
+   "source": "vector-labs framework",
+   "relation": "uses",
+   "target": "pre-build test",
+   "quote": "In the vector-labs framework, the architectural call is a pre-build test: can the information each downstream step strictly requires be expressed independently of the full upstream trace?",
    "verifier": "supported",
-   "verifier_reason": "Quote contrasts single-agent shared context with multi-agent isolated contexts."
+   "verifier_reason": "Quote identifies the framework's architectural call as a pre-build test.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
   }
  ],
  "dropped": [
   {
-   "kind": "entity",
-   "item": {
-    "name": "information bottleneck",
-    "type": "Concept",
-    "quote": "In the information-bottleneck paper, single-agent systems hold the full reasoning trace in one shared context"
-   },
-   "reason": "quote does not name the entity"
-  },
-  {
    "kind": "relation",
    "item": {
-    "source": "interdependent-detail loss",
-    "relation": "part_of",
-    "target": "information bottleneck",
-    "quote": "the same bottleneck appears as interdependent-detail loss at the handoff"
+    "source": "multi-agent decomposition",
+    "relation": "contrasts_with",
+    "target": "single agent",
+    "quote": "Tasks where the relevant signal is dense, separable and survives compression favor multi-agent decomposition; tightly interdependent reasoning where each step reinterprets prior reasoning favors a single agent with a large context window."
    },
-   "reason": "endpoint not an extracted entity"
+   "reason": "quote does not name both endpoints"
   }
  ],
  "direction_flipped": [],
  "retyped": [],
  "raw_counts": {
-  "entities": 7,
-  "relations": 3
+  "entities": 12,
+  "relations": 4
  },
  "rejected_by_verifier": []
 }
