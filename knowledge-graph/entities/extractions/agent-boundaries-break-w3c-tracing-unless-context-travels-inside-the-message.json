@@ -1,0 +1,112 @@
+{
+ "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c5480cfe20961dd4",
+ "extracted_at": "2026-12-23T09:25:38-05:00",
+ "prompt_tokens": 1625,
+ "completion_tokens": 3434,
+ "reasoning_tokens": 2735,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 495.2,
+ "completion_tokens_all": 15434,
+ "entities": [
+  {
+   "name": "W3C TraceContext",
+   "type": "Concept",
+   "quote": "Agent boundaries break W3C TraceContext unless context travels inside the message itself."
+  },
+  {
+   "name": "traceparent",
+   "type": "Concept",
+   "quote": "traceparent is just a string that can travel through a message body, a database row, or a Redis key"
+  },
+  {
+   "name": "Baggage",
+   "type": "Concept",
+   "quote": "Baggage carries user and session identifiers across all descendant spans"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "Cross-trust-boundary MCP invocations do not automatically receive or propagate the header"
+  },
+  {
+   "name": "AutoGen",
+   "type": "Tool",
+   "quote": "Opaque framework loops like AutoGen hide LLM calls and tool invocations inside one top-level span"
+  },
+  {
+   "name": "Jaeger",
+   "type": "Tool",
+   "quote": "three to ten orphaned root spans in Jaeger or Zipkin"
+  },
+  {
+   "name": "Red Hat pattern",
+   "type": "Method",
+   "quote": "the Red Hat pattern wraps each MCP server invocation in a decorator"
+  },
+  {
+   "name": "federated receipt verification",
+   "type": "Concept",
+   "quote": "Federated receipt verification that adjudicates what was authorized across the delegation chain remains open."
+  },
+  {
+   "name": "explicit extraction and injection",
+   "type": "Method",
+   "quote": "Explicit extraction and injection is the fix."
+  },
+  {
+   "name": "orphaned root spans",
+   "type": "Concept",
+   "quote": "three to ten orphaned root spans in Jaeger or Zipkin"
+  },
+  {
+   "name": "Redis",
+   "type": "Tool",
+   "quote": "traceparent is just a string that can travel through a message body, a database row, or a Redis key"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MCP",
+   "relation": "uses",
+   "target": "traceparent",
+   "quote": "MCP servers need traceparent and tracestate injected into whatever header or metadata mechanism the transport supports",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MCP servers need traceparent injected.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Red Hat pattern",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "the Red Hat pattern wraps each MCP server invocation in a decorator",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the pattern wraps each MCP server invocation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "traceparent",
+   "relation": "uses",
+   "target": "Redis",
+   "quote": "traceparent is just a string that can travel through a message body, a database row, or a Redis key",
+   "verifier": "co_mention",
+   "verifier_reason": "Traceparent can travel through a Redis key; not shown as using Redis."
+  }
+ ]
+}

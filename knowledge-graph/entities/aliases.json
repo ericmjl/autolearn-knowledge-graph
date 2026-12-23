@@ -4396,7 +4396,9 @@
   "red-hat": {
    "name": "Red Hat",
    "type": "Organization",
-   "aliases": [],
+   "aliases": [
+    "Red Hat pattern"
+   ],
    "status": "auto"
   },
   "human-agreement": {
@@ -56771,6 +56773,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "w3c-tracecontext": {
+   "name": "W3C TraceContext",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "traceparent": {
+   "name": "traceparent",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baggage": {
+   "name": "Baggage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jaeger": {
+   "name": "Jaeger",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "explicit-extraction-and-injection": {
+   "name": "explicit extraction and injection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orphaned-root-spans": {
+   "name": "orphaned root spans",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zipkin": {
+   "name": "Zipkin",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "w3c-baggage": {
+   "name": "W3C Baggage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orphaned-spans": {
+   "name": "orphaned spans",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "red-hat-implementation-pattern": {
+   "name": "Red Hat implementation pattern",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -86516,6 +86578,26 @@
    "string": 0.75,
    "cosine": 0.586,
    "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "W3C Baggage",
+   "b": "Baggage",
+   "b_id": "baggage",
+   "string": 0.778,
+   "cosine": 0.818,
+   "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "orphaned spans",
+   "b": "orphaned pages",
+   "b_id": "orphaned-pages",
+   "string": 0.846,
+   "cosine": 0.788,
+   "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

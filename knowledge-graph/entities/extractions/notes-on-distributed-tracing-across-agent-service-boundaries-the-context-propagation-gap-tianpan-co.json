@@ -1,0 +1,108 @@
+{
+ "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f36f0e6a409c183d",
+ "extracted_at": "2026-12-23T09:20:35-05:00",
+ "prompt_tokens": 1643,
+ "completion_tokens": 3616,
+ "reasoning_tokens": 2867,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 195.7,
+ "completion_tokens_all": 3616,
+ "entities": [
+  {
+   "name": "W3C TraceContext",
+   "type": "Concept",
+   "quote": "W3C TraceContext, built for synchronous single-HTTP-request flows, breaks at agent boundaries in three ways"
+  },
+  {
+   "name": "traceparent",
+   "type": "Concept",
+   "quote": "async message-queue handoffs with no HTTP request carrying the traceparent header"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "cross-trust-boundary MCP invocations that drop the header"
+  },
+  {
+   "name": "AutoGen",
+   "type": "Tool",
+   "quote": "opaque framework tool loops (AutoGen) that hide interior spans"
+  },
+  {
+   "name": "Jaeger",
+   "type": "Tool",
+   "quote": "three to ten orphaned root spans in Jaeger or Zipkin"
+  },
+  {
+   "name": "Zipkin",
+   "type": "Tool",
+   "quote": "three to ten orphaned root spans in Jaeger or Zipkin"
+  },
+  {
+   "name": "W3C Baggage",
+   "type": "Concept",
+   "quote": "W3C Baggage propagates key-value pairs like user ID and session ID automatically across every span in the trace"
+  },
+  {
+   "name": "orphaned spans",
+   "type": "Concept",
+   "quote": "A multi-agent request produces 3 to 10 orphaned root spans instead of one trace."
+  },
+  {
+   "name": "Red Hat implementation pattern",
+   "type": "Method",
+   "quote": "the Red Hat implementation pattern wraps each MCP server invocation in a decorator that injects the current span context before the call fires."
+  },
+  {
+   "name": "Red Hat",
+   "type": "Organization",
+   "quote": "the Red Hat implementation pattern wraps each MCP server invocation in a decorator"
+  },
+  {
+   "name": "explicit extraction and injection",
+   "type": "Method",
+   "quote": "The fix is explicit extraction and injection at the boundary."
+  }
+ ],
+ "relations": [
+  {
+   "source": "MCP",
+   "relation": "depends_on",
+   "target": "traceparent",
+   "quote": "MCP servers need traceparent and tracestate injected at the invocation site.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states MCP servers need traceparent injected at invocation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "W3C TraceContext",
+   "relation": "uses",
+   "target": "traceparent",
+   "quote": "W3C TraceContext, built for synchronous single-HTTP-request flows, breaks at agent boundaries in three ways: async message-queue handoffs with no HTTP request carrying the traceparent header",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both, but does not explicitly say W3C TraceContext uses traceparent."
+  },
+  {
+   "source": "Red Hat implementation pattern",
+   "relation": "proposed_by",
+   "target": "Red Hat",
+   "quote": "the Red Hat implementation pattern wraps each MCP server invocation in a decorator that injects the current span context before the call fires.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote names the Red Hat pattern but does not say Red Hat proposed it."
+  }
+ ]
+}

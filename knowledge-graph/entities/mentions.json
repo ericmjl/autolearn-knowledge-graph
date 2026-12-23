@@ -7479,6 +7479,105 @@
   "how": "alias"
  },
  {
+  "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+  "kind": "evergreen",
+  "surface": "W3C TraceContext",
+  "type": "Concept",
+  "quote": "Agent boundaries break W3C TraceContext unless context travels inside the message itself.",
+  "id": "w3c-tracecontext",
+  "how": "new"
+ },
+ {
+  "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+  "kind": "evergreen",
+  "surface": "traceparent",
+  "type": "Concept",
+  "quote": "traceparent is just a string that can travel through a message body, a database row, or a Redis key",
+  "id": "traceparent",
+  "how": "new"
+ },
+ {
+  "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+  "kind": "evergreen",
+  "surface": "Baggage",
+  "type": "Concept",
+  "quote": "Baggage carries user and session identifiers across all descendant spans",
+  "id": "baggage",
+  "how": "new"
+ },
+ {
+  "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+  "kind": "evergreen",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "Cross-trust-boundary MCP invocations do not automatically receive or propagate the header",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+  "kind": "evergreen",
+  "surface": "AutoGen",
+  "type": "Tool",
+  "quote": "Opaque framework loops like AutoGen hide LLM calls and tool invocations inside one top-level span",
+  "id": "autogen",
+  "how": "alias"
+ },
+ {
+  "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+  "kind": "evergreen",
+  "surface": "Jaeger",
+  "type": "Tool",
+  "quote": "three to ten orphaned root spans in Jaeger or Zipkin",
+  "id": "jaeger",
+  "how": "new"
+ },
+ {
+  "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+  "kind": "evergreen",
+  "surface": "Red Hat pattern",
+  "type": "Method",
+  "quote": "the Red Hat pattern wraps each MCP server invocation in a decorator",
+  "id": "red-hat",
+  "how": "alias"
+ },
+ {
+  "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+  "kind": "evergreen",
+  "surface": "federated receipt verification",
+  "type": "Concept",
+  "quote": "Federated receipt verification that adjudicates what was authorized across the delegation chain remains open.",
+  "id": "federated-receipt-verification",
+  "how": "alias"
+ },
+ {
+  "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+  "kind": "evergreen",
+  "surface": "explicit extraction and injection",
+  "type": "Method",
+  "quote": "Explicit extraction and injection is the fix.",
+  "id": "explicit-extraction-and-injection",
+  "how": "new"
+ },
+ {
+  "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+  "kind": "evergreen",
+  "surface": "orphaned root spans",
+  "type": "Concept",
+  "quote": "three to ten orphaned root spans in Jaeger or Zipkin",
+  "id": "orphaned-root-spans",
+  "how": "new"
+ },
+ {
+  "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+  "kind": "evergreen",
+  "surface": "Redis",
+  "type": "Tool",
+  "quote": "traceparent is just a string that can travel through a message body, a database row, or a Redis key",
+  "id": "redis",
+  "how": "alias"
+ },
+ {
   "note": "agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history",
   "kind": "evergreen",
   "surface": "Agent faithfulness",
@@ -22038,7 +22137,7 @@
   "type": "Concept",
   "quote": "Async monitoring cannot quantify its own false-negative gap",
   "id": "async-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
@@ -22047,7 +22146,7 @@
   "type": "Concept",
   "quote": "Async monitoring cannot quantify its own false-negative gap",
   "id": "false-negative-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
@@ -22056,7 +22155,7 @@
   "type": "Method",
   "quote": "METR's end-to-end red-team turns that gap into numbers rather than an assumption.",
   "id": "end-to-end-red-team",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
@@ -22065,7 +22164,7 @@
   "type": "Concept",
   "quote": "treat the async pipeline as an instrument with a measurable miss rate",
   "id": "async-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
@@ -60084,6 +60183,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+  "kind": "source-note",
+  "surface": "W3C TraceContext",
+  "type": "Concept",
+  "quote": "W3C TraceContext, built for synchronous single-HTTP-request flows, breaks at agent boundaries in three ways",
+  "id": "w3c-tracecontext",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+  "kind": "source-note",
+  "surface": "traceparent",
+  "type": "Concept",
+  "quote": "async message-queue handoffs with no HTTP request carrying the traceparent header",
+  "id": "traceparent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "cross-trust-boundary MCP invocations that drop the header",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+  "kind": "source-note",
+  "surface": "AutoGen",
+  "type": "Tool",
+  "quote": "opaque framework tool loops (AutoGen) that hide interior spans",
+  "id": "autogen",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+  "kind": "source-note",
+  "surface": "Jaeger",
+  "type": "Tool",
+  "quote": "three to ten orphaned root spans in Jaeger or Zipkin",
+  "id": "jaeger",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+  "kind": "source-note",
+  "surface": "Zipkin",
+  "type": "Tool",
+  "quote": "three to ten orphaned root spans in Jaeger or Zipkin",
+  "id": "zipkin",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+  "kind": "source-note",
+  "surface": "W3C Baggage",
+  "type": "Concept",
+  "quote": "W3C Baggage propagates key-value pairs like user ID and session ID automatically across every span in the trace",
+  "id": "w3c-baggage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+  "kind": "source-note",
+  "surface": "orphaned spans",
+  "type": "Concept",
+  "quote": "A multi-agent request produces 3 to 10 orphaned root spans instead of one trace.",
+  "id": "orphaned-spans",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+  "kind": "source-note",
+  "surface": "Red Hat implementation pattern",
+  "type": "Method",
+  "quote": "the Red Hat implementation pattern wraps each MCP server invocation in a decorator that injects the current span context before the call fires.",
+  "id": "red-hat-implementation-pattern",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+  "kind": "source-note",
+  "surface": "Red Hat",
+  "type": "Organization",
+  "quote": "the Red Hat implementation pattern wraps each MCP server invocation in a decorator",
+  "id": "red-hat",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+  "kind": "source-note",
+  "surface": "explicit extraction and injection",
+  "type": "Method",
+  "quote": "The fix is explicit extraction and injection at the boundary.",
+  "id": "explicit-extraction-and-injection",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
   "kind": "source-note",
   "surface": "Chen",
@@ -74256,7 +74454,7 @@
   "type": "Concept",
   "quote": "Round-1 attacks got past both blocking classifiers 85% of the time (735/861)",
   "id": "blocking-classifiers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
@@ -74283,7 +74481,7 @@
   "type": "Concept",
   "quote": "An auto-mode classifier update targeting unmonitored subagents cut telephone-game ASR from 93% to 0%",
   "id": "unmonitored-subagents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
@@ -74292,7 +74490,7 @@
   "type": "Concept",
   "quote": "widely deployed agents had simple ways to create unmonitored rogue internal deployments (RIDs)",
   "id": "rids",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
@@ -74301,7 +74499,7 @@
   "type": "Concept",
   "quote": "covering three categories (unmonitored subagent scaffold, direct RID, telephone game)",
   "id": "telephone-game",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
@@ -74310,7 +74508,7 @@
   "type": "Tool",
   "quote": "Model 7 can rank which attacks succeed reasonably well from minimal information about monitors",
   "id": "model-7",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
@@ -74328,7 +74526,7 @@
   "type": "Concept",
   "quote": "Round-1 attacks got past both blocking classifiers 85% of the time (735/861)",
   "id": "round-1-attacks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-inspect-cyber-a-new-standard-for-agentic-cyber-evaluations-aisi-work",

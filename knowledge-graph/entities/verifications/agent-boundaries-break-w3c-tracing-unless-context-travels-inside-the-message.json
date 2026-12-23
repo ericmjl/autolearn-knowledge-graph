@@ -1,0 +1,38 @@
+{
+ "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 920,
+ "completion_tokens": 500,
+ "reasoning_tokens": 374,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.8,
+ "completion_tokens_all": 500,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MCP",
+   "relation": "uses",
+   "target": "traceparent",
+   "verdict": "supported",
+   "reason": "Quote says MCP servers need traceparent injected."
+  },
+  {
+   "id": 1,
+   "source": "Red Hat pattern",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "supported",
+   "reason": "Quote says the pattern wraps each MCP server invocation."
+  },
+  {
+   "id": 2,
+   "source": "traceparent",
+   "relation": "uses",
+   "target": "Redis",
+   "verdict": "co_mention",
+   "reason": "Traceparent can travel through a Redis key; not shown as using Redis."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 956,
+ "completion_tokens": 761,
+ "reasoning_tokens": 625,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 46.6,
+ "completion_tokens_all": 761,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "W3C TraceContext",
+   "relation": "uses",
+   "target": "traceparent",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both, but does not explicitly say W3C TraceContext uses traceparent."
+  },
+  {
+   "id": 1,
+   "source": "MCP",
+   "relation": "depends_on",
+   "target": "traceparent",
+   "verdict": "supported",
+   "reason": "Quote states MCP servers need traceparent injected at invocation."
+  },
+  {
+   "id": 2,
+   "source": "Red Hat implementation pattern",
+   "relation": "proposed_by",
+   "target": "Red Hat",
+   "verdict": "co_mention",
+   "reason": "Quote names the Red Hat pattern but does not say Red Hat proposed it."
+  }
+ ]
+}
