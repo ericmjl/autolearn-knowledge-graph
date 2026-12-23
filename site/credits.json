@@ -475,6 +475,13 @@
   "publication": "Scorable",
   "date": "2026-01-11"
  },
+ "ai-agent-regression-testing-catch-llm-drift-with-baselines": {
+  "title": "AI Agent Regression Testing: Catch LLM Drift with Baselines",
+  "url": "https://invarium.dev/blog/catching-ai-agent-regressions",
+  "authors": "Adish Jain",
+  "publication": "Invarium AI",
+  "date": "2026-07-07"
+ },
  "ai-agent-regression-testing-from-production-failures": {
   "title": "AI Agent Regression Testing From Production Failures",
   "url": "https://www.arthur.ai/column/regression-test-datasets-ai-agents-production-failures",
