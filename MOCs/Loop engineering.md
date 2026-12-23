@@ -187,6 +187,7 @@
 - [[notes-on-harness-delta-attribution-dissecting-gains-from-harness-evolution|Harness-Delta Attribution: Dissecting Gains From Harness Evolution]]
 - [[notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows|Action Scaling vs. Trajectory Re-Runs: What Mid-Harness Shows]]
 - [[notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness|EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?]]
+- [[notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine|The Warm Sandbox Pool: Infrastructure Economics When Every Agent Task Gets Its Own Machine - TianPan.co]]
 
 ## Notes
 
@@ -377,6 +378,7 @@
 - [[topics-clustering-turns-per-turn-alignment-scores-into-triage|Topics clustering turns per-turn alignment scores into triage]]
 - [[retention-degrades-as-the-supplied-harness-grows|Retention degrades as the supplied harness grows]]
 - [[hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift|Hashed, version-stamped chunks are the precondition for catching embedding drift]]
+- [[warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control|Warm-pool sizing is a bet on traffic you don't control]]
 
 ## Open questions
 

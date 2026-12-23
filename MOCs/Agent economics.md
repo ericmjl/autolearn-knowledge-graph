@@ -31,6 +31,7 @@
 - [[notes-on-the-compaction-problem|The compaction problem]]
 - [[notes-on-run-a-tiny-judge-model-on-live-production-traffic|Run a tiny judge model on live production traffic]]
 - [[notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom|Designing Spend Guardrails for Agents That Amplify Token Usage — OpenAgent.Mom]]
+- [[notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine|The Warm Sandbox Pool: Infrastructure Economics When Every Agent Task Gets Its Own Machine - TianPan.co]]
 
 ## Notes
 
@@ -75,6 +76,7 @@
 - [[a-cheap-live-judge-turns-weekly-review-into-continuous-coverage|A cheap live judge turns weekly review into continuous coverage]]
 - [[per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling|Per-task-class ceilings with tiered slowdown keep agent cost inside a ceiling]]
 - [[self-consistency-matches-multi-agent-coordination-on-the-cost-accuracy-frontier|Self-consistency matches multi-agent coordination on the cost-accuracy frontier]]
+- [[warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control|Warm-pool sizing is a bet on traffic you don't control]]
 
 ## Open questions
 
