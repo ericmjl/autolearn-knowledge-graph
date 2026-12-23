@@ -36510,7 +36510,7 @@
   "type": "Method",
   "quote": "a monthly re-score of a gold-rated validation set",
   "id": "monthly-re-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
@@ -36537,7 +36537,7 @@
   "type": "Method",
   "quote": "Ensembles of 3-5 diverse judges cancel individual bias",
   "id": "diverse-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
@@ -36546,7 +36546,7 @@
   "type": "Tool",
   "quote": "the eval.qa page supplies the fixed-schedule telemetry that catches the drift those event triggers miss",
   "id": "eval.qa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
@@ -36555,7 +36555,7 @@
   "type": "Concept",
   "quote": "the event-driven gate moves the score when something changes",
   "id": "event-driven-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monthly-gold-set-re-scoring-turns-silent-judge-drift-into-an-alert-event",
@@ -36564,7 +36564,7 @@
   "type": "Concept",
   "quote": "turns silent judge drift into an alert event",
   "id": "alert-event",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first",
@@ -78189,7 +78189,7 @@
   "type": "Concept",
   "quote": "A carefully calibrated human evaluator achieving 0.75 kappa agreement",
   "id": "human-evaluator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-calibration",
@@ -78243,7 +78243,7 @@
   "type": "Dataset",
   "quote": "Maintain a calibration validation set of 50-100 examples with gold-standard human ratings",
   "id": "calibration-validation-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-calibration",
@@ -91077,6 +91077,87 @@
   "type": "Method",
   "quote": "versus naive RAG at 31.3 F1 / 25.4 EM",
   "id": "naive-rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+  "kind": "source-note",
+  "surface": "thresholds",
+  "type": "Concept",
+  "quote": "the chosen thresholds are fitted on labelled questions and tested on a held-out set with a risk-coverage curve",
+  "id": "threshold",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+  "kind": "source-note",
+  "surface": "BM25",
+  "type": "Method",
+  "quote": "BM25, dense similarity and rerankers all score relevance, not answer support",
+  "id": "bm25",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+  "kind": "source-note",
+  "surface": "answer support",
+  "type": "Concept",
+  "quote": "BM25, dense similarity and rerankers all score relevance, not answer support",
+  "id": "answer-support",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+  "kind": "source-note",
+  "surface": "evidence checks",
+  "type": "Concept",
+  "quote": "uncertainty signals decide whether an answer is stable enough to release only after retrieval and evidence checks pass",
+  "id": "evidence-checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+  "kind": "source-note",
+  "surface": "uncertainty",
+  "type": "Concept",
+  "quote": "Uncertainty is a second gate, never a replacement for support.",
+  "id": "uncertainty",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+  "kind": "source-note",
+  "surface": "expected loss",
+  "type": "Metric",
+  "quote": "Expected loss combines P(wrong answer) x C_wrong plus refusal and escalation costs",
+  "id": "expected-loss",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+  "kind": "source-note",
+  "surface": "risk-coverage curve",
+  "type": "Metric",
+  "quote": "tested on a held-out set with a risk-coverage curve",
+  "id": "risk-coverage-curves",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+  "kind": "source-note",
+  "surface": "unsupported answers",
+  "type": "Metric",
+  "quote": "tracking unsupported answers, false refusals, coverage and cost",
+  "id": "unsupported-answers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+  "kind": "source-note",
+  "surface": "false refusals",
+  "type": "Metric",
+  "quote": "tracking unsupported answers, false refusals, coverage and cost",
+  "id": "false-refusals",
   "how": "alias"
  },
  {
@@ -127339,6 +127420,96 @@
   "quote": "The BERT stochastic checker fits the same loop as a recall-heavy oracle, catching the variation that the single-pass judge misses when the original generation happens to look plausible.",
   "id": "single-pass-judge",
   "how": "alias"
+ },
+ {
+  "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+  "kind": "evergreen",
+  "surface": "Sequential support gates",
+  "type": "Concept",
+  "quote": "Sequential support gates, not a confidence score, keep a confident answer from shipping when the evidence does not support it.",
+  "id": "sequential-support-gates",
+  "how": "new"
+ },
+ {
+  "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+  "kind": "evergreen",
+  "surface": "confidence score",
+  "type": "Concept",
+  "quote": "Sequential support gates, not a confidence score, keep a confident answer from shipping when the evidence does not support it.",
+  "id": "confidence-score",
+  "how": "alias"
+ },
+ {
+  "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+  "kind": "evergreen",
+  "surface": "Evidence coverage",
+  "type": "Concept",
+  "quote": "Evidence coverage checks every material claim: compound statements break into single claims, each scored one of five statuses (fully supporting, partial, irrelevant, absent or conflicting), and coverage counts fully supported material claims over total material claims.",
+  "id": "evidence-coverage",
+  "how": "new"
+ },
+ {
+  "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+  "kind": "evergreen",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "coverage counts fully supported material claims over total material claims",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+  "kind": "evergreen",
+  "surface": "agreement",
+  "type": "Concept",
+  "quote": "Agreement is the blind spot that signal cannot see.",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+  "kind": "evergreen",
+  "surface": "disagreement",
+  "type": "Concept",
+  "quote": "Disagreement is an evidence-fusion signal.",
+  "id": "disagreement",
+  "how": "alias"
+ },
+ {
+  "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+  "kind": "evergreen",
+  "surface": "abstention",
+  "type": "Concept",
+  "quote": "unresolved conflicts route to retry retrieval or abstention.",
+  "id": "abstention",
+  "how": "alias"
+ },
+ {
+  "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+  "kind": "evergreen",
+  "surface": "risk-coverage curve",
+  "type": "Concept",
+  "quote": "tested on a risk-coverage curve",
+  "id": "risk-coverage-curves",
+  "how": "alias"
+ },
+ {
+  "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+  "kind": "evergreen",
+  "surface": "selective risk",
+  "type": "Metric",
+  "quote": "selective risk is the error rate among answers",
+  "id": "selective-risk",
+  "how": "new"
+ },
+ {
+  "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+  "kind": "evergreen",
+  "surface": "coverage gate",
+  "type": "Method",
+  "quote": "agreement passes through a coverage gate before release",
+  "id": "coverage-gate",
+  "how": "new"
  },
  {
   "note": "server-side-binding-controls-close-replayable-encrypted-reasoning",

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1076,
+ "completion_tokens": 1821,
+ "reasoning_tokens": 1590,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 54.3,
+ "completion_tokens_all": 1821,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "thresholds",
+   "relation": "measured_by",
+   "target": "expected loss",
+   "verdict": "supported",
+   "reason": "Quote says thresholds are chosen to minimise expected loss."
+  },
+  {
+   "id": 1,
+   "source": "thresholds",
+   "relation": "measured_by",
+   "target": "risk-coverage curve",
+   "verdict": "supported",
+   "reason": "Quote says thresholds are tested with a risk-coverage curve."
+  },
+  {
+   "id": 2,
+   "source": "BM25",
+   "relation": "contrasts_with",
+   "target": "answer support",
+   "verdict": "supported",
+   "reason": "Quote sets BM25 relevance scoring against answer support."
+  },
+  {
+   "id": 3,
+   "source": "uncertainty",
+   "relation": "depends_on",
+   "target": "evidence checks",
+   "verdict": "co_mention",
+   "reason": "Quote mentions uncertainty signals and evidence checks but does not assert dependence."
+  },
+  {
+   "id": 4,
+   "source": "unsupported answers",
+   "relation": "measured_by",
+   "target": "risk-coverage curve",
+   "verdict": "supported",
+   "reason": "Quote tracks unsupported answers with the risk-coverage curve."
+  },
+  {
+   "id": 5,
+   "source": "false refusals",
+   "relation": "measured_by",
+   "target": "risk-coverage curve",
+   "verdict": "supported",
+   "reason": "Quote tracks false refusals with the risk-coverage curve."
+  }
+ ]
+}

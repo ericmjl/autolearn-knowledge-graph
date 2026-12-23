@@ -1,0 +1,122 @@
+{
+ "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ee06dc082adf8d84",
+ "extracted_at": "2026-12-22T19:19:45-05:00",
+ "prompt_tokens": 1610,
+ "completion_tokens": 5692,
+ "reasoning_tokens": 4877,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 163.6,
+ "completion_tokens_all": 5692,
+ "entities": [
+  {
+   "name": "thresholds",
+   "type": "Concept",
+   "quote": "the chosen thresholds are fitted on labelled questions and tested on a held-out set with a risk-coverage curve"
+  },
+  {
+   "name": "BM25",
+   "type": "Method",
+   "quote": "BM25, dense similarity and rerankers all score relevance, not answer support"
+  },
+  {
+   "name": "answer support",
+   "type": "Concept",
+   "quote": "BM25, dense similarity and rerankers all score relevance, not answer support"
+  },
+  {
+   "name": "evidence checks",
+   "type": "Concept",
+   "quote": "uncertainty signals decide whether an answer is stable enough to release only after retrieval and evidence checks pass"
+  },
+  {
+   "name": "uncertainty",
+   "type": "Concept",
+   "quote": "Uncertainty is a second gate, never a replacement for support."
+  },
+  {
+   "name": "expected loss",
+   "type": "Metric",
+   "quote": "Expected loss combines P(wrong answer) x C_wrong plus refusal and escalation costs"
+  },
+  {
+   "name": "risk-coverage curve",
+   "type": "Metric",
+   "quote": "tested on a held-out set with a risk-coverage curve"
+  },
+  {
+   "name": "unsupported answers",
+   "type": "Metric",
+   "quote": "tracking unsupported answers, false refusals, coverage and cost"
+  },
+  {
+   "name": "false refusals",
+   "type": "Metric",
+   "quote": "tracking unsupported answers, false refusals, coverage and cost"
+  }
+ ],
+ "relations": [
+  {
+   "source": "thresholds",
+   "relation": "measured_by",
+   "target": "expected loss",
+   "quote": "Expected loss combines P(wrong answer) x C_wrong plus refusal and escalation costs with per-request probabilities over the same population, and thresholds are chosen to minimise expected loss",
+   "verifier": "supported",
+   "verifier_reason": "Quote says thresholds are chosen to minimise expected loss."
+  },
+  {
+   "source": "thresholds",
+   "relation": "measured_by",
+   "target": "risk-coverage curve",
+   "quote": "the chosen thresholds are fitted on labelled questions and tested on a held-out set with a risk-coverage curve",
+   "verifier": "supported",
+   "verifier_reason": "Quote says thresholds are tested with a risk-coverage curve."
+  },
+  {
+   "source": "BM25",
+   "relation": "contrasts_with",
+   "target": "answer support",
+   "quote": "BM25, dense similarity and rerankers all score relevance, not answer support",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets BM25 relevance scoring against answer support."
+  },
+  {
+   "source": "unsupported answers",
+   "relation": "measured_by",
+   "target": "risk-coverage curve",
+   "quote": "tested on a held-out set with a risk-coverage curve, tracking unsupported answers, false refusals, coverage and cost",
+   "verifier": "supported",
+   "verifier_reason": "Quote tracks unsupported answers with the risk-coverage curve."
+  },
+  {
+   "source": "false refusals",
+   "relation": "measured_by",
+   "target": "risk-coverage curve",
+   "quote": "tested on a held-out set with a risk-coverage curve, tracking unsupported answers, false refusals, coverage and cost",
+   "verifier": "supported",
+   "verifier_reason": "Quote tracks false refusals with the risk-coverage curve."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "uncertainty",
+   "relation": "depends_on",
+   "target": "evidence checks",
+   "quote": "uncertainty signals decide whether an answer is stable enough to release only after retrieval and evidence checks pass",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions uncertainty signals and evidence checks but does not assert dependence."
+  }
+ ]
+}

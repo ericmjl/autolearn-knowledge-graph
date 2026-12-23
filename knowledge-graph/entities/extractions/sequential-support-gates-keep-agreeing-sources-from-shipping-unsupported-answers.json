@@ -1,0 +1,128 @@
+{
+ "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "13530e30369f18e6",
+ "extracted_at": "2026-12-22T19:19:26-05:00",
+ "prompt_tokens": 1395,
+ "completion_tokens": 5226,
+ "reasoning_tokens": 4380,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 144.1,
+ "completion_tokens_all": 5226,
+ "entities": [
+  {
+   "name": "Sequential support gates",
+   "type": "Concept",
+   "quote": "Sequential support gates, not a confidence score, keep a confident answer from shipping when the evidence does not support it."
+  },
+  {
+   "name": "confidence score",
+   "type": "Concept",
+   "quote": "Sequential support gates, not a confidence score, keep a confident answer from shipping when the evidence does not support it."
+  },
+  {
+   "name": "Evidence coverage",
+   "type": "Concept",
+   "quote": "Evidence coverage checks every material claim: compound statements break into single claims, each scored one of five statuses (fully supporting, partial, irrelevant, absent or conflicting), and coverage counts fully supported material claims over total material claims."
+  },
+  {
+   "name": "coverage",
+   "type": "Metric",
+   "quote": "coverage counts fully supported material claims over total material claims"
+  },
+  {
+   "name": "agreement",
+   "type": "Concept",
+   "quote": "Agreement is the blind spot that signal cannot see."
+  },
+  {
+   "name": "disagreement",
+   "type": "Concept",
+   "quote": "Disagreement is an evidence-fusion signal."
+  },
+  {
+   "name": "abstention",
+   "type": "Concept",
+   "quote": "unresolved conflicts route to retry retrieval or abstention."
+  },
+  {
+   "name": "risk-coverage curve",
+   "type": "Concept",
+   "quote": "tested on a risk-coverage curve"
+  },
+  {
+   "name": "selective risk",
+   "type": "Metric",
+   "quote": "selective risk is the error rate among answers"
+  },
+  {
+   "name": "coverage gate",
+   "type": "Method",
+   "quote": "agreement passes through a coverage gate before release"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Sequential support gates",
+   "relation": "contrasts_with",
+   "target": "confidence score",
+   "quote": "Sequential support gates, not a confidence score, keep a confident answer from shipping when the evidence does not support it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets sequential support gates against a confidence score."
+  },
+  {
+   "source": "Evidence coverage",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "Evidence coverage checks every material claim: compound statements break into single claims, each scored one of five statuses (fully supporting, partial, irrelevant, absent or conflicting), and coverage counts fully supported material claims over total material claims.",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines coverage as the count used to assess evidence coverage."
+  },
+  {
+   "source": "agreement",
+   "relation": "contrasts_with",
+   "target": "disagreement",
+   "quote": "Disagreement is an evidence-fusion signal. Agreement is a support-failure signal.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts disagreement and agreement as different signals."
+  },
+  {
+   "source": "agreement",
+   "relation": "uses",
+   "target": "coverage gate",
+   "quote": "Build the pipeline so agreement passes through a coverage gate before release",
+   "verifier": "supported",
+   "verifier_reason": "Quote says agreement passes through a coverage gate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "abstention",
+   "relation": "depends_on",
+   "target": "coverage",
+   "quote": "let abstention fire on failed coverage rather than on visible disagreement alone",
+   "verifier": "supported",
+   "verifier_reason": "Quote says abstention fires on failed coverage."
+  },
+  {
+   "source": "selective risk",
+   "relation": "part_of",
+   "target": "risk-coverage curve",
+   "quote": "tested on a risk-coverage curve, where coverage is the share answered and selective risk is the error rate among answers",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines selective risk as one component of the risk-coverage curve."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

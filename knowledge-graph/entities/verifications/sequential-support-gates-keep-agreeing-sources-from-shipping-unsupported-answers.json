@@ -1,0 +1,62 @@
+{
+ "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1059,
+ "completion_tokens": 1173,
+ "reasoning_tokens": 948,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 41.0,
+ "completion_tokens_all": 1173,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Sequential support gates",
+   "relation": "contrasts_with",
+   "target": "confidence score",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets sequential support gates against a confidence score."
+  },
+  {
+   "id": 1,
+   "source": "Evidence coverage",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "supported",
+   "reason": "Quote defines coverage as the count used to assess evidence coverage."
+  },
+  {
+   "id": 2,
+   "source": "agreement",
+   "relation": "contrasts_with",
+   "target": "disagreement",
+   "verdict": "supported",
+   "reason": "Quote contrasts disagreement and agreement as different signals."
+  },
+  {
+   "id": 3,
+   "source": "agreement",
+   "relation": "uses",
+   "target": "coverage gate",
+   "verdict": "supported",
+   "reason": "Quote says agreement passes through a coverage gate."
+  },
+  {
+   "id": 4,
+   "source": "abstention",
+   "relation": "depends_on",
+   "target": "coverage",
+   "verdict": "supported",
+   "reason": "Quote says abstention fires on failed coverage."
+  },
+  {
+   "id": 5,
+   "source": "selective risk",
+   "relation": "part_of",
+   "target": "risk-coverage curve",
+   "verdict": "supported",
+   "reason": "Quote defines selective risk as one component of the risk-coverage curve."
+  }
+ ]
+}

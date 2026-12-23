@@ -18573,7 +18573,9 @@
   "risk-coverage-curves": {
    "name": "risk-coverage curves",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "risk-coverage curve"
+   ],
    "status": "auto"
   },
   "decision-cost-matrix": {
@@ -27032,7 +27034,8 @@
    "name": "threshold",
    "type": "Concept",
    "aliases": [
-    "Thresholds"
+    "Thresholds",
+    "thresholds"
    ],
    "status": "auto"
   },
@@ -55963,6 +55966,54 @@
   "calibration-validation-set": {
    "name": "calibration validation set",
    "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "answer-support": {
+   "name": "answer support",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-checks": {
+   "name": "evidence checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expected-loss": {
+   "name": "expected loss",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unsupported-answers": {
+   "name": "unsupported answers",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sequential-support-gates": {
+   "name": "Sequential support gates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-coverage": {
+   "name": "Evidence coverage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selective-risk": {
+   "name": "selective risk",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coverage-gate": {
+   "name": "coverage gate",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -85210,6 +85261,46 @@
    "string": 0.732,
    "cosine": 0.896,
    "note": "notes-on-llm-as-judge-calibration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evidence checks",
+   "b": "evidence block",
+   "b_id": "evidence-block",
+   "string": 0.786,
+   "cosine": 0.83,
+   "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "unsupported answers",
+   "b": "unsupported rate",
+   "b_id": "unsupported-rate",
+   "string": 0.824,
+   "cosine": 0.872,
+   "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Evidence coverage",
+   "b": "evidence packages",
+   "b_id": "evidence-packages",
+   "string": 0.788,
+   "cosine": 0.797,
+   "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "coverage gate",
+   "b": "coverage gaps",
+   "b_id": "coverage-gaps",
+   "string": 0.88,
+   "cosine": 0.741,
+   "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
