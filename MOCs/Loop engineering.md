@@ -190,6 +190,7 @@
 - [[notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine|The Warm Sandbox Pool: Infrastructure Economics When Every Agent Task Gets Its Own Machine - TianPan.co]]
 - [[notes-on-metr-s-follow-up-to-its-ai-coding-slowdown|METR's follow-up to its AI coding slowdown…]]
 - [[notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai|Stop Letting the LLM Drive: The Deterministic Orchestration Pattern That Made Our AI Workflow 100x Cheaper and 27% Faster]]
+- [[notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection|Linear probes add nothing over string matching for reward hacking detection]]
 
 ## Notes
 
@@ -384,6 +385,7 @@
 - [[slice-gates-and-graduating-traces-keep-the-deployment-gate-live|Slice gates and graduating traces keep the deployment gate live]]
 - [[warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate|Warm pool sizing is a control loop over burst shape, cost, and drain rate]]
 - [[deterministic-orchestration-beats-agentic-loops-for-bounded-workflows|Deterministic orchestration beats agentic loops for bounded workflows]]
+- [[cheap-output-checks-match-internal-probes-on-verifiable-rewards|Cheap output checks match internal probes on verifiable rewards]]
 
 ## Open questions
 

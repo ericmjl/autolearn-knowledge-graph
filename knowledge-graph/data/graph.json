@@ -41301,6 +41301,69 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/deterministic-orchestration-beats-agentic-loops-for-bounded-workflows.md"
+    },
+    {
+      "id": "raw-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+      "type": "RawArticle",
+      "label": "Linear probes add nothing over string matching for reward hacking detection",
+      "title": "Linear probes add nothing over string matching for reward hacking detection",
+      "url": "https://sonto.tech/articles/linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection/",
+      "hash_sha256": "83645992bd1d888b",
+      "fetched_at": "2026-12-23T20:02:13Z",
+      "fetch_status": "ok",
+      "domain": "sonto.tech",
+      "path": "raw/linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection.md",
+      "created_at": "2026-12-23T20:12:16Z"
+    },
+    {
+      "id": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+      "type": "SourceNote",
+      "label": "Notes on: Linear probes add nothing over string matching for reward hacking detection",
+      "title": "Notes on: Linear probes add nothing over string matching for reward hacking detection",
+      "raw": "linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+      "url": "https://sonto.tech/articles/linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection/",
+      "created_at": "2026-12-23T20:02:38Z",
+      "updated_at": "2026-12-23T20:02:38Z",
+      "path": "source-notes/notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection.md"
+    },
+    {
+      "id": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+      "type": "EvergreenNote",
+      "label": "Cheap output checks match internal probes on verifiable rewards",
+      "title": "Cheap output checks match internal probes on verifiable rewards",
+      "slug": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+      "inputs": [
+        "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+        "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset"
+      ],
+      "provenance_urls": [
+        "https://sonto.tech/articles/linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection/",
+        "https://arxiv.org/html/2606.09711",
+        "https://arxiv.org/html/2606.03238",
+        "https://facebookresearch.github.io/RAM/blogs/hackbench/",
+        "https://arxiv.org/html/2606.04923v3",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://tianpan.co/blog/2026/05/17/llm-judge-versioned-dependency-eval-history",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-23T20:08:53Z",
+      "updated_at": "2026-12-23T20:08:53Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/cheap-output-checks-match-internal-probes-on-verifiable-rewards.md"
     }
   ],
   "edges": [
@@ -63280,6 +63343,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-self-improving-harnesses-ship-as-reviewed-prs",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "specialized-agents-fail-through-coordination-not-capability",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -65078,6 +65225,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-lessons-from-building-claude-code",
       "target": "raw-lessons-from-building-claude-code"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+      "target": "raw-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection"
     },
     {
       "type": "SUMMARIZES",
@@ -69111,6 +69263,16 @@
       "type": "SYNTHESIZES",
       "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
       "target": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+      "target": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+      "target": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset"
     },
     {
       "type": "SYNTHESIZES",
@@ -76556,90 +76718,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
-      "target": "deterministic-orchestration",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
-      "target": "deterministic-orchestration",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
-      "target": "input-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
-      "target": "deterministic-orchestration",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
-      "target": "deterministic-orchestration",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
-      "target": "deterministic-orchestration",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
-      "target": "costs-roughly",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
-      "target": "deterministic-orchestration",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
-      "target": "agentic-workflows",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-self-improving-harnesses-ship-as-reviewed-prs",
-      "target": "deterministic-orchestration",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "specialized-agents-fail-through-coordination-not-capability",
-      "target": "deterministic-orchestration",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
