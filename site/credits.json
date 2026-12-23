@@ -2323,6 +2323,13 @@
   "publication": "AI Security Institute",
   "date": "2026-08-04"
  },
+ "independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems": {
+  "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+  "authors": "METR",
+  "publication": "METR Blog",
+  "date": "2026-12-22"
+ },
  "inspect-cyber": {
   "title": "Inspect Cyber",
   "url": "https://inspect.cyber.aisi.org.uk/configuration-validation.html",
