@@ -40889,6 +40889,64 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context.md"
+    },
+    {
+      "id": "raw-human-anchored-factuality-evaluation-with-strategic-annotation",
+      "type": "RawArticle",
+      "label": "Human-Anchored Factuality Evaluation with Strategic Annotation",
+      "title": "Human-Anchored Factuality Evaluation with Strategic Annotation",
+      "url": "https://arxiv.org/html/2609.00494v1",
+      "hash_sha256": "715496366038ab6e",
+      "fetched_at": "2026-12-23T12:01:48Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/human-anchored-factuality-evaluation-with-strategic-annotation.md",
+      "created_at": "2026-12-23T12:12:05Z"
+    },
+    {
+      "id": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+      "type": "SourceNote",
+      "label": "Notes on: Human-Anchored Factuality Evaluation with Strategic Annotation",
+      "title": "Notes on: Human-Anchored Factuality Evaluation with Strategic Annotation",
+      "raw": "human-anchored-factuality-evaluation-with-strategic-annotation",
+      "url": "https://arxiv.org/html/2609.00494v1",
+      "created_at": "2026-12-23T12:02:19Z",
+      "updated_at": "2026-12-23T12:02:19Z",
+      "path": "source-notes/notes-on-human-anchored-factuality-evaluation-with-strategic-annotation.md"
+    },
+    {
+      "id": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+      "type": "EvergreenNote",
+      "label": "Failure-space signals beat confidence-only sampling for human annotation budgets",
+      "title": "Failure-space signals beat confidence-only sampling for human annotation budgets",
+      "slug": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+      "inputs": [
+        "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+        "strategic-sampling-blends-random-uncertainty-and-failure-queues"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.00494v1",
+        "https://thingsithinkithink.blog/posts/2025/01-23-llm-evals-lesson-7-interfaces-for-human-review/",
+        "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-23T12:08:30Z",
+      "updated_at": "2026-12-23T12:08:30Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets.md"
     }
   ],
   "edges": [
@@ -62679,6 +62737,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -64302,6 +64367,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
       "target": "raw-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+      "target": "raw-human-anchored-factuality-evaluation-with-strategic-annotation"
     },
     {
       "type": "SUMMARIZES",
@@ -70077,6 +70147,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+      "target": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
+      "target": "strategic-sampling-blends-random-uncertainty-and-failure-queues"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them",
       "target": "notes-on-self-preference-bias-in-llm-as-a-judge"
     },
@@ -75835,13 +75915,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
