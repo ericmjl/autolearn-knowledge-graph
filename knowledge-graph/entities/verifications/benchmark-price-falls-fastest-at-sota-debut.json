@@ -1,0 +1,54 @@
+{
+ "note": "benchmark-price-falls-fastest-at-sota-debut",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1083,
+ "completion_tokens": 747,
+ "reasoning_tokens": 547,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.6,
+ "completion_tokens_all": 747,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "expense-performance continuum",
+   "relation": "uses",
+   "target": "CAISI budget-truncation method",
+   "verdict": "supported",
+   "reason": "Quote says continuum is mapped using the CAISI budget-truncation method."
+  },
+  {
+   "id": 1,
+   "source": "expense-performance continuum",
+   "relation": "uses",
+   "target": "per-question token budget",
+   "verdict": "supported",
+   "reason": "Quote defines continuum via per-question token budgets."
+  },
+  {
+   "id": 2,
+   "source": "o3",
+   "relation": "evaluated_on",
+   "target": "GPQA Diamond",
+   "verdict": "supported",
+   "reason": "Quote states o3 scored 75% on GPQA Diamond."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.6 Luna",
+   "relation": "evaluated_on",
+   "target": "GPQA Diamond",
+   "verdict": "supported",
+   "reason": "Quote states GPT-5.6 Luna scored on GPQA Diamond."
+  },
+  {
+   "id": 4,
+   "source": "CAISI budget-truncation method",
+   "relation": "proposed_by",
+   "target": "CAISI",
+   "verdict": "co_mention",
+   "reason": "Quote only names CAISI as modifier; no proposal asserted."
+  }
+ ]
+}

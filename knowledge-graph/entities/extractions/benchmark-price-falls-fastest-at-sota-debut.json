@@ -1,0 +1,122 @@
+{
+ "note": "benchmark-price-falls-fastest-at-sota-debut",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "92cd4745ce311264",
+ "extracted_at": "2026-12-22T22:17:40-05:00",
+ "prompt_tokens": 1527,
+ "completion_tokens": 3700,
+ "reasoning_tokens": 2809,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.4,
+ "completion_tokens_all": 3700,
+ "entities": [
+  {
+   "name": "premium-then-churn cycle",
+   "type": "Concept",
+   "quote": "The mechanism is a premium-then-churn cycle: the maker of the new SOTA model briefly charges for it"
+  },
+  {
+   "name": "expense-performance continuum",
+   "type": "Concept",
+   "quote": "The expense-performance continuum is mapped per model rather than at a single effort level"
+  },
+  {
+   "name": "CAISI budget-truncation method",
+   "type": "Method",
+   "quote": "using the CAISI budget-truncation method: from a high-budget transcript"
+  },
+  {
+   "name": "o3",
+   "type": "Tool",
+   "quote": "on GPQA Diamond the o3 model scored 75% at 30 cents per question in January 2025"
+  },
+  {
+   "name": "GPT-5.6 Luna",
+   "type": "Tool",
+   "quote": "while GPT-5.6 Luna scored the same level at $0.0004 per question eighteen months later"
+  },
+  {
+   "name": "GPQA Diamond",
+   "type": "Dataset",
+   "quote": "on GPQA Diamond the o3 model scored 75% at 30 cents per question in January 2025"
+  },
+  {
+   "name": "Epoch AI",
+   "type": "Organization",
+   "quote": "According to the Epoch AI analysis, on GPQA Diamond the o3 model scored 75%"
+  },
+  {
+   "name": "CAISI",
+   "type": "Organization",
+   "quote": "using the CAISI budget-truncation method"
+  },
+  {
+   "name": "joint-optimization rule",
+   "type": "Concept",
+   "quote": "That is the sharpened form of the joint-optimization rule in the joint-optimization note"
+  },
+  {
+   "name": "per-question token budget",
+   "type": "Metric",
+   "quote": "a question counts as answered at any per-question token budget it was answered within"
+  }
+ ],
+ "relations": [
+  {
+   "source": "expense-performance continuum",
+   "relation": "uses",
+   "target": "CAISI budget-truncation method",
+   "quote": "The expense-performance continuum is mapped per model rather than at a single effort level, using the CAISI budget-truncation method",
+   "verifier": "supported",
+   "verifier_reason": "Quote says continuum is mapped using the CAISI budget-truncation method.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "o3",
+   "relation": "evaluated_on",
+   "target": "GPQA Diamond",
+   "quote": "on GPQA Diamond the o3 model scored 75% at 30 cents per question in January 2025",
+   "verifier": "supported",
+   "verifier_reason": "Quote states o3 scored 75% on GPQA Diamond."
+  },
+  {
+   "source": "GPT-5.6 Luna",
+   "relation": "evaluated_on",
+   "target": "GPQA Diamond",
+   "quote": "According to the Epoch AI analysis, on GPQA Diamond the o3 model scored 75% at 30 cents per question in January 2025, while GPT-5.6 Luna scored the same level at $0.0004 per question eighteen months later",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-5.6 Luna scored on GPQA Diamond."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "expense-performance continuum",
+   "relation": "uses",
+   "target": "per-question token budget",
+   "quote": "The expense-performance continuum is mapped per model rather than at a single effort level, using the CAISI budget-truncation method: from a high-budget transcript, a question counts as answered at any per-question token budget it was answered within",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines continuum via per-question token budgets.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "CAISI budget-truncation method",
+   "relation": "proposed_by",
+   "target": "CAISI",
+   "quote": "using the CAISI budget-truncation method",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only names CAISI as modifier; no proposal asserted."
+  }
+ ]
+}

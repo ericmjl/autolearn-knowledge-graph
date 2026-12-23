@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-the-plunging-price-of-thought",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1087,
+ "completion_tokens": 558,
+ "reasoning_tokens": 378,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.7,
+ "completion_tokens_all": 558,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "o3",
+   "relation": "evaluated_on",
+   "target": "GPQA Diamond",
+   "verdict": "supported",
+   "reason": "Quote states o3 achieved a 75% score on GPQA Diamond."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.6 Luna",
+   "relation": "evaluated_on",
+   "target": "GPQA Diamond",
+   "verdict": "supported",
+   "reason": "Quote states GPT-5.6 Luna scored just as well (75%) on GPQA Diamond."
+  },
+  {
+   "id": 2,
+   "source": "QwQ-32B",
+   "relation": "evaluated_on",
+   "target": "AIME",
+   "verdict": "supported",
+   "reason": "Quote states QwQ-32B for 25% performance on AIME."
+  },
+  {
+   "id": 3,
+   "source": "o3",
+   "relation": "contrasts_with",
+   "target": "GPT-5.6 Luna",
+   "verdict": "supported",
+   "reason": "Quote sets o3 and GPT-5.6 Luna against each other on score and cost."
+  }
+ ]
+}

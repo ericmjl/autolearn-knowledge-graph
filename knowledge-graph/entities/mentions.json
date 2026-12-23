@@ -11934,6 +11934,96 @@
   "how": "alias"
  },
  {
+  "note": "benchmark-price-falls-fastest-at-sota-debut",
+  "kind": "evergreen",
+  "surface": "premium-then-churn cycle",
+  "type": "Concept",
+  "quote": "The mechanism is a premium-then-churn cycle: the maker of the new SOTA model briefly charges for it",
+  "id": "premium-then-churn-cycle",
+  "how": "new"
+ },
+ {
+  "note": "benchmark-price-falls-fastest-at-sota-debut",
+  "kind": "evergreen",
+  "surface": "expense-performance continuum",
+  "type": "Concept",
+  "quote": "The expense-performance continuum is mapped per model rather than at a single effort level",
+  "id": "expense-performance-continuum",
+  "how": "new"
+ },
+ {
+  "note": "benchmark-price-falls-fastest-at-sota-debut",
+  "kind": "evergreen",
+  "surface": "CAISI budget-truncation method",
+  "type": "Method",
+  "quote": "using the CAISI budget-truncation method: from a high-budget transcript",
+  "id": "caisi-budget-truncation-method",
+  "how": "new"
+ },
+ {
+  "note": "benchmark-price-falls-fastest-at-sota-debut",
+  "kind": "evergreen",
+  "surface": "o3",
+  "type": "Tool",
+  "quote": "on GPQA Diamond the o3 model scored 75% at 30 cents per question in January 2025",
+  "id": "o3",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-price-falls-fastest-at-sota-debut",
+  "kind": "evergreen",
+  "surface": "GPT-5.6 Luna",
+  "type": "Tool",
+  "quote": "while GPT-5.6 Luna scored the same level at $0.0004 per question eighteen months later",
+  "id": "gpt-5.6-luna",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-price-falls-fastest-at-sota-debut",
+  "kind": "evergreen",
+  "surface": "GPQA Diamond",
+  "type": "Dataset",
+  "quote": "on GPQA Diamond the o3 model scored 75% at 30 cents per question in January 2025",
+  "id": "gpqa-diamond",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-price-falls-fastest-at-sota-debut",
+  "kind": "evergreen",
+  "surface": "Epoch AI",
+  "type": "Organization",
+  "quote": "According to the Epoch AI analysis, on GPQA Diamond the o3 model scored 75%",
+  "id": "epoch-ai",
+  "how": "new"
+ },
+ {
+  "note": "benchmark-price-falls-fastest-at-sota-debut",
+  "kind": "evergreen",
+  "surface": "CAISI",
+  "type": "Organization",
+  "quote": "using the CAISI budget-truncation method",
+  "id": "caisi",
+  "how": "new"
+ },
+ {
+  "note": "benchmark-price-falls-fastest-at-sota-debut",
+  "kind": "evergreen",
+  "surface": "joint-optimization rule",
+  "type": "Concept",
+  "quote": "That is the sharpened form of the joint-optimization rule in the joint-optimization note",
+  "id": "joint-optimization-rule",
+  "how": "new"
+ },
+ {
+  "note": "benchmark-price-falls-fastest-at-sota-debut",
+  "kind": "evergreen",
+  "surface": "per-question token budget",
+  "type": "Metric",
+  "quote": "a question counts as answered at any per-question token budget it was answered within",
+  "id": "per-question-token-budget",
+  "how": "new"
+ },
+ {
   "note": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims",
   "kind": "evergreen",
   "surface": "misalignment",
@@ -103617,6 +103707,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-the-plunging-price-of-thought",
+  "kind": "source-note",
+  "surface": "price of thought",
+  "type": "Concept",
+  "quote": "Epoch AI tracks the price of thought, the dollar cost to achieve a given level of benchmark performance",
+  "id": "price-of-thought",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-plunging-price-of-thought",
+  "kind": "source-note",
+  "surface": "CAISI methodology",
+  "type": "Method",
+  "quote": "It maps each model's expense-performance continuum via the CAISI methodology, which uses a benchmark transcript at high or no budget",
+  "id": "caisi-methodology",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-plunging-price-of-thought",
+  "kind": "source-note",
+  "surface": "Box-Tidwell",
+  "type": "Method",
+  "quote": "The preferred cost-frontier model (Box-Tidwell on log cost) estimates a ~47% per-quarter drop",
+  "id": "box-tidwell",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-plunging-price-of-thought",
+  "kind": "source-note",
+  "surface": "GPQA Diamond",
+  "type": "Dataset",
+  "quote": "OpenAI's o3 (Jan 31, 2025) achieved a 75% score on GPQA Diamond at ~30 cents per question",
+  "id": "gpqa-diamond",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-plunging-price-of-thought",
+  "kind": "source-note",
+  "surface": "o3",
+  "type": "Tool",
+  "quote": "OpenAI's o3 (Jan 31, 2025) achieved a 75% score on GPQA Diamond at ~30 cents per question",
+  "id": "o3",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-plunging-price-of-thought",
+  "kind": "source-note",
+  "surface": "GPT-5.6 Luna",
+  "type": "Tool",
+  "quote": "~18 months later GPT-5.6 Luna scored just as well at 0.0004 cents per question",
+  "id": "gpt-5.6-luna",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-plunging-price-of-thought",
+  "kind": "source-note",
+  "surface": "QwQ-32B",
+  "type": "Tool",
+  "quote": "in only one of eight traces does the model responsible for the second dot have open weights (QwQ-32B for 25% performance on AIME)",
+  "id": "qwq-32b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-plunging-price-of-thought",
+  "kind": "source-note",
+  "surface": "AIME",
+  "type": "Dataset",
+  "quote": "in only one of eight traces does the model responsible for the second dot have open weights (QwQ-32B for 25% performance on AIME)",
+  "id": "aime",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-plunging-price-of-thought",
+  "kind": "source-note",
+  "surface": "FrontierMath tiers 1-3",
+  "type": "Dataset",
+  "quote": "Model-free estimates range 43%/quarter (Chess Puzzles) to 53%/quarter (FrontierMath tiers 1-3)",
+  "id": "frontiermath-tiers-1-3",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-plunging-price-of-thought",
+  "kind": "source-note",
+  "surface": "Chess Puzzles",
+  "type": "Dataset",
+  "quote": "Model-free estimates range 43%/quarter (Chess Puzzles) to 53%/quarter (FrontierMath tiers 1-3)",
+  "id": "chess-puzzles",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-plunging-price-of-thought",
+  "kind": "source-note",
+  "surface": "Epoch AI",
+  "type": "Organization",
+  "quote": "Epoch AI tracks the price of thought, the dollar cost to achieve a given level of benchmark performance",
+  "id": "epoch-ai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-plunging-price-of-thought",
+  "kind": "source-note",
+  "surface": "benchmaxxing",
+  "type": "Concept",
+  "quote": "The authors caution that benchmaxxing, imperfect proxy for useful work",
+  "id": "benchmaxxing",
+  "how": "new"
+ },
+ {
   "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
   "kind": "source-note",
   "surface": "RAG pipeline",
@@ -104523,7 +104721,7 @@
   "type": "Concept",
   "quote": "Cold boot is 110-200ms median, p99 past 300ms; a realistic cold environment is tens of seconds.",
   "id": "cold-boot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
@@ -104541,7 +104739,7 @@
   "type": "Tool",
   "quote": "OverlayFS is the workhorse",
   "id": "overlayfs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
@@ -104559,7 +104757,7 @@
   "type": "Tool",
   "quote": "Lambda SnapStart reports around 3ms at p50",
   "id": "lambda-snapstart",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
@@ -104595,7 +104793,7 @@
   "type": "Method",
   "quote": "Duration-aware bin-packing replaces Kubernetes lore.",
   "id": "duration-aware-bin-packing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine",
@@ -137778,7 +137976,7 @@
   "type": "Concept",
   "quote": "a burst that outgrows the pool falls through to the cold path",
   "id": "cold-path",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
@@ -137787,7 +137985,7 @@
   "type": "Concept",
   "quote": "The warm pool works as a fingerprint cache, not a flat pool.",
   "id": "fingerprint-cache",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
@@ -137796,7 +137994,7 @@
   "type": "Concept",
   "quote": "The warm pool works as a fingerprint cache, not a flat pool.",
   "id": "flat-pool",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
@@ -137823,7 +138021,7 @@
   "type": "Metric",
   "quote": "a Firecracker microVM cold boot lands around 110-200ms at the median (p99 past 300ms)",
   "id": "median",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
@@ -137850,7 +138048,7 @@
   "type": "Concept",
   "quote": "The burst-failure mode adds the missing layer",
   "id": "burst-failure-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
@@ -137859,7 +138057,7 @@
   "type": "Concept",
   "quote": "which means keying the cache by environment fingerprint",
   "id": "environment-fingerprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
@@ -137868,7 +138066,7 @@
   "type": "Metric",
   "quote": "Measure the burst shape and the pool's drain rate",
   "id": "drain-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity",

@@ -56142,6 +56142,90 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "premium-then-churn-cycle": {
+   "name": "premium-then-churn cycle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expense-performance-continuum": {
+   "name": "expense-performance continuum",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "caisi-budget-truncation-method": {
+   "name": "CAISI budget-truncation method",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "epoch-ai": {
+   "name": "Epoch AI",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "caisi": {
+   "name": "CAISI",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "joint-optimization-rule": {
+   "name": "joint-optimization rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-question-token-budget": {
+   "name": "per-question token budget",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "price-of-thought": {
+   "name": "price of thought",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "caisi-methodology": {
+   "name": "CAISI methodology",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "box-tidwell": {
+   "name": "Box-Tidwell",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwq-32b": {
+   "name": "QwQ-32B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frontiermath-tiers-1-3": {
+   "name": "FrontierMath tiers 1-3",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chess-puzzles": {
+   "name": "Chess Puzzles",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "benchmaxxing": {
+   "name": "benchmaxxing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -85527,6 +85611,56 @@
    "string": 0.8,
    "cosine": 0.808,
    "note": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CAISI budget-truncation method",
+   "b": "silent truncation",
+   "b_id": "silent-truncation",
+   "string": 0.75,
+   "cosine": 0.648,
+   "note": "benchmark-price-falls-fastest-at-sota-debut",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CAISI",
+   "b": "AISI",
+   "b_id": "aisi",
+   "string": 0.889,
+   "cosine": 0.803,
+   "note": "benchmark-price-falls-fastest-at-sota-debut",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "joint-optimization rule",
+   "b": "joint optimization",
+   "b_id": "joint-optimization",
+   "string": 0.878,
+   "cosine": 0.907,
+   "note": "benchmark-price-falls-fastest-at-sota-debut",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "price of thought",
+   "b": "Tree of Thoughts",
+   "b_id": "tree-of-thoughts",
+   "string": 0.839,
+   "cosine": 0.745,
+   "note": "notes-on-the-plunging-price-of-thought",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "QwQ-32B",
+   "b": "Qwen3-32B",
+   "b_id": "qwen3-32b",
+   "string": 0.75,
+   "cosine": 0.817,
+   "note": "notes-on-the-plunging-price-of-thought",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
