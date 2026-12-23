@@ -41235,6 +41235,72 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline.md"
+    },
+    {
+      "id": "deterministic-orchestration",
+      "type": "Concept",
+      "label": "Deterministic Orchestration",
+      "created_at": "2026-12-23T19:13:07.185939Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+        "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+        "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+        "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+        "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+        "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
+        "production-self-improving-harnesses-ship-as-reviewed-prs",
+        "specialized-agents-fail-through-coordination-not-capability"
+      ]
+    },
+    {
+      "id": "raw-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+      "type": "RawArticle",
+      "label": "Stop Letting the LLM Drive: The Deterministic Orchestration Pattern That Made Our AI Workflow 100x Cheaper and 27% Faster",
+      "title": "Stop Letting the LLM Drive: The Deterministic Orchestration Pattern That Made Our AI Workflow 100x Cheaper and 27% Faster",
+      "url": "https://dev.to/tamizuddin/stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai-workflow-100x-kc3",
+      "hash_sha256": "da6d7a5adddd0c92",
+      "fetched_at": "2026-12-23T19:02:05Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai.md",
+      "created_at": "2026-12-23T19:13:07Z"
+    },
+    {
+      "id": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+      "type": "SourceNote",
+      "label": "Notes on: Stop Letting the LLM Drive: The Deterministic Orchestration Pattern That Made Our AI Workflow 100x Cheaper and 27% Faster",
+      "title": "Notes on: Stop Letting the LLM Drive: The Deterministic Orchestration Pattern That Made Our AI Workflow 100x Cheaper and 27% Faster",
+      "raw": "stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+      "url": "https://dev.to/tamizuddin/stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai-workflow-100x-kc3",
+      "created_at": "2026-12-23T19:03:21Z",
+      "updated_at": "2026-12-23T19:03:21Z",
+      "path": "source-notes/notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai.md"
+    },
+    {
+      "id": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+      "type": "EvergreenNote",
+      "label": "Deterministic orchestration beats agentic loops for bounded workflows",
+      "title": "Deterministic orchestration beats agentic loops for bounded workflows",
+      "slug": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+      "inputs": [
+        "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+        "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+        "agentic-workflows-trade-latency-and-cost-for-performance"
+      ],
+      "provenance_urls": [
+        "https://dev.to/tamizuddin/stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai-workflow-100x-kc3",
+        "https://dev.to/olivia-white/how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic-pipeline-4hec",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-23T19:09:28Z",
+      "updated_at": "2026-12-23T19:09:28Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/deterministic-orchestration-beats-agentic-loops-for-bounded-workflows.md"
     }
   ],
   "edges": [
@@ -66160,6 +66226,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+      "target": "raw-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-stop-summarizing-your-context-start-querying-it",
       "target": "raw-stop-summarizing-your-context-start-querying-it"
     },
@@ -70126,6 +70197,21 @@
       "target": "agentic-coding-expands-what-s-buildable-but-atrophies-skills",
       "why": "A builds on B's atrophy/supervision-paradox claim by adding concrete mechanisms, interventions, and a supervision rule.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+      "target": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+      "target": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+      "target": "agentic-workflows-trade-latency-and-cost-for-performance"
     },
     {
       "type": "SYNTHESIZES",
@@ -76470,6 +76556,90 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "add-agent-autonomy-only-where-the-path-cannot-be-predicted",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-self-improving-harnesses-ship-as-reviewed-prs",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "specialized-agents-fail-through-coordination-not-capability",
+      "target": "deterministic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

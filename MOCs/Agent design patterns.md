@@ -103,6 +103,7 @@
 - [[notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea|Your LLM Got Quietly Dumber Last Week. Your Dashboards Have No Idea.]]
 - [[notes-on-sampling-or-coordination-cost-accuracy-frontiers-for-homogeneous-small-model-llm-agent|Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM Agent Workflows]]
 - [[notes-on-single-vs-multi-agent-architecture-framework|Single vs Multi-Agent Architecture: Framework]]
+- [[notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai|Stop Letting the LLM Drive: The Deterministic Orchestration Pattern That Made Our AI Workflow 100x Cheaper and 27% Faster]]
 
 ## Notes
 
