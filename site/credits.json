@@ -3947,6 +3947,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "single-vs-multi-agent-architecture-framework": {
+  "title": "Single vs Multi-Agent Architecture: Framework",
+  "url": "https://vector-labs.ai/insights/single-agent-or-multi-agent-how-to-make-the-architectural-call-before-you-overbuild",
+  "authors": "VECTOR Labs Team",
+  "publication": "vector-labs.ai",
+  "date": "2026-07-20"
+ },
  "skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai": {
   "title": "Skill Atrophy: When AI Reliance Erodes Developer Capability — AgentPatterns.ai",
   "url": "https://agentpatterns.ai/human/skill-atrophy/",
