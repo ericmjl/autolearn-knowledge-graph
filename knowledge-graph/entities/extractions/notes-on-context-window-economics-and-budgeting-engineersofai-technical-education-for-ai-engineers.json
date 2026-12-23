@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "27702179ddea9b28",
+ "extracted_at": "2026-12-23T10:17:55-05:00",
+ "prompt_tokens": 1795,
+ "completion_tokens": 4906,
+ "reasoning_tokens": 4129,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 134.3,
+ "completion_tokens_all": 4906,
+ "entities": [
+  {
+   "name": "EngineersOfAI",
+   "type": "Organization",
+   "quote": "The EngineersOfAI lesson treats the context window as a finite, priced resource"
+  },
+  {
+   "name": "context window",
+   "type": "Concept",
+   "quote": "The EngineersOfAI lesson treats the context window as a finite, priced resource"
+  },
+  {
+   "name": "subagent",
+   "type": "Concept",
+   "quote": "each subagent has its own context window, cache lineage and cost profile"
+  },
+  {
+   "name": "cache lineage",
+   "type": "Concept",
+   "quote": "each subagent has its own context window, cache lineage and cost profile"
+  },
+  {
+   "name": "budget tracker",
+   "type": "Concept",
+   "quote": "Every thread that makes its own API calls, coordinator and every subagent, needs its own budget tracker instance"
+  },
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "Budget tracking must survive compaction."
+  },
+  {
+   "name": "Cache_read_input_tokens",
+   "type": "Concept",
+   "quote": "Cache_read_input_tokens of zero is the bug signal."
+  },
+  {
+   "name": "breakpoint",
+   "type": "Concept",
+   "quote": "A single breakpoint walking backward at most 20 blocks can silently miss."
+  },
+  {
+   "name": "Fan-out requests",
+   "type": "Concept",
+   "quote": "Fan-out requests cannot read a cache that is not written yet."
+  },
+  {
+   "name": "Silent cache misses",
+   "type": "Concept",
+   "quote": "Silent cache misses cost real money with no error."
+  },
+  {
+   "name": "cache",
+   "type": "Concept",
+   "quote": "a breakpoint roughly every 15 blocks keeps the cache warm"
+  }
+ ],
+ "relations": [
+  {
+   "source": "cache lineage",
+   "relation": "part_of",
+   "target": "subagent",
+   "quote": "each subagent has its own context window, cache lineage and cost profile",
+   "verifier": "supported",
+   "verifier_reason": "Quote says each subagent has its own cache lineage, indicating it is part of the subagent."
+  },
+  {
+   "source": "subagent",
+   "relation": "uses",
+   "target": "budget tracker",
+   "quote": "Every thread that makes its own API calls, coordinator and every subagent, needs its own budget tracker instance",
+   "verifier": "supported",
+   "verifier_reason": "Quote says every subagent needs its own budget tracker instance.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Fan-out requests",
+   "relation": "uses",
+   "target": "cache",
+   "quote": "Fan-out requests cannot read a cache that is not written yet.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says fan-out requests read a cache.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "Cache_read_input_tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "subagent",
+   "relation": "uses",
+   "target": "context window",
+   "quote": "each subagent has its own context window, cache lineage and cost profile",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says subagent has its own context window, not that it actively uses it."
+  },
+  {
+   "source": "breakpoint",
+   "relation": "uses",
+   "target": "cache",
+   "quote": "a breakpoint roughly every 15 blocks keeps the cache warm",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says breakpoint keeps cache warm, not that it uses the cache."
+  }
+ ]
+}

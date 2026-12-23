@@ -1,0 +1,73 @@
+{
+ "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2462c5587a0612db",
+ "extracted_at": "2026-12-23T10:17:22-05:00",
+ "prompt_tokens": 1388,
+ "completion_tokens": 3748,
+ "reasoning_tokens": 3199,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.7,
+ "completion_tokens_all": 3748,
+ "entities": [
+  {
+   "name": "per-thread tracking",
+   "type": "Method",
+   "quote": "The new mechanism is per-thread tracking: one budget tracker per active thread, rolled up into a session total"
+  },
+  {
+   "name": "budget tracker",
+   "type": "Tool",
+   "quote": "The new mechanism is per-thread tracking: one budget tracker per active thread, rolled up into a session total"
+  },
+  {
+   "name": "EngineersOfAI",
+   "type": "Organization",
+   "quote": "In the EngineersOfAI lesson, a coordinator spawning three subagents with 15-20 tool calls each spends four context windows, not one"
+  },
+  {
+   "name": "cache hit rate",
+   "type": "Metric",
+   "quote": "Segment cache hit rate by model version and tool-set version, budget each thread separately"
+  },
+  {
+   "name": "authoritative contract",
+   "type": "Concept",
+   "quote": "the ceiling is the authoritative contract, and per-thread ledgers are the instrument that proves the contract holds"
+  },
+  {
+   "name": "per-thread ledgers",
+   "type": "Method",
+   "quote": "the ceiling is the authoritative contract, and per-thread ledgers are the instrument that proves the contract holds"
+  },
+  {
+   "name": "shared per-task ceiling",
+   "type": "Concept",
+   "quote": "A shared per-task ceiling does not hold on its own once a coordinator delegates"
+  }
+ ],
+ "relations": [
+  {
+   "source": "per-thread tracking",
+   "relation": "uses",
+   "target": "budget tracker",
+   "quote": "The new mechanism is per-thread tracking: one budget tracker per active thread, rolled up into a session total",
+   "verifier": "supported",
+   "verifier_reason": "Quote says per-thread tracking is one budget tracker per active thread.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 1
+ },
+ "rejected_by_verifier": []
+}

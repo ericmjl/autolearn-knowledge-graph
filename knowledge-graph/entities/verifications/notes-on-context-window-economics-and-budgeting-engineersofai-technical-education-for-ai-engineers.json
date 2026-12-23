@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 975,
+ "completion_tokens": 834,
+ "reasoning_tokens": 622,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.3,
+ "completion_tokens_all": 834,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "subagent",
+   "relation": "uses",
+   "target": "context window",
+   "verdict": "co_mention",
+   "reason": "Quote says subagent has its own context window, not that it actively uses it."
+  },
+  {
+   "id": 1,
+   "source": "cache lineage",
+   "relation": "part_of",
+   "target": "subagent",
+   "verdict": "supported",
+   "reason": "Quote says each subagent has its own cache lineage, indicating it is part of the subagent."
+  },
+  {
+   "id": 2,
+   "source": "subagent",
+   "relation": "uses",
+   "target": "budget tracker",
+   "verdict": "supported",
+   "reason": "Quote says every subagent needs its own budget tracker instance."
+  },
+  {
+   "id": 3,
+   "source": "breakpoint",
+   "relation": "uses",
+   "target": "cache",
+   "verdict": "co_mention",
+   "reason": "Quote says breakpoint keeps cache warm, not that it uses the cache."
+  },
+  {
+   "id": 4,
+   "source": "Fan-out requests",
+   "relation": "uses",
+   "target": "cache",
+   "verdict": "supported",
+   "reason": "Quote says fan-out requests read a cache."
+  }
+ ]
+}

@@ -4950,6 +4950,69 @@
   "how": "alias"
  },
  {
+  "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+  "kind": "evergreen",
+  "surface": "per-thread tracking",
+  "type": "Method",
+  "quote": "The new mechanism is per-thread tracking: one budget tracker per active thread, rolled up into a session total",
+  "id": "per-thread-tracking",
+  "how": "new"
+ },
+ {
+  "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+  "kind": "evergreen",
+  "surface": "budget tracker",
+  "type": "Tool",
+  "quote": "The new mechanism is per-thread tracking: one budget tracker per active thread, rolled up into a session total",
+  "id": "budget-tracker",
+  "how": "new"
+ },
+ {
+  "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+  "kind": "evergreen",
+  "surface": "EngineersOfAI",
+  "type": "Organization",
+  "quote": "In the EngineersOfAI lesson, a coordinator spawning three subagents with 15-20 tool calls each spends four context windows, not one",
+  "id": "engineersofai",
+  "how": "new"
+ },
+ {
+  "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+  "kind": "evergreen",
+  "surface": "cache hit rate",
+  "type": "Metric",
+  "quote": "Segment cache hit rate by model version and tool-set version, budget each thread separately",
+  "id": "cache-hit-rate",
+  "how": "alias"
+ },
+ {
+  "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+  "kind": "evergreen",
+  "surface": "authoritative contract",
+  "type": "Concept",
+  "quote": "the ceiling is the authoritative contract, and per-thread ledgers are the instrument that proves the contract holds",
+  "id": "authoritative-contract",
+  "how": "new"
+ },
+ {
+  "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+  "kind": "evergreen",
+  "surface": "per-thread ledgers",
+  "type": "Method",
+  "quote": "the ceiling is the authoritative contract, and per-thread ledgers are the instrument that proves the contract holds",
+  "id": "per-thread-ledgers",
+  "how": "new"
+ },
+ {
+  "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+  "kind": "evergreen",
+  "surface": "shared per-task ceiling",
+  "type": "Concept",
+  "quote": "A shared per-task ceiling does not hold on its own once a coordinator delegates",
+  "id": "shared-per-task-ceiling",
+  "how": "new"
+ },
+ {
   "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
   "kind": "evergreen",
   "surface": "shared ledger",
@@ -7485,7 +7548,7 @@
   "type": "Concept",
   "quote": "Agent boundaries break W3C TraceContext unless context travels inside the message itself.",
   "id": "w3c-tracecontext",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
@@ -7494,7 +7557,7 @@
   "type": "Concept",
   "quote": "traceparent is just a string that can travel through a message body, a database row, or a Redis key",
   "id": "traceparent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
@@ -7503,7 +7566,7 @@
   "type": "Concept",
   "quote": "Baggage carries user and session identifiers across all descendant spans",
   "id": "baggage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
@@ -7530,7 +7593,7 @@
   "type": "Tool",
   "quote": "three to ten orphaned root spans in Jaeger or Zipkin",
   "id": "jaeger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
@@ -7557,7 +7620,7 @@
   "type": "Method",
   "quote": "Explicit extraction and injection is the fix.",
   "id": "explicit-extraction-and-injection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
@@ -7566,7 +7629,7 @@
   "type": "Concept",
   "quote": "three to ten orphaned root spans in Jaeger or Zipkin",
   "id": "orphaned-root-spans",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
@@ -56871,6 +56934,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+  "kind": "source-note",
+  "surface": "EngineersOfAI",
+  "type": "Organization",
+  "quote": "The EngineersOfAI lesson treats the context window as a finite, priced resource",
+  "id": "engineersofai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+  "kind": "source-note",
+  "surface": "context window",
+  "type": "Concept",
+  "quote": "The EngineersOfAI lesson treats the context window as a finite, priced resource",
+  "id": "context-window",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+  "kind": "source-note",
+  "surface": "subagent",
+  "type": "Concept",
+  "quote": "each subagent has its own context window, cache lineage and cost profile",
+  "id": "subagents",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+  "kind": "source-note",
+  "surface": "cache lineage",
+  "type": "Concept",
+  "quote": "each subagent has its own context window, cache lineage and cost profile",
+  "id": "cache-lineage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+  "kind": "source-note",
+  "surface": "budget tracker",
+  "type": "Concept",
+  "quote": "Every thread that makes its own API calls, coordinator and every subagent, needs its own budget tracker instance",
+  "id": "budget-tracker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+  "kind": "source-note",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "Budget tracking must survive compaction.",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+  "kind": "source-note",
+  "surface": "Cache_read_input_tokens",
+  "type": "Concept",
+  "quote": "Cache_read_input_tokens of zero is the bug signal.",
+  "id": "cache_read_input_tokens",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+  "kind": "source-note",
+  "surface": "breakpoint",
+  "type": "Concept",
+  "quote": "A single breakpoint walking backward at most 20 blocks can silently miss.",
+  "id": "breakpoints",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+  "kind": "source-note",
+  "surface": "Fan-out requests",
+  "type": "Concept",
+  "quote": "Fan-out requests cannot read a cache that is not written yet.",
+  "id": "fan-out-requests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+  "kind": "source-note",
+  "surface": "Silent cache misses",
+  "type": "Concept",
+  "quote": "Silent cache misses cost real money with no error.",
+  "id": "silent-cache-misses",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+  "kind": "source-note",
+  "surface": "cache",
+  "type": "Concept",
+  "quote": "a breakpoint roughly every 15 blocks keeps the cache warm",
+  "id": "cache",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
   "kind": "source-note",
   "surface": "continuous evaluation",
@@ -60234,7 +60396,7 @@
   "type": "Tool",
   "quote": "three to ten orphaned root spans in Jaeger or Zipkin",
   "id": "zipkin",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
@@ -60243,7 +60405,7 @@
   "type": "Concept",
   "quote": "W3C Baggage propagates key-value pairs like user ID and session ID automatically across every span in the trace",
   "id": "w3c-baggage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
@@ -60252,7 +60414,7 @@
   "type": "Concept",
   "quote": "A multi-agent request produces 3 to 10 orphaned root spans instead of one trace.",
   "id": "orphaned-spans",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
@@ -60261,7 +60423,7 @@
   "type": "Method",
   "quote": "the Red Hat implementation pattern wraps each MCP server invocation in a decorator that injects the current span context before the call fires.",
   "id": "red-hat-implementation-pattern",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",

@@ -42697,7 +42697,9 @@
   "breakpoints": {
    "name": "breakpoints",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "breakpoint"
+   ],
    "status": "auto"
   },
   "5-minute-sliding-ttl": {
@@ -56831,6 +56833,66 @@
   "red-hat-implementation-pattern": {
    "name": "Red Hat implementation pattern",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-thread-tracking": {
+   "name": "per-thread tracking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "budget-tracker": {
+   "name": "budget tracker",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "engineersofai": {
+   "name": "EngineersOfAI",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authoritative-contract": {
+   "name": "authoritative contract",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-thread-ledgers": {
+   "name": "per-thread ledgers",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-per-task-ceiling": {
+   "name": "shared per-task ceiling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cache-lineage": {
+   "name": "cache lineage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cache_read_input_tokens": {
+   "name": "Cache_read_input_tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fan-out-requests": {
+   "name": "Fan-out requests",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-cache-misses": {
+   "name": "Silent cache misses",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -86598,6 +86660,46 @@
    "string": 0.846,
    "cosine": 0.788,
    "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "authoritative contract",
+   "b": "threat contract",
+   "b_id": "threat-contract",
+   "string": 0.757,
+   "cosine": 0.742,
+   "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "shared per-task ceiling",
+   "b": "Per-task ceiling",
+   "b_id": "per-task-ceiling",
+   "string": 0.821,
+   "cosine": 0.894,
+   "note": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Fan-out requests",
+   "b": "fan-out burst",
+   "b_id": "fan-out-burst",
+   "string": 0.786,
+   "cosine": 0.808,
+   "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Silent cache misses",
+   "b": "Cache Misses",
+   "b_id": "cache-misses",
+   "string": 0.759,
+   "cosine": 0.864,
+   "note": "notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
