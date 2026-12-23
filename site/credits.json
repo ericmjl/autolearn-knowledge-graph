@@ -4647,6 +4647,13 @@
   "publication": "AIThinkerLab",
   "date": "2026-05-30"
  },
+ "what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani": {
+  "title": "What Is Slice-Based Evaluation? Why Aggregate Accuracy Numbers Lie | Alpesh Nakrani",
+  "url": "https://alpeshnakrani.com/blog/what-is-slice-based-evaluation-why-aggregate-accuracy-lies/",
+  "authors": "Alpesh Nakrani",
+  "publication": "Alpesh Nakrani",
+  "date": "2026-01-16"
+ },
  "what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group": {
   "title": "What Tens of Millions of Agent Sessions Reveal About Misalignment | Victorino Group",
   "url": "https://victorinollc.com/thinking/agent-monitoring-misalignment-scale",
