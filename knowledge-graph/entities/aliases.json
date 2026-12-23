@@ -28131,7 +28131,9 @@
   "human-judge-agreement": {
    "name": "human-judge agreement",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "Judge-human agreement"
+   ],
    "status": "auto"
   },
   "anchor-set-calibration": {
@@ -56014,6 +56016,62 @@
   "coverage-gate": {
    "name": "coverage gate",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fresh-golden-set": {
+   "name": "Fresh golden set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-caching": {
+   "name": "Semantic caching",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uncached-sample": {
+   "name": "Uncached sample",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "answer-relevance": {
+   "name": "Answer relevance",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fairness-delta": {
+   "name": "Fairness-delta",
+   "type": "Metric",
+   "aliases": [
+    "fairness delta"
+   ],
+   "status": "auto"
+  },
+  "silent-degradation": {
+   "name": "Silent degradation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attribute-swap-test": {
+   "name": "attribute-swap test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kovcheg": {
+   "name": "Kovcheg",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fairness": {
+   "name": "fairness",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -85301,6 +85359,56 @@
    "string": 0.88,
    "cosine": 0.741,
    "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Fresh golden set",
+   "b": "tiered golden sets",
+   "b_id": "tiered-golden-sets",
+   "string": 0.788,
+   "cosine": 0.771,
+   "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Semantic caching",
+   "b": "semantic routing",
+   "b_id": "semantic-routing",
+   "string": 0.75,
+   "cosine": 0.723,
+   "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Answer relevance",
+   "b": "average relevance",
+   "b_id": "average-relevance",
+   "string": 0.788,
+   "cosine": 0.818,
+   "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Silent degradation",
+   "b": "context degradation",
+   "b_id": "context-degradation",
+   "string": 0.757,
+   "cosine": 0.764,
+   "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fairness",
+   "b": "harness",
+   "b_id": "harness",
+   "string": 0.8,
+   "cosine": 0.679,
+   "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

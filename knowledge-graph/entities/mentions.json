@@ -20808,6 +20808,96 @@
   "how": "alias"
  },
  {
+  "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+  "kind": "evergreen",
+  "surface": "Drift monitoring",
+  "type": "Concept",
+  "quote": "Drift monitoring is a triage trigger, not a substitute for a fresh golden set.",
+  "id": "drift-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+  "kind": "evergreen",
+  "surface": "Fresh golden set",
+  "type": "Concept",
+  "quote": "Drift monitoring is a triage trigger, not a substitute for a fresh golden set.",
+  "id": "fresh-golden-set",
+  "how": "new"
+ },
+ {
+  "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+  "kind": "evergreen",
+  "surface": "Semantic caching",
+  "type": "Concept",
+  "quote": "Semantic caching is the instrument to watch: the uncached sample is the only honest input to both the drift signal and the tolerance readout.",
+  "id": "semantic-caching",
+  "how": "new"
+ },
+ {
+  "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+  "kind": "evergreen",
+  "surface": "Uncached sample",
+  "type": "Concept",
+  "quote": "Semantic caching is the instrument to watch: the uncached sample is the only honest input to both the drift signal and the tolerance readout.",
+  "id": "uncached-sample",
+  "how": "new"
+ },
+ {
+  "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+  "kind": "evergreen",
+  "surface": "Recall",
+  "type": "Metric",
+  "quote": "the tolerance to set on the evaluator is a recall number re-measured on a golden set after every model swap",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+  "kind": "evergreen",
+  "surface": "Judge-human agreement",
+  "type": "Metric",
+  "quote": "judge-human agreement drifts as prompts, data, and model versions change",
+  "id": "human-judge-agreement",
+  "how": "auto-merge string=1.00 cos=0.97"
+ },
+ {
+  "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+  "kind": "evergreen",
+  "surface": "Recalibration",
+  "type": "Method",
+  "quote": "so recalibration runs as a recurring process",
+  "id": "recalibration",
+  "how": "alias"
+ },
+ {
+  "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+  "kind": "evergreen",
+  "surface": "Faithfulness",
+  "type": "Metric",
+  "quote": "deployment blocked below thresholds such as faithfulness 0.92",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+  "kind": "evergreen",
+  "surface": "Answer relevance",
+  "type": "Metric",
+  "quote": "answer relevance 0.85",
+  "id": "answer-relevance",
+  "how": "new"
+ },
+ {
+  "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+  "kind": "evergreen",
+  "surface": "Fairness-delta",
+  "type": "Metric",
+  "quote": "a fairness-delta max of 0.03",
+  "id": "fairness-delta",
+  "how": "new"
+ },
+ {
   "note": "drift-thresholds-route-the-shadow-set-intake",
   "kind": "evergreen",
   "surface": "Drift thresholds",
@@ -45142,6 +45232,114 @@
   "quote": "A Welch's t-test on per-trace scores plus Cohen's d above the per-dimension floor",
   "id": "cohen-s-d",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+  "kind": "source-note",
+  "surface": "Silent degradation",
+  "type": "Concept",
+  "quote": "Silent degradation is the most common quality failure.",
+  "id": "silent-degradation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+  "kind": "source-note",
+  "surface": "golden dataset",
+  "type": "Dataset",
+  "quote": "The golden dataset goes stale.",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+  "kind": "source-note",
+  "surface": "Judge calibration",
+  "type": "Concept",
+  "quote": "Judge calibration drifts and needs recalibration.",
+  "id": "judge-calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "LLM-as-judge carries documented biases.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+  "kind": "source-note",
+  "surface": "attribute-swap test",
+  "type": "Method",
+  "quote": "Fairness needs an attribute-swap test, not a dashboard metric.",
+  "id": "attribute-swap-test",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+  "kind": "source-note",
+  "surface": "CI gate",
+  "type": "Method",
+  "quote": "The CI gate blocks release on failure, with example thresholds: faithfulness min 0.92, answer relevance min 0.85, fairness delta max 0.03 between attribute-swap decisions.",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+  "kind": "source-note",
+  "surface": "Semantic caching",
+  "type": "Concept",
+  "quote": "Semantic caching masks drift in query embeddings and answer quality; drift must be measured on the uncached sample.",
+  "id": "semantic-caching",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+  "kind": "source-note",
+  "surface": "Kovcheg",
+  "type": "Person",
+  "quote": "In the Kovcheg case, the system started inventing loan terms and treating one region's applications more strictly, surfacing months later as a complaints spike and a compliance question.",
+  "id": "kovcheg",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+  "kind": "source-note",
+  "surface": "faithfulness",
+  "type": "Metric",
+  "quote": "faithfulness min 0.92",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+  "kind": "source-note",
+  "surface": "answer relevance",
+  "type": "Metric",
+  "quote": "answer relevance min 0.85",
+  "id": "answer-relevance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+  "kind": "source-note",
+  "surface": "fairness delta",
+  "type": "Metric",
+  "quote": "fairness delta max 0.03",
+  "id": "fairness-delta",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+  "kind": "source-note",
+  "surface": "fairness",
+  "type": "Concept",
+  "quote": "Fairness needs an attribute-swap test, not a dashboard metric.",
+  "id": "fairness",
+  "how": "new"
  },
  {
   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
@@ -91104,7 +91302,7 @@
   "type": "Concept",
   "quote": "BM25, dense similarity and rerankers all score relevance, not answer support",
   "id": "answer-support",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
@@ -91113,7 +91311,7 @@
   "type": "Concept",
   "quote": "uncertainty signals decide whether an answer is stable enough to release only after retrieval and evidence checks pass",
   "id": "evidence-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
@@ -91131,7 +91329,7 @@
   "type": "Metric",
   "quote": "Expected loss combines P(wrong answer) x C_wrong plus refusal and escalation costs",
   "id": "expected-loss",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
@@ -91149,7 +91347,7 @@
   "type": "Metric",
   "quote": "tracking unsupported answers, false refusals, coverage and cost",
   "id": "unsupported-answers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-abstention-thresholds-balancing-errors-and-refusals",
@@ -127428,7 +127626,7 @@
   "type": "Concept",
   "quote": "Sequential support gates, not a confidence score, keep a confident answer from shipping when the evidence does not support it.",
   "id": "sequential-support-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
@@ -127446,7 +127644,7 @@
   "type": "Concept",
   "quote": "Evidence coverage checks every material claim: compound statements break into single claims, each scored one of five statuses (fully supporting, partial, irrelevant, absent or conflicting), and coverage counts fully supported material claims over total material claims.",
   "id": "evidence-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
@@ -127500,7 +127698,7 @@
   "type": "Metric",
   "quote": "selective risk is the error rate among answers",
   "id": "selective-risk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sequential-support-gates-keep-agreeing-sources-from-shipping-unsupported-answers",
@@ -127509,7 +127707,7 @@
   "type": "Method",
   "quote": "agreement passes through a coverage gate before release",
   "id": "coverage-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "server-side-binding-controls-close-replayable-encrypted-reasoning",

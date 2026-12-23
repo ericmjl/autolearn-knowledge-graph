@@ -1,0 +1,121 @@
+{
+ "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f6af0f616d023814",
+ "extracted_at": "2026-12-22T20:21:17-05:00",
+ "prompt_tokens": 1386,
+ "completion_tokens": 5130,
+ "reasoning_tokens": 4300,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 237.1,
+ "completion_tokens_all": 5130,
+ "entities": [
+  {
+   "name": "Drift monitoring",
+   "type": "Concept",
+   "quote": "Drift monitoring is a triage trigger, not a substitute for a fresh golden set."
+  },
+  {
+   "name": "Fresh golden set",
+   "type": "Concept",
+   "quote": "Drift monitoring is a triage trigger, not a substitute for a fresh golden set."
+  },
+  {
+   "name": "Semantic caching",
+   "type": "Concept",
+   "quote": "Semantic caching is the instrument to watch: the uncached sample is the only honest input to both the drift signal and the tolerance readout."
+  },
+  {
+   "name": "Uncached sample",
+   "type": "Concept",
+   "quote": "Semantic caching is the instrument to watch: the uncached sample is the only honest input to both the drift signal and the tolerance readout."
+  },
+  {
+   "name": "Recall",
+   "type": "Metric",
+   "quote": "the tolerance to set on the evaluator is a recall number re-measured on a golden set after every model swap"
+  },
+  {
+   "name": "Judge-human agreement",
+   "type": "Metric",
+   "quote": "judge-human agreement drifts as prompts, data, and model versions change"
+  },
+  {
+   "name": "Recalibration",
+   "type": "Method",
+   "quote": "so recalibration runs as a recurring process"
+  },
+  {
+   "name": "Faithfulness",
+   "type": "Metric",
+   "quote": "deployment blocked below thresholds such as faithfulness 0.92"
+  },
+  {
+   "name": "Answer relevance",
+   "type": "Metric",
+   "quote": "answer relevance 0.85"
+  },
+  {
+   "name": "Fairness-delta",
+   "type": "Metric",
+   "quote": "a fairness-delta max of 0.03"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Drift monitoring",
+   "relation": "contrasts_with",
+   "target": "Fresh golden set",
+   "quote": "Drift monitoring is a triage trigger, not a substitute for a fresh golden set.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets drift monitoring against fresh golden set as not a substitute."
+  },
+  {
+   "source": "Drift monitoring",
+   "relation": "depends_on",
+   "target": "Uncached sample",
+   "quote": "A monitor that sees only cached traffic has already lost the signal it was built for: in the continuous-evaluation source, semantic caching masks the query-embedding and answer-quality shifts that drift monitoring watches, so the metric must be measured on the uncached sample.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the metric must be measured on the uncached sample."
+  },
+  {
+   "source": "Semantic caching",
+   "relation": "contrasts_with",
+   "target": "Drift monitoring",
+   "quote": "semantic caching masks the query-embedding and answer-quality shifts that drift monitoring watches",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets semantic caching against drift monitoring by masking its watched shifts."
+  },
+  {
+   "source": "Recalibration",
+   "relation": "depends_on",
+   "target": "Judge-human agreement",
+   "quote": "judge-human agreement drifts as prompts, data, and model versions change, so recalibration runs as a recurring process",
+   "verifier": "supported",
+   "verifier_reason": "Quote says recalibration runs because judge-human agreement drifts."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Recall",
+    "relation": "depends_on",
+    "target": "Fresh golden set",
+    "quote": "the tolerance to set on the evaluator is a recall number re-measured on a golden set after every model swap"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

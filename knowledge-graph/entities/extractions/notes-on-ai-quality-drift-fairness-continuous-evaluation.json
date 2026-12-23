@@ -1,0 +1,120 @@
+{
+ "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0eba10cd9448243b",
+ "extracted_at": "2026-12-22T20:20:39-05:00",
+ "prompt_tokens": 1549,
+ "completion_tokens": 4080,
+ "reasoning_tokens": 3220,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 198.8,
+ "completion_tokens_all": 4080,
+ "entities": [
+  {
+   "name": "Silent degradation",
+   "type": "Concept",
+   "quote": "Silent degradation is the most common quality failure."
+  },
+  {
+   "name": "golden dataset",
+   "type": "Dataset",
+   "quote": "The golden dataset goes stale."
+  },
+  {
+   "name": "Judge calibration",
+   "type": "Concept",
+   "quote": "Judge calibration drifts and needs recalibration."
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "LLM-as-judge carries documented biases."
+  },
+  {
+   "name": "attribute-swap test",
+   "type": "Method",
+   "quote": "Fairness needs an attribute-swap test, not a dashboard metric."
+  },
+  {
+   "name": "CI gate",
+   "type": "Method",
+   "quote": "The CI gate blocks release on failure, with example thresholds: faithfulness min 0.92, answer relevance min 0.85, fairness delta max 0.03 between attribute-swap decisions."
+  },
+  {
+   "name": "Semantic caching",
+   "type": "Concept",
+   "quote": "Semantic caching masks drift in query embeddings and answer quality; drift must be measured on the uncached sample."
+  },
+  {
+   "name": "Kovcheg",
+   "type": "Person",
+   "quote": "In the Kovcheg case, the system started inventing loan terms and treating one region's applications more strictly, surfacing months later as a complaints spike and a compliance question."
+  },
+  {
+   "name": "faithfulness",
+   "type": "Metric",
+   "quote": "faithfulness min 0.92"
+  },
+  {
+   "name": "answer relevance",
+   "type": "Metric",
+   "quote": "answer relevance min 0.85"
+  },
+  {
+   "name": "fairness delta",
+   "type": "Metric",
+   "quote": "fairness delta max 0.03"
+  },
+  {
+   "name": "fairness",
+   "type": "Concept",
+   "quote": "Fairness needs an attribute-swap test, not a dashboard metric."
+  }
+ ],
+ "relations": [
+  {
+   "source": "CI gate",
+   "relation": "measured_by",
+   "target": "faithfulness",
+   "quote": "The CI gate blocks release on failure, with example thresholds: faithfulness min 0.92, answer relevance min 0.85, fairness delta max 0.03 between attribute-swap decisions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists faithfulness threshold as a CI gate gate criterion."
+  },
+  {
+   "source": "CI gate",
+   "relation": "measured_by",
+   "target": "answer relevance",
+   "quote": "The CI gate blocks release on failure, with example thresholds: faithfulness min 0.92, answer relevance min 0.85, fairness delta max 0.03 between attribute-swap decisions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists answer relevance threshold as a CI gate criterion."
+  },
+  {
+   "source": "CI gate",
+   "relation": "measured_by",
+   "target": "fairness delta",
+   "quote": "The CI gate blocks release on failure, with example thresholds: faithfulness min 0.92, answer relevance min 0.85, fairness delta max 0.03 between attribute-swap decisions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists fairness delta threshold as a CI gate criterion."
+  },
+  {
+   "source": "fairness",
+   "relation": "depends_on",
+   "target": "attribute-swap test",
+   "quote": "Fairness needs an attribute-swap test, not a dashboard metric.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says fairness needs an attribute-swap test."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

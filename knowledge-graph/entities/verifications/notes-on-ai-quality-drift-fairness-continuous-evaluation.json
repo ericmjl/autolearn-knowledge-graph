@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1031,
+ "completion_tokens": 400,
+ "reasoning_tokens": 246,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.4,
+ "completion_tokens_all": 400,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CI gate",
+   "relation": "measured_by",
+   "target": "faithfulness",
+   "verdict": "supported",
+   "reason": "Quote lists faithfulness threshold as a CI gate gate criterion."
+  },
+  {
+   "id": 1,
+   "source": "CI gate",
+   "relation": "measured_by",
+   "target": "answer relevance",
+   "verdict": "supported",
+   "reason": "Quote lists answer relevance threshold as a CI gate criterion."
+  },
+  {
+   "id": 2,
+   "source": "CI gate",
+   "relation": "measured_by",
+   "target": "fairness delta",
+   "verdict": "supported",
+   "reason": "Quote lists fairness delta threshold as a CI gate criterion."
+  },
+  {
+   "id": 3,
+   "source": "fairness",
+   "relation": "depends_on",
+   "target": "attribute-swap test",
+   "verdict": "supported",
+   "reason": "Quote says fairness needs an attribute-swap test."
+  }
+ ]
+}

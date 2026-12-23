@@ -1,0 +1,46 @@
+{
+ "note": "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1015,
+ "completion_tokens": 809,
+ "reasoning_tokens": 642,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.8,
+ "completion_tokens_all": 809,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Drift monitoring",
+   "relation": "contrasts_with",
+   "target": "Fresh golden set",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets drift monitoring against fresh golden set as not a substitute."
+  },
+  {
+   "id": 1,
+   "source": "Drift monitoring",
+   "relation": "depends_on",
+   "target": "Uncached sample",
+   "verdict": "supported",
+   "reason": "Quote states the metric must be measured on the uncached sample."
+  },
+  {
+   "id": 2,
+   "source": "Semantic caching",
+   "relation": "contrasts_with",
+   "target": "Drift monitoring",
+   "verdict": "supported",
+   "reason": "Quote sets semantic caching against drift monitoring by masking its watched shifts."
+  },
+  {
+   "id": 3,
+   "source": "Recalibration",
+   "relation": "depends_on",
+   "target": "Judge-human agreement",
+   "verdict": "supported",
+   "reason": "Quote says recalibration runs because judge-human agreement drifts."
+  }
+ ]
+}
