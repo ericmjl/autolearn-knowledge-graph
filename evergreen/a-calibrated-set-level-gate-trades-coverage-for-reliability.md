@@ -2,11 +2,11 @@
 type: "evergreen"
 title: "A calibrated set-level gate trades coverage for reliability"
 created_at: "2026-12-18T11:11:09Z"
-updated_at: "2026-12-18T11:11:09Z"
-inputs: ["notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context", "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval"]
-provenance_urls: ["https://www.techscience.com/cmc/online/detail/28681", "https://en.wikipedia.org/wiki/Rag", "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
+updated_at: "2026-12-23T06:10:15Z"
+inputs: ["notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context", "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval", "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba"]
+provenance_urls: ["https://www.techscience.com/cmc/online/detail/28681", "https://en.wikipedia.org/wiki/Rag", "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model", "https://www.techscience.com/cmc/v90n1/70078"]
 refutation_status: "untested"
-answers_questions: ["How do we validate a union-level sufficiency gate for multi-hop retrieval against human-built multi-hop gold labels?"]
+answers_questions: ["How do we validate a union-level sufficiency gate for multi-hop retrieval against human-built multi-hop gold labels?", "How can a union-level sufficiency gate be trained and validated against multi-hop gold labels, and what does it cost against atomic-question benchmarks?"]
 ---
 
 # A calibrated set-level gate trades coverage for reliability
@@ -18,6 +18,7 @@ A sufficiency gate earns its keep at an operating point, not at its headline acc
 ## Where it comes from
 
 - [[notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context|Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation]]
+- [[notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba|Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation]]
 
 ## What this builds on
 

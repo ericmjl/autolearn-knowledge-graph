@@ -34496,17 +34496,19 @@
       "slug": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
       "inputs": [
         "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
-        "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval"
+        "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
+        "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba"
       ],
       "provenance_urls": [
         "https://www.techscience.com/cmc/online/detail/28681",
         "https://en.wikipedia.org/wiki/Rag",
         "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/",
         "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
-        "https://en.wikipedia.org/wiki/Large_language_model"
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://www.techscience.com/cmc/v90n1/70078"
       ],
       "created_at": "2026-12-18T11:11:09Z",
-      "updated_at": "2026-12-18T11:11:09Z",
+      "updated_at": "2026-12-23T06:10:15Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -40661,6 +40663,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/slice-gates-and-graduating-traces-keep-the-deployment-gate-live.md"
+    },
+    {
+      "id": "raw-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+      "type": "RawArticle",
+      "label": "Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
+      "title": "Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
+      "url": "https://www.techscience.com/cmc/v90n1/70078",
+      "hash_sha256": "5cbdba0ccc1a104c",
+      "fetched_at": "2026-12-23T06:02:09Z",
+      "fetch_status": "ok",
+      "domain": "www.techscience.com",
+      "path": "raw/sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba.md",
+      "created_at": "2026-12-23T06:13:44Z"
+    },
+    {
+      "id": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+      "type": "SourceNote",
+      "label": "Notes on: Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
+      "title": "Notes on: Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
+      "raw": "sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+      "url": "https://www.techscience.com/cmc/v90n1/70078",
+      "created_at": "2026-12-23T06:03:02Z",
+      "updated_at": "2026-12-23T06:03:02Z",
+      "path": "source-notes/notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba.md"
     }
   ],
   "edges": [
@@ -62360,6 +62386,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -65256,6 +65303,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+      "target": "raw-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
       "target": "raw-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context"
     },
@@ -66061,6 +66113,11 @@
       "type": "SYNTHESIZES",
       "source": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
       "target": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+      "target": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba"
     },
     {
       "type": "SYNTHESIZES",
@@ -75439,22 +75496,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
-      "target": "eval-scores",
+      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+      "target": "retrieval-augmented-generation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
-      "target": "p95-latency",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
-      "target": "p95-latency",
+      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

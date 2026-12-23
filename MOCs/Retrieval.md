@@ -86,6 +86,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-two-sided-conformal-evidence-sets-for-retrieval-augmented-generation|Two-Sided Conformal Evidence Sets for Retrieval-Augmented Generation]]
 - [[notes-on-rag-safety-exploring-knowledge-poisoning-attacks-to-retrieval-augmented-generation|RAG Safety: Exploring Knowledge Poisoning Attacks to Retrieval-Augmented Generation]]
 - [[notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer|Embedding Drift and Stale Vectors: The Silent RAG Pipeline Killer]]
+- [[notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba|Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation]]
 
 ## Notes
 
