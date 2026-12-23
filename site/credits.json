@@ -4059,6 +4059,13 @@
   "publication": "Tech Science Press",
   "date": "2026-11-24"
  },
+ "sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba": {
+  "title": "Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
+  "url": "https://www.techscience.com/cmc/v90n1/70078",
+  "authors": "Hasanur Shishir, Nazmun Nahar, Rahat Azad, Tanjim Mahmud, Mohammad Hossain, Karl Andersson",
+  "publication": "Tech Science Press",
+  "date": "2026-11-24"
+ },
  "sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval": {
   "title": "SURE-RAG: Sufficiency and Uncertainty-Aware Evidence Verification for Selective Retrieval-Augmented Generation",
   "url": "https://arxiv.org/html/2605.03534v1",
