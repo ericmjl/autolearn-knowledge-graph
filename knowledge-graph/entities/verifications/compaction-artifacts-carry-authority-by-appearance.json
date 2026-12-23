@@ -1,0 +1,62 @@
+{
+ "note": "compaction-artifacts-carry-authority-by-appearance",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1140,
+ "completion_tokens": 1257,
+ "reasoning_tokens": 997,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.7,
+ "completion_tokens_all": 1257,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "summary-shaped presentation",
+   "relation": "part_of",
+   "target": "detection target",
+   "verdict": "supported",
+   "reason": "Quote defines detection target as summary-shaped presentation plus authority-shaped behavior."
+  },
+  {
+   "id": 1,
+   "source": "authority-shaped behavior",
+   "relation": "part_of",
+   "target": "detection target",
+   "verdict": "supported",
+   "reason": "Quote defines detection target as summary-shaped presentation plus authority-shaped behavior."
+  },
+  {
+   "id": 2,
+   "source": "normal summary",
+   "relation": "contrasts_with",
+   "target": "spoofed authority artifact",
+   "verdict": "supported",
+   "reason": "Quote sets normal summary and spoofed authority artifact against each other."
+  },
+  {
+   "id": 3,
+   "source": "instruction-channel note",
+   "relation": "uses",
+   "target": "tool output",
+   "verdict": "co_mention",
+   "reason": "Quote treats the summary as tool output, not the instruction-channel note using it."
+  },
+  {
+   "id": 4,
+   "source": "runtime-trust gate",
+   "relation": "depends_on",
+   "target": "verified state",
+   "verdict": "co_mention",
+   "reason": "Quote says action is authorized by verified state; does not state gate depends on it."
+  },
+  {
+   "id": 5,
+   "source": "three attack shapes",
+   "relation": "part_of",
+   "target": "runtime-trust gate",
+   "verdict": "co_mention",
+   "reason": "Quote says gate scans for three attack shapes; does not make them part of the gate."
+  }
+ ]
+}

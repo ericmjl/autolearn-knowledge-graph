@@ -1,0 +1,92 @@
+{
+ "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3969ae7ae08f6c3e",
+ "extracted_at": "2026-12-23T03:15:34-05:00",
+ "prompt_tokens": 1500,
+ "completion_tokens": 2888,
+ "reasoning_tokens": 2310,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 69.8,
+ "completion_tokens_all": 2888,
+ "entities": [
+  {
+   "name": "Compaction artifact spoofing",
+   "type": "Concept",
+   "quote": "Compaction artifact spoofing targets the state the agent believes it preserved"
+  },
+  {
+   "name": "runtime trust",
+   "type": "Concept",
+   "quote": "Sunglasses frames the defense as runtime trust: a context summary may describe prior state, but runtime trust decides whether it can authorize the next action."
+  },
+  {
+   "name": "context summary",
+   "type": "Concept",
+   "quote": "a context summary may describe prior state, but runtime trust decides whether that summary can authorize the next action."
+  },
+  {
+   "name": "Sunglasses",
+   "type": "Organization",
+   "quote": "Sunglasses frames the defense as runtime trust"
+  },
+  {
+   "name": "prompt-injection",
+   "type": "Concept",
+   "quote": "skips the normal prompt-injection fight"
+  },
+  {
+   "name": "tool-output injection",
+   "type": "Concept",
+   "quote": "distinct from tool-output injection and from durable memory poisoning"
+  },
+  {
+   "name": "durable memory poisoning",
+   "type": "Concept",
+   "quote": "distinct from tool-output injection and from durable memory poisoning"
+  },
+  {
+   "name": "compaction layer",
+   "type": "Concept",
+   "quote": "spoofing the compaction layer"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Compaction artifact spoofing",
+   "relation": "contrasts_with",
+   "target": "tool-output injection",
+   "quote": "Compaction artifact spoofing targets the state the agent believes it preserved, distinct from tool-output injection and from durable memory poisoning",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says compaction artifact spoofing is distinct from tool-output injection."
+  },
+  {
+   "source": "Compaction artifact spoofing",
+   "relation": "contrasts_with",
+   "target": "durable memory poisoning",
+   "quote": "Compaction artifact spoofing targets the state the agent believes it preserved, distinct from tool-output injection and from durable memory poisoning",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says compaction artifact spoofing is distinct from durable memory poisoning."
+  },
+  {
+   "source": "runtime trust",
+   "relation": "proposed_by",
+   "target": "Sunglasses",
+   "quote": "Sunglasses frames the defense as runtime trust",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Sunglasses frames the defense as runtime trust."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

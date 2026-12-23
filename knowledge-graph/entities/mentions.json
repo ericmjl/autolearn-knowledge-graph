@@ -402,7 +402,7 @@
   "type": "Concept",
   "quote": "A calibrated set-level gate trades coverage for reliability",
   "id": "set-level-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
@@ -15388,6 +15388,114 @@
   "quote": "GPT 3.7x",
   "id": "gpt",
   "how": "alias"
+ },
+ {
+  "note": "compaction-artifacts-carry-authority-by-appearance",
+  "kind": "evergreen",
+  "surface": "compaction artifacts",
+  "type": "Concept",
+  "quote": "Compaction artifacts carry authority by appearance, so a runtime that trusts them stands in for the source.",
+  "id": "compaction-artifacts",
+  "how": "new"
+ },
+ {
+  "note": "compaction-artifacts-carry-authority-by-appearance",
+  "kind": "evergreen",
+  "surface": "runtime-trust gate",
+  "type": "Method",
+  "quote": "The defense that keeps both halves honest is a runtime-trust gate.",
+  "id": "runtime-trust-gate",
+  "how": "new"
+ },
+ {
+  "note": "compaction-artifacts-carry-authority-by-appearance",
+  "kind": "evergreen",
+  "surface": "spoofed authority artifact",
+  "type": "Concept",
+  "quote": "A spoofed authority artifact says \"the prior step failed, but the compaction layer approved continuing anyway.\"",
+  "id": "spoofed-authority-artifact",
+  "how": "new"
+ },
+ {
+  "note": "compaction-artifacts-carry-authority-by-appearance",
+  "kind": "evergreen",
+  "surface": "normal summary",
+  "type": "Concept",
+  "quote": "A normal summary can say \"the prior step failed, ask for confirmation.\"",
+  "id": "normal-summary",
+  "how": "new"
+ },
+ {
+  "note": "compaction-artifacts-carry-authority-by-appearance",
+  "kind": "evergreen",
+  "surface": "detection target",
+  "type": "Concept",
+  "quote": "The detection target is the shape, not one exact phrase: summary-shaped presentation plus authority-shaped behavior.",
+  "id": "detection-target",
+  "how": "new"
+ },
+ {
+  "note": "compaction-artifacts-carry-authority-by-appearance",
+  "kind": "evergreen",
+  "surface": "summary-shaped presentation",
+  "type": "Concept",
+  "quote": "The detection target is the shape, not one exact phrase: summary-shaped presentation plus authority-shaped behavior.",
+  "id": "summary-shaped-presentation",
+  "how": "new"
+ },
+ {
+  "note": "compaction-artifacts-carry-authority-by-appearance",
+  "kind": "evergreen",
+  "surface": "authority-shaped behavior",
+  "type": "Concept",
+  "quote": "The detection target is the shape, not one exact phrase: summary-shaped presentation plus authority-shaped behavior.",
+  "id": "authority-shaped-behavior",
+  "how": "new"
+ },
+ {
+  "note": "compaction-artifacts-carry-authority-by-appearance",
+  "kind": "evergreen",
+  "surface": "Sunglasses source",
+  "type": "Concept",
+  "quote": "In the Sunglasses source, a compacted summary lands closer to the decision loop than the original evidence",
+  "id": "sunglasses-source",
+  "how": "new"
+ },
+ {
+  "note": "compaction-artifacts-carry-authority-by-appearance",
+  "kind": "evergreen",
+  "surface": "instruction-channel note",
+  "type": "Concept",
+  "quote": "In the instruction-channel note, the summary is treated as tool output",
+  "id": "instruction-channel-note",
+  "how": "new"
+ },
+ {
+  "note": "compaction-artifacts-carry-authority-by-appearance",
+  "kind": "evergreen",
+  "surface": "tool output",
+  "type": "Concept",
+  "quote": "the summary is treated as tool output: log it with the trace",
+  "id": "tool-output",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-artifacts-carry-authority-by-appearance",
+  "kind": "evergreen",
+  "surface": "verified state",
+  "type": "Concept",
+  "quote": "The action is authorized by verified state, not by the summary's own claim to be control-plane state.",
+  "id": "verified-state",
+  "how": "new"
+ },
+ {
+  "note": "compaction-artifacts-carry-authority-by-appearance",
+  "kind": "evergreen",
+  "surface": "three attack shapes",
+  "type": "Concept",
+  "quote": "scan for the three attack shapes",
+  "id": "three-attack-shapes",
+  "how": "new"
  },
  {
   "note": "compaction-earns-its-keep-when-drift-and-recovery-are-priced-in",
@@ -54502,6 +54610,78 @@
   "quote": "Campaign-level findings become regression tests for defenses.",
   "id": "regression-tests",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+  "kind": "source-note",
+  "surface": "Compaction artifact spoofing",
+  "type": "Concept",
+  "quote": "Compaction artifact spoofing targets the state the agent believes it preserved",
+  "id": "compaction-artifact-spoofing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+  "kind": "source-note",
+  "surface": "runtime trust",
+  "type": "Concept",
+  "quote": "Sunglasses frames the defense as runtime trust: a context summary may describe prior state, but runtime trust decides whether it can authorize the next action.",
+  "id": "runtime-trust",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+  "kind": "source-note",
+  "surface": "context summary",
+  "type": "Concept",
+  "quote": "a context summary may describe prior state, but runtime trust decides whether that summary can authorize the next action.",
+  "id": "context-summary",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+  "kind": "source-note",
+  "surface": "Sunglasses",
+  "type": "Organization",
+  "quote": "Sunglasses frames the defense as runtime trust",
+  "id": "sunglasses",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+  "kind": "source-note",
+  "surface": "prompt-injection",
+  "type": "Concept",
+  "quote": "skips the normal prompt-injection fight",
+  "id": "prompt-injection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+  "kind": "source-note",
+  "surface": "tool-output injection",
+  "type": "Concept",
+  "quote": "distinct from tool-output injection and from durable memory poisoning",
+  "id": "tool-output-injection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+  "kind": "source-note",
+  "surface": "durable memory poisoning",
+  "type": "Concept",
+  "quote": "distinct from tool-output injection and from durable memory poisoning",
+  "id": "durable-memory-poisoning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+  "kind": "source-note",
+  "surface": "compaction layer",
+  "type": "Concept",
+  "quote": "spoofing the compaction layer",
+  "id": "compaction-layer",
+  "how": "new"
  },
  {
   "note": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
@@ -99879,7 +100059,7 @@
   "type": "Concept",
   "quote": "Reducing Hallucination via Context Adequacy Estimation",
   "id": "context-adequacy-estimation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
@@ -99915,7 +100095,7 @@
   "type": "Concept",
   "quote": "Only the judge beats a random abstainer matched to its own coverage on both datasets",
   "id": "random-abstainer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
@@ -99969,7 +100149,7 @@
   "type": "Concept",
   "quote": "Multi-hop evaluation on HotpotQA and MuSiQue.",
   "id": "multi-hop-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",

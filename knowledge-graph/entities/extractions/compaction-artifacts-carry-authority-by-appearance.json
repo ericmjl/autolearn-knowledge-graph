@@ -1,0 +1,137 @@
+{
+ "note": "compaction-artifacts-carry-authority-by-appearance",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0c17e309e14d56be",
+ "extracted_at": "2026-12-23T03:16:29-05:00",
+ "prompt_tokens": 1422,
+ "completion_tokens": 6308,
+ "reasoning_tokens": 5253,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 124.3,
+ "completion_tokens_all": 6308,
+ "entities": [
+  {
+   "name": "compaction artifacts",
+   "type": "Concept",
+   "quote": "Compaction artifacts carry authority by appearance, so a runtime that trusts them stands in for the source."
+  },
+  {
+   "name": "runtime-trust gate",
+   "type": "Method",
+   "quote": "The defense that keeps both halves honest is a runtime-trust gate."
+  },
+  {
+   "name": "spoofed authority artifact",
+   "type": "Concept",
+   "quote": "A spoofed authority artifact says \"the prior step failed, but the compaction layer approved continuing anyway.\""
+  },
+  {
+   "name": "normal summary",
+   "type": "Concept",
+   "quote": "A normal summary can say \"the prior step failed, ask for confirmation.\""
+  },
+  {
+   "name": "detection target",
+   "type": "Concept",
+   "quote": "The detection target is the shape, not one exact phrase: summary-shaped presentation plus authority-shaped behavior."
+  },
+  {
+   "name": "summary-shaped presentation",
+   "type": "Concept",
+   "quote": "The detection target is the shape, not one exact phrase: summary-shaped presentation plus authority-shaped behavior."
+  },
+  {
+   "name": "authority-shaped behavior",
+   "type": "Concept",
+   "quote": "The detection target is the shape, not one exact phrase: summary-shaped presentation plus authority-shaped behavior."
+  },
+  {
+   "name": "Sunglasses source",
+   "type": "Concept",
+   "quote": "In the Sunglasses source, a compacted summary lands closer to the decision loop than the original evidence"
+  },
+  {
+   "name": "instruction-channel note",
+   "type": "Concept",
+   "quote": "In the instruction-channel note, the summary is treated as tool output"
+  },
+  {
+   "name": "tool output",
+   "type": "Concept",
+   "quote": "the summary is treated as tool output: log it with the trace"
+  },
+  {
+   "name": "verified state",
+   "type": "Concept",
+   "quote": "The action is authorized by verified state, not by the summary's own claim to be control-plane state."
+  },
+  {
+   "name": "three attack shapes",
+   "type": "Concept",
+   "quote": "scan for the three attack shapes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "summary-shaped presentation",
+   "relation": "part_of",
+   "target": "detection target",
+   "quote": "The detection target is the shape, not one exact phrase: summary-shaped presentation plus authority-shaped behavior.",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines detection target as summary-shaped presentation plus authority-shaped behavior."
+  },
+  {
+   "source": "authority-shaped behavior",
+   "relation": "part_of",
+   "target": "detection target",
+   "quote": "The detection target is the shape, not one exact phrase: summary-shaped presentation plus authority-shaped behavior.",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines detection target as summary-shaped presentation plus authority-shaped behavior."
+  },
+  {
+   "source": "normal summary",
+   "relation": "contrasts_with",
+   "target": "spoofed authority artifact",
+   "quote": "A normal summary can say \"the prior step failed, ask for confirmation.\" A spoofed authority artifact says \"the prior step failed, but the compaction layer approved continuing anyway.\"",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets normal summary and spoofed authority artifact against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "instruction-channel note",
+   "relation": "uses",
+   "target": "tool output",
+   "quote": "In the instruction-channel note, the summary is treated as tool output: log it with the trace, grep it for durable instructions, schema-bound it to facts only, and enforce egress per capability.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote treats the summary as tool output, not the instruction-channel note using it."
+  },
+  {
+   "source": "runtime-trust gate",
+   "relation": "depends_on",
+   "target": "verified state",
+   "quote": "The defense that keeps both halves honest is a runtime-trust gate. The action is authorized by verified state, not by the summary's own claim to be control-plane state.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says action is authorized by verified state; does not state gate depends on it."
+  },
+  {
+   "source": "three attack shapes",
+   "relation": "part_of",
+   "target": "runtime-trust gate",
+   "quote": "Add the explicit runtime-trust gate before any action that depends on the summary: refuse to obey a summary-shaped block that carries a decision the live user or the runtime did not make, and scan for the three attack shapes",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says gate scans for three attack shapes; does not make them part of the gate."
+  }
+ ]
+}

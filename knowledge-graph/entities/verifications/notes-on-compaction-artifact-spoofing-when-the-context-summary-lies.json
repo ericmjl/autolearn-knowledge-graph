@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 950,
+ "completion_tokens": 679,
+ "reasoning_tokens": 549,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.2,
+ "completion_tokens_all": 679,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Compaction artifact spoofing",
+   "relation": "contrasts_with",
+   "target": "tool-output injection",
+   "verdict": "supported",
+   "reason": "Quote explicitly says compaction artifact spoofing is distinct from tool-output injection."
+  },
+  {
+   "id": 1,
+   "source": "Compaction artifact spoofing",
+   "relation": "contrasts_with",
+   "target": "durable memory poisoning",
+   "verdict": "supported",
+   "reason": "Quote explicitly says compaction artifact spoofing is distinct from durable memory poisoning."
+  },
+  {
+   "id": 2,
+   "source": "runtime trust",
+   "relation": "proposed_by",
+   "target": "Sunglasses",
+   "verdict": "supported",
+   "reason": "Quote says Sunglasses frames the defense as runtime trust."
+  }
+ ]
+}

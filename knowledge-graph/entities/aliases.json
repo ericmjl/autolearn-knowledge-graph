@@ -56382,6 +56382,114 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "compaction-artifacts": {
+   "name": "compaction artifacts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runtime-trust-gate": {
+   "name": "runtime-trust gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "spoofed-authority-artifact": {
+   "name": "spoofed authority artifact",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "normal-summary": {
+   "name": "normal summary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detection-target": {
+   "name": "detection target",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "summary-shaped-presentation": {
+   "name": "summary-shaped presentation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authority-shaped-behavior": {
+   "name": "authority-shaped behavior",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sunglasses-source": {
+   "name": "Sunglasses source",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "instruction-channel-note": {
+   "name": "instruction-channel note",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verified-state": {
+   "name": "verified state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-attack-shapes": {
+   "name": "three attack shapes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-artifact-spoofing": {
+   "name": "Compaction artifact spoofing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runtime-trust": {
+   "name": "runtime trust",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-summary": {
+   "name": "context summary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sunglasses": {
+   "name": "Sunglasses",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-output-injection": {
+   "name": "tool-output injection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "durable-memory-poisoning": {
+   "name": "durable memory poisoning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-layer": {
+   "name": "compaction layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -85907,6 +86015,96 @@
    "string": 0.812,
    "cosine": 0.822,
    "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compaction artifacts",
+   "b": "Compounding artifact",
+   "b_id": "compounding-artifact",
+   "string": 0.769,
+   "cosine": 0.757,
+   "note": "compaction-artifacts-carry-authority-by-appearance",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "detection target",
+   "b": "detection rules",
+   "b_id": "detection-rules",
+   "string": 0.8,
+   "cosine": 0.778,
+   "note": "compaction-artifacts-carry-authority-by-appearance",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "instruction-channel note",
+   "b": "instruction channel",
+   "b_id": "instruction-channel",
+   "string": 0.884,
+   "cosine": 0.913,
+   "note": "compaction-artifacts-carry-authority-by-appearance",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "verified state",
+   "b": "verified debate",
+   "b_id": "verified-debate",
+   "string": 0.828,
+   "cosine": 0.769,
+   "note": "compaction-artifacts-carry-authority-by-appearance",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "three attack shapes",
+   "b": "Three-part shape",
+   "b_id": "three-part-shape",
+   "string": 0.824,
+   "cosine": 0.772,
+   "note": "compaction-artifacts-carry-authority-by-appearance",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Compaction artifact spoofing",
+   "b": "compaction artifacts",
+   "b_id": "compaction-artifacts",
+   "string": 0.809,
+   "cosine": 0.829,
+   "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "runtime trust",
+   "b": "runtime-trust gate",
+   "b_id": "runtime-trust-gate",
+   "string": 0.839,
+   "cosine": 0.899,
+   "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "durable memory poisoning",
+   "b": "agent-memory poisoning",
+   "b_id": "agent-memory-poisoning",
+   "string": 0.826,
+   "cosine": 0.792,
+   "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compaction layer",
+   "b": "action layer",
+   "b_id": "action-layer",
+   "string": 0.857,
+   "cosine": 0.766,
+   "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
