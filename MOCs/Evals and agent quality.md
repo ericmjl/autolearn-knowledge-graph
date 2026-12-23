@@ -715,6 +715,7 @@
 - [[pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline|PR outcomes replace stopwatch timing once AI is the baseline]]
 - [[judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline|Judge drift is found by re-running the unchanged calibration set, not by the headline regression]]
 - [[position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into|Position debiasing and human-anchored calibration turn multi-judge panels into measurements]]
+- [[blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci|Blessed baselines and behavior diffs catch agent drift in CI]]
 
 ## Open questions
 

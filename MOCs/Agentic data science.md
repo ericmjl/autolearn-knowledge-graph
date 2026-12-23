@@ -38,6 +38,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-do-androids-dream-of-breaking-the-game-systematically-auditing-ai-agent-benchmarks-with|Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack]]
 - [[notes-on-append-only-merkle-trees-for-agent-audit-trails|append-only merkle trees for agent audit trails]]
 - [[notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea|Your LLM Got Quietly Dumber Last Week. Your Dashboards Have No Idea.]]
+- [[notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines|AI Agent Regression Testing: Catch LLM Drift with Baselines]]
 
 ## Notes
 

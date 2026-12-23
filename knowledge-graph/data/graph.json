@@ -41481,6 +41481,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into.md"
+    },
+    {
+      "id": "raw-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+      "type": "RawArticle",
+      "label": "AI Agent Regression Testing: Catch LLM Drift with Baselines",
+      "title": "AI Agent Regression Testing: Catch LLM Drift with Baselines",
+      "url": "https://invarium.dev/blog/catching-ai-agent-regressions",
+      "hash_sha256": "000141f06842b229",
+      "fetched_at": "2026-12-23T23:02:13Z",
+      "fetch_status": "ok",
+      "domain": "invarium.dev",
+      "path": "raw/ai-agent-regression-testing-catch-llm-drift-with-baselines.md",
+      "created_at": "2026-12-23T23:14:37Z"
+    },
+    {
+      "id": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+      "type": "SourceNote",
+      "label": "Notes on: AI Agent Regression Testing: Catch LLM Drift with Baselines",
+      "title": "Notes on: AI Agent Regression Testing: Catch LLM Drift with Baselines",
+      "raw": "ai-agent-regression-testing-catch-llm-drift-with-baselines",
+      "url": "https://invarium.dev/blog/catching-ai-agent-regressions",
+      "created_at": "2026-12-23T23:02:49Z",
+      "updated_at": "2026-12-23T23:02:49Z",
+      "path": "source-notes/notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines.md"
+    },
+    {
+      "id": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+      "type": "EvergreenNote",
+      "label": "Blessed baselines and behavior diffs catch agent drift in CI",
+      "title": "Blessed baselines and behavior diffs catch agent drift in CI",
+      "slug": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+      "inputs": [
+        "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+        "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement"
+      ],
+      "provenance_urls": [
+        "https://invarium.dev/blog/catching-ai-agent-regressions",
+        "https://agnost.ai/blog/production-failures-regression-tests/",
+        "https://www.braintrust.dev/articles/agent-observability-complete-guide-2026",
+        "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.honeyhive.ai/learn/online-vs-offline-evaluation",
+        "https://arize.com/resources/agent-evals-from-traces/"
+      ],
+      "created_at": "2026-12-23T23:11:11Z",
+      "updated_at": "2026-12-23T23:11:11Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci.md"
     }
   ],
   "edges": [
@@ -63565,6 +63616,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+      "target": "blind-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -63903,6 +63961,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
       "target": "raw-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+      "target": "raw-ai-agent-regression-testing-catch-llm-drift-with-baselines"
     },
     {
       "type": "SUMMARIZES",
@@ -69192,6 +69255,16 @@
       "type": "SYNTHESIZES",
       "source": "binding-reasoning-state-to-its-originating-context-makes-replay-a-rejected-handle",
       "target": "context-binding-closes-replay-not-the-evidence-gap"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+      "target": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+      "target": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement"
     },
     {
       "type": "SYNTHESIZES",
@@ -76894,8 +76967,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
-      "target": "blind-evaluation",
+      "source": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+      "target": "agent-behavior",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+      "target": "agent-drift",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
