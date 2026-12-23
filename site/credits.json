@@ -1434,6 +1434,13 @@
   "publication": "OpenAI",
   "date": "2026-09-30"
  },
+ "distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co": {
+  "title": "Distributed Tracing Across Agent Service Boundaries: The Context Propagation Gap - TianPan.co",
+  "url": "https://tianpan.co/blog/2026-04-19-distributed-tracing-agent-service-boundaries",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-04-19"
+ },
  "diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure": {
   "title": "Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation",
   "url": "https://arxiv.org/abs/2604.18005v2?ref=mail.cyberneticforests.com",
