@@ -4507,6 +4507,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources": {
+  "title": "Uncertainty-Aware Decision Making in Multimodal Large Language Models: A Survey of Sources, Signals, Calibration, and Actions",
+  "url": "https://arxiv.org/html/2608.17084v1",
+  "authors": "Irfan Hussain Address Khalifa University, Technology, Abu Dhabi, United Arab Emirates",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "uncovering-errors-in-ai-s-most-popular-benchmarks": {
   "title": "Uncovering errors in AI’s most popular benchmarks",
   "url": "https://www.withbeaker.ai/blog/benchmark-defects-before-the-first-rollout",
