@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1072,
+ "completion_tokens": 1378,
+ "reasoning_tokens": 1162,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.9,
+ "completion_tokens_all": 1378,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Linear probes",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote says probes detected reward hacking with near-perfect AUC."
+  },
+  {
+   "id": 1,
+   "source": "Linear probes",
+   "relation": "uses",
+   "target": "GRPO",
+   "verdict": "co_mention",
+   "reason": "GRPO is context of training, not something probes actively use."
+  },
+  {
+   "id": 2,
+   "source": "GRPO",
+   "relation": "uses",
+   "target": "Qwen2.5-0.5B",
+   "verdict": "supported",
+   "reason": "Quote says GRPO training was performed on Qwen2.5-0.5B."
+  },
+  {
+   "id": 3,
+   "source": "output checks",
+   "relation": "improves_on",
+   "target": "probe-based detection",
+   "verdict": "supported",
+   "reason": "Authors recommend skipping probe-based detection in favor of output checks."
+  },
+  {
+   "id": 4,
+   "source": "output checks",
+   "relation": "depends_on",
+   "target": "verifiable rewards",
+   "verdict": "co_mention",
+   "reason": "Output checks are recommended for verifiable rewards, not shown to depend on them."
+  }
+ ]
+}

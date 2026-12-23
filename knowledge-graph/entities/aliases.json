@@ -57395,6 +57395,54 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "verifiable-rewards": {
+   "name": "verifiable rewards",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen2.5-0.5b": {
+   "name": "Qwen2.5-0.5B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "string-matching": {
+   "name": "string matching",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cheap-output-checks": {
+   "name": "cheap output checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sonto": {
+   "name": "Sonto",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "internal-probe": {
+   "name": "internal probe",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "probe-based-detection": {
+   "name": "probe-based detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-checks": {
+   "name": "output checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -87590,6 +87638,56 @@
    "string": 0.812,
    "cosine": 0.858,
    "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "verifiable rewards",
+   "b": "Verifiable tasks",
+   "b_id": "verifiable-tasks",
+   "string": 0.75,
+   "cosine": 0.834,
+   "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen2.5-0.5B",
+   "b": "Qwen3.5-0.8B",
+   "b_id": "qwen3.5-0.8b",
+   "string": 0.833,
+   "cosine": 0.933,
+   "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "string matching",
+   "b": "Substring matching",
+   "b_id": "substring-matching",
+   "string": 0.909,
+   "cosine": 0.877,
+   "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "internal probe",
+   "b": "linear probe",
+   "b_id": "linear-probe",
+   "string": 0.769,
+   "cosine": 0.78,
+   "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "output checks",
+   "b": "Output-only checks",
+   "b_id": "output-only-checks",
+   "string": 0.828,
+   "cosine": 0.907,
+   "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

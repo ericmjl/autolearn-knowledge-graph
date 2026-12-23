@@ -1,0 +1,70 @@
+{
+ "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1154,
+ "completion_tokens": 927,
+ "reasoning_tokens": 650,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.9,
+ "completion_tokens_all": 927,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GRPO",
+   "relation": "uses",
+   "target": "Qwen2.5-0.5B",
+   "verdict": "supported",
+   "reason": "GRPO run is explicitly on Qwen2.5-0.5B."
+  },
+  {
+   "id": 1,
+   "source": "Linear probes",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Probes scored with near-perfect AUC."
+  },
+  {
+   "id": 2,
+   "source": "string matching",
+   "relation": "contrasts_with",
+   "target": "Linear probes",
+   "verdict": "supported",
+   "reason": "\"but\" sets string matching against Linear probes."
+  },
+  {
+   "id": 3,
+   "source": "cheap output checks",
+   "relation": "contrasts_with",
+   "target": "Linear probes",
+   "verdict": "supported",
+   "reason": "Cheap output checks recommended in favor of probe-based detection."
+  },
+  {
+   "id": 4,
+   "source": "PRIME",
+   "relation": "contrasts_with",
+   "target": "Sonto",
+   "verdict": "supported",
+   "reason": "\"while\" contrasts PRIME and Sonto setups."
+  },
+  {
+   "id": 5,
+   "source": "cheap output checks",
+   "relation": "part_of",
+   "target": "deployment gate",
+   "verdict": "supported",
+   "reason": "Cheap output checks are a layer of the deployment gate."
+  },
+  {
+   "id": 6,
+   "source": "internal probe",
+   "relation": "part_of",
+   "target": "deployment gate",
+   "verdict": "supported",
+   "reason": "Internal probe kept as a triage layer of the gate."
+  }
+ ]
+}

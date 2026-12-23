@@ -1,0 +1,146 @@
+{
+ "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "62909953d8343349",
+ "extracted_at": "2026-12-23T15:15:35-05:00",
+ "prompt_tokens": 1441,
+ "completion_tokens": 4930,
+ "reasoning_tokens": 3872,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 103.4,
+ "completion_tokens_all": 4930,
+ "entities": [
+  {
+   "name": "verifiable rewards",
+   "type": "Concept",
+   "quote": "On verifiable rewards, a quick regex on the completion matches the internal probes that foretell hack onset"
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "a GRPO run on Qwen2.5-0.5B with a planted loophole"
+  },
+  {
+   "name": "Qwen2.5-0.5B",
+   "type": "Tool",
+   "quote": "a GRPO run on Qwen2.5-0.5B with a planted loophole"
+  },
+  {
+   "name": "Linear probes",
+   "type": "Method",
+   "quote": "Linear probes on internal activations caught that hack with near-perfect AUC"
+  },
+  {
+   "name": "string matching",
+   "type": "Method",
+   "quote": "string matching on the output matched the same performance"
+  },
+  {
+   "name": "cheap output checks",
+   "type": "Method",
+   "quote": "the authors recommend skipping probe-based detection for verifiable rewards in favor of cheap output checks"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "Linear probes on internal activations caught that hack with near-perfect AUC"
+  },
+  {
+   "name": "PRIME",
+   "type": "Method",
+   "quote": "the PRIME setup has multi-step behavior the output does not fully show"
+  },
+  {
+   "name": "Sonto",
+   "type": "Paper",
+   "quote": "while the Sonto setup has one verifiable reward and one visible, single-value hack"
+  },
+  {
+   "name": "Phi-B",
+   "type": "Metric",
+   "quote": "a joint deterministic score Phi-B tracks future hack rates at every checkpoint"
+  },
+  {
+   "name": "deployment gate",
+   "type": "Concept",
+   "quote": "The deployment gate is layered, not a single instrument"
+  },
+  {
+   "name": "internal probe",
+   "type": "Method",
+   "quote": "keep the internal probe as a triage layer"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GRPO",
+   "relation": "uses",
+   "target": "Qwen2.5-0.5B",
+   "quote": "a GRPO run on Qwen2.5-0.5B with a planted loophole",
+   "verifier": "supported",
+   "verifier_reason": "GRPO run is explicitly on Qwen2.5-0.5B.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Linear probes",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "Linear probes on internal activations caught that hack with near-perfect AUC",
+   "verifier": "supported",
+   "verifier_reason": "Probes scored with near-perfect AUC."
+  },
+  {
+   "source": "string matching",
+   "relation": "contrasts_with",
+   "target": "Linear probes",
+   "quote": "Linear probes on internal activations caught that hack with near-perfect AUC, but string matching on the output matched the same performance",
+   "verifier": "supported",
+   "verifier_reason": "\"but\" sets string matching against Linear probes."
+  },
+  {
+   "source": "cheap output checks",
+   "relation": "contrasts_with",
+   "target": "Linear probes",
+   "quote": "Linear probes on internal activations caught that hack with near-perfect AUC, but string matching on the output matched the same performance, and the authors recommend skipping probe-based detection for verifiable rewards in favor of cheap output checks",
+   "verifier": "supported",
+   "verifier_reason": "Cheap output checks recommended in favor of probe-based detection."
+  },
+  {
+   "source": "PRIME",
+   "relation": "contrasts_with",
+   "target": "Sonto",
+   "quote": "the PRIME setup has multi-step behavior the output does not fully show, while the Sonto setup has one verifiable reward and one visible, single-value hack",
+   "verifier": "supported",
+   "verifier_reason": "\"while\" contrasts PRIME and Sonto setups."
+  },
+  {
+   "source": "cheap output checks",
+   "relation": "part_of",
+   "target": "deployment gate",
+   "quote": "The deployment gate is layered, not a single instrument. Run cheap output checks first and keep the internal probe as a triage layer",
+   "verifier": "supported",
+   "verifier_reason": "Cheap output checks are a layer of the deployment gate."
+  },
+  {
+   "source": "internal probe",
+   "relation": "part_of",
+   "target": "deployment gate",
+   "quote": "The deployment gate is layered, not a single instrument. Run cheap output checks first and keep the internal probe as a triage layer",
+   "verifier": "supported",
+   "verifier_reason": "Internal probe kept as a triage layer of the gate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,122 @@
+{
+ "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2864a7da67e87f2e",
+ "extracted_at": "2026-12-23T15:15:53-05:00",
+ "prompt_tokens": 1538,
+ "completion_tokens": 5695,
+ "reasoning_tokens": 4763,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 122.0,
+ "completion_tokens_all": 5695,
+ "entities": [
+  {
+   "name": "Linear probes",
+   "type": "Method",
+   "quote": "Linear probes trained on a model's internal activations detected reward hacking with near-perfect AUC during GRPO training on Qwen2.5-0.5B."
+  },
+  {
+   "name": "string matching",
+   "type": "Method",
+   "quote": "Simple string matching on the model's output matched the near-perfect detection that the internal-activation probes achieved."
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "Linear probes trained on a model's internal activations detected reward hacking with near-perfect AUC during GRPO training on Qwen2.5-0.5B."
+  },
+  {
+   "name": "Qwen2.5-0.5B",
+   "type": "Tool",
+   "quote": "Linear probes trained on a model's internal activations detected reward hacking with near-perfect AUC during GRPO training on Qwen2.5-0.5B."
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "Linear probes trained on a model's internal activations detected reward hacking with near-perfect AUC during GRPO training on Qwen2.5-0.5B."
+  },
+  {
+   "name": "probe-based detection",
+   "type": "Method",
+   "quote": "The authors recommend skipping probe-based detection for verifiable rewards and relying on cheap output checks instead."
+  },
+  {
+   "name": "output checks",
+   "type": "Method",
+   "quote": "The authors recommend skipping probe-based detection for verifiable rewards and relying on cheap output checks instead."
+  },
+  {
+   "name": "verifiable rewards",
+   "type": "Concept",
+   "quote": "The authors recommend skipping probe-based detection for verifiable rewards and relying on cheap output checks instead."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Linear probes",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "Linear probes trained on a model's internal activations detected reward hacking with near-perfect AUC during GRPO training on Qwen2.5-0.5B.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says probes detected reward hacking with near-perfect AUC."
+  },
+  {
+   "source": "GRPO",
+   "relation": "uses",
+   "target": "Qwen2.5-0.5B",
+   "quote": "Linear probes trained on a model's internal activations detected reward hacking with near-perfect AUC during GRPO training on Qwen2.5-0.5B.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GRPO training was performed on Qwen2.5-0.5B.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "output checks",
+   "relation": "improves_on",
+   "target": "probe-based detection",
+   "quote": "The authors recommend skipping probe-based detection for verifiable rewards and relying on cheap output checks instead.",
+   "verifier": "supported",
+   "verifier_reason": "Authors recommend skipping probe-based detection in favor of output checks."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "string matching",
+    "relation": "contrasts_with",
+    "target": "Linear probes",
+    "quote": "Simple string matching on the model's output matched the near-perfect detection that the internal-activation probes achieved."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Linear probes",
+   "relation": "uses",
+   "target": "GRPO",
+   "quote": "Linear probes trained on a model's internal activations detected reward hacking with near-perfect AUC during GRPO training on Qwen2.5-0.5B.",
+   "verifier": "co_mention",
+   "verifier_reason": "GRPO is context of training, not something probes actively use."
+  },
+  {
+   "source": "output checks",
+   "relation": "depends_on",
+   "target": "verifiable rewards",
+   "quote": "The authors recommend skipping probe-based detection for verifiable rewards and relying on cheap output checks instead.",
+   "verifier": "co_mention",
+   "verifier_reason": "Output checks are recommended for verifiable rewards, not shown to depend on them."
+  }
+ ]
+}

@@ -13770,6 +13770,114 @@
   "how": "alias"
  },
  {
+  "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+  "kind": "evergreen",
+  "surface": "verifiable rewards",
+  "type": "Concept",
+  "quote": "On verifiable rewards, a quick regex on the completion matches the internal probes that foretell hack onset",
+  "id": "verifiable-rewards",
+  "how": "new"
+ },
+ {
+  "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+  "kind": "evergreen",
+  "surface": "GRPO",
+  "type": "Method",
+  "quote": "a GRPO run on Qwen2.5-0.5B with a planted loophole",
+  "id": "grpo",
+  "how": "alias"
+ },
+ {
+  "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+  "kind": "evergreen",
+  "surface": "Qwen2.5-0.5B",
+  "type": "Tool",
+  "quote": "a GRPO run on Qwen2.5-0.5B with a planted loophole",
+  "id": "qwen2.5-0.5b",
+  "how": "new"
+ },
+ {
+  "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+  "kind": "evergreen",
+  "surface": "Linear probes",
+  "type": "Method",
+  "quote": "Linear probes on internal activations caught that hack with near-perfect AUC",
+  "id": "linear-probe",
+  "how": "alias"
+ },
+ {
+  "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+  "kind": "evergreen",
+  "surface": "string matching",
+  "type": "Method",
+  "quote": "string matching on the output matched the same performance",
+  "id": "string-matching",
+  "how": "new"
+ },
+ {
+  "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+  "kind": "evergreen",
+  "surface": "cheap output checks",
+  "type": "Method",
+  "quote": "the authors recommend skipping probe-based detection for verifiable rewards in favor of cheap output checks",
+  "id": "cheap-output-checks",
+  "how": "new"
+ },
+ {
+  "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+  "kind": "evergreen",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "Linear probes on internal activations caught that hack with near-perfect AUC",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+  "kind": "evergreen",
+  "surface": "PRIME",
+  "type": "Method",
+  "quote": "the PRIME setup has multi-step behavior the output does not fully show",
+  "id": "prime",
+  "how": "alias"
+ },
+ {
+  "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+  "kind": "evergreen",
+  "surface": "Sonto",
+  "type": "Paper",
+  "quote": "while the Sonto setup has one verifiable reward and one visible, single-value hack",
+  "id": "sonto",
+  "how": "new"
+ },
+ {
+  "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+  "kind": "evergreen",
+  "surface": "Phi-B",
+  "type": "Metric",
+  "quote": "a joint deterministic score Phi-B tracks future hack rates at every checkpoint",
+  "id": "phi-b",
+  "how": "alias"
+ },
+ {
+  "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+  "kind": "evergreen",
+  "surface": "deployment gate",
+  "type": "Concept",
+  "quote": "The deployment gate is layered, not a single instrument",
+  "id": "deployment-gate",
+  "how": "alias"
+ },
+ {
+  "note": "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
+  "kind": "evergreen",
+  "surface": "internal probe",
+  "type": "Method",
+  "quote": "keep the internal probe as a triage layer",
+  "id": "internal-probe",
+  "how": "new"
+ },
+ {
   "note": "checkable-goals-replace-imperative-steps-for-agents",
   "kind": "evergreen",
   "surface": "checkable outcome",
@@ -20724,7 +20832,7 @@
   "type": "Concept",
   "quote": "the agentic loop's correction drift, where the model would \"fix\" correct fields and get confused by its own intermediate hallucinations, disappeared",
   "id": "correction-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
@@ -20733,7 +20841,7 @@
   "type": "Method",
   "quote": "the team replaced a 12-step loop with a single-shot JSON-schema call at temperature 0",
   "id": "single-shot-json-schema-call",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
@@ -20742,7 +20850,7 @@
   "type": "Method",
   "quote": "gated by a 0.8 confidence threshold and rule-based repair",
   "id": "rule-based-repair",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
@@ -20751,7 +20859,7 @@
   "type": "Paper",
   "quote": "In the invoice-extraction article, the team replaced a 12-step loop with a single-shot JSON-schema call at temperature 0",
   "id": "invoice-extraction-article",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
@@ -20760,7 +20868,7 @@
   "type": "Dataset",
   "quote": "On a held-out set of 5,000 invoices, cost fell from $0.42 to $0.0042 per document",
   "id": "5-000-invoices",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
@@ -20796,7 +20904,7 @@
   "type": "Concept",
   "quote": "with a 95/5 two-tier architecture as the reference shape",
   "id": "95-5-two-tier-architecture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
@@ -77526,6 +77634,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+  "kind": "source-note",
+  "surface": "Linear probes",
+  "type": "Method",
+  "quote": "Linear probes trained on a model's internal activations detected reward hacking with near-perfect AUC during GRPO training on Qwen2.5-0.5B.",
+  "id": "linear-probe",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+  "kind": "source-note",
+  "surface": "string matching",
+  "type": "Method",
+  "quote": "Simple string matching on the model's output matched the near-perfect detection that the internal-activation probes achieved.",
+  "id": "string-matching",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+  "kind": "source-note",
+  "surface": "GRPO",
+  "type": "Method",
+  "quote": "Linear probes trained on a model's internal activations detected reward hacking with near-perfect AUC during GRPO training on Qwen2.5-0.5B.",
+  "id": "grpo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+  "kind": "source-note",
+  "surface": "Qwen2.5-0.5B",
+  "type": "Tool",
+  "quote": "Linear probes trained on a model's internal activations detected reward hacking with near-perfect AUC during GRPO training on Qwen2.5-0.5B.",
+  "id": "qwen2.5-0.5b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+  "kind": "source-note",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "Linear probes trained on a model's internal activations detected reward hacking with near-perfect AUC during GRPO training on Qwen2.5-0.5B.",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+  "kind": "source-note",
+  "surface": "probe-based detection",
+  "type": "Method",
+  "quote": "The authors recommend skipping probe-based detection for verifiable rewards and relying on cheap output checks instead.",
+  "id": "probe-based-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+  "kind": "source-note",
+  "surface": "output checks",
+  "type": "Method",
+  "quote": "The authors recommend skipping probe-based detection for verifiable rewards and relying on cheap output checks instead.",
+  "id": "output-checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection",
+  "kind": "source-note",
+  "surface": "verifiable rewards",
+  "type": "Concept",
+  "quote": "The authors recommend skipping probe-based detection for verifiable rewards and relying on cheap output checks instead.",
+  "id": "verifiable-rewards",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
   "kind": "source-note",
   "surface": "LinuxArena",
@@ -101634,7 +101814,7 @@
   "type": "Method",
   "quote": "replaced its LLM-driven agentic loop with a deterministic orchestration pattern",
   "id": "llm-driven-agentic-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai",
@@ -101679,7 +101859,7 @@
   "type": "Method",
   "quote": "The best architecture is a two-tier hybrid.",
   "id": "two-tier-hybrid",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stop-summarizing-your-context-start-querying-it",
