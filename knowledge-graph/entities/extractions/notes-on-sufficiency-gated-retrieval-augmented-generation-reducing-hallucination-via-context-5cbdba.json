@@ -1,0 +1,203 @@
+{
+ "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "1c3ef6aa8980f11f",
+ "extracted_at": "2026-12-23T01:31:38-05:00",
+ "seconds": 985.4,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 11047,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Sufficiency-Gated Retrieval-Augmented Generation",
+   "type": "Paper",
+   "quote": "Notes on: Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation"
+  },
+  {
+   "name": "Hallucination",
+   "type": "Concept",
+   "quote": "Reducing Hallucination via Context Adequacy Estimation"
+  },
+  {
+   "name": "Context Adequacy Estimation",
+   "type": "Concept",
+   "quote": "Reducing Hallucination via Context Adequacy Estimation"
+  },
+  {
+   "name": "sufficiency gate",
+   "type": "Concept",
+   "quote": "The authors place a sufficiency gate between a retriever and generator."
+  },
+  {
+   "name": "set-level cross-encoder",
+   "type": "Method",
+   "quote": "The set-level cross-encoder is the best gate on HotpotQA (17.1% unsupported at 57.2% coverage)"
+  },
+  {
+   "name": "generator-as-judge",
+   "type": "Method",
+   "quote": "the generator-as-judge on MuSiQue (27.0% at 71.0% coverage, no sufficient context wrongly refused)"
+  },
+  {
+   "name": "random abstainer",
+   "type": "Concept",
+   "quote": "Only the judge beats a random abstainer matched to its own coverage on both datasets"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "500 HotpotQA and 500 MuSiQue multi-hop questions"
+  },
+  {
+   "name": "MuSiQue",
+   "type": "Dataset",
+   "quote": "500 HotpotQA and 500 MuSiQue multi-hop questions"
+  },
+  {
+   "name": "Flan-T5-Large",
+   "type": "Tool",
+   "quote": "with Flan-T5-Large"
+  },
+  {
+   "name": "DeBERTa-large-MNLI",
+   "type": "Tool",
+   "quote": "under a natural language inference model (DeBERTa-large-MNLI)"
+  },
+  {
+   "name": "coverage",
+   "type": "Metric",
+   "quote": "57.2% coverage"
+  },
+  {
+   "name": "Multi-hop evaluation",
+   "type": "Concept",
+   "quote": "Multi-hop evaluation on HotpotQA and MuSiQue."
+  },
+  {
+   "name": "Vanilla RAG",
+   "type": "Method",
+   "quote": "Vanilla RAG is unsupported on 26.2% of HotpotQA and 30.8% of MuSiQue answers."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Sufficiency-Gated Retrieval-Augmented Generation",
+   "relation": "uses",
+   "target": "Context Adequacy Estimation",
+   "quote": "Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
+   "verifier": "supported",
+   "verifier_reason": "Title says it reduces hallucination via Context Adequacy Estimation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "set-level cross-encoder",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "The set-level cross-encoder is the best gate on HotpotQA (17.1% unsupported at 57.2% coverage)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the cross-encoder is the best gate on HotpotQA."
+  },
+  {
+   "source": "generator-as-judge",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "quote": "the generator-as-judge on MuSiQue (27.0% at 71.0% coverage, no sufficient context wrongly refused)",
+   "verifier": "supported",
+   "verifier_reason": "Quote places generator-as-judge on MuSiQue with metrics."
+  },
+  {
+   "source": "set-level cross-encoder",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "The set-level cross-encoder is the best gate on HotpotQA (17.1% unsupported at 57.2% coverage)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 57.2% coverage for the cross-encoder."
+  },
+  {
+   "source": "generator-as-judge",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "the generator-as-judge on MuSiQue (27.0% at 71.0% coverage, no sufficient context wrongly refused)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 71.0% coverage for generator-as-judge."
+  },
+  {
+   "source": "Flan-T5-Large",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "The evaluation uses 500 HotpotQA and 500 MuSiQue questions with Flan-T5-Large",
+   "verifier": "supported",
+   "verifier_reason": "Evaluation uses HotpotQA questions with Flan-T5-Large."
+  },
+  {
+   "source": "Flan-T5-Large",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "quote": "The evaluation uses 500 HotpotQA and 500 MuSiQue questions with Flan-T5-Large",
+   "verifier": "supported",
+   "verifier_reason": "Evaluation uses MuSiQue questions with Flan-T5-Large."
+  },
+  {
+   "source": "Vanilla RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "Vanilla RAG is unsupported on 26.2% of HotpotQA and 30.8% of MuSiQue answers.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Vanilla RAG unsupported on HotpotQA."
+  },
+  {
+   "source": "Vanilla RAG",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "quote": "Vanilla RAG is unsupported on 26.2% of HotpotQA and 30.8% of MuSiQue answers.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Vanilla RAG unsupported on MuSiQue."
+  },
+  {
+   "source": "generator-as-judge",
+   "relation": "improves_on",
+   "target": "random abstainer",
+   "quote": "The generator-as-judge reaches 27.0% unsupported at 71.0% coverage with no sufficient context wrongly refused, and is the only judge that beats a random abstainer matched to its own coverage on both datasets.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says generator-as-judge beats a matched random abstainer."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 21,
+  "relations": 17
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "set-level cross-encoder",
+   "relation": "contrasts_with",
+   "target": "generator-as-judge",
+   "quote": "The set-level cross-encoder is the best gate on HotpotQA (17.1% unsupported at 57.2% coverage) and the generator-as-judge on MuSiQue",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned but not set against each other."
+  },
+  {
+   "source": "HotpotQA",
+   "relation": "part_of",
+   "target": "Multi-hop evaluation",
+   "quote": "Multi-hop evaluation on HotpotQA and MuSiQue.",
+   "verifier": "co_mention",
+   "verifier_reason": "HotpotQA is mentioned as an evaluation target, not a component."
+  },
+  {
+   "source": "MuSiQue",
+   "relation": "part_of",
+   "target": "Multi-hop evaluation",
+   "quote": "Multi-hop evaluation on HotpotQA and MuSiQue.",
+   "verifier": "co_mention",
+   "verifier_reason": "MuSiQue is mentioned as an evaluation target, not a component."
+  }
+ ]
+}

@@ -398,64 +398,19 @@
  {
   "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
   "kind": "evergreen",
-  "surface": "gate",
+  "surface": "set-level gate",
   "type": "Concept",
   "quote": "A calibrated set-level gate trades coverage for reliability",
-  "id": "gates",
-  "how": "alias"
- },
- {
-  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
-  "kind": "evergreen",
-  "surface": "calibration",
-  "type": "Concept",
-  "quote": "The mechanism is the calibration: a gate tuned for coverage admits more partially complete unions",
-  "id": "calibration",
-  "how": "alias"
- },
- {
-  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
-  "kind": "evergreen",
-  "surface": "unsupported share",
-  "type": "Metric",
-  "quote": "The unsupported share of answered questions, reported next to coverage, is the metric that says how much reliability the gate actually bought.",
-  "id": "unsupported-share",
-  "how": "alias"
- },
- {
-  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
-  "kind": "evergreen",
-  "surface": "abstention",
-  "type": "Concept",
-  "quote": "abstention, not answer volume, is the decision the gate buys",
-  "id": "abstention",
-  "how": "alias"
+  "id": "set-level-gate",
+  "how": "new"
  },
  {
   "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
   "kind": "evergreen",
   "surface": "vanilla RAG",
   "type": "Method",
-  "quote": "On 500 HotpotQA and 500 MuSiQue questions, vanilla RAG is unsupported on 26.2% and 30.8% of answers",
+  "quote": "vanilla RAG is unsupported on 26.2% and 30.8% of answers",
   "id": "vanilla-rag",
-  "how": "alias"
- },
- {
-  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
-  "kind": "evergreen",
-  "surface": "HotpotQA",
-  "type": "Dataset",
-  "quote": "the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage on HotpotQA",
-  "id": "hotpotqa",
-  "how": "alias"
- },
- {
-  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
-  "kind": "evergreen",
-  "surface": "MuSiQue",
-  "type": "Dataset",
-  "quote": "the generator-as-judge reaches 27.0% at 71.0% coverage on MuSiQue with no sufficient contexts wrongly refused",
-  "id": "musique",
   "how": "alias"
  },
  {
@@ -472,17 +427,26 @@
   "kind": "evergreen",
   "surface": "generator-as-judge",
   "type": "Method",
-  "quote": "the generator-as-judge reaches 27.0% at 71.0% coverage on MuSiQue with no sufficient contexts wrongly refused",
+  "quote": "the generator-as-judge reaches 27.0% at 71.0% coverage on MuSiQue",
   "id": "generator-as-judge",
   "how": "alias"
  },
  {
   "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
   "kind": "evergreen",
-  "surface": "exact match",
-  "type": "Metric",
-  "quote": "on HotpotQA, exact match rises from 32.0% to 43.9% among answered questions",
-  "id": "exact-match",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "On 500 HotpotQA and 500 MuSiQue questions",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
+  "kind": "evergreen",
+  "surface": "MuSiQue",
+  "type": "Dataset",
+  "quote": "On 500 HotpotQA and 500 MuSiQue questions",
+  "id": "musique",
   "how": "alias"
  },
  {
@@ -490,7 +454,7 @@
   "kind": "evergreen",
   "surface": "coverage",
   "type": "Metric",
-  "quote": "the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage on HotpotQA",
+  "quote": "report the unsupported rate and coverage side by side",
   "id": "coverage",
   "how": "alias"
  },
@@ -99891,6 +99855,132 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "Sufficiency-Gated Retrieval-Augmented Generation",
+  "type": "Paper",
+  "quote": "Notes on: Sufficiency-Gated Retrieval-Augmented Generation: Reducing Hallucination via Context Adequacy Estimation",
+  "id": "sufficiency-gated-retrieval-augmented-generation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "Hallucination",
+  "type": "Concept",
+  "quote": "Reducing Hallucination via Context Adequacy Estimation",
+  "id": "hallucination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "Context Adequacy Estimation",
+  "type": "Concept",
+  "quote": "Reducing Hallucination via Context Adequacy Estimation",
+  "id": "context-adequacy-estimation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "sufficiency gate",
+  "type": "Concept",
+  "quote": "The authors place a sufficiency gate between a retriever and generator.",
+  "id": "sufficiency-gates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "set-level cross-encoder",
+  "type": "Method",
+  "quote": "The set-level cross-encoder is the best gate on HotpotQA (17.1% unsupported at 57.2% coverage)",
+  "id": "set-level-cross-encoder",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "generator-as-judge",
+  "type": "Method",
+  "quote": "the generator-as-judge on MuSiQue (27.0% at 71.0% coverage, no sufficient context wrongly refused)",
+  "id": "generator-as-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "random abstainer",
+  "type": "Concept",
+  "quote": "Only the judge beats a random abstainer matched to its own coverage on both datasets",
+  "id": "random-abstainer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "500 HotpotQA and 500 MuSiQue multi-hop questions",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "MuSiQue",
+  "type": "Dataset",
+  "quote": "500 HotpotQA and 500 MuSiQue multi-hop questions",
+  "id": "musique",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "Flan-T5-Large",
+  "type": "Tool",
+  "quote": "with Flan-T5-Large",
+  "id": "flan-t5-large",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "DeBERTa-large-MNLI",
+  "type": "Tool",
+  "quote": "under a natural language inference model (DeBERTa-large-MNLI)",
+  "id": "deberta-large-mnli",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "57.2% coverage",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "Multi-hop evaluation",
+  "type": "Concept",
+  "quote": "Multi-hop evaluation on HotpotQA and MuSiQue.",
+  "id": "multi-hop-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+  "kind": "source-note",
+  "surface": "Vanilla RAG",
+  "type": "Method",
+  "quote": "Vanilla RAG is unsupported on 26.2% of HotpotQA and 30.8% of MuSiQue answers.",
+  "id": "vanilla-rag",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context",
   "kind": "source-note",
   "surface": "Sufficiency-Gated Retrieval-Augmented Generation",
@@ -108942,7 +109032,7 @@
   "type": "Concept",
   "quote": "Slice-based release gates, not average gates.",
   "id": "slice-based-release-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
@@ -108951,7 +109041,7 @@
   "type": "Concept",
   "quote": "Slice-based release gates, not average gates.",
   "id": "average-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
@@ -108960,7 +109050,7 @@
   "type": "Dataset",
   "quote": "Partition the golden evaluation dataset into explicit risk slices",
   "id": "golden-evaluation-dataset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
@@ -108969,7 +109059,7 @@
   "type": "Person",
   "quote": "Soren, a Director of Data and ML at Ironclad Telemetry",
   "id": "soren",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
@@ -108978,7 +109068,7 @@
   "type": "Organization",
   "quote": "Soren, a Director of Data and ML at Ironclad Telemetry",
   "id": "ironclad-telemetry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
@@ -108987,7 +109077,7 @@
   "type": "Method",
   "quote": "under a shadow replay of 2,500 historical production requests",
   "id": "shadow-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
@@ -109005,7 +109095,7 @@
   "type": "Dataset",
   "quote": "Wire a fast 40-to-60 case golden evaluation subset into GitHub Actions",
   "id": "golden-evaluation-subset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
@@ -129759,7 +129849,7 @@
   "type": "Concept",
   "quote": "A deployment gate should read fresh slice-level scores in CI",
   "id": "deployment-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
@@ -129768,7 +129858,7 @@
   "type": "Concept",
   "quote": "A deployment gate should read fresh slice-level scores in CI",
   "id": "fresh-slice-level-scores",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
@@ -129813,7 +129903,7 @@
   "type": "Concept",
   "quote": "the fresh cohorts carry the gate",
   "id": "fresh-cohorts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
@@ -129822,7 +129912,7 @@
   "type": "Concept",
   "quote": "trace graduation is the queue that keeps the golden set current",
   "id": "trace-graduation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
@@ -129849,7 +129939,7 @@
   "type": "Person",
   "quote": "What Is Slice-Based Evaluation? Why Aggregate Accuracy Numbers Lie | Alpesh Nakrani",
   "id": "alpesh-nakrani",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
@@ -129858,7 +129948,7 @@
   "type": "Method",
   "quote": "The mechanism comes from the slice-gating source.",
   "id": "slice-gating",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",

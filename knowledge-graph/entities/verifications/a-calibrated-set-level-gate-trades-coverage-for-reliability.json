@@ -1,110 +1,86 @@
 {
  "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
  "verifier_version": "v2",
- "candidates": 12,
- "prompt_tokens": 1434,
- "completion_tokens": 1688,
- "reasoning_tokens": 1208,
+ "candidates": 9,
+ "prompt_tokens": 1301,
+ "completion_tokens": 1387,
+ "reasoning_tokens": 983,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 52.3,
- "completion_tokens_all": 1688,
+ "seconds": 84.2,
+ "completion_tokens_all": 1387,
  "judgments": [
   {
    "id": 0,
-   "source": "gate",
-   "relation": "depends_on",
-   "target": "calibration",
+   "source": "vanilla RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
    "verdict": "supported",
-   "reason": "Quote says the mechanism is the calibration, tying gate to calibration."
+   "reason": "Quote places vanilla RAG on 500 HotpotQA questions and reports its unsupported rate."
   },
   {
    "id": 1,
-   "source": "gate",
-   "relation": "measured_by",
-   "target": "unsupported share",
+   "source": "vanilla RAG",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
    "verdict": "supported",
-   "reason": "Unsupported share is named as the metric for the gate's reliability."
+   "reason": "Quote places vanilla RAG on 500 MuSiQue questions and reports its unsupported rate."
   },
   {
    "id": 2,
-   "source": "gate",
-   "relation": "uses",
-   "target": "abstention",
+   "source": "set-level cross-encoder",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
    "verdict": "supported",
-   "reason": "Quote says abstention is the decision the gate buys."
+   "reason": "Quote explicitly reports set-level cross-encoder performance on HotpotQA."
   },
   {
    "id": 3,
-   "source": "vanilla RAG",
+   "source": "generator-as-judge",
    "relation": "evaluated_on",
-   "target": "HotpotQA",
+   "target": "MuSiQue",
    "verdict": "supported",
-   "reason": "Vanilla RAG is tested on 500 HotpotQA questions."
+   "reason": "Quote explicitly reports generator-as-judge performance on MuSiQue."
   },
   {
    "id": 4,
-   "source": "vanilla RAG",
-   "relation": "evaluated_on",
-   "target": "MuSiQue",
+   "source": "set-level cross-encoder",
+   "relation": "measured_by",
+   "target": "coverage",
    "verdict": "supported",
-   "reason": "Vanilla RAG is tested on 500 MuSiQue questions."
+   "reason": "Quote reports coverage as the metric alongside the cross-encoder result."
   },
   {
    "id": 5,
-   "source": "set-level cross-encoder",
-   "relation": "evaluated_on",
-   "target": "HotpotQA",
+   "source": "generator-as-judge",
+   "relation": "measured_by",
+   "target": "coverage",
    "verdict": "supported",
-   "reason": "Set-level cross-encoder is reported on HotpotQA."
+   "reason": "Quote reports coverage as the metric alongside the generator-as-judge result."
   },
   {
    "id": 6,
-   "source": "generator-as-judge",
-   "relation": "evaluated_on",
-   "target": "MuSiQue",
+   "source": "set-level cross-encoder",
+   "relation": "improves_on",
+   "target": "vanilla RAG",
    "verdict": "supported",
-   "reason": "Generator-as-judge is reported on MuSiQue."
+   "reason": "Quote contrasts 26.2% vanilla RAG unsupported with 17.1% cross-encoder on HotpotQA."
   },
   {
    "id": 7,
-   "source": "set-level cross-encoder",
+   "source": "generator-as-judge",
    "relation": "improves_on",
    "target": "vanilla RAG",
    "verdict": "supported",
-   "reason": "17.1% unsupported vs vanilla RAG's 26.2% on HotpotQA."
+   "reason": "Quote contrasts 30.8% vanilla RAG unsupported with 27.0% generator-as-judge on MuSiQue."
   },
   {
    "id": 8,
-   "source": "generator-as-judge",
-   "relation": "improves_on",
-   "target": "vanilla RAG",
-   "verdict": "supported",
-   "reason": "27.0% vs vanilla RAG's 30.8% on MuSiQue."
-  },
-  {
-   "id": 9,
-   "source": "HotpotQA",
+   "source": "set-level gate",
    "relation": "measured_by",
-   "target": "exact match",
+   "target": "coverage",
    "verdict": "co_mention",
-   "reason": "Exact match is reported on HotpotQA, not HotpotQA measured by it."
-  },
-  {
-   "id": 10,
-   "source": "set-level cross-encoder",
-   "relation": "measured_by",
-   "target": "coverage",
-   "verdict": "supported",
-   "reason": "Coverage is reported as the gate's operating metric."
-  },
-  {
-   "id": 11,
-   "source": "generator-as-judge",
-   "relation": "measured_by",
-   "target": "coverage",
-   "verdict": "supported",
-   "reason": "Coverage is reported as the judge's operating metric."
+   "reason": "Quote mentions coverage in a tradeoff but does not say the gate is measured by it."
   }
  ]
 }

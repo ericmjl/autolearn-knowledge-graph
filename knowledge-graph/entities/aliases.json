@@ -48330,12 +48330,6 @@
    "aliases": [],
    "status": "auto"
   },
-  "unsupported-share": {
-   "name": "unsupported share",
-   "type": "Metric",
-   "aliases": [],
-   "status": "auto"
-  },
   "vanilla-rag": {
    "name": "vanilla RAG",
    "type": "Method",
@@ -56362,6 +56356,30 @@
   "slice-gating": {
    "name": "slice-gating",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "set-level-gate": {
+   "name": "set-level gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-adequacy-estimation": {
+   "name": "Context Adequacy Estimation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "random-abstainer": {
+   "name": "random abstainer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-hop-evaluation": {
+   "name": "Multi-hop evaluation",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -85879,6 +85897,16 @@
    "string": 0.867,
    "cosine": 0.777,
    "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "set-level gate",
+   "b": "passage-level gates",
+   "b_id": "passage-level-gates",
+   "string": 0.812,
+   "cosine": 0.822,
+   "note": "a-calibrated-set-level-gate-trades-coverage-for-reliability",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,118 @@
+{
+ "note": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+ "verifier_version": "v2",
+ "candidates": 13,
+ "prompt_tokens": 1470,
+ "completion_tokens": 1684,
+ "reasoning_tokens": 1171,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.5,
+ "completion_tokens_all": 1684,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Sufficiency-Gated Retrieval-Augmented Generation",
+   "relation": "uses",
+   "target": "Context Adequacy Estimation",
+   "verdict": "supported",
+   "reason": "Title says it reduces hallucination via Context Adequacy Estimation."
+  },
+  {
+   "id": 1,
+   "source": "set-level cross-encoder",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote states the cross-encoder is the best gate on HotpotQA."
+  },
+  {
+   "id": 2,
+   "source": "generator-as-judge",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Quote places generator-as-judge on MuSiQue with metrics."
+  },
+  {
+   "id": 3,
+   "source": "set-level cross-encoder",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "supported",
+   "reason": "Quote reports 57.2% coverage for the cross-encoder."
+  },
+  {
+   "id": 4,
+   "source": "generator-as-judge",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "supported",
+   "reason": "Quote reports 71.0% coverage for generator-as-judge."
+  },
+  {
+   "id": 5,
+   "source": "set-level cross-encoder",
+   "relation": "contrasts_with",
+   "target": "generator-as-judge",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned but not set against each other."
+  },
+  {
+   "id": 6,
+   "source": "HotpotQA",
+   "relation": "part_of",
+   "target": "Multi-hop evaluation",
+   "verdict": "co_mention",
+   "reason": "HotpotQA is mentioned as an evaluation target, not a component."
+  },
+  {
+   "id": 7,
+   "source": "MuSiQue",
+   "relation": "part_of",
+   "target": "Multi-hop evaluation",
+   "verdict": "co_mention",
+   "reason": "MuSiQue is mentioned as an evaluation target, not a component."
+  },
+  {
+   "id": 8,
+   "source": "Flan-T5-Large",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Evaluation uses HotpotQA questions with Flan-T5-Large."
+  },
+  {
+   "id": 9,
+   "source": "Flan-T5-Large",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Evaluation uses MuSiQue questions with Flan-T5-Large."
+  },
+  {
+   "id": 10,
+   "source": "Vanilla RAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote reports Vanilla RAG unsupported on HotpotQA."
+  },
+  {
+   "id": 11,
+   "source": "Vanilla RAG",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Quote reports Vanilla RAG unsupported on MuSiQue."
+  },
+  {
+   "id": 12,
+   "source": "generator-as-judge",
+   "relation": "improves_on",
+   "target": "random abstainer",
+   "verdict": "supported",
+   "reason": "Quote says generator-as-judge beats a matched random abstainer."
+  }
+ ]
+}
