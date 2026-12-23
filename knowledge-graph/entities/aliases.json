@@ -56490,6 +56490,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "warm-pool-sizing": {
+   "name": "Warm pool sizing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "burst-shape": {
+   "name": "burst shape",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provisioning-latency": {
+   "name": "provisioning latency",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sandbox-cost-per-unit": {
+   "name": "sandbox cost per unit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "warm-pool-efficiency": {
+   "name": "Warm Pool Efficiency",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gke-agent-sandbox": {
+   "name": "GKE Agent Sandbox",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "resume-path": {
+   "name": "resume path",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "heavy-isolation": {
+   "name": "Heavy isolation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-teardown": {
+   "name": "Deterministic teardown",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tomás-echeverría": {
+   "name": "Tomás Echeverría",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "warm-cold-on-demand-split": {
+   "name": "Warm/cold/on-demand split",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "warm-tier": {
+   "name": "Warm tier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "isolation-tier": {
+   "name": "Isolation tier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -86105,6 +86183,46 @@
    "string": 0.857,
    "cosine": 0.766,
    "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GKE Agent Sandbox",
+   "b": "Google Agent Sandbox",
+   "b_id": "google-agent-sandbox",
+   "string": 0.865,
+   "cosine": 0.874,
+   "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Heavy isolation",
+   "b": "history isolation",
+   "b_id": "history-isolation",
+   "string": 0.75,
+   "cosine": 0.74,
+   "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Deterministic teardown",
+   "b": "deterministic tier",
+   "b_id": "deterministic-tier",
+   "string": 0.85,
+   "cosine": 0.733,
+   "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Warm tier",
+   "b": "warning tier",
+   "b_id": "warning-tier",
+   "string": 0.762,
+   "cosine": 0.771,
+   "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

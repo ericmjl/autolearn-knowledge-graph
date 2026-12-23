@@ -1,0 +1,158 @@
+{
+ "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "faaa187be07de31f",
+ "extracted_at": "2026-12-23T04:16:32-05:00",
+ "prompt_tokens": 1745,
+ "completion_tokens": 5826,
+ "reasoning_tokens": 4570,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 147.8,
+ "completion_tokens_all": 5826,
+ "entities": [
+  {
+   "name": "Warm pool sizing",
+   "type": "Concept",
+   "quote": "Warm pool sizing is a control loop over four measurable inputs, not a one-time headcount."
+  },
+  {
+   "name": "Burst shape",
+   "type": "Concept",
+   "quote": "Burst shape, provisioning latency, sandbox cost per unit, and drain rate decide the pool"
+  },
+  {
+   "name": "Drain rate",
+   "type": "Concept",
+   "quote": "Burst shape, provisioning latency, sandbox cost per unit, and drain rate decide the pool"
+  },
+  {
+   "name": "Warm pool efficiency",
+   "type": "Metric",
+   "quote": "The loop closes through warm pool efficiency, the ratio of allocations served from the warm pool versus cold starts, logged at p99 per agent type."
+  },
+  {
+   "name": "p99",
+   "type": "Metric",
+   "quote": "The loop closes through warm pool efficiency, the ratio of allocations served from the warm pool versus cold starts, logged at p99 per agent type."
+  },
+  {
+   "name": "Warm/cold/on-demand split",
+   "type": "Concept",
+   "quote": "The warm/cold/on-demand split is where the arithmetic lands."
+  },
+  {
+   "name": "Warm tier",
+   "type": "Concept",
+   "quote": "The warm tier is sized to absorb the p99 burst with zero cold starts"
+  },
+  {
+   "name": "Isolation tier",
+   "type": "Concept",
+   "quote": "Isolation tier sets the floor this pool cannot move: Firecracker microVMs boot in 125ms with under 5 MiB overhead"
+  },
+  {
+   "name": "Firecracker microVMs",
+   "type": "Tool",
+   "quote": "Isolation tier sets the floor this pool cannot move: Firecracker microVMs boot in 125ms with under 5 MiB overhead"
+  },
+  {
+   "name": "Blaxel",
+   "type": "Tool",
+   "quote": "Blaxel resumes with full state in under 25ms only because the platform was built around the resume path from day one."
+  },
+  {
+   "name": "Resume path",
+   "type": "Concept",
+   "quote": "Blaxel resumes with full state in under 25ms only because the platform was built around the resume path from day one."
+  },
+  {
+   "name": "Observability",
+   "type": "Concept",
+   "quote": "the loop closes through observability, not a sizing chart"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Warm pool sizing",
+   "relation": "uses",
+   "target": "Burst shape",
+   "quote": "Warm pool sizing is a control loop over four measurable inputs, not a one-time headcount. Burst shape, provisioning latency, sandbox cost per unit, and drain rate decide the pool",
+   "verifier": "supported",
+   "verifier_reason": "Burst shape is named as one of four inputs that decide the pool.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Warm pool sizing",
+   "relation": "uses",
+   "target": "Drain rate",
+   "quote": "Warm pool sizing is a control loop over four measurable inputs, not a one-time headcount. Burst shape, provisioning latency, sandbox cost per unit, and drain rate decide the pool",
+   "verifier": "supported",
+   "verifier_reason": "Drain rate is named as one of four inputs that decide the pool.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Warm pool sizing",
+   "relation": "depends_on",
+   "target": "Observability",
+   "quote": "Warm pool sizing is a control loop over four measurable inputs, not a one-time headcount. Burst shape, provisioning latency, sandbox cost per unit, and drain rate decide the pool, and the loop closes through observability, not a sizing chart.",
+   "verifier": "supported",
+   "verifier_reason": "The loop closes through observability, so sizing depends on it."
+  },
+  {
+   "source": "Warm pool efficiency",
+   "relation": "measured_by",
+   "target": "p99",
+   "quote": "The loop closes through warm pool efficiency, the ratio of allocations served from the warm pool versus cold starts, logged at p99 per agent type.",
+   "verifier": "supported",
+   "verifier_reason": "Warm pool efficiency is logged at p99 per agent type."
+  },
+  {
+   "source": "Warm tier",
+   "relation": "part_of",
+   "target": "Warm/cold/on-demand split",
+   "quote": "The warm/cold/on-demand split is where the arithmetic lands. The warm tier is sized to absorb the p99 burst with zero cold starts",
+   "verifier": "supported",
+   "verifier_reason": "Warm tier is one tier within the warm/cold/on-demand split."
+  },
+  {
+   "source": "Firecracker microVMs",
+   "relation": "part_of",
+   "target": "Isolation tier",
+   "quote": "Isolation tier sets the floor this pool cannot move: Firecracker microVMs boot in 125ms with under 5 MiB overhead",
+   "verifier": "supported",
+   "verifier_reason": "Firecracker microVMs are the mechanism setting the isolation tier floor."
+  },
+  {
+   "source": "Blaxel",
+   "relation": "depends_on",
+   "target": "Resume path",
+   "quote": "Blaxel resumes with full state in under 25ms only because the platform was built around the resume path from day one.",
+   "verifier": "supported",
+   "verifier_reason": "Blaxel resumes only because the platform was built around the resume path."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Warm tier",
+   "relation": "uses",
+   "target": "p99",
+   "quote": "The warm tier is sized to absorb the p99 burst with zero cold starts",
+   "verifier": "supported",
+   "verifier_reason": "Warm tier is sized to absorb the p99 burst.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

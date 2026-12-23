@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1149,
+ "completion_tokens": 857,
+ "reasoning_tokens": 562,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.7,
+ "completion_tokens_all": 857,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Warm pool sizing",
+   "relation": "depends_on",
+   "target": "burst shape",
+   "verdict": "supported",
+   "reason": "Quote says sizing rests on burst shape as one of four inputs."
+  },
+  {
+   "id": 1,
+   "source": "Warm pool sizing",
+   "relation": "depends_on",
+   "target": "provisioning latency",
+   "verdict": "supported",
+   "reason": "Provisioning latency is listed as a measurable input sizing rests on."
+  },
+  {
+   "id": 2,
+   "source": "Warm pool sizing",
+   "relation": "depends_on",
+   "target": "sandbox cost per unit",
+   "verdict": "supported",
+   "reason": "Sandbox cost per unit is listed as a measurable input sizing rests on."
+  },
+  {
+   "id": 3,
+   "source": "Warm pool sizing",
+   "relation": "depends_on",
+   "target": "drain rate",
+   "verdict": "supported",
+   "reason": "Drain rate is listed as a measurable input sizing rests on."
+  },
+  {
+   "id": 4,
+   "source": "Firecracker",
+   "relation": "part_of",
+   "target": "Heavy isolation",
+   "verdict": "supported",
+   "reason": "Firecracker microVMs are enumerated inside the Heavy isolation parenthetical."
+  },
+  {
+   "id": 5,
+   "source": "Blaxel",
+   "relation": "uses",
+   "target": "resume path",
+   "verdict": "supported",
+   "reason": "Platform was built around the resume path; it is central to Blaxel."
+  },
+  {
+   "id": 6,
+   "source": "warm pools",
+   "relation": "depends_on",
+   "target": "Deterministic teardown",
+   "verdict": "supported",
+   "reason": "Warm pools must preserve deterministic teardown, i.e. depend on it."
+  }
+ ]
+}

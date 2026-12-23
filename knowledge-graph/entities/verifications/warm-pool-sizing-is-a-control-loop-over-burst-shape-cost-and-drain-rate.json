@@ -1,0 +1,78 @@
+{
+ "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1244,
+ "completion_tokens": 963,
+ "reasoning_tokens": 638,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.8,
+ "completion_tokens_all": 963,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Warm pool sizing",
+   "relation": "uses",
+   "target": "Burst shape",
+   "verdict": "supported",
+   "reason": "Burst shape is named as one of four inputs that decide the pool."
+  },
+  {
+   "id": 1,
+   "source": "Warm pool sizing",
+   "relation": "uses",
+   "target": "Drain rate",
+   "verdict": "supported",
+   "reason": "Drain rate is named as one of four inputs that decide the pool."
+  },
+  {
+   "id": 2,
+   "source": "Warm pool sizing",
+   "relation": "depends_on",
+   "target": "Observability",
+   "verdict": "supported",
+   "reason": "The loop closes through observability, so sizing depends on it."
+  },
+  {
+   "id": 3,
+   "source": "Warm pool efficiency",
+   "relation": "measured_by",
+   "target": "p99",
+   "verdict": "supported",
+   "reason": "Warm pool efficiency is logged at p99 per agent type."
+  },
+  {
+   "id": 4,
+   "source": "Warm tier",
+   "relation": "part_of",
+   "target": "Warm/cold/on-demand split",
+   "verdict": "supported",
+   "reason": "Warm tier is one tier within the warm/cold/on-demand split."
+  },
+  {
+   "id": 5,
+   "source": "Warm tier",
+   "relation": "uses",
+   "target": "p99",
+   "verdict": "supported",
+   "reason": "Warm tier is sized to absorb the p99 burst."
+  },
+  {
+   "id": 6,
+   "source": "Firecracker microVMs",
+   "relation": "part_of",
+   "target": "Isolation tier",
+   "verdict": "supported",
+   "reason": "Firecracker microVMs are the mechanism setting the isolation tier floor."
+  },
+  {
+   "id": 7,
+   "source": "Blaxel",
+   "relation": "depends_on",
+   "target": "Resume path",
+   "verdict": "supported",
+   "reason": "Blaxel resumes only because the platform was built around the resume path."
+  }
+ ]
+}

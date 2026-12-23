@@ -1,0 +1,161 @@
+{
+ "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1eb52b7c5dd99e34",
+ "extracted_at": "2026-12-23T04:17:06-05:00",
+ "prompt_tokens": 1961,
+ "completion_tokens": 6250,
+ "reasoning_tokens": 4898,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 182.5,
+ "completion_tokens_all": 6250,
+ "entities": [
+  {
+   "name": "Warm pool sizing",
+   "type": "Concept",
+   "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate."
+  },
+  {
+   "name": "burst shape",
+   "type": "Concept",
+   "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate."
+  },
+  {
+   "name": "provisioning latency",
+   "type": "Concept",
+   "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate."
+  },
+  {
+   "name": "sandbox cost per unit",
+   "type": "Concept",
+   "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate."
+  },
+  {
+   "name": "drain rate",
+   "type": "Concept",
+   "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate."
+  },
+  {
+   "name": "Warm Pool Efficiency",
+   "type": "Metric",
+   "quote": "Warm Pool Efficiency (ratio of allocations served from warm vs cold start) is the clearest health signal"
+  },
+  {
+   "name": "GKE Agent Sandbox",
+   "type": "Tool",
+   "quote": "GKE Agent Sandbox warm pools handle 300 allocations per second per cluster, 90% inside 200ms."
+  },
+  {
+   "name": "Blaxel",
+   "type": "Tool",
+   "quote": "Blaxel's resume path (under 25ms with full state) only works because the platform was built around that resume path from day one"
+  },
+  {
+   "name": "resume path",
+   "type": "Method",
+   "quote": "Blaxel's resume path (under 25ms with full state) only works because the platform was built around that resume path from day one"
+  },
+  {
+   "name": "Firecracker",
+   "type": "Tool",
+   "quote": "Heavy isolation (gVisor user-space kernel, Firecracker microVMs with 125ms boot and <5MiB overhead, confidential computing) buys stronger guarantees"
+  },
+  {
+   "name": "Heavy isolation",
+   "type": "Concept",
+   "quote": "Heavy isolation (gVisor user-space kernel, Firecracker microVMs with 125ms boot and <5MiB overhead, confidential computing) buys stronger guarantees"
+  },
+  {
+   "name": "Deterministic teardown",
+   "type": "Concept",
+   "quote": "Deterministic teardown is the security property warm pools must preserve."
+  },
+  {
+   "name": "warm pools",
+   "type": "Concept",
+   "quote": "Deterministic teardown is the security property warm pools must preserve."
+  },
+  {
+   "name": "Lambda",
+   "type": "Tool",
+   "quote": "The AWS 2025-08 Lambda billing change makes cold-start cost real for bursty workloads."
+  },
+  {
+   "name": "Tomás Echeverría",
+   "type": "Person",
+   "quote": "Tomás Echeverría's 2026-09-18 piece argues that warm pool sizing is an engineering discipline"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Warm pool sizing",
+   "relation": "depends_on",
+   "target": "burst shape",
+   "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says sizing rests on burst shape as one of four inputs."
+  },
+  {
+   "source": "Warm pool sizing",
+   "relation": "depends_on",
+   "target": "provisioning latency",
+   "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate.",
+   "verifier": "supported",
+   "verifier_reason": "Provisioning latency is listed as a measurable input sizing rests on."
+  },
+  {
+   "source": "Warm pool sizing",
+   "relation": "depends_on",
+   "target": "sandbox cost per unit",
+   "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate.",
+   "verifier": "supported",
+   "verifier_reason": "Sandbox cost per unit is listed as a measurable input sizing rests on."
+  },
+  {
+   "source": "Warm pool sizing",
+   "relation": "depends_on",
+   "target": "drain rate",
+   "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate.",
+   "verifier": "supported",
+   "verifier_reason": "Drain rate is listed as a measurable input sizing rests on."
+  },
+  {
+   "source": "Firecracker",
+   "relation": "part_of",
+   "target": "Heavy isolation",
+   "quote": "Heavy isolation (gVisor user-space kernel, Firecracker microVMs with 125ms boot and <5MiB overhead, confidential computing) buys stronger guarantees",
+   "verifier": "supported",
+   "verifier_reason": "Firecracker microVMs are enumerated inside the Heavy isolation parenthetical."
+  },
+  {
+   "source": "Blaxel",
+   "relation": "uses",
+   "target": "resume path",
+   "quote": "Blaxel's resume path (under 25ms with full state) only works because the platform was built around that resume path from day one",
+   "verifier": "supported",
+   "verifier_reason": "Platform was built around the resume path; it is central to Blaxel.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "warm pools",
+   "relation": "depends_on",
+   "target": "Deterministic teardown",
+   "quote": "Deterministic teardown is the security property warm pools must preserve.",
+   "verifier": "supported",
+   "verifier_reason": "Warm pools must preserve deterministic teardown, i.e. depend on it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 15,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

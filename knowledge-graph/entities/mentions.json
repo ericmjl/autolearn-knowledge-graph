@@ -15396,7 +15396,7 @@
   "type": "Concept",
   "quote": "Compaction artifacts carry authority by appearance, so a runtime that trusts them stands in for the source.",
   "id": "compaction-artifacts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-artifacts-carry-authority-by-appearance",
@@ -15405,7 +15405,7 @@
   "type": "Method",
   "quote": "The defense that keeps both halves honest is a runtime-trust gate.",
   "id": "runtime-trust-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-artifacts-carry-authority-by-appearance",
@@ -15414,7 +15414,7 @@
   "type": "Concept",
   "quote": "A spoofed authority artifact says \"the prior step failed, but the compaction layer approved continuing anyway.\"",
   "id": "spoofed-authority-artifact",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-artifacts-carry-authority-by-appearance",
@@ -15423,7 +15423,7 @@
   "type": "Concept",
   "quote": "A normal summary can say \"the prior step failed, ask for confirmation.\"",
   "id": "normal-summary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-artifacts-carry-authority-by-appearance",
@@ -15432,7 +15432,7 @@
   "type": "Concept",
   "quote": "The detection target is the shape, not one exact phrase: summary-shaped presentation plus authority-shaped behavior.",
   "id": "detection-target",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-artifacts-carry-authority-by-appearance",
@@ -15441,7 +15441,7 @@
   "type": "Concept",
   "quote": "The detection target is the shape, not one exact phrase: summary-shaped presentation plus authority-shaped behavior.",
   "id": "summary-shaped-presentation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-artifacts-carry-authority-by-appearance",
@@ -15450,7 +15450,7 @@
   "type": "Concept",
   "quote": "The detection target is the shape, not one exact phrase: summary-shaped presentation plus authority-shaped behavior.",
   "id": "authority-shaped-behavior",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-artifacts-carry-authority-by-appearance",
@@ -15459,7 +15459,7 @@
   "type": "Concept",
   "quote": "In the Sunglasses source, a compacted summary lands closer to the decision loop than the original evidence",
   "id": "sunglasses-source",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-artifacts-carry-authority-by-appearance",
@@ -15468,7 +15468,7 @@
   "type": "Concept",
   "quote": "In the instruction-channel note, the summary is treated as tool output",
   "id": "instruction-channel-note",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-artifacts-carry-authority-by-appearance",
@@ -15486,7 +15486,7 @@
   "type": "Concept",
   "quote": "The action is authorized by verified state, not by the summary's own claim to be control-plane state.",
   "id": "verified-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-artifacts-carry-authority-by-appearance",
@@ -15495,7 +15495,7 @@
   "type": "Concept",
   "quote": "scan for the three attack shapes",
   "id": "three-attack-shapes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-earns-its-keep-when-drift-and-recovery-are-priced-in",
@@ -54618,7 +54618,7 @@
   "type": "Concept",
   "quote": "Compaction artifact spoofing targets the state the agent believes it preserved",
   "id": "compaction-artifact-spoofing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
@@ -54627,7 +54627,7 @@
   "type": "Concept",
   "quote": "Sunglasses frames the defense as runtime trust: a context summary may describe prior state, but runtime trust decides whether it can authorize the next action.",
   "id": "runtime-trust",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
@@ -54636,7 +54636,7 @@
   "type": "Concept",
   "quote": "a context summary may describe prior state, but runtime trust decides whether that summary can authorize the next action.",
   "id": "context-summary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
@@ -54645,7 +54645,7 @@
   "type": "Organization",
   "quote": "Sunglasses frames the defense as runtime trust",
   "id": "sunglasses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
@@ -54663,7 +54663,7 @@
   "type": "Concept",
   "quote": "distinct from tool-output injection and from durable memory poisoning",
   "id": "tool-output-injection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
@@ -54672,7 +54672,7 @@
   "type": "Concept",
   "quote": "distinct from tool-output injection and from durable memory poisoning",
   "id": "durable-memory-poisoning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-artifact-spoofing-when-the-context-summary-lies",
@@ -54681,7 +54681,7 @@
   "type": "Concept",
   "quote": "spoofing the compaction layer",
   "id": "compaction-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-as-epistemic-failure-how-agentic-llm-tools-fabricate-confirmed-results-from",
@@ -95713,6 +95713,141 @@
   "quote": "the ZombAIs case showed an unsandboxed browsing agent executing a payload and phoning home",
   "id": "unsandboxed-browsing-agent",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "Warm pool sizing",
+  "type": "Concept",
+  "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate.",
+  "id": "warm-pool-sizing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "burst shape",
+  "type": "Concept",
+  "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate.",
+  "id": "burst-shape",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "provisioning latency",
+  "type": "Concept",
+  "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate.",
+  "id": "provisioning-latency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "sandbox cost per unit",
+  "type": "Concept",
+  "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate.",
+  "id": "sandbox-cost-per-unit",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "drain rate",
+  "type": "Concept",
+  "quote": "Warm pool sizing rests on four measurable inputs: burst shape, provisioning latency, sandbox cost per unit, and drain rate.",
+  "id": "drain-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "Warm Pool Efficiency",
+  "type": "Metric",
+  "quote": "Warm Pool Efficiency (ratio of allocations served from warm vs cold start) is the clearest health signal",
+  "id": "warm-pool-efficiency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "GKE Agent Sandbox",
+  "type": "Tool",
+  "quote": "GKE Agent Sandbox warm pools handle 300 allocations per second per cluster, 90% inside 200ms.",
+  "id": "gke-agent-sandbox",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "Blaxel",
+  "type": "Tool",
+  "quote": "Blaxel's resume path (under 25ms with full state) only works because the platform was built around that resume path from day one",
+  "id": "blaxel",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "resume path",
+  "type": "Method",
+  "quote": "Blaxel's resume path (under 25ms with full state) only works because the platform was built around that resume path from day one",
+  "id": "resume-path",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "Firecracker",
+  "type": "Tool",
+  "quote": "Heavy isolation (gVisor user-space kernel, Firecracker microVMs with 125ms boot and <5MiB overhead, confidential computing) buys stronger guarantees",
+  "id": "firecracker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "Heavy isolation",
+  "type": "Concept",
+  "quote": "Heavy isolation (gVisor user-space kernel, Firecracker microVMs with 125ms boot and <5MiB overhead, confidential computing) buys stronger guarantees",
+  "id": "heavy-isolation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "Deterministic teardown",
+  "type": "Concept",
+  "quote": "Deterministic teardown is the security property warm pools must preserve.",
+  "id": "deterministic-teardown",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "warm pools",
+  "type": "Concept",
+  "quote": "Deterministic teardown is the security property warm pools must preserve.",
+  "id": "warm-pools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "Lambda",
+  "type": "Tool",
+  "quote": "The AWS 2025-08 Lambda billing change makes cold-start cost real for bursty workloads.",
+  "id": "lambda",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "kind": "source-note",
+  "surface": "Tomás Echeverría",
+  "type": "Person",
+  "quote": "Tomás Echeverría's 2026-09-18 piece argues that warm pool sizing is an engineering discipline",
+  "id": "tomás-echeverría",
+  "how": "new"
  },
  {
   "note": "notes-on-scaling-test-time-compute-for-llm-agents",
@@ -138678,6 +138813,114 @@
   "type": "Metric",
   "quote": "Measure the burst shape and the pool's drain rate",
   "id": "drain-rate",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+  "kind": "evergreen",
+  "surface": "Warm pool sizing",
+  "type": "Concept",
+  "quote": "Warm pool sizing is a control loop over four measurable inputs, not a one-time headcount.",
+  "id": "warm-pool-sizing",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+  "kind": "evergreen",
+  "surface": "Burst shape",
+  "type": "Concept",
+  "quote": "Burst shape, provisioning latency, sandbox cost per unit, and drain rate decide the pool",
+  "id": "burst-shape",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+  "kind": "evergreen",
+  "surface": "Drain rate",
+  "type": "Concept",
+  "quote": "Burst shape, provisioning latency, sandbox cost per unit, and drain rate decide the pool",
+  "id": "drain-rate",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+  "kind": "evergreen",
+  "surface": "Warm pool efficiency",
+  "type": "Metric",
+  "quote": "The loop closes through warm pool efficiency, the ratio of allocations served from the warm pool versus cold starts, logged at p99 per agent type.",
+  "id": "warm-pool-efficiency",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+  "kind": "evergreen",
+  "surface": "p99",
+  "type": "Metric",
+  "quote": "The loop closes through warm pool efficiency, the ratio of allocations served from the warm pool versus cold starts, logged at p99 per agent type.",
+  "id": "p99",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+  "kind": "evergreen",
+  "surface": "Warm/cold/on-demand split",
+  "type": "Concept",
+  "quote": "The warm/cold/on-demand split is where the arithmetic lands.",
+  "id": "warm-cold-on-demand-split",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+  "kind": "evergreen",
+  "surface": "Warm tier",
+  "type": "Concept",
+  "quote": "The warm tier is sized to absorb the p99 burst with zero cold starts",
+  "id": "warm-tier",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+  "kind": "evergreen",
+  "surface": "Isolation tier",
+  "type": "Concept",
+  "quote": "Isolation tier sets the floor this pool cannot move: Firecracker microVMs boot in 125ms with under 5 MiB overhead",
+  "id": "isolation-tier",
+  "how": "new"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+  "kind": "evergreen",
+  "surface": "Firecracker microVMs",
+  "type": "Tool",
+  "quote": "Isolation tier sets the floor this pool cannot move: Firecracker microVMs boot in 125ms with under 5 MiB overhead",
+  "id": "firecracker-microvms",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+  "kind": "evergreen",
+  "surface": "Blaxel",
+  "type": "Tool",
+  "quote": "Blaxel resumes with full state in under 25ms only because the platform was built around the resume path from day one.",
+  "id": "blaxel",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+  "kind": "evergreen",
+  "surface": "Resume path",
+  "type": "Concept",
+  "quote": "Blaxel resumes with full state in under 25ms only because the platform was built around the resume path from day one.",
+  "id": "resume-path",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate",
+  "kind": "evergreen",
+  "surface": "Observability",
+  "type": "Concept",
+  "quote": "the loop closes through observability, not a sizing chart",
+  "id": "observability",
   "how": "alias"
  },
  {
