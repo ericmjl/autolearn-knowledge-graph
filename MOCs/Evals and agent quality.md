@@ -345,6 +345,7 @@
 - [[notes-on-human-anchored-factuality-evaluation-with-strategic-annotation|Human-Anchored Factuality Evaluation with Strategic Annotation]]
 - [[notes-on-metr-s-follow-up-to-its-ai-coding-slowdown|METR's follow-up to its AI coding slowdown…]]
 - [[notes-on-multi-turn-llm-evaluation-techniques-2026|Multi-Turn LLM Evaluation Techniques 2026]]
+- [[notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration|DIAL: Position-Debiased LLM Judges with Adaptive Human Preference Calibration]]
 
 ## Notes
 
@@ -713,6 +714,7 @@
 - [[end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap|End-to-end red-team injection quantifies async monitoring's false-negative gap]]
 - [[pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline|PR outcomes replace stopwatch timing once AI is the baseline]]
 - [[judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline|Judge drift is found by re-running the unchanged calibration set, not by the headline regression]]
+- [[position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into|Position debiasing and human-anchored calibration turn multi-judge panels into measurements]]
 
 ## Open questions
 

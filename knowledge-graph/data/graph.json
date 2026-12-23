@@ -41433,6 +41433,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline.md"
+    },
+    {
+      "id": "raw-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+      "type": "RawArticle",
+      "label": "DIAL: Position-Debiased LLM Judges with Adaptive Human Preference Calibration",
+      "title": "DIAL: Position-Debiased LLM Judges with Adaptive Human Preference Calibration",
+      "url": "https://arxiv.org/html/2609.31215",
+      "hash_sha256": "e5f20524b03dccb9",
+      "fetched_at": "2026-12-23T22:02:21Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration.md",
+      "created_at": "2026-12-23T22:15:23Z"
+    },
+    {
+      "id": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+      "type": "SourceNote",
+      "label": "Notes on: DIAL: Position-Debiased LLM Judges with Adaptive Human Preference Calibration",
+      "title": "Notes on: DIAL: Position-Debiased LLM Judges with Adaptive Human Preference Calibration",
+      "raw": "dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+      "url": "https://arxiv.org/html/2609.31215",
+      "created_at": "2026-12-23T22:04:07Z",
+      "updated_at": "2026-12-23T22:04:07Z",
+      "path": "source-notes/notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration.md"
+    },
+    {
+      "id": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+      "type": "EvergreenNote",
+      "label": "Position debiasing and human-anchored calibration turn multi-judge panels into measurements",
+      "title": "Position debiasing and human-anchored calibration turn multi-judge panels into measurements",
+      "slug": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+      "inputs": [
+        "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+        "self-and-other-labels-not-output-quality-drive-llm-judge-bias"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.31215",
+        "https://aclanthology.org/2026.findings-emnlp.1571/",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-23T22:11:52Z",
+      "updated_at": "2026-12-23T22:11:52Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into.md"
     }
   ],
   "edges": [
@@ -63496,6 +63544,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+      "target": "judge-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-turn-llm-evaluation-techniques-2026",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -64514,6 +64583,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
       "target": "raw-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
+      "target": "raw-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration"
     },
     {
       "type": "SUMMARIZES",
@@ -73586,6 +73660,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+      "target": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+      "target": "self-and-other-labels-not-output-quality-drive-llm-judge-bias"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit",
       "target": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where"
     },
@@ -76810,22 +76894,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-turn-llm-evaluation-techniques-2026",
-      "target": "judge-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-turn-llm-evaluation-techniques-2026",
-      "target": "costs-roughly",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-turn-llm-evaluation-techniques-2026",
-      "target": "context-length",
+      "source": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+      "target": "blind-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
