@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 903,
+ "completion_tokens": 617,
+ "reasoning_tokens": 518,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.6,
+ "completion_tokens_all": 617,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Round-1 attacks",
+   "relation": "contrasts_with",
+   "target": "blocking classifiers",
+   "verdict": "supported",
+   "reason": "Quote frames Round-1 attacks as getting past blocking classifiers, an opposition."
+  },
+  {
+   "id": 1,
+   "source": "unmonitored subagents",
+   "relation": "measured_by",
+   "target": "ASR",
+   "verdict": "co_mention",
+   "reason": "ASR is a reported statistic for telephone-game attacks, not a measurement of unmonitored subagents."
+  }
+ ]
+}

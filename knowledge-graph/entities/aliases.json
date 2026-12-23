@@ -56709,6 +56709,68 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "async-monitoring": {
+   "name": "Async monitoring",
+   "type": "Concept",
+   "aliases": [
+    "async monitoring pipeline"
+   ],
+   "status": "auto"
+  },
+  "false-negative-gap": {
+   "name": "false-negative gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "end-to-end-red-team": {
+   "name": "end-to-end red-team",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "async-pipeline": {
+   "name": "async pipeline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blocking-classifiers": {
+   "name": "blocking classifiers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unmonitored-subagents": {
+   "name": "unmonitored subagents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rids": {
+   "name": "RIDs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "telephone-game": {
+   "name": "telephone game",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-7": {
+   "name": "Model 7",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "round-1-attacks": {
+   "name": "Round-1 attacks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -86414,6 +86476,46 @@
    "string": 0.846,
    "cosine": 0.786,
    "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Async monitoring",
+   "b": "agent monitoring",
+   "b_id": "agent-monitoring",
+   "string": 0.812,
+   "cosine": 0.731,
+   "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "false-negative gap",
+   "b": "false negatives",
+   "b_id": "false-negatives",
+   "string": 0.875,
+   "cosine": 0.834,
+   "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "end-to-end red-team",
+   "b": "end-to-end agent evals",
+   "b_id": "end-to-end-agent-evals",
+   "string": 0.75,
+   "cosine": 0.721,
+   "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RIDs",
+   "b": "IRIS",
+   "b_id": "iris",
+   "string": 0.75,
+   "cosine": 0.586,
+   "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

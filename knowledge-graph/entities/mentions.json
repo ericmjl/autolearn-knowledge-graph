@@ -22014,6 +22014,69 @@
   "how": "alias"
  },
  {
+  "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+  "kind": "evergreen",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "METR's end-to-end red-team turns that gap into numbers rather than an assumption.",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "were injected into Anthropic's production async pipeline",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+  "kind": "evergreen",
+  "surface": "Async monitoring",
+  "type": "Concept",
+  "quote": "Async monitoring cannot quantify its own false-negative gap",
+  "id": "async-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+  "kind": "evergreen",
+  "surface": "false-negative gap",
+  "type": "Concept",
+  "quote": "Async monitoring cannot quantify its own false-negative gap",
+  "id": "false-negative-gap",
+  "how": "new"
+ },
+ {
+  "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+  "kind": "evergreen",
+  "surface": "end-to-end red-team",
+  "type": "Method",
+  "quote": "METR's end-to-end red-team turns that gap into numbers rather than an assumption.",
+  "id": "end-to-end-red-team",
+  "how": "new"
+ },
+ {
+  "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+  "kind": "evergreen",
+  "surface": "async pipeline",
+  "type": "Concept",
+  "quote": "treat the async pipeline as an instrument with a measurable miss rate",
+  "id": "async-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+  "kind": "evergreen",
+  "surface": "miss rate",
+  "type": "Metric",
+  "quote": "treat the async pipeline as an instrument with a measurable miss rate",
+  "id": "miss-rate",
+  "how": "alias"
+ },
+ {
   "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
   "kind": "evergreen",
   "surface": "calibration report",
@@ -24225,7 +24288,7 @@
   "type": "Concept",
   "quote": "failure-space analysis converts four signal families (judge-output artifacts, evidence and reference quality, task and input strata, answer-rubric alignment) into a residual-risk score",
   "id": "failure-space-analysis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
@@ -24234,7 +24297,7 @@
   "type": "Method",
   "quote": "Active Statistical Inference turns that score into inclusion probabilities",
   "id": "active-statistical-inference",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
@@ -24243,7 +24306,7 @@
   "type": "Concept",
   "quote": "into a residual-risk score, and Active Statistical Inference turns that score into inclusion probabilities",
   "id": "residual-risk-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
@@ -24252,7 +24315,7 @@
   "type": "Dataset",
   "quote": "with uniform mixing of tau 0.40 on AutoFA and tau 0.55 on RAGTruth",
   "id": "autofa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
@@ -24270,7 +24333,7 @@
   "type": "Metric",
   "quote": "Reported effective-sample-size gains reach 40.3% on AutoFA and 27.1% on RAGTruth",
   "id": "effective-sample-size",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
@@ -24279,7 +24342,7 @@
   "type": "Method",
   "quote": "against 17.0% and 22.6% for confidence-only ASI and 13.3% and 11.3% for uniform ASI",
   "id": "confidence-only-asi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
@@ -24288,7 +24351,7 @@
   "type": "Method",
   "quote": "against 17.0% and 22.6% for confidence-only ASI and 13.3% and 11.3% for uniform ASI",
   "id": "uniform-asi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
@@ -24297,7 +24360,7 @@
   "type": "Concept",
   "quote": "one feature (ref-support-strength) beats the all-features model",
   "id": "ref-support-strength",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
@@ -24306,7 +24369,7 @@
   "type": "Concept",
   "quote": "one feature (ref-support-strength) beats the all-features model",
   "id": "all-features-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
@@ -24315,7 +24378,7 @@
   "type": "Concept",
   "quote": "partial-verification records carry a 2.58x lift against 1.29x for time-sensitive queries",
   "id": "partial-verification-records",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets",
@@ -24324,7 +24387,7 @@
   "type": "Concept",
   "quote": "partial-verification records carry a 2.58x lift against 1.29x for time-sensitive queries",
   "id": "time-sensitive-queries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them",
@@ -73203,7 +73266,7 @@
   "type": "Paper",
   "quote": "Notes on: Human-Anchored Factuality Evaluation with Strategic Annotation",
   "id": "human-anchored-factuality-evaluation-with-strategic-annotation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
@@ -73230,7 +73293,7 @@
   "type": "Method",
   "quote": "On an internal AutoFA system and the public RAGTruth benchmark, FSA-guided ASI improves effective sample size by 40.3% and 27.1% respectively over uniform sampling, while confidence-based sampling gains only 17.0% and 22.6%.",
   "id": "fsa-guided-asi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
@@ -73257,7 +73320,7 @@
   "type": "Metric",
   "quote": "Active Statistical Inference combines both to recover the human-defined Factual Accuracy Rate with valid coverage.",
   "id": "factual-accuracy-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
@@ -73275,7 +73338,7 @@
   "type": "Concept",
   "quote": "judge-human misalignment is structured, not uniformly random",
   "id": "judge-human-misalignment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
@@ -73284,7 +73347,7 @@
   "type": "Concept",
   "quote": "Judge disagreement is dominated by over-rejection.",
   "id": "over-rejection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-anchored-factuality-evaluation-with-strategic-annotation",
@@ -73302,7 +73365,7 @@
   "type": "Method",
   "quote": "while confidence-based sampling gains only 17.0% and 22.6%",
   "id": "confidence-based-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
@@ -74167,6 +74230,105 @@
   "quote": "AISI deliberately disables developer-implemented cyber-classifiers",
   "id": "cyber-classifiers",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+  "kind": "source-note",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "METR researchers embedded at Anthropic for mid-October to early December 2026 assessed whether internal agents could get away with serious harm",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "METR researchers embedded at Anthropic for mid-October to early December 2026",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+  "kind": "source-note",
+  "surface": "blocking classifiers",
+  "type": "Concept",
+  "quote": "Round-1 attacks got past both blocking classifiers 85% of the time (735/861)",
+  "id": "blocking-classifiers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+  "kind": "source-note",
+  "surface": "async monitoring pipeline",
+  "type": "Tool",
+  "quote": "The async monitoring pipeline filters out nearly all flagged attacks.",
+  "id": "async-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+  "kind": "source-note",
+  "surface": "human reviewers",
+  "type": "Concept",
+  "quote": "Human reviewers see almost nothing concerning.",
+  "id": "human-reviewers",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+  "kind": "source-note",
+  "surface": "unmonitored subagents",
+  "type": "Concept",
+  "quote": "An auto-mode classifier update targeting unmonitored subagents cut telephone-game ASR from 93% to 0%",
+  "id": "unmonitored-subagents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+  "kind": "source-note",
+  "surface": "RIDs",
+  "type": "Concept",
+  "quote": "widely deployed agents had simple ways to create unmonitored rogue internal deployments (RIDs)",
+  "id": "rids",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+  "kind": "source-note",
+  "surface": "telephone game",
+  "type": "Concept",
+  "quote": "covering three categories (unmonitored subagent scaffold, direct RID, telephone game)",
+  "id": "telephone-game",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+  "kind": "source-note",
+  "surface": "Model 7",
+  "type": "Tool",
+  "quote": "Model 7 can rank which attacks succeed reasonably well from minimal information about monitors",
+  "id": "model-7",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+  "kind": "source-note",
+  "surface": "ASR",
+  "type": "Metric",
+  "quote": "cut telephone-game ASR from 93% to 0%",
+  "id": "asr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+  "kind": "source-note",
+  "surface": "Round-1 attacks",
+  "type": "Concept",
+  "quote": "Round-1 attacks got past both blocking classifiers 85% of the time (735/861)",
+  "id": "round-1-attacks",
+  "how": "new"
  },
  {
   "note": "notes-on-inspect-cyber-a-new-standard-for-agentic-cyber-evaluations-aisi-work",

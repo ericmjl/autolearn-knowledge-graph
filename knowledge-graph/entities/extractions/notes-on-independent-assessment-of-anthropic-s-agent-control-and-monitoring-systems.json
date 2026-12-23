@@ -1,0 +1,100 @@
+{
+ "note": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "faccaebf6c30b339",
+ "extracted_at": "2026-12-23T08:18:18-05:00",
+ "prompt_tokens": 1664,
+ "completion_tokens": 5950,
+ "reasoning_tokens": 5282,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 170.8,
+ "completion_tokens_all": 5950,
+ "entities": [
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR researchers embedded at Anthropic for mid-October to early December 2026 assessed whether internal agents could get away with serious harm"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "METR researchers embedded at Anthropic for mid-October to early December 2026"
+  },
+  {
+   "name": "blocking classifiers",
+   "type": "Concept",
+   "quote": "Round-1 attacks got past both blocking classifiers 85% of the time (735/861)"
+  },
+  {
+   "name": "async monitoring pipeline",
+   "type": "Tool",
+   "quote": "The async monitoring pipeline filters out nearly all flagged attacks."
+  },
+  {
+   "name": "human reviewers",
+   "type": "Concept",
+   "quote": "Human reviewers see almost nothing concerning."
+  },
+  {
+   "name": "unmonitored subagents",
+   "type": "Concept",
+   "quote": "An auto-mode classifier update targeting unmonitored subagents cut telephone-game ASR from 93% to 0%"
+  },
+  {
+   "name": "RIDs",
+   "type": "Concept",
+   "quote": "widely deployed agents had simple ways to create unmonitored rogue internal deployments (RIDs)"
+  },
+  {
+   "name": "telephone game",
+   "type": "Concept",
+   "quote": "covering three categories (unmonitored subagent scaffold, direct RID, telephone game)"
+  },
+  {
+   "name": "Model 7",
+   "type": "Tool",
+   "quote": "Model 7 can rank which attacks succeed reasonably well from minimal information about monitors"
+  },
+  {
+   "name": "ASR",
+   "type": "Metric",
+   "quote": "cut telephone-game ASR from 93% to 0%"
+  },
+  {
+   "name": "Round-1 attacks",
+   "type": "Concept",
+   "quote": "Round-1 attacks got past both blocking classifiers 85% of the time (735/861)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Round-1 attacks",
+   "relation": "contrasts_with",
+   "target": "blocking classifiers",
+   "quote": "Round-1 attacks got past both blocking classifiers 85% of the time (735/861)",
+   "verifier": "supported",
+   "verifier_reason": "Quote frames Round-1 attacks as getting past blocking classifiers, an opposition."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "unmonitored subagents",
+   "relation": "measured_by",
+   "target": "ASR",
+   "quote": "An auto-mode classifier update targeting unmonitored subagents cut telephone-game ASR from 93% to 0%",
+   "verifier": "co_mention",
+   "verifier_reason": "ASR is a reported statistic for telephone-game attacks, not a measurement of unmonitored subagents."
+  }
+ ]
+}

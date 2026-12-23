@@ -1,0 +1,54 @@
+{
+ "note": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1005,
+ "completion_tokens": 807,
+ "reasoning_tokens": 583,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.1,
+ "completion_tokens_all": 807,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "end-to-end red-team",
+   "relation": "proposed_by",
+   "target": "METR",
+   "verdict": "co_mention",
+   "reason": "Quote only attributes the red-team to METR; no introduction/proposal asserted."
+  },
+  {
+   "id": 1,
+   "source": "METR",
+   "relation": "uses",
+   "target": "Anthropic",
+   "verdict": "co_mention",
+   "reason": "METR assessment injects attacks into Anthropic's pipeline; no use of Anthropic asserted."
+  },
+  {
+   "id": 2,
+   "source": "false-negative gap",
+   "relation": "part_of",
+   "target": "Async monitoring",
+   "verdict": "supported",
+   "reason": "Async monitoring has its own false-negative gap, indicating the gap belongs to it."
+  },
+  {
+   "id": 3,
+   "source": "async pipeline",
+   "relation": "measured_by",
+   "target": "miss rate",
+   "verdict": "supported",
+   "reason": "Pipeline is treated as an instrument with a measurable miss rate."
+  },
+  {
+   "id": 4,
+   "source": "METR",
+   "relation": "uses",
+   "target": "end-to-end red-team",
+   "verdict": "supported",
+   "reason": "METR's end-to-end red-team is used to turn the gap into numbers."
+  }
+ ]
+}
