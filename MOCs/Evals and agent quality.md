@@ -343,6 +343,7 @@
 - [[notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources|Uncertainty-Aware Decision Making in Multimodal Large Language Models: A Survey of Sources, Signals, Calibration, and Actions]]
 - [[notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani|What Is Slice-Based Evaluation? Why Aggregate Accuracy Numbers Lie | Alpesh Nakrani]]
 - [[notes-on-human-anchored-factuality-evaluation-with-strategic-annotation|Human-Anchored Factuality Evaluation with Strategic Annotation]]
+- [[notes-on-metr-s-follow-up-to-its-ai-coding-slowdown|METR's follow-up to its AI coding slowdown…]]
 
 ## Notes
 
@@ -709,6 +710,7 @@
 - [[slice-gates-and-graduating-traces-keep-the-deployment-gate-live|Slice gates and graduating traces keep the deployment gate live]]
 - [[failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets|Failure-space signals beat confidence-only sampling for human annotation budgets]]
 - [[end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap|End-to-end red-team injection quantifies async monitoring's false-negative gap]]
+- [[pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline|PR outcomes replace stopwatch timing once AI is the baseline]]
 
 ## Open questions
 

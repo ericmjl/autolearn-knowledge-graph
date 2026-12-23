@@ -41186,6 +41186,55 @@
       "created_at": "2026-12-23T17:02:17Z",
       "updated_at": "2026-12-23T17:02:17Z",
       "path": "source-notes/notes-on-single-vs-multi-agent-architecture-framework.md"
+    },
+    {
+      "id": "raw-metr-s-follow-up-to-its-ai-coding-slowdown",
+      "type": "RawArticle",
+      "label": "METR's follow-up to its AI coding slowdown\u2026",
+      "title": "METR's follow-up to its AI coding slowdown\u2026",
+      "url": "https://deniz.in/metr-s-follow-up-to-its-ai-coding-slowdown-study-faltered-when-developers-refuse",
+      "hash_sha256": "8fa222be0003c517",
+      "fetched_at": "2026-12-23T18:02:38Z",
+      "fetch_status": "ok",
+      "domain": "deniz.in",
+      "path": "raw/metr-s-follow-up-to-its-ai-coding-slowdown.md",
+      "created_at": "2026-12-23T18:16:38Z"
+    },
+    {
+      "id": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+      "type": "SourceNote",
+      "label": "Notes on: METR's follow-up to its AI coding slowdown\u2026",
+      "title": "Notes on: METR's follow-up to its AI coding slowdown\u2026",
+      "raw": "metr-s-follow-up-to-its-ai-coding-slowdown",
+      "url": "https://deniz.in/metr-s-follow-up-to-its-ai-coding-slowdown-study-faltered-when-developers-refuse",
+      "created_at": "2026-12-23T18:03:57Z",
+      "updated_at": "2026-12-23T18:03:57Z",
+      "path": "source-notes/notes-on-metr-s-follow-up-to-its-ai-coding-slowdown.md"
+    },
+    {
+      "id": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+      "type": "EvergreenNote",
+      "label": "PR outcomes replace stopwatch timing once AI is the baseline",
+      "title": "PR outcomes replace stopwatch timing once AI is the baseline",
+      "slug": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+      "inputs": [
+        "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+        "the-unassisted-control-condition-is-the-hardest-data-point-to-collect"
+      ],
+      "provenance_urls": [
+        "https://deniz.in/metr-s-follow-up-to-its-ai-coding-slowdown-study-faltered-when-developers-refuse",
+        "https://pipelinemag.ai/posts/metr-broken-control-group-ai-coding-dependency/",
+        "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+        "https://www.anthropic.com/research/AI-assistance-coding-skills",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-23T18:13:01Z",
+      "updated_at": "2026-12-23T18:13:01Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline.md"
     }
   ],
   "edges": [
@@ -63060,6 +63109,111 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "shared-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-design-for-long-running-apps",
+      "target": "shared-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "shared-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-single-vs-multi-agent-architecture-framework",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
+      "target": "shared-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "shared-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-oversight-roles-not-shared-visibility-keep-agents-honest",
+      "target": "shared-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-verification-beats-shared-visibility-for-agent-quality",
+      "target": "shared-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+      "target": "shared-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -65178,6 +65332,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-meta-harness-end-to-end-optimization-of-model-harnesses",
       "target": "raw-meta-harness-end-to-end-optimization-of-model-harnesses"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown",
+      "target": "raw-metr-s-follow-up-to-its-ai-coding-slowdown"
     },
     {
       "type": "SUMMARIZES",
@@ -73107,6 +73266,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+      "target": "notes-on-metr-s-follow-up-to-its-ai-coding-slowdown"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "pr-outcomes-replace-stopwatch-timing-once-ai-is-the-baseline",
+      "target": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
       "target": "notes-on-pre-warm-sandboxes-openai-api"
     },
@@ -76301,111 +76470,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-      "target": "shared-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-design-for-long-running-apps",
-      "target": "shared-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-single-vs-multi-agent-architecture-framework",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-single-vs-multi-agent-architecture-framework",
-      "target": "multi-agent-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-single-vs-multi-agent-architecture-framework",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-single-vs-multi-agent-architecture-framework",
-      "target": "coordination-overhead",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-single-vs-multi-agent-architecture-framework",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-single-vs-multi-agent-architecture-framework",
-      "target": "shared-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-single-vs-multi-agent-architecture-framework",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-do-multi-agent-systems-help-an-information-bottleneck-perspective",
-      "target": "shared-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
-      "target": "shared-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "independent-oversight-roles-not-shared-visibility-keep-agents-honest",
-      "target": "shared-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "independent-verification-beats-shared-visibility-for-agent-quality",
-      "target": "shared-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
-      "target": "shared-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

@@ -188,6 +188,7 @@
 - [[notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows|Action Scaling vs. Trajectory Re-Runs: What Mid-Harness Shows]]
 - [[notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness|EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?]]
 - [[notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine|The Warm Sandbox Pool: Infrastructure Economics When Every Agent Task Gets Its Own Machine - TianPan.co]]
+- [[notes-on-metr-s-follow-up-to-its-ai-coding-slowdown|METR's follow-up to its AI coding slowdown…]]
 
 ## Notes
 
