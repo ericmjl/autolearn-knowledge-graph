@@ -1,0 +1,129 @@
+{
+ "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ea746e6c819b4992",
+ "extracted_at": "2026-12-23T00:23:01-05:00",
+ "prompt_tokens": 1464,
+ "completion_tokens": 5172,
+ "reasoning_tokens": 4407,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 384.2,
+ "completion_tokens_all": 17172,
+ "entities": [
+  {
+   "name": "deployment gate",
+   "type": "Concept",
+   "quote": "A deployment gate should read fresh slice-level scores in CI"
+  },
+  {
+   "name": "fresh slice-level scores",
+   "type": "Concept",
+   "quote": "A deployment gate should read fresh slice-level scores in CI"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "graduate production failures into the golden set"
+  },
+  {
+   "name": "risk slices",
+   "type": "Concept",
+   "quote": "The golden dataset is partitioned into explicit risk slices"
+  },
+  {
+   "name": "golden dataset",
+   "type": "Dataset",
+   "quote": "The golden dataset is partitioned into explicit risk slices"
+  },
+  {
+   "name": "frozen core",
+   "type": "Concept",
+   "quote": "The frozen core anchors regression claims"
+  },
+  {
+   "name": "fresh cohorts",
+   "type": "Concept",
+   "quote": "the fresh cohorts carry the gate"
+  },
+  {
+   "name": "trace graduation",
+   "type": "Concept",
+   "quote": "trace graduation is the queue that keeps the golden set current"
+  },
+  {
+   "name": "OpenTelemetry",
+   "type": "Tool",
+   "quote": "every execution writes an OpenTelemetry span"
+  },
+  {
+   "name": "p95 latency",
+   "type": "Metric",
+   "quote": "with p95 latency at 5,600ms"
+  },
+  {
+   "name": "Alpesh Nakrani",
+   "type": "Person",
+   "quote": "What Is Slice-Based Evaluation? Why Aggregate Accuracy Numbers Lie | Alpesh Nakrani"
+  },
+  {
+   "name": "slice-gating",
+   "type": "Method",
+   "quote": "The mechanism comes from the slice-gating source."
+  }
+ ],
+ "relations": [
+  {
+   "source": "deployment gate",
+   "relation": "depends_on",
+   "target": "fresh slice-level scores",
+   "quote": "A deployment gate should read fresh slice-level scores in CI",
+   "verifier": "supported",
+   "verifier_reason": "Gate should read fresh slice-level scores in CI, implying dependency."
+  },
+  {
+   "source": "risk slices",
+   "relation": "part_of",
+   "target": "golden dataset",
+   "quote": "The golden dataset is partitioned into explicit risk slices",
+   "verifier": "supported",
+   "verifier_reason": "Golden dataset is partitioned into explicit risk slices."
+  },
+  {
+   "source": "frozen core",
+   "relation": "contrasts_with",
+   "target": "fresh cohorts",
+   "quote": "The frozen core anchors regression claims, the fresh cohorts carry the gate",
+   "verifier": "supported",
+   "verifier_reason": "Frozen core and fresh cohorts are set against each other with distinct roles."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "deployment gate",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "A deployment gate should read fresh slice-level scores in CI and graduate production failures into the golden set",
+   "verifier": "co_mention",
+   "verifier_reason": "Gate graduates failures into golden set; not shown using it."
+  },
+  {
+   "source": "trace graduation",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "trace graduation is the queue that keeps the golden set current",
+   "verifier": "co_mention",
+   "verifier_reason": "Trace graduation keeps golden set current; no active use asserted."
+  }
+ ]
+}

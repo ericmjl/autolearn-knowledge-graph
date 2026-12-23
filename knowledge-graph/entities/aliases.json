@@ -56286,6 +56286,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "slice-based-release-gates": {
+   "name": "Slice-based release gates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "average-gates": {
+   "name": "average gates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "golden-evaluation-dataset": {
+   "name": "golden evaluation dataset",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "soren": {
+   "name": "Soren",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ironclad-telemetry": {
+   "name": "Ironclad Telemetry",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shadow-replay": {
+   "name": "shadow replay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "golden-evaluation-subset": {
+   "name": "golden evaluation subset",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deployment-gate": {
+   "name": "deployment gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fresh-slice-level-scores": {
+   "name": "fresh slice-level scores",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fresh-cohorts": {
+   "name": "fresh cohorts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trace-graduation": {
+   "name": "trace graduation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alpesh-nakrani": {
+   "name": "Alpesh Nakrani",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slice-gating": {
+   "name": "slice-gating",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -85741,6 +85819,66 @@
    "string": 0.788,
    "cosine": 0.777,
    "note": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Slice-based release gates",
+   "b": "CI/CD release gate",
+   "b_id": "ci-cd-release-gate",
+   "string": 0.762,
+   "cosine": 0.733,
+   "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "average gates",
+   "b": "coverage gate",
+   "b_id": "coverage-gate",
+   "string": 0.88,
+   "cosine": 0.709,
+   "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "golden evaluation dataset",
+   "b": "Golden dataset",
+   "b_id": "golden-dataset",
+   "string": 0.718,
+   "cosine": 0.913,
+   "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "shadow replay",
+   "b": "shadow eval",
+   "b_id": "shadow-eval",
+   "string": 0.75,
+   "cosine": 0.799,
+   "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "golden evaluation subset",
+   "b": "golden evaluation dataset",
+   "b_id": "golden-evaluation-dataset",
+   "string": 0.857,
+   "cosine": 0.875,
+   "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deployment gate",
+   "b": "deployment data",
+   "b_id": "deployment-data",
+   "string": 0.867,
+   "cosine": 0.777,
+   "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

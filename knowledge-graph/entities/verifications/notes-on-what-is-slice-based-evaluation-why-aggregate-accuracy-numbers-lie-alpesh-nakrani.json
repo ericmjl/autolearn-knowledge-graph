@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1001,
+ "completion_tokens": 979,
+ "reasoning_tokens": 781,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.9,
+ "completion_tokens_all": 979,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Slice-based release gates",
+   "relation": "uses",
+   "target": "golden evaluation dataset",
+   "verdict": "supported",
+   "reason": "Quote partitions the golden evaluation dataset into risk slices for the gates."
+  },
+  {
+   "id": 1,
+   "source": "Slice-based release gates",
+   "relation": "contrasts_with",
+   "target": "average gates",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets slice-based gates against average gates."
+  },
+  {
+   "id": 2,
+   "source": "Soren",
+   "relation": "part_of",
+   "target": "Ironclad Telemetry",
+   "verdict": "co_mention",
+   "reason": "Quote only identifies Soren as a Director at Ironclad Telemetry."
+  },
+  {
+   "id": 3,
+   "source": "shadow replay",
+   "relation": "measured_by",
+   "target": "p95 latency",
+   "verdict": "supported",
+   "reason": "Quote reports p95 latency under the shadow replay."
+  },
+  {
+   "id": 4,
+   "source": "GitHub Actions",
+   "relation": "uses",
+   "target": "golden evaluation subset",
+   "verdict": "supported",
+   "reason": "Quote wires the golden evaluation subset into GitHub Actions."
+  }
+ ]
+}

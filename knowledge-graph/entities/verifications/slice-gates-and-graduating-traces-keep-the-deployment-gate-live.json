@@ -1,0 +1,54 @@
+{
+ "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 973,
+ "completion_tokens": 724,
+ "reasoning_tokens": 520,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.1,
+ "completion_tokens_all": 724,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "deployment gate",
+   "relation": "depends_on",
+   "target": "fresh slice-level scores",
+   "verdict": "supported",
+   "reason": "Gate should read fresh slice-level scores in CI, implying dependency."
+  },
+  {
+   "id": 1,
+   "source": "deployment gate",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "co_mention",
+   "reason": "Gate graduates failures into golden set; not shown using it."
+  },
+  {
+   "id": 2,
+   "source": "risk slices",
+   "relation": "part_of",
+   "target": "golden dataset",
+   "verdict": "supported",
+   "reason": "Golden dataset is partitioned into explicit risk slices."
+  },
+  {
+   "id": 3,
+   "source": "frozen core",
+   "relation": "contrasts_with",
+   "target": "fresh cohorts",
+   "verdict": "supported",
+   "reason": "Frozen core and fresh cohorts are set against each other with distinct roles."
+  },
+  {
+   "id": 4,
+   "source": "trace graduation",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "co_mention",
+   "reason": "Trace graduation keeps golden set current; no active use asserted."
+  }
+ ]
+}

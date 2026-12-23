@@ -106791,7 +106791,7 @@
   "type": "Paper",
   "quote": "Notes on: Uncertainty-Aware Decision Making in Multimodal Large Language Models: A Survey of Sources, Signals, Calibration, and Actions",
   "id": "uncertainty-aware-decision-making-in-multimodal-large-language-models",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources",
@@ -106836,7 +106836,7 @@
   "type": "Metric",
   "quote": "Evaluation should score action quality, not accuracy alone.",
   "id": "action-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources",
@@ -106854,7 +106854,7 @@
   "type": "Concept",
   "quote": "if the action is IDK, the target is evidence sufficiency or answerability",
   "id": "idk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-uncertainty-aware-decision-making-in-multimodal-large-language-models-a-survey-of-sources",
@@ -108933,6 +108933,87 @@
   "type": "Tool",
   "quote": "attack surfaces (internal wikis, public web, agent memory, MCP tools)",
   "id": "mcp-tools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "Slice-based release gates",
+  "type": "Concept",
+  "quote": "Slice-based release gates, not average gates.",
+  "id": "slice-based-release-gates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "average gates",
+  "type": "Concept",
+  "quote": "Slice-based release gates, not average gates.",
+  "id": "average-gates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "golden evaluation dataset",
+  "type": "Dataset",
+  "quote": "Partition the golden evaluation dataset into explicit risk slices",
+  "id": "golden-evaluation-dataset",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "Soren",
+  "type": "Person",
+  "quote": "Soren, a Director of Data and ML at Ironclad Telemetry",
+  "id": "soren",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "Ironclad Telemetry",
+  "type": "Organization",
+  "quote": "Soren, a Director of Data and ML at Ironclad Telemetry",
+  "id": "ironclad-telemetry",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "shadow replay",
+  "type": "Method",
+  "quote": "under a shadow replay of 2,500 historical production requests",
+  "id": "shadow-replay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "p95 latency",
+  "type": "Metric",
+  "quote": "p95 latency reached 5600ms",
+  "id": "p95-latency",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "golden evaluation subset",
+  "type": "Dataset",
+  "quote": "Wire a fast 40-to-60 case golden evaluation subset into GitHub Actions",
+  "id": "golden-evaluation-subset",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "GitHub Actions",
+  "type": "Tool",
+  "quote": "Wire a fast 40-to-60 case golden evaluation subset into GitHub Actions",
+  "id": "github-action",
   "how": "alias"
  },
  {
@@ -129672,6 +129753,114 @@
   "how": "alias"
  },
  {
+  "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+  "kind": "evergreen",
+  "surface": "deployment gate",
+  "type": "Concept",
+  "quote": "A deployment gate should read fresh slice-level scores in CI",
+  "id": "deployment-gate",
+  "how": "new"
+ },
+ {
+  "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+  "kind": "evergreen",
+  "surface": "fresh slice-level scores",
+  "type": "Concept",
+  "quote": "A deployment gate should read fresh slice-level scores in CI",
+  "id": "fresh-slice-level-scores",
+  "how": "new"
+ },
+ {
+  "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "graduate production failures into the golden set",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+  "kind": "evergreen",
+  "surface": "risk slices",
+  "type": "Concept",
+  "quote": "The golden dataset is partitioned into explicit risk slices",
+  "id": "risk-slices",
+  "how": "alias"
+ },
+ {
+  "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+  "kind": "evergreen",
+  "surface": "golden dataset",
+  "type": "Dataset",
+  "quote": "The golden dataset is partitioned into explicit risk slices",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+  "kind": "evergreen",
+  "surface": "frozen core",
+  "type": "Concept",
+  "quote": "The frozen core anchors regression claims",
+  "id": "frozen-core",
+  "how": "alias"
+ },
+ {
+  "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+  "kind": "evergreen",
+  "surface": "fresh cohorts",
+  "type": "Concept",
+  "quote": "the fresh cohorts carry the gate",
+  "id": "fresh-cohorts",
+  "how": "new"
+ },
+ {
+  "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+  "kind": "evergreen",
+  "surface": "trace graduation",
+  "type": "Concept",
+  "quote": "trace graduation is the queue that keeps the golden set current",
+  "id": "trace-graduation",
+  "how": "new"
+ },
+ {
+  "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+  "kind": "evergreen",
+  "surface": "OpenTelemetry",
+  "type": "Tool",
+  "quote": "every execution writes an OpenTelemetry span",
+  "id": "opentelemetry",
+  "how": "alias"
+ },
+ {
+  "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+  "kind": "evergreen",
+  "surface": "p95 latency",
+  "type": "Metric",
+  "quote": "with p95 latency at 5,600ms",
+  "id": "p95-latency",
+  "how": "alias"
+ },
+ {
+  "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+  "kind": "evergreen",
+  "surface": "Alpesh Nakrani",
+  "type": "Person",
+  "quote": "What Is Slice-Based Evaluation? Why Aggregate Accuracy Numbers Lie | Alpesh Nakrani",
+  "id": "alpesh-nakrani",
+  "how": "new"
+ },
+ {
+  "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
+  "kind": "evergreen",
+  "surface": "slice-gating",
+  "type": "Method",
+  "quote": "The mechanism comes from the slice-gating source.",
+  "id": "slice-gating",
+  "how": "new"
+ },
+ {
   "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
   "kind": "evergreen",
   "surface": "Canary replay",
@@ -130101,7 +130290,7 @@
   "type": "Concept",
   "quote": "Source-aware uncertainty routing decides when an agent should answer, abstain, or escalate",
   "id": "source-aware-uncertainty-routing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
@@ -130110,7 +130299,7 @@
   "type": "Paper",
   "quote": "According to the uncertainty-aware decision-making survey, uncertainty enters an agent through distinct sources",
   "id": "uncertainty-aware-decision-making-survey",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
@@ -130119,7 +130308,7 @@
   "type": "Concept",
   "quote": "the survey evaluates behavior under uncertainty rather than confidence quality alone",
   "id": "confidence-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
@@ -130128,7 +130317,7 @@
   "type": "Concept",
   "quote": "the abstain decision becomes one node in a source-aware pipeline, not a prompt detail",
   "id": "source-aware-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
@@ -130137,7 +130326,7 @@
   "type": "Concept",
   "quote": "the abstain decision becomes one node in a source-aware pipeline, not a prompt detail",
   "id": "abstain-decision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
@@ -130146,7 +130335,7 @@
   "type": "Concept",
   "quote": "Calibration and risk control attach these actions to an explicit operating point",
   "id": "calibration-and-risk-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",
@@ -130155,7 +130344,7 @@
   "type": "Concept",
   "quote": "Calibration and risk control attach these actions to an explicit operating point",
   "id": "explicit-operating-point",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate",

@@ -1,0 +1,118 @@
+{
+ "note": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5a98369c620d0e2b",
+ "extracted_at": "2026-12-23T00:22:31-05:00",
+ "prompt_tokens": 1902,
+ "completion_tokens": 3187,
+ "reasoning_tokens": 2491,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 354.2,
+ "completion_tokens_all": 15187,
+ "entities": [
+  {
+   "name": "Slice-based release gates",
+   "type": "Concept",
+   "quote": "Slice-based release gates, not average gates."
+  },
+  {
+   "name": "average gates",
+   "type": "Concept",
+   "quote": "Slice-based release gates, not average gates."
+  },
+  {
+   "name": "golden evaluation dataset",
+   "type": "Dataset",
+   "quote": "Partition the golden evaluation dataset into explicit risk slices"
+  },
+  {
+   "name": "Soren",
+   "type": "Person",
+   "quote": "Soren, a Director of Data and ML at Ironclad Telemetry"
+  },
+  {
+   "name": "Ironclad Telemetry",
+   "type": "Organization",
+   "quote": "Soren, a Director of Data and ML at Ironclad Telemetry"
+  },
+  {
+   "name": "shadow replay",
+   "type": "Method",
+   "quote": "under a shadow replay of 2,500 historical production requests"
+  },
+  {
+   "name": "p95 latency",
+   "type": "Metric",
+   "quote": "p95 latency reached 5600ms"
+  },
+  {
+   "name": "golden evaluation subset",
+   "type": "Dataset",
+   "quote": "Wire a fast 40-to-60 case golden evaluation subset into GitHub Actions"
+  },
+  {
+   "name": "GitHub Actions",
+   "type": "Tool",
+   "quote": "Wire a fast 40-to-60 case golden evaluation subset into GitHub Actions"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Slice-based release gates",
+   "relation": "uses",
+   "target": "golden evaluation dataset",
+   "quote": "Slice-based release gates, not average gates.** Partition the golden evaluation dataset into explicit risk slices",
+   "verifier": "supported",
+   "verifier_reason": "Quote partitions the golden evaluation dataset into risk slices for the gates.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Slice-based release gates",
+   "relation": "contrasts_with",
+   "target": "average gates",
+   "quote": "Slice-based release gates, not average gates.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets slice-based gates against average gates."
+  },
+  {
+   "source": "shadow replay",
+   "relation": "measured_by",
+   "target": "p95 latency",
+   "quote": "under a shadow replay of 2,500 historical production requests: p95 latency reached 5600ms",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports p95 latency under the shadow replay."
+  },
+  {
+   "source": "GitHub Actions",
+   "relation": "uses",
+   "target": "golden evaluation subset",
+   "quote": "Wire a fast 40-to-60 case golden evaluation subset into GitHub Actions",
+   "verifier": "supported",
+   "verifier_reason": "Quote wires the golden evaluation subset into GitHub Actions.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Soren",
+   "relation": "part_of",
+   "target": "Ironclad Telemetry",
+   "quote": "Soren, a Director of Data and ML at Ironclad Telemetry",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only identifies Soren as a Director at Ironclad Telemetry."
+  }
+ ]
+}
