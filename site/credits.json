@@ -3744,6 +3744,13 @@
   "publication": "Sandbox Review",
   "date": "2026-09-21"
  },
+ "sandbox-warm-pool-sizing-for-bursty-agent-workloads": {
+  "title": "Sandbox Warm Pool Sizing for Bursty Agent Workloads",
+  "url": "https://sandboxreview.com/posts/sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+  "authors": "Tomás Echeverría",
+  "publication": "Sandbox Review",
+  "date": "2026-09-18"
+ },
  "scaling-test-time-compute-for-llm-agents": {
   "title": "Scaling Test-time Compute for LLM Agents",
   "url": "https://arxiv.org/html/2506.12928v1",
