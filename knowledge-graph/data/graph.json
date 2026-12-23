@@ -40687,6 +40687,30 @@
       "created_at": "2026-12-23T06:03:02Z",
       "updated_at": "2026-12-23T06:03:02Z",
       "path": "source-notes/notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba.md"
+    },
+    {
+      "id": "raw-five-basic-questions-about-reward-hacking-on-metr-tasks",
+      "type": "RawArticle",
+      "label": "Five Basic Questions About Reward Hacking on METR Tasks",
+      "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+      "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+      "hash_sha256": "45373b06a85fa121",
+      "fetched_at": "2026-12-23T07:02:55Z",
+      "fetch_status": "ok",
+      "domain": "metr.org",
+      "path": "raw/five-basic-questions-about-reward-hacking-on-metr-tasks.md",
+      "created_at": "2026-12-23T07:13:01Z"
+    },
+    {
+      "id": "notes-on-five-basic-questions-about-reward-hacking-on-metr-tasks",
+      "type": "SourceNote",
+      "label": "Notes on: Five Basic Questions About Reward Hacking on METR Tasks",
+      "title": "Notes on: Five Basic Questions About Reward Hacking on METR Tasks",
+      "raw": "five-basic-questions-about-reward-hacking-on-metr-tasks",
+      "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+      "created_at": "2026-12-23T07:05:15Z",
+      "updated_at": "2026-12-23T07:05:15Z",
+      "path": "source-notes/notes-on-five-basic-questions-about-reward-hacking-on-metr-tasks.md"
     }
   ],
   "edges": [
@@ -62407,6 +62431,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+      "target": "retrieval-augmented-generation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -63610,6 +63648,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
       "target": "raw-finding-widespread-cheating-on-popular-agent-benchmarks"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-five-basic-questions-about-reward-hacking-on-metr-tasks",
+      "target": "raw-five-basic-questions-about-reward-hacking-on-metr-tasks"
     },
     {
       "type": "SUMMARIZES",
@@ -75493,20 +75536,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
-      "target": "retrieval-augmented-generation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
-      "target": "retrieved-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
