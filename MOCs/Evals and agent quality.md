@@ -708,6 +708,7 @@
 - [[source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate|Source-aware uncertainty routing decides when an agent should answer, abstain, or escalate]]
 - [[slice-gates-and-graduating-traces-keep-the-deployment-gate-live|Slice gates and graduating traces keep the deployment gate live]]
 - [[failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets|Failure-space signals beat confidence-only sampling for human annotation budgets]]
+- [[end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap|End-to-end red-team injection quantifies async monitoring's false-negative gap]]
 
 ## Open questions
 

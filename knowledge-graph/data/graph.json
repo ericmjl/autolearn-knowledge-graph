@@ -40947,6 +40947,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/failure-space-signals-beat-confidence-only-sampling-for-human-annotation-budgets.md"
+    },
+    {
+      "id": "raw-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+      "type": "RawArticle",
+      "label": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+      "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "hash_sha256": "3ad1ed081a938145",
+      "fetched_at": "2026-12-23T13:02:16Z",
+      "fetch_status": "ok",
+      "domain": "metr.org",
+      "path": "raw/independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems.md",
+      "created_at": "2026-12-23T13:14:29Z"
+    },
+    {
+      "id": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+      "type": "SourceNote",
+      "label": "Notes on: Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+      "title": "Notes on: Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+      "raw": "independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "created_at": "2026-12-23T13:02:57Z",
+      "updated_at": "2026-12-23T13:02:57Z",
+      "path": "source-notes/notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems.md"
+    },
+    {
+      "id": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+      "type": "EvergreenNote",
+      "label": "End-to-end red-team injection quantifies async monitoring's false-negative gap",
+      "title": "End-to-end red-team injection quantifies async monitoring's false-negative gap",
+      "slug": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+      "inputs": [
+        "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+        "trajectory-level-evals-expose-the-misalignment-task-success-hides"
+      ],
+      "provenance_urls": [
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "https://arxiv.org/html/2512.20798v1",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/"
+      ],
+      "created_at": "2026-12-23T13:10:57Z",
+      "updated_at": "2026-12-23T13:10:57Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap.md"
     }
   ],
   "edges": [
@@ -64405,6 +64454,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems",
+      "target": "raw-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-inspect-cyber-a-new-standard-for-agentic-cyber-evaluations-aisi-work",
       "target": "raw-inspect-cyber-a-new-standard-for-agentic-cyber-evaluations-aisi-work"
     },
@@ -69814,6 +69868,16 @@
       "target": "compaction-summaries-recycle-instructions-into-trusted-state",
       "why": "A explicitly builds on B's trust-gap shape and adds a new scope: portability across models and users rather than one session.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+      "target": "notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap",
+      "target": "trajectory-level-evals-expose-the-misalignment-task-success-hides"
     },
     {
       "type": "SYNTHESIZES",
