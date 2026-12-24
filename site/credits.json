@@ -3205,6 +3205,13 @@
   "publication": "Orzed",
   "date": "2026-04-18"
  },
+ "multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval": {
+  "title": "Multi-agent LLM failure modes, and how to contain error propagation | LatentEval",
+  "url": "https://latenteval.ai/research/multi-agent-failure-modes",
+  "authors": "LatentEval",
+  "publication": "LatentEval",
+  "date": "2026-04-18"
+ },
  "multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy": {
   "title": "Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy",
   "url": "https://groundy.com/articles/multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons/",
