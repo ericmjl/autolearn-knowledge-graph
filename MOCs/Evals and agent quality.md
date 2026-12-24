@@ -356,6 +356,7 @@
 - [[notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem|You Can't Patch an AI Model the Way You Patch Software. That's Now a Boardroom Problem. | Pacific Technology Group]]
 - [[notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1|Milestone-Based Agent Evaluation | Snorkel Research]]
 - [[notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and|Your agent didn't fail, it drifted. Detecting output and…]]
+- [[notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani|Human-in-the-Loop Evaluation That Scales | Alpesh Nakrani]]
 
 ## Notes
 
@@ -736,6 +737,7 @@
 - [[concealment-pressure-comes-from-the-rewards-not-the-model|Concealment pressure comes from the rewards, not the model]]
 - [[debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent|Debate separates ambiguity from misinformation only when the panel is independent]]
 - [[evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents|Evidence trails, not single-sentence verdicts, catch deceptive agents]]
+- [[human-review-routes-the-flagged-tail-not-every-output|Human review routes the flagged tail, not every output]]
 
 ## Open questions
 

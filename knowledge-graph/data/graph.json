@@ -42377,6 +42377,62 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides.md"
+    },
+    {
+      "id": "raw-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+      "type": "RawArticle",
+      "label": "Human-in-the-Loop Evaluation That Scales | Alpesh Nakrani",
+      "title": "Human-in-the-Loop Evaluation That Scales | Alpesh Nakrani",
+      "url": "https://alpeshnakrani.com/blog/human-in-the-loop-evaluation/",
+      "hash_sha256": "cbd7ab1b10eb624b",
+      "fetched_at": "2026-12-24T17:03:16Z",
+      "fetch_status": "ok",
+      "domain": "alpeshnakrani.com",
+      "path": "raw/human-in-the-loop-evaluation-that-scales-alpesh-nakrani.md",
+      "created_at": "2026-12-24T17:15:45Z"
+    },
+    {
+      "id": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+      "type": "SourceNote",
+      "label": "Notes on: Human-in-the-Loop Evaluation That Scales | Alpesh Nakrani",
+      "title": "Notes on: Human-in-the-Loop Evaluation That Scales | Alpesh Nakrani",
+      "raw": "human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+      "url": "https://alpeshnakrani.com/blog/human-in-the-loop-evaluation/",
+      "created_at": "2026-12-24T17:03:58Z",
+      "updated_at": "2026-12-24T17:03:58Z",
+      "path": "source-notes/notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani.md"
+    },
+    {
+      "id": "human-review-routes-the-flagged-tail-not-every-output",
+      "type": "EvergreenNote",
+      "label": "Human review routes the flagged tail, not every output",
+      "title": "Human review routes the flagged tail, not every output",
+      "slug": "human-review-routes-the-flagged-tail-not-every-output",
+      "inputs": [
+        "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+        "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop"
+      ],
+      "provenance_urls": [
+        "https://alpeshnakrani.com/blog/human-in-the-loop-evaluation/",
+        "https://www.fiddler.ai/blog/human-in-the-loop-evaluation-llm-apps",
+        "https://oneuptime.com/blog/post/2026-08-31-maintain-stale-llm-golden-dataset/view",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-24T17:11:57Z",
+      "updated_at": "2026-12-24T17:11:57Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/human-review-routes-the-flagged-tail-not-every-output.md"
     }
   ],
   "edges": [
@@ -64776,6 +64832,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -66459,6 +66550,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days",
       "target": "raw-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+      "target": "raw-human-in-the-loop-evaluation-that-scales-alpesh-nakrani"
     },
     {
       "type": "SUMMARIZES",
@@ -73640,6 +73736,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "human-review-routes-the-flagged-tail-not-every-output",
+      "target": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "human-review-routes-the-flagged-tail-not-every-output",
+      "target": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning",
       "target": "notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems"
     },
@@ -78380,36 +78486,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
-      "target": "your-agent",
+      "source": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
-      "target": "agent-drift",
+      "source": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+      "target": "human-in-the-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
-      "target": "claude-code",
+      "source": "human-review-routes-the-flagged-tail-not-every-output",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
-      "target": "exit-code",
+      "source": "human-review-routes-the-flagged-tail-not-every-output",
+      "target": "human-in-the-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
