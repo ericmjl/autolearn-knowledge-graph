@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1037,
+ "completion_tokens": 682,
+ "reasoning_tokens": 460,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.3,
+ "completion_tokens_all": 682,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM Wiki pattern",
+   "relation": "proposed_by",
+   "target": "Karpathy",
+   "verdict": "supported",
+   "reason": "Quote attributes the LLM Wiki pattern to Karpathy."
+  },
+  {
+   "id": 1,
+   "source": "LLM Wiki pattern",
+   "relation": "contrasts_with",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote says the pattern replaces per-query RAG retrieval."
+  },
+  {
+   "id": 2,
+   "source": "wiki",
+   "relation": "uses",
+   "target": "git",
+   "verdict": "supported",
+   "reason": "Quote states the wiki is a git repository."
+  },
+  {
+   "id": 3,
+   "source": "wiki",
+   "relation": "uses",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote says the wiki is paired with RAG for volatile data."
+  },
+  {
+   "id": 4,
+   "source": "wiki",
+   "relation": "uses",
+   "target": "router",
+   "verdict": "supported",
+   "reason": "Quote says the wiki is paired with a router."
+  },
+  {
+   "id": 5,
+   "source": "wiki",
+   "relation": "uses",
+   "target": "local search tool",
+   "verdict": "supported",
+   "reason": "Quote adds a local search tool over the wiki pages."
+  }
+ ]
+}

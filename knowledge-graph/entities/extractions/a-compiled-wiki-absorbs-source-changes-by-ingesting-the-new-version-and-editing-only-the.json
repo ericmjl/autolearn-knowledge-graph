@@ -1,0 +1,101 @@
+{
+ "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6c3e242297f57d5e",
+ "extracted_at": "2026-12-23T20:18:08-05:00",
+ "prompt_tokens": 1512,
+ "completion_tokens": 5090,
+ "reasoning_tokens": 4535,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 114.3,
+ "completion_tokens_all": 5090,
+ "entities": [
+  {
+   "name": "compiled wiki",
+   "type": "Concept",
+   "quote": "A compiled wiki absorbs source changes one at a time"
+  },
+  {
+   "name": "per-query retrieval",
+   "type": "Concept",
+   "quote": "compiled wiki trades per-query retrieval for persistent knowledge"
+  },
+  {
+   "name": "ingest",
+   "type": "Method",
+   "quote": "ingest one source, write the log entry, commit, and re-run lint after the batch"
+  },
+  {
+   "name": "router",
+   "type": "Method",
+   "quote": "keep a router that sends stable queries to the wiki and volatile ones to RAG"
+  },
+  {
+   "name": "git",
+   "type": "Tool",
+   "quote": "every ingest is committed to git so a bad ingest reverts with one command"
+  },
+  {
+   "name": "Claude Opus",
+   "type": "Tool",
+   "quote": "with Claude Opus"
+  },
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "volatile ones to RAG"
+  },
+  {
+   "name": "local search tool",
+   "type": "Tool",
+   "quote": "add a local search tool over the wiki pages"
+  },
+  {
+   "name": "Karpathy",
+   "type": "Person",
+   "quote": "the mechanics from the Karpathy source supply the how"
+  }
+ ],
+ "relations": [
+  {
+   "source": "compiled wiki",
+   "relation": "contrasts_with",
+   "target": "per-query retrieval",
+   "quote": "compiled wiki trades per-query retrieval for persistent knowledge",
+   "verifier": "supported",
+   "verifier_reason": "Quote says compiled wiki trades per-query retrieval for persistent knowledge."
+  },
+  {
+   "source": "ingest",
+   "relation": "uses",
+   "target": "Claude Opus",
+   "quote": "ingest cheap (2 to 3 minutes and about $0.15 to $0.30 per 10-page specification with Claude Opus)",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes ingest cost per specification with Claude Opus.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "router",
+   "relation": "uses",
+   "target": "RAG",
+   "quote": "keep a router that sends stable queries to the wiki and volatile ones to RAG",
+   "verifier": "supported",
+   "verifier_reason": "Quote says router sends volatile queries to RAG.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

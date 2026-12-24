@@ -1,0 +1,119 @@
+{
+ "note": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "23db86d732d9dc1f",
+ "extracted_at": "2026-12-23T20:17:48-05:00",
+ "prompt_tokens": 1810,
+ "completion_tokens": 4079,
+ "reasoning_tokens": 3315,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 93.7,
+ "completion_tokens_all": 4079,
+ "entities": [
+  {
+   "name": "Karpathy",
+   "type": "Person",
+   "quote": "The source walks through the LLM Wiki pattern (Karpathy) as a compiled-knowledge architecture that replaces per-query RAG retrieval."
+  },
+  {
+   "name": "LLM Wiki pattern",
+   "type": "Concept",
+   "quote": "The source walks through the LLM Wiki pattern (Karpathy) as a compiled-knowledge architecture that replaces per-query RAG retrieval."
+  },
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "The source walks through the LLM Wiki pattern (Karpathy) as a compiled-knowledge architecture that replaces per-query RAG retrieval."
+  },
+  {
+   "name": "wiki",
+   "type": "Concept",
+   "quote": "A compiled wiki is structured raw/immutable sources, an interlinked wiki folder (concept, entity, and source-summary pages plus index.md and log.md), and a schema file that defines page structure and workflows."
+  },
+  {
+   "name": "git",
+   "type": "Tool",
+   "quote": "The wiki is a git repository with a commit after each ingest."
+  },
+  {
+   "name": "router",
+   "type": "Method",
+   "quote": "the wiki is paired with a router that sends stable queries to the wiki and volatile ones to RAG."
+  },
+  {
+   "name": "local search tool",
+   "type": "Tool",
+   "quote": "past that, add a local search tool over the wiki pages so the LLM can find affected pages without reading the whole index."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM Wiki pattern",
+   "relation": "proposed_by",
+   "target": "Karpathy",
+   "quote": "The source walks through the LLM Wiki pattern (Karpathy) as a compiled-knowledge architecture that replaces per-query RAG retrieval.",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the LLM Wiki pattern to Karpathy."
+  },
+  {
+   "source": "LLM Wiki pattern",
+   "relation": "contrasts_with",
+   "target": "RAG",
+   "quote": "The source walks through the LLM Wiki pattern (Karpathy) as a compiled-knowledge architecture that replaces per-query RAG retrieval.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the pattern replaces per-query RAG retrieval."
+  },
+  {
+   "source": "wiki",
+   "relation": "uses",
+   "target": "git",
+   "quote": "The wiki is a git repository with a commit after each ingest.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the wiki is a git repository.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "wiki",
+   "relation": "uses",
+   "target": "RAG",
+   "quote": "The hybrid pattern pairs the wiki with RAG for volatile data.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the wiki is paired with RAG for volatile data.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "wiki",
+   "relation": "uses",
+   "target": "router",
+   "quote": "the wiki is paired with a router that sends stable queries to the wiki and volatile ones to RAG.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the wiki is paired with a router.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "wiki",
+   "relation": "uses",
+   "target": "local search tool",
+   "quote": "past that, add a local search tool over the wiki pages so the LLM can find affected pages without reading the whole index.",
+   "verifier": "supported",
+   "verifier_reason": "Quote adds a local search tool over the wiki pages.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

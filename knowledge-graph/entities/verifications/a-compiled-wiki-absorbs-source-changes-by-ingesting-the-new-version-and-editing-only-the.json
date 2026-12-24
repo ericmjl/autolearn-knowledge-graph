@@ -1,0 +1,38 @@
+{
+ "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 924,
+ "completion_tokens": 379,
+ "reasoning_tokens": 260,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.6,
+ "completion_tokens_all": 379,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compiled wiki",
+   "relation": "contrasts_with",
+   "target": "per-query retrieval",
+   "verdict": "supported",
+   "reason": "Quote says compiled wiki trades per-query retrieval for persistent knowledge."
+  },
+  {
+   "id": 1,
+   "source": "ingest",
+   "relation": "uses",
+   "target": "Claude Opus",
+   "verdict": "supported",
+   "reason": "Quote describes ingest cost per specification with Claude Opus."
+  },
+  {
+   "id": 2,
+   "source": "router",
+   "relation": "uses",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote says router sends volatile queries to RAG."
+  }
+ ]
+}

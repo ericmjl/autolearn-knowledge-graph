@@ -57740,6 +57740,12 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "local-search-tool": {
+   "name": "local search tool",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -88235,6 +88241,16 @@
    "string": 0.882,
    "cosine": 0.799,
    "note": "notes-on-quality-monitoring-drift-detection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "local search tool",
+   "b": "Tool Search Tool",
+   "b_id": "tool-search-tool",
+   "string": 0.848,
+   "cosine": 0.833,
+   "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

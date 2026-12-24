@@ -819,6 +819,87 @@
   "how": "alias"
  },
  {
+  "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+  "kind": "evergreen",
+  "surface": "compiled wiki",
+  "type": "Concept",
+  "quote": "A compiled wiki absorbs source changes one at a time",
+  "id": "compiled-wiki",
+  "how": "alias"
+ },
+ {
+  "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+  "kind": "evergreen",
+  "surface": "per-query retrieval",
+  "type": "Concept",
+  "quote": "compiled wiki trades per-query retrieval for persistent knowledge",
+  "id": "per-query-retrieval",
+  "how": "alias"
+ },
+ {
+  "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+  "kind": "evergreen",
+  "surface": "ingest",
+  "type": "Method",
+  "quote": "ingest one source, write the log entry, commit, and re-run lint after the batch",
+  "id": "ingest",
+  "how": "alias"
+ },
+ {
+  "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+  "kind": "evergreen",
+  "surface": "router",
+  "type": "Method",
+  "quote": "keep a router that sends stable queries to the wiki and volatile ones to RAG",
+  "id": "router",
+  "how": "alias"
+ },
+ {
+  "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+  "kind": "evergreen",
+  "surface": "git",
+  "type": "Tool",
+  "quote": "every ingest is committed to git so a bad ingest reverts with one command",
+  "id": "git",
+  "how": "alias"
+ },
+ {
+  "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+  "kind": "evergreen",
+  "surface": "Claude Opus",
+  "type": "Tool",
+  "quote": "with Claude Opus",
+  "id": "claude-opus",
+  "how": "alias"
+ },
+ {
+  "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+  "kind": "evergreen",
+  "surface": "RAG",
+  "type": "Method",
+  "quote": "volatile ones to RAG",
+  "id": "rag",
+  "how": "alias"
+ },
+ {
+  "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+  "kind": "evergreen",
+  "surface": "local search tool",
+  "type": "Tool",
+  "quote": "add a local search tool over the wiki pages",
+  "id": "local-search-tool",
+  "how": "new"
+ },
+ {
+  "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+  "kind": "evergreen",
+  "surface": "Karpathy",
+  "type": "Person",
+  "quote": "the mechanics from the Karpathy source supply the how",
+  "id": "karpathy",
+  "how": "alias"
+ },
+ {
   "note": "a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise",
   "kind": "evergreen",
   "surface": "compiled wiki",
@@ -21444,7 +21525,7 @@
   "type": "Concept",
   "quote": "turning quality monitoring into a statistical gate",
   "id": "statistical-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
@@ -21453,7 +21534,7 @@
   "type": "Concept",
   "quote": "input shift gets a KS test on input feature distributions",
   "id": "input-shift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
@@ -21462,7 +21543,7 @@
   "type": "Concept",
   "quote": "label shift gets periodic re-benchmarking against reference questions with updatable answers",
   "id": "label-shift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
@@ -21480,7 +21561,7 @@
   "type": "Concept",
   "quote": "feedback loop degradation gets diversity tracking alongside quality",
   "id": "feedback-loop-degradation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
@@ -21498,7 +21579,7 @@
   "type": "Method",
   "quote": "label shift gets periodic re-benchmarking against reference questions with updatable answers",
   "id": "periodic-re-benchmarking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
@@ -21507,7 +21588,7 @@
   "type": "Method",
   "quote": "regression gets sliced A/B tests with one-sided Mann-Whitney tests per slice",
   "id": "sliced-a-b-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
@@ -21516,7 +21597,7 @@
   "type": "Method",
   "quote": "regression gets sliced A/B tests with one-sided Mann-Whitney tests per slice",
   "id": "one-sided-mann-whitney-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
@@ -21525,7 +21606,7 @@
   "type": "Method",
   "quote": "feedback loop degradation gets diversity tracking alongside quality",
   "id": "diversity-tracking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
@@ -21534,7 +21615,7 @@
   "type": "Concept",
   "quote": "turning quality monitoring into a statistical gate",
   "id": "quality-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
@@ -77004,6 +77085,69 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+  "kind": "source-note",
+  "surface": "Karpathy",
+  "type": "Person",
+  "quote": "The source walks through the LLM Wiki pattern (Karpathy) as a compiled-knowledge architecture that replaces per-query RAG retrieval.",
+  "id": "karpathy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+  "kind": "source-note",
+  "surface": "LLM Wiki pattern",
+  "type": "Concept",
+  "quote": "The source walks through the LLM Wiki pattern (Karpathy) as a compiled-knowledge architecture that replaces per-query RAG retrieval.",
+  "id": "llm-wiki",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+  "kind": "source-note",
+  "surface": "RAG",
+  "type": "Method",
+  "quote": "The source walks through the LLM Wiki pattern (Karpathy) as a compiled-knowledge architecture that replaces per-query RAG retrieval.",
+  "id": "rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+  "kind": "source-note",
+  "surface": "wiki",
+  "type": "Concept",
+  "quote": "A compiled wiki is structured raw/immutable sources, an interlinked wiki folder (concept, entity, and source-summary pages plus index.md and log.md), and a schema file that defines page structure and workflows.",
+  "id": "wiki",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+  "kind": "source-note",
+  "surface": "git",
+  "type": "Tool",
+  "quote": "The wiki is a git repository with a commit after each ingest.",
+  "id": "git",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+  "kind": "source-note",
+  "surface": "router",
+  "type": "Method",
+  "quote": "the wiki is paired with a router that sends stable queries to the wiki and volatile ones to RAG.",
+  "id": "router",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+  "kind": "source-note",
+  "surface": "local search tool",
+  "type": "Tool",
+  "quote": "past that, add a local search tool over the wiki pages so the LLM can find affected pages without reading the whole index.",
+  "id": "local-search-tool",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
   "kind": "source-note",
   "surface": "HarmBench's fine-tuned LLaMA-2 13B",
@@ -93273,7 +93417,7 @@
   "type": "Method",
   "quote": "A/B testing with one-sided Mann-Whitney tests detects regressions in the new model",
   "id": "mann-whitney-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quality-monitoring-drift-detection",
@@ -93282,7 +93426,7 @@
   "type": "Method",
   "quote": "sliced evaluation partitions traffic by query type, language, or complexity and tests each slice independently",
   "id": "sliced-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quality-monitoring-drift-detection",
@@ -93309,7 +93453,7 @@
   "type": "Concept",
   "quote": "a static gold-standard baseline from known high-quality periods catches catastrophic regressions",
   "id": "static-gold-standard-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges",
