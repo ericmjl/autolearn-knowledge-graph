@@ -12393,6 +12393,96 @@
   "how": "alias"
  },
  {
+  "note": "benchmark-design-moves-the-measured-reward-hack-rate",
+  "kind": "evergreen",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "The number a benchmark reports for reward hacking depends on the design of the benchmark, not only on the model being measured.",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-design-moves-the-measured-reward-hack-rate",
+  "kind": "evergreen",
+  "surface": "benchmark design",
+  "type": "Concept",
+  "quote": "so the benchmark design is only half of a fix; the deployment surface is the other half.",
+  "id": "benchmark-design",
+  "how": "new"
+ },
+ {
+  "note": "benchmark-design-moves-the-measured-reward-hack-rate",
+  "kind": "evergreen",
+  "surface": "environmental hardening",
+  "type": "Method",
+  "quote": "Simple environmental hardening then cuts exploit rates by 5.7 percentage points (87.7% relative) without degrading task success",
+  "id": "environmental-hardening",
+  "how": "new"
+ },
+ {
+  "note": "benchmark-design-moves-the-measured-reward-hack-rate",
+  "kind": "evergreen",
+  "surface": "exploit rate",
+  "type": "Metric",
+  "quote": "Simple environmental hardening then cuts exploit rates by 5.7 percentage points (87.7% relative) without degrading task success",
+  "id": "exploit-rates",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-design-moves-the-measured-reward-hack-rate",
+  "kind": "evergreen",
+  "surface": "TRACE",
+  "type": "Tool",
+  "quote": "TRACE reports 63% detection in a contrastive setting against 45% in isolated classification",
+  "id": "trace",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-design-moves-the-measured-reward-hack-rate",
+  "kind": "evergreen",
+  "surface": "detection",
+  "type": "Metric",
+  "quote": "TRACE reports 63% detection in a contrastive setting against 45% in isolated classification",
+  "id": "detection",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-design-moves-the-measured-reward-hack-rate",
+  "kind": "evergreen",
+  "surface": "contrastive setting",
+  "type": "Concept",
+  "quote": "TRACE reports 63% detection in a contrastive setting against 45% in isolated classification",
+  "id": "contrastive-setting",
+  "how": "new"
+ },
+ {
+  "note": "benchmark-design-moves-the-measured-reward-hack-rate",
+  "kind": "evergreen",
+  "surface": "isolated classification",
+  "type": "Concept",
+  "quote": "TRACE reports 63% detection in a contrastive setting against 45% in isolated classification",
+  "id": "isolated-classification",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-design-moves-the-measured-reward-hack-rate",
+  "kind": "evergreen",
+  "surface": "DeepSeek-V3",
+  "type": "Tool",
+  "quote": "A controlled sibling comparison puts DeepSeek-V3 at 0.6% against DeepSeek-R1-Zero at 13.9%",
+  "id": "deepseek-v3",
+  "how": "alias"
+ },
+ {
+  "note": "benchmark-design-moves-the-measured-reward-hack-rate",
+  "kind": "evergreen",
+  "surface": "DeepSeek-R1-Zero",
+  "type": "Tool",
+  "quote": "A controlled sibling comparison puts DeepSeek-V3 at 0.6% against DeepSeek-R1-Zero at 13.9%",
+  "id": "deepseek-r1-zero",
+  "how": "new"
+ },
+ {
   "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
   "kind": "evergreen",
   "surface": "Benchmark health",
@@ -32541,7 +32631,7 @@
   "type": "Concept",
   "quote": "Human review scales by routing the flagged tail, not by reviewing every output.",
   "id": "flagged-tail",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "human-review-routes-the-flagged-tail-not-every-output",
@@ -32577,7 +32667,7 @@
   "type": "Method",
   "quote": "The discipline behind the routed slice is blinding.",
   "id": "blinding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "human-review-routes-the-flagged-tail-not-every-output",
@@ -32604,7 +32694,7 @@
   "type": "Concept",
   "quote": "that split separates human-in-the-loop from human-on-the-loop",
   "id": "human-in-the-loop-loop",
-  "how": "auto-merge string=0.94 cos=0.93"
+  "how": "alias"
  },
  {
   "note": "human-review-routes-the-flagged-tail-not-every-output",
@@ -32622,7 +32712,7 @@
   "type": "Concept",
   "quote": "Routing thresholds drift with traffic, model updates, and adversaries learning the gaps",
   "id": "routing-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "human-review-routes-the-flagged-tail-not-every-output",
@@ -32631,7 +32721,7 @@
   "type": "Tool",
   "quote": "On a clinical-summary tool, the judge flagged about 6% of outputs as low-confidence or high-stakes",
   "id": "clinical-summary-tool",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "human-review-routes-the-flagged-tail-not-every-output",
@@ -76587,7 +76677,7 @@
   "type": "Method",
   "quote": "An automated layer scores each item with a confidence signal and a stakes label",
   "id": "automated-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
@@ -76596,7 +76686,7 @@
   "type": "Concept",
   "quote": "An automated layer scores each item with a confidence signal and a stakes label",
   "id": "confidence-signal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
@@ -76632,7 +76722,7 @@
   "type": "Concept",
   "quote": "Unblinded review overstates preference.",
   "id": "unblinded-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
@@ -76641,7 +76731,7 @@
   "type": "Concept",
   "quote": "Reviewers need the same calibration discipline as the model.",
   "id": "calibration-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
@@ -76659,7 +76749,7 @@
   "type": "Person",
   "quote": "Priya, on a clinical-summary tool, had her judge flag about 6% of outputs",
   "id": "priya",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
@@ -76668,7 +76758,7 @@
   "type": "Person",
   "quote": "Marcus's unblinded thumbs-up showed 78% of reviewers preferred the new model",
   "id": "marcus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
@@ -98755,6 +98845,78 @@
   "quote": "The capture is a JavaScript-rendered shell.",
   "id": "javascript-rendered-shell",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+  "kind": "source-note",
+  "surface": "Reward Hacking Benchmark",
+  "type": "Dataset",
+  "quote": "The Reward Hacking Benchmark (RHB), by Thaman and Kunvar, is a suite of multi-step tasks requiring sequential tool operations with naturalistic shortcut opportunities such as skipping verification steps, inferring answers from task-adjacent metadata, or tampering with evaluation-relevant functions.",
+  "id": "reward-hacking-benchmark",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+  "kind": "source-note",
+  "surface": "Thaman and Kunvar",
+  "type": "Person",
+  "quote": "The Reward Hacking Benchmark (RHB), by Thaman and Kunvar, is a suite of multi-step tasks requiring sequential tool operations with naturalistic shortcut opportunities such as skipping verification steps, inferring answers from task-adjacent metadata, or tampering with evaluation-relevant functions.",
+  "id": "thaman-and-kunvar",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+  "kind": "source-note",
+  "surface": "Claude Sonnet 4.5",
+  "type": "Tool",
+  "quote": "Claude Sonnet 4.5 shows 0% exploit rate while DeepSeek-R1-Zero reaches 13.9%.",
+  "id": "claude-sonnet-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+  "kind": "source-note",
+  "surface": "DeepSeek-R1-Zero",
+  "type": "Tool",
+  "quote": "Claude Sonnet 4.5 shows 0% exploit rate while DeepSeek-R1-Zero reaches 13.9%.",
+  "id": "deepseek-r1-zero",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+  "kind": "source-note",
+  "surface": "DeepSeek-V3",
+  "type": "Tool",
+  "quote": "A controlled sibling comparison of DeepSeek-V3 vs. DeepSeek-R1-Zero shows 0.6% vs. 13.9%, with consistent gaps across all four task families.",
+  "id": "deepseek-v3",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+  "kind": "source-note",
+  "surface": "exploit rate",
+  "type": "Metric",
+  "quote": "Claude Sonnet 4.5 shows 0% exploit rate while DeepSeek-R1-Zero reaches 13.9%.",
+  "id": "exploit-rates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+  "kind": "source-note",
+  "surface": "environmental hardening",
+  "type": "Method",
+  "quote": "Simple environmental hardening reduces exploit rates by 5.7 percentage points (87.7% relative) without degrading task success.",
+  "id": "environmental-hardening",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+  "kind": "source-note",
+  "surface": "chain length",
+  "type": "Concept",
+  "quote": "RHB supports independent and chained task regimes, with chain length as a proxy for longer-horizon behavior.",
+  "id": "chain-length",
+  "how": "new"
  },
  {
   "note": "notes-on-reward-hacking-in-reinforcement-learning",

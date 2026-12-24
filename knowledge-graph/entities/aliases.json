@@ -3480,7 +3480,9 @@
   "exploit-rates": {
    "name": "exploit rates",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "exploit rate"
+   ],
    "status": "auto"
   },
   "verification-trap": {
@@ -58928,6 +58930,42 @@
    "type": "Person",
    "aliases": [],
    "status": "auto"
+  },
+  "benchmark-design": {
+   "name": "benchmark design",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "environmental-hardening": {
+   "name": "environmental hardening",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contrastive-setting": {
+   "name": "contrastive setting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deepseek-r1-zero": {
+   "name": "DeepSeek-R1-Zero",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thaman-and-kunvar": {
+   "name": "Thaman and Kunvar",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chain-length": {
+   "name": "chain length",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -90223,6 +90261,26 @@
    "string": 0.957,
    "cosine": 0.849,
    "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "contrastive setting",
+   "b": "contrastive setup",
+   "b_id": "contrastive-setup",
+   "string": 0.833,
+   "cosine": 0.873,
+   "note": "benchmark-design-moves-the-measured-reward-hack-rate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "DeepSeek-R1-Zero",
+   "b": "DeepSeek-R1",
+   "b_id": "deepseek-r1",
+   "string": 0.815,
+   "cosine": 0.947,
+   "note": "benchmark-design-moves-the-measured-reward-hack-rate",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

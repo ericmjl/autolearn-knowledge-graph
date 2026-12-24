@@ -1,0 +1,46 @@
+{
+ "note": "benchmark-design-moves-the-measured-reward-hack-rate",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 988,
+ "completion_tokens": 630,
+ "reasoning_tokens": 463,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.2,
+ "completion_tokens_all": 630,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "environmental hardening",
+   "relation": "measured_by",
+   "target": "exploit rate",
+   "verdict": "co_mention",
+   "reason": "Quote reports exploit-rate reduction, not measurement on a benchmark."
+  },
+  {
+   "id": 1,
+   "source": "TRACE",
+   "relation": "measured_by",
+   "target": "detection",
+   "verdict": "co_mention",
+   "reason": "Detection is a reported metric, not a benchmark/dataset."
+  },
+  {
+   "id": 2,
+   "source": "contrastive setting",
+   "relation": "contrasts_with",
+   "target": "isolated classification",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts contrastive setting against isolated classification."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek-V3",
+   "relation": "contrasts_with",
+   "target": "DeepSeek-R1-Zero",
+   "verdict": "supported",
+   "reason": "Quote explicitly compares DeepSeek-V3 against DeepSeek-R1-Zero."
+  }
+ ]
+}
