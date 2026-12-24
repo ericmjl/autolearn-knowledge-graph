@@ -1,0 +1,152 @@
+{
+ "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e40a287119847137",
+ "extracted_at": "2026-12-24T12:26:40-05:00",
+ "prompt_tokens": 1656,
+ "completion_tokens": 7039,
+ "reasoning_tokens": 5902,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 564.6,
+ "completion_tokens_all": 19039,
+ "entities": [
+  {
+   "name": "human-in-the-loop evaluation",
+   "type": "Concept",
+   "quote": "Alpesh Nakrani argues that human-in-the-loop evaluation scales only when people review the flagged tail, not every output."
+  },
+  {
+   "name": "automated layer",
+   "type": "Method",
+   "quote": "An automated layer scores each item with a confidence signal and a stakes label"
+  },
+  {
+   "name": "confidence signal",
+   "type": "Concept",
+   "quote": "An automated layer scores each item with a confidence signal and a stakes label"
+  },
+  {
+   "name": "inter-rater agreement",
+   "type": "Concept",
+   "quote": "chance-corrected inter-rater agreement (Cohen's kappa, Krippendorff's alpha)"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "chance-corrected inter-rater agreement (Cohen's kappa, Krippendorff's alpha)"
+  },
+  {
+   "name": "Krippendorff's alpha",
+   "type": "Metric",
+   "quote": "chance-corrected inter-rater agreement (Cohen's kappa, Krippendorff's alpha)"
+  },
+  {
+   "name": "unblinded review",
+   "type": "Concept",
+   "quote": "Unblinded review overstates preference."
+  },
+  {
+   "name": "calibration discipline",
+   "type": "Concept",
+   "quote": "Reviewers need the same calibration discipline as the model."
+  },
+  {
+   "name": "automation bias",
+   "type": "Concept",
+   "quote": "automation bias turns a tired reviewer into a rubber stamp"
+  },
+  {
+   "name": "Priya",
+   "type": "Person",
+   "quote": "Priya, on a clinical-summary tool, had her judge flag about 6% of outputs"
+  },
+  {
+   "name": "Marcus",
+   "type": "Person",
+   "quote": "Marcus's unblinded thumbs-up showed 78% of reviewers preferred the new model"
+  },
+  {
+   "name": "clinical-summary tool",
+   "type": "Tool",
+   "quote": "Priya, on a clinical-summary tool, had her judge flag about 6% of outputs"
+  }
+ ],
+ "relations": [
+  {
+   "source": "automated layer",
+   "relation": "uses",
+   "target": "confidence signal",
+   "quote": "An automated layer scores each item with a confidence signal and a stakes label",
+   "verifier": "supported",
+   "verifier_reason": "Automated layer scores each item with a confidence signal.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "inter-rater agreement",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "chance-corrected inter-rater agreement (Cohen's kappa, Krippendorff's alpha)",
+   "verifier": "supported",
+   "verifier_reason": "Cohen's kappa is named as a measure of chance-corrected inter-rater agreement."
+  },
+  {
+   "source": "inter-rater agreement",
+   "relation": "measured_by",
+   "target": "Krippendorff's alpha",
+   "quote": "chance-corrected inter-rater agreement (Cohen's kappa, Krippendorff's alpha)",
+   "verifier": "supported",
+   "verifier_reason": "Krippendorff's alpha is named as a measure of chance-corrected inter-rater agreement."
+  },
+  {
+   "source": "calibration discipline",
+   "relation": "contrasts_with",
+   "target": "automation bias",
+   "quote": "Reviewers need the same calibration discipline as the model. Seed gold cases into the queue, re-blind monthly, and cap daily load and rotate the panel; automation bias turns a tired reviewer into a rubber stamp.",
+   "verifier": "supported",
+   "verifier_reason": "Calibration discipline is needed while automation bias is described as harmful."
+  },
+  {
+   "source": "Priya",
+   "relation": "uses",
+   "target": "clinical-summary tool",
+   "quote": "Priya, on a clinical-summary tool, had her judge flag about 6% of outputs; routing that 6% to two clinicians caught 91% of the errors her old random-sample QA had been missing.",
+   "verifier": "supported",
+   "verifier_reason": "Priya is described as on a clinical-summary tool.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Marcus",
+    "relation": "uses",
+    "target": "unblinded review",
+    "quote": "Marcus's unblinded thumbs-up showed 78% of reviewers preferred the new model; the same comparison blinded fell to 51%, a coin flip."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "human-in-the-loop evaluation",
+   "relation": "uses",
+   "target": "automated layer",
+   "quote": "Alpesh Nakrani argues that human-in-the-loop evaluation scales only when people review the flagged tail, not every output. An automated layer scores each item with a confidence signal and a stakes label",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear, but quote does not explicitly say human-in-the-loop uses the automated layer."
+  }
+ ]
+}

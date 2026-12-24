@@ -1,0 +1,38 @@
+{
+ "note": "human-review-routes-the-flagged-tail-not-every-output",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 966,
+ "completion_tokens": 504,
+ "reasoning_tokens": 363,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.7,
+ "completion_tokens_all": 504,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Human review",
+   "relation": "uses",
+   "target": "flagged tail",
+   "verdict": "supported",
+   "reason": "Quote says human review scales by routing the flagged tail."
+  },
+  {
+   "id": 1,
+   "source": "human-in-the-loop",
+   "relation": "contrasts_with",
+   "target": "human-on-the-loop",
+   "verdict": "supported",
+   "reason": "Quote explicitly separates human-in-the-loop from human-on-the-loop."
+  },
+  {
+   "id": 2,
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "Krippendorff's alpha",
+   "verdict": "supported",
+   "reason": "Quote presents Cohen's kappa and Krippendorff's alpha as alternatives with \"or\"."
+  }
+ ]
+}

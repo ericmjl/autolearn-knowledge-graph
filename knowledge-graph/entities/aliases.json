@@ -7980,7 +7980,8 @@
    "aliases": [
     "human in the loop",
     "human-in-the-loop",
-    "Human-in-the-loop"
+    "Human-in-the-loop",
+    "human-on-the-loop"
    ],
    "status": "auto"
   },
@@ -58867,6 +58868,66 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "flagged-tail": {
+   "name": "flagged tail",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blinding": {
+   "name": "blinding",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "routing-thresholds": {
+   "name": "routing thresholds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clinical-summary-tool": {
+   "name": "clinical-summary tool",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-layer": {
+   "name": "automated layer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confidence-signal": {
+   "name": "confidence signal",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unblinded-review": {
+   "name": "unblinded review",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-discipline": {
+   "name": "calibration discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "priya": {
+   "name": "Priya",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "marcus": {
+   "name": "Marcus",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -90092,6 +90153,76 @@
    "string": 0.824,
    "cosine": 0.764,
    "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flagged tail",
+   "b": "flagged traces",
+   "b_id": "flagged-traces",
+   "string": 0.8,
+   "cosine": 0.821,
+   "note": "human-review-routes-the-flagged-tail-not-every-output",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "blinding",
+   "b": "Binding",
+   "b_id": "binding",
+   "string": 0.933,
+   "cosine": 0.677,
+   "note": "human-review-routes-the-flagged-tail-not-every-output",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "routing thresholds",
+   "b": "threshold drift",
+   "b_id": "threshold-drift",
+   "string": 0.75,
+   "cosine": 0.795,
+   "note": "human-review-routes-the-flagged-tail-not-every-output",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "automated layer",
+   "b": "automated labels",
+   "b_id": "automated-labels",
+   "string": 0.867,
+   "cosine": 0.828,
+   "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "confidence signal",
+   "b": "Confidence Intervals",
+   "b_id": "confidence-intervals",
+   "string": 0.833,
+   "cosine": 0.812,
+   "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "unblinded review",
+   "b": "blind review",
+   "b_id": "blind-review",
+   "string": 0.857,
+   "cosine": 0.826,
+   "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibration discipline",
+   "b": "recalibration discipline",
+   "b_id": "recalibration-discipline",
+   "string": 0.957,
+   "cosine": 0.849,
+   "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

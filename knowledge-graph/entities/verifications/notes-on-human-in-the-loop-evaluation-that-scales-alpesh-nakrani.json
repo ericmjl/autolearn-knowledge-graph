@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1136,
+ "completion_tokens": 1400,
+ "reasoning_tokens": 1141,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 52.5,
+ "completion_tokens_all": 1400,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "human-in-the-loop evaluation",
+   "relation": "uses",
+   "target": "automated layer",
+   "verdict": "co_mention",
+   "reason": "Both appear, but quote does not explicitly say human-in-the-loop uses the automated layer."
+  },
+  {
+   "id": 1,
+   "source": "automated layer",
+   "relation": "uses",
+   "target": "confidence signal",
+   "verdict": "supported",
+   "reason": "Automated layer scores each item with a confidence signal."
+  },
+  {
+   "id": 2,
+   "source": "inter-rater agreement",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Cohen's kappa is named as a measure of chance-corrected inter-rater agreement."
+  },
+  {
+   "id": 3,
+   "source": "inter-rater agreement",
+   "relation": "measured_by",
+   "target": "Krippendorff's alpha",
+   "verdict": "supported",
+   "reason": "Krippendorff's alpha is named as a measure of chance-corrected inter-rater agreement."
+  },
+  {
+   "id": 4,
+   "source": "calibration discipline",
+   "relation": "contrasts_with",
+   "target": "automation bias",
+   "verdict": "supported",
+   "reason": "Calibration discipline is needed while automation bias is described as harmful."
+  },
+  {
+   "id": 5,
+   "source": "Priya",
+   "relation": "uses",
+   "target": "clinical-summary tool",
+   "verdict": "supported",
+   "reason": "Priya is described as on a clinical-summary tool."
+  }
+ ]
+}

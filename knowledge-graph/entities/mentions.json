@@ -33,7 +33,7 @@
   "type": "Method",
   "quote": "The abort checklist runs drift score over threshold",
   "id": "abort-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
@@ -42,7 +42,7 @@
   "type": "Metric",
   "quote": "The abort checklist runs drift score over threshold",
   "id": "drift-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
@@ -69,7 +69,7 @@
   "type": "Tool",
   "quote": "Shape watches speed and size, not meaning",
   "id": "shape",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
@@ -78,7 +78,7 @@
   "type": "Method",
   "quote": "an outcome check of one's own (a schema, a test, a diff against yesterday) carries the meaning layer",
   "id": "outcome-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
@@ -87,7 +87,7 @@
   "type": "Paper",
   "quote": "According to the RunVouch source, three shapes recur",
   "id": "runvouch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
@@ -96,7 +96,7 @@
   "type": "Concept",
   "quote": "collapse (a summariser that prints 40 bytes instead of 40 KB after an upstream 403)",
   "id": "collapse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
@@ -32523,6 +32523,123 @@
   "type": "Method",
   "quote": "Production runs automated scoring on high-volume traffic",
   "id": "automated-scoring",
+  "how": "alias"
+ },
+ {
+  "note": "human-review-routes-the-flagged-tail-not-every-output",
+  "kind": "evergreen",
+  "surface": "Human review",
+  "type": "Concept",
+  "quote": "Human review scales by routing the flagged tail, not by reviewing every output.",
+  "id": "human-review",
+  "how": "alias"
+ },
+ {
+  "note": "human-review-routes-the-flagged-tail-not-every-output",
+  "kind": "evergreen",
+  "surface": "flagged tail",
+  "type": "Concept",
+  "quote": "Human review scales by routing the flagged tail, not by reviewing every output.",
+  "id": "flagged-tail",
+  "how": "new"
+ },
+ {
+  "note": "human-review-routes-the-flagged-tail-not-every-output",
+  "kind": "evergreen",
+  "surface": "LLM judge",
+  "type": "Tool",
+  "quote": "agreement between an LLM judge run twice",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "human-review-routes-the-flagged-tail-not-every-output",
+  "kind": "evergreen",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "Agreement is measured with chance-corrected statistics, Cohen's kappa (0.61 to 0.80 substantial, above 0.81 near-perfect)",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "human-review-routes-the-flagged-tail-not-every-output",
+  "kind": "evergreen",
+  "surface": "Krippendorff's alpha",
+  "type": "Metric",
+  "quote": "or Krippendorff's alpha (0.80 the usual bar)",
+  "id": "krippendorff-s-alpha",
+  "how": "alias"
+ },
+ {
+  "note": "human-review-routes-the-flagged-tail-not-every-output",
+  "kind": "evergreen",
+  "surface": "blinding",
+  "type": "Method",
+  "quote": "The discipline behind the routed slice is blinding.",
+  "id": "blinding",
+  "how": "new"
+ },
+ {
+  "note": "human-review-routes-the-flagged-tail-not-every-output",
+  "kind": "evergreen",
+  "surface": "automation bias",
+  "type": "Concept",
+  "quote": "because automation bias turns a tired reviewer into a confirmation step.",
+  "id": "automation-bias",
+  "how": "alias"
+ },
+ {
+  "note": "human-review-routes-the-flagged-tail-not-every-output",
+  "kind": "evergreen",
+  "surface": "human-in-the-loop",
+  "type": "Concept",
+  "quote": "that split separates human-in-the-loop from human-on-the-loop",
+  "id": "human-in-the-loop-loop",
+  "how": "alias"
+ },
+ {
+  "note": "human-review-routes-the-flagged-tail-not-every-output",
+  "kind": "evergreen",
+  "surface": "human-on-the-loop",
+  "type": "Concept",
+  "quote": "that split separates human-in-the-loop from human-on-the-loop",
+  "id": "human-in-the-loop-loop",
+  "how": "auto-merge string=0.94 cos=0.93"
+ },
+ {
+  "note": "human-review-routes-the-flagged-tail-not-every-output",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "the batch step re-labels and re-calibrates the golden set",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "human-review-routes-the-flagged-tail-not-every-output",
+  "kind": "evergreen",
+  "surface": "routing thresholds",
+  "type": "Concept",
+  "quote": "Routing thresholds drift with traffic, model updates, and adversaries learning the gaps",
+  "id": "routing-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "human-review-routes-the-flagged-tail-not-every-output",
+  "kind": "evergreen",
+  "surface": "clinical-summary tool",
+  "type": "Tool",
+  "quote": "On a clinical-summary tool, the judge flagged about 6% of outputs as low-confidence or high-stakes",
+  "id": "clinical-summary-tool",
+  "how": "new"
+ },
+ {
+  "note": "human-review-routes-the-flagged-tail-not-every-output",
+  "kind": "evergreen",
+  "surface": "Alpesh Nakrani",
+  "type": "Person",
+  "quote": "Human-in-the-Loop Evaluation That Scales | Alpesh Nakrani",
+  "id": "alpesh-nakrani",
   "how": "alias"
  },
  {
@@ -76455,6 +76572,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "human-in-the-loop evaluation",
+  "type": "Concept",
+  "quote": "Alpesh Nakrani argues that human-in-the-loop evaluation scales only when people review the flagged tail, not every output.",
+  "id": "human-in-the-loop-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "automated layer",
+  "type": "Method",
+  "quote": "An automated layer scores each item with a confidence signal and a stakes label",
+  "id": "automated-layer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "confidence signal",
+  "type": "Concept",
+  "quote": "An automated layer scores each item with a confidence signal and a stakes label",
+  "id": "confidence-signal",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "inter-rater agreement",
+  "type": "Concept",
+  "quote": "chance-corrected inter-rater agreement (Cohen's kappa, Krippendorff's alpha)",
+  "id": "inter-rater-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "chance-corrected inter-rater agreement (Cohen's kappa, Krippendorff's alpha)",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "Krippendorff's alpha",
+  "type": "Metric",
+  "quote": "chance-corrected inter-rater agreement (Cohen's kappa, Krippendorff's alpha)",
+  "id": "krippendorff-s-alpha",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "unblinded review",
+  "type": "Concept",
+  "quote": "Unblinded review overstates preference.",
+  "id": "unblinded-review",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "calibration discipline",
+  "type": "Concept",
+  "quote": "Reviewers need the same calibration discipline as the model.",
+  "id": "calibration-discipline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "automation bias",
+  "type": "Concept",
+  "quote": "automation bias turns a tired reviewer into a rubber stamp",
+  "id": "automation-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "Priya",
+  "type": "Person",
+  "quote": "Priya, on a clinical-summary tool, had her judge flag about 6% of outputs",
+  "id": "priya",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "Marcus",
+  "type": "Person",
+  "quote": "Marcus's unblinded thumbs-up showed 78% of reviewers preferred the new model",
+  "id": "marcus",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+  "kind": "source-note",
+  "surface": "clinical-summary tool",
+  "type": "Tool",
+  "quote": "Priya, on a clinical-summary tool, had her judge flag about 6% of outputs",
+  "id": "clinical-summary-tool",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast",
   "kind": "source-note",
   "surface": "MAST",
@@ -118392,7 +118617,7 @@
   "type": "Method",
   "quote": "RunVouch is a watchdog for unattended AI agents: a dead man's switch, a cost cap and an outcome check with a drift detector that compares every run against the last seven.",
   "id": "drift-detector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
@@ -118401,7 +118626,7 @@
   "type": "Method",
   "quote": "The detector uses median absolute deviation of the last seven successful runs",
   "id": "median-absolute-deviation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
@@ -118410,7 +118635,7 @@
   "type": "Method",
   "quote": "Mean and standard deviation miss agent drift.",
   "id": "mean-and-standard-deviation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
@@ -118428,7 +118653,7 @@
   "type": "Paper",
   "quote": "The 2013 paper 'Detecting outliers: Do not use standard deviation around the mean, use absolute deviation around the median' makes the same point",
   "id": "detecting-outliers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
@@ -118446,7 +118671,7 @@
   "type": "Paper",
   "quote": "the NIST Engineering Statistics Handbook says extreme values do not distort MAD because it is based on ranks",
   "id": "nist-engineering-statistics-handbook",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
@@ -118455,7 +118680,7 @@
   "type": "Person",
   "quote": "Leys suggests 2.5 for research data",
   "id": "leys",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
@@ -118464,7 +118689,7 @@
   "type": "Tool",
   "quote": "With the Claude Code plugin or a claude -p run with JSON output, cost and tokens come along",
   "id": "claude-code-plugin",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
@@ -118473,7 +118698,7 @@
   "type": "Tool",
   "quote": "wrap the command with rv agent nightly-report --cadence 24h and rv run ...",
   "id": "rv",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
