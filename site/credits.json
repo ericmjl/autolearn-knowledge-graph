@@ -3814,6 +3814,13 @@
   "publication": "lesswrong.com",
   "date": "2024-05-28"
  },
+ "reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use": {
+  "title": "Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use",
+  "url": "https://arxiv.org/abs/2605.02964",
+  "authors": "Thaman, Kunvar",
+  "publication": "arXiv.org",
+  "date": "2026-05-03"
+ },
  "reward-hacking-in-reinforcement-learning": {
   "title": "Reward Hacking in Reinforcement Learning",
   "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
