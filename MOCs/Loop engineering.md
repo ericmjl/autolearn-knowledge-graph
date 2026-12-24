@@ -191,6 +191,7 @@
 - [[notes-on-metr-s-follow-up-to-its-ai-coding-slowdown|METR's follow-up to its AI coding slowdown…]]
 - [[notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai|Stop Letting the LLM Drive: The Deterministic Orchestration Pattern That Made Our AI Workflow 100x Cheaper and 27% Faster]]
 - [[notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection|Linear probes add nothing over string matching for reward hacking detection]]
+- [[notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60|Cursor Trained a Classifier on 600,000 Requests. It Beats Manual Model-Picking by 60%.]]
 
 ## Notes
 

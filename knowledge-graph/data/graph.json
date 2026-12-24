@@ -41684,6 +41684,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/flake-budgets-and-variance-gates-keep-the-merge-gate-honest.md"
+    },
+    {
+      "id": "raw-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+      "type": "RawArticle",
+      "label": "Cursor Trained a Classifier on 600,000 Requests. It Beats Manual Model-Picking by 60%.",
+      "title": "Cursor Trained a Classifier on 600,000 Requests. It Beats Manual Model-Picking by 60%.",
+      "url": "https://getmegabrain.com/blog/cursor-router-cost-per-task-2026",
+      "hash_sha256": "f63592d858a1425a",
+      "fetched_at": "2026-12-24T03:01:54Z",
+      "fetch_status": "ok",
+      "domain": "getmegabrain.com",
+      "path": "raw/cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60.md",
+      "created_at": "2026-12-24T03:12:10Z"
+    },
+    {
+      "id": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+      "type": "SourceNote",
+      "label": "Notes on: Cursor Trained a Classifier on 600,000 Requests. It Beats Manual Model-Picking by 60%.",
+      "title": "Notes on: Cursor Trained a Classifier on 600,000 Requests. It Beats Manual Model-Picking by 60%.",
+      "raw": "cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+      "url": "https://getmegabrain.com/blog/cursor-router-cost-per-task-2026",
+      "created_at": "2026-12-24T03:02:25Z",
+      "updated_at": "2026-12-24T03:02:25Z",
+      "path": "source-notes/notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60.md"
+    },
+    {
+      "id": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+      "type": "EvergreenNote",
+      "label": "Fixed model defaults accrue a tax as the frontier commoditizes",
+      "title": "Fixed model defaults accrue a tax as the frontier commoditizes",
+      "slug": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+      "inputs": [
+        "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+        "cost-per-accepted-unit-not-per-token-is-the-number-to-manage"
+      ],
+      "provenance_urls": [
+        "https://getmegabrain.com/blog/cursor-router-cost-per-task-2026",
+        "https://www.paterhn.ai/impact-and-insights/a-token-is-not-a-unit-of-work",
+        "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-24T03:08:39Z",
+      "updated_at": "2026-12-24T03:08:39Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes.md"
     }
   ],
   "edges": [
@@ -63866,6 +63914,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -64789,6 +64872,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
       "target": "raw-ctxagent-self-controlled-context-management-of-llm-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+      "target": "raw-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60"
     },
     {
       "type": "SUMMARIZES",
@@ -71569,6 +71657,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+      "target": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+      "target": "cost-per-accepted-unit-not-per-token-is-the-number-to-manage"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
       "target": "notes-on-we-are-changing-our-developer-productivity-experiment-design"
     },
@@ -77260,36 +77358,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
-      "target": "agent-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
-      "target": "your-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
-      "target": "tool-choice",
+      "source": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -81,6 +81,7 @@
 - [[warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control|Warm-pool sizing is a bet on traffic you don't control]]
 - [[benchmark-price-falls-fastest-at-sota-debut|Benchmark price falls fastest at SOTA debut]]
 - [[warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate|Warm pool sizing is a control loop over burst shape, cost, and drain rate]]
+- [[fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes|Fixed model defaults accrue a tax as the frontier commoditizes]]
 
 ## Open questions
 
