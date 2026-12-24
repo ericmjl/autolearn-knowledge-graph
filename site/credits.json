@@ -1987,6 +1987,13 @@
   "publication": "Michael Brenndoerfer",
   "date": "2026-03-19"
  },
+ "handling-flaky-tests-at-scale-auto-detection-suppression": {
+  "title": "Handling Flaky Tests at Scale: Auto Detection & Suppression",
+  "url": "https://slack.engineering/handling-flaky-tests-at-scale-auto-detection-suppression/",
+  "authors": "",
+  "publication": "slack.engineering",
+  "date": "2022-04-05"
+ },
  "harness-affects-cost-more-than-correctness": {
   "title": "Harness affects cost more than correctness",
   "url": "https://arena.ai/blog/coding-agents-harness-tax",
