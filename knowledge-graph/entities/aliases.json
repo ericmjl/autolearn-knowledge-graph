@@ -2308,7 +2308,8 @@
    "name": "behavior drift",
    "type": "Concept",
    "aliases": [
-    "behavioral drift"
+    "behavioral drift",
+    "behavioural drift"
    ],
    "status": "auto"
   },
@@ -58684,6 +58685,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "security-mitigations": {
+   "name": "security mitigations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reasoning-trace-exposure": {
+   "name": "reasoning trace exposure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uk-gdpr": {
+   "name": "UK GDPR",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "article-28": {
+   "name": "Article 28",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "risk-reviews": {
+   "name": "Risk reviews",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-cards": {
+   "name": "model cards",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ico-breach-notification-standard": {
+   "name": "ICO breach notification standard",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dpia": {
+   "name": "DPIA",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cvss": {
+   "name": "CVSS",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "governance-layer": {
+   "name": "governance layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-security-changes": {
+   "name": "silent security changes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pacific-technology-group": {
+   "name": "Pacific Technology Group",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "article-28-agreements": {
+   "name": "Article 28 agreements",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uk-gdpr-article-5": {
+   "name": "UK GDPR Article 5(2)",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarterly-ai-specific-vendor-risk-reviews": {
+   "name": "quarterly AI-specific vendor risk reviews",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -89779,6 +89870,56 @@
    "string": 0.8,
    "cosine": 0.705,
    "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "security mitigations",
+   "b": "Security verification",
+   "b_id": "security-verification",
+   "string": 0.8,
+   "cosine": 0.715,
+   "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reasoning trace exposure",
+   "b": "reasoning trace",
+   "b_id": "reasoning-trace",
+   "string": 0.769,
+   "cosine": 0.853,
+   "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Risk reviews",
+   "b": "risk-scaled review",
+   "b_id": "risk-scaled-review",
+   "string": 0.759,
+   "cosine": 0.875,
+   "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "DPIA",
+   "b": "XPIA",
+   "b_id": "xpia",
+   "string": 0.75,
+   "cosine": 0.664,
+   "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "governance layer",
+   "b": "Governance loop",
+   "b_id": "governance-loop",
+   "string": 0.774,
+   "cosine": 0.816,
+   "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

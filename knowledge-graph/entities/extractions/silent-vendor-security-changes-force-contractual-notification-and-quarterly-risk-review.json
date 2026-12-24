@@ -1,0 +1,104 @@
+{
+ "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a9f5dbd3f8a94e93",
+ "extracted_at": "2026-12-24T09:21:08-05:00",
+ "prompt_tokens": 1467,
+ "completion_tokens": 2996,
+ "reasoning_tokens": 2282,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 81.6,
+ "completion_tokens_all": 2996,
+ "entities": [
+  {
+   "name": "Per-call boundary checks",
+   "type": "Concept",
+   "quote": "Per-call boundary checks close the reported path, but they do not close the class"
+  },
+  {
+   "name": "governance layer",
+   "type": "Concept",
+   "quote": "Closing the class takes a governance layer outside the API"
+  },
+  {
+   "name": "silent security changes",
+   "type": "Concept",
+   "quote": "contracts that require notification of silent security changes"
+  },
+  {
+   "name": "behavioural drift",
+   "type": "Concept",
+   "quote": "internal testing of sensitive API call patterns to catch behavioural drift"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI fixed compaction smuggling on 23 October 2026 with a $6,000 bounty"
+  },
+  {
+   "name": "Pacific Technology Group",
+   "type": "Organization",
+   "quote": "You Can't Patch an AI Model the Way You Patch Software. That's Now a Boardroom Problem. | Pacific Technology Group"
+  },
+  {
+   "name": "Article 28 agreements",
+   "type": "Concept",
+   "quote": "Article 28 agreements that require notification within a defined window"
+  },
+  {
+   "name": "UK GDPR Article 5(2)",
+   "type": "Concept",
+   "quote": "UK GDPR Article 5(2) puts the burden of demonstrating compliance on the controller"
+  },
+  {
+   "name": "quarterly AI-specific vendor risk reviews",
+   "type": "Method",
+   "quote": "quarterly AI-specific vendor risk reviews examining model cards, safety evaluations, and disclosed incidents"
+  },
+  {
+   "name": "DPIA",
+   "type": "Concept",
+   "quote": "DPIA updates that document compensating controls"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Per-call boundary checks",
+   "relation": "contrasts_with",
+   "target": "governance layer",
+   "quote": "Per-call boundary checks close the reported path, but they do not close the class, because vendors can silently change security controls between API calls. Closing the class takes a governance layer outside the API",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts per-call checks with governance layer as different closures."
+  },
+  {
+   "source": "governance layer",
+   "relation": "uses",
+   "target": "Article 28 agreements",
+   "quote": "the governance layer is what closes that residual gap: Article 28 agreements that require notification within a defined window",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies Article 28 agreements as part of governance layer.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "quarterly AI-specific vendor risk reviews",
+   "relation": "part_of",
+   "target": "governance layer",
+   "quote": "the governance layer is what closes that residual gap: Article 28 agreements that require notification within a defined window, 72 hours as a reasonable benchmark, quarterly AI-specific vendor risk reviews examining model cards",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists quarterly vendor risk reviews as governance layer component."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

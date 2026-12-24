@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1067,
+ "completion_tokens": 951,
+ "reasoning_tokens": 729,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.5,
+ "completion_tokens_all": 951,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "security mitigations",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "OpenAI introduced the security mitigations."
+  },
+  {
+   "id": 1,
+   "source": "compaction smuggling",
+   "relation": "contrasts_with",
+   "target": "security mitigations",
+   "verdict": "supported",
+   "reason": "Compaction smuggling rendered the mitigations ineffective."
+  },
+  {
+   "id": 2,
+   "source": "security mitigations",
+   "relation": "uses",
+   "target": "reasoning trace exposure",
+   "verdict": "co_mention",
+   "reason": "Mitigations are for exposure, not using it."
+  },
+  {
+   "id": 3,
+   "source": "Article 28",
+   "relation": "part_of",
+   "target": "UK GDPR",
+   "verdict": "supported",
+   "reason": "Article 28 agreements are cited under UK GDPR."
+  },
+  {
+   "id": 4,
+   "source": "Risk reviews",
+   "relation": "uses",
+   "target": "model cards",
+   "verdict": "supported",
+   "reason": "Risk reviews examine published model cards."
+  },
+  {
+   "id": 5,
+   "source": "Risk reviews",
+   "relation": "uses",
+   "target": "behavioural drift",
+   "verdict": "co_mention",
+   "reason": "Risk reviews detect behavioural drift; not a tool used."
+  }
+ ]
+}

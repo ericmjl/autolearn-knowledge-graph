@@ -38958,7 +38958,7 @@
   "type": "Paper",
   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
   "id": "sciarp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
@@ -38967,7 +38967,7 @@
   "type": "Dataset",
   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
   "id": "gpqa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
@@ -38976,7 +38976,7 @@
   "type": "Dataset",
   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
   "id": "scibench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
@@ -38985,7 +38985,7 @@
   "type": "Dataset",
   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
   "id": "olympiadbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
@@ -38994,7 +38994,7 @@
   "type": "Dataset",
   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
   "id": "bixbench-v1.5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
@@ -39003,7 +39003,7 @@
   "type": "Metric",
   "quote": "scored on end-to-end task accuracy (TACC) and on process metrics",
   "id": "tacc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
@@ -39012,7 +39012,7 @@
   "type": "Metric",
   "quote": "process metrics (information correctness, task progression, reasoning validity)",
   "id": "task-progression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
@@ -39048,7 +39048,7 @@
   "type": "Concept",
   "quote": "The mechanism is dependency chaining: intermediate conclusions become inputs to later turns",
   "id": "dependency-chaining",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
@@ -39057,7 +39057,7 @@
   "type": "Concept",
   "quote": "so a silent corruption compounds downstream instead of surfacing at the distal turn",
   "id": "silent-corruption",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
@@ -108906,7 +108906,7 @@
   "type": "Concept",
   "quote": "evidence perturbations cut TACC by 21.73% on average while task progression fell only 1.23%",
   "id": "evidence-perturbations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
@@ -117835,6 +117835,114 @@
   "quote": "MV training repairs wrong majorities but lags gold training.",
   "id": "gold-training",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+  "kind": "source-note",
+  "surface": "security mitigations",
+  "type": "Concept",
+  "quote": "OpenAI had introduced security mitigations for reasoning trace exposure in August",
+  "id": "security-mitigations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI had introduced security mitigations for reasoning trace exposure in August",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+  "kind": "source-note",
+  "surface": "compaction smuggling",
+  "type": "Concept",
+  "quote": "Compaction smuggling bypassed the August mitigations.",
+  "id": "compaction-smuggling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+  "kind": "source-note",
+  "surface": "reasoning trace exposure",
+  "type": "Concept",
+  "quote": "security mitigations for reasoning trace exposure",
+  "id": "reasoning-trace-exposure",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+  "kind": "source-note",
+  "surface": "UK GDPR",
+  "type": "Concept",
+  "quote": "UK GDPR makes the controller accountable for ongoing verification",
+  "id": "uk-gdpr",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+  "kind": "source-note",
+  "surface": "Article 28",
+  "type": "Concept",
+  "quote": "Article 28 agreements with AI vendors should require notification of material security-control changes within a defined window",
+  "id": "article-28",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+  "kind": "source-note",
+  "surface": "Risk reviews",
+  "type": "Method",
+  "quote": "Risk reviews should run quarterly at minimum, examine the vendor's published model cards, safety evaluations, and disclosed incidents",
+  "id": "risk-reviews",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+  "kind": "source-note",
+  "surface": "model cards",
+  "type": "Concept",
+  "quote": "examine the vendor's published model cards, safety evaluations, and disclosed incidents",
+  "id": "model-cards",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+  "kind": "source-note",
+  "surface": "behavioural drift",
+  "type": "Concept",
+  "quote": "test sensitive API call patterns internally to detect behavioural drift",
+  "id": "behavior-drift",
+  "how": "auto-merge string=0.97 cos=0.95"
+ },
+ {
+  "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+  "kind": "source-note",
+  "surface": "ICO breach notification standard",
+  "type": "Concept",
+  "quote": "72 hours as a reasonable benchmark consistent with the ICO breach notification standard",
+  "id": "ico-breach-notification-standard",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+  "kind": "source-note",
+  "surface": "DPIA",
+  "type": "Concept",
+  "quote": "update DPIA documentation for AI-dependent workflows",
+  "id": "dpia",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+  "kind": "source-note",
+  "surface": "CVSS",
+  "type": "Metric",
+  "quote": "no CVSS score",
+  "id": "cvss",
+  "how": "new"
  },
  {
   "note": "notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21",
@@ -135195,6 +135303,96 @@
   "type": "Method",
   "quote": "refusal rate fingerprinting (refusal frequency by category, alert on changes exceeding 5 percentage points over the 7-day baseline",
   "id": "refusal-rate-fingerprinting",
+  "how": "alias"
+ },
+ {
+  "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+  "kind": "evergreen",
+  "surface": "Per-call boundary checks",
+  "type": "Concept",
+  "quote": "Per-call boundary checks close the reported path, but they do not close the class",
+  "id": "per-call-boundary-checks",
+  "how": "alias"
+ },
+ {
+  "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+  "kind": "evergreen",
+  "surface": "governance layer",
+  "type": "Concept",
+  "quote": "Closing the class takes a governance layer outside the API",
+  "id": "governance-layer",
+  "how": "new"
+ },
+ {
+  "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+  "kind": "evergreen",
+  "surface": "silent security changes",
+  "type": "Concept",
+  "quote": "contracts that require notification of silent security changes",
+  "id": "silent-security-changes",
+  "how": "new"
+ },
+ {
+  "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+  "kind": "evergreen",
+  "surface": "behavioural drift",
+  "type": "Concept",
+  "quote": "internal testing of sensitive API call patterns to catch behavioural drift",
+  "id": "behavior-drift",
+  "how": "alias"
+ },
+ {
+  "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+  "kind": "evergreen",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI fixed compaction smuggling on 23 October 2026 with a $6,000 bounty",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+  "kind": "evergreen",
+  "surface": "Pacific Technology Group",
+  "type": "Organization",
+  "quote": "You Can't Patch an AI Model the Way You Patch Software. That's Now a Boardroom Problem. | Pacific Technology Group",
+  "id": "pacific-technology-group",
+  "how": "new"
+ },
+ {
+  "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+  "kind": "evergreen",
+  "surface": "Article 28 agreements",
+  "type": "Concept",
+  "quote": "Article 28 agreements that require notification within a defined window",
+  "id": "article-28-agreements",
+  "how": "new"
+ },
+ {
+  "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+  "kind": "evergreen",
+  "surface": "UK GDPR Article 5(2)",
+  "type": "Concept",
+  "quote": "UK GDPR Article 5(2) puts the burden of demonstrating compliance on the controller",
+  "id": "uk-gdpr-article-5",
+  "how": "new"
+ },
+ {
+  "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+  "kind": "evergreen",
+  "surface": "quarterly AI-specific vendor risk reviews",
+  "type": "Method",
+  "quote": "quarterly AI-specific vendor risk reviews examining model cards, safety evaluations, and disclosed incidents",
+  "id": "quarterly-ai-specific-vendor-risk-reviews",
+  "how": "new"
+ },
+ {
+  "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+  "kind": "evergreen",
+  "surface": "DPIA",
+  "type": "Concept",
+  "quote": "DPIA updates that document compensating controls",
+  "id": "dpia",
   "how": "alias"
  },
  {

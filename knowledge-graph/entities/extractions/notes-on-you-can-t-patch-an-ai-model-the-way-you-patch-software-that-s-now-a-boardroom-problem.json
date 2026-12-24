@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7381096da8642529",
+ "extracted_at": "2026-12-24T09:22:40-05:00",
+ "prompt_tokens": 1691,
+ "completion_tokens": 6486,
+ "reasoning_tokens": 5575,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 173.1,
+ "completion_tokens_all": 6486,
+ "entities": [
+  {
+   "name": "security mitigations",
+   "type": "Concept",
+   "quote": "OpenAI had introduced security mitigations for reasoning trace exposure in August"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI had introduced security mitigations for reasoning trace exposure in August"
+  },
+  {
+   "name": "compaction smuggling",
+   "type": "Concept",
+   "quote": "Compaction smuggling bypassed the August mitigations."
+  },
+  {
+   "name": "reasoning trace exposure",
+   "type": "Concept",
+   "quote": "security mitigations for reasoning trace exposure"
+  },
+  {
+   "name": "UK GDPR",
+   "type": "Concept",
+   "quote": "UK GDPR makes the controller accountable for ongoing verification"
+  },
+  {
+   "name": "Article 28",
+   "type": "Concept",
+   "quote": "Article 28 agreements with AI vendors should require notification of material security-control changes within a defined window"
+  },
+  {
+   "name": "Risk reviews",
+   "type": "Method",
+   "quote": "Risk reviews should run quarterly at minimum, examine the vendor's published model cards, safety evaluations, and disclosed incidents"
+  },
+  {
+   "name": "model cards",
+   "type": "Concept",
+   "quote": "examine the vendor's published model cards, safety evaluations, and disclosed incidents"
+  },
+  {
+   "name": "behavioural drift",
+   "type": "Concept",
+   "quote": "test sensitive API call patterns internally to detect behavioural drift"
+  },
+  {
+   "name": "ICO breach notification standard",
+   "type": "Concept",
+   "quote": "72 hours as a reasonable benchmark consistent with the ICO breach notification standard"
+  },
+  {
+   "name": "DPIA",
+   "type": "Concept",
+   "quote": "update DPIA documentation for AI-dependent workflows"
+  },
+  {
+   "name": "CVSS",
+   "type": "Metric",
+   "quote": "no CVSS score"
+  }
+ ],
+ "relations": [
+  {
+   "source": "security mitigations",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI had introduced security mitigations for reasoning trace exposure in August",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI introduced the security mitigations."
+  },
+  {
+   "source": "compaction smuggling",
+   "relation": "contrasts_with",
+   "target": "security mitigations",
+   "quote": "OpenAI had introduced security mitigations for reasoning trace exposure in August, and compaction smuggling rendered them ineffective within weeks.",
+   "verifier": "supported",
+   "verifier_reason": "Compaction smuggling rendered the mitigations ineffective."
+  },
+  {
+   "source": "Article 28",
+   "relation": "part_of",
+   "target": "UK GDPR",
+   "quote": "UK GDPR makes the controller accountable for ongoing verification: Article 28 agreements with AI vendors should require notification of material security-control changes within a defined window",
+   "verifier": "supported",
+   "verifier_reason": "Article 28 agreements are cited under UK GDPR."
+  },
+  {
+   "source": "Risk reviews",
+   "relation": "uses",
+   "target": "model cards",
+   "quote": "Risk reviews should run quarterly at minimum, examine the vendor's published model cards, safety evaluations, and disclosed incidents",
+   "verifier": "supported",
+   "verifier_reason": "Risk reviews examine published model cards.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "security mitigations",
+   "relation": "uses",
+   "target": "reasoning trace exposure",
+   "quote": "security mitigations for reasoning trace exposure",
+   "verifier": "co_mention",
+   "verifier_reason": "Mitigations are for exposure, not using it."
+  },
+  {
+   "source": "Risk reviews",
+   "relation": "uses",
+   "target": "behavioural drift",
+   "quote": "Risk reviews should run quarterly at minimum, examine the vendor's published model cards, safety evaluations, and disclosed incidents, and test sensitive API call patterns internally to detect behavioural drift",
+   "verifier": "co_mention",
+   "verifier_reason": "Risk reviews detect behavioural drift; not a tool used."
+  }
+ ]
+}
