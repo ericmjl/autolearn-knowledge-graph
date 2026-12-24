@@ -14607,7 +14607,8 @@
    "name": "base agent",
    "type": "Tool",
    "aliases": [
-    "Base%"
+    "Base%",
+    "Base"
    ],
    "status": "auto"
   },
@@ -59141,6 +59142,66 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "learned-compaction": {
+   "name": "Learned compaction",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "summary-self-consistency": {
+   "name": "summary self-consistency",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-correct": {
+   "name": "judge-correct",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "terminal-repl-harness": {
+   "name": "terminal-REPL harness",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "outcome-based-rl": {
+   "name": "outcome-based RL",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "swe-polybench-verified": {
+   "name": "SWE-PolyBench Verified",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "swe-gym": {
+   "name": "SWE-Gym",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "corrected-trajectories": {
+   "name": "corrected trajectories",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "swe-compressor": {
+   "name": "SWE-Compressor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "keyword-based-screening": {
+   "name": "keyword-based screening",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -90556,6 +90617,66 @@
    "string": 0.783,
    "cosine": 0.74,
    "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Learned compaction",
+   "b": "TieredCompaction",
+   "b_id": "tieredcompaction",
+   "string": 0.824,
+   "cosine": 0.631,
+   "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "summary self-consistency",
+   "b": "self-consistency",
+   "b_id": "self-consistency",
+   "string": 0.8,
+   "cosine": 0.911,
+   "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "outcome-based RL",
+   "b": "Outcome-based grading",
+   "b_id": "outcome-based-grading",
+   "string": 0.811,
+   "cosine": 0.788,
+   "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SWE-PolyBench Verified",
+   "b": "SWE-Bench Verified",
+   "b_id": "swe-bench-verified",
+   "string": 0.9,
+   "cosine": 0.819,
+   "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "corrected trajectories",
+   "b": "released trajectories",
+   "b_id": "released-trajectories",
+   "string": 0.78,
+   "cosine": 0.814,
+   "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "keyword-based screening",
+   "b": "model-based screening",
+   "b_id": "model-based-screening",
+   "string": 0.773,
+   "cosine": 0.809,
+   "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

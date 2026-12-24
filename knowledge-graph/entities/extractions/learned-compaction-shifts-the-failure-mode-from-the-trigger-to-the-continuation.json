@@ -1,0 +1,125 @@
+{
+ "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "26466bd27d6f54ea",
+ "extracted_at": "2026-12-24T17:30:49-05:00",
+ "prompt_tokens": 1527,
+ "completion_tokens": 6077,
+ "reasoning_tokens": 5239,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 545.2,
+ "completion_tokens_all": 18077,
+ "entities": [
+  {
+   "name": "Learned compaction",
+   "type": "Concept",
+   "quote": "Learned compaction shifts the failure mode from when to compact to how the agent continues from the compacted state."
+  },
+  {
+   "name": "summary self-consistency",
+   "type": "Concept",
+   "quote": "the authors call that gap summary self-consistency"
+  },
+  {
+   "name": "selective span compression",
+   "type": "Method",
+   "quote": "proactive triggers plus selective span compression reach 60.2% resolve on SWE-Bench Verified at 32K"
+  },
+  {
+   "name": "SWE-Bench Verified",
+   "type": "Dataset",
+   "quote": "reach 60.2% resolve on SWE-Bench Verified at 32K"
+  },
+  {
+   "name": "judge-correct",
+   "type": "Method",
+   "quote": "Their fix is to judge-correct the trigger, the summary, and the first post-compaction action"
+  },
+  {
+   "name": "SWE-rebench",
+   "type": "Dataset",
+   "quote": "379 SWE-rebench tasks"
+  },
+  {
+   "name": "AutoCompact",
+   "type": "Method",
+   "quote": "AutoCompact uses a terminal-REPL harness"
+  },
+  {
+   "name": "terminal-REPL harness",
+   "type": "Tool",
+   "quote": "AutoCompact uses a terminal-REPL harness"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "Codex and Claude Code still compact length-triggered"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Codex and Claude Code still compact length-triggered"
+  },
+  {
+   "name": "outcome-based RL",
+   "type": "Method",
+   "quote": "After outcome-based RL with a binary task-success reward"
+  }
+ ],
+ "relations": [
+  {
+   "source": "selective span compression",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "quote": "proactive triggers plus selective span compression reach 60.2% resolve on SWE-Bench Verified at 32K",
+   "verifier": "supported",
+   "verifier_reason": "Quote says selective span compression reaches 60.2% resolve on SWE-Bench Verified."
+  },
+  {
+   "source": "judge-correct",
+   "relation": "evaluated_on",
+   "target": "SWE-rebench",
+   "quote": "Their fix is to judge-correct the trigger, the summary, and the first post-compaction action on 1,052 trajectories from 379 SWE-rebench tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says judge-correct is applied on trajectories from SWE-rebench tasks."
+  },
+  {
+   "source": "AutoCompact",
+   "relation": "uses",
+   "target": "terminal-REPL harness",
+   "quote": "AutoCompact uses a terminal-REPL harness",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states AutoCompact uses a terminal-REPL harness.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AutoCompact",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "quote": "AutoCompact uses a terminal-REPL harness, and Codex and Claude Code still compact length-triggered",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts AutoCompact with Codex, which still compacts length-triggered."
+  },
+  {
+   "source": "AutoCompact",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "quote": "AutoCompact uses a terminal-REPL harness, and Codex and Claude Code still compact length-triggered",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts AutoCompact with Claude Code, which still compacts length-triggered."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

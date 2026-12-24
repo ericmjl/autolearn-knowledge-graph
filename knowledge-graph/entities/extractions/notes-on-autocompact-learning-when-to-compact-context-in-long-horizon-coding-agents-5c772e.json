@@ -1,0 +1,193 @@
+{
+ "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "51bd9af6311b0aa7",
+ "extracted_at": "2026-12-24T17:25:35-05:00",
+ "prompt_tokens": 1999,
+ "completion_tokens": 5764,
+ "reasoning_tokens": 4170,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 234.1,
+ "completion_tokens_all": 5764,
+ "entities": [
+  {
+   "name": "AutoCompact",
+   "type": "Method",
+   "quote": "AutoCompact trains a coding agent to compact context as part of its own policy"
+  },
+  {
+   "name": "Base",
+   "type": "Tool",
+   "quote": "improving over Base by 9.2% and 5.0%"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "AutoCompact reaches 39.6% on SWE-bench Verified"
+  },
+  {
+   "name": "SWE-PolyBench Verified",
+   "type": "Dataset",
+   "quote": "24.5% on SWE-PolyBench Verified"
+  },
+  {
+   "name": "SWE-rebench",
+   "type": "Dataset",
+   "quote": "built on 379 SWE-rebench tasks"
+  },
+  {
+   "name": "SWE-Gym",
+   "type": "Dataset",
+   "quote": "trained with GRPO on SWE-Gym"
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "trained with GRPO on SWE-Gym"
+  },
+  {
+   "name": "corrected trajectories",
+   "type": "Concept",
+   "quote": "then fine-tunes on the corrected trajectories"
+  },
+  {
+   "name": "SWE-Compressor",
+   "type": "Tool",
+   "quote": "AutoCompact beats base model, fixed compaction, SelfCompact, and SWE-Compressor."
+  },
+  {
+   "name": "SelfCompact",
+   "type": "Tool",
+   "quote": "AutoCompact beats base model, fixed compaction, SelfCompact, and SWE-Compressor."
+  },
+  {
+   "name": "AutoCompact-SFT",
+   "type": "Method",
+   "quote": "AutoCompact-SFT exceeds SWE-Compressor by 1.2% and 1.6%"
+  },
+  {
+   "name": "keyword-based screening",
+   "type": "Method",
+   "quote": "computed on all 500 SWE-bench Verified tasks via keyword-based screening"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AutoCompact",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "AutoCompact reaches 39.6% on SWE-bench Verified and 24.5% on SWE-PolyBench Verified, improving over Base by 9.2% and 5.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote states AutoCompact reaches 39.6% on SWE-bench Verified."
+  },
+  {
+   "source": "AutoCompact",
+   "relation": "evaluated_on",
+   "target": "SWE-PolyBench Verified",
+   "quote": "AutoCompact reaches 39.6% on SWE-bench Verified and 24.5% on SWE-PolyBench Verified, improving over Base by 9.2% and 5.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote states AutoCompact reaches 24.5% on SWE-PolyBench Verified."
+  },
+  {
+   "source": "AutoCompact",
+   "relation": "improves_on",
+   "target": "Base",
+   "quote": "AutoCompact reaches 39.6% on SWE-bench Verified and 24.5% on SWE-PolyBench Verified, improving over Base by 9.2% and 5.0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AutoCompact improves over Base by 9.2% and 5.0%."
+  },
+  {
+   "source": "AutoCompact",
+   "relation": "improves_on",
+   "target": "SWE-Compressor",
+   "quote": "AutoCompact beats base model, fixed compaction, SelfCompact, and SWE-Compressor.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AutoCompact beats SWE-Compressor."
+  },
+  {
+   "source": "AutoCompact",
+   "relation": "improves_on",
+   "target": "SelfCompact",
+   "quote": "AutoCompact beats base model, fixed compaction, SelfCompact, and SWE-Compressor.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AutoCompact beats SelfCompact."
+  },
+  {
+   "source": "AutoCompact",
+   "relation": "uses",
+   "target": "corrected trajectories",
+   "quote": "AutoCompact trains a coding agent to compact context as part of its own policy: it rolls out a base agent, has a judge correct the agent's compaction decisions, the summary it writes, and the actions taken after compaction, then fine-tunes on the corrected trajectories",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AutoCompact fine-tunes on corrected trajectories.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GRPO",
+   "relation": "uses",
+   "target": "SWE-Gym",
+   "quote": "Starting from the SFT checkpoint, the policy is trained with GRPO on SWE-Gym using binary outcome reward",
+   "verifier": "supported",
+   "verifier_reason": "Quote says policy is trained with GRPO on SWE-Gym.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AutoCompact-SFT",
+   "relation": "improves_on",
+   "target": "SWE-Compressor",
+   "quote": "AutoCompact-SFT exceeds SWE-Compressor by 1.2% and 1.6%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AutoCompact-SFT exceeds SWE-Compressor by 1.2% and 1.6%."
+  },
+  {
+   "source": "AutoCompact-SFT",
+   "relation": "improves_on",
+   "target": "Base",
+   "quote": "AutoCompact-SFT achieves higher pass rates than Base across all evaluated inference budgets",
+   "verifier": "supported",
+   "verifier_reason": "Quote says AutoCompact-SFT achieves higher pass rates than Base."
+  },
+  {
+   "source": "AutoCompact-SFT",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "AutoCompact-SFT already invokes compact() on 44.3% of tasks; after RL, use rises to 58.5% of tasks while key-state omissions drop from 3.1% to 0.2% and next-action omissions drop from 8.2% to 2.2%, computed on all 500 SWE-bench Verified tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says metrics are computed on all 500 SWE-bench Verified tasks."
+  },
+  {
+   "source": "AutoCompact-SFT",
+   "relation": "uses",
+   "target": "keyword-based screening",
+   "quote": "AutoCompact-SFT already invokes compact() on 44.3% of tasks; after RL, use rises to 58.5% of tasks while key-state omissions drop from 3.1% to 0.2% and next-action omissions drop from 8.2% to 2.2%, computed on all 500 SWE-bench Verified tasks via keyword-based screening",
+   "verifier": "supported",
+   "verifier_reason": "Quote says computation is via keyword-based screening.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "corrected trajectories",
+    "relation": "uses",
+    "target": "SWE-rebench",
+    "quote": "1,052 judge-corrected trajectories built on 379 SWE-rebench tasks were used for supervised fine-tuning"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": []
+}

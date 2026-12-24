@@ -36243,6 +36243,105 @@
   "how": "alias"
  },
  {
+  "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+  "kind": "evergreen",
+  "surface": "Learned compaction",
+  "type": "Concept",
+  "quote": "Learned compaction shifts the failure mode from when to compact to how the agent continues from the compacted state.",
+  "id": "learned-compaction",
+  "how": "new"
+ },
+ {
+  "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+  "kind": "evergreen",
+  "surface": "summary self-consistency",
+  "type": "Concept",
+  "quote": "the authors call that gap summary self-consistency",
+  "id": "summary-self-consistency",
+  "how": "new"
+ },
+ {
+  "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+  "kind": "evergreen",
+  "surface": "selective span compression",
+  "type": "Method",
+  "quote": "proactive triggers plus selective span compression reach 60.2% resolve on SWE-Bench Verified at 32K",
+  "id": "selective-span-compression",
+  "how": "alias"
+ },
+ {
+  "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+  "kind": "evergreen",
+  "surface": "SWE-Bench Verified",
+  "type": "Dataset",
+  "quote": "reach 60.2% resolve on SWE-Bench Verified at 32K",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+  "kind": "evergreen",
+  "surface": "judge-correct",
+  "type": "Method",
+  "quote": "Their fix is to judge-correct the trigger, the summary, and the first post-compaction action",
+  "id": "judge-correct",
+  "how": "new"
+ },
+ {
+  "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+  "kind": "evergreen",
+  "surface": "SWE-rebench",
+  "type": "Dataset",
+  "quote": "379 SWE-rebench tasks",
+  "id": "swe-rebench",
+  "how": "alias"
+ },
+ {
+  "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+  "kind": "evergreen",
+  "surface": "AutoCompact",
+  "type": "Method",
+  "quote": "AutoCompact uses a terminal-REPL harness",
+  "id": "autocompact",
+  "how": "alias"
+ },
+ {
+  "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+  "kind": "evergreen",
+  "surface": "terminal-REPL harness",
+  "type": "Tool",
+  "quote": "AutoCompact uses a terminal-REPL harness",
+  "id": "terminal-repl-harness",
+  "how": "new"
+ },
+ {
+  "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+  "kind": "evergreen",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "Codex and Claude Code still compact length-triggered",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Codex and Claude Code still compact length-triggered",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+  "kind": "evergreen",
+  "surface": "outcome-based RL",
+  "type": "Method",
+  "quote": "After outcome-based RL with a binary task-success reward",
+  "id": "outcome-based-rl",
+  "how": "new"
+ },
+ {
   "note": "lineage-validity-not-state-freshness-authorizes-an-action",
   "kind": "evergreen",
   "surface": "Lineage validity",
@@ -50434,6 +50533,114 @@
   "quote": "June 2026 RouterArena scores OrcaRouter at 75.5% against GPT-5 at 74.0",
   "id": "gpt-5",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+  "kind": "source-note",
+  "surface": "AutoCompact",
+  "type": "Method",
+  "quote": "AutoCompact trains a coding agent to compact context as part of its own policy",
+  "id": "autocompact",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+  "kind": "source-note",
+  "surface": "Base",
+  "type": "Tool",
+  "quote": "improving over Base by 9.2% and 5.0%",
+  "id": "base-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+  "kind": "source-note",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "AutoCompact reaches 39.6% on SWE-bench Verified",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+  "kind": "source-note",
+  "surface": "SWE-PolyBench Verified",
+  "type": "Dataset",
+  "quote": "24.5% on SWE-PolyBench Verified",
+  "id": "swe-polybench-verified",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+  "kind": "source-note",
+  "surface": "SWE-rebench",
+  "type": "Dataset",
+  "quote": "built on 379 SWE-rebench tasks",
+  "id": "swe-rebench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+  "kind": "source-note",
+  "surface": "SWE-Gym",
+  "type": "Dataset",
+  "quote": "trained with GRPO on SWE-Gym",
+  "id": "swe-gym",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+  "kind": "source-note",
+  "surface": "GRPO",
+  "type": "Method",
+  "quote": "trained with GRPO on SWE-Gym",
+  "id": "grpo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+  "kind": "source-note",
+  "surface": "corrected trajectories",
+  "type": "Concept",
+  "quote": "then fine-tunes on the corrected trajectories",
+  "id": "corrected-trajectories",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+  "kind": "source-note",
+  "surface": "SWE-Compressor",
+  "type": "Tool",
+  "quote": "AutoCompact beats base model, fixed compaction, SelfCompact, and SWE-Compressor.",
+  "id": "swe-compressor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+  "kind": "source-note",
+  "surface": "SelfCompact",
+  "type": "Tool",
+  "quote": "AutoCompact beats base model, fixed compaction, SelfCompact, and SWE-Compressor.",
+  "id": "selfcompact",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+  "kind": "source-note",
+  "surface": "AutoCompact-SFT",
+  "type": "Method",
+  "quote": "AutoCompact-SFT exceeds SWE-Compressor by 1.2% and 1.6%",
+  "id": "autocompact-sft",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+  "kind": "source-note",
+  "surface": "keyword-based screening",
+  "type": "Method",
+  "quote": "computed on all 500 SWE-bench Verified tasks via keyword-based screening",
+  "id": "keyword-based-screening",
+  "how": "new"
  },
  {
   "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents",
@@ -112308,7 +112515,7 @@
   "type": "Tool",
   "quote": "Trajectory Guard is a lightweight anomaly detector for multi-step agent plans.",
   "id": "trajectory-guard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
@@ -112317,7 +112524,7 @@
   "type": "Method",
   "quote": "It pairs a Siamese Recurrent Autoencoder with a hybrid loss",
   "id": "siamese-recurrent-autoencoder",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
@@ -112326,7 +112533,7 @@
   "type": "Method",
   "quote": "a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns",
   "id": "hybrid-loss",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
@@ -112335,7 +112542,7 @@
   "type": "Method",
   "quote": "task-trajectory alignment via contrastive learning",
   "id": "contrastive-learning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
@@ -122244,7 +122451,7 @@
   "type": "Concept",
   "quote": "Onset gates need a lightweight independent detector, not a slow LLM judge",
   "id": "onset-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
@@ -122289,7 +122496,7 @@
   "type": "Dataset",
   "quote": "real-world failures from security audits (RAS-Eval) and multi-agent systems (Who&When)",
   "id": "ras-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
@@ -122325,7 +122532,7 @@
   "type": "Metric",
   "quote": "inference latency is 32 ms, 17-27x faster than LLM Judge baselines",
   "id": "inference-latency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",

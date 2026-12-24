@@ -1,0 +1,54 @@
+{
+ "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1036,
+ "completion_tokens": 660,
+ "reasoning_tokens": 438,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.1,
+ "completion_tokens_all": 660,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "selective span compression",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "verdict": "supported",
+   "reason": "Quote says selective span compression reaches 60.2% resolve on SWE-Bench Verified."
+  },
+  {
+   "id": 1,
+   "source": "judge-correct",
+   "relation": "evaluated_on",
+   "target": "SWE-rebench",
+   "verdict": "supported",
+   "reason": "Quote says judge-correct is applied on trajectories from SWE-rebench tasks."
+  },
+  {
+   "id": 2,
+   "source": "AutoCompact",
+   "relation": "uses",
+   "target": "terminal-REPL harness",
+   "verdict": "supported",
+   "reason": "Quote explicitly states AutoCompact uses a terminal-REPL harness."
+  },
+  {
+   "id": 3,
+   "source": "AutoCompact",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Quote contrasts AutoCompact with Codex, which still compacts length-triggered."
+  },
+  {
+   "id": 4,
+   "source": "AutoCompact",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote contrasts AutoCompact with Claude Code, which still compacts length-triggered."
+  }
+ ]
+}

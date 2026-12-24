@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1528,
+ "completion_tokens": 1460,
+ "reasoning_tokens": 1002,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 66.4,
+ "completion_tokens_all": 1460,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AutoCompact",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Quote states AutoCompact reaches 39.6% on SWE-bench Verified."
+  },
+  {
+   "id": 1,
+   "source": "AutoCompact",
+   "relation": "evaluated_on",
+   "target": "SWE-PolyBench Verified",
+   "verdict": "supported",
+   "reason": "Quote states AutoCompact reaches 24.5% on SWE-PolyBench Verified."
+  },
+  {
+   "id": 2,
+   "source": "AutoCompact",
+   "relation": "improves_on",
+   "target": "Base",
+   "verdict": "supported",
+   "reason": "Quote says AutoCompact improves over Base by 9.2% and 5.0%."
+  },
+  {
+   "id": 3,
+   "source": "AutoCompact",
+   "relation": "improves_on",
+   "target": "SWE-Compressor",
+   "verdict": "supported",
+   "reason": "Quote says AutoCompact beats SWE-Compressor."
+  },
+  {
+   "id": 4,
+   "source": "AutoCompact",
+   "relation": "improves_on",
+   "target": "SelfCompact",
+   "verdict": "supported",
+   "reason": "Quote says AutoCompact beats SelfCompact."
+  },
+  {
+   "id": 5,
+   "source": "AutoCompact",
+   "relation": "uses",
+   "target": "corrected trajectories",
+   "verdict": "supported",
+   "reason": "Quote says AutoCompact fine-tunes on corrected trajectories."
+  },
+  {
+   "id": 6,
+   "source": "GRPO",
+   "relation": "uses",
+   "target": "SWE-Gym",
+   "verdict": "supported",
+   "reason": "Quote says policy is trained with GRPO on SWE-Gym."
+  },
+  {
+   "id": 7,
+   "source": "AutoCompact-SFT",
+   "relation": "improves_on",
+   "target": "SWE-Compressor",
+   "verdict": "supported",
+   "reason": "Quote says AutoCompact-SFT exceeds SWE-Compressor by 1.2% and 1.6%."
+  },
+  {
+   "id": 8,
+   "source": "AutoCompact-SFT",
+   "relation": "improves_on",
+   "target": "Base",
+   "verdict": "supported",
+   "reason": "Quote says AutoCompact-SFT achieves higher pass rates than Base."
+  },
+  {
+   "id": 9,
+   "source": "AutoCompact-SFT",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Quote says metrics are computed on all 500 SWE-bench Verified tasks."
+  },
+  {
+   "id": 10,
+   "source": "AutoCompact-SFT",
+   "relation": "uses",
+   "target": "keyword-based screening",
+   "verdict": "supported",
+   "reason": "Quote says computation is via keyword-based screening."
+  }
+ ]
+}
