@@ -347,6 +347,7 @@
 - [[notes-on-multi-turn-llm-evaluation-techniques-2026|Multi-Turn LLM Evaluation Techniques 2026]]
 - [[notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration|DIAL: Position-Debiased LLM Judges with Adaptive Human Preference Calibration]]
 - [[notes-on-quality-monitoring-drift-detection|Quality Monitoring: Drift Detection]]
+- [[notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one|Your Agent Eval Suite Is a Coin Flip. Treat It Like One.]]
 
 ## Notes
 
@@ -718,6 +719,7 @@
 - [[position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into|Position debiasing and human-anchored calibration turn multi-judge panels into measurements]]
 - [[blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci|Blessed baselines and behavior diffs catch agent drift in CI]]
 - [[drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate|Drift detection turns launch-day judge honesty into a continuous statistical gate]]
+- [[flake-budgets-and-variance-gates-keep-the-merge-gate-honest|Flake budgets and variance gates keep the merge gate honest]]
 
 ## Open questions
 

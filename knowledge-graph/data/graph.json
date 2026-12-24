@@ -41633,6 +41633,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the.md"
+    },
+    {
+      "id": "raw-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+      "type": "RawArticle",
+      "label": "Your Agent Eval Suite Is a Coin Flip. Treat It Like One.",
+      "title": "Your Agent Eval Suite Is a Coin Flip. Treat It Like One.",
+      "url": "https://pnakhat.com/writing/flaky-agent-evals-ci.html",
+      "hash_sha256": "7f51dd7bef48c815",
+      "fetched_at": "2026-12-24T02:02:17Z",
+      "fetch_status": "ok",
+      "domain": "pnakhat.com",
+      "path": "raw/your-agent-eval-suite-is-a-coin-flip-treat-it-like-one.md",
+      "created_at": "2026-12-24T02:13:22Z"
+    },
+    {
+      "id": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+      "type": "SourceNote",
+      "label": "Notes on: Your Agent Eval Suite Is a Coin Flip. Treat It Like One.",
+      "title": "Notes on: Your Agent Eval Suite Is a Coin Flip. Treat It Like One.",
+      "raw": "your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+      "url": "https://pnakhat.com/writing/flaky-agent-evals-ci.html",
+      "created_at": "2026-12-24T02:03:00Z",
+      "updated_at": "2026-12-24T02:03:00Z",
+      "path": "source-notes/notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one.md"
+    },
+    {
+      "id": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+      "type": "EvergreenNote",
+      "label": "Flake budgets and variance gates keep the merge gate honest",
+      "title": "Flake budgets and variance gates keep the merge gate honest",
+      "slug": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+      "inputs": [
+        "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+        "repeated-paired-trials-beat-single-run-release-gates",
+        "fresh-state-bound-receipts-gate-release-not-green-tests"
+      ],
+      "provenance_urls": [
+        "https://pnakhat.com/writing/flaky-agent-evals-ci.html",
+        "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://arxiv.org/html/2607.14890v1"
+      ],
+      "created_at": "2026-12-24T02:09:48Z",
+      "updated_at": "2026-12-24T02:09:48Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/flake-budgets-and-variance-gates-keep-the-merge-gate-honest.md"
     }
   ],
   "edges": [
@@ -63787,6 +63838,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+      "target": "llm-wiki-pattern",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+      "target": "per-query-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -67390,6 +67469,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
       "target": "raw-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+      "target": "raw-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one"
     },
     {
       "type": "SUMMARIZES",
@@ -71492,6 +71576,21 @@
       "type": "SYNTHESIZES",
       "source": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
       "target": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+      "target": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+      "target": "repeated-paired-trials-beat-single-run-release-gates"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+      "target": "fresh-state-bound-receipts-gate-release-not-green-tests"
     },
     {
       "type": "SYNTHESIZES",
@@ -77161,29 +77260,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
-      "target": "llm-wiki-pattern",
+      "source": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+      "target": "agent-evals",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
-      "target": "context-window",
+      "source": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+      "target": "eval-suite",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
-      "target": "context-window",
+      "source": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+      "target": "your-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
-      "target": "per-query-retrieval",
+      "source": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+      "target": "tool-choice",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
