@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fcd56337a7771db5",
+ "extracted_at": "2026-12-24T06:26:16-05:00",
+ "prompt_tokens": 1790,
+ "completion_tokens": 4669,
+ "reasoning_tokens": 3672,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 225.5,
+ "completion_tokens_all": 4669,
+ "entities": [
+  {
+   "name": "LatentEval",
+   "type": "Organization",
+   "quote": "LatentEval maps multi-agent LLM failures onto the MAST taxonomy of 14 failure modes"
+  },
+  {
+   "name": "MAST",
+   "type": "Concept",
+   "quote": "LatentEval maps multi-agent LLM failures onto the MAST taxonomy of 14 failure modes"
+  },
+  {
+   "name": "containment",
+   "type": "Concept",
+   "quote": "the durable fix is containment that bounds a fault's reach rather than recovery that re-runs a failed step"
+  },
+  {
+   "name": "recovery",
+   "type": "Concept",
+   "quote": "the durable fix is containment that bounds a fault's reach rather than recovery that re-runs a failed step"
+  },
+  {
+   "name": "circuit breakers",
+   "type": "Method",
+   "quote": "Containment levers include circuit breakers, idempotent actions, bounded error-correction, failure-domain isolation, and independent verification gates."
+  },
+  {
+   "name": "independent verification gates",
+   "type": "Method",
+   "quote": "Containment levers include circuit breakers, idempotent actions, bounded error-correction, failure-domain isolation, and independent verification gates."
+  },
+  {
+   "name": "blackboard",
+   "type": "Concept",
+   "quote": "A shared-state blackboard inherits one poisoned write globally rather than passing faults hop by hop."
+  },
+  {
+   "name": "hop by hop",
+   "type": "Concept",
+   "quote": "A shared-state blackboard inherits one poisoned write globally rather than passing faults hop by hop."
+  },
+  {
+   "name": "majority vote",
+   "type": "Method",
+   "quote": "majority vote over correlated samples reports agreement, not correctness."
+  },
+  {
+   "name": "correctness",
+   "type": "Concept",
+   "quote": "majority vote over correlated samples reports agreement, not correctness."
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "grounded in 150 expert-annotated traces at kappa 0.88"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LatentEval",
+   "relation": "uses",
+   "target": "MAST",
+   "quote": "LatentEval maps multi-agent LLM failures onto the MAST taxonomy of 14 failure modes",
+   "verifier": "supported",
+   "verifier_reason": "LatentEval maps failures onto the MAST taxonomy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "containment",
+   "relation": "contrasts_with",
+   "target": "recovery",
+   "quote": "the durable fix is containment that bounds a fault's reach rather than recovery that re-runs a failed step",
+   "verifier": "supported",
+   "verifier_reason": "Containment is set against recovery as alternatives."
+  },
+  {
+   "source": "circuit breakers",
+   "relation": "part_of",
+   "target": "containment",
+   "quote": "Containment levers include circuit breakers, idempotent actions, bounded error-correction, failure-domain isolation, and independent verification gates.",
+   "verifier": "supported",
+   "verifier_reason": "Circuit breakers are listed as containment levers."
+  },
+  {
+   "source": "independent verification gates",
+   "relation": "part_of",
+   "target": "containment",
+   "quote": "Containment levers include circuit breakers, idempotent actions, bounded error-correction, failure-domain isolation, and independent verification gates.",
+   "verifier": "supported",
+   "verifier_reason": "Independent verification gates are listed as containment levers."
+  },
+  {
+   "source": "blackboard",
+   "relation": "contrasts_with",
+   "target": "hop by hop",
+   "quote": "A shared-state blackboard inherits one poisoned write globally rather than passing faults hop by hop.",
+   "verifier": "supported",
+   "verifier_reason": "Blackboard is contrasted with hop-by-hop fault passing."
+  },
+  {
+   "source": "majority vote",
+   "relation": "contrasts_with",
+   "target": "correctness",
+   "quote": "majority vote over correlated samples reports agreement, not correctness.",
+   "verifier": "supported",
+   "verifier_reason": "Majority vote reports agreement, not correctness."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "MAST",
+    "relation": "measured_by",
+    "target": "kappa",
+    "quote": "grounded in 150 expert-annotated traces at kappa 0.88"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

@@ -58548,6 +58548,24 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "independent-verification-gates": {
+   "name": "independent verification gates",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blackboard": {
+   "name": "blackboard",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hop-by-hop": {
+   "name": "hop by hop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -89523,6 +89541,16 @@
    "string": 0.652,
    "cosine": 0.862,
    "note": "notes-on-active-concealment-of-information",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "independent verification gates",
+   "b": "independent verification",
+   "b_id": "independent-verification",
+   "string": 0.906,
+   "cosine": 0.846,
+   "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1061,
+ "completion_tokens": 646,
+ "reasoning_tokens": 422,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.4,
+ "completion_tokens_all": 646,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LatentEval",
+   "relation": "uses",
+   "target": "MAST",
+   "verdict": "supported",
+   "reason": "LatentEval maps failures onto the MAST taxonomy."
+  },
+  {
+   "id": 1,
+   "source": "containment",
+   "relation": "contrasts_with",
+   "target": "recovery",
+   "verdict": "supported",
+   "reason": "Containment is set against recovery as alternatives."
+  },
+  {
+   "id": 2,
+   "source": "circuit breakers",
+   "relation": "part_of",
+   "target": "containment",
+   "verdict": "supported",
+   "reason": "Circuit breakers are listed as containment levers."
+  },
+  {
+   "id": 3,
+   "source": "independent verification gates",
+   "relation": "part_of",
+   "target": "containment",
+   "verdict": "supported",
+   "reason": "Independent verification gates are listed as containment levers."
+  },
+  {
+   "id": 4,
+   "source": "blackboard",
+   "relation": "contrasts_with",
+   "target": "hop by hop",
+   "verdict": "supported",
+   "reason": "Blackboard is contrasted with hop-by-hop fault passing."
+  },
+  {
+   "id": 5,
+   "source": "majority vote",
+   "relation": "contrasts_with",
+   "target": "correctness",
+   "verdict": "supported",
+   "reason": "Majority vote reports agreement, not correctness."
+  }
+ ]
+}

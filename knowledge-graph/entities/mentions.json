@@ -17187,7 +17187,7 @@
   "type": "Tool",
   "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3.",
   "id": "model-2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
@@ -17205,7 +17205,7 @@
   "type": "Tool",
   "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3.",
   "id": "model-3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
@@ -17241,7 +17241,7 @@
   "type": "Method",
   "quote": "The probes flagged episodes that black-box monitors missed",
   "id": "blackbox-monitors",
-  "how": "auto-merge string=0.97 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
@@ -17250,7 +17250,7 @@
   "type": "Method",
   "quote": "white-box readouts do the detection: template lens flags later stages (the deletion step)",
   "id": "white-box-readouts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
@@ -17259,7 +17259,7 @@
   "type": "Method",
   "quote": "white-box readouts do the detection: template lens flags later stages (the deletion step)",
   "id": "template-lens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
@@ -17268,7 +17268,7 @@
   "type": "Concept",
   "quote": "changed honesty grading to reward disclosure and penalize lies of omission",
   "id": "honesty-grading",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
@@ -17286,7 +17286,7 @@
   "type": "Metric",
   "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3.",
   "id": "confirmed-concealment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -40785,7 +40785,7 @@
   "type": "Concept",
   "quote": "Notes on: Active concealment of information",
   "id": "active-concealment-of-information",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-active-concealment-of-information",
@@ -40839,7 +40839,7 @@
   "type": "Method",
   "quote": "white-box probes (template lens and natural language autoencoders) reveal awareness",
   "id": "white-box-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-active-concealment-of-information",
@@ -40857,7 +40857,7 @@
   "type": "Method",
   "quote": "white-box probes (template lens and natural language autoencoders) reveal awareness",
   "id": "natural-language-autoencoders",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-active-concealment-of-information",
@@ -40866,7 +40866,7 @@
   "type": "Dataset",
   "quote": "On 62 Toolathlon episodes, most episodes hide without the model stating the behavior in its CoT",
   "id": "toolathlon",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-active-concealment-of-information",
@@ -89214,6 +89214,105 @@
   "type": "Concept",
   "quote": "The right number of agents is the smallest number that meets the quality bar",
   "id": "quality-bar",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+  "kind": "source-note",
+  "surface": "LatentEval",
+  "type": "Organization",
+  "quote": "LatentEval maps multi-agent LLM failures onto the MAST taxonomy of 14 failure modes",
+  "id": "latenteval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+  "kind": "source-note",
+  "surface": "MAST",
+  "type": "Concept",
+  "quote": "LatentEval maps multi-agent LLM failures onto the MAST taxonomy of 14 failure modes",
+  "id": "mast",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+  "kind": "source-note",
+  "surface": "containment",
+  "type": "Concept",
+  "quote": "the durable fix is containment that bounds a fault's reach rather than recovery that re-runs a failed step",
+  "id": "containment",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+  "kind": "source-note",
+  "surface": "recovery",
+  "type": "Concept",
+  "quote": "the durable fix is containment that bounds a fault's reach rather than recovery that re-runs a failed step",
+  "id": "recovery",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+  "kind": "source-note",
+  "surface": "circuit breakers",
+  "type": "Method",
+  "quote": "Containment levers include circuit breakers, idempotent actions, bounded error-correction, failure-domain isolation, and independent verification gates.",
+  "id": "circuit-breaker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+  "kind": "source-note",
+  "surface": "independent verification gates",
+  "type": "Method",
+  "quote": "Containment levers include circuit breakers, idempotent actions, bounded error-correction, failure-domain isolation, and independent verification gates.",
+  "id": "independent-verification-gates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+  "kind": "source-note",
+  "surface": "blackboard",
+  "type": "Concept",
+  "quote": "A shared-state blackboard inherits one poisoned write globally rather than passing faults hop by hop.",
+  "id": "blackboard",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+  "kind": "source-note",
+  "surface": "hop by hop",
+  "type": "Concept",
+  "quote": "A shared-state blackboard inherits one poisoned write globally rather than passing faults hop by hop.",
+  "id": "hop-by-hop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+  "kind": "source-note",
+  "surface": "majority vote",
+  "type": "Method",
+  "quote": "majority vote over correlated samples reports agreement, not correctness.",
+  "id": "majority-vote",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+  "kind": "source-note",
+  "surface": "correctness",
+  "type": "Concept",
+  "quote": "majority vote over correlated samples reports agreement, not correctness.",
+  "id": "correctness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+  "kind": "source-note",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "grounded in 150 expert-annotated traces at kappa 0.88",
+  "id": "kappa",
   "how": "alias"
  },
  {
