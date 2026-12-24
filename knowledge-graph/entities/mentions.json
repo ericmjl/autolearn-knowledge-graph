@@ -12444,7 +12444,7 @@
   "type": "Method",
   "quote": "The mechanism is a two-step loop",
   "id": "two-step-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
@@ -12453,7 +12453,7 @@
   "type": "Concept",
   "quote": "run the same contract on every change",
   "id": "contract",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
@@ -12471,7 +12471,7 @@
   "type": "Tool",
   "quote": "calls search_restaurants and book_table in order",
   "id": "search_restaurants",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
@@ -12480,7 +12480,7 @@
   "type": "Tool",
   "quote": "calls search_restaurants and book_table in order",
   "id": "book_table",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
@@ -12489,7 +12489,7 @@
   "type": "Concept",
   "quote": "the continuous honesty gate at run time",
   "id": "continuous-honesty-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
@@ -12498,7 +12498,7 @@
   "type": "Concept",
   "quote": "keep frozen regression cases honest",
   "id": "frozen-regression-cases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
@@ -12516,7 +12516,7 @@
   "type": "Concept",
   "quote": "a behavior diff keep frozen regression cases honest",
   "id": "behavior-diff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
@@ -12525,7 +12525,7 @@
   "type": "Concept",
   "quote": "exact-text tests stay green",
   "id": "exact-text-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "blind-panels-hide-names-not-self-preference-bias",
@@ -21427,6 +21427,114 @@
   "quote": "an LLM judge preferred the diversity-sampled subset most of the time",
   "id": "llm-as-a-judge",
   "how": "alias"
+ },
+ {
+  "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+  "kind": "evergreen",
+  "surface": "drift detection",
+  "type": "Concept",
+  "quote": "Drift detection keeps a calibrated judge honest after launch day by turning quality monitoring into a statistical gate",
+  "id": "drift-detection",
+  "how": "alias"
+ },
+ {
+  "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+  "kind": "evergreen",
+  "surface": "statistical gate",
+  "type": "Concept",
+  "quote": "turning quality monitoring into a statistical gate",
+  "id": "statistical-gate",
+  "how": "new"
+ },
+ {
+  "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+  "kind": "evergreen",
+  "surface": "input shift",
+  "type": "Concept",
+  "quote": "input shift gets a KS test on input feature distributions",
+  "id": "input-shift",
+  "how": "new"
+ },
+ {
+  "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+  "kind": "evergreen",
+  "surface": "label shift",
+  "type": "Concept",
+  "quote": "label shift gets periodic re-benchmarking against reference questions with updatable answers",
+  "id": "label-shift",
+  "how": "new"
+ },
+ {
+  "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+  "kind": "evergreen",
+  "surface": "regression",
+  "type": "Concept",
+  "quote": "regression gets sliced A/B tests with one-sided Mann-Whitney tests per slice",
+  "id": "regression",
+  "how": "alias"
+ },
+ {
+  "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+  "kind": "evergreen",
+  "surface": "feedback loop degradation",
+  "type": "Concept",
+  "quote": "feedback loop degradation gets diversity tracking alongside quality",
+  "id": "feedback-loop-degradation",
+  "how": "new"
+ },
+ {
+  "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+  "kind": "evergreen",
+  "surface": "KS test",
+  "type": "Method",
+  "quote": "input shift gets a KS test on input feature distributions",
+  "id": "ks-tests",
+  "how": "alias"
+ },
+ {
+  "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+  "kind": "evergreen",
+  "surface": "periodic re-benchmarking",
+  "type": "Method",
+  "quote": "label shift gets periodic re-benchmarking against reference questions with updatable answers",
+  "id": "periodic-re-benchmarking",
+  "how": "new"
+ },
+ {
+  "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+  "kind": "evergreen",
+  "surface": "sliced A/B tests",
+  "type": "Method",
+  "quote": "regression gets sliced A/B tests with one-sided Mann-Whitney tests per slice",
+  "id": "sliced-a-b-tests",
+  "how": "new"
+ },
+ {
+  "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+  "kind": "evergreen",
+  "surface": "one-sided Mann-Whitney tests",
+  "type": "Method",
+  "quote": "regression gets sliced A/B tests with one-sided Mann-Whitney tests per slice",
+  "id": "one-sided-mann-whitney-tests",
+  "how": "new"
+ },
+ {
+  "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+  "kind": "evergreen",
+  "surface": "diversity tracking",
+  "type": "Method",
+  "quote": "feedback loop degradation gets diversity tracking alongside quality",
+  "id": "diversity-tracking",
+  "how": "new"
+ },
+ {
+  "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+  "kind": "evergreen",
+  "surface": "quality monitoring",
+  "type": "Concept",
+  "quote": "turning quality monitoring into a statistical gate",
+  "id": "quality-monitoring",
+  "how": "new"
  },
  {
   "note": "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
@@ -45645,7 +45753,7 @@
   "type": "Concept",
   "quote": "The authors of Invarium describe behavioral regression testing for AI agents",
   "id": "behavioral-regression-testing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
@@ -45654,7 +45762,7 @@
   "type": "Organization",
   "quote": "The authors of Invarium describe behavioral regression testing for AI agents",
   "id": "invarium",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
@@ -45744,7 +45852,7 @@
   "type": "Method",
   "quote": "Invarium's bless command pins a known-good run (e.g. runs=5) as the baseline",
   "id": "bless-command",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-regression-testing-from-production-failures",
@@ -93094,6 +93202,114 @@
   "quote": "explains 77% of cross-checkpoint variance (R^2=0.77, Spearman rho=0.87)",
   "id": "r-2",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-quality-monitoring-drift-detection",
+  "kind": "source-note",
+  "surface": "Drift detection",
+  "type": "Concept",
+  "quote": "Drift detection is a hypothesis test, not a fixed threshold.",
+  "id": "drift-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quality-monitoring-drift-detection",
+  "kind": "source-note",
+  "surface": "fixed threshold",
+  "type": "Concept",
+  "quote": "Drift detection is a hypothesis test, not a fixed threshold.",
+  "id": "fixed-thresholds",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quality-monitoring-drift-detection",
+  "kind": "source-note",
+  "surface": "Kolmogorov-Smirnov test",
+  "type": "Method",
+  "quote": "The Kolmogorov-Smirnov test compares fixed reference and current windows and is sensitive to location, scale, and shape",
+  "id": "kolmogorov-smirnov-test",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quality-monitoring-drift-detection",
+  "kind": "source-note",
+  "surface": "CUSUM",
+  "type": "Method",
+  "quote": "CUSUM accumulates evidence one observation at a time with allowance k set to half the minimum shift of interest and threshold h tuned by simulation to control false alarms.",
+  "id": "cusum",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quality-monitoring-drift-detection",
+  "kind": "source-note",
+  "surface": "Population Stability Index",
+  "type": "Metric",
+  "quote": "The Population Stability Index sums binned proportion shifts against the reference window",
+  "id": "population-stability-index",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quality-monitoring-drift-detection",
+  "kind": "source-note",
+  "surface": "BLEU",
+  "type": "Metric",
+  "quote": "A naive alert at a fixed value like 'BLEU below 0.45' fires on noise.",
+  "id": "bleu",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quality-monitoring-drift-detection",
+  "kind": "source-note",
+  "surface": "A/B testing",
+  "type": "Method",
+  "quote": "A/B testing with one-sided Mann-Whitney tests detects regressions in the new model",
+  "id": "b-testing",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quality-monitoring-drift-detection",
+  "kind": "source-note",
+  "surface": "Mann-Whitney test",
+  "type": "Method",
+  "quote": "A/B testing with one-sided Mann-Whitney tests detects regressions in the new model",
+  "id": "mann-whitney-test",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quality-monitoring-drift-detection",
+  "kind": "source-note",
+  "surface": "Sliced evaluation",
+  "type": "Method",
+  "quote": "sliced evaluation partitions traffic by query type, language, or complexity and tests each slice independently",
+  "id": "sliced-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quality-monitoring-drift-detection",
+  "kind": "source-note",
+  "surface": "Shadow mode",
+  "type": "Method",
+  "quote": "Shadow mode evaluates a new model in parallel on full traffic with zero user impact",
+  "id": "shadow-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quality-monitoring-drift-detection",
+  "kind": "source-note",
+  "surface": "Rolling baseline",
+  "type": "Concept",
+  "quote": "A rolling baseline that adapts to recent data detects gradual drift",
+  "id": "rolling-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quality-monitoring-drift-detection",
+  "kind": "source-note",
+  "surface": "Static gold-standard baseline",
+  "type": "Concept",
+  "quote": "a static gold-standard baseline from known high-quality periods catches catastrophic regressions",
+  "id": "static-gold-standard-baseline",
+  "how": "new"
  },
  {
   "note": "notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges",

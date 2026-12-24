@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-quality-monitoring-drift-detection",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1020,
+ "completion_tokens": 421,
+ "reasoning_tokens": 254,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.9,
+ "completion_tokens_all": 421,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Drift detection",
+   "relation": "contrasts_with",
+   "target": "fixed threshold",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts drift detection with a fixed threshold."
+  },
+  {
+   "id": 1,
+   "source": "A/B testing",
+   "relation": "uses",
+   "target": "Mann-Whitney test",
+   "verdict": "supported",
+   "reason": "Quote says A/B testing uses one-sided Mann-Whitney tests."
+  },
+  {
+   "id": 2,
+   "source": "Sliced evaluation",
+   "relation": "contrasts_with",
+   "target": "Shadow mode",
+   "verdict": "supported",
+   "reason": "Quote sets sliced evaluation and Shadow mode against each other."
+  },
+  {
+   "id": 3,
+   "source": "Rolling baseline",
+   "relation": "contrasts_with",
+   "target": "Static gold-standard baseline",
+   "verdict": "supported",
+   "reason": "Quote contrasts rolling baseline with static gold-standard baseline via 'while'."
+  }
+ ]
+}

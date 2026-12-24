@@ -1,0 +1,62 @@
+{
+ "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1015,
+ "completion_tokens": 1418,
+ "reasoning_tokens": 1176,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.2,
+ "completion_tokens_all": 1418,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "drift detection",
+   "relation": "uses",
+   "target": "statistical gate",
+   "verdict": "supported",
+   "reason": "Quote says drift detection turns quality monitoring into a statistical gate."
+  },
+  {
+   "id": 1,
+   "source": "input shift",
+   "relation": "uses",
+   "target": "KS test",
+   "verdict": "supported",
+   "reason": "Quote says input shift gets a KS test on input feature distributions."
+  },
+  {
+   "id": 2,
+   "source": "label shift",
+   "relation": "uses",
+   "target": "periodic re-benchmarking",
+   "verdict": "supported",
+   "reason": "Quote says label shift gets periodic re-benchmarking against reference questions."
+  },
+  {
+   "id": 3,
+   "source": "regression",
+   "relation": "uses",
+   "target": "sliced A/B tests",
+   "verdict": "supported",
+   "reason": "Quote says regression gets sliced A/B tests with per-slice tests."
+  },
+  {
+   "id": 4,
+   "source": "sliced A/B tests",
+   "relation": "uses",
+   "target": "one-sided Mann-Whitney tests",
+   "verdict": "supported",
+   "reason": "Quote says sliced A/B tests use one-sided Mann-Whitney tests per slice."
+  },
+  {
+   "id": 5,
+   "source": "feedback loop degradation",
+   "relation": "uses",
+   "target": "diversity tracking",
+   "verdict": "supported",
+   "reason": "Quote says feedback loop degradation gets diversity tracking alongside quality."
+  }
+ ]
+}

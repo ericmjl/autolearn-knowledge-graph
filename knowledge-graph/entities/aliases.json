@@ -57668,6 +57668,78 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "statistical-gate": {
+   "name": "statistical gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "input-shift": {
+   "name": "input shift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "label-shift": {
+   "name": "label shift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "feedback-loop-degradation": {
+   "name": "feedback loop degradation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "periodic-re-benchmarking": {
+   "name": "periodic re-benchmarking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sliced-a-b-tests": {
+   "name": "sliced A/B tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "one-sided-mann-whitney-tests": {
+   "name": "one-sided Mann-Whitney tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "diversity-tracking": {
+   "name": "diversity tracking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quality-monitoring": {
+   "name": "quality monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mann-whitney-test": {
+   "name": "Mann-Whitney test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sliced-evaluation": {
+   "name": "Sliced evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-gold-standard-baseline": {
+   "name": "Static gold-standard baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -88083,6 +88155,86 @@
    "string": 0.889,
    "cosine": 0.811,
    "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "statistical gate",
+   "b": "statistical trial",
+   "b_id": "statistical-trial",
+   "string": 0.788,
+   "cosine": 0.759,
+   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "input shift",
+   "b": "input drift",
+   "b_id": "input-drift",
+   "string": 0.818,
+   "cosine": 0.854,
+   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "feedback loop degradation",
+   "b": "feedback loop",
+   "b_id": "feedback-loop",
+   "string": 0.684,
+   "cosine": 0.873,
+   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "periodic re-benchmarking",
+   "b": "private benchmarking",
+   "b_id": "private-benchmarking",
+   "string": 0.773,
+   "cosine": 0.748,
+   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "diversity tracking",
+   "b": "version tracking",
+   "b_id": "version-tracking",
+   "string": 0.824,
+   "cosine": 0.78,
+   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "quality monitoring",
+   "b": "live monitoring",
+   "b_id": "live-monitoring",
+   "string": 0.788,
+   "cosine": 0.793,
+   "note": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Mann-Whitney test",
+   "b": "one-sided Mann-Whitney tests",
+   "b_id": "one-sided-mann-whitney-tests",
+   "string": 0.773,
+   "cosine": 0.871,
+   "note": "notes-on-quality-monitoring-drift-detection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Sliced evaluation",
+   "b": "Sealed evaluation",
+   "b_id": "sealed-evaluation",
+   "string": 0.882,
+   "cosine": 0.799,
+   "note": "notes-on-quality-monitoring-drift-detection",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
