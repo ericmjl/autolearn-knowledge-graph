@@ -196,6 +196,7 @@
 - [[notes-on-handling-flaky-tests-at-scale-auto-detection-suppression|Handling Flaky Tests at Scale: Auto Detection & Suppression]]
 - [[notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in|The Marathon of Scientific Reasoning: Robustness of Scientific Agents to Perturbations in Multi-Turn Interactions]]
 - [[notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and|Your agent didn't fail, it drifted. Detecting output and…]]
+- [[notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e|AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents]]
 
 ## Notes
 
@@ -399,6 +400,7 @@
 - [[benchmark-design-moves-the-measured-reward-hack-rate|Benchmark design moves the measured reward-hack rate]]
 - [[nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks|Nightly eval with explicit thresholds catches drift in hours, not weeks]]
 - [[onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge|Onset gates need a lightweight independent detector, not a slow LLM judge]]
+- [[learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation|Learned compaction shifts the failure mode from the trigger to the continuation]]
 
 ## Open questions
 

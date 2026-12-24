@@ -42652,6 +42652,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge.md"
+    },
+    {
+      "id": "raw-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+      "type": "RawArticle",
+      "label": "AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents",
+      "title": "AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents",
+      "url": "https://arxiv.org/html/2610.02163",
+      "hash_sha256": "5c772e3c3b7d6f19",
+      "fetched_at": "2026-12-24T22:02:18Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e.md",
+      "created_at": "2026-12-24T22:20:12Z"
+    },
+    {
+      "id": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+      "type": "SourceNote",
+      "label": "Notes on: AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents",
+      "title": "Notes on: AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents",
+      "raw": "autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+      "url": "https://arxiv.org/html/2610.02163",
+      "created_at": "2026-12-24T22:03:28Z",
+      "updated_at": "2026-12-24T22:03:28Z",
+      "path": "source-notes/notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e.md"
+    },
+    {
+      "id": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+      "type": "EvergreenNote",
+      "label": "Learned compaction shifts the failure mode from the trigger to the continuation",
+      "title": "Learned compaction shifts the failure mode from the trigger to the continuation",
+      "slug": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+      "inputs": [
+        "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+        "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2610.02163",
+        "https://codex.danielvaughan.com/2026/07/17/swe-mem-adaptive-memory-management-coding-agents-codex-cli-compaction-learned-compression-grpo/",
+        "https://www.ahood.dev/blog/model-managed-context-compaction",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-24T22:15:22Z",
+      "updated_at": "2026-12-24T22:15:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation.md"
     }
   ],
   "edges": [
@@ -65219,6 +65269,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -65692,6 +65763,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-auto-router-for-llms-when-automatic-model-routing-pays-off",
       "target": "raw-auto-router-for-llms-when-automatic-model-routing-pays-off"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+      "target": "raw-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e"
     },
     {
       "type": "SUMMARIZES",
@@ -74653,6 +74729,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+      "target": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+      "target": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "lineage-validity-not-state-freshness-authorizes-an-action",
       "target": "notes-on-fresh-memory-stale-plans-dependency-scoped-validation-for-distributed-llm-agent-memory"
     },
@@ -78898,22 +78984,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
-      "target": "agent-trajectories",
+      "source": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
-      "target": "multi-agent-systems",
+      "source": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+      "target": "coding-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
-      "target": "multi-agent-systems",
+      "source": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

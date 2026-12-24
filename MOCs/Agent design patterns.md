@@ -107,6 +107,7 @@
 - [[notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60|Cursor Trained a Classifier on 600,000 Requests. It Beats Manual Model-Picking by 60%.]]
 - [[notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval|Multi-agent LLM failure modes, and how to contain error propagation | LatentEval]]
 - [[notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in|Trajectory Guard -- A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI]]
+- [[notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e|AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents]]
 
 ## Notes
 

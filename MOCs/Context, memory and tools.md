@@ -137,6 +137,7 @@
 - [[anchor-selection-amortizes-across-contexts-while-reconstruction-stays-per-context|Anchor selection amortizes across contexts while reconstruction stays per context]]
 - [[agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message|Agent boundaries break W3C tracing unless context travels inside the message]]
 - [[a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend|A shared ceiling leaks unless each sub-agent thread tracks its own spend]]
+- [[learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation|Learned compaction shifts the failure mode from the trigger to the continuation]]
 
 ## Open questions
 
