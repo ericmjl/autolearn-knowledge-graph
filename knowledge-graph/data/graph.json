@@ -28398,7 +28398,8 @@
       "inputs": [
         "notes-on-milestone-based-agent-evaluation-snorkel-research",
         "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket",
-        "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes"
+        "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes",
+        "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1"
       ],
       "provenance_urls": [
         "https://snorkel.ai/blog/long-horizon-ai-agent-evaluation-training/",
@@ -28406,10 +28407,11 @@
         "https://sierra.ai/blog/benchmarking-ai-agents",
         "https://eugeneyan.com/writing/public-evals",
         "https://arxiv.org/abs/2407.01502",
-        "https://arxiv.org/abs/2401.07339"
+        "https://arxiv.org/abs/2401.07339",
+        "https://research.snorkel.ai/thoughts/long-horizon-ai-agent-evaluation-training/"
       ],
       "created_at": "2026-12-13T16:17:31Z",
-      "updated_at": "2026-12-13T16:17:31Z",
+      "updated_at": "2026-12-24T15:11:35Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -42301,6 +42303,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review.md"
+    },
+    {
+      "id": "raw-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+      "type": "RawArticle",
+      "label": "Milestone-Based Agent Evaluation | Snorkel Research",
+      "title": "Milestone-Based Agent Evaluation | Snorkel Research",
+      "url": "https://research.snorkel.ai/thoughts/long-horizon-ai-agent-evaluation-training/",
+      "hash_sha256": "d6a3d1e670403029",
+      "fetched_at": "2026-12-24T15:02:36Z",
+      "fetch_status": "ok",
+      "domain": "research.snorkel.ai",
+      "path": "raw/milestone-based-agent-evaluation-snorkel-research-d6a3d1.md",
+      "created_at": "2026-12-24T15:15:29Z"
+    },
+    {
+      "id": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+      "type": "SourceNote",
+      "label": "Notes on: Milestone-Based Agent Evaluation | Snorkel Research",
+      "title": "Notes on: Milestone-Based Agent Evaluation | Snorkel Research",
+      "raw": "milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+      "url": "https://research.snorkel.ai/thoughts/long-horizon-ai-agent-evaluation-training/",
+      "created_at": "2026-12-24T15:04:31Z",
+      "updated_at": "2026-12-24T15:04:31Z",
+      "path": "source-notes/notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1.md"
     }
   ],
   "edges": [
@@ -64686,6 +64712,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -66864,6 +66897,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
       "target": "raw-microvm-snapshotting-warm-starts-no-warm-pool"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+      "target": "raw-milestone-based-agent-evaluation-snorkel-research-d6a3d1"
     },
     {
       "type": "SUMMARIZES",
@@ -74349,6 +74387,11 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+      "target": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax",
       "target": "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model"
     },
@@ -78265,8 +78308,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
-      "target": "reasoning-trace",
+      "source": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+      "target": "agent-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

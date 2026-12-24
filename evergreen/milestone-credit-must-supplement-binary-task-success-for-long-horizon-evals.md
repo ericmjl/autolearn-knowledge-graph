@@ -2,11 +2,11 @@
 type: "evergreen"
 title: "Milestone credit must supplement binary task-success for long-horizon evals"
 created_at: "2026-12-13T16:17:31Z"
-updated_at: "2026-12-13T16:17:31Z"
-inputs: ["notes-on-milestone-based-agent-evaluation-snorkel-research", "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket", "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes"]
-provenance_urls: ["https://snorkel.ai/blog/long-horizon-ai-agent-evaluation-training/", "https://arxiv.org/html/2603.29231v1", "https://sierra.ai/blog/benchmarking-ai-agents", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
+updated_at: "2026-12-24T15:11:35Z"
+inputs: ["notes-on-milestone-based-agent-evaluation-snorkel-research", "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket", "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes", "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1"]
+provenance_urls: ["https://snorkel.ai/blog/long-horizon-ai-agent-evaluation-training/", "https://arxiv.org/html/2603.29231v1", "https://sierra.ai/blog/benchmarking-ai-agents", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://research.snorkel.ai/thoughts/long-horizon-ai-agent-evaluation-training/"]
 refutation_status: "untested"
-answers_questions: ["How should pass^k and duration-bucket decay measurements be combined with end-state outcome checks for long-horizon agent deployments?"]
+answers_questions: ["How should pass^k and duration-bucket decay measurements be combined with end-state outcome checks for long-horizon agent deployments?", "How does milestone credit as an eval signal compare with step credit as a training signal for long-horizon agents?"]
 ---
 
 # Milestone credit must supplement binary task-success for long-horizon evals
@@ -24,6 +24,7 @@ The same intermediate structure pays off inside rollouts, not only in scoring. G
 ## Where it comes from
 
 - [[notes-on-milestone-based-agent-evaluation-snorkel-research|Milestone-Based Agent Evaluation | Snorkel Research]]
+- [[notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1|Milestone-Based Agent Evaluation | Snorkel Research]]
 
 ## What this builds on
 
