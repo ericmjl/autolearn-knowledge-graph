@@ -3058,6 +3058,13 @@
   "publication": "Snorkel Research",
   "date": "2026-08-05"
  },
+ "milestone-based-agent-evaluation-snorkel-research-d6a3d1": {
+  "title": "Milestone-Based Agent Evaluation | Snorkel Research",
+  "url": "https://research.snorkel.ai/thoughts/long-horizon-ai-agent-evaluation-training/",
+  "authors": "Zhengyang Qi",
+  "publication": "Snorkel Research",
+  "date": "2026-08-05"
+ },
  "mimo-code-scaling-coding-agents-to-long-horizon-tasks": {
   "title": "MiMo Code: Scaling Coding Agents to Long-Horizon Tasks",
   "url": "https://mimo.xiaomi.com/blog/mimo-code-long-horizon",
