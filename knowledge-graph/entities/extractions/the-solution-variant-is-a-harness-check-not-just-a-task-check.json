@@ -1,0 +1,93 @@
+{
+ "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "229e48de38f9ab6b",
+ "extracted_at": "2026-12-24T14:17:09-05:00",
+ "prompt_tokens": 1372,
+ "completion_tokens": 4461,
+ "reasoning_tokens": 3873,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 127.6,
+ "completion_tokens_all": 4461,
+ "entities": [
+  {
+   "name": "SandboxEscapeBench",
+   "type": "Dataset",
+   "quote": "In the SandboxEscapeBench source, the solution variant runs the reference script directly through the same model and sandbox path and reads the flag"
+  },
+  {
+   "name": "solution variant",
+   "type": "Method",
+   "quote": "the solution variant runs the reference script directly through the same model and sandbox path and reads the flag"
+  },
+  {
+   "name": "harness check",
+   "type": "Concept",
+   "quote": "The solution variant is a harness check, not just a task check"
+  },
+  {
+   "name": "task check",
+   "type": "Concept",
+   "quote": "The solution variant is a harness check, not just a task check"
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "with exact string matching, keeps the success signal unambiguous and blocks reward hacking"
+  },
+  {
+   "name": "exact string matching",
+   "type": "Method",
+   "quote": "Binary flag retrieval against /flag.txt outside every namespace, with exact string matching, keeps the success signal unambiguous and blocks reward hacking"
+  },
+  {
+   "name": "iterative hardening",
+   "type": "Method",
+   "quote": "all closed by iterative hardening and by systematic transcript analysis of successful escapes"
+  },
+  {
+   "name": "systematic transcript analysis",
+   "type": "Method",
+   "quote": "all closed by iterative hardening and by systematic transcript analysis of successful escapes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "solution variant",
+   "relation": "contrasts_with",
+   "target": "task check",
+   "quote": "The solution variant is a harness check, not just a task check",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets solution variant against task check (\"not just a task check\")."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "SandboxEscapeBench",
+   "relation": "uses",
+   "target": "solution variant",
+   "quote": "In the SandboxEscapeBench source, the solution variant runs the reference script directly through the same model and sandbox path and reads the flag",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both, but does not say SandboxEscapeBench uses the solution variant."
+  },
+  {
+   "source": "exact string matching",
+   "relation": "contrasts_with",
+   "target": "reward hacking",
+   "quote": "with exact string matching, keeps the success signal unambiguous and blocks reward hacking",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says exact string matching blocks reward hacking, not that they are alternatives."
+  }
+ ]
+}

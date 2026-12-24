@@ -58966,6 +58966,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "sandboxescapebench": {
+   "name": "SandboxEscapeBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-flag-retrieval": {
+   "name": "exact flag retrieval",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "solution-variant": {
+   "name": "solution variant",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quantifying-frontier-llm-capabilities-for-container-sandbox-escape": {
+   "name": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inference-time-compute": {
+   "name": "inference-time compute",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-check": {
+   "name": "harness check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-check": {
+   "name": "task check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-string-matching": {
+   "name": "exact string matching",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "iterative-hardening": {
+   "name": "iterative hardening",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "systematic-transcript-analysis": {
+   "name": "systematic transcript analysis",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -90281,6 +90341,46 @@
    "string": 0.815,
    "cosine": 0.947,
    "note": "benchmark-design-moves-the-measured-reward-hack-rate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "solution variant",
+   "b": "evaluation variants",
+   "b_id": "evaluation-variants",
+   "string": 0.824,
+   "cosine": 0.77,
+   "note": "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harness check",
+   "b": "harness changes",
+   "b_id": "harness-changes",
+   "string": 0.815,
+   "cosine": 0.825,
+   "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task check",
+   "b": "leak check",
+   "b_id": "leak-check",
+   "string": 0.8,
+   "cosine": 0.774,
+   "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "exact string matching",
+   "b": "string matching",
+   "b_id": "string-matching",
+   "string": 0.833,
+   "cosine": 0.918,
+   "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

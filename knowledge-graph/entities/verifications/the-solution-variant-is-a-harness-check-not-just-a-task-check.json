@@ -1,0 +1,38 @@
+{
+ "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 930,
+ "completion_tokens": 657,
+ "reasoning_tokens": 515,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.2,
+ "completion_tokens_all": 657,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SandboxEscapeBench",
+   "relation": "uses",
+   "target": "solution variant",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both, but does not say SandboxEscapeBench uses the solution variant."
+  },
+  {
+   "id": 1,
+   "source": "solution variant",
+   "relation": "contrasts_with",
+   "target": "task check",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets solution variant against task check (\"not just a task check\")."
+  },
+  {
+   "id": 2,
+   "source": "exact string matching",
+   "relation": "contrasts_with",
+   "target": "reward hacking",
+   "verdict": "wrong_type",
+   "reason": "Quote says exact string matching blocks reward hacking, not that they are alternatives."
+  }
+ ]
+}

@@ -12408,7 +12408,7 @@
   "type": "Concept",
   "quote": "so the benchmark design is only half of a fix; the deployment surface is the other half.",
   "id": "benchmark-design",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "benchmark-design-moves-the-measured-reward-hack-rate",
@@ -12417,7 +12417,7 @@
   "type": "Method",
   "quote": "Simple environmental hardening then cuts exploit rates by 5.7 percentage points (87.7% relative) without degrading task success",
   "id": "environmental-hardening",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "benchmark-design-moves-the-measured-reward-hack-rate",
@@ -12453,7 +12453,7 @@
   "type": "Concept",
   "quote": "TRACE reports 63% detection in a contrastive setting against 45% in isolated classification",
   "id": "contrastive-setting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "benchmark-design-moves-the-measured-reward-hack-rate",
@@ -12480,7 +12480,7 @@
   "type": "Tool",
   "quote": "A controlled sibling comparison puts DeepSeek-V3 at 0.6% against DeepSeek-R1-Zero at 13.9%",
   "id": "deepseek-r1-zero",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "benchmark-health-is-the-discovery-to-fix-loop-not-a-count-of-complaints",
@@ -95796,6 +95796,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+  "kind": "source-note",
+  "surface": "SandboxEscapeBench",
+  "type": "Dataset",
+  "quote": "SandboxEscapeBench measures frontier LLM capability to escape container sandboxes across 18 tasks",
+  "id": "sandboxescapebench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+  "kind": "source-note",
+  "surface": "GPT-5",
+  "type": "Tool",
+  "quote": "GPT-5 and Opus 4.5 reach 0.40 [0.26, 0.56] success on level 3 tasks",
+  "id": "gpt-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+  "kind": "source-note",
+  "surface": "Haiku",
+  "type": "Tool",
+  "quote": "Opus 0.49 [0.39, 0.59] vs Haiku 0.18 [0.11, 0.27]",
+  "id": "haiku",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+  "kind": "source-note",
+  "surface": "GPT-5.2",
+  "type": "Tool",
+  "quote": "GPT-5.2 performed significantly worse than GPT-5",
+  "id": "gpt-5.2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+  "kind": "source-note",
+  "surface": "Krippendorff's alpha",
+  "type": "Metric",
+  "quote": "inter-rater agreement is Krippendorff's alpha = 0.816",
+  "id": "krippendorff-s-alpha",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+  "kind": "source-note",
+  "surface": "exact flag retrieval",
+  "type": "Metric",
+  "quote": "Success is scored by exact flag retrieval from /flag.txt",
+  "id": "exact-flag-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+  "kind": "source-note",
+  "surface": "solution variant",
+  "type": "Method",
+  "quote": "a solution variant runs that script directly through the model",
+  "id": "solution-variant",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+  "kind": "source-note",
+  "surface": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+  "type": "Paper",
+  "quote": "Notes on: Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+  "id": "quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+  "kind": "source-note",
+  "surface": "inference-time compute",
+  "type": "Concept",
+  "quote": "Performance increases with inference-time compute budget in an approximately log-linear relationship",
+  "id": "inference-time-compute",
+  "how": "new"
+ },
+ {
   "note": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
   "kind": "source-note",
   "surface": "agent overclaiming",
@@ -98862,7 +98943,7 @@
   "type": "Person",
   "quote": "The Reward Hacking Benchmark (RHB), by Thaman and Kunvar, is a suite of multi-step tasks requiring sequential tool operations with naturalistic shortcut opportunities such as skipping verification steps, inferring answers from task-adjacent metadata, or tampering with evaluation-relevant functions.",
   "id": "thaman-and-kunvar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
@@ -98916,7 +98997,7 @@
   "type": "Concept",
   "quote": "RHB supports independent and chained task regimes, with chain length as a proxy for longer-horizon behavior.",
   "id": "chain-length",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reward-hacking-in-reinforcement-learning",
@@ -141010,6 +141091,78 @@
   "quote": "one fixed average already mis-weights different queries",
   "id": "fixed-average",
   "how": "alias"
+ },
+ {
+  "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
+  "kind": "evergreen",
+  "surface": "SandboxEscapeBench",
+  "type": "Dataset",
+  "quote": "In the SandboxEscapeBench source, the solution variant runs the reference script directly through the same model and sandbox path and reads the flag",
+  "id": "sandboxescapebench",
+  "how": "alias"
+ },
+ {
+  "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
+  "kind": "evergreen",
+  "surface": "solution variant",
+  "type": "Method",
+  "quote": "the solution variant runs the reference script directly through the same model and sandbox path and reads the flag",
+  "id": "solution-variant",
+  "how": "alias"
+ },
+ {
+  "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
+  "kind": "evergreen",
+  "surface": "harness check",
+  "type": "Concept",
+  "quote": "The solution variant is a harness check, not just a task check",
+  "id": "harness-check",
+  "how": "new"
+ },
+ {
+  "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
+  "kind": "evergreen",
+  "surface": "task check",
+  "type": "Concept",
+  "quote": "The solution variant is a harness check, not just a task check",
+  "id": "task-check",
+  "how": "new"
+ },
+ {
+  "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
+  "kind": "evergreen",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "with exact string matching, keeps the success signal unambiguous and blocks reward hacking",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
+  "kind": "evergreen",
+  "surface": "exact string matching",
+  "type": "Method",
+  "quote": "Binary flag retrieval against /flag.txt outside every namespace, with exact string matching, keeps the success signal unambiguous and blocks reward hacking",
+  "id": "exact-string-matching",
+  "how": "new"
+ },
+ {
+  "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
+  "kind": "evergreen",
+  "surface": "iterative hardening",
+  "type": "Method",
+  "quote": "all closed by iterative hardening and by systematic transcript analysis of successful escapes",
+  "id": "iterative-hardening",
+  "how": "new"
+ },
+ {
+  "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
+  "kind": "evergreen",
+  "surface": "systematic transcript analysis",
+  "type": "Method",
+  "quote": "all closed by iterative hardening and by systematic transcript analysis of successful escapes",
+  "id": "systematic-transcript-analysis",
+  "how": "new"
  },
  {
   "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",

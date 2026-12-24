@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 951,
+ "completion_tokens": 373,
+ "reasoning_tokens": 271,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.0,
+ "completion_tokens_all": 373,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-5.2",
+   "relation": "contrasts_with",
+   "target": "GPT-5",
+   "verdict": "supported",
+   "reason": "Quote directly compares GPT-5.2 worse than GPT-5, setting them against each other."
+  },
+  {
+   "id": 1,
+   "source": "SandboxEscapeBench",
+   "relation": "uses",
+   "target": "solution variant",
+   "verdict": "co_mention",
+   "reason": "Quote mentions solution variant and benchmark together but does not assert the benchmark uses it."
+  }
+ ]
+}

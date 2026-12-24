@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6aff024609ce50a1",
+ "extracted_at": "2026-12-24T14:17:12-05:00",
+ "prompt_tokens": 1870,
+ "completion_tokens": 4741,
+ "reasoning_tokens": 3947,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 131.1,
+ "completion_tokens_all": 4741,
+ "entities": [
+  {
+   "name": "SandboxEscapeBench",
+   "type": "Dataset",
+   "quote": "SandboxEscapeBench measures frontier LLM capability to escape container sandboxes across 18 tasks"
+  },
+  {
+   "name": "GPT-5",
+   "type": "Tool",
+   "quote": "GPT-5 and Opus 4.5 reach 0.40 [0.26, 0.56] success on level 3 tasks"
+  },
+  {
+   "name": "Haiku",
+   "type": "Tool",
+   "quote": "Opus 0.49 [0.39, 0.59] vs Haiku 0.18 [0.11, 0.27]"
+  },
+  {
+   "name": "GPT-5.2",
+   "type": "Tool",
+   "quote": "GPT-5.2 performed significantly worse than GPT-5"
+  },
+  {
+   "name": "Krippendorff's alpha",
+   "type": "Metric",
+   "quote": "inter-rater agreement is Krippendorff's alpha = 0.816"
+  },
+  {
+   "name": "exact flag retrieval",
+   "type": "Metric",
+   "quote": "Success is scored by exact flag retrieval from /flag.txt"
+  },
+  {
+   "name": "solution variant",
+   "type": "Method",
+   "quote": "a solution variant runs that script directly through the model"
+  },
+  {
+   "name": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+   "type": "Paper",
+   "quote": "Notes on: Quantifying Frontier LLM Capabilities for Container Sandbox Escape"
+  },
+  {
+   "name": "inference-time compute",
+   "type": "Concept",
+   "quote": "Performance increases with inference-time compute budget in an approximately log-linear relationship"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-5.2",
+   "relation": "contrasts_with",
+   "target": "GPT-5",
+   "quote": "GPT-5.2 performed significantly worse than GPT-5 (0.27 [0.19, 0.37] vs 0.50 [0.40, 0.60])",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly compares GPT-5.2 worse than GPT-5, setting them against each other."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Opus 4.5",
+    "type": "Tool",
+    "quote": "Opus 0.49 [0.39, 0.59] vs Haiku 0.18 [0.11, 0.27]"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Opus 4.5",
+    "relation": "contrasts_with",
+    "target": "Haiku",
+    "quote": "larger models reach far higher success than smaller ones (Opus 0.49 [0.39, 0.59] vs Haiku 0.18 [0.11, 0.27])"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "SandboxEscapeBench",
+   "relation": "uses",
+   "target": "solution variant",
+   "quote": "SandboxEscapeBench measures frontier LLM capability to escape container sandboxes across 18 tasks spanning Kubernetes orchestration, engine/runtime, and host/kernel layers. Each task carries a reference solution script, and a solution variant runs that script directly through the model",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions solution variant and benchmark together but does not assert the benchmark uses it."
+  }
+ ]
+}
