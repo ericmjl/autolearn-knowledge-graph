@@ -2358,6 +2358,13 @@
   "publication": "All Days Tech",
   "date": "2025-12-18"
  },
+ "human-in-the-loop-evaluation-that-scales-alpesh-nakrani": {
+  "title": "Human-in-the-Loop Evaluation That Scales | Alpesh Nakrani",
+  "url": "https://alpeshnakrani.com/blog/human-in-the-loop-evaluation/",
+  "authors": "Alpesh Nakrani",
+  "publication": "Alpesh Nakrani",
+  "date": "2026-06-11"
+ },
  "ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast": {
   "title": "IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST",
   "url": "https://huggingface.co/blog/ibm-research/itbenchandmast",
