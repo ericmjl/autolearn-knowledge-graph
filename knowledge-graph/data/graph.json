@@ -42327,6 +42327,56 @@
       "created_at": "2026-12-24T15:04:31Z",
       "updated_at": "2026-12-24T15:04:31Z",
       "path": "source-notes/notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1.md"
+    },
+    {
+      "id": "raw-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+      "type": "RawArticle",
+      "label": "Your agent didn't fail, it drifted. Detecting output and\u2026",
+      "title": "Your agent didn't fail, it drifted. Detecting output and\u2026",
+      "url": "https://runvouch.com/blog/agent-drift-detection-output-size-duration",
+      "hash_sha256": "fc47a8280c3b0e98",
+      "fetched_at": "2026-12-24T16:02:02Z",
+      "fetch_status": "ok",
+      "domain": "runvouch.com",
+      "path": "raw/your-agent-didn-t-fail-it-drifted-detecting-output-and.md",
+      "created_at": "2026-12-24T16:17:29Z"
+    },
+    {
+      "id": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+      "type": "SourceNote",
+      "label": "Notes on: Your agent didn't fail, it drifted. Detecting output and\u2026",
+      "title": "Notes on: Your agent didn't fail, it drifted. Detecting output and\u2026",
+      "raw": "your-agent-didn-t-fail-it-drifted-detecting-output-and",
+      "url": "https://runvouch.com/blog/agent-drift-detection-output-size-duration",
+      "created_at": "2026-12-24T16:02:44Z",
+      "updated_at": "2026-12-24T16:02:44Z",
+      "path": "source-notes/notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and.md"
+    },
+    {
+      "id": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+      "type": "EvergreenNote",
+      "label": "A 7-run MAD baseline on duration and size catches silent drift that exit 0 hides",
+      "title": "A 7-run MAD baseline on duration and size catches silent drift that exit 0 hides",
+      "slug": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+      "inputs": [
+        "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+        "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon"
+      ],
+      "provenance_urls": [
+        "https://runvouch.com/blog/agent-drift-detection-output-size-duration",
+        "https://jatinbansal.com/ai-engineering/long-horizon-reliability/",
+        "https://arxiv.org/html/2603.29231v1",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-24T16:13:57Z",
+      "updated_at": "2026-12-24T16:13:57Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides.md"
     }
   ],
   "edges": [
@@ -64719,6 +64769,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+      "target": "agent-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -68385,6 +68442,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+      "target": "raw-your-agent-didn-t-fail-it-drifted-detecting-output-and"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
       "target": "raw-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk"
     },
@@ -68502,6 +68564,16 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co",
       "target": "raw-your-users-drift-while-your-model-stands-still-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+      "target": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+      "target": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon"
     },
     {
       "type": "SYNTHESIZES",
@@ -78308,8 +78380,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
-      "target": "agent-evaluation",
+      "source": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+      "target": "exit-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
