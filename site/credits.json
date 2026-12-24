@@ -3611,6 +3611,13 @@
   "publication": "arXiv",
   "date": "2025-12-30"
  },
+ "quantifying-frontier-llm-capabilities-for-container-sandbox-escape": {
+  "title": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+  "url": "https://arxiv.org/html/2603.02277",
+  "authors": "Rahul Marchand Affiliation University",
+  "publication": "arXiv",
+  "date": "2025-08-25"
+ },
  "quantifying-overclaiming-propensity-in-frontier-llm-agents": {
   "title": "Quantifying Overclaiming Propensity in Frontier LLM Agents",
   "url": "https://arxiv.org/html/2609.20812",
