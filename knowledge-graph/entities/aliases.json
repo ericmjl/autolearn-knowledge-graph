@@ -39817,12 +39817,6 @@
    "aliases": [],
    "status": "auto"
   },
-  "milestone-traces": {
-   "name": "milestone traces",
-   "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
   "gigpo": {
    "name": "GiGPO",
    "type": "Method",
@@ -39847,12 +39841,6 @@
    "aliases": [],
    "status": "auto"
   },
-  "snorkel": {
-   "name": "Snorkel",
-   "type": "Organization",
-   "aliases": [],
-   "status": "auto"
-  },
   "milestone-based-evaluation": {
    "name": "Milestone-based evaluation",
    "type": "Concept",
@@ -39862,7 +39850,9 @@
   "binary-task-success": {
    "name": "binary task-success",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Binary task success"
+   ],
    "status": "auto"
   },
   "weighted-rubric": {
@@ -58773,6 +58763,24 @@
   "quarterly-ai-specific-vendor-risk-reviews": {
    "name": "quarterly AI-specific vendor risk reviews",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "snorkel-research": {
+   "name": "Snorkel Research",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "windowsworld": {
+   "name": "WindowsWorld",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "subgoal-completion": {
+   "name": "subgoal completion",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -89920,6 +89928,16 @@
    "string": 0.774,
    "cosine": 0.816,
    "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "subgoal completion",
+   "b": "goal completion rate",
+   "b_id": "goal-completion-rate",
+   "string": 0.789,
+   "cosine": 0.729,
+   "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

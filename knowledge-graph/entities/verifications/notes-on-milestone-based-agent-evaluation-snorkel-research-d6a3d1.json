@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1223,
+ "completion_tokens": 777,
+ "reasoning_tokens": 499,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 41.4,
+ "completion_tokens_all": 777,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Binary task success",
+   "relation": "contrasts_with",
+   "target": "Milestone-based evaluation",
+   "verdict": "supported",
+   "reason": "Quote contrasts binary task success with milestone-based evaluation."
+  },
+  {
+   "id": 1,
+   "source": "WindowsWorld",
+   "relation": "measured_by",
+   "target": "subgoal completion",
+   "verdict": "supported",
+   "reason": "Quote states WindowsWorld averages subgoal completion, not pass/fail."
+  },
+  {
+   "id": 2,
+   "source": "GiGPO",
+   "relation": "improves_on",
+   "target": "GRPO",
+   "verdict": "supported",
+   "reason": "Quote says GiGPO gains over GRPO on ALFWorld and WebShop."
+  },
+  {
+   "id": 3,
+   "source": "GiGPO",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "supported",
+   "reason": "Quote reports GiGPO gains on ALFWorld."
+  },
+  {
+   "id": 4,
+   "source": "BEACON",
+   "relation": "improves_on",
+   "target": "GRPO",
+   "verdict": "supported",
+   "reason": "Quote reports BEACON 92.9% vs GRPO 53.5%."
+  },
+  {
+   "id": 5,
+   "source": "BEACON",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "supported",
+   "reason": "Quote reports BEACON success on long ALFWorld tasks."
+  },
+  {
+   "id": 6,
+   "source": "ADMIRE",
+   "relation": "evaluated_on",
+   "target": "AndroidWorld",
+   "verdict": "supported",
+   "reason": "Quote says ADMIRE improves AndroidWorld success."
+  }
+ ]
+}

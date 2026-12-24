@@ -4,15 +4,15 @@
  "prompt_version": "e3",
  "model": "inkling-2-mini",
  "mode": "whole",
- "note_sha": "83de658c20afa2a0",
- "extracted_at": "2026-12-13T11:23:37-05:00",
- "prompt_tokens": 1536,
- "completion_tokens": 5314,
- "reasoning_tokens": 3956,
+ "note_sha": "b50a9bd1b91bb86f",
+ "extracted_at": "2026-12-24T10:22:57-05:00",
+ "prompt_tokens": 1576,
+ "completion_tokens": 6527,
+ "reasoning_tokens": 5325,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 116.4,
- "completion_tokens_all": 5314,
+ "seconds": 361.2,
+ "completion_tokens_all": 6527,
  "entities": [
   {
    "name": "milestone credit",
@@ -35,106 +35,94 @@
    "quote": "Pass^k is necessary but not sufficient alone, because end-state checks probe what actually landed"
   },
   {
-   "name": "milestone traces",
-   "type": "Concept",
-   "quote": "In the Snorkel milestone source, late failure hides substantial successful work, and milestone traces preserve which states were reached"
-  },
-  {
    "name": "GiGPO",
    "type": "Method",
-   "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld while keeping the same rollout workload."
+   "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld"
   },
   {
    "name": "BEACON",
    "type": "Method",
-   "quote": "BEACON partitions long rollouts at verified milestone boundaries, reports 92.9% success against 53.5% for GRPO, and lifts effective sample utilization from 23.7% to 82.0%."
+   "quote": "BEACON partitions long rollouts at verified milestone boundaries, reports 92.9% success against 53.5% for GRPO"
   },
   {
    "name": "ADMIRE",
    "type": "Method",
-   "quote": "ADMIRE learns milestones from successful trajectories and gains over 10 points on AndroidWorld."
+   "quote": "ADMIRE learns milestones from successful trajectories and gains over 10 points on AndroidWorld"
   },
   {
    "name": "GRPO",
    "type": "Method",
-   "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld while keeping the same rollout workload."
+   "quote": "reports over 12% gains over GRPO on ALFWorld"
   },
   {
    "name": "ALFWorld",
    "type": "Dataset",
-   "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld while keeping the same rollout workload."
+   "quote": "reports over 12% gains over GRPO on ALFWorld"
   },
   {
    "name": "AndroidWorld",
    "type": "Dataset",
-   "quote": "ADMIRE learns milestones from successful trajectories and gains over 10 points on AndroidWorld."
+   "quote": "gains over 10 points on AndroidWorld"
   },
   {
-   "name": "Snorkel",
+   "name": "Agents' Last Exam",
+   "type": "Dataset",
+   "quote": "Agents' Last Exam gates a required precondition and assigns zero when the gate fails"
+  },
+  {
+   "name": "Snorkel Research",
    "type": "Organization",
-   "quote": "In the Snorkel milestone source, late failure hides substantial successful work, and milestone traces preserve which states were reached"
+   "quote": "Milestone-Based Agent Evaluation | Snorkel Research"
   }
  ],
  "relations": [
   {
-   "source": "long-horizon evals",
-   "relation": "uses",
-   "target": "milestone credit",
+   "source": "milestone credit",
+   "relation": "part_of",
+   "target": "long-horizon evals",
    "quote": "Long-horizon evals should carry milestone credit alongside pass^k and end-state checks, not replace either.",
    "verifier": "supported",
-   "verifier_reason": "Quote says long-horizon evals should carry milestone credit.",
-   "quarantined": true,
-   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+   "verifier_reason": "Long-horizon evals should carry milestone credit alongside other checks."
   },
   {
-   "source": "long-horizon evals",
-   "relation": "uses",
+   "source": "pass^k",
+   "relation": "depends_on",
    "target": "end-state checks",
-   "quote": "Long-horizon evals should carry milestone credit alongside pass^k and end-state checks, not replace either.",
+   "quote": "Pass^k is necessary but not sufficient alone, because end-state checks probe what actually landed",
    "verifier": "supported",
-   "verifier_reason": "Quote says evals should carry milestone credit alongside end-state checks.",
-   "quarantined": true,
-   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
-  },
-  {
-   "source": "GiGPO",
-   "relation": "improves_on",
-   "target": "GRPO",
-   "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld while keeping the same rollout workload.",
-   "verifier": "supported",
-   "verifier_reason": "Quote reports over 12% gains over GRPO."
+   "verifier_reason": "Pass^k is necessary but not sufficient alone; end-state checks probe what landed."
   },
   {
    "source": "GiGPO",
    "relation": "evaluated_on",
    "target": "ALFWorld",
-   "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld while keeping the same rollout workload.",
+   "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld",
    "verifier": "supported",
-   "verifier_reason": "Quote reports gains on ALFWorld."
+   "verifier_reason": "GiGPO reports gains on ALFWorld."
+  },
+  {
+   "source": "GiGPO",
+   "relation": "improves_on",
+   "target": "GRPO",
+   "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld",
+   "verifier": "supported",
+   "verifier_reason": "GiGPO reports over 12% gains over GRPO."
   },
   {
    "source": "BEACON",
    "relation": "improves_on",
    "target": "GRPO",
-   "quote": "BEACON partitions long rollouts at verified milestone boundaries, reports 92.9% success against 53.5% for GRPO, and lifts effective sample utilization from 23.7% to 82.0%.",
+   "quote": "BEACON partitions long rollouts at verified milestone boundaries, reports 92.9% success against 53.5% for GRPO",
    "verifier": "supported",
-   "verifier_reason": "Quote reports 92.9% success against 53.5% for GRPO."
+   "verifier_reason": "BEACON reports 92.9% success against 53.5% for GRPO."
   },
   {
    "source": "ADMIRE",
    "relation": "evaluated_on",
    "target": "AndroidWorld",
-   "quote": "ADMIRE learns milestones from successful trajectories and gains over 10 points on AndroidWorld.",
+   "quote": "ADMIRE learns milestones from successful trajectories and gains over 10 points on AndroidWorld",
    "verifier": "supported",
-   "verifier_reason": "Quote reports over 10 points on AndroidWorld."
-  },
-  {
-   "source": "pass^k",
-   "relation": "contrasts_with",
-   "target": "end-state checks",
-   "quote": "Pass^k is necessary but not sufficient alone, because end-state checks probe what actually landed",
-   "verifier": "supported",
-   "verifier_reason": "Quote contrasts pass^k necessity with end-state checks' sufficiency."
+   "verifier_reason": "ADMIRE gains over 10 points on AndroidWorld."
   }
  ],
  "dropped": [],
@@ -151,16 +139,25 @@
    "target": "pass^k",
    "quote": "Long-horizon evals should carry milestone credit alongside pass^k and end-state checks, not replace either.",
    "verifier": "supported",
-   "verifier_reason": "Quote says evals should carry milestone credit alongside pass^k.",
+   "verifier_reason": "Long-horizon evals carry milestone credit alongside pass^k.",
    "rule": "uses with Metric object dropped"
   },
   {
-   "source": "milestone traces",
-   "relation": "proposed_by",
-   "target": "Snorkel",
-   "quote": "In the Snorkel milestone source, late failure hides substantial successful work, and milestone traces preserve which states were reached",
+   "source": "milestone credit",
+   "relation": "uses",
+   "target": "pass^k",
+   "quote": "Long-horizon evals should carry milestone credit alongside pass^k and end-state checks, not replace either.",
    "verifier": "co_mention",
-   "verifier_reason": "Snorkel and milestone traces are mentioned together, but no proposal relation is asserted."
+   "verifier_reason": "Milestone credit is alongside pass^k, not using it.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "milestone credit",
+   "relation": "uses",
+   "target": "end-state checks",
+   "quote": "Long-horizon evals should carry milestone credit alongside pass^k and end-state checks, not replace either.",
+   "verifier": "co_mention",
+   "verifier_reason": "Milestone credit is alongside end-state checks, not using them."
   }
  ]
 }

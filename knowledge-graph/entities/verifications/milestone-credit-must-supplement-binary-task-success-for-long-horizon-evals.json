@@ -2,85 +2,85 @@
  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
  "verifier_version": "v2",
  "candidates": 9,
- "prompt_tokens": 1255,
- "completion_tokens": 1031,
- "reasoning_tokens": 677,
+ "prompt_tokens": 1211,
+ "completion_tokens": 1388,
+ "reasoning_tokens": 1027,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 21.9,
- "completion_tokens_all": 1031,
+ "seconds": 64.3,
+ "completion_tokens_all": 1388,
  "judgments": [
   {
    "id": 0,
-   "source": "long-horizon evals",
-   "relation": "uses",
-   "target": "milestone credit",
+   "source": "milestone credit",
+   "relation": "part_of",
+   "target": "long-horizon evals",
    "verdict": "supported",
-   "reason": "Quote says long-horizon evals should carry milestone credit."
+   "reason": "Long-horizon evals should carry milestone credit alongside other checks."
   },
   {
    "id": 1,
-   "source": "long-horizon evals",
-   "relation": "uses",
-   "target": "pass^k",
+   "source": "pass^k",
+   "relation": "depends_on",
+   "target": "end-state checks",
    "verdict": "supported",
-   "reason": "Quote says evals should carry milestone credit alongside pass^k."
+   "reason": "Pass^k is necessary but not sufficient alone; end-state checks probe what landed."
   },
   {
    "id": 2,
-   "source": "long-horizon evals",
-   "relation": "uses",
-   "target": "end-state checks",
-   "verdict": "supported",
-   "reason": "Quote says evals should carry milestone credit alongside end-state checks."
-  },
-  {
-   "id": 3,
-   "source": "milestone traces",
-   "relation": "proposed_by",
-   "target": "Snorkel",
-   "verdict": "co_mention",
-   "reason": "Snorkel and milestone traces are mentioned together, but no proposal relation is asserted."
-  },
-  {
-   "id": 4,
-   "source": "GiGPO",
-   "relation": "improves_on",
-   "target": "GRPO",
-   "verdict": "supported",
-   "reason": "Quote reports over 12% gains over GRPO."
-  },
-  {
-   "id": 5,
    "source": "GiGPO",
    "relation": "evaluated_on",
    "target": "ALFWorld",
    "verdict": "supported",
-   "reason": "Quote reports gains on ALFWorld."
+   "reason": "GiGPO reports gains on ALFWorld."
   },
   {
-   "id": 6,
+   "id": 3,
+   "source": "GiGPO",
+   "relation": "improves_on",
+   "target": "GRPO",
+   "verdict": "supported",
+   "reason": "GiGPO reports over 12% gains over GRPO."
+  },
+  {
+   "id": 4,
    "source": "BEACON",
    "relation": "improves_on",
    "target": "GRPO",
    "verdict": "supported",
-   "reason": "Quote reports 92.9% success against 53.5% for GRPO."
+   "reason": "BEACON reports 92.9% success against 53.5% for GRPO."
   },
   {
-   "id": 7,
+   "id": 5,
    "source": "ADMIRE",
    "relation": "evaluated_on",
    "target": "AndroidWorld",
    "verdict": "supported",
-   "reason": "Quote reports over 10 points on AndroidWorld."
+   "reason": "ADMIRE gains over 10 points on AndroidWorld."
+  },
+  {
+   "id": 6,
+   "source": "long-horizon evals",
+   "relation": "uses",
+   "target": "pass^k",
+   "verdict": "supported",
+   "reason": "Long-horizon evals carry milestone credit alongside pass^k."
+  },
+  {
+   "id": 7,
+   "source": "milestone credit",
+   "relation": "uses",
+   "target": "pass^k",
+   "verdict": "co_mention",
+   "reason": "Milestone credit is alongside pass^k, not using it."
   },
   {
    "id": 8,
-   "source": "pass^k",
-   "relation": "contrasts_with",
+   "source": "milestone credit",
+   "relation": "uses",
    "target": "end-state checks",
-   "verdict": "supported",
-   "reason": "Quote contrasts pass^k necessity with end-state checks' sufficiency."
+   "verdict": "co_mention",
+   "reason": "Milestone credit is alongside end-state checks, not using them."
   }
  ]
 }

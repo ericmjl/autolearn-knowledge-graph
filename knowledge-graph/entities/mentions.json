@@ -38054,18 +38054,9 @@
  {
   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
   "kind": "evergreen",
-  "surface": "milestone traces",
-  "type": "Concept",
-  "quote": "In the Snorkel milestone source, late failure hides substantial successful work, and milestone traces preserve which states were reached",
-  "id": "milestone-traces",
-  "how": "alias"
- },
- {
-  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
-  "kind": "evergreen",
   "surface": "GiGPO",
   "type": "Method",
-  "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld while keeping the same rollout workload.",
+  "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld",
   "id": "gigpo",
   "how": "alias"
  },
@@ -38074,7 +38065,7 @@
   "kind": "evergreen",
   "surface": "BEACON",
   "type": "Method",
-  "quote": "BEACON partitions long rollouts at verified milestone boundaries, reports 92.9% success against 53.5% for GRPO, and lifts effective sample utilization from 23.7% to 82.0%.",
+  "quote": "BEACON partitions long rollouts at verified milestone boundaries, reports 92.9% success against 53.5% for GRPO",
   "id": "beacon",
   "how": "alias"
  },
@@ -38083,7 +38074,7 @@
   "kind": "evergreen",
   "surface": "ADMIRE",
   "type": "Method",
-  "quote": "ADMIRE learns milestones from successful trajectories and gains over 10 points on AndroidWorld.",
+  "quote": "ADMIRE learns milestones from successful trajectories and gains over 10 points on AndroidWorld",
   "id": "admire",
   "how": "alias"
  },
@@ -38092,7 +38083,7 @@
   "kind": "evergreen",
   "surface": "GRPO",
   "type": "Method",
-  "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld while keeping the same rollout workload.",
+  "quote": "reports over 12% gains over GRPO on ALFWorld",
   "id": "grpo",
   "how": "alias"
  },
@@ -38101,7 +38092,7 @@
   "kind": "evergreen",
   "surface": "ALFWorld",
   "type": "Dataset",
-  "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld while keeping the same rollout workload.",
+  "quote": "reports over 12% gains over GRPO on ALFWorld",
   "id": "alfworld",
   "how": "alias"
  },
@@ -38110,18 +38101,27 @@
   "kind": "evergreen",
   "surface": "AndroidWorld",
   "type": "Dataset",
-  "quote": "ADMIRE learns milestones from successful trajectories and gains over 10 points on AndroidWorld.",
+  "quote": "gains over 10 points on AndroidWorld",
   "id": "androidworld",
   "how": "alias"
  },
  {
   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
   "kind": "evergreen",
-  "surface": "Snorkel",
-  "type": "Organization",
-  "quote": "In the Snorkel milestone source, late failure hides substantial successful work, and milestone traces preserve which states were reached",
-  "id": "snorkel",
+  "surface": "Agents' Last Exam",
+  "type": "Dataset",
+  "quote": "Agents' Last Exam gates a required precondition and assigns zero when the gate fails",
+  "id": "agents-last-exam",
   "how": "alias"
+ },
+ {
+  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+  "kind": "evergreen",
+  "surface": "Snorkel Research",
+  "type": "Organization",
+  "quote": "Milestone-Based Agent Evaluation | Snorkel Research",
+  "id": "snorkel-research",
+  "how": "new"
  },
  {
   "note": "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax",
@@ -87570,6 +87570,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+  "kind": "source-note",
+  "surface": "Binary task success",
+  "type": "Concept",
+  "quote": "Binary task success compresses a long-horizon workflow into one label.",
+  "id": "binary-task-success",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+  "kind": "source-note",
+  "surface": "Milestone-based evaluation",
+  "type": "Concept",
+  "quote": "Milestone-based evaluation preserves which states were reached, which transitions succeeded, and which downstream work became unreachable after a specific failure.",
+  "id": "milestone-based-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+  "kind": "source-note",
+  "surface": "Agents' Last Exam",
+  "type": "Dataset",
+  "quote": "Agents' Last Exam gates outputs before scoring.",
+  "id": "agents-last-exam",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+  "kind": "source-note",
+  "surface": "OSWorld 2.0",
+  "type": "Dataset",
+  "quote": "OSWorld 2.0 scores environment state across checkpoints.",
+  "id": "osworld-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+  "kind": "source-note",
+  "surface": "WindowsWorld",
+  "type": "Dataset",
+  "quote": "WindowsWorld averages subgoal completion, not pass/fail.",
+  "id": "windowsworld",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+  "kind": "source-note",
+  "surface": "GiGPO",
+  "type": "Method",
+  "quote": "GiGPO groups actions from repeated anchor states into step-level comparisons and gains more than 12% over GRPO on ALFWorld and more than 9% on WebShop.",
+  "id": "gigpo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+  "kind": "source-note",
+  "surface": "GRPO",
+  "type": "Method",
+  "quote": "GiGPO groups actions from repeated anchor states into step-level comparisons and gains more than 12% over GRPO on ALFWorld and more than 9% on WebShop.",
+  "id": "grpo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+  "kind": "source-note",
+  "surface": "BEACON",
+  "type": "Method",
+  "quote": "BEACON partitions rollouts at verified milestone boundaries, gives completed segments temporally decayed credit, and reports 92.9% success versus 53.5% for GRPO on long ALFWorld tasks.",
+  "id": "beacon",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+  "kind": "source-note",
+  "surface": "ADMIRE",
+  "type": "Method",
+  "quote": "ADMIRE distills milestones from successful trajectories, rewards only milestone-triggering steps in successful rollouts, gives failed rollouts partial credit, and improves AndroidWorld success by more than 10 percentage points.",
+  "id": "admire",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+  "kind": "source-note",
+  "surface": "ALFWorld",
+  "type": "Dataset",
+  "quote": "GiGPO groups actions from repeated anchor states into step-level comparisons and gains more than 12% over GRPO on ALFWorld and more than 9% on WebShop.",
+  "id": "alfworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+  "kind": "source-note",
+  "surface": "AndroidWorld",
+  "type": "Dataset",
+  "quote": "ADMIRE distills milestones from successful trajectories, rewards only milestone-triggering steps in successful rollouts, gives failed rollouts partial credit, and improves AndroidWorld success by more than 10 percentage points.",
+  "id": "androidworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+  "kind": "source-note",
+  "surface": "subgoal completion",
+  "type": "Metric",
+  "quote": "WindowsWorld averages subgoal completion, not pass/fail.",
+  "id": "subgoal-completion",
+  "how": "new"
+ },
+ {
   "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
   "kind": "source-note",
   "surface": "Milestone-based evaluation",
@@ -117843,7 +117951,7 @@
   "type": "Concept",
   "quote": "OpenAI had introduced security mitigations for reasoning trace exposure in August",
   "id": "security-mitigations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
@@ -117870,7 +117978,7 @@
   "type": "Concept",
   "quote": "security mitigations for reasoning trace exposure",
   "id": "reasoning-trace-exposure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
@@ -117879,7 +117987,7 @@
   "type": "Concept",
   "quote": "UK GDPR makes the controller accountable for ongoing verification",
   "id": "uk-gdpr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
@@ -117888,7 +117996,7 @@
   "type": "Concept",
   "quote": "Article 28 agreements with AI vendors should require notification of material security-control changes within a defined window",
   "id": "article-28",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
@@ -117897,7 +118005,7 @@
   "type": "Method",
   "quote": "Risk reviews should run quarterly at minimum, examine the vendor's published model cards, safety evaluations, and disclosed incidents",
   "id": "risk-reviews",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
@@ -117906,7 +118014,7 @@
   "type": "Concept",
   "quote": "examine the vendor's published model cards, safety evaluations, and disclosed incidents",
   "id": "model-cards",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
@@ -117915,7 +118023,7 @@
   "type": "Concept",
   "quote": "test sensitive API call patterns internally to detect behavioural drift",
   "id": "behavior-drift",
-  "how": "auto-merge string=0.97 cos=0.95"
+  "how": "alias"
  },
  {
   "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
@@ -117924,7 +118032,7 @@
   "type": "Concept",
   "quote": "72 hours as a reasonable benchmark consistent with the ICO breach notification standard",
   "id": "ico-breach-notification-standard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
@@ -117933,7 +118041,7 @@
   "type": "Concept",
   "quote": "update DPIA documentation for AI-dependent workflows",
   "id": "dpia",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
@@ -117942,7 +118050,7 @@
   "type": "Metric",
   "quote": "no CVSS score",
   "id": "cvss",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21",
@@ -135321,7 +135429,7 @@
   "type": "Concept",
   "quote": "Closing the class takes a governance layer outside the API",
   "id": "governance-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
@@ -135330,7 +135438,7 @@
   "type": "Concept",
   "quote": "contracts that require notification of silent security changes",
   "id": "silent-security-changes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
@@ -135357,7 +135465,7 @@
   "type": "Organization",
   "quote": "You Can't Patch an AI Model the Way You Patch Software. That's Now a Boardroom Problem. | Pacific Technology Group",
   "id": "pacific-technology-group",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
@@ -135366,7 +135474,7 @@
   "type": "Concept",
   "quote": "Article 28 agreements that require notification within a defined window",
   "id": "article-28-agreements",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
@@ -135375,7 +135483,7 @@
   "type": "Concept",
   "quote": "UK GDPR Article 5(2) puts the burden of demonstrating compliance on the controller",
   "id": "uk-gdpr-article-5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
@@ -135384,7 +135492,7 @@
   "type": "Method",
   "quote": "quarterly AI-specific vendor risk reviews examining model cards, safety evaluations, and disclosed incidents",
   "id": "quarterly-ai-specific-vendor-risk-reviews",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",

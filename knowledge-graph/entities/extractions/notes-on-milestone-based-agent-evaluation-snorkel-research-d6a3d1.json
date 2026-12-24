@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5be8ff553a665f8b",
+ "extracted_at": "2026-12-24T10:20:21-05:00",
+ "prompt_tokens": 1613,
+ "completion_tokens": 4002,
+ "reasoning_tokens": 2713,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 205.4,
+ "completion_tokens_all": 4002,
+ "entities": [
+  {
+   "name": "Binary task success",
+   "type": "Concept",
+   "quote": "Binary task success compresses a long-horizon workflow into one label."
+  },
+  {
+   "name": "Milestone-based evaluation",
+   "type": "Concept",
+   "quote": "Milestone-based evaluation preserves which states were reached, which transitions succeeded, and which downstream work became unreachable after a specific failure."
+  },
+  {
+   "name": "Agents' Last Exam",
+   "type": "Dataset",
+   "quote": "Agents' Last Exam gates outputs before scoring."
+  },
+  {
+   "name": "OSWorld 2.0",
+   "type": "Dataset",
+   "quote": "OSWorld 2.0 scores environment state across checkpoints."
+  },
+  {
+   "name": "WindowsWorld",
+   "type": "Dataset",
+   "quote": "WindowsWorld averages subgoal completion, not pass/fail."
+  },
+  {
+   "name": "GiGPO",
+   "type": "Method",
+   "quote": "GiGPO groups actions from repeated anchor states into step-level comparisons and gains more than 12% over GRPO on ALFWorld and more than 9% on WebShop."
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "GiGPO groups actions from repeated anchor states into step-level comparisons and gains more than 12% over GRPO on ALFWorld and more than 9% on WebShop."
+  },
+  {
+   "name": "BEACON",
+   "type": "Method",
+   "quote": "BEACON partitions rollouts at verified milestone boundaries, gives completed segments temporally decayed credit, and reports 92.9% success versus 53.5% for GRPO on long ALFWorld tasks."
+  },
+  {
+   "name": "ADMIRE",
+   "type": "Method",
+   "quote": "ADMIRE distills milestones from successful trajectories, rewards only milestone-triggering steps in successful rollouts, gives failed rollouts partial credit, and improves AndroidWorld success by more than 10 percentage points."
+  },
+  {
+   "name": "ALFWorld",
+   "type": "Dataset",
+   "quote": "GiGPO groups actions from repeated anchor states into step-level comparisons and gains more than 12% over GRPO on ALFWorld and more than 9% on WebShop."
+  },
+  {
+   "name": "AndroidWorld",
+   "type": "Dataset",
+   "quote": "ADMIRE distills milestones from successful trajectories, rewards only milestone-triggering steps in successful rollouts, gives failed rollouts partial credit, and improves AndroidWorld success by more than 10 percentage points."
+  },
+  {
+   "name": "subgoal completion",
+   "type": "Metric",
+   "quote": "WindowsWorld averages subgoal completion, not pass/fail."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Binary task success",
+   "relation": "contrasts_with",
+   "target": "Milestone-based evaluation",
+   "quote": "Binary task success compresses a long-horizon workflow into one label. Milestone-based evaluation preserves which states were reached, which transitions succeeded, and which downstream work became unreachable after a specific failure.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts binary task success with milestone-based evaluation."
+  },
+  {
+   "source": "WindowsWorld",
+   "relation": "measured_by",
+   "target": "subgoal completion",
+   "quote": "WindowsWorld averages subgoal completion, not pass/fail.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states WindowsWorld averages subgoal completion, not pass/fail."
+  },
+  {
+   "source": "GiGPO",
+   "relation": "improves_on",
+   "target": "GRPO",
+   "quote": "GiGPO groups actions from repeated anchor states into step-level comparisons and gains more than 12% over GRPO on ALFWorld and more than 9% on WebShop.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GiGPO gains over GRPO on ALFWorld and WebShop."
+  },
+  {
+   "source": "GiGPO",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "quote": "GiGPO groups actions from repeated anchor states into step-level comparisons and gains more than 12% over GRPO on ALFWorld and more than 9% on WebShop.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GiGPO gains on ALFWorld."
+  },
+  {
+   "source": "BEACON",
+   "relation": "improves_on",
+   "target": "GRPO",
+   "quote": "BEACON partitions rollouts at verified milestone boundaries, gives completed segments temporally decayed credit, and reports 92.9% success versus 53.5% for GRPO on long ALFWorld tasks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports BEACON 92.9% vs GRPO 53.5%."
+  },
+  {
+   "source": "BEACON",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "quote": "BEACON partitions rollouts at verified milestone boundaries, gives completed segments temporally decayed credit, and reports 92.9% success versus 53.5% for GRPO on long ALFWorld tasks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports BEACON success on long ALFWorld tasks."
+  },
+  {
+   "source": "ADMIRE",
+   "relation": "evaluated_on",
+   "target": "AndroidWorld",
+   "quote": "ADMIRE distills milestones from successful trajectories, rewards only milestone-triggering steps in successful rollouts, gives failed rollouts partial credit, and improves AndroidWorld success by more than 10 percentage points.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ADMIRE improves AndroidWorld success."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}
