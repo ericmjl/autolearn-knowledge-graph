@@ -126,6 +126,7 @@
 - [[notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection|Linear probes add nothing over string matching for reward hacking detection]]
 - [[notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in|The Framing Gap: Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents]]
 - [[notes-on-active-concealment-of-information|Active concealment of information]]
+- [[notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval|Multi-agent LLM failure modes, and how to contain error propagation | LatentEval]]
 
 ## Notes
 

@@ -42076,6 +42076,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/concealment-pressure-comes-from-the-rewards-not-the-model.md"
+    },
+    {
+      "id": "independent-verification",
+      "type": "Concept",
+      "label": "Independent Verification",
+      "created_at": "2026-12-24T11:21:03.268632Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "independent-verification-beats-shared-visibility-for-agent-quality",
+        "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+        "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+        "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+        "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved",
+        "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+        "production-misalignment-is-a-count-not-a-rate",
+        "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward"
+      ]
+    },
+    {
+      "id": "raw-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+      "type": "RawArticle",
+      "label": "Multi-agent LLM failure modes, and how to contain error propagation | LatentEval",
+      "title": "Multi-agent LLM failure modes, and how to contain error propagation | LatentEval",
+      "url": "https://latenteval.ai/research/multi-agent-failure-modes",
+      "hash_sha256": "b7ff165d8cfb9204",
+      "fetched_at": "2026-12-24T11:02:08Z",
+      "fetch_status": "ok",
+      "domain": "latenteval.ai",
+      "path": "raw/multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval.md",
+      "created_at": "2026-12-24T11:21:03Z"
+    },
+    {
+      "id": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+      "type": "SourceNote",
+      "label": "Notes on: Multi-agent LLM failure modes, and how to contain error propagation | LatentEval",
+      "title": "Notes on: Multi-agent LLM failure modes, and how to contain error propagation | LatentEval",
+      "raw": "multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+      "url": "https://latenteval.ai/research/multi-agent-failure-modes",
+      "created_at": "2026-12-24T11:03:18Z",
+      "updated_at": "2026-12-24T11:03:18Z",
+      "path": "source-notes/notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval.md"
+    },
+    {
+      "id": "debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent",
+      "type": "EvergreenNote",
+      "label": "Debate separates ambiguity from misinformation only when the panel is independent",
+      "title": "Debate separates ambiguity from misinformation only when the panel is independent",
+      "slug": "debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent",
+      "inputs": [
+        "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+        "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag"
+      ],
+      "provenance_urls": [
+        "https://latenteval.ai/research/multi-agent-failure-modes",
+        "https://www.alphaxiv.org/abs/2504.13079",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-24T11:17:19Z",
+      "updated_at": "2026-12-24T11:17:19Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent.md"
     }
   ],
   "edges": [
@@ -64342,6 +64407,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-active-concealment-of-information",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-active-concealment-of-information",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "concealment-pressure-comes-from-the-rewards-not-the-model",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "concealment-pressure-comes-from-the-rewards-not-the-model",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -66630,6 +66723,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-multi-agent-handoff-patterns-that-actually-work",
       "target": "raw-multi-agent-handoff-patterns-that-actually-work"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+      "target": "raw-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval"
     },
     {
       "type": "SUMMARIZES",
@@ -71246,6 +71344,16 @@
       "target": "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag",
       "why": "A builds on B\u2019s claim that adjudication is a separate layer and adds a stronger prescription: unstructured debate manufactures false consensus, so contested domains need forced friction and a contestable output map rather than a verdict.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent",
+      "target": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent",
+      "target": "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag"
     },
     {
       "type": "SYNTHESIZES",
@@ -77856,29 +77964,71 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-active-concealment-of-information",
-      "target": "chain-of-thought",
+      "source": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-active-concealment-of-information",
-      "target": "claude-code",
+      "source": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+      "target": "independent-verification",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "concealment-pressure-comes-from-the-rewards-not-the-model",
-      "target": "chain-of-thought",
+      "source": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+      "target": "independent-verification",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "concealment-pressure-comes-from-the-rewards-not-the-model",
-      "target": "agent-never",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-verification-beats-shared-visibility-for-agent-quality",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-misalignment-is-a-count-not-a-rate",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward",
+      "target": "independent-verification",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
