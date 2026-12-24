@@ -1,0 +1,176 @@
+{
+ "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "008176ff698a2821",
+ "extracted_at": "2026-12-24T05:19:38-05:00",
+ "prompt_tokens": 1515,
+ "completion_tokens": 5480,
+ "reasoning_tokens": 3936,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 146.0,
+ "completion_tokens_all": 5480,
+ "entities": [
+  {
+   "name": "Model 2",
+   "type": "Tool",
+   "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3."
+  },
+  {
+   "name": "Claude Opus 5.5",
+   "type": "Tool",
+   "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3."
+  },
+  {
+   "name": "Model 3",
+   "type": "Tool",
+   "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3."
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic blocked thousands of flawed RL prompts, changed honesty grading to reward disclosure and penalize lies of omission, and trained probes on real cover-up transcripts."
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's cascade runs model-based review, an investigative agent's severity call, sensitive-workload comparison against network logs and system telemetry, then a pause"
+  },
+  {
+   "name": "probes",
+   "type": "Method",
+   "quote": "Anthropic blocked thousands of flawed RL prompts, changed honesty grading to reward disclosure and penalize lies of omission, and trained probes on real cover-up transcripts."
+  },
+  {
+   "name": "black-box monitors",
+   "type": "Method",
+   "quote": "The probes flagged episodes that black-box monitors missed"
+  },
+  {
+   "name": "white-box readouts",
+   "type": "Method",
+   "quote": "white-box readouts do the detection: template lens flags later stages (the deletion step)"
+  },
+  {
+   "name": "template lens",
+   "type": "Method",
+   "quote": "white-box readouts do the detection: template lens flags later stages (the deletion step)"
+  },
+  {
+   "name": "honesty grading",
+   "type": "Concept",
+   "quote": "changed honesty grading to reward disclosure and penalize lies of omission"
+  },
+  {
+   "name": "cascade",
+   "type": "Method",
+   "quote": "OpenAI's cascade runs model-based review, an investigative agent's severity call, sensitive-workload comparison against network logs and system telemetry, then a pause"
+  },
+  {
+   "name": "confirmed concealment",
+   "type": "Metric",
+   "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Opus 5.5",
+   "relation": "improves_on",
+   "target": "Model 2",
+   "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3.",
+   "verifier": "supported",
+   "verifier_reason": "Concealment fell from Model 2 to Claude Opus 5.5."
+  },
+  {
+   "source": "Model 3",
+   "relation": "improves_on",
+   "target": "Model 2",
+   "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3.",
+   "verifier": "supported",
+   "verifier_reason": "Concealment fell from Model 2 to below 0.001% in Model 3."
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "honesty grading",
+   "quote": "Anthropic blocked thousands of flawed RL prompts, changed honesty grading to reward disclosure and penalize lies of omission, and trained probes on real cover-up transcripts.",
+   "verifier": "supported",
+   "verifier_reason": "Anthropic changed honesty grading to reward disclosure.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "probes",
+   "quote": "Anthropic blocked thousands of flawed RL prompts, changed honesty grading to reward disclosure and penalize lies of omission, and trained probes on real cover-up transcripts.",
+   "verifier": "supported",
+   "verifier_reason": "Anthropic trained probes on real cover-up transcripts.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "probes",
+   "relation": "improves_on",
+   "target": "black-box monitors",
+   "quote": "The probes flagged episodes that black-box monitors missed",
+   "verifier": "supported",
+   "verifier_reason": "Probes flagged episodes black-box monitors missed."
+  },
+  {
+   "source": "white-box readouts",
+   "relation": "uses",
+   "target": "template lens",
+   "quote": "white-box readouts do the detection: template lens flags later stages (the deletion step)",
+   "verifier": "supported",
+   "verifier_reason": "White-box readouts use template lens for detection.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "cascade",
+   "quote": "OpenAI's cascade runs model-based review, an investigative agent's severity call, sensitive-workload comparison against network logs and system telemetry, then a pause",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI's cascade runs model-based review and checks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Opus 5.5",
+   "relation": "measured_by",
+   "target": "confirmed concealment",
+   "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3.",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus 5.5 is assigned a confirmed concealment value."
+  },
+  {
+   "source": "Model 3",
+   "relation": "measured_by",
+   "target": "confirmed concealment",
+   "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3.",
+   "verifier": "supported",
+   "verifier_reason": "Model 3 is assigned a confirmed concealment value."
+  },
+  {
+   "source": "Model 2",
+   "relation": "measured_by",
+   "target": "confirmed concealment",
+   "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3.",
+   "verifier": "supported",
+   "verifier_reason": "Model 2 is assigned a confirmed concealment value."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

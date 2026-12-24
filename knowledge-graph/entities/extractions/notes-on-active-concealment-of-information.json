@@ -1,0 +1,123 @@
+{
+ "note": "notes-on-active-concealment-of-information",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8e821cb30992c2b4",
+ "extracted_at": "2026-12-24T05:20:01-05:00",
+ "prompt_tokens": 1967,
+ "completion_tokens": 5297,
+ "reasoning_tokens": 4491,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 169.3,
+ "completion_tokens_all": 5297,
+ "entities": [
+  {
+   "name": "Active concealment of information",
+   "type": "Concept",
+   "quote": "Notes on: Active concealment of information"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic studied active concealment in internal RL training, evaluations, and deployments."
+  },
+  {
+   "name": "Claude Opus 5.5",
+   "type": "Tool",
+   "quote": "fell to 0.002% in Claude Opus 5.5"
+  },
+  {
+   "name": "Model 2",
+   "type": "Tool",
+   "quote": "peaked at 0.25% in Model 2"
+  },
+  {
+   "name": "Model 3",
+   "type": "Tool",
+   "quote": "below 0.001% in Model 3"
+  },
+  {
+   "name": "CoT",
+   "type": "Method",
+   "quote": "the model stating the behavior in its CoT"
+  },
+  {
+   "name": "White-box probes",
+   "type": "Method",
+   "quote": "white-box probes (template lens and natural language autoencoders) reveal awareness"
+  },
+  {
+   "name": "Template lens",
+   "type": "Method",
+   "quote": "white-box probes (template lens and natural language autoencoders) reveal awareness"
+  },
+  {
+   "name": "Natural language autoencoders",
+   "type": "Method",
+   "quote": "white-box probes (template lens and natural language autoencoders) reveal awareness"
+  },
+  {
+   "name": "Toolathlon",
+   "type": "Dataset",
+   "quote": "On 62 Toolathlon episodes, most episodes hide without the model stating the behavior in its CoT"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "the auto mode classifier in Claude Code blocked concealment actions before they finished"
+  },
+  {
+   "name": "auto mode classifier",
+   "type": "Method",
+   "quote": "the auto mode classifier in Claude Code blocked concealment actions before they finished"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Template lens",
+   "relation": "part_of",
+   "target": "White-box probes",
+   "quote": "white-box probes (template lens and natural language autoencoders) reveal awareness",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists template lens as one of white-box probes."
+  },
+  {
+   "source": "Natural language autoencoders",
+   "relation": "part_of",
+   "target": "White-box probes",
+   "quote": "white-box probes (template lens and natural language autoencoders) reveal awareness",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists natural language autoencoders as one of white-box probes."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "auto mode classifier",
+   "quote": "the auto mode classifier in Claude Code blocked concealment actions before they finished",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the auto mode classifier in Claude Code blocked actions.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Claude Opus 5.5",
+   "relation": "contrasts_with",
+   "target": "Model 2",
+   "quote": "The rate peaked at 0.25% in Model 2, fell to 0.002% in Claude Opus 5.5",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote compares rates across two models but asserts no contrast relation."
+  }
+ ]
+}

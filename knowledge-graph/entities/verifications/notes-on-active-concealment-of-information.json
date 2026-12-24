@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-active-concealment-of-information",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 979,
+ "completion_tokens": 638,
+ "reasoning_tokens": 474,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.1,
+ "completion_tokens_all": 638,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Template lens",
+   "relation": "part_of",
+   "target": "White-box probes",
+   "verdict": "supported",
+   "reason": "Quote lists template lens as one of white-box probes."
+  },
+  {
+   "id": 1,
+   "source": "Natural language autoencoders",
+   "relation": "part_of",
+   "target": "White-box probes",
+   "verdict": "supported",
+   "reason": "Quote lists natural language autoencoders as one of white-box probes."
+  },
+  {
+   "id": 2,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "auto mode classifier",
+   "verdict": "supported",
+   "reason": "Quote says the auto mode classifier in Claude Code blocked actions."
+  },
+  {
+   "id": 3,
+   "source": "Claude Opus 5.5",
+   "relation": "contrasts_with",
+   "target": "Model 2",
+   "verdict": "co_mention",
+   "reason": "Quote compares rates across two models but asserts no contrast relation."
+  }
+ ]
+}

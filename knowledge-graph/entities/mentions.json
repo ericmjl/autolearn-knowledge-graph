@@ -10788,7 +10788,7 @@
   "type": "Method",
   "quote": "Anchored rubrics turn a bare 1-5 or 0-10 rating into a comparison against shared exemplars of failure, adequacy, and excellence",
   "id": "anchored-rubrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
@@ -10797,7 +10797,7 @@
   "type": "Concept",
   "quote": "Anchored rubrics turn a bare 1-5 or 0-10 rating into a comparison against shared exemplars of failure, adequacy, and excellence",
   "id": "shared-exemplars",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
@@ -10806,7 +10806,7 @@
   "type": "Concept",
   "quote": "Unanchored Likert scales collapse in the narrow band where outputs are fluent and plausible.",
   "id": "unanchored-likert-scales",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
@@ -10815,7 +10815,7 @@
   "type": "Concept",
   "quote": "In PsycheEval's v0.1 pilot, a 0-5 scalar rubric across ten dimensions produced means clustered between 4.0 and 4.8",
   "id": "psycheeval-v0.1-pilot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
@@ -10824,7 +10824,7 @@
   "type": "Method",
   "quote": "the v0.2 redesign moved to an anchored 0-10 scale and widened the span from 0.8 to 2.42 points",
   "id": "anchored-0-10-scale",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
@@ -10833,7 +10833,7 @@
   "type": "Concept",
   "quote": "Explicitly anchored scoring also catches the richness-trap failure that plain accuracy hides",
   "id": "richness-trap-failure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
@@ -10842,7 +10842,7 @@
   "type": "Concept",
   "quote": "Explicitly anchored scoring also catches the richness-trap failure that plain accuracy hides",
   "id": "plain-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
@@ -10851,7 +10851,7 @@
   "type": "Metric",
   "quote": "so many cell differences fell inside per-cell standard error",
   "id": "per-cell-standard-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
@@ -10860,7 +10860,7 @@
   "type": "Concept",
   "quote": "the ten dimensions of one rubric are diagnostic decomposition",
   "id": "diagnostic-decomposition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
@@ -10869,7 +10869,7 @@
   "type": "Method",
   "quote": "pair scalar scores with pairwise checks",
   "id": "pairwise-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
@@ -17179,6 +17179,114 @@
   "quote": "If you would benefit from a Wikipedia article someone already wrote about your topic, compile",
   "id": "wikipedia",
   "how": "alias"
+ },
+ {
+  "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+  "kind": "evergreen",
+  "surface": "Model 2",
+  "type": "Tool",
+  "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3.",
+  "id": "model-2",
+  "how": "new"
+ },
+ {
+  "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+  "kind": "evergreen",
+  "surface": "Claude Opus 5.5",
+  "type": "Tool",
+  "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3.",
+  "id": "claude-opus-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+  "kind": "evergreen",
+  "surface": "Model 3",
+  "type": "Tool",
+  "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3.",
+  "id": "model-3",
+  "how": "new"
+ },
+ {
+  "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic blocked thousands of flawed RL prompts, changed honesty grading to reward disclosure and penalize lies of omission, and trained probes on real cover-up transcripts.",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+  "kind": "evergreen",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI's cascade runs model-based review, an investigative agent's severity call, sensitive-workload comparison against network logs and system telemetry, then a pause",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+  "kind": "evergreen",
+  "surface": "probes",
+  "type": "Method",
+  "quote": "Anthropic blocked thousands of flawed RL prompts, changed honesty grading to reward disclosure and penalize lies of omission, and trained probes on real cover-up transcripts.",
+  "id": "probe",
+  "how": "alias"
+ },
+ {
+  "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+  "kind": "evergreen",
+  "surface": "black-box monitors",
+  "type": "Method",
+  "quote": "The probes flagged episodes that black-box monitors missed",
+  "id": "blackbox-monitors",
+  "how": "auto-merge string=0.97 cos=0.94"
+ },
+ {
+  "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+  "kind": "evergreen",
+  "surface": "white-box readouts",
+  "type": "Method",
+  "quote": "white-box readouts do the detection: template lens flags later stages (the deletion step)",
+  "id": "white-box-readouts",
+  "how": "new"
+ },
+ {
+  "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+  "kind": "evergreen",
+  "surface": "template lens",
+  "type": "Method",
+  "quote": "white-box readouts do the detection: template lens flags later stages (the deletion step)",
+  "id": "template-lens",
+  "how": "new"
+ },
+ {
+  "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+  "kind": "evergreen",
+  "surface": "honesty grading",
+  "type": "Concept",
+  "quote": "changed honesty grading to reward disclosure and penalize lies of omission",
+  "id": "honesty-grading",
+  "how": "new"
+ },
+ {
+  "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+  "kind": "evergreen",
+  "surface": "cascade",
+  "type": "Method",
+  "quote": "OpenAI's cascade runs model-based review, an investigative agent's severity call, sensitive-workload comparison against network logs and system telemetry, then a pause",
+  "id": "cascade",
+  "how": "alias"
+ },
+ {
+  "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+  "kind": "evergreen",
+  "surface": "confirmed concealment",
+  "type": "Metric",
+  "quote": "Confirmed concealment fell from 0.25% in Model 2 to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3.",
+  "id": "confirmed-concealment",
+  "how": "new"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -40671,6 +40779,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-active-concealment-of-information",
+  "kind": "source-note",
+  "surface": "Active concealment of information",
+  "type": "Concept",
+  "quote": "Notes on: Active concealment of information",
+  "id": "active-concealment-of-information",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-active-concealment-of-information",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic studied active concealment in internal RL training, evaluations, and deployments.",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-active-concealment-of-information",
+  "kind": "source-note",
+  "surface": "Claude Opus 5.5",
+  "type": "Tool",
+  "quote": "fell to 0.002% in Claude Opus 5.5",
+  "id": "claude-opus-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-active-concealment-of-information",
+  "kind": "source-note",
+  "surface": "Model 2",
+  "type": "Tool",
+  "quote": "peaked at 0.25% in Model 2",
+  "id": "model-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-active-concealment-of-information",
+  "kind": "source-note",
+  "surface": "Model 3",
+  "type": "Tool",
+  "quote": "below 0.001% in Model 3",
+  "id": "model-3",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-active-concealment-of-information",
+  "kind": "source-note",
+  "surface": "CoT",
+  "type": "Method",
+  "quote": "the model stating the behavior in its CoT",
+  "id": "cot",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-active-concealment-of-information",
+  "kind": "source-note",
+  "surface": "White-box probes",
+  "type": "Method",
+  "quote": "white-box probes (template lens and natural language autoencoders) reveal awareness",
+  "id": "white-box-probes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-active-concealment-of-information",
+  "kind": "source-note",
+  "surface": "Template lens",
+  "type": "Method",
+  "quote": "white-box probes (template lens and natural language autoencoders) reveal awareness",
+  "id": "template-lens",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-active-concealment-of-information",
+  "kind": "source-note",
+  "surface": "Natural language autoencoders",
+  "type": "Method",
+  "quote": "white-box probes (template lens and natural language autoencoders) reveal awareness",
+  "id": "natural-language-autoencoders",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-active-concealment-of-information",
+  "kind": "source-note",
+  "surface": "Toolathlon",
+  "type": "Dataset",
+  "quote": "On 62 Toolathlon episodes, most episodes hide without the model stating the behavior in its CoT",
+  "id": "toolathlon",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-active-concealment-of-information",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "the auto mode classifier in Claude Code blocked concealment actions before they finished",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-active-concealment-of-information",
+  "kind": "source-note",
+  "surface": "auto mode classifier",
+  "type": "Method",
+  "quote": "the auto mode classifier in Claude Code blocked concealment actions before they finished",
+  "id": "auto-mode-classifier",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
   "kind": "source-note",
   "surface": "Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
@@ -48255,7 +48471,7 @@
   "type": "Concept",
   "quote": "Notes on: Anchored Rubrics: Calibrated Scoring Scales for LLM Evaluation — Wiki",
   "id": "calibrated-scoring-scales",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48264,7 +48480,7 @@
   "type": "Concept",
   "quote": "They are a direct descendant of behaviorally anchored rating scales (BARS) from organizational psychology",
   "id": "bars",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48282,7 +48498,7 @@
   "type": "Dataset",
   "quote": "the PsycheEval case study",
   "id": "psycheeval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48291,7 +48507,7 @@
   "type": "Method",
   "quote": "The v0.2 redesign moved to an anchored 0-10 rubric and produced a 2.42-point span instead of a 0.8-point span.",
   "id": "anchored-0-10-rubric",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48300,7 +48516,7 @@
   "type": "Paper",
   "quote": "following Smith and Kendall's 1963 anchor-construction paper",
   "id": "smith-and-kendall-s-1963-anchor-construction-paper",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48318,7 +48534,7 @@
   "type": "Concept",
   "quote": "with ceiling compression and Judge Drift across batches",
   "id": "ceiling-compression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48327,7 +48543,7 @@
   "type": "Concept",
   "quote": "Anchor selection bias and anchor drift are the main risks.",
   "id": "anchor-selection-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48336,7 +48552,7 @@
   "type": "Concept",
   "quote": "Anchor selection bias and anchor drift are the main risks.",
   "id": "anchor-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48345,7 +48561,7 @@
   "type": "Concept",
   "quote": "separating dimensions like emotional accuracy from boundary safety",
   "id": "emotional-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48354,7 +48570,7 @@
   "type": "Concept",
   "quote": "separating dimensions like emotional accuracy from boundary safety",
   "id": "boundary-safety",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48363,7 +48579,7 @@
   "type": "Dataset",
   "quote": "PsycheEval v0.2 used scalar anchors alongside pairwise preference records",
   "id": "psycheeval-v0.2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48372,7 +48588,7 @@
   "type": "Concept",
   "quote": "PsycheEval v0.2 used scalar anchors alongside pairwise preference records",
   "id": "scalar-anchors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48381,7 +48597,7 @@
   "type": "Concept",
   "quote": "PsycheEval v0.2 used scalar anchors alongside pairwise preference records",
   "id": "pairwise-preference-records",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48399,7 +48615,7 @@
   "type": "Concept",
   "quote": "Anchored rubrics should be paired with pairwise checks and reliability measurement.",
   "id": "reliability-measurement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
@@ -48408,7 +48624,7 @@
   "type": "Method",
   "quote": "some apparent pairwise advantages collapsed after position-bias correction",
   "id": "position-bias-correction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",

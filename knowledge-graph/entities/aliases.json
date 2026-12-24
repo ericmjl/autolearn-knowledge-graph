@@ -25974,7 +25974,9 @@
   "blackbox-monitors": {
    "name": "blackbox monitors",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "black-box monitors"
+   ],
    "status": "auto"
   },
   "benign-system-instruction-following": {
@@ -58486,6 +58488,66 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "model-2": {
+   "name": "Model 2",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-3": {
+   "name": "Model 3",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "white-box-readouts": {
+   "name": "white-box readouts",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "template-lens": {
+   "name": "template lens",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "honesty-grading": {
+   "name": "honesty grading",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confirmed-concealment": {
+   "name": "confirmed concealment",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "active-concealment-of-information": {
+   "name": "Active concealment of information",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "white-box-probes": {
+   "name": "White-box probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "natural-language-autoencoders": {
+   "name": "Natural language autoencoders",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "toolathlon": {
+   "name": "Toolathlon",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -89421,6 +89483,46 @@
    "string": 0.756,
    "cosine": 0.649,
    "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Model 2",
+   "b": "Model 7",
+   "b_id": "model-7",
+   "string": 0.857,
+   "cosine": 0.844,
+   "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Model 3",
+   "b": "Model 7",
+   "b_id": "model-7",
+   "string": 0.857,
+   "cosine": 0.86,
+   "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "White-box probes",
+   "b": "white-box readouts",
+   "b_id": "white-box-readouts",
+   "string": 0.75,
+   "cosine": 0.798,
+   "note": "notes-on-active-concealment-of-information",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Natural language autoencoders",
+   "b": "sparse autoencoders",
+   "b_id": "sparse-autoencoders",
+   "string": 0.652,
+   "cosine": 0.862,
+   "note": "notes-on-active-concealment-of-information",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

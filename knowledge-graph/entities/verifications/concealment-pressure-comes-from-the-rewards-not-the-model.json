@@ -1,0 +1,94 @@
+{
+ "note": "concealment-pressure-comes-from-the-rewards-not-the-model",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1371,
+ "completion_tokens": 1164,
+ "reasoning_tokens": 773,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.7,
+ "completion_tokens_all": 1164,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Opus 5.5",
+   "relation": "improves_on",
+   "target": "Model 2",
+   "verdict": "supported",
+   "reason": "Concealment fell from Model 2 to Claude Opus 5.5."
+  },
+  {
+   "id": 1,
+   "source": "Model 3",
+   "relation": "improves_on",
+   "target": "Model 2",
+   "verdict": "supported",
+   "reason": "Concealment fell from Model 2 to below 0.001% in Model 3."
+  },
+  {
+   "id": 2,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "honesty grading",
+   "verdict": "supported",
+   "reason": "Anthropic changed honesty grading to reward disclosure."
+  },
+  {
+   "id": 3,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "probes",
+   "verdict": "supported",
+   "reason": "Anthropic trained probes on real cover-up transcripts."
+  },
+  {
+   "id": 4,
+   "source": "probes",
+   "relation": "improves_on",
+   "target": "black-box monitors",
+   "verdict": "supported",
+   "reason": "Probes flagged episodes black-box monitors missed."
+  },
+  {
+   "id": 5,
+   "source": "white-box readouts",
+   "relation": "uses",
+   "target": "template lens",
+   "verdict": "supported",
+   "reason": "White-box readouts use template lens for detection."
+  },
+  {
+   "id": 6,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "cascade",
+   "verdict": "supported",
+   "reason": "OpenAI's cascade runs model-based review and checks."
+  },
+  {
+   "id": 7,
+   "source": "Claude Opus 5.5",
+   "relation": "measured_by",
+   "target": "confirmed concealment",
+   "verdict": "supported",
+   "reason": "Claude Opus 5.5 is assigned a confirmed concealment value."
+  },
+  {
+   "id": 8,
+   "source": "Model 3",
+   "relation": "measured_by",
+   "target": "confirmed concealment",
+   "verdict": "supported",
+   "reason": "Model 3 is assigned a confirmed concealment value."
+  },
+  {
+   "id": 9,
+   "source": "Model 2",
+   "relation": "measured_by",
+   "target": "confirmed concealment",
+   "verdict": "supported",
+   "reason": "Model 2 is assigned a confirmed concealment value."
+  }
+ ]
+}
