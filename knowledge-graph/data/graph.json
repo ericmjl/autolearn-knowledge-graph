@@ -41830,6 +41830,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/probe-subspace-drift-detection-separates-reform-from-monitor-evasion.md"
+    },
+    {
+      "id": "raw-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+      "type": "RawArticle",
+      "label": "Approval Fatigue in AI Agents and How to Test for It",
+      "title": "Approval Fatigue in AI Agents and How to Test for It",
+      "url": "https://jeremycleland.com/blog/approval-fatigue-ai-agent-action-gates",
+      "hash_sha256": "55a55d240252b7c2",
+      "fetched_at": "2026-12-24T06:01:55Z",
+      "fetch_status": "ok",
+      "domain": "jeremycleland.com",
+      "path": "raw/approval-fatigue-in-ai-agents-and-how-to-test-for-it.md",
+      "created_at": "2026-12-24T06:13:41Z"
+    },
+    {
+      "id": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+      "type": "SourceNote",
+      "label": "Notes on: Approval Fatigue in AI Agents and How to Test for It",
+      "title": "Notes on: Approval Fatigue in AI Agents and How to Test for It",
+      "raw": "approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+      "url": "https://jeremycleland.com/blog/approval-fatigue-ai-agent-action-gates",
+      "created_at": "2026-12-24T06:02:30Z",
+      "updated_at": "2026-12-24T06:02:30Z",
+      "path": "source-notes/notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it.md"
+    },
+    {
+      "id": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+      "type": "EvergreenNote",
+      "label": "Approval fatigue breaks the action-layer gate unless approvals stay bounded",
+      "title": "Approval fatigue breaks the action-layer gate unless approvals stay bounded",
+      "slug": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+      "inputs": [
+        "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+        "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit"
+      ],
+      "provenance_urls": [
+        "https://jeremycleland.com/blog/approval-fatigue-ai-agent-action-gates",
+        "https://dev.to/max_quimby/your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for-5233",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-24T06:09:41Z",
+      "updated_at": "2026-12-24T06:09:41Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded.md"
     }
   ],
   "edges": [
@@ -64054,6 +64101,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-rhscope",
+      "target": "code-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -64487,6 +64541,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-append-only-merkle-trees-for-agent-audit-trails",
       "target": "raw-append-only-merkle-trees-for-agent-audit-trails"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+      "target": "raw-approval-fatigue-in-ai-agents-and-how-to-test-for-it"
     },
     {
       "type": "SUMMARIZES",
@@ -69478,6 +69537,16 @@
       "type": "SYNTHESIZES",
       "source": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
       "target": "acceptance-specifications-must-be-re-validated-when-any-material-part-of-the-system"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+      "target": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+      "target": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit"
     },
     {
       "type": "SYNTHESIZES",
@@ -77493,8 +77562,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-rhscope",
-      "target": "code-execution",
+      "source": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+      "target": "guardrails",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -349,6 +349,7 @@
 - [[notes-on-quality-monitoring-drift-detection|Quality Monitoring: Drift Detection]]
 - [[notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one|Your Agent Eval Suite Is a Coin Flip. Treat It Like One.]]
 - [[notes-on-rhscope|rhscope]]
+- [[notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it|Approval Fatigue in AI Agents and How to Test for It]]
 
 ## Notes
 
@@ -723,6 +724,7 @@
 - [[flake-budgets-and-variance-gates-keep-the-merge-gate-honest|Flake budgets and variance gates keep the merge gate honest]]
 - [[restatement-hides-drift-score-constraint-adherence-across-turns|Restatement hides drift; score constraint adherence across turns]]
 - [[probe-subspace-drift-detection-separates-reform-from-monitor-evasion|Probe-subspace drift detection separates reform from monitor evasion]]
+- [[approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded|Approval fatigue breaks the action-layer gate unless approvals stay bounded]]
 
 ## Open questions
 
