@@ -1,0 +1,62 @@
+{
+ "note": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1216,
+ "completion_tokens": 1275,
+ "reasoning_tokens": 986,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.9,
+ "completion_tokens_all": 1275,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "evidence-anchored posture",
+   "relation": "uses",
+   "target": "Chain-of-thought reading",
+   "verdict": "supported",
+   "reason": "Quote lists chain-of-thought reading as one signal in the layered evidence-anchored posture."
+  },
+  {
+   "id": 1,
+   "source": "Evidence trail",
+   "relation": "uses",
+   "target": "Human gate",
+   "verdict": "co_mention",
+   "reason": "Evidence trail and human gate are separate items; no relation asserted between them."
+  },
+  {
+   "id": 2,
+   "source": "White-box probes",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Probes reach AUROCs 0.96-0.999, i.e. scored/measured by AUROC."
+  },
+  {
+   "id": 3,
+   "source": "White-box probes",
+   "relation": "measured_by",
+   "target": "False-positive rate",
+   "verdict": "co_mention",
+   "reason": "False-positive rate is a catch threshold, not the metric probes are scored by."
+  },
+  {
+   "id": 4,
+   "source": "SLEIGHT-Bench",
+   "relation": "measured_by",
+   "target": "False-positive rate",
+   "verdict": "co_mention",
+   "reason": "SLEIGHT-Bench calibrates monitors at 1% FPR; benchmark is not measured by FPR."
+  },
+  {
+   "id": 5,
+   "source": "Anthropic agent",
+   "relation": "part_of",
+   "target": "Deception",
+   "verdict": "co_mention",
+   "reason": "Agent supplies actions within deception; agent is not a component of deception."
+  }
+ ]
+}

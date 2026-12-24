@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1095,
+ "completion_tokens": 1075,
+ "reasoning_tokens": 856,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.1,
+ "completion_tokens_all": 1075,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "behavioral stress tests",
+   "relation": "uses",
+   "target": "SHADE-Arena",
+   "verdict": "co_mention",
+   "reason": "Quote lists both as examples, not an explicit use relation."
+  },
+  {
+   "id": 1,
+   "source": "transcript monitors",
+   "relation": "evaluated_on",
+   "target": "SLEIGHT-Bench",
+   "verdict": "supported",
+   "reason": "SLEIGHT-Bench probes monitor weaknesses, testing transcript monitors."
+  },
+  {
+   "id": 2,
+   "source": "transcript monitors",
+   "relation": "measured_by",
+   "target": "false-positive rate",
+   "verdict": "supported",
+   "reason": "Monitors were calibrated at a 1% false-positive rate on the benchmark."
+  },
+  {
+   "id": 3,
+   "source": "white-box probes",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "White-box probes are reported with AUROCs 0.96 to 0.999."
+  },
+  {
+   "id": 4,
+   "source": "honesty fine-tuning",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "co_mention",
+   "reason": "Anthropic's study used honesty fine-tuning; no introduction claim."
+  }
+ ]
+}

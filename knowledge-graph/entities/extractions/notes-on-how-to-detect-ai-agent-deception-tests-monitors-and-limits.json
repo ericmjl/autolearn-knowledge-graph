@@ -1,0 +1,125 @@
+{
+ "note": "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bc6a4bdbf0c31e88",
+ "extracted_at": "2026-12-24T07:19:33-05:00",
+ "prompt_tokens": 1715,
+ "completion_tokens": 7154,
+ "reasoning_tokens": 6140,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 210.1,
+ "completion_tokens_all": 7154,
+ "entities": [
+  {
+   "name": "behavioral stress tests",
+   "type": "Method",
+   "quote": "how researchers test for strategic deception (behavioral stress tests, simulated tools like SHADE-Arena)"
+  },
+  {
+   "name": "SHADE-Arena",
+   "type": "Tool",
+   "quote": "how researchers test for strategic deception (behavioral stress tests, simulated tools like SHADE-Arena)"
+  },
+  {
+   "name": "transcript monitors",
+   "type": "Method",
+   "quote": "Transcript monitors have known blind spots.** SLEIGHT-Bench probes monitor weaknesses with 40 synthetic attacks across 11 categories"
+  },
+  {
+   "name": "SLEIGHT-Bench",
+   "type": "Dataset",
+   "quote": "Transcript monitors have known blind spots.** SLEIGHT-Bench probes monitor weaknesses with 40 synthetic attacks across 11 categories"
+  },
+  {
+   "name": "false-positive rate",
+   "type": "Metric",
+   "quote": "Transcript monitors have known blind spots.** SLEIGHT-Bench probes monitor weaknesses with 40 synthetic attacks across 11 categories, including gaps in counting, context tracking, and handling of opaque files; authors calibrated monitors at a 1% false-positive rate on the benchmark"
+  },
+  {
+   "name": "white-box probes",
+   "type": "Method",
+   "quote": "White-box probes outperform transcript-only monitoring but are not a robust defense."
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "White-box probes outperform transcript-only monitoring but are not a robust defense.** Apollo Research and coauthors report AUROCs from 0.96 to 0.999 on their evaluation datasets"
+  },
+  {
+   "name": "honesty fine-tuning",
+   "type": "Method",
+   "quote": "Anthropic's 2025 study raised average honesty from 27% to 52% with honesty fine-tuning"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's 2025 study raised average honesty from 27% to 52% with honesty fine-tuning"
+  }
+ ],
+ "relations": [
+  {
+   "source": "transcript monitors",
+   "relation": "evaluated_on",
+   "target": "SLEIGHT-Bench",
+   "quote": "Transcript monitors have known blind spots.** SLEIGHT-Bench probes monitor weaknesses with 40 synthetic attacks across 11 categories",
+   "verifier": "supported",
+   "verifier_reason": "SLEIGHT-Bench probes monitor weaknesses, testing transcript monitors."
+  },
+  {
+   "source": "transcript monitors",
+   "relation": "measured_by",
+   "target": "false-positive rate",
+   "quote": "Transcript monitors have known blind spots.** SLEIGHT-Bench probes monitor weaknesses with 40 synthetic attacks across 11 categories, including gaps in counting, context tracking, and handling of opaque files; authors calibrated monitors at a 1% false-positive rate on the benchmark",
+   "verifier": "supported",
+   "verifier_reason": "Monitors were calibrated at a 1% false-positive rate on the benchmark."
+  },
+  {
+   "source": "white-box probes",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "White-box probes outperform transcript-only monitoring but are not a robust defense.** Apollo Research and coauthors report AUROCs from 0.96 to 0.999 on their evaluation datasets",
+   "verifier": "supported",
+   "verifier_reason": "White-box probes are reported with AUROCs 0.96 to 0.999."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "white-box probes",
+    "relation": "improves_on",
+    "target": "transcript monitors",
+    "quote": "White-box probes outperform transcript-only monitoring but are not a robust defense."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "behavioral stress tests",
+   "relation": "uses",
+   "target": "SHADE-Arena",
+   "quote": "how researchers test for strategic deception (behavioral stress tests, simulated tools like SHADE-Arena)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote lists both as examples, not an explicit use relation."
+  },
+  {
+   "source": "honesty fine-tuning",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's 2025 study raised average honesty from 27% to 52% with honesty fine-tuning",
+   "verifier": "co_mention",
+   "verifier_reason": "Anthropic's study used honesty fine-tuning; no introduction claim."
+  }
+ ]
+}

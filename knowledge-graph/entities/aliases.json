@@ -482,7 +482,9 @@
   "anthropic": {
    "name": "Anthropic",
    "type": "Organization",
-   "aliases": [],
+   "aliases": [
+    "Anthropic agent"
+   ],
    "status": "auto"
   },
   "openai": {
@@ -18739,7 +18741,8 @@
    "type": "Metric",
    "aliases": [
     "false-positive rates",
-    "false-positive rate"
+    "false-positive rate",
+    "False-positive rate"
    ],
    "status": "auto"
   },
@@ -58566,6 +58569,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "evidence-trail": {
+   "name": "Evidence trail",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-anchored-posture": {
+   "name": "evidence-anchored posture",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chain-of-thought-reading": {
+   "name": "Chain-of-thought reading",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sleight-bench": {
+   "name": "SLEIGHT-Bench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tor-based-traffic-monitoring": {
+   "name": "Tor-based traffic monitoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "honesty-training": {
+   "name": "Honesty training",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavioral-stress-tests": {
+   "name": "behavioral stress tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transcript-monitors": {
+   "name": "transcript monitors",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "honesty-fine-tuning": {
+   "name": "honesty fine-tuning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -89551,6 +89608,66 @@
    "string": 0.906,
    "cosine": 0.846,
    "note": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Evidence trail",
+   "b": "evidence gap",
+   "b_id": "evidence-gap",
+   "string": 0.769,
+   "cosine": 0.794,
+   "note": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Chain-of-thought reading",
+   "b": "chain-of-thought reasoning",
+   "b_id": "chain-of-thought-reasoning",
+   "string": 0.92,
+   "cosine": 0.899,
+   "note": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SLEIGHT-Bench",
+   "b": "IT-Bench",
+   "b_id": "it-bench",
+   "string": 0.762,
+   "cosine": 0.671,
+   "note": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Honesty training",
+   "b": "honesty grading",
+   "b_id": "honesty-grading",
+   "string": 0.839,
+   "cosine": 0.767,
+   "note": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "behavioral stress tests",
+   "b": "Behavioral regression testing",
+   "b_id": "behavioral-regression-testing",
+   "string": 0.784,
+   "cosine": 0.834,
+   "note": "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "transcript monitors",
+   "b": "transcript audits",
+   "b_id": "transcript-audits",
+   "string": 0.833,
+   "cosine": 0.83,
+   "note": "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
