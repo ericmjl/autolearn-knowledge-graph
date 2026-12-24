@@ -348,6 +348,7 @@
 - [[notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration|DIAL: Position-Debiased LLM Judges with Adaptive Human Preference Calibration]]
 - [[notes-on-quality-monitoring-drift-detection|Quality Monitoring: Drift Detection]]
 - [[notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one|Your Agent Eval Suite Is a Coin Flip. Treat It Like One.]]
+- [[notes-on-rhscope|rhscope]]
 
 ## Notes
 
@@ -721,6 +722,7 @@
 - [[drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate|Drift detection turns launch-day judge honesty into a continuous statistical gate]]
 - [[flake-budgets-and-variance-gates-keep-the-merge-gate-honest|Flake budgets and variance gates keep the merge gate honest]]
 - [[restatement-hides-drift-score-constraint-adherence-across-turns|Restatement hides drift; score constraint adherence across turns]]
+- [[probe-subspace-drift-detection-separates-reform-from-monitor-evasion|Probe-subspace drift detection separates reform from monitor evasion]]
 
 ## Open questions
 
