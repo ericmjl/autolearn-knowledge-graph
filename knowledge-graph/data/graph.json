@@ -41587,6 +41587,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate.md"
+    },
+    {
+      "id": "raw-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+      "type": "RawArticle",
+      "label": "Karpathy's LLM Wiki Pattern: When Compiled Knowledge Beats RAG",
+      "title": "Karpathy's LLM Wiki Pattern: When Compiled Knowledge Beats RAG",
+      "url": "https://particula.tech/blog/karpathy-llm-wiki-compiled-knowledge-vs-rag",
+      "hash_sha256": "dff136496af30d98",
+      "fetched_at": "2026-12-24T01:02:32Z",
+      "fetch_status": "ok",
+      "domain": "particula.tech",
+      "path": "raw/karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag.md",
+      "created_at": "2026-12-24T01:15:27Z"
+    },
+    {
+      "id": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+      "type": "SourceNote",
+      "label": "Notes on: Karpathy's LLM Wiki Pattern: When Compiled Knowledge Beats RAG",
+      "title": "Notes on: Karpathy's LLM Wiki Pattern: When Compiled Knowledge Beats RAG",
+      "raw": "karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+      "url": "https://particula.tech/blog/karpathy-llm-wiki-compiled-knowledge-vs-rag",
+      "created_at": "2026-12-24T01:03:32Z",
+      "updated_at": "2026-12-24T01:03:32Z",
+      "path": "source-notes/notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag.md"
+    },
+    {
+      "id": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+      "type": "EvergreenNote",
+      "label": "A compiled wiki absorbs source changes by ingesting the new version and editing only the affected pages",
+      "title": "A compiled wiki absorbs source changes by ingesting the new version and editing only the affected pages",
+      "slug": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+      "inputs": [
+        "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+        "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge"
+      ],
+      "provenance_urls": [
+        "https://particula.tech/blog/karpathy-llm-wiki-compiled-knowledge-vs-rag",
+        "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+      ],
+      "created_at": "2026-12-24T01:11:56Z",
+      "updated_at": "2026-12-24T01:11:56Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the.md"
     }
   ],
   "edges": [
@@ -63706,6 +63752,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-quality-monitoring-drift-detection",
+      "target": "a-b-testing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-quality-monitoring-drift-detection",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-quality-monitoring-drift-detection",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -65464,6 +65545,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-karpathy-on-coding-with-claude-and-leverage-x-post",
       "target": "raw-karpathy-on-coding-with-claude-and-leverage-x-post"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+      "target": "raw-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag"
     },
     {
       "type": "SUMMARIZES",
@@ -67564,6 +67650,16 @@
       "type": "SYNTHESIZES",
       "source": "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
       "target": "on-a-long-window-compaction-moves-into-the-model"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+      "target": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+      "target": "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge"
     },
     {
       "type": "SYNTHESIZES",
@@ -77065,36 +77161,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-quality-monitoring-drift-detection",
-      "target": "a-b-testing",
+      "source": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+      "target": "llm-wiki-pattern",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-quality-monitoring-drift-detection",
-      "target": "stability-index",
+      "source": "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-quality-monitoring-drift-detection",
-      "target": "feedback-loop",
+      "source": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
-      "target": "stability-index",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate",
-      "target": "feedback-loop",
+      "source": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+      "target": "per-query-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
