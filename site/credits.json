@@ -104,6 +104,13 @@
   "publication": "Itechguides",
   "date": "2026-10-05"
  },
+ "active-concealment-of-information": {
+  "title": "Active concealment of information",
+  "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+  "authors": "December",
+  "publication": "Anthropic Alignment Blog",
+  "date": "2026-12-15"
+ },
  "adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study": {
   "title": "Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
   "url": "https://arxiv.org/html/2510.05192v1",
