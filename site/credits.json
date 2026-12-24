@@ -1294,6 +1294,13 @@
   "publication": "arXiv",
   "date": "2000-01-10"
  },
+ "cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60": {
+  "title": "Cursor Trained a Classifier on 600,000 Requests. It Beats Manual Model-Picking by 60%.",
+  "url": "https://getmegabrain.com/blog/cursor-router-cost-per-task-2026",
+  "authors": "MegaBrain Team",
+  "publication": "MegaBrain",
+  "date": "2026-07-31"
+ },
  "dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation": {
   "title": "DAT: Dynamic Alpha Tuning for Hybrid Retrieval in Retrieval-Augmented Generation",
   "url": "https://arxiv.org/abs/2503.23013",
