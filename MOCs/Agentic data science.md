@@ -40,6 +40,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea|Your LLM Got Quietly Dumber Last Week. Your Dashboards Have No Idea.]]
 - [[notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines|AI Agent Regression Testing: Catch LLM Drift with Baselines]]
 - [[notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation|Models Recall What They Violate: Constraint Adherence in Multi-Turn LLM Ideation]]
+- [[notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in|The Marathon of Scientific Reasoning: Robustness of Scientific Agents to Perturbations in Multi-Turn Interactions]]
 
 ## Notes
 
@@ -65,6 +66,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole|Deterministic vector IDs and cardinality asserts close the ingestion-side dedup hole]]
 - [[source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate|Source-aware uncertainty routing decides when an agent should answer, abstain, or escalate]]
 - [[evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents|Evidence trails, not single-sentence verdicts, catch deceptive agents]]
+- [[multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers|Multi-turn tasks hide a silent reliability gap behind clean answers]]
 
 ## Open questions
 
