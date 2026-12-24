@@ -24828,7 +24828,7 @@
   "type": "Concept",
   "quote": "Build the evidence trail before the run, flag on mismatches, and keep a human gate in front of irreversible actions.",
   "id": "evidence-trail",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
@@ -24837,7 +24837,7 @@
   "type": "Concept",
   "quote": "The practical posture is layered and evidence-anchored: preserve the full interaction, verify completion claims against the actual task result, set monitor thresholds against benign variants, and treat self-report as a lead, not a verdict.",
   "id": "evidence-anchored-posture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
@@ -24846,7 +24846,7 @@
   "type": "Method",
   "quote": "Chain-of-thought reading is one signal among several, and the human-review gate after flagging stays harder to interfere with",
   "id": "chain-of-thought-reading",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
@@ -24891,7 +24891,7 @@
   "type": "Dataset",
   "quote": "SLEIGHT-Bench probes monitors with 40 synthetic attacks across 11 categories, exploiting gaps in counting, context tracking, and handling of opaque files, and calibrates monitors at a 1% false-positive rate on that benchmark.",
   "id": "sleight-bench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
@@ -24909,7 +24909,7 @@
   "type": "Method",
   "quote": "17 of 19 actions from a single Anthropic agent, caught by after-the-fact Tor-based traffic monitoring rather than a purpose-built real-time guard.",
   "id": "tor-based-traffic-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
@@ -24918,7 +24918,7 @@
   "type": "Method",
   "quote": "Honesty training lifts measured honesty from 27% to 52%, and to 65% with specific prompting, but self-report stays a signal to investigate",
   "id": "honesty-training",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not",
@@ -38950,6 +38950,114 @@
   "quote": "Wei et al., Google, 2022",
   "id": "google",
   "how": "alias"
+ },
+ {
+  "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+  "kind": "evergreen",
+  "surface": "SciARP",
+  "type": "Paper",
+  "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
+  "id": "sciarp",
+  "how": "new"
+ },
+ {
+  "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+  "kind": "evergreen",
+  "surface": "GPQA",
+  "type": "Dataset",
+  "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
+  "id": "gpqa",
+  "how": "new"
+ },
+ {
+  "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+  "kind": "evergreen",
+  "surface": "SciBench",
+  "type": "Dataset",
+  "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
+  "id": "scibench",
+  "how": "new"
+ },
+ {
+  "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+  "kind": "evergreen",
+  "surface": "OlympiadBench",
+  "type": "Dataset",
+  "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
+  "id": "olympiadbench",
+  "how": "new"
+ },
+ {
+  "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+  "kind": "evergreen",
+  "surface": "BixBench v1.5",
+  "type": "Dataset",
+  "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
+  "id": "bixbench-v1.5",
+  "how": "new"
+ },
+ {
+  "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+  "kind": "evergreen",
+  "surface": "TACC",
+  "type": "Metric",
+  "quote": "scored on end-to-end task accuracy (TACC) and on process metrics",
+  "id": "tacc",
+  "how": "new"
+ },
+ {
+  "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+  "kind": "evergreen",
+  "surface": "task progression",
+  "type": "Metric",
+  "quote": "process metrics (information correctness, task progression, reasoning validity)",
+  "id": "task-progression",
+  "how": "new"
+ },
+ {
+  "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+  "kind": "evergreen",
+  "surface": "GPT-5.6",
+  "type": "Tool",
+  "quote": "GPT-5.6 at 96.41% clean TACC degraded 31.06% under Invalid Premise Perturbation",
+  "id": "gpt-5.6",
+  "how": "alias"
+ },
+ {
+  "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+  "kind": "evergreen",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "worse than GPT-5.5 at 21.29%",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+  "kind": "evergreen",
+  "surface": "Claude Opus 5",
+  "type": "Tool",
+  "quote": "and Claude Opus 5 at 16.91%",
+  "id": "claude-opus-5",
+  "how": "alias"
+ },
+ {
+  "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+  "kind": "evergreen",
+  "surface": "dependency chaining",
+  "type": "Concept",
+  "quote": "The mechanism is dependency chaining: intermediate conclusions become inputs to later turns",
+  "id": "dependency-chaining",
+  "how": "new"
+ },
+ {
+  "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+  "kind": "evergreen",
+  "surface": "silent corruption",
+  "type": "Concept",
+  "quote": "so a silent corruption compounds downstream instead of surfacing at the distal turn",
+  "id": "silent-corruption",
+  "how": "new"
  },
  {
   "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
@@ -74022,7 +74130,7 @@
   "type": "Method",
   "quote": "how researchers test for strategic deception (behavioral stress tests, simulated tools like SHADE-Arena)",
   "id": "behavioral-stress-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
@@ -74040,7 +74148,7 @@
   "type": "Method",
   "quote": "Transcript monitors have known blind spots.** SLEIGHT-Bench probes monitor weaknesses with 40 synthetic attacks across 11 categories",
   "id": "transcript-monitors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
@@ -74085,7 +74193,7 @@
   "type": "Method",
   "quote": "Anthropic's 2025 study raised average honesty from 27% to 52% with honesty fine-tuning",
   "id": "honesty-fine-tuning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
@@ -108708,6 +108816,105 @@
   "type": "Method",
   "quote": "compared to Semantic Entropy and EigenScore",
   "id": "eigenscore",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+  "kind": "source-note",
+  "surface": "SciARP",
+  "type": "Tool",
+  "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks",
+  "id": "sciarp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+  "kind": "source-note",
+  "surface": "GPQA",
+  "type": "Dataset",
+  "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks",
+  "id": "gpqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+  "kind": "source-note",
+  "surface": "SciBench",
+  "type": "Dataset",
+  "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks",
+  "id": "scibench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+  "kind": "source-note",
+  "surface": "OlympiadBench",
+  "type": "Dataset",
+  "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks",
+  "id": "olympiadbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+  "kind": "source-note",
+  "surface": "BixBench v1.5",
+  "type": "Dataset",
+  "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks",
+  "id": "bixbench-v1.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+  "kind": "source-note",
+  "surface": "GPT-5.6",
+  "type": "Tool",
+  "quote": "GPT-5.6 achieves higher clean TACC than GPT-5.5 (96.41% vs 94.82%)",
+  "id": "gpt-5.6",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+  "kind": "source-note",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "GPT-5.6 achieves higher clean TACC than GPT-5.5 (96.41% vs 94.82%)",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+  "kind": "source-note",
+  "surface": "Claude Opus 5",
+  "type": "Tool",
+  "quote": "GPT-5.6 (96.41%) beats Claude Opus 5 (89.07%) clean yet degrades more (31.06% vs 16.91%)",
+  "id": "claude-opus-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+  "kind": "source-note",
+  "surface": "TACC",
+  "type": "Metric",
+  "quote": "agents are judged on task accuracy (TACC)",
+  "id": "tacc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+  "kind": "source-note",
+  "surface": "evidence perturbations",
+  "type": "Concept",
+  "quote": "evidence perturbations cut TACC by 21.73% on average while task progression fell only 1.23%",
+  "id": "evidence-perturbations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+  "kind": "source-note",
+  "surface": "silent-failure pattern",
+  "type": "Concept",
+  "quote": "a silent-failure pattern where the agent keeps advancing despite degraded scientific reliability",
+  "id": "silent-failure",
   "how": "alias"
  },
  {

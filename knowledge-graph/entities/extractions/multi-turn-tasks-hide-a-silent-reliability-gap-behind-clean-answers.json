@@ -1,0 +1,185 @@
+{
+ "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d5bbd4ab138f66fc",
+ "extracted_at": "2026-12-24T08:20:12-05:00",
+ "prompt_tokens": 1482,
+ "completion_tokens": 10116,
+ "reasoning_tokens": 8448,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 245.1,
+ "completion_tokens_all": 10116,
+ "entities": [
+  {
+   "name": "SciARP",
+   "type": "Paper",
+   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5"
+  },
+  {
+   "name": "GPQA",
+   "type": "Dataset",
+   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5"
+  },
+  {
+   "name": "SciBench",
+   "type": "Dataset",
+   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5"
+  },
+  {
+   "name": "OlympiadBench",
+   "type": "Dataset",
+   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5"
+  },
+  {
+   "name": "BixBench v1.5",
+   "type": "Dataset",
+   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5"
+  },
+  {
+   "name": "TACC",
+   "type": "Metric",
+   "quote": "scored on end-to-end task accuracy (TACC) and on process metrics"
+  },
+  {
+   "name": "task progression",
+   "type": "Metric",
+   "quote": "process metrics (information correctness, task progression, reasoning validity)"
+  },
+  {
+   "name": "GPT-5.6",
+   "type": "Tool",
+   "quote": "GPT-5.6 at 96.41% clean TACC degraded 31.06% under Invalid Premise Perturbation"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "worse than GPT-5.5 at 21.29%"
+  },
+  {
+   "name": "Claude Opus 5",
+   "type": "Tool",
+   "quote": "and Claude Opus 5 at 16.91%"
+  },
+  {
+   "name": "dependency chaining",
+   "type": "Concept",
+   "quote": "The mechanism is dependency chaining: intermediate conclusions become inputs to later turns"
+  },
+  {
+   "name": "silent corruption",
+   "type": "Concept",
+   "quote": "so a silent corruption compounds downstream instead of surfacing at the distal turn"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SciARP",
+   "relation": "uses",
+   "target": "GPQA",
+   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
+   "verifier": "supported",
+   "verifier_reason": "Tasks are explicitly built from GPQA.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SciARP",
+   "relation": "uses",
+   "target": "SciBench",
+   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
+   "verifier": "supported",
+   "verifier_reason": "Tasks are explicitly built from SciBench.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SciARP",
+   "relation": "uses",
+   "target": "OlympiadBench",
+   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
+   "verifier": "supported",
+   "verifier_reason": "Tasks are explicitly built from OlympiadBench.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SciARP",
+   "relation": "uses",
+   "target": "BixBench v1.5",
+   "quote": "In the SciARP study, 620 verified scientific problems became 3-13-turn interdependent tasks built from GPQA, SciBench, OlympiadBench, and BixBench v1.5",
+   "verifier": "supported",
+   "verifier_reason": "Tasks are explicitly built from BixBench v1.5.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-5.6",
+   "relation": "measured_by",
+   "target": "TACC",
+   "quote": "GPT-5.6 at 96.41% clean TACC degraded 31.06% under Invalid Premise Perturbation",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly gives GPT-5.6 clean TACC score."
+  },
+  {
+   "source": "GPT-5.6",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "quote": "GPT-5.6 at 96.41% clean TACC degraded 31.06% under Invalid Premise Perturbation, worse than GPT-5.5 at 21.29% and Claude Opus 5 at 16.91%",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.6 is explicitly set worse than GPT-5.5."
+  },
+  {
+   "source": "GPT-5.6",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 5",
+   "quote": "GPT-5.6 at 96.41% clean TACC degraded 31.06% under Invalid Premise Perturbation, worse than GPT-5.5 at 21.29% and Claude Opus 5 at 16.91%",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.6 is explicitly set worse than Claude Opus 5."
+  },
+  {
+   "source": "silent corruption",
+   "relation": "depends_on",
+   "target": "dependency chaining",
+   "quote": "The mechanism is dependency chaining: intermediate conclusions become inputs to later turns, so a silent corruption compounds downstream instead of surfacing at the distal turn.",
+   "verifier": "supported",
+   "verifier_reason": "Dependency chaining is the mechanism enabling silent corruption to compound."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GPT-5.5",
+   "relation": "measured_by",
+   "target": "TACC",
+   "quote": "GPT-5.6 at 96.41% clean TACC degraded 31.06% under Invalid Premise Perturbation, worse than GPT-5.5 at 21.29% and Claude Opus 5 at 16.91%",
+   "verifier": "co_mention",
+   "verifier_reason": "GPT-5.5 is mentioned with a percentage, but not as TACC."
+  },
+  {
+   "source": "Claude Opus 5",
+   "relation": "measured_by",
+   "target": "TACC",
+   "quote": "GPT-5.6 at 96.41% clean TACC degraded 31.06% under Invalid Premise Perturbation, worse than GPT-5.5 at 21.29% and Claude Opus 5 at 16.91%",
+   "verifier": "co_mention",
+   "verifier_reason": "Claude Opus 5 is mentioned with a percentage, but not as TACC."
+  },
+  {
+   "source": "GPT-5.5",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 5",
+   "quote": "GPT-5.6 at 96.41% clean TACC degraded 31.06% under Invalid Premise Perturbation, worse than GPT-5.5 at 21.29% and Claude Opus 5 at 16.91%",
+   "verifier": "co_mention",
+   "verifier_reason": "GPT-5.5 and Claude Opus 5 are both comparators, not directly contrasted."
+  }
+ ]
+}

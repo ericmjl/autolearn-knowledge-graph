@@ -1,0 +1,102 @@
+{
+ "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1539,
+ "completion_tokens": 1872,
+ "reasoning_tokens": 1434,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 46.7,
+ "completion_tokens_all": 1872,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SciARP",
+   "relation": "uses",
+   "target": "GPQA",
+   "verdict": "supported",
+   "reason": "Tasks are explicitly built from GPQA."
+  },
+  {
+   "id": 1,
+   "source": "SciARP",
+   "relation": "uses",
+   "target": "SciBench",
+   "verdict": "supported",
+   "reason": "Tasks are explicitly built from SciBench."
+  },
+  {
+   "id": 2,
+   "source": "SciARP",
+   "relation": "uses",
+   "target": "OlympiadBench",
+   "verdict": "supported",
+   "reason": "Tasks are explicitly built from OlympiadBench."
+  },
+  {
+   "id": 3,
+   "source": "SciARP",
+   "relation": "uses",
+   "target": "BixBench v1.5",
+   "verdict": "supported",
+   "reason": "Tasks are explicitly built from BixBench v1.5."
+  },
+  {
+   "id": 4,
+   "source": "GPT-5.6",
+   "relation": "measured_by",
+   "target": "TACC",
+   "verdict": "supported",
+   "reason": "Quote explicitly gives GPT-5.6 clean TACC score."
+  },
+  {
+   "id": 5,
+   "source": "GPT-5.5",
+   "relation": "measured_by",
+   "target": "TACC",
+   "verdict": "co_mention",
+   "reason": "GPT-5.5 is mentioned with a percentage, but not as TACC."
+  },
+  {
+   "id": 6,
+   "source": "Claude Opus 5",
+   "relation": "measured_by",
+   "target": "TACC",
+   "verdict": "co_mention",
+   "reason": "Claude Opus 5 is mentioned with a percentage, but not as TACC."
+  },
+  {
+   "id": 7,
+   "source": "GPT-5.6",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "verdict": "supported",
+   "reason": "GPT-5.6 is explicitly set worse than GPT-5.5."
+  },
+  {
+   "id": 8,
+   "source": "GPT-5.6",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 5",
+   "verdict": "supported",
+   "reason": "GPT-5.6 is explicitly set worse than Claude Opus 5."
+  },
+  {
+   "id": 9,
+   "source": "GPT-5.5",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 5",
+   "verdict": "co_mention",
+   "reason": "GPT-5.5 and Claude Opus 5 are both comparators, not directly contrasted."
+  },
+  {
+   "id": 10,
+   "source": "silent corruption",
+   "relation": "depends_on",
+   "target": "dependency chaining",
+   "verdict": "supported",
+   "reason": "Dependency chaining is the mechanism enabling silent corruption to compound."
+  }
+ ]
+}

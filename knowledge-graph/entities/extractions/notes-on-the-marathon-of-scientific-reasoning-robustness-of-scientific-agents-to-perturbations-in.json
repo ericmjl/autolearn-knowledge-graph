@@ -1,0 +1,163 @@
+{
+ "note": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "17b6181d6bff73eb",
+ "extracted_at": "2026-12-24T08:18:02-05:00",
+ "prompt_tokens": 1844,
+ "completion_tokens": 4660,
+ "reasoning_tokens": 3177,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 115.9,
+ "completion_tokens_all": 4660,
+ "entities": [
+  {
+   "name": "SciARP",
+   "type": "Tool",
+   "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks"
+  },
+  {
+   "name": "GPQA",
+   "type": "Dataset",
+   "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks"
+  },
+  {
+   "name": "SciBench",
+   "type": "Dataset",
+   "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks"
+  },
+  {
+   "name": "OlympiadBench",
+   "type": "Dataset",
+   "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks"
+  },
+  {
+   "name": "BixBench v1.5",
+   "type": "Dataset",
+   "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks"
+  },
+  {
+   "name": "GPT-5.6",
+   "type": "Tool",
+   "quote": "GPT-5.6 achieves higher clean TACC than GPT-5.5 (96.41% vs 94.82%)"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "GPT-5.6 achieves higher clean TACC than GPT-5.5 (96.41% vs 94.82%)"
+  },
+  {
+   "name": "Claude Opus 5",
+   "type": "Tool",
+   "quote": "GPT-5.6 (96.41%) beats Claude Opus 5 (89.07%) clean yet degrades more (31.06% vs 16.91%)"
+  },
+  {
+   "name": "TACC",
+   "type": "Metric",
+   "quote": "agents are judged on task accuracy (TACC)"
+  },
+  {
+   "name": "evidence perturbations",
+   "type": "Concept",
+   "quote": "evidence perturbations cut TACC by 21.73% on average while task progression fell only 1.23%"
+  },
+  {
+   "name": "silent-failure pattern",
+   "type": "Concept",
+   "quote": "a silent-failure pattern where the agent keeps advancing despite degraded scientific reliability"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SciARP",
+   "relation": "uses",
+   "target": "GPQA",
+   "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks",
+   "verifier": "supported",
+   "verifier_reason": "SciARP converts problems from GPQA into tasks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SciARP",
+   "relation": "uses",
+   "target": "SciBench",
+   "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks",
+   "verifier": "supported",
+   "verifier_reason": "SciARP converts problems from SciBench into tasks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SciARP",
+   "relation": "uses",
+   "target": "OlympiadBench",
+   "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks",
+   "verifier": "supported",
+   "verifier_reason": "SciARP converts problems from OlympiadBench into tasks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SciARP",
+   "relation": "uses",
+   "target": "BixBench v1.5",
+   "quote": "SciARP converts 620 verified scientific problems from GPQA, SciBench, OlympiadBench, and BixBench v1.5 into interdependent 3-to-13-turn tasks",
+   "verifier": "supported",
+   "verifier_reason": "SciARP converts problems from BixBench v1.5 into tasks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-5.6",
+   "relation": "improves_on",
+   "target": "GPT-5.5",
+   "quote": "GPT-5.6 achieves higher clean TACC than GPT-5.5 (96.41% vs 94.82%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-5.6 achieves higher clean TACC than GPT-5.5."
+  },
+  {
+   "source": "GPT-5.6",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 5",
+   "quote": "GPT-5.6 (96.41%) beats Claude Opus 5 (89.07%) clean yet degrades more (31.06% vs 16.91%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GPT-5.6 against Claude Opus 5 with mixed results."
+  },
+  {
+   "source": "GPT-5.6",
+   "relation": "measured_by",
+   "target": "TACC",
+   "quote": "GPT-5.6 achieves higher clean TACC than GPT-5.5 (96.41% vs 94.82%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5.6's clean TACC score."
+  },
+  {
+   "source": "GPT-5.5",
+   "relation": "measured_by",
+   "target": "TACC",
+   "quote": "GPT-5.6 achieves higher clean TACC than GPT-5.5 (96.41% vs 94.82%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5.5's clean TACC score."
+  },
+  {
+   "source": "Claude Opus 5",
+   "relation": "measured_by",
+   "target": "TACC",
+   "quote": "GPT-5.6 achieves higher clean TACC than GPT-5.5 (96.41% vs 94.82%) yet degrades more under Invalid Premise Perturbation (E1, 31.06% vs 21.29%), and GPT-5.6 (96.41%) beats Claude Opus 5 (89.07%) clean yet degrades more (31.06% vs 16.91%).",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Claude Opus 5's clean TACC score."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

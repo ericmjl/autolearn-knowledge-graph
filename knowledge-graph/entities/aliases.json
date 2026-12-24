@@ -6569,7 +6569,8 @@
    "type": "Concept",
    "aliases": [
     "silent failures",
-    "SILENT_FAILURE"
+    "SILENT_FAILURE",
+    "silent-failure pattern"
    ],
    "status": "auto"
   },
@@ -58623,6 +58624,66 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "sciarp": {
+   "name": "SciARP",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpqa": {
+   "name": "GPQA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scibench": {
+   "name": "SciBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "olympiadbench": {
+   "name": "OlympiadBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bixbench-v1.5": {
+   "name": "BixBench v1.5",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tacc": {
+   "name": "TACC",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-progression": {
+   "name": "task progression",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dependency-chaining": {
+   "name": "dependency chaining",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-corruption": {
+   "name": "silent corruption",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-perturbations": {
+   "name": "evidence perturbations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -89668,6 +89729,56 @@
    "string": 0.833,
    "cosine": 0.83,
    "note": "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SciBench",
+   "b": "SpecBench",
+   "b_id": "specbench",
+   "string": 0.824,
+   "cosine": 0.804,
+   "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "TACC",
+   "b": "pAcc",
+   "b_id": "pacc",
+   "string": 0.75,
+   "cosine": 0.734,
+   "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task progression",
+   "b": "base progress",
+   "b_id": "base-progress",
+   "string": 0.759,
+   "cosine": 0.75,
+   "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "dependency chaining",
+   "b": "Dependency scoping",
+   "b_id": "dependency-scoping",
+   "string": 0.811,
+   "cosine": 0.754,
+   "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "silent corruption",
+   "b": "content corruption",
+   "b_id": "content-corruption",
+   "string": 0.8,
+   "cosine": 0.705,
+   "note": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
