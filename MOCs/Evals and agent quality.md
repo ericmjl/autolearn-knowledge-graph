@@ -350,6 +350,7 @@
 - [[notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one|Your Agent Eval Suite Is a Coin Flip. Treat It Like One.]]
 - [[notes-on-rhscope|rhscope]]
 - [[notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it|Approval Fatigue in AI Agents and How to Test for It]]
+- [[notes-on-handling-flaky-tests-at-scale-auto-detection-suppression|Handling Flaky Tests at Scale: Auto Detection & Suppression]]
 
 ## Notes
 
@@ -725,6 +726,7 @@
 - [[restatement-hides-drift-score-constraint-adherence-across-turns|Restatement hides drift; score constraint adherence across turns]]
 - [[probe-subspace-drift-detection-separates-reform-from-monitor-evasion|Probe-subspace drift detection separates reform from monitor evasion]]
 - [[approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded|Approval fatigue breaks the action-layer gate unless approvals stay bounded]]
+- [[execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale|Execution suppression beats result filtering for flaky tests at fleet scale]]
 
 ## Open questions
 
