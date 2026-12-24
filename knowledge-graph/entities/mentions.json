@@ -10782,6 +10782,96 @@
   "how": "alias"
  },
  {
+  "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+  "kind": "evergreen",
+  "surface": "Anchored rubrics",
+  "type": "Method",
+  "quote": "Anchored rubrics turn a bare 1-5 or 0-10 rating into a comparison against shared exemplars of failure, adequacy, and excellence",
+  "id": "anchored-rubrics",
+  "how": "new"
+ },
+ {
+  "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+  "kind": "evergreen",
+  "surface": "Shared exemplars",
+  "type": "Concept",
+  "quote": "Anchored rubrics turn a bare 1-5 or 0-10 rating into a comparison against shared exemplars of failure, adequacy, and excellence",
+  "id": "shared-exemplars",
+  "how": "new"
+ },
+ {
+  "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+  "kind": "evergreen",
+  "surface": "Unanchored Likert scales",
+  "type": "Concept",
+  "quote": "Unanchored Likert scales collapse in the narrow band where outputs are fluent and plausible.",
+  "id": "unanchored-likert-scales",
+  "how": "new"
+ },
+ {
+  "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+  "kind": "evergreen",
+  "surface": "PsycheEval v0.1 pilot",
+  "type": "Concept",
+  "quote": "In PsycheEval's v0.1 pilot, a 0-5 scalar rubric across ten dimensions produced means clustered between 4.0 and 4.8",
+  "id": "psycheeval-v0.1-pilot",
+  "how": "new"
+ },
+ {
+  "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+  "kind": "evergreen",
+  "surface": "Anchored 0-10 scale",
+  "type": "Method",
+  "quote": "the v0.2 redesign moved to an anchored 0-10 scale and widened the span from 0.8 to 2.42 points",
+  "id": "anchored-0-10-scale",
+  "how": "new"
+ },
+ {
+  "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+  "kind": "evergreen",
+  "surface": "Richness-trap failure",
+  "type": "Concept",
+  "quote": "Explicitly anchored scoring also catches the richness-trap failure that plain accuracy hides",
+  "id": "richness-trap-failure",
+  "how": "new"
+ },
+ {
+  "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+  "kind": "evergreen",
+  "surface": "Plain accuracy",
+  "type": "Concept",
+  "quote": "Explicitly anchored scoring also catches the richness-trap failure that plain accuracy hides",
+  "id": "plain-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+  "kind": "evergreen",
+  "surface": "Per-cell standard error",
+  "type": "Metric",
+  "quote": "so many cell differences fell inside per-cell standard error",
+  "id": "per-cell-standard-error",
+  "how": "new"
+ },
+ {
+  "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+  "kind": "evergreen",
+  "surface": "Diagnostic decomposition",
+  "type": "Concept",
+  "quote": "the ten dimensions of one rubric are diagnostic decomposition",
+  "id": "diagnostic-decomposition",
+  "how": "new"
+ },
+ {
+  "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+  "kind": "evergreen",
+  "surface": "Pairwise checks",
+  "type": "Method",
+  "quote": "pair scalar scores with pairwise checks",
+  "id": "pairwise-checks",
+  "how": "new"
+ },
+ {
   "note": "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
   "kind": "evergreen",
   "surface": "Answer stability",
@@ -24846,7 +24936,7 @@
   "type": "Method",
   "quote": "Execution suppression beats result filtering for flaky tests at fleet scale",
   "id": "execution-suppression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
@@ -24855,7 +24945,7 @@
   "type": "Method",
   "quote": "Execution suppression beats result filtering for flaky tests at fleet scale",
   "id": "result-filtering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
@@ -48150,6 +48240,177 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "Anchored Rubrics",
+  "type": "Concept",
+  "quote": "Notes on: Anchored Rubrics: Calibrated Scoring Scales for LLM Evaluation — Wiki",
+  "id": "anchored-rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "Calibrated Scoring Scales",
+  "type": "Concept",
+  "quote": "Notes on: Anchored Rubrics: Calibrated Scoring Scales for LLM Evaluation — Wiki",
+  "id": "calibrated-scoring-scales",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "BARS",
+  "type": "Concept",
+  "quote": "They are a direct descendant of behaviorally anchored rating scales (BARS) from organizational psychology",
+  "id": "bars",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "unanchored Likert scales",
+  "type": "Concept",
+  "quote": "the failure mode of unanchored Likert scales in the fluent-output regime",
+  "id": "unanchored-likert-scales",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "PsycheEval",
+  "type": "Dataset",
+  "quote": "the PsycheEval case study",
+  "id": "psycheeval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "anchored 0-10 rubric",
+  "type": "Method",
+  "quote": "The v0.2 redesign moved to an anchored 0-10 rubric and produced a 2.42-point span instead of a 0.8-point span.",
+  "id": "anchored-0-10-rubric",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "Smith and Kendall's 1963 anchor-construction paper",
+  "type": "Paper",
+  "quote": "following Smith and Kendall's 1963 anchor-construction paper",
+  "id": "smith-and-kendall-s-1963-anchor-construction-paper",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "Judge Drift",
+  "type": "Concept",
+  "quote": "with ceiling compression and Judge Drift across batches",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "ceiling compression",
+  "type": "Concept",
+  "quote": "with ceiling compression and Judge Drift across batches",
+  "id": "ceiling-compression",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "Anchor selection bias",
+  "type": "Concept",
+  "quote": "Anchor selection bias and anchor drift are the main risks.",
+  "id": "anchor-selection-bias",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "Anchor drift",
+  "type": "Concept",
+  "quote": "Anchor selection bias and anchor drift are the main risks.",
+  "id": "anchor-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "emotional accuracy",
+  "type": "Concept",
+  "quote": "separating dimensions like emotional accuracy from boundary safety",
+  "id": "emotional-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "boundary safety",
+  "type": "Concept",
+  "quote": "separating dimensions like emotional accuracy from boundary safety",
+  "id": "boundary-safety",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "PsycheEval v0.2",
+  "type": "Dataset",
+  "quote": "PsycheEval v0.2 used scalar anchors alongside pairwise preference records",
+  "id": "psycheeval-v0.2",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "scalar anchors",
+  "type": "Concept",
+  "quote": "PsycheEval v0.2 used scalar anchors alongside pairwise preference records",
+  "id": "scalar-anchors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "pairwise preference records",
+  "type": "Concept",
+  "quote": "PsycheEval v0.2 used scalar anchors alongside pairwise preference records",
+  "id": "pairwise-preference-records",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "pairwise checks",
+  "type": "Method",
+  "quote": "Anchored rubrics should be paired with pairwise checks and reliability measurement.",
+  "id": "pairwise-checks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "reliability measurement",
+  "type": "Concept",
+  "quote": "Anchored rubrics should be paired with pairwise checks and reliability measurement.",
+  "id": "reliability-measurement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+  "kind": "source-note",
+  "surface": "position-bias correction",
+  "type": "Method",
+  "quote": "some apparent pairwise advantages collapsed after position-bias correction",
+  "id": "position-bias-correction",
+  "how": "new"
+ },
+ {
   "note": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
   "kind": "source-note",
   "surface": "Anthropic",
@@ -69900,7 +70161,7 @@
   "type": "Organization",
   "quote": "Slack's Mobile DevXp team automated flaky-test handling at scale after manual triage cost about 28 minutes per failure",
   "id": "mobile-devxp-team",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
@@ -69918,7 +70179,7 @@
   "type": "Concept",
   "quote": "Independent flaky tests fail regardless of isolation and reproduce in isolation; systemic flaky tests only fail within the full test set",
   "id": "independent-flaky-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
@@ -69927,7 +70188,7 @@
   "type": "Concept",
   "quote": "Independent flaky tests fail regardless of isolation and reproduce in isolation; systemic flaky tests only fail within the full test set",
   "id": "systemic-flaky-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
@@ -69936,7 +70197,7 @@
   "type": "Method",
   "quote": "A first approach that filtered out flaky-test results by flakiness threshold",
   "id": "flakiness-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
@@ -69945,7 +70206,7 @@
   "type": "Method",
   "quote": "Auto-detection and suppression reached 96% main-branch stability.",
   "id": "auto-detection-and-suppression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
@@ -69963,7 +70224,7 @@
   "type": "Concept",
   "quote": "developers want to merge their own PR rather than investigate an unrelated flake (bystander effect).",
   "id": "bystander-effect",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
@@ -69972,7 +70233,7 @@
   "type": "Metric",
   "quote": "Main-branch stability rose from 19.82% on July 27, 2020 to 96% on Feb 22, 2021",
   "id": "main-branch-stability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",

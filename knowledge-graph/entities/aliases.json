@@ -58336,6 +58336,156 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "anchored-rubrics": {
+   "name": "Anchored rubrics",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-exemplars": {
+   "name": "Shared exemplars",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unanchored-likert-scales": {
+   "name": "Unanchored Likert scales",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "psycheeval-v0.1-pilot": {
+   "name": "PsycheEval v0.1 pilot",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchored-0-10-scale": {
+   "name": "Anchored 0-10 scale",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "richness-trap-failure": {
+   "name": "Richness-trap failure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "plain-accuracy": {
+   "name": "Plain accuracy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-cell-standard-error": {
+   "name": "Per-cell standard error",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "diagnostic-decomposition": {
+   "name": "Diagnostic decomposition",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pairwise-checks": {
+   "name": "Pairwise checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibrated-scoring-scales": {
+   "name": "Calibrated Scoring Scales",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bars": {
+   "name": "BARS",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "psycheeval": {
+   "name": "PsycheEval",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchored-0-10-rubric": {
+   "name": "anchored 0-10 rubric",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "smith-and-kendall-s-1963-anchor-construction-paper": {
+   "name": "Smith and Kendall's 1963 anchor-construction paper",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ceiling-compression": {
+   "name": "ceiling compression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchor-selection-bias": {
+   "name": "Anchor selection bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchor-drift": {
+   "name": "Anchor drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "emotional-accuracy": {
+   "name": "emotional accuracy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "boundary-safety": {
+   "name": "boundary safety",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "psycheeval-v0.2": {
+   "name": "PsycheEval v0.2",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scalar-anchors": {
+   "name": "scalar anchors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pairwise-preference-records": {
+   "name": "pairwise preference records",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reliability-measurement": {
+   "name": "reliability measurement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "position-bias-correction": {
+   "name": "position-bias correction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -89211,6 +89361,66 @@
    "string": 0.765,
    "cosine": 0.781,
    "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Plain accuracy",
+   "b": "panel accuracy",
+   "b_id": "panel-accuracy",
+   "string": 0.786,
+   "cosine": 0.795,
+   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Per-cell standard error",
+   "b": "standard errors",
+   "b_id": "standard-errors",
+   "string": 0.757,
+   "cosine": 0.826,
+   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Diagnostic decomposition",
+   "b": "generic decomposition",
+   "b_id": "generic-decomposition",
+   "string": 0.8,
+   "cosine": 0.822,
+   "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "BARS",
+   "b": "bar",
+   "b_id": "bar",
+   "string": 0.857,
+   "cosine": 0.953,
+   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "anchored 0-10 rubric",
+   "b": "Anchored rubrics",
+   "b_id": "anchored-rubrics",
+   "string": 0.857,
+   "cosine": 0.881,
+   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "position-bias correction",
+   "b": "disposition direction",
+   "b_id": "disposition-direction",
+   "string": 0.756,
+   "cosine": 0.649,
+   "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

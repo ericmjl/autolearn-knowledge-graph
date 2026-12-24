@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1235,
+ "completion_tokens": 1397,
+ "reasoning_tokens": 1078,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.2,
+ "completion_tokens_all": 1397,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Anchored Rubrics",
+   "relation": "improves_on",
+   "target": "BARS",
+   "verdict": "supported",
+   "reason": "Quote says Anchored rubrics are a direct descendant of BARS."
+  },
+  {
+   "id": 1,
+   "source": "PsycheEval",
+   "relation": "uses",
+   "target": "anchored 0-10 rubric",
+   "verdict": "supported",
+   "reason": "Quote says PsycheEval v0.2 moved to an anchored 0-10 rubric."
+  },
+  {
+   "id": 2,
+   "source": "Anchored Rubrics",
+   "relation": "depends_on",
+   "target": "Smith and Kendall's 1963 anchor-construction paper",
+   "verdict": "wrong_type",
+   "reason": "Quote asserts lineage/following, not that rubrics need the paper to work."
+  },
+  {
+   "id": 3,
+   "source": "emotional accuracy",
+   "relation": "contrasts_with",
+   "target": "boundary safety",
+   "verdict": "supported",
+   "reason": "Quote separates emotional accuracy from boundary safety."
+  },
+  {
+   "id": 4,
+   "source": "PsycheEval v0.2",
+   "relation": "uses",
+   "target": "scalar anchors",
+   "verdict": "supported",
+   "reason": "Quote explicitly says v0.2 used scalar anchors."
+  },
+  {
+   "id": 5,
+   "source": "PsycheEval v0.2",
+   "relation": "uses",
+   "target": "pairwise preference records",
+   "verdict": "supported",
+   "reason": "Quote explicitly says v0.2 used pairwise preference records."
+  },
+  {
+   "id": 6,
+   "source": "Anchored Rubrics",
+   "relation": "depends_on",
+   "target": "pairwise checks",
+   "verdict": "supported",
+   "reason": "Quote says rubrics should be paired with pairwise checks."
+  },
+  {
+   "id": 7,
+   "source": "Anchored Rubrics",
+   "relation": "depends_on",
+   "target": "reliability measurement",
+   "verdict": "supported",
+   "reason": "Quote says rubrics should be paired with reliability measurement."
+  }
+ ]
+}

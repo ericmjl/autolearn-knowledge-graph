@@ -1,0 +1,192 @@
+{
+ "note": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "b42d9de4b710dd51",
+ "extracted_at": "2026-12-24T04:39:04-05:00",
+ "seconds": 1202.2,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 25949,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Anchored Rubrics",
+   "type": "Concept",
+   "quote": "Notes on: Anchored Rubrics: Calibrated Scoring Scales for LLM Evaluation — Wiki"
+  },
+  {
+   "name": "Calibrated Scoring Scales",
+   "type": "Concept",
+   "quote": "Notes on: Anchored Rubrics: Calibrated Scoring Scales for LLM Evaluation — Wiki"
+  },
+  {
+   "name": "BARS",
+   "type": "Concept",
+   "quote": "They are a direct descendant of behaviorally anchored rating scales (BARS) from organizational psychology"
+  },
+  {
+   "name": "unanchored Likert scales",
+   "type": "Concept",
+   "quote": "the failure mode of unanchored Likert scales in the fluent-output regime"
+  },
+  {
+   "name": "PsycheEval",
+   "type": "Dataset",
+   "quote": "the PsycheEval case study"
+  },
+  {
+   "name": "anchored 0-10 rubric",
+   "type": "Method",
+   "quote": "The v0.2 redesign moved to an anchored 0-10 rubric and produced a 2.42-point span instead of a 0.8-point span."
+  },
+  {
+   "name": "Smith and Kendall's 1963 anchor-construction paper",
+   "type": "Paper",
+   "quote": "following Smith and Kendall's 1963 anchor-construction paper"
+  },
+  {
+   "name": "Judge Drift",
+   "type": "Concept",
+   "quote": "with ceiling compression and Judge Drift across batches"
+  },
+  {
+   "name": "ceiling compression",
+   "type": "Concept",
+   "quote": "with ceiling compression and Judge Drift across batches"
+  },
+  {
+   "name": "Anchor selection bias",
+   "type": "Concept",
+   "quote": "Anchor selection bias and anchor drift are the main risks."
+  },
+  {
+   "name": "Anchor drift",
+   "type": "Concept",
+   "quote": "Anchor selection bias and anchor drift are the main risks."
+  },
+  {
+   "name": "emotional accuracy",
+   "type": "Concept",
+   "quote": "separating dimensions like emotional accuracy from boundary safety"
+  },
+  {
+   "name": "boundary safety",
+   "type": "Concept",
+   "quote": "separating dimensions like emotional accuracy from boundary safety"
+  },
+  {
+   "name": "PsycheEval v0.2",
+   "type": "Dataset",
+   "quote": "PsycheEval v0.2 used scalar anchors alongside pairwise preference records"
+  },
+  {
+   "name": "scalar anchors",
+   "type": "Concept",
+   "quote": "PsycheEval v0.2 used scalar anchors alongside pairwise preference records"
+  },
+  {
+   "name": "pairwise preference records",
+   "type": "Concept",
+   "quote": "PsycheEval v0.2 used scalar anchors alongside pairwise preference records"
+  },
+  {
+   "name": "pairwise checks",
+   "type": "Method",
+   "quote": "Anchored rubrics should be paired with pairwise checks and reliability measurement."
+  },
+  {
+   "name": "reliability measurement",
+   "type": "Concept",
+   "quote": "Anchored rubrics should be paired with pairwise checks and reliability measurement."
+  },
+  {
+   "name": "position-bias correction",
+   "type": "Method",
+   "quote": "some apparent pairwise advantages collapsed after position-bias correction"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Anchored Rubrics",
+   "relation": "improves_on",
+   "target": "BARS",
+   "quote": "Anchored rubrics are calibrated scoring scales that attach concrete examples to score levels, turning a bare 1-5 rating into a comparison against shared exemplars of failure, adequacy, competence, and excellence. They are a direct descendant of behaviorally anchored rating scales (BARS)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Anchored rubrics are a direct descendant of BARS."
+  },
+  {
+   "source": "PsycheEval",
+   "relation": "uses",
+   "target": "anchored 0-10 rubric",
+   "quote": "PsycheEval v0.1 used a 0-5 scalar rubric across ten dimensions and reported means clustered between 4.0 and 4.8, making many cell differences hard to interpret. The v0.2 redesign moved to an anchored 0-10 rubric",
+   "verifier": "supported",
+   "verifier_reason": "Quote says PsycheEval v0.2 moved to an anchored 0-10 rubric.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "emotional accuracy",
+   "relation": "contrasts_with",
+   "target": "boundary safety",
+   "quote": "increases diagnostic resolution by separating dimensions like emotional accuracy from boundary safety",
+   "verifier": "supported",
+   "verifier_reason": "Quote separates emotional accuracy from boundary safety."
+  },
+  {
+   "source": "PsycheEval v0.2",
+   "relation": "uses",
+   "target": "scalar anchors",
+   "quote": "PsycheEval v0.2 used scalar anchors alongside pairwise preference records",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says v0.2 used scalar anchors.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "PsycheEval v0.2",
+   "relation": "uses",
+   "target": "pairwise preference records",
+   "quote": "PsycheEval v0.2 used scalar anchors alongside pairwise preference records",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says v0.2 used pairwise preference records.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Anchored Rubrics",
+   "relation": "depends_on",
+   "target": "pairwise checks",
+   "quote": "Anchored rubrics should be paired with pairwise checks and reliability measurement.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says rubrics should be paired with pairwise checks."
+  },
+  {
+   "source": "Anchored Rubrics",
+   "relation": "depends_on",
+   "target": "reliability measurement",
+   "quote": "Anchored rubrics should be paired with pairwise checks and reliability measurement.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says rubrics should be paired with reliability measurement."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 24,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Anchored Rubrics",
+   "relation": "depends_on",
+   "target": "Smith and Kendall's 1963 anchor-construction paper",
+   "quote": "Anchored rubrics are BARS for AI evaluation.** They are a direct descendant of behaviorally anchored rating scales from organizational psychology, following Smith and Kendall's 1963 anchor-construction paper",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote asserts lineage/following, not that rubrics need the paper to work."
+  }
+ ]
+}

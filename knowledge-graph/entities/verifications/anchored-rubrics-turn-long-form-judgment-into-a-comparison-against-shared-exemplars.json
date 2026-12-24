@@ -1,0 +1,46 @@
+{
+ "note": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1036,
+ "completion_tokens": 704,
+ "reasoning_tokens": 541,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.2,
+ "completion_tokens_all": 704,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Anchored rubrics",
+   "relation": "uses",
+   "target": "Shared exemplars",
+   "verdict": "supported",
+   "reason": "Quote says rubrics become comparisons against shared exemplars."
+  },
+  {
+   "id": 1,
+   "source": "Shared exemplars",
+   "relation": "part_of",
+   "target": "Anchored rubrics",
+   "verdict": "co_mention",
+   "reason": "Exemplars are mentioned as comparison targets, not components."
+  },
+  {
+   "id": 2,
+   "source": "PsycheEval v0.1 pilot",
+   "relation": "measured_by",
+   "target": "Per-cell standard error",
+   "verdict": "co_mention",
+   "reason": "Standard error is mentioned as a statistic, not an evaluation benchmark."
+  },
+  {
+   "id": 3,
+   "source": "Richness-trap failure",
+   "relation": "contrasts_with",
+   "target": "Plain accuracy",
+   "verdict": "supported",
+   "reason": "Plain accuracy is set against the richness-trap failure it hides."
+  }
+ ]
+}
