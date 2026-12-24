@@ -1,0 +1,106 @@
+{
+ "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a737a53bfce991a1",
+ "extracted_at": "2026-12-24T16:21:47-05:00",
+ "prompt_tokens": 1546,
+ "completion_tokens": 4499,
+ "reasoning_tokens": 3810,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 212.7,
+ "completion_tokens_all": 4499,
+ "entities": [
+  {
+   "name": "Trajectory Guard",
+   "type": "Tool",
+   "quote": "Trajectory Guard is a lightweight anomaly detector for multi-step agent plans."
+  },
+  {
+   "name": "Siamese Recurrent Autoencoder",
+   "type": "Method",
+   "quote": "It pairs a Siamese Recurrent Autoencoder with a hybrid loss"
+  },
+  {
+   "name": "hybrid loss",
+   "type": "Method",
+   "quote": "a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns"
+  },
+  {
+   "name": "contrastive learning",
+   "type": "Method",
+   "quote": "task-trajectory alignment via contrastive learning"
+  },
+  {
+   "name": "reconstruction",
+   "type": "Method",
+   "quote": "sequential validity via reconstruction"
+  },
+  {
+   "name": "LLM Judge",
+   "type": "Tool",
+   "quote": "Trajectory Guard runs 17-27x faster than LLM Judge baselines"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Trajectory Guard",
+   "relation": "uses",
+   "target": "Siamese Recurrent Autoencoder",
+   "quote": "Trajectory Guard is a lightweight anomaly detector for multi-step agent plans. It pairs a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Trajectory Guard pairs a Siamese Recurrent Autoencoder with a hybrid loss.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Trajectory Guard",
+   "relation": "uses",
+   "target": "hybrid loss",
+   "quote": "Trajectory Guard is a lightweight anomaly detector for multi-step agent plans. It pairs a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly pairs Trajectory Guard with a hybrid loss.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Trajectory Guard",
+   "relation": "uses",
+   "target": "contrastive learning",
+   "quote": "Trajectory Guard is a lightweight anomaly detector for multi-step agent plans. It pairs a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the hybrid loss learns task-trajectory alignment via contrastive learning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Trajectory Guard",
+   "relation": "uses",
+   "target": "reconstruction",
+   "quote": "Trajectory Guard is a lightweight anomaly detector for multi-step agent plans. It pairs a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction",
+   "verifier": "supported",
+   "verifier_reason": "Quote states sequential validity is learned via reconstruction.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Trajectory Guard",
+   "relation": "improves_on",
+   "target": "LLM Judge",
+   "quote": "At 32 ms inference latency, Trajectory Guard runs 17-27x faster than LLM Judge baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Trajectory Guard runs 17-27x faster than LLM Judge baselines."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

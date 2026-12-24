@@ -1,0 +1,38 @@
+{
+ "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1018,
+ "completion_tokens": 383,
+ "reasoning_tokens": 255,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.9,
+ "completion_tokens_all": 383,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Trajectory Guard",
+   "relation": "uses",
+   "target": "Siamese Recurrent Autoencoder",
+   "verdict": "supported",
+   "reason": "Quote says Trajectory Guard source builds the detector as a Siamese Recurrent Autoencoder."
+  },
+  {
+   "id": 1,
+   "source": "Trajectory Guard",
+   "relation": "uses",
+   "target": "hybrid loss",
+   "verdict": "supported",
+   "reason": "Quote says the detector is built with a hybrid loss."
+  },
+  {
+   "id": 2,
+   "source": "Onset gates",
+   "relation": "contrasts_with",
+   "target": "LLM Judge",
+   "verdict": "supported",
+   "reason": "Quote contrasts lightweight independent detector with a slow LLM judge."
+  }
+ ]
+}

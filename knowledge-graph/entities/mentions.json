@@ -39480,7 +39480,7 @@
   "type": "Method",
   "quote": "the nightly loop attaches a clock and an action to the fingerprints",
   "id": "nightly-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
@@ -39489,7 +39489,7 @@
   "type": "Concept",
   "quote": "Nightly automated eval with explicit drift thresholds catches production drift in hours, not the two-week manual lag.",
   "id": "production-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
@@ -39507,7 +39507,7 @@
   "type": "Method",
   "quote": "a parallel eval runner re-scores the current model against them",
   "id": "eval-runner",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
@@ -39534,7 +39534,7 @@
   "type": "Metric",
   "quote": "KL >0.05 and >0.1",
   "id": "kl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
@@ -39543,7 +39543,7 @@
   "type": "Metric",
   "quote": "the drift detector applies PSI, KL, embedding-shift, accuracy-delta, and hallucination-rate thresholds",
   "id": "accuracy-delta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
@@ -39570,7 +39570,7 @@
   "type": "Method",
   "quote": "an auto-remediation tier (auto-retrain, model rollback, 30-minute auto-swap on MCP-compatible models)",
   "id": "auto-remediation-tier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nine-correlated-judges-carry-about-two-votes-of-information",
@@ -59343,7 +59343,7 @@
   "type": "Organization",
   "quote": "Taliyo Technologies describes nightly automated eval and drift detection for production agents",
   "id": "taliyo-technologies",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
@@ -59352,7 +59352,7 @@
   "type": "Paper",
   "quote": "Notes on: Continuous Eval & Drift Detection 2026: Nightly Regression for Production Agents | Taliyo",
   "id": "continuous-eval-drift-detection-2026",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
@@ -59361,7 +59361,7 @@
   "type": "Concept",
   "quote": "an automated loop that runs versioned golden datasets nightly, streams results to a drift detector",
   "id": "automated-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
@@ -59397,7 +59397,7 @@
   "type": "Method",
   "quote": "blue-green deployment with Guardian auto-promotes the highest-scoring model that passes regression",
   "id": "blue-green-deployment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
@@ -59406,7 +59406,7 @@
   "type": "Tool",
   "quote": "blue-green deployment with Guardian auto-promotes the highest-scoring model that passes regression",
   "id": "guardian",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
@@ -59442,7 +59442,7 @@
   "type": "Metric",
   "quote": "latency P95 +20% / +50%",
   "id": "p95-latency",
-  "how": "auto-merge string=1.00 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
@@ -112302,6 +112302,60 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+  "kind": "source-note",
+  "surface": "Trajectory Guard",
+  "type": "Tool",
+  "quote": "Trajectory Guard is a lightweight anomaly detector for multi-step agent plans.",
+  "id": "trajectory-guard",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+  "kind": "source-note",
+  "surface": "Siamese Recurrent Autoencoder",
+  "type": "Method",
+  "quote": "It pairs a Siamese Recurrent Autoencoder with a hybrid loss",
+  "id": "siamese-recurrent-autoencoder",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+  "kind": "source-note",
+  "surface": "hybrid loss",
+  "type": "Method",
+  "quote": "a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns",
+  "id": "hybrid-loss",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+  "kind": "source-note",
+  "surface": "contrastive learning",
+  "type": "Method",
+  "quote": "task-trajectory alignment via contrastive learning",
+  "id": "contrastive-learning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+  "kind": "source-note",
+  "surface": "reconstruction",
+  "type": "Method",
+  "quote": "sequential validity via reconstruction",
+  "id": "reconstruction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+  "kind": "source-note",
+  "surface": "LLM Judge",
+  "type": "Tool",
+  "quote": "Trajectory Guard runs 17-27x faster than LLM Judge baselines",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-transharness-from-benchmark-overfitting-to-transferable-harness-evolution",
   "kind": "source-note",
   "surface": "Meta-Harness",
@@ -122182,6 +122236,96 @@
   "quote": "According to the OPS source, the adaptation is smooth between i.i.d. and non-i.i.d. settings and measured on synthetic and real-world datasets with and without drift",
   "id": "synthetic-and-real-world-datasets",
   "how": "alias"
+ },
+ {
+  "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+  "kind": "evergreen",
+  "surface": "Onset gates",
+  "type": "Concept",
+  "quote": "Onset gates need a lightweight independent detector, not a slow LLM judge",
+  "id": "onset-gates",
+  "how": "new"
+ },
+ {
+  "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+  "kind": "evergreen",
+  "surface": "Trajectory Guard",
+  "type": "Tool",
+  "quote": "The Trajectory Guard source builds that detector: a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction, so one model can catch a wrong plan for the task and a malformed plan structure at the same time.",
+  "id": "trajectory-guard",
+  "how": "alias"
+ },
+ {
+  "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+  "kind": "evergreen",
+  "surface": "Siamese Recurrent Autoencoder",
+  "type": "Method",
+  "quote": "The Trajectory Guard source builds that detector: a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction, so one model can catch a wrong plan for the task and a malformed plan structure at the same time.",
+  "id": "siamese-recurrent-autoencoder",
+  "how": "alias"
+ },
+ {
+  "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+  "kind": "evergreen",
+  "surface": "hybrid loss",
+  "type": "Method",
+  "quote": "The Trajectory Guard source builds that detector: a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction, so one model can catch a wrong plan for the task and a malformed plan structure at the same time.",
+  "id": "hybrid-loss",
+  "how": "alias"
+ },
+ {
+  "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+  "kind": "evergreen",
+  "surface": "LLM Judge",
+  "type": "Method",
+  "quote": "inference latency is 32 ms, 17-27x faster than LLM Judge baselines",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+  "kind": "evergreen",
+  "surface": "RAS-Eval",
+  "type": "Dataset",
+  "quote": "real-world failures from security audits (RAS-Eval) and multi-agent systems (Who&When)",
+  "id": "ras-eval",
+  "how": "new"
+ },
+ {
+  "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+  "kind": "evergreen",
+  "surface": "Who&When",
+  "type": "Dataset",
+  "quote": "real-world failures from security audits (RAS-Eval) and multi-agent systems (Who&When)",
+  "id": "who-when",
+  "how": "alias"
+ },
+ {
+  "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+  "kind": "evergreen",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "F1 reaches 0.88-0.94 on balanced sets spanning synthetic perturbations and real-world failures from security audits (RAS-Eval) and multi-agent systems (Who&When)",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+  "kind": "evergreen",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "recall reaches 0.86-0.92 on imbalanced external benchmarks",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+  "kind": "evergreen",
+  "surface": "inference latency",
+  "type": "Metric",
+  "quote": "inference latency is 32 ms, 17-27x faster than LLM Judge baselines",
+  "id": "inference-latency",
+  "how": "new"
  },
  {
   "note": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",

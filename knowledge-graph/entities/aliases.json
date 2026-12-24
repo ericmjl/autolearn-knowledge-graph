@@ -123,7 +123,8 @@
     "LLM-as-judge pipeline",
     "LLM-as-Judge",
     "LLM-judge",
-    "LLM as Judge"
+    "LLM as Judge",
+    "LLM Judge"
    ],
    "status": "reviewed",
    "review": "Eric approved merge 2026-12-04; canonical name is LLM-as-a-judge"
@@ -59098,6 +59099,48 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "trajectory-guard": {
+   "name": "Trajectory Guard",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "siamese-recurrent-autoencoder": {
+   "name": "Siamese Recurrent Autoencoder",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hybrid-loss": {
+   "name": "hybrid loss",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contrastive-learning": {
+   "name": "contrastive learning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "onset-gates": {
+   "name": "Onset gates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ras-eval": {
+   "name": "RAS-Eval",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inference-latency": {
+   "name": "inference latency",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -90483,6 +90526,36 @@
    "string": 0.783,
    "cosine": 0.836,
    "note": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Trajectory Guard",
+   "b": "trajectory evaluator",
+   "b_id": "trajectory-evaluator",
+   "string": 0.778,
+   "cosine": 0.815,
+   "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "contrastive learning",
+   "b": "contrastive setting",
+   "b_id": "contrastive-setting",
+   "string": 0.821,
+   "cosine": 0.786,
+   "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Onset gates",
+   "b": "one-time gates",
+   "b_id": "one-time-gates",
+   "string": 0.783,
+   "cosine": 0.74,
+   "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

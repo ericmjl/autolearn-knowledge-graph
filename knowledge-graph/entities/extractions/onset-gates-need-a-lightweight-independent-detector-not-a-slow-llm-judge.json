@@ -1,0 +1,106 @@
+{
+ "note": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4ea218d843a874ea",
+ "extracted_at": "2026-12-24T16:21:19-05:00",
+ "prompt_tokens": 1494,
+ "completion_tokens": 3722,
+ "reasoning_tokens": 2797,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 184.5,
+ "completion_tokens_all": 3722,
+ "entities": [
+  {
+   "name": "Onset gates",
+   "type": "Concept",
+   "quote": "Onset gates need a lightweight independent detector, not a slow LLM judge"
+  },
+  {
+   "name": "Trajectory Guard",
+   "type": "Tool",
+   "quote": "The Trajectory Guard source builds that detector: a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction, so one model can catch a wrong plan for the task and a malformed plan structure at the same time."
+  },
+  {
+   "name": "Siamese Recurrent Autoencoder",
+   "type": "Method",
+   "quote": "The Trajectory Guard source builds that detector: a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction, so one model can catch a wrong plan for the task and a malformed plan structure at the same time."
+  },
+  {
+   "name": "hybrid loss",
+   "type": "Method",
+   "quote": "The Trajectory Guard source builds that detector: a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction, so one model can catch a wrong plan for the task and a malformed plan structure at the same time."
+  },
+  {
+   "name": "LLM Judge",
+   "type": "Method",
+   "quote": "inference latency is 32 ms, 17-27x faster than LLM Judge baselines"
+  },
+  {
+   "name": "RAS-Eval",
+   "type": "Dataset",
+   "quote": "real-world failures from security audits (RAS-Eval) and multi-agent systems (Who&When)"
+  },
+  {
+   "name": "Who&When",
+   "type": "Dataset",
+   "quote": "real-world failures from security audits (RAS-Eval) and multi-agent systems (Who&When)"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "F1 reaches 0.88-0.94 on balanced sets spanning synthetic perturbations and real-world failures from security audits (RAS-Eval) and multi-agent systems (Who&When)"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "recall reaches 0.86-0.92 on imbalanced external benchmarks"
+  },
+  {
+   "name": "inference latency",
+   "type": "Metric",
+   "quote": "inference latency is 32 ms, 17-27x faster than LLM Judge baselines"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Trajectory Guard",
+   "relation": "uses",
+   "target": "Siamese Recurrent Autoencoder",
+   "quote": "The Trajectory Guard source builds that detector: a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction, so one model can catch a wrong plan for the task and a malformed plan structure at the same time.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Trajectory Guard source builds the detector as a Siamese Recurrent Autoencoder.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Trajectory Guard",
+   "relation": "uses",
+   "target": "hybrid loss",
+   "quote": "The Trajectory Guard source builds that detector: a Siamese Recurrent Autoencoder with a hybrid loss that jointly learns task-trajectory alignment via contrastive learning and sequential validity via reconstruction, so one model can catch a wrong plan for the task and a malformed plan structure at the same time.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the detector is built with a hybrid loss.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Onset gates",
+   "relation": "contrasts_with",
+   "target": "LLM Judge",
+   "quote": "Onset gates need a lightweight independent detector, not a slow LLM judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts lightweight independent detector with a slow LLM judge."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}
