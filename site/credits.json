@@ -3786,6 +3786,13 @@
   "publication": "arXiv",
   "date": "2025-10-14"
  },
+ "rhscope": {
+  "title": "rhscope",
+  "url": "https://pypi.org/project/rhscope/",
+  "authors": "",
+  "publication": "PyPI",
+  "date": "2026-12-03"
+ },
  "rope-routed-origin-policy-enforcement-against-indirect-prompt-injection": {
   "title": "ROPE: Routed Origin Policy Enforcement against Indirect Prompt Injection",
   "url": "http://arxiv.org/abs/2608.27496",
