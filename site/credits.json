@@ -2463,6 +2463,13 @@
   "publication": "X (formerly Twitter)",
   "date": "2026-01-26"
  },
+ "karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag": {
+  "title": "Karpathy's LLM Wiki Pattern: When Compiled Knowledge Beats RAG",
+  "url": "https://particula.tech/blog/karpathy-llm-wiki-compiled-knowledge-vs-rag",
+  "authors": "First Given, Sebastian Mondragon",
+  "publication": "First Given",
+  "date": "2026-04-16"
+ },
  "know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges": {
   "title": "Know Thy Judge - On the Robustness Meta-Evaluation of LLM Safety Judges",
   "url": "https://hersh-gupta.github.io/tldr-responsible-ai/Safety-and-Alignment/Know-Thy-Judge---On-the-Robustness-Meta-Evaluation-of-LLM-Safety-Judges",
