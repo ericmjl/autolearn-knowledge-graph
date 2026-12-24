@@ -1,0 +1,117 @@
+{
+ "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "be849ef212332a13",
+ "extracted_at": "2026-12-24T11:20:45-05:00",
+ "prompt_tokens": 1642,
+ "completion_tokens": 3683,
+ "reasoning_tokens": 2911,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.4,
+ "completion_tokens_all": 3683,
+ "entities": [
+  {
+   "name": "silent drift",
+   "type": "Concept",
+   "quote": "A 7-run MAD baseline on duration and size catches silent drift that exit 0 hides"
+  },
+  {
+   "name": "MAD",
+   "type": "Metric",
+   "quote": "standard deviation misleads and MAD is the stable spread estimate."
+  },
+  {
+   "name": "standard deviation",
+   "type": "Metric",
+   "quote": "standard deviation misleads and MAD is the stable spread estimate."
+  },
+  {
+   "name": "abort checklist",
+   "type": "Method",
+   "quote": "The abort checklist runs drift score over threshold"
+  },
+  {
+   "name": "drift score",
+   "type": "Metric",
+   "quote": "The abort checklist runs drift score over threshold"
+  },
+  {
+   "name": "retry",
+   "type": "Method",
+   "quote": "Retry does not recover drift because the retry re-runs in the same drifted context"
+  },
+  {
+   "name": "abort-and-salvage",
+   "type": "Method",
+   "quote": "(see: abort-and-salvage, not retry, once drift crosses threshold)"
+  },
+  {
+   "name": "Shape",
+   "type": "Tool",
+   "quote": "Shape watches speed and size, not meaning"
+  },
+  {
+   "name": "outcome check",
+   "type": "Method",
+   "quote": "an outcome check of one's own (a schema, a test, a diff against yesterday) carries the meaning layer"
+  },
+  {
+   "name": "RunVouch",
+   "type": "Paper",
+   "quote": "According to the RunVouch source, three shapes recur"
+  },
+  {
+   "name": "collapse",
+   "type": "Concept",
+   "quote": "collapse (a summariser that prints 40 bytes instead of 40 KB after an upstream 403)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MAD",
+   "relation": "improves_on",
+   "target": "standard deviation",
+   "quote": "standard deviation misleads and MAD is the stable spread estimate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says standard deviation misleads while MAD is the stable spread estimate."
+  },
+  {
+   "source": "retry",
+   "relation": "contrasts_with",
+   "target": "abort-and-salvage",
+   "quote": "Retry does not recover drift because the retry re-runs in the same drifted context (see: abort-and-salvage, not retry, once drift crosses threshold).",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts retry with abort-and-salvage as alternatives once drift crosses threshold."
+  },
+  {
+   "source": "Shape",
+   "relation": "contrasts_with",
+   "target": "outcome check",
+   "quote": "Shape watches speed and size, not meaning: an agent that writes 40 KB of confident nonsense at the usual speed passes the detector, so an outcome check of one's own (a schema, a test, a diff against yesterday) carries the meaning layer.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Shape (speed/size) against outcome check (meaning layer)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "abort checklist",
+   "relation": "uses",
+   "target": "drift score",
+   "quote": "The abort checklist runs drift score over threshold",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the abort checklist runs drift score over threshold.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

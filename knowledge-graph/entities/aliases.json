@@ -58783,6 +58783,90 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "abort-checklist": {
+   "name": "abort checklist",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-score": {
+   "name": "drift score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shape": {
+   "name": "Shape",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "outcome-check": {
+   "name": "outcome check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runvouch": {
+   "name": "RunVouch",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "collapse": {
+   "name": "collapse",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-detector": {
+   "name": "drift detector",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "median-absolute-deviation": {
+   "name": "median absolute deviation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-and-standard-deviation": {
+   "name": "mean and standard deviation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detecting-outliers": {
+   "name": "Detecting outliers",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nist-engineering-statistics-handbook": {
+   "name": "NIST Engineering Statistics Handbook",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leys": {
+   "name": "Leys",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claude-code-plugin": {
+   "name": "Claude Code plugin",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rv": {
+   "name": "rv",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -89938,6 +90022,76 @@
    "string": 0.789,
    "cosine": 0.729,
    "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "abort checklist",
+   "b": "checklist",
+   "b_id": "checklist",
+   "string": 0.75,
+   "cosine": 0.827,
+   "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drift score",
+   "b": "drift rate",
+   "b_id": "drift-rate",
+   "string": 0.762,
+   "cosine": 0.841,
+   "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Shape",
+   "b": "Shapley",
+   "b_id": "shapley",
+   "string": 0.833,
+   "cosine": 0.587,
+   "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "outcome check",
+   "b": "outcome-side checks",
+   "b_id": "outcome-side-checks",
+   "string": 0.839,
+   "cosine": 0.877,
+   "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "collapse",
+   "b": "mode collapse",
+   "b_id": "mode-collapse",
+   "string": 0.762,
+   "cosine": 0.822,
+   "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drift detector",
+   "b": "drift detection",
+   "b_id": "drift-detection",
+   "string": 0.897,
+   "cosine": 0.941,
+   "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Claude Code plugin",
+   "b": "Claude Code Lean",
+   "b_id": "claude-code-lean",
+   "string": 0.824,
+   "cosine": 0.764,
+   "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,143 @@
+{
+ "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f979fd2b0f6f62e1",
+ "extracted_at": "2026-12-24T11:26:13-05:00",
+ "prompt_tokens": 2103,
+ "completion_tokens": 6257,
+ "reasoning_tokens": 5191,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 438.3,
+ "completion_tokens_all": 18257,
+ "entities": [
+  {
+   "name": "RunVouch",
+   "type": "Tool",
+   "quote": "RunVouch is a watchdog for unattended AI agents: a dead man's switch, a cost cap and an outcome check with a drift detector that compares every run against the last seven."
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "Drift is a run that completes but no longer resembles the runs before it."
+  },
+  {
+   "name": "drift detector",
+   "type": "Method",
+   "quote": "RunVouch is a watchdog for unattended AI agents: a dead man's switch, a cost cap and an outcome check with a drift detector that compares every run against the last seven."
+  },
+  {
+   "name": "median absolute deviation",
+   "type": "Method",
+   "quote": "The detector uses median absolute deviation of the last seven successful runs"
+  },
+  {
+   "name": "mean and standard deviation",
+   "type": "Method",
+   "quote": "Mean and standard deviation miss agent drift."
+  },
+  {
+   "name": "outcome check",
+   "type": "Concept",
+   "quote": "RunVouch is a watchdog for unattended AI agents: a dead man's switch, a cost cap and an outcome check with a drift detector that compares every run against the last seven."
+  },
+  {
+   "name": "Detecting outliers",
+   "type": "Paper",
+   "quote": "The 2013 paper 'Detecting outliers: Do not use standard deviation around the mean, use absolute deviation around the median' makes the same point"
+  },
+  {
+   "name": "standard deviation",
+   "type": "Concept",
+   "quote": "The 2013 paper 'Detecting outliers: Do not use standard deviation around the mean, use absolute deviation around the median' makes the same point"
+  },
+  {
+   "name": "NIST Engineering Statistics Handbook",
+   "type": "Paper",
+   "quote": "the NIST Engineering Statistics Handbook says extreme values do not distort MAD because it is based on ranks"
+  },
+  {
+   "name": "Leys",
+   "type": "Person",
+   "quote": "Leys suggests 2.5 for research data"
+  },
+  {
+   "name": "Claude Code plugin",
+   "type": "Tool",
+   "quote": "With the Claude Code plugin or a claude -p run with JSON output, cost and tokens come along"
+  },
+  {
+   "name": "rv",
+   "type": "Tool",
+   "quote": "wrap the command with rv agent nightly-report --cadence 24h and rv run ..."
+  }
+ ],
+ "relations": [
+  {
+   "source": "RunVouch",
+   "relation": "uses",
+   "target": "drift detector",
+   "quote": "RunVouch is a watchdog for unattended AI agents: a dead man's switch, a cost cap and an outcome check with a drift detector that compares every run against the last seven.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists drift detector as part of RunVouch.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "drift",
+   "relation": "contrasts_with",
+   "target": "mean and standard deviation",
+   "quote": "Mean and standard deviation miss agent drift.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says mean and standard deviation miss agent drift."
+  },
+  {
+   "source": "drift",
+   "relation": "contrasts_with",
+   "target": "outcome check",
+   "quote": "Drift detection watches shape, not meaning. An agent that writes 40 KB of confident nonsense at the usual speed passes the detector. For that, an outcome check of one's own is needed",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts drift detection (shape) with outcome check (meaning)."
+  },
+  {
+   "source": "RunVouch",
+   "relation": "uses",
+   "target": "outcome check",
+   "quote": "RunVouch is a watchdog for unattended AI agents: a dead man's switch, a cost cap and an outcome check with a drift detector that compares every run against the last seven.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists outcome check as part of RunVouch.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Detecting outliers",
+   "relation": "contrasts_with",
+   "target": "standard deviation",
+   "quote": "The 2013 paper 'Detecting outliers: Do not use standard deviation around the mean, use absolute deviation around the median' makes the same point",
+   "verifier": "supported",
+   "verifier_reason": "Title/quote argues against standard deviation for outliers."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "drift detector",
+    "relation": "uses",
+    "target": "median absolute deviation",
+    "quote": "The detector uses median absolute deviation of the last seven successful runs"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

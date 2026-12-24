@@ -1,5 +1,104 @@
 [
  {
+  "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+  "kind": "evergreen",
+  "surface": "silent drift",
+  "type": "Concept",
+  "quote": "A 7-run MAD baseline on duration and size catches silent drift that exit 0 hides",
+  "id": "silent-drift",
+  "how": "alias"
+ },
+ {
+  "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+  "kind": "evergreen",
+  "surface": "MAD",
+  "type": "Metric",
+  "quote": "standard deviation misleads and MAD is the stable spread estimate.",
+  "id": "mad",
+  "how": "alias"
+ },
+ {
+  "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+  "kind": "evergreen",
+  "surface": "standard deviation",
+  "type": "Metric",
+  "quote": "standard deviation misleads and MAD is the stable spread estimate.",
+  "id": "standard-deviation",
+  "how": "alias"
+ },
+ {
+  "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+  "kind": "evergreen",
+  "surface": "abort checklist",
+  "type": "Method",
+  "quote": "The abort checklist runs drift score over threshold",
+  "id": "abort-checklist",
+  "how": "new"
+ },
+ {
+  "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+  "kind": "evergreen",
+  "surface": "drift score",
+  "type": "Metric",
+  "quote": "The abort checklist runs drift score over threshold",
+  "id": "drift-score",
+  "how": "new"
+ },
+ {
+  "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+  "kind": "evergreen",
+  "surface": "retry",
+  "type": "Method",
+  "quote": "Retry does not recover drift because the retry re-runs in the same drifted context",
+  "id": "retry",
+  "how": "alias"
+ },
+ {
+  "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+  "kind": "evergreen",
+  "surface": "abort-and-salvage",
+  "type": "Method",
+  "quote": "(see: abort-and-salvage, not retry, once drift crosses threshold)",
+  "id": "abort-and-salvage",
+  "how": "alias"
+ },
+ {
+  "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+  "kind": "evergreen",
+  "surface": "Shape",
+  "type": "Tool",
+  "quote": "Shape watches speed and size, not meaning",
+  "id": "shape",
+  "how": "new"
+ },
+ {
+  "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+  "kind": "evergreen",
+  "surface": "outcome check",
+  "type": "Method",
+  "quote": "an outcome check of one's own (a schema, a test, a diff against yesterday) carries the meaning layer",
+  "id": "outcome-check",
+  "how": "new"
+ },
+ {
+  "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+  "kind": "evergreen",
+  "surface": "RunVouch",
+  "type": "Paper",
+  "quote": "According to the RunVouch source, three shapes recur",
+  "id": "runvouch",
+  "how": "new"
+ },
+ {
+  "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+  "kind": "evergreen",
+  "surface": "collapse",
+  "type": "Concept",
+  "quote": "collapse (a summariser that prints 40 bytes instead of 40 KB after an upstream 403)",
+  "id": "collapse",
+  "how": "new"
+ },
+ {
   "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
   "kind": "evergreen",
   "surface": "behavior profile",
@@ -38121,7 +38220,7 @@
   "type": "Organization",
   "quote": "Milestone-Based Agent Evaluation | Snorkel Research",
   "id": "snorkel-research",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax",
@@ -87612,7 +87711,7 @@
   "type": "Dataset",
   "quote": "WindowsWorld averages subgoal completion, not pass/fail.",
   "id": "windowsworld",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-milestone-based-agent-evaluation-snorkel-research-d6a3d1",
@@ -87675,7 +87774,7 @@
   "type": "Metric",
   "quote": "WindowsWorld averages subgoal completion, not pass/fail.",
   "id": "subgoal-completion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
@@ -118267,6 +118366,114 @@
   "quote": "The post advises reporting Pass^k next to Mean@k",
   "id": "pass-k",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+  "kind": "source-note",
+  "surface": "RunVouch",
+  "type": "Tool",
+  "quote": "RunVouch is a watchdog for unattended AI agents: a dead man's switch, a cost cap and an outcome check with a drift detector that compares every run against the last seven.",
+  "id": "runvouch",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+  "kind": "source-note",
+  "surface": "drift",
+  "type": "Concept",
+  "quote": "Drift is a run that completes but no longer resembles the runs before it.",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+  "kind": "source-note",
+  "surface": "drift detector",
+  "type": "Method",
+  "quote": "RunVouch is a watchdog for unattended AI agents: a dead man's switch, a cost cap and an outcome check with a drift detector that compares every run against the last seven.",
+  "id": "drift-detector",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+  "kind": "source-note",
+  "surface": "median absolute deviation",
+  "type": "Method",
+  "quote": "The detector uses median absolute deviation of the last seven successful runs",
+  "id": "median-absolute-deviation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+  "kind": "source-note",
+  "surface": "mean and standard deviation",
+  "type": "Method",
+  "quote": "Mean and standard deviation miss agent drift.",
+  "id": "mean-and-standard-deviation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+  "kind": "source-note",
+  "surface": "outcome check",
+  "type": "Concept",
+  "quote": "RunVouch is a watchdog for unattended AI agents: a dead man's switch, a cost cap and an outcome check with a drift detector that compares every run against the last seven.",
+  "id": "outcome-check",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+  "kind": "source-note",
+  "surface": "Detecting outliers",
+  "type": "Paper",
+  "quote": "The 2013 paper 'Detecting outliers: Do not use standard deviation around the mean, use absolute deviation around the median' makes the same point",
+  "id": "detecting-outliers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+  "kind": "source-note",
+  "surface": "standard deviation",
+  "type": "Concept",
+  "quote": "The 2013 paper 'Detecting outliers: Do not use standard deviation around the mean, use absolute deviation around the median' makes the same point",
+  "id": "standard-deviation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+  "kind": "source-note",
+  "surface": "NIST Engineering Statistics Handbook",
+  "type": "Paper",
+  "quote": "the NIST Engineering Statistics Handbook says extreme values do not distort MAD because it is based on ranks",
+  "id": "nist-engineering-statistics-handbook",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+  "kind": "source-note",
+  "surface": "Leys",
+  "type": "Person",
+  "quote": "Leys suggests 2.5 for research data",
+  "id": "leys",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+  "kind": "source-note",
+  "surface": "Claude Code plugin",
+  "type": "Tool",
+  "quote": "With the Claude Code plugin or a claude -p run with JSON output, cost and tokens come along",
+  "id": "claude-code-plugin",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+  "kind": "source-note",
+  "surface": "rv",
+  "type": "Tool",
+  "quote": "wrap the command with rv agent nightly-report --cadence 24h and rv run ...",
+  "id": "rv",
+  "how": "new"
  },
  {
   "note": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",

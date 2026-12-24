@@ -1,0 +1,46 @@
+{
+ "note": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1001,
+ "completion_tokens": 489,
+ "reasoning_tokens": 316,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.1,
+ "completion_tokens_all": 489,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MAD",
+   "relation": "improves_on",
+   "target": "standard deviation",
+   "verdict": "supported",
+   "reason": "Quote says standard deviation misleads while MAD is the stable spread estimate."
+  },
+  {
+   "id": 1,
+   "source": "abort checklist",
+   "relation": "uses",
+   "target": "drift score",
+   "verdict": "supported",
+   "reason": "Quote says the abort checklist runs drift score over threshold."
+  },
+  {
+   "id": 2,
+   "source": "retry",
+   "relation": "contrasts_with",
+   "target": "abort-and-salvage",
+   "verdict": "supported",
+   "reason": "Quote contrasts retry with abort-and-salvage as alternatives once drift crosses threshold."
+  },
+  {
+   "id": 3,
+   "source": "Shape",
+   "relation": "contrasts_with",
+   "target": "outcome check",
+   "verdict": "supported",
+   "reason": "Quote sets Shape (speed/size) against outcome check (meaning layer)."
+  }
+ ]
+}

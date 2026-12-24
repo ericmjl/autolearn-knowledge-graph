@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1063,
+ "completion_tokens": 732,
+ "reasoning_tokens": 545,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.6,
+ "completion_tokens_all": 732,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RunVouch",
+   "relation": "uses",
+   "target": "drift detector",
+   "verdict": "supported",
+   "reason": "Quote lists drift detector as part of RunVouch."
+  },
+  {
+   "id": 1,
+   "source": "drift",
+   "relation": "contrasts_with",
+   "target": "mean and standard deviation",
+   "verdict": "supported",
+   "reason": "Quote says mean and standard deviation miss agent drift."
+  },
+  {
+   "id": 2,
+   "source": "drift",
+   "relation": "contrasts_with",
+   "target": "outcome check",
+   "verdict": "supported",
+   "reason": "Quote contrasts drift detection (shape) with outcome check (meaning)."
+  },
+  {
+   "id": 3,
+   "source": "RunVouch",
+   "relation": "uses",
+   "target": "outcome check",
+   "verdict": "supported",
+   "reason": "Quote lists outcome check as part of RunVouch."
+  },
+  {
+   "id": 4,
+   "source": "Detecting outliers",
+   "relation": "contrasts_with",
+   "target": "standard deviation",
+   "verdict": "supported",
+   "reason": "Title/quote argues against standard deviation for outliers."
+  }
+ ]
+}
