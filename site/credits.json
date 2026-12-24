@@ -3520,6 +3520,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "quality-monitoring-drift-detection": {
+  "title": "Quality Monitoring: Drift Detection",
+  "url": "https://mbrenndoerfer.com/writing/quality-monitoring-drift-detection-regression-alerts-llm",
+  "authors": "Michael Brenndoerfer",
+  "publication": "Michael Brenndoerfer",
+  "date": "2026-02-14"
+ },
  "quantifying-and-mitigating-self-preference-bias-of-llm-judges": {
   "title": "Quantifying and Mitigating Self-Preference Bias of LLM Judges",
   "url": "https://arxiv.org/html/2604.22891v4",
