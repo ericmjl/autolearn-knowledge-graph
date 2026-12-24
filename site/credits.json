@@ -587,6 +587,13 @@
   "publication": "Huggingface",
   "date": "2026-07-27"
  },
+ "anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki": {
+  "title": "Anchored Rubrics: Calibrated Scoring Scales for LLM Evaluation — Wiki",
+  "url": "https://understandingmachine.com/wiki/anchored-rubrics/",
+  "authors": "",
+  "publication": "Understanding Machine",
+  "date": "2026-05-19"
+ },
  "anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption": {
   "title": "Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption",
   "url": "https://www.remio.ai/post/anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryp",
