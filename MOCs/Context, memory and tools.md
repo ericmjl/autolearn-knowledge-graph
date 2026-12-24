@@ -76,6 +76,7 @@
 - [[notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co|Distributed Tracing Across Agent Service Boundaries: The Context Propagation Gap - TianPan.co]]
 - [[notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers|Context Window Economics and Budgeting | EngineersOfAI - Technical Education for AI Engineers]]
 - [[notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape|Quantifying Frontier LLM Capabilities for Container Sandbox Escape]]
+- [[notes-on-monitoring-a-bedrock-pilot-in-production|Monitoring a Bedrock Pilot in Production]]
 
 ## Notes
 

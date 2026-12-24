@@ -42702,6 +42702,66 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation.md"
+    },
+    {
+      "id": "raw-monitoring-a-bedrock-pilot-in-production",
+      "type": "RawArticle",
+      "label": "Monitoring a Bedrock Pilot in Production",
+      "title": "Monitoring a Bedrock Pilot in Production",
+      "url": "https://barkingiguana.com/writing/monitoring-a-bedrock-pilot-in-production/",
+      "hash_sha256": "7b66903c874ae795",
+      "fetched_at": "2026-12-24T23:02:05Z",
+      "fetch_status": "ok",
+      "domain": "barkingiguana.com",
+      "path": "raw/monitoring-a-bedrock-pilot-in-production.md",
+      "created_at": "2026-12-24T23:18:46Z"
+    },
+    {
+      "id": "notes-on-monitoring-a-bedrock-pilot-in-production",
+      "type": "SourceNote",
+      "label": "Notes on: Monitoring a Bedrock Pilot in Production",
+      "title": "Notes on: Monitoring a Bedrock Pilot in Production",
+      "raw": "monitoring-a-bedrock-pilot-in-production",
+      "url": "https://barkingiguana.com/writing/monitoring-a-bedrock-pilot-in-production/",
+      "created_at": "2026-12-24T23:03:44Z",
+      "updated_at": "2026-12-24T23:03:44Z",
+      "path": "source-notes/notes-on-monitoring-a-bedrock-pilot-in-production.md"
+    },
+    {
+      "id": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+      "type": "EvergreenNote",
+      "label": "Two versioned baselines, refreshed monthly, keep the nightly replay honest",
+      "title": "Two versioned baselines, refreshed monthly, keep the nightly replay honest",
+      "slug": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+      "inputs": [
+        "notes-on-monitoring-a-bedrock-pilot-in-production",
+        "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared"
+      ],
+      "provenance_urls": [
+        "https://barkingiguana.com/writing/monitoring-a-bedrock-pilot-in-production/",
+        "https://tianpan.co/blog/2026/04/20/golden-dataset-decay-eval-liability",
+        "https://github.com/aton-of-data/retrieval-eval",
+        "https://tianpan.co/blog/2026/05/07/rag-eval-invalidation-corpus-update-paradox",
+        "https://wj.pro/en-US/knowledge/ai-model-version-drift-evaluation",
+        "https://tianpan.co/blog/2026-04-23-llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://pnakhat.com/writing/llm-judge-calibration-ci.html",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-24T23:15:18Z",
+      "updated_at": "2026-12-24T23:15:18Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest.md"
     }
   ],
   "edges": [
@@ -65290,6 +65350,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -67553,6 +67634,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
       "target": "raw-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
+      "target": "raw-monitoring-a-bedrock-pilot-in-production"
     },
     {
       "type": "SUMMARIZES",
@@ -78604,6 +78690,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+      "target": "notes-on-monitoring-a-bedrock-pilot-in-production"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+      "target": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",
       "target": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems"
     },
@@ -78984,22 +79080,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
-      "target": "context-window",
+      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
+      "target": "token-counts",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
-      "target": "coding-agents",
+      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
+      "target": "p95-latency",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
-      "target": "claude-code",
+      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
+      "target": "golden-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+      "target": "p95-latency",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

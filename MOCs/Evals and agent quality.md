@@ -358,6 +358,7 @@
 - [[notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and|Your agent didn't fail, it drifted. Detecting output and…]]
 - [[notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani|Human-in-the-Loop Evaluation That Scales | Alpesh Nakrani]]
 - [[notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo|Continuous Eval & Drift Detection 2026: Nightly Regression for Production Agents | Taliyo]]
+- [[notes-on-monitoring-a-bedrock-pilot-in-production|Monitoring a Bedrock Pilot in Production]]
 
 ## Notes
 
@@ -741,6 +742,7 @@
 - [[human-review-routes-the-flagged-tail-not-every-output|Human review routes the flagged tail, not every output]]
 - [[benchmark-design-moves-the-measured-reward-hack-rate|Benchmark design moves the measured reward-hack rate]]
 - [[nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks|Nightly eval with explicit thresholds catches drift in hours, not weeks]]
+- [[two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest|Two versioned baselines, refreshed monthly, keep the nightly replay honest]]
 
 ## Open questions
 
