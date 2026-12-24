@@ -127,6 +127,7 @@
 - [[notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in|The Framing Gap: Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents]]
 - [[notes-on-active-concealment-of-information|Active concealment of information]]
 - [[notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval|Multi-agent LLM failure modes, and how to contain error propagation | LatentEval]]
+- [[notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem|You Can't Patch an AI Model the Way You Patch Software. That's Now a Boardroom Problem. | Pacific Technology Group]]
 
 ## Notes
 
@@ -249,6 +250,7 @@
 - [[cheap-output-checks-match-internal-probes-on-verifiable-rewards|Cheap output checks match internal probes on verifiable rewards]]
 - [[provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to|Provenance-anchored checks defeat reframing, but trust the origins they anchor to]]
 - [[concealment-pressure-comes-from-the-rewards-not-the-model|Concealment pressure comes from the rewards, not the model]]
+- [[silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review|Silent vendor security changes force contractual notification and quarterly risk review]]
 
 ## Open questions
 

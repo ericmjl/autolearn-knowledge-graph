@@ -42250,6 +42250,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers.md"
+    },
+    {
+      "id": "raw-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+      "type": "RawArticle",
+      "label": "You Can't Patch an AI Model the Way You Patch Software. That's Now a Boardroom Problem. | Pacific Technology Group",
+      "title": "You Can't Patch an AI Model the Way You Patch Software. That's Now a Boardroom Problem. | Pacific Technology Group",
+      "url": "https://www.pacific.london/insights/compaction-smuggling-openai-reasoning-trace-ai-vendor-risk-silent-fix-uk-gdpr-ai-governance-boardroom-frontier-ai-api-security",
+      "hash_sha256": "88f2ca7673f02fba",
+      "fetched_at": "2026-12-24T14:02:45Z",
+      "fetch_status": "ok",
+      "domain": "www.pacific.london",
+      "path": "raw/you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem.md",
+      "created_at": "2026-12-24T14:18:03Z"
+    },
+    {
+      "id": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+      "type": "SourceNote",
+      "label": "Notes on: You Can't Patch an AI Model the Way You Patch Software. That's Now a Boardroom Problem. | Pacific Technology Group",
+      "title": "Notes on: You Can't Patch an AI Model the Way You Patch Software. That's Now a Boardroom Problem. | Pacific Technology Group",
+      "raw": "you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+      "url": "https://www.pacific.london/insights/compaction-smuggling-openai-reasoning-trace-ai-vendor-risk-silent-fix-uk-gdpr-ai-governance-boardroom-frontier-ai-api-security",
+      "created_at": "2026-12-24T14:03:57Z",
+      "updated_at": "2026-12-24T14:03:57Z",
+      "path": "source-notes/notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem.md"
+    },
+    {
+      "id": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+      "type": "EvergreenNote",
+      "label": "Silent vendor security changes force contractual notification and quarterly risk review",
+      "title": "Silent vendor security changes force contractual notification and quarterly risk review",
+      "slug": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+      "inputs": [
+        "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+        "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants"
+      ],
+      "provenance_urls": [
+        "https://www.pacific.london/insights/compaction-smuggling-openai-reasoning-trace-ai-vendor-risk-silent-fix-uk-gdpr-ai-governance-boardroom-frontier-ai-api-security",
+        "https://developers.openai.com/api/docs/guides/reasoning",
+        "https://www.csoonline.com/article/4240662/openais-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed.html",
+        "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://xint.io/blog/compaction-smuggling-reasoning-traces"
+      ],
+      "created_at": "2026-12-24T14:14:30Z",
+      "updated_at": "2026-12-24T14:14:30Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review.md"
     }
   ],
   "edges": [
@@ -64628,6 +64679,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -68271,6 +68329,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl",
       "target": "raw-wrong-votes-right-gradients-why-majority-vote-rewards-track-verifiable-rl"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+      "target": "raw-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem"
     },
     {
       "type": "SUMMARIZES",
@@ -76580,6 +76643,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+      "target": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review",
+      "target": "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "simple-benchmark-scores-overstate-real-world-agent-reliability",
       "target": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan"
     },
@@ -78192,8 +78265,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in",
-      "target": "agent-keeps",
+      "source": "notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

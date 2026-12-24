@@ -353,6 +353,7 @@
 - [[notes-on-handling-flaky-tests-at-scale-auto-detection-suppression|Handling Flaky Tests at Scale: Auto Detection & Suppression]]
 - [[notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki|Anchored Rubrics: Calibrated Scoring Scales for LLM Evaluation — Wiki]]
 - [[notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits|How to Detect AI Agent Deception: Tests, Monitors and Limits]]
+- [[notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem|You Can't Patch an AI Model the Way You Patch Software. That's Now a Boardroom Problem. | Pacific Technology Group]]
 
 ## Notes
 
