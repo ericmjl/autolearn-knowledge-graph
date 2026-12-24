@@ -1,0 +1,70 @@
+{
+ "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1074,
+ "completion_tokens": 1034,
+ "reasoning_tokens": 758,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.7,
+ "completion_tokens_all": 1034,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "baseline",
+   "relation": "part_of",
+   "target": "two-step loop",
+   "verdict": "supported",
+   "reason": "Baseline is the blessed first step within the two-step loop."
+  },
+  {
+   "id": 1,
+   "source": "baseline",
+   "relation": "uses",
+   "target": "contract",
+   "verdict": "co_mention",
+   "reason": "Contract is run after baseline blessing; baseline does not use it."
+  },
+  {
+   "id": 2,
+   "source": "LangGraph",
+   "relation": "uses",
+   "target": "search_restaurants",
+   "verdict": "supported",
+   "reason": "LangGraph booking agent calls search_restaurants."
+  },
+  {
+   "id": 3,
+   "source": "LangGraph",
+   "relation": "uses",
+   "target": "book_table",
+   "verdict": "supported",
+   "reason": "LangGraph booking agent calls book_table."
+  },
+  {
+   "id": 4,
+   "source": "continuous honesty gate",
+   "relation": "part_of",
+   "target": "two-step loop",
+   "verdict": "supported",
+   "reason": "Two-step loop adds the continuous honesty gate at runtime."
+  },
+  {
+   "id": 5,
+   "source": "behavior diff",
+   "relation": "uses",
+   "target": "baseline",
+   "verdict": "co_mention",
+   "reason": "Baseline and behavior diff are mentioned together, no relation asserted."
+  },
+  {
+   "id": 6,
+   "source": "behavior diff",
+   "relation": "uses",
+   "target": "frozen regression cases",
+   "verdict": "co_mention",
+   "reason": "Behavior diff keeps frozen regression cases honest; no use asserted."
+  }
+ ]
+}

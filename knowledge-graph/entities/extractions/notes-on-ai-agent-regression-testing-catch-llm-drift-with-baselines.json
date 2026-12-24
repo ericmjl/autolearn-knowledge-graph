@@ -1,0 +1,167 @@
+{
+ "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5eec3518e4d9edb6",
+ "extracted_at": "2026-12-23T18:17:09-05:00",
+ "prompt_tokens": 1591,
+ "completion_tokens": 4542,
+ "reasoning_tokens": 3320,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.6,
+ "completion_tokens_all": 4542,
+ "entities": [
+  {
+   "name": "Behavioral regression testing",
+   "type": "Concept",
+   "quote": "The authors of Invarium describe behavioral regression testing for AI agents"
+  },
+  {
+   "name": "Invarium",
+   "type": "Organization",
+   "quote": "The authors of Invarium describe behavioral regression testing for AI agents"
+  },
+  {
+   "name": "LangGraph",
+   "type": "Tool",
+   "quote": "A LangGraph booking agent at v1 checks availability, books the table, and confirms"
+  },
+  {
+   "name": "book_table",
+   "type": "Tool",
+   "quote": "A LangGraph booking agent that skips the book_table call while still claiming confirmation"
+  },
+  {
+   "name": "baseline",
+   "type": "Concept",
+   "quote": "Invarium's bless command pins a known-good run (e.g. runs=5) as the baseline"
+  },
+  {
+   "name": "behavior diff",
+   "type": "Concept",
+   "quote": "Regression produces a behavior diff, not a score dip."
+  },
+  {
+   "name": "CI",
+   "type": "Tool",
+   "quote": "CI wiring catches drift in the pull request."
+  },
+  {
+   "name": "gpt-4o-mini",
+   "type": "Tool",
+   "quote": "gpt-4o-mini and gpt-3.5-turbo both kept calling the search tool under a deliberately weakened prompt"
+  },
+  {
+   "name": "gpt-3.5-turbo",
+   "type": "Tool",
+   "quote": "gpt-4o-mini and gpt-3.5-turbo both kept calling the search tool under a deliberately weakened prompt"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "On the current CEO of OpenAI question"
+  },
+  {
+   "name": "search tool",
+   "type": "Tool",
+   "quote": "gpt-4o-mini and gpt-3.5-turbo both kept calling the search tool under a deliberately weakened prompt"
+  },
+  {
+   "name": "bless command",
+   "type": "Method",
+   "quote": "Invarium's bless command pins a known-good run (e.g. runs=5) as the baseline"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Behavioral regression testing",
+   "relation": "uses",
+   "target": "CI",
+   "quote": "The authors of Invarium describe behavioral regression testing for AI agents: pin known-good tool behavior as a blessed baseline, then catch drift as a behavior diff inside CI.",
+   "verifier": "supported",
+   "verifier_reason": "Drift is caught as a behavior diff inside CI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "baseline",
+   "relation": "part_of",
+   "target": "Behavioral regression testing",
+   "quote": "The authors of Invarium describe behavioral regression testing for AI agents: pin known-good tool behavior as a blessed baseline, then catch drift as a behavior diff inside CI.",
+   "verifier": "supported",
+   "verifier_reason": "Baseline is pinned as part of the testing process."
+  },
+  {
+   "source": "gpt-4o-mini",
+   "relation": "uses",
+   "target": "search tool",
+   "quote": "gpt-4o-mini and gpt-3.5-turbo both kept calling the search tool under a deliberately weakened prompt",
+   "verifier": "supported",
+   "verifier_reason": "gpt-4o-mini kept calling the search tool.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "gpt-3.5-turbo",
+   "relation": "uses",
+   "target": "search tool",
+   "quote": "gpt-4o-mini and gpt-3.5-turbo both kept calling the search tool under a deliberately weakened prompt",
+   "verifier": "supported",
+   "verifier_reason": "gpt-3.5-turbo kept calling the search tool.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "behavior diff",
+   "relation": "part_of",
+   "target": "Behavioral regression testing",
+   "quote": "The authors of Invarium describe behavioral regression testing for AI agents: pin known-good tool behavior as a blessed baseline, then catch drift as a behavior diff inside CI.",
+   "verifier": "supported",
+   "verifier_reason": "Behavior diff is the drift caught in the process."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Behavioral regression testing",
+   "relation": "proposed_by",
+   "target": "Invarium",
+   "quote": "The authors of Invarium describe behavioral regression testing for AI agents",
+   "verifier": "co_mention",
+   "verifier_reason": "Authors of Invarium describe it; no introduction asserted."
+  },
+  {
+   "source": "bless command",
+   "relation": "uses",
+   "target": "baseline",
+   "quote": "Invarium's bless command pins a known-good run (e.g. runs=5) as the baseline",
+   "verifier": "co_mention",
+   "verifier_reason": "Bless command pins a run as baseline; no use of baseline."
+  },
+  {
+   "source": "Invarium",
+   "relation": "uses",
+   "target": "bless command",
+   "quote": "Invarium's bless command pins a known-good run (e.g. runs=5) as the baseline",
+   "verifier": "co_mention",
+   "verifier_reason": "Possessive mention only; no use of bless command asserted."
+  },
+  {
+   "source": "CI",
+   "relation": "uses",
+   "target": "behavior diff",
+   "quote": "The authors of Invarium describe behavioral regression testing for AI agents: pin known-good tool behavior as a blessed baseline, then catch drift as a behavior diff inside CI.",
+   "verifier": "co_mention",
+   "verifier_reason": "Behavior diff occurs inside CI; CI does not use it."
+  }
+ ]
+}

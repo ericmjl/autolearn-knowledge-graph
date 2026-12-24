@@ -12429,6 +12429,105 @@
   "how": "alias"
  },
  {
+  "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+  "kind": "evergreen",
+  "surface": "baseline",
+  "type": "Concept",
+  "quote": "bless a known-good agent run as the baseline",
+  "id": "baselines",
+  "how": "alias"
+ },
+ {
+  "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+  "kind": "evergreen",
+  "surface": "two-step loop",
+  "type": "Method",
+  "quote": "The mechanism is a two-step loop",
+  "id": "two-step-loop",
+  "how": "new"
+ },
+ {
+  "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+  "kind": "evergreen",
+  "surface": "contract",
+  "type": "Concept",
+  "quote": "run the same contract on every change",
+  "id": "contract",
+  "how": "new"
+ },
+ {
+  "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+  "kind": "evergreen",
+  "surface": "LangGraph",
+  "type": "Tool",
+  "quote": "a LangGraph booking agent",
+  "id": "langgraph",
+  "how": "alias"
+ },
+ {
+  "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+  "kind": "evergreen",
+  "surface": "search_restaurants",
+  "type": "Tool",
+  "quote": "calls search_restaurants and book_table in order",
+  "id": "search_restaurants",
+  "how": "new"
+ },
+ {
+  "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+  "kind": "evergreen",
+  "surface": "book_table",
+  "type": "Tool",
+  "quote": "calls search_restaurants and book_table in order",
+  "id": "book_table",
+  "how": "new"
+ },
+ {
+  "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+  "kind": "evergreen",
+  "surface": "continuous honesty gate",
+  "type": "Concept",
+  "quote": "the continuous honesty gate at run time",
+  "id": "continuous-honesty-gate",
+  "how": "new"
+ },
+ {
+  "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+  "kind": "evergreen",
+  "surface": "frozen regression cases",
+  "type": "Concept",
+  "quote": "keep frozen regression cases honest",
+  "id": "frozen-regression-cases",
+  "how": "new"
+ },
+ {
+  "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+  "kind": "evergreen",
+  "surface": "promotion gate",
+  "type": "Concept",
+  "quote": "Start with the promotion gate",
+  "id": "promotion-gates",
+  "how": "alias"
+ },
+ {
+  "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+  "kind": "evergreen",
+  "surface": "behavior diff",
+  "type": "Concept",
+  "quote": "a behavior diff keep frozen regression cases honest",
+  "id": "behavior-diff",
+  "how": "new"
+ },
+ {
+  "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+  "kind": "evergreen",
+  "surface": "exact-text tests",
+  "type": "Concept",
+  "quote": "exact-text tests stay green",
+  "id": "exact-text-tests",
+  "how": "new"
+ },
+ {
   "note": "blind-panels-hide-names-not-self-preference-bias",
   "kind": "evergreen",
   "surface": "self-preference bias",
@@ -45540,6 +45639,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+  "kind": "source-note",
+  "surface": "Behavioral regression testing",
+  "type": "Concept",
+  "quote": "The authors of Invarium describe behavioral regression testing for AI agents",
+  "id": "behavioral-regression-testing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+  "kind": "source-note",
+  "surface": "Invarium",
+  "type": "Organization",
+  "quote": "The authors of Invarium describe behavioral regression testing for AI agents",
+  "id": "invarium",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+  "kind": "source-note",
+  "surface": "LangGraph",
+  "type": "Tool",
+  "quote": "A LangGraph booking agent at v1 checks availability, books the table, and confirms",
+  "id": "langgraph",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+  "kind": "source-note",
+  "surface": "book_table",
+  "type": "Tool",
+  "quote": "A LangGraph booking agent that skips the book_table call while still claiming confirmation",
+  "id": "book_table",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+  "kind": "source-note",
+  "surface": "baseline",
+  "type": "Concept",
+  "quote": "Invarium's bless command pins a known-good run (e.g. runs=5) as the baseline",
+  "id": "baselines",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+  "kind": "source-note",
+  "surface": "behavior diff",
+  "type": "Concept",
+  "quote": "Regression produces a behavior diff, not a score dip.",
+  "id": "behavior-diff",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+  "kind": "source-note",
+  "surface": "CI",
+  "type": "Tool",
+  "quote": "CI wiring catches drift in the pull request.",
+  "id": "ci",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+  "kind": "source-note",
+  "surface": "gpt-4o-mini",
+  "type": "Tool",
+  "quote": "gpt-4o-mini and gpt-3.5-turbo both kept calling the search tool under a deliberately weakened prompt",
+  "id": "gpt-4o-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+  "kind": "source-note",
+  "surface": "gpt-3.5-turbo",
+  "type": "Tool",
+  "quote": "gpt-4o-mini and gpt-3.5-turbo both kept calling the search tool under a deliberately weakened prompt",
+  "id": "gpt-3.5-turbo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "On the current CEO of OpenAI question",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+  "kind": "source-note",
+  "surface": "search tool",
+  "type": "Tool",
+  "quote": "gpt-4o-mini and gpt-3.5-turbo both kept calling the search tool under a deliberately weakened prompt",
+  "id": "tool-search-tool",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+  "kind": "source-note",
+  "surface": "bless command",
+  "type": "Method",
+  "quote": "Invarium's bless command pins a known-good run (e.g. runs=5) as the baseline",
+  "id": "bless-command",
+  "how": "new"
+ },
+ {
   "note": "notes-on-ai-agent-regression-testing-from-production-failures",
   "kind": "source-note",
   "surface": "Arthur AI",
@@ -60504,7 +60711,7 @@
   "type": "Method",
   "quote": "DIAL is a unified framework for position debiasing and human-preference calibration in multi-judge evaluation.",
   "id": "dial",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
@@ -60513,7 +60720,7 @@
   "type": "Method",
   "quote": "without tuning, the anchored estimator plateaus under LLM misspecification while DIAL-Ada keeps improving.",
   "id": "dial-ada",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
@@ -60522,7 +60729,7 @@
   "type": "Method",
   "quote": "DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau even at small human-label budgets",
   "id": "dial-anc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
@@ -60531,7 +60738,7 @@
   "type": "Method",
   "quote": "The LLM-human weight is tuned by GACV, approximating leave-one-human-out loss while retaining all LLM comparisons",
   "id": "gacv",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
@@ -60540,7 +60747,7 @@
   "type": "Metric",
   "quote": "DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau even at small human-label budgets",
   "id": "kendall-tau_b",
-  "how": "auto-merge string=0.92 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
@@ -60567,7 +60774,7 @@
   "type": "Dataset",
   "quote": "across Chatbot Arena, MT-Bench, and PandaLM, DIAL-Anc and DIAL-Ada achieve strong held-out Kendall tau",
   "id": "pandalm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
@@ -60576,7 +60783,7 @@
   "type": "Tool",
   "quote": "On 21 judges (18 open-weight via Ollama, 3 commercial) across Chatbot Arena",
   "id": "ollama",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
@@ -60585,7 +60792,7 @@
   "type": "Method",
   "quote": "the resulting averaged probabilities are not exactly representable by a single Bradley-Terry score vector",
   "id": "bradley-terry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration",
@@ -60594,7 +60801,7 @@
   "type": "Method",
   "quote": "AtC gains only 0.017-0.056 tau over Human and stays within 0.013 of DIAL-Ada",
   "id": "atc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
@@ -121164,7 +121371,7 @@
   "type": "Concept",
   "quote": "Position debiasing recovers the latent preference behind a judge's verdict",
   "id": "position-debiasing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
@@ -121173,7 +121380,7 @@
   "type": "Concept",
   "quote": "human-anchored calibration ties the recovered structure to a held-out human ranking",
   "id": "human-anchored-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
@@ -121182,7 +121389,7 @@
   "type": "Concept",
   "quote": "Position debiasing and human-anchored calibration turn multi-judge panels into measurements",
   "id": "multi-judge-panels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
@@ -121191,7 +121398,7 @@
   "type": "Method",
   "quote": "order effects are identified per judge through a graph-cycle criterion",
   "id": "graph-cycle-criterion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
@@ -121209,7 +121416,7 @@
   "type": "Method",
   "quote": "the adaptive estimator reached strong held-out ranking agreement",
   "id": "adaptive-estimator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
@@ -121218,7 +121425,7 @@
   "type": "Method",
   "quote": "while order-agnostic pooling deteriorated",
   "id": "order-agnostic-pooling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
@@ -121245,7 +121452,7 @@
   "type": "Metric",
   "quote": "reached strong held-out ranking agreement",
   "id": "held-out-ranking-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",

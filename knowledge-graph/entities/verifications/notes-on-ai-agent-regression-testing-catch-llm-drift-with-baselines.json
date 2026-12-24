@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1240,
+ "completion_tokens": 1757,
+ "reasoning_tokens": 1411,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.5,
+ "completion_tokens_all": 1757,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Behavioral regression testing",
+   "relation": "proposed_by",
+   "target": "Invarium",
+   "verdict": "co_mention",
+   "reason": "Authors of Invarium describe it; no introduction asserted."
+  },
+  {
+   "id": 1,
+   "source": "Behavioral regression testing",
+   "relation": "uses",
+   "target": "CI",
+   "verdict": "supported",
+   "reason": "Drift is caught as a behavior diff inside CI."
+  },
+  {
+   "id": 2,
+   "source": "baseline",
+   "relation": "part_of",
+   "target": "Behavioral regression testing",
+   "verdict": "supported",
+   "reason": "Baseline is pinned as part of the testing process."
+  },
+  {
+   "id": 3,
+   "source": "bless command",
+   "relation": "uses",
+   "target": "baseline",
+   "verdict": "co_mention",
+   "reason": "Bless command pins a run as baseline; no use of baseline."
+  },
+  {
+   "id": 4,
+   "source": "Invarium",
+   "relation": "uses",
+   "target": "bless command",
+   "verdict": "co_mention",
+   "reason": "Possessive mention only; no use of bless command asserted."
+  },
+  {
+   "id": 5,
+   "source": "gpt-4o-mini",
+   "relation": "uses",
+   "target": "search tool",
+   "verdict": "supported",
+   "reason": "gpt-4o-mini kept calling the search tool."
+  },
+  {
+   "id": 6,
+   "source": "gpt-3.5-turbo",
+   "relation": "uses",
+   "target": "search tool",
+   "verdict": "supported",
+   "reason": "gpt-3.5-turbo kept calling the search tool."
+  },
+  {
+   "id": 7,
+   "source": "behavior diff",
+   "relation": "part_of",
+   "target": "Behavioral regression testing",
+   "verdict": "supported",
+   "reason": "Behavior diff is the drift caught in the process."
+  },
+  {
+   "id": 8,
+   "source": "CI",
+   "relation": "uses",
+   "target": "behavior diff",
+   "verdict": "co_mention",
+   "reason": "Behavior diff occurs inside CI; CI does not use it."
+  }
+ ]
+}

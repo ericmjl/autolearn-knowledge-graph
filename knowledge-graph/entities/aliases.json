@@ -7994,7 +7994,9 @@
   "gpt-3.5-turbo": {
    "name": "GPT-3.5 Turbo",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "gpt-3.5-turbo"
+   ],
    "status": "auto"
   },
   "recall": {
@@ -27213,7 +27215,9 @@
   "promotion-gates": {
    "name": "promotion gates",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "promotion gate"
+   ],
    "status": "auto"
   },
   "stored-inputs": {
@@ -57598,6 +57602,72 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "two-step-loop": {
+   "name": "two-step loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contract": {
+   "name": "contract",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "search_restaurants": {
+   "name": "search_restaurants",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "book_table": {
+   "name": "book_table",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "continuous-honesty-gate": {
+   "name": "continuous honesty gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-regression-cases": {
+   "name": "frozen regression cases",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavior-diff": {
+   "name": "behavior diff",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-text-tests": {
+   "name": "exact-text tests",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavioral-regression-testing": {
+   "name": "Behavioral regression testing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "invarium": {
+   "name": "Invarium",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bless-command": {
+   "name": "bless command",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -87973,6 +88043,46 @@
    "string": 0.848,
    "cosine": 0.804,
    "note": "position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "two-step loop",
+   "b": "two loops",
+   "b_id": "two-loops",
+   "string": 0.762,
+   "cosine": 0.851,
+   "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "contract",
+   "b": "stop contract",
+   "b_id": "stop-contract",
+   "string": 0.762,
+   "cosine": 0.828,
+   "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen regression cases",
+   "b": "frozen regression core",
+   "b_id": "frozen-regression-core",
+   "string": 0.909,
+   "cosine": 0.844,
+   "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "behavior diff",
+   "b": "behavior drift",
+   "b_id": "behavior-drift",
+   "string": 0.889,
+   "cosine": 0.811,
+   "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

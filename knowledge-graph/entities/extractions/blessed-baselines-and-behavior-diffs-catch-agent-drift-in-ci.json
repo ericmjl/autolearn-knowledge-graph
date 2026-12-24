@@ -1,0 +1,144 @@
+{
+ "note": "blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "da2712eb2998a047",
+ "extracted_at": "2026-12-23T18:17:40-05:00",
+ "prompt_tokens": 1517,
+ "completion_tokens": 5483,
+ "reasoning_tokens": 4645,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 136.1,
+ "completion_tokens_all": 5483,
+ "entities": [
+  {
+   "name": "baseline",
+   "type": "Concept",
+   "quote": "bless a known-good agent run as the baseline"
+  },
+  {
+   "name": "two-step loop",
+   "type": "Method",
+   "quote": "The mechanism is a two-step loop"
+  },
+  {
+   "name": "contract",
+   "type": "Concept",
+   "quote": "run the same contract on every change"
+  },
+  {
+   "name": "LangGraph",
+   "type": "Tool",
+   "quote": "a LangGraph booking agent"
+  },
+  {
+   "name": "search_restaurants",
+   "type": "Tool",
+   "quote": "calls search_restaurants and book_table in order"
+  },
+  {
+   "name": "book_table",
+   "type": "Tool",
+   "quote": "calls search_restaurants and book_table in order"
+  },
+  {
+   "name": "continuous honesty gate",
+   "type": "Concept",
+   "quote": "the continuous honesty gate at run time"
+  },
+  {
+   "name": "frozen regression cases",
+   "type": "Concept",
+   "quote": "keep frozen regression cases honest"
+  },
+  {
+   "name": "promotion gate",
+   "type": "Concept",
+   "quote": "Start with the promotion gate"
+  },
+  {
+   "name": "behavior diff",
+   "type": "Concept",
+   "quote": "a behavior diff keep frozen regression cases honest"
+  },
+  {
+   "name": "exact-text tests",
+   "type": "Concept",
+   "quote": "exact-text tests stay green"
+  }
+ ],
+ "relations": [
+  {
+   "source": "baseline",
+   "relation": "part_of",
+   "target": "two-step loop",
+   "quote": "The mechanism is a two-step loop: bless a known-good agent run as the baseline, then run the same contract on every change",
+   "verifier": "supported",
+   "verifier_reason": "Baseline is the blessed first step within the two-step loop."
+  },
+  {
+   "source": "LangGraph",
+   "relation": "uses",
+   "target": "search_restaurants",
+   "quote": "a LangGraph booking agent at baseline calls search_restaurants and book_table in order",
+   "verifier": "supported",
+   "verifier_reason": "LangGraph booking agent calls search_restaurants.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LangGraph",
+   "relation": "uses",
+   "target": "book_table",
+   "quote": "a LangGraph booking agent at baseline calls search_restaurants and book_table in order",
+   "verifier": "supported",
+   "verifier_reason": "LangGraph booking agent calls book_table.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "continuous honesty gate",
+   "relation": "part_of",
+   "target": "two-step loop",
+   "quote": "the two-step loop adds the continuous honesty gate at run time",
+   "verifier": "supported",
+   "verifier_reason": "Two-step loop adds the continuous honesty gate at runtime."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "baseline",
+   "relation": "uses",
+   "target": "contract",
+   "quote": "The mechanism is a two-step loop: bless a known-good agent run as the baseline, then run the same contract on every change",
+   "verifier": "co_mention",
+   "verifier_reason": "Contract is run after baseline blessing; baseline does not use it."
+  },
+  {
+   "source": "behavior diff",
+   "relation": "uses",
+   "target": "baseline",
+   "quote": "A blessed baseline and a behavior diff keep frozen regression cases honest as models drift.",
+   "verifier": "co_mention",
+   "verifier_reason": "Baseline and behavior diff are mentioned together, no relation asserted."
+  },
+  {
+   "source": "behavior diff",
+   "relation": "uses",
+   "target": "frozen regression cases",
+   "quote": "A blessed baseline and a behavior diff keep frozen regression cases honest as models drift.",
+   "verifier": "co_mention",
+   "verifier_reason": "Behavior diff keeps frozen regression cases honest; no use asserted."
+  }
+ ]
+}
