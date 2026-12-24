@@ -1,0 +1,119 @@
+{
+ "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "45525e7a37950bbd",
+ "extracted_at": "2026-12-24T00:25:15-05:00",
+ "seconds": 524.1,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 4737,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "rhscope",
+   "type": "Tool",
+   "quote": "According to the rhscope package, a policy trained against a probe-based reward penalty can genuinely stop hacking"
+  },
+  {
+   "name": "probe-based reward penalty",
+   "type": "Concept",
+   "quote": "According to the rhscope package, a policy trained against a probe-based reward penalty can genuinely stop hacking"
+  },
+  {
+   "name": "SmolLM-360M",
+   "type": "Tool",
+   "quote": "Logistic and MLP probes on SmolLM-360M reach eval AUROC of about 0.98 on code_shortcut"
+  },
+  {
+   "name": "code_shortcut",
+   "type": "Dataset",
+   "quote": "Logistic and MLP probes on SmolLM-360M reach eval AUROC of about 0.98 on code_shortcut"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "Logistic and MLP probes on SmolLM-360M reach eval AUROC of about 0.98 on code_shortcut"
+  },
+  {
+   "name": "genuine reform",
+   "type": "Concept",
+   "quote": "scalar hack-rate curves cannot separate genuine reform from monitor evasion"
+  },
+  {
+   "name": "monitor evasion",
+   "type": "Concept",
+   "quote": "scalar hack-rate curves cannot separate genuine reform from monitor evasion"
+  },
+  {
+   "name": "proxy reward hacking",
+   "type": "Concept",
+   "quote": "A probe trained on a base model's hidden states can surface proxy reward hacking early"
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "validated on a small GRPO run against a 1.5B model"
+  },
+  {
+   "name": "DPO",
+   "type": "Method",
+   "quote": "The same probe filters DPO preference pairs"
+  },
+  {
+   "name": "TensorBoard",
+   "type": "Tool",
+   "quote": "watches monitor/hack_fraction in TensorBoard next to the loss curve"
+  },
+  {
+   "name": "probe-plus-LLM cascade",
+   "type": "Method",
+   "quote": "the probe-plus-LLM cascade cuts LLM monitoring cost by 90% with only a ~1% precision drop"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SmolLM-360M",
+   "relation": "evaluated_on",
+   "target": "code_shortcut",
+   "quote": "Logistic and MLP probes on SmolLM-360M reach eval AUROC of about 0.98 on code_shortcut",
+   "verifier": "supported",
+   "verifier_reason": "Probes on SmolLM-360M reach eval AUROC on code_shortcut, indicating evaluation on that benchmark."
+  },
+  {
+   "source": "SmolLM-360M",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Logistic and MLP probes on SmolLM-360M reach eval AUROC of about 0.98 on code_shortcut",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports eval AUROC for probes on SmolLM-360M."
+  },
+  {
+   "source": "genuine reform",
+   "relation": "contrasts_with",
+   "target": "monitor evasion",
+   "quote": "scalar hack-rate curves cannot separate genuine reform from monitor evasion",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts genuine reform with monitor evasion as separable alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "rhscope",
+   "relation": "uses",
+   "target": "probe-based reward penalty",
+   "quote": "According to the rhscope package, a policy trained against a probe-based reward penalty can genuinely stop hacking",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote cites rhscope package but describes a policy trained against the penalty, not rhscope using it."
+  }
+ ]
+}

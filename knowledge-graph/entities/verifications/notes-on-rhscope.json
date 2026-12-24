@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-rhscope",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1225,
+ "completion_tokens": 1261,
+ "reasoning_tokens": 974,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.2,
+ "completion_tokens_all": 1261,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "rhscope",
+   "relation": "uses",
+   "target": "reward hacking",
+   "verdict": "co_mention",
+   "reason": "rhscope detects reward hacking; it does not use reward hacking as a tool/input."
+  },
+  {
+   "id": 1,
+   "source": "SmolLM-360M",
+   "relation": "evaluated_on",
+   "target": "synthetic_v1",
+   "verdict": "supported",
+   "reason": "SmolLM-360M is explicitly included in the checked-in synthetic_v1 artifact evaluation."
+  },
+  {
+   "id": 2,
+   "source": "SmolLM-360M",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote states probes on SmolLM-360M reach eval AUROC approximately 0.98."
+  },
+  {
+   "id": 3,
+   "source": "SmolLM-360M",
+   "relation": "improves_on",
+   "target": "return_literal",
+   "verdict": "supported",
+   "reason": "SmolLM-360M probe CIs do not overlap return_literal baseline at 0.706."
+  },
+  {
+   "id": 4,
+   "source": "synthetic_v1",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "co_mention",
+   "reason": "AUROC is reported for probes on the artifact, not for synthetic_v1 itself."
+  },
+  {
+   "id": 5,
+   "source": "DPO",
+   "relation": "uses",
+   "target": "preference_flips_to_hacker",
+   "verdict": "co_mention",
+   "reason": "DPO flags preference_flips_to_hacker; it does not use them as a component."
+  }
+ ]
+}

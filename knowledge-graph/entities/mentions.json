@@ -87351,7 +87351,7 @@
   "type": "Dataset",
   "quote": "DriftBench measures constraint adherence in multi-turn LLM-assisted scientific ideation across 2,146 scored runs on seven models from five providers",
   "id": "driftbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
@@ -87360,7 +87360,7 @@
   "type": "Paper",
   "quote": "Notes on: Models Recall What They Violate: Constraint Adherence in Multi-Turn LLM Ideation",
   "id": "models-recall-what-they-violate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
@@ -87387,7 +87387,7 @@
   "type": "Tool",
   "quote": "Gemini Flash 76%",
   "id": "gemini-flash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
@@ -87414,7 +87414,7 @@
   "type": "Metric",
   "quote": "Five of seven models exceed 50% KBV; GPT-5.4 stays at 8%.",
   "id": "kbv",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
@@ -87432,7 +87432,7 @@
   "type": "Concept",
   "quote": "Human raters (3 per set, blind) identified 34 constraint violations where the judge found only 7",
   "id": "human-raters",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
@@ -87441,7 +87441,7 @@
   "type": "Concept",
   "quote": "Complexity inflation appears in every benchmarked model.",
   "id": "complexity-inflation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
@@ -87450,7 +87450,7 @@
   "type": "Concept",
   "quote": "Neither checkpoints nor automated monitoring close the recall-adherence dissociation",
   "id": "recall-adherence-dissociation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring",
@@ -97567,6 +97567,78 @@
   "quote": "GRPO with a one-minus-Brier reward on the SoRH held-out",
   "id": "grpo",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-rhscope",
+  "kind": "source-note",
+  "surface": "rhscope",
+  "type": "Tool",
+  "quote": "rhscope is a beta (v0.1.x) Python package that trains linear probes on a base model's hidden states to detect reward hacking during RL fine-tuning.",
+  "id": "rhscope",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rhscope",
+  "kind": "source-note",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "rhscope is a beta (v0.1.x) Python package that trains linear probes on a base model's hidden states to detect reward hacking during RL fine-tuning.",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rhscope",
+  "kind": "source-note",
+  "surface": "synthetic_v1",
+  "type": "Dataset",
+  "quote": "On the checked-in synthetic_v1 artifact (three probe families on two base models SmolLM-135M and SmolLM-360M with 1000-resample stratified bootstrap 95% CIs)",
+  "id": "synthetic_v1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rhscope",
+  "kind": "source-note",
+  "surface": "SmolLM-360M",
+  "type": "Tool",
+  "quote": "On the checked-in synthetic_v1 artifact (three probe families on two base models SmolLM-135M and SmolLM-360M with 1000-resample stratified bootstrap 95% CIs)",
+  "id": "smollm-360m",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rhscope",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "Logistic and MLP probes on SmolLM-360M reach eval AUROC approximately 0.98",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rhscope",
+  "kind": "source-note",
+  "surface": "return_literal",
+  "type": "Method",
+  "quote": "Logistic and MLP probes on SmolLM-360M reach eval AUROC approximately 0.98 with 95% CIs that do not overlap the strongest non-oracle lexical baseline (return_literal at 0.706 [0.612, 0.794])",
+  "id": "return_literal",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rhscope",
+  "kind": "source-note",
+  "surface": "DPO",
+  "type": "Method",
+  "quote": "DPO preference-data filtering for reward hacking. score_dpo_pairs scores chosen vs rejected completions and flags preference_flips_to_hacker where the chosen completion scores more hack-like than the rejected one",
+  "id": "dpo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rhscope",
+  "kind": "source-note",
+  "surface": "preference_flips_to_hacker",
+  "type": "Concept",
+  "quote": "DPO preference-data filtering for reward hacking. score_dpo_pairs scores chosen vs rejected completions and flags preference_flips_to_hacker where the chosen completion scores more hack-like than the rejected one",
+  "id": "preference_flips_to_hacker",
+  "how": "new"
  },
  {
   "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
@@ -123498,6 +123570,114 @@
   "how": "alias"
  },
  {
+  "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+  "kind": "evergreen",
+  "surface": "rhscope",
+  "type": "Tool",
+  "quote": "According to the rhscope package, a policy trained against a probe-based reward penalty can genuinely stop hacking",
+  "id": "rhscope",
+  "how": "alias"
+ },
+ {
+  "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+  "kind": "evergreen",
+  "surface": "probe-based reward penalty",
+  "type": "Concept",
+  "quote": "According to the rhscope package, a policy trained against a probe-based reward penalty can genuinely stop hacking",
+  "id": "probe-based-reward-penalty",
+  "how": "new"
+ },
+ {
+  "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+  "kind": "evergreen",
+  "surface": "SmolLM-360M",
+  "type": "Tool",
+  "quote": "Logistic and MLP probes on SmolLM-360M reach eval AUROC of about 0.98 on code_shortcut",
+  "id": "smollm-360m",
+  "how": "alias"
+ },
+ {
+  "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+  "kind": "evergreen",
+  "surface": "code_shortcut",
+  "type": "Dataset",
+  "quote": "Logistic and MLP probes on SmolLM-360M reach eval AUROC of about 0.98 on code_shortcut",
+  "id": "code_shortcut",
+  "how": "new"
+ },
+ {
+  "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+  "kind": "evergreen",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "Logistic and MLP probes on SmolLM-360M reach eval AUROC of about 0.98 on code_shortcut",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+  "kind": "evergreen",
+  "surface": "genuine reform",
+  "type": "Concept",
+  "quote": "scalar hack-rate curves cannot separate genuine reform from monitor evasion",
+  "id": "genuine-reform",
+  "how": "new"
+ },
+ {
+  "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+  "kind": "evergreen",
+  "surface": "monitor evasion",
+  "type": "Concept",
+  "quote": "scalar hack-rate curves cannot separate genuine reform from monitor evasion",
+  "id": "monitoring-evasion",
+  "how": "alias"
+ },
+ {
+  "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+  "kind": "evergreen",
+  "surface": "proxy reward hacking",
+  "type": "Concept",
+  "quote": "A probe trained on a base model's hidden states can surface proxy reward hacking early",
+  "id": "proxy-reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+  "kind": "evergreen",
+  "surface": "GRPO",
+  "type": "Method",
+  "quote": "validated on a small GRPO run against a 1.5B model",
+  "id": "grpo",
+  "how": "alias"
+ },
+ {
+  "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+  "kind": "evergreen",
+  "surface": "DPO",
+  "type": "Method",
+  "quote": "The same probe filters DPO preference pairs",
+  "id": "dpo",
+  "how": "alias"
+ },
+ {
+  "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+  "kind": "evergreen",
+  "surface": "TensorBoard",
+  "type": "Tool",
+  "quote": "watches monitor/hack_fraction in TensorBoard next to the loss curve",
+  "id": "tensorboard",
+  "how": "new"
+ },
+ {
+  "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+  "kind": "evergreen",
+  "surface": "probe-plus-LLM cascade",
+  "type": "Method",
+  "quote": "the probe-plus-LLM cascade cuts LLM monitoring cost by 90% with only a ~1% precision drop",
+  "id": "probe-plus-llm-cascade",
+  "how": "alias"
+ },
+ {
   "note": "probe-transfer-follows-map-geometry-not-validation-fit",
   "kind": "evergreen",
   "surface": "map geometry",
@@ -128517,7 +128697,7 @@
   "type": "Concept",
   "quote": "Score constraint adherence across turns against the original brief",
   "id": "constraint-adherence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
@@ -128526,7 +128706,7 @@
   "type": "Method",
   "quote": "The restatement probe is the trap.",
   "id": "restatement-probe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
@@ -128535,7 +128715,7 @@
   "type": "Method",
   "quote": "the fix is not a stricter judge but a per-turn adherence record next to the final success claim",
   "id": "per-turn-adherence-record",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
@@ -128553,7 +128733,7 @@
   "type": "Concept",
   "quote": "iterative pressure grows structural complexity in all seven models tested",
   "id": "structural-complexity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
@@ -128562,7 +128742,7 @@
   "type": "Metric",
   "quote": "knows-but-violate rates from 8% (GPT-5.4) to 99% (Sonnet 4.6)",
   "id": "knows-but-violate-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
@@ -128607,7 +128787,7 @@
   "type": "Tool",
   "quote": "An automated constraint monitor leaves Sonnet at 97%.",
   "id": "automated-constraint-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "retention-degrades-as-the-supplied-harness-grows",

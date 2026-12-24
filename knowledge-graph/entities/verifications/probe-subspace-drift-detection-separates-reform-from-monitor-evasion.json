@@ -1,0 +1,46 @@
+{
+ "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 993,
+ "completion_tokens": 838,
+ "reasoning_tokens": 649,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.6,
+ "completion_tokens_all": 838,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "rhscope",
+   "relation": "uses",
+   "target": "probe-based reward penalty",
+   "verdict": "co_mention",
+   "reason": "Quote cites rhscope package but describes a policy trained against the penalty, not rhscope using it."
+  },
+  {
+   "id": 1,
+   "source": "SmolLM-360M",
+   "relation": "evaluated_on",
+   "target": "code_shortcut",
+   "verdict": "supported",
+   "reason": "Probes on SmolLM-360M reach eval AUROC on code_shortcut, indicating evaluation on that benchmark."
+  },
+  {
+   "id": 2,
+   "source": "SmolLM-360M",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports eval AUROC for probes on SmolLM-360M."
+  },
+  {
+   "id": 3,
+   "source": "genuine reform",
+   "relation": "contrasts_with",
+   "target": "monitor evasion",
+   "verdict": "supported",
+   "reason": "Quote contrasts genuine reform with monitor evasion as separable alternatives."
+  }
+ ]
+}

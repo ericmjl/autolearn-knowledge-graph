@@ -23832,7 +23832,8 @@
    "name": "monitoring evasion",
    "type": "Concept",
    "aliases": [
-    "Monitor evasion"
+    "Monitor evasion",
+    "monitor evasion"
    ],
    "status": "auto"
   },
@@ -57991,6 +57992,60 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "rhscope": {
+   "name": "rhscope",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic_v1": {
+   "name": "synthetic_v1",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "smollm-360m": {
+   "name": "SmolLM-360M",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "return_literal": {
+   "name": "return_literal",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "preference_flips_to_hacker": {
+   "name": "preference_flips_to_hacker",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "probe-based-reward-penalty": {
+   "name": "probe-based reward penalty",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "code_shortcut": {
+   "name": "code_shortcut",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "genuine-reform": {
+   "name": "genuine reform",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tensorboard": {
+   "name": "TensorBoard",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -88716,6 +88771,16 @@
    "string": 0.8,
    "cosine": 0.784,
    "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "probe-based reward penalty",
+   "b": "probe penalty",
+   "b_id": "probe-penalty",
+   "string": 0.667,
+   "cosine": 0.893,
+   "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
