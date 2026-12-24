@@ -4388,6 +4388,13 @@
   "publication": "The AI Product Marketer | Soniya Singh",
   "date": "2026-05-31"
  },
+ "the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in": {
+  "title": "The Framing Gap: Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents",
+  "url": "https://arxiv.org/html/2608.27092",
+  "authors": "Gpt-",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co": {
   "title": "The Golden Dataset Decay Problem: When Your Eval Set Becomes a Liability - TianPan.co",
   "url": "https://tianpan.co/blog/2026/04/20/golden-dataset-decay-eval-liability",
