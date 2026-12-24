@@ -5046,6 +5046,13 @@
   "publication": "DEV Community",
   "date": "2026-09-15"
  },
+ "your-agent-eval-suite-is-a-coin-flip-treat-it-like-one": {
+  "title": "Your Agent Eval Suite Is a Coin Flip. Treat It Like One.",
+  "url": "https://pnakhat.com/writing/flaky-agent-evals-ci.html",
+  "authors": "Pankaj Nakhat",
+  "publication": "Pankaj Nakhat",
+  "date": "2026-09-29"
+ },
  "your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for": {
   "title": "Your Agent Has a Lethal Trifecta Nobody Shipped a Fix For",
   "url": "https://dev.to/max_quimby/your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for-5233",
