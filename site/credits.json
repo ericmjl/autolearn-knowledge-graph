@@ -2225,6 +2225,13 @@
   "publication": "DEV Community",
   "date": "2026-10-22"
  },
+ "how-to-detect-ai-agent-deception-tests-monitors-and-limits": {
+  "title": "How to Detect AI Agent Deception: Tests, Monitors and Limits",
+  "url": "https://pcnmobile.com/how-to-detect-deceptive-behavior-in-ai-agents/",
+  "authors": "PCNMobile Team",
+  "publication": "PCNMobile",
+  "date": "2026-10-09"
+ },
  "how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless": {
   "title": "How to Detect Evaluation Drift in LLM Test Suites Before Your Scores Become Meaningless",
   "url": "https://aitestingreviews.com/how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless/",
