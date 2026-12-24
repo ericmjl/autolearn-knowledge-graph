@@ -106,6 +106,7 @@
 - [[notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai|Stop Letting the LLM Drive: The Deterministic Orchestration Pattern That Made Our AI Workflow 100x Cheaper and 27% Faster]]
 - [[notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60|Cursor Trained a Classifier on 600,000 Requests. It Beats Manual Model-Picking by 60%.]]
 - [[notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval|Multi-agent LLM failure modes, and how to contain error propagation | LatentEval]]
+- [[notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in|Trajectory Guard -- A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI]]
 
 ## Notes
 

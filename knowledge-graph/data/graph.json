@@ -42604,6 +42604,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks.md"
+    },
+    {
+      "id": "raw-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+      "type": "RawArticle",
+      "label": "Trajectory Guard -- A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI",
+      "title": "Trajectory Guard -- A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI",
+      "url": "https://arxiv.org/abs/2601.00516",
+      "hash_sha256": "6e860220542d1c60",
+      "fetched_at": "2026-12-24T21:01:52Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in.md",
+      "created_at": "2026-12-24T21:16:47Z"
+    },
+    {
+      "id": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+      "type": "SourceNote",
+      "label": "Notes on: Trajectory Guard -- A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI",
+      "title": "Notes on: Trajectory Guard -- A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI",
+      "raw": "trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+      "url": "https://arxiv.org/abs/2601.00516",
+      "created_at": "2026-12-24T21:02:15Z",
+      "updated_at": "2026-12-24T21:02:15Z",
+      "path": "source-notes/notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in.md"
+    },
+    {
+      "id": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+      "type": "EvergreenNote",
+      "label": "Onset gates need a lightweight independent detector, not a slow LLM judge",
+      "title": "Onset gates need a lightweight independent detector, not a slow LLM judge",
+      "slug": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+      "inputs": [
+        "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+        "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2601.00516",
+        "https://www.kuaray.tech/en/articles/2026-07-20-AI-coding-agent-failure-trajectories",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-24T21:13:27Z",
+      "updated_at": "2026-12-24T21:13:27Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge.md"
     }
   ],
   "edges": [
@@ -65094,6 +65142,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -68452,6 +68577,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-training-agents-to-self-report-misbehavior",
       "target": "raw-training-agents-to-self-report-misbehavior"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+      "target": "raw-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in"
     },
     {
       "type": "SUMMARIZES",
@@ -75087,6 +75217,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+      "target": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+      "target": "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "opacity-is-not-security-shared-family-keys-leak-reasoning-blocks",
       "target": "notes-on-the-myth-of-opaque-ai-reasoning-tokens"
     },
@@ -78758,78 +78898,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon",
-      "target": "loop-runs",
+      "source": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+      "target": "agent-trajectories",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
-      "target": "loop-runs",
+      "source": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
+      "target": "multi-agent-systems",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
-      "target": "production-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
-      "target": "loop-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
-      "target": "loop-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
-      "target": "loop-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
-      "target": "loop-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
-      "target": "token-counts",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
-      "target": "cost-side",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
-      "target": "loop-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
-      "target": "loop-runs",
+      "source": "onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge",
+      "target": "multi-agent-systems",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
