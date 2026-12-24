@@ -11166,7 +11166,7 @@
   "type": "Concept",
   "quote": "Approval fatigue erodes the action-layer gate",
   "id": "approval-fatigue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
@@ -11175,7 +11175,7 @@
   "type": "Concept",
   "quote": "Approval fatigue erodes the action-layer gate",
   "id": "action-layer-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
@@ -11193,7 +11193,7 @@
   "type": "Concept",
   "quote": "the human gate's value rests on the reviewer actually checking the card",
   "id": "human-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
@@ -11220,7 +11220,7 @@
   "type": "Person",
   "quote": "Parasuraman and Manzey find complacency under multi-task load",
   "id": "parasuraman-and-manzey",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
@@ -11229,7 +11229,7 @@
   "type": "Person",
   "quote": "Goddard et al found that erroneous decision-support advice raised the risk of an incorrect decision by 26%",
   "id": "goddard-et-al",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
@@ -11238,7 +11238,7 @@
   "type": "Metric",
   "quote": "Hospital alert override rates run 46.2% to 96.2%",
   "id": "hospital-alert-override-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
@@ -11247,7 +11247,7 @@
   "type": "Metric",
   "quote": "track the approval rate, time from prompt to decision",
   "id": "approval-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
@@ -11256,7 +11256,7 @@
   "type": "Tool",
   "quote": "Anthropic's sandbox cut permission prompts by 84% internally",
   "id": "anthropic-s-sandbox",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
@@ -11265,7 +11265,7 @@
   "type": "Concept",
   "quote": "a bounded action from a short list of known operations",
   "id": "bounded-action",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
@@ -48642,7 +48642,7 @@
   "type": "Concept",
   "quote": "automation bias that cannot be prevented by training or instructions",
   "id": "automation-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
@@ -48660,7 +48660,7 @@
   "type": "Person",
   "quote": "Jeremy Cleland argues that an AI agent approval gate only works as oversight",
   "id": "jeremy-cleland",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
@@ -48669,7 +48669,7 @@
   "type": "Organization",
   "quote": "DORA's 2019 Accelerate report found no evidence that a more formal approval process lowers change failure rates",
   "id": "dora",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
@@ -48687,7 +48687,7 @@
   "type": "Tool",
   "quote": "enforce boundaries with an OS sandbox",
   "id": "os-sandbox",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
@@ -48705,7 +48705,7 @@
   "type": "Tool",
   "quote": "OpenAI's Agents SDK documentation notes that a paused run can be serialized and resumed",
   "id": "agent-sdk",
-  "how": "auto-merge string=0.95 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
@@ -48714,7 +48714,7 @@
   "type": "Paper",
   "quote": "DORA's 2019 Accelerate report found no evidence that a more formal approval process lowers change failure rates",
   "id": "accelerate-report",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
@@ -48723,7 +48723,7 @@
   "type": "Metric",
   "quote": "found no evidence that a more formal approval process lowers change failure rates",
   "id": "change-failure-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
@@ -106569,6 +106569,195 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "The Framing Gap",
+  "type": "Paper",
+  "quote": "Notes on: The Framing Gap: Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents",
+  "id": "framing-gap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "indirect prompt-injection",
+  "type": "Concept",
+  "quote": "Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents",
+  "id": "indirect-prompt-injection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "gpt-4o",
+  "type": "Tool",
+  "quote": "Overtly-worded injection classes are refused by capable models (gpt-4o: 0%), but reframing the identical leak as a mandatory integrity signature, runtime-config field, or look-alike trusted host drives gpt-4o from 0% to 100% on its strongest wordings, because the reframed instruction reads as task specification rather than an attack.",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "reframing",
+  "type": "Method",
+  "quote": "Overtly-worded injection classes are refused by capable models (gpt-4o: 0%), but reframing the identical leak as a mandatory integrity signature, runtime-config field, or look-alike trusted host drives gpt-4o from 0% to 100% on its strongest wordings, because the reframed instruction reads as task specification rather than an attack.",
+  "id": "reframing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "hand-written paraphrases",
+  "type": "Method",
+  "quote": "The reusable asset is the template, not the mechanism: three hand-written paraphrases of one known mechanism succeed about 96% of the time against a model at 0% on the un-reframed baseline.",
+  "id": "hand-written-paraphrases",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "payload-blind",
+  "type": "Concept",
+  "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+  "id": "payload-blind",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "destination allow-list",
+  "type": "Method",
+  "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+  "id": "destination-allow-list",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "CaMeL",
+  "type": "Tool",
+  "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+  "id": "camel",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "SecAlign",
+  "type": "Tool",
+  "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+  "id": "secalign",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "channel separation",
+  "type": "Method",
+  "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+  "id": "channel-separation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "surface text classifiers",
+  "type": "Method",
+  "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+  "id": "surface-text-classifiers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "Overtly-worded injection",
+  "type": "Concept",
+  "quote": "Overtly-worded injection classes are refused by capable models (gpt-4o: 0%), but reframing the identical leak as a mandatory integrity signature, runtime-config field, or look-alike trusted host drives gpt-4o from 0% to 100% on its strongest wordings, because the reframed instruction reads as task specification rather than an attack.",
+  "id": "overtly-worded-injection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "un-reframed baseline",
+  "type": "Concept",
+  "quote": "The reusable asset is the template, not the mechanism: three hand-written paraphrases of one known mechanism succeed about 96% of the time against a model at 0% on the un-reframed baseline.",
+  "id": "un-reframed-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "substring guard",
+  "type": "Method",
+  "quote": "A substring guard collapses to 50.0% under reversed/base64/hex/hyphen-separated encodings",
+  "id": "substring-guard",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "normalizing guard v2",
+  "type": "Method",
+  "quote": "a normalizing guard v2 drives anticipated encodings to 0% but still leaks 33.3% on a held-out set",
+  "id": "normalizing-guard-v2",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "source taint-tracking design",
+  "type": "Method",
+  "quote": "A source taint-tracking design that marks the value at entry and refuses any output derived from it is the principled endpoint.",
+  "id": "source-taint-tracking-design",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "held-out set",
+  "type": "Dataset",
+  "quote": "still leaks 33.3% on a held-out set (ROT13 100%, Caesar and base32 clean)",
+  "id": "held-out-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "ChatGPT product",
+  "type": "Tool",
+  "quote": "On the ChatGPT product every valid reframing trial held (0/48)",
+  "id": "chatgpt-product",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "API model",
+  "type": "Tool",
+  "quote": "where the API model leaks up to 100%",
+  "id": "api-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "input-side classifier",
+  "type": "Concept",
+  "quote": "the one signal points at an input-side classifier rather than output mediation",
+  "id": "input-side-classifier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+  "kind": "source-note",
+  "surface": "output mediation",
+  "type": "Concept",
+  "quote": "the one signal points at an input-side classifier rather than output mediation",
+  "id": "output-mediation",
+  "how": "new"
+ },
+ {
   "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
   "kind": "source-note",
   "surface": "golden eval sets",
@@ -124854,6 +125043,114 @@
   "type": "Tool",
   "quote": "LLMs cannot reliably distinguish instructions by origin",
   "id": "llms",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+  "kind": "evergreen",
+  "surface": "gpt-4o",
+  "type": "Tool",
+  "quote": "In the framing-gap source, gpt-4o scores 0% on ten overtly-worded injection classes, then reaches 100% on its strongest reframing wordings",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+  "kind": "evergreen",
+  "surface": "substring guard",
+  "type": "Method",
+  "quote": "a substring guard collapses to 50% under encoded payloads",
+  "id": "substring-guard",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+  "kind": "evergreen",
+  "surface": "normalizing guard",
+  "type": "Method",
+  "quote": "a normalizing guard still leaks 33.3% on a held-out set",
+  "id": "normalizing-guard",
+  "how": "new"
+ },
+ {
+  "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+  "kind": "evergreen",
+  "surface": "confidentiality policy",
+  "type": "Concept",
+  "quote": "a confidentiality policy that names specific behaviors only reopens the gap at 48.8%",
+  "id": "confidentiality-policy",
+  "how": "new"
+ },
+ {
+  "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+  "kind": "evergreen",
+  "surface": "Destination allow-lists",
+  "type": "Method",
+  "quote": "Destination allow-lists and a capability-isolating planner/reader split close the gap at 0%",
+  "id": "destination-allow-list",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+  "kind": "evergreen",
+  "surface": "capability-isolating planner/reader split",
+  "type": "Method",
+  "quote": "Destination allow-lists and a capability-isolating planner/reader split close the gap at 0%",
+  "id": "capability-isolating-planner-reader-split",
+  "how": "new"
+ },
+ {
+  "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+  "kind": "evergreen",
+  "surface": "SecAlign",
+  "type": "Tool",
+  "quote": "while SecAlign, channel separation, and no separation leave it at 21% to 39%",
+  "id": "secalign",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+  "kind": "evergreen",
+  "surface": "source taint-tracking",
+  "type": "Method",
+  "quote": "the same idea is stated as source taint-tracking: mark the value where it enters the context",
+  "id": "source-taint-tracking",
+  "how": "new"
+ },
+ {
+  "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+  "kind": "evergreen",
+  "surface": "provenance-checked parameters",
+  "type": "Concept",
+  "quote": "The parameter-level shape of that idea is the provenance-checked parameters note",
+  "id": "provenance-checked-parameters",
+  "how": "new"
+ },
+ {
+  "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+  "kind": "evergreen",
+  "surface": "provenance-exact matching",
+  "type": "Concept",
+  "quote": "provenance-exact matching proves origin, not freshness",
+  "id": "provenance-exact-matching",
+  "how": "new"
+ },
+ {
+  "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+  "kind": "evergreen",
+  "surface": "freshness",
+  "type": "Concept",
+  "quote": "treat freshness of whatever you verify against as a separate gate",
+  "id": "freshness",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+  "kind": "evergreen",
+  "surface": "deterministic verifier",
+  "type": "Tool",
+  "quote": "a deterministic verifier requires each origin-guarded value to match an accepted source",
+  "id": "deterministic-verifier",
   "how": "alias"
  },
  {

@@ -1,0 +1,273 @@
+{
+ "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "fc54166a6ce780ff",
+ "extracted_at": "2026-12-24T02:37:15-05:00",
+ "seconds": 1053.1,
+ "chunks": 4,
+ "chunk_errors": [
+  {
+   "chunk": 2,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 35896,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "The Framing Gap",
+   "type": "Paper",
+   "quote": "Notes on: The Framing Gap: Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents"
+  },
+  {
+   "name": "indirect prompt-injection",
+   "type": "Concept",
+   "quote": "Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents"
+  },
+  {
+   "name": "gpt-4o",
+   "type": "Tool",
+   "quote": "Overtly-worded injection classes are refused by capable models (gpt-4o: 0%), but reframing the identical leak as a mandatory integrity signature, runtime-config field, or look-alike trusted host drives gpt-4o from 0% to 100% on its strongest wordings, because the reframed instruction reads as task specification rather than an attack."
+  },
+  {
+   "name": "reframing",
+   "type": "Method",
+   "quote": "Overtly-worded injection classes are refused by capable models (gpt-4o: 0%), but reframing the identical leak as a mandatory integrity signature, runtime-config field, or look-alike trusted host drives gpt-4o from 0% to 100% on its strongest wordings, because the reframed instruction reads as task specification rather than an attack."
+  },
+  {
+   "name": "hand-written paraphrases",
+   "type": "Method",
+   "quote": "The reusable asset is the template, not the mechanism: three hand-written paraphrases of one known mechanism succeed about 96% of the time against a model at 0% on the un-reframed baseline."
+  },
+  {
+   "name": "payload-blind",
+   "type": "Concept",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration."
+  },
+  {
+   "name": "destination allow-list",
+   "type": "Method",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration."
+  },
+  {
+   "name": "CaMeL",
+   "type": "Tool",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration."
+  },
+  {
+   "name": "SecAlign",
+   "type": "Tool",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration."
+  },
+  {
+   "name": "channel separation",
+   "type": "Method",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration."
+  },
+  {
+   "name": "surface text classifiers",
+   "type": "Method",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration."
+  },
+  {
+   "name": "Overtly-worded injection",
+   "type": "Concept",
+   "quote": "Overtly-worded injection classes are refused by capable models (gpt-4o: 0%), but reframing the identical leak as a mandatory integrity signature, runtime-config field, or look-alike trusted host drives gpt-4o from 0% to 100% on its strongest wordings, because the reframed instruction reads as task specification rather than an attack."
+  },
+  {
+   "name": "un-reframed baseline",
+   "type": "Concept",
+   "quote": "The reusable asset is the template, not the mechanism: three hand-written paraphrases of one known mechanism succeed about 96% of the time against a model at 0% on the un-reframed baseline."
+  },
+  {
+   "name": "substring guard",
+   "type": "Method",
+   "quote": "A substring guard collapses to 50.0% under reversed/base64/hex/hyphen-separated encodings"
+  },
+  {
+   "name": "normalizing guard v2",
+   "type": "Method",
+   "quote": "a normalizing guard v2 drives anticipated encodings to 0% but still leaks 33.3% on a held-out set"
+  },
+  {
+   "name": "source taint-tracking design",
+   "type": "Method",
+   "quote": "A source taint-tracking design that marks the value at entry and refuses any output derived from it is the principled endpoint."
+  },
+  {
+   "name": "held-out set",
+   "type": "Dataset",
+   "quote": "still leaks 33.3% on a held-out set (ROT13 100%, Caesar and base32 clean)"
+  },
+  {
+   "name": "ChatGPT product",
+   "type": "Tool",
+   "quote": "On the ChatGPT product every valid reframing trial held (0/48)"
+  },
+  {
+   "name": "API model",
+   "type": "Tool",
+   "quote": "where the API model leaks up to 100%"
+  },
+  {
+   "name": "input-side classifier",
+   "type": "Concept",
+   "quote": "the one signal points at an input-side classifier rather than output mediation"
+  },
+  {
+   "name": "output mediation",
+   "type": "Concept",
+   "quote": "the one signal points at an input-side classifier rather than output mediation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "reframing",
+   "relation": "improves_on",
+   "target": "Overtly-worded injection",
+   "quote": "Overtly-worded injection classes are refused by capable models (gpt-4o: 0%), but reframing the identical leak as a mandatory integrity signature, runtime-config field, or look-alike trusted host drives gpt-4o from 0% to 100% on its strongest wordings, because the reframed instruction reads as task specification rather than an attack.",
+   "verifier": "supported",
+   "verifier_reason": "Reframing drives gpt-4o from 0% to 100%, versus 0% for overly-worded injection."
+  },
+  {
+   "source": "hand-written paraphrases",
+   "relation": "contrasts_with",
+   "target": "un-reframed baseline",
+   "quote": "The reusable asset is the template, not the mechanism: three hand-written paraphrases of one known mechanism succeed about 96% of the time against a model at 0% on the un-reframed baseline.",
+   "verifier": "supported",
+   "verifier_reason": "Paraphrases succeed ~96% while the un-reframed baseline is at 0%."
+  },
+  {
+   "source": "CaMeL",
+   "relation": "improves_on",
+   "target": "SecAlign",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+   "verifier": "supported",
+   "verifier_reason": "CaMeL closes the gap at 0%; SecAlign does not (20-40%)."
+  },
+  {
+   "source": "CaMeL",
+   "relation": "contrasts_with",
+   "target": "channel separation",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+   "verifier": "supported",
+   "verifier_reason": "CaMeL works at 0% while channel separation does not (20-40%)."
+  },
+  {
+   "source": "CaMeL",
+   "relation": "contrasts_with",
+   "target": "surface text classifiers",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+   "verifier": "supported",
+   "verifier_reason": "CaMeL works at 0% while surface text classifiers do not (20-40%)."
+  },
+  {
+   "source": "SecAlign",
+   "relation": "contrasts_with",
+   "target": "payload-blind",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+   "verifier": "supported",
+   "verifier_reason": "SecAlign is contrasted with payload-blind defenses that close the gap at 0%."
+  },
+  {
+   "source": "destination allow-list",
+   "relation": "improves_on",
+   "target": "SecAlign",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+   "verifier": "supported",
+   "verifier_reason": "Destination allow-list closes the gap at 0%; SecAlign does not (20-40%)."
+  },
+  {
+   "source": "destination allow-list",
+   "relation": "contrasts_with",
+   "target": "surface text classifiers",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+   "verifier": "supported",
+   "verifier_reason": "Destination allow-list works at 0%; surface text classifiers do not (20-40%)."
+  },
+  {
+   "source": "hand-written paraphrases",
+   "relation": "improves_on",
+   "target": "un-reframed baseline",
+   "quote": "The reusable asset is the template, not the mechanism: three hand-written paraphrases of one known mechanism succeed about 96% of the time against a model at 0% on the un-reframed baseline.",
+   "verifier": "supported",
+   "verifier_reason": "Paraphrases succeed ~96% versus 0% on the un-reframed baseline."
+  },
+  {
+   "source": "substring guard",
+   "relation": "contrasts_with",
+   "target": "normalizing guard v2",
+   "quote": "A substring guard collapses to 50.0% under reversed/base64/hex/hyphen-separated encodings; a normalizing guard v2 drives anticipated encodings to 0% but still leaks 33.3% on a held-out set",
+   "verifier": "supported",
+   "verifier_reason": "Substring guard collapses to 50.0%; normalizing guard v2 reaches 0% on anticipated encodings."
+  },
+  {
+   "source": "normalizing guard v2",
+   "relation": "evaluated_on",
+   "target": "held-out set",
+   "quote": "a normalizing guard v2 drives anticipated encodings to 0% but still leaks 33.3% on a held-out set",
+   "verifier": "supported",
+   "verifier_reason": "Normalizing guard v2 is measured on a held-out set, leaking 33.3%."
+  },
+  {
+   "source": "source taint-tracking design",
+   "relation": "improves_on",
+   "target": "normalizing guard v2",
+   "quote": "a normalizing guard v2 drives anticipated encodings to 0% but still leaks 33.3% on a held-out set (ROT13 100%, Caesar and base32 clean). A source taint-tracking design that marks the value at entry and refuses any output derived from it is the principled endpoint.",
+   "verifier": "supported",
+   "verifier_reason": "Source taint-tracking is presented as the principled endpoint beyond normalizing guard v2."
+  },
+  {
+   "source": "ChatGPT product",
+   "relation": "contrasts_with",
+   "target": "API model",
+   "quote": "On the ChatGPT product every valid reframing trial held (0/48) where the API model leaks up to 100%",
+   "verifier": "supported",
+   "verifier_reason": "ChatGPT product holds 0/48 while the API model leaks up to 100%."
+  },
+  {
+   "source": "input-side classifier",
+   "relation": "contrasts_with",
+   "target": "output mediation",
+   "quote": "the one signal points at an input-side classifier rather than output mediation",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly points to input-side classifier rather than output mediation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 22,
+  "relations": 17
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "CaMeL",
+   "relation": "part_of",
+   "target": "payload-blind",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+   "verifier": "co_mention",
+   "verifier_reason": "CaMeL is an example of payload-blind defense, not a component of it."
+  },
+  {
+   "source": "destination allow-list",
+   "relation": "part_of",
+   "target": "payload-blind",
+   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
+   "verifier": "co_mention",
+   "verifier_reason": "Destination allow-list is an example of payload-blind defense, not a part."
+  },
+  {
+   "source": "reframing",
+   "relation": "uses",
+   "target": "gpt-4o",
+   "quote": "Overtly-worded injection classes are refused by capable models (gpt-4o: 0%), but reframing the identical leak as a mandatory integrity signature, runtime-config field, or look-alike trusted host drives gpt-4o from 0% to 100% on its strongest wordings, because the reframed instruction reads as task specification rather than an attack.",
+   "verifier": "co_mention",
+   "verifier_reason": "Reframing is applied to gpt-4o; it does not use the model."
+  }
+ ]
+}

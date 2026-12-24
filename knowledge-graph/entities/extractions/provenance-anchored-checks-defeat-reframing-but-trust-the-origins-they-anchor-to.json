@@ -1,0 +1,122 @@
+{
+ "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c4195dbca3383fa6",
+ "extracted_at": "2026-12-24T02:21:48-05:00",
+ "prompt_tokens": 1698,
+ "completion_tokens": 6113,
+ "reasoning_tokens": 5146,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 138.6,
+ "completion_tokens_all": 6113,
+ "entities": [
+  {
+   "name": "gpt-4o",
+   "type": "Tool",
+   "quote": "In the framing-gap source, gpt-4o scores 0% on ten overtly-worded injection classes, then reaches 100% on its strongest reframing wordings"
+  },
+  {
+   "name": "substring guard",
+   "type": "Method",
+   "quote": "a substring guard collapses to 50% under encoded payloads"
+  },
+  {
+   "name": "normalizing guard",
+   "type": "Method",
+   "quote": "a normalizing guard still leaks 33.3% on a held-out set"
+  },
+  {
+   "name": "confidentiality policy",
+   "type": "Concept",
+   "quote": "a confidentiality policy that names specific behaviors only reopens the gap at 48.8%"
+  },
+  {
+   "name": "Destination allow-lists",
+   "type": "Method",
+   "quote": "Destination allow-lists and a capability-isolating planner/reader split close the gap at 0%"
+  },
+  {
+   "name": "capability-isolating planner/reader split",
+   "type": "Method",
+   "quote": "Destination allow-lists and a capability-isolating planner/reader split close the gap at 0%"
+  },
+  {
+   "name": "SecAlign",
+   "type": "Tool",
+   "quote": "while SecAlign, channel separation, and no separation leave it at 21% to 39%"
+  },
+  {
+   "name": "source taint-tracking",
+   "type": "Method",
+   "quote": "the same idea is stated as source taint-tracking: mark the value where it enters the context"
+  },
+  {
+   "name": "provenance-checked parameters",
+   "type": "Concept",
+   "quote": "The parameter-level shape of that idea is the provenance-checked parameters note"
+  },
+  {
+   "name": "provenance-exact matching",
+   "type": "Concept",
+   "quote": "provenance-exact matching proves origin, not freshness"
+  },
+  {
+   "name": "freshness",
+   "type": "Concept",
+   "quote": "treat freshness of whatever you verify against as a separate gate"
+  },
+  {
+   "name": "deterministic verifier",
+   "type": "Tool",
+   "quote": "a deterministic verifier requires each origin-guarded value to match an accepted source"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Destination allow-lists",
+   "relation": "contrasts_with",
+   "target": "SecAlign",
+   "quote": "Destination allow-lists and a capability-isolating planner/reader split close the gap at 0% with 90% utility preserved, while SecAlign, channel separation, and no separation leave it at 21% to 39%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Destination allow-lists with SecAlign on gap closure."
+  },
+  {
+   "source": "confidentiality policy",
+   "relation": "contrasts_with",
+   "target": "Destination allow-lists",
+   "quote": "a confidentiality policy that names specific behaviors only reopens the gap at 48.8%. Destination allow-lists and a capability-isolating planner/reader split close the gap at 0% with 90% utility preserved",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts confidentiality policy (48.8% gap) with Destination allow-lists (0%)."
+  },
+  {
+   "source": "provenance-checked parameters",
+   "relation": "uses",
+   "target": "deterministic verifier",
+   "quote": "The parameter-level shape of that idea is the provenance-checked parameters note: a router sets a provenance rule per sensitive tool parameter, an origin labeler records where each piece of content came from, and a deterministic verifier requires each origin-guarded value to match an accepted source before any sensitive tool executes.",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes provenance-checked parameters using a deterministic verifier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "provenance-exact matching",
+   "relation": "contrasts_with",
+   "target": "freshness",
+   "quote": "provenance-exact matching proves origin, not freshness",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts provenance-exact matching (origin) with freshness."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+ "verifier_version": "v2",
+ "candidates": 17,
+ "prompt_tokens": 2332,
+ "completion_tokens": 2438,
+ "reasoning_tokens": 1654,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 54.2,
+ "completion_tokens_all": 2438,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "reframing",
+   "relation": "improves_on",
+   "target": "Overtly-worded injection",
+   "verdict": "supported",
+   "reason": "Reframing drives gpt-4o from 0% to 100%, versus 0% for overly-worded injection."
+  },
+  {
+   "id": 1,
+   "source": "hand-written paraphrases",
+   "relation": "contrasts_with",
+   "target": "un-reframed baseline",
+   "verdict": "supported",
+   "reason": "Paraphrases succeed ~96% while the un-reframed baseline is at 0%."
+  },
+  {
+   "id": 2,
+   "source": "CaMeL",
+   "relation": "part_of",
+   "target": "payload-blind",
+   "verdict": "co_mention",
+   "reason": "CaMeL is an example of payload-blind defense, not a component of it."
+  },
+  {
+   "id": 3,
+   "source": "destination allow-list",
+   "relation": "part_of",
+   "target": "payload-blind",
+   "verdict": "co_mention",
+   "reason": "Destination allow-list is an example of payload-blind defense, not a part."
+  },
+  {
+   "id": 4,
+   "source": "CaMeL",
+   "relation": "improves_on",
+   "target": "SecAlign",
+   "verdict": "supported",
+   "reason": "CaMeL closes the gap at 0%; SecAlign does not (20-40%)."
+  },
+  {
+   "id": 5,
+   "source": "CaMeL",
+   "relation": "contrasts_with",
+   "target": "channel separation",
+   "verdict": "supported",
+   "reason": "CaMeL works at 0% while channel separation does not (20-40%)."
+  },
+  {
+   "id": 6,
+   "source": "CaMeL",
+   "relation": "contrasts_with",
+   "target": "surface text classifiers",
+   "verdict": "supported",
+   "reason": "CaMeL works at 0% while surface text classifiers do not (20-40%)."
+  },
+  {
+   "id": 7,
+   "source": "SecAlign",
+   "relation": "contrasts_with",
+   "target": "payload-blind",
+   "verdict": "supported",
+   "reason": "SecAlign is contrasted with payload-blind defenses that close the gap at 0%."
+  },
+  {
+   "id": 8,
+   "source": "destination allow-list",
+   "relation": "improves_on",
+   "target": "SecAlign",
+   "verdict": "supported",
+   "reason": "Destination allow-list closes the gap at 0%; SecAlign does not (20-40%)."
+  },
+  {
+   "id": 9,
+   "source": "destination allow-list",
+   "relation": "contrasts_with",
+   "target": "surface text classifiers",
+   "verdict": "supported",
+   "reason": "Destination allow-list works at 0%; surface text classifiers do not (20-40%)."
+  },
+  {
+   "id": 10,
+   "source": "hand-written paraphrases",
+   "relation": "improves_on",
+   "target": "un-reframed baseline",
+   "verdict": "supported",
+   "reason": "Paraphrases succeed ~96% versus 0% on the un-reframed baseline."
+  },
+  {
+   "id": 11,
+   "source": "reframing",
+   "relation": "uses",
+   "target": "gpt-4o",
+   "verdict": "co_mention",
+   "reason": "Reframing is applied to gpt-4o; it does not use the model."
+  },
+  {
+   "id": 12,
+   "source": "substring guard",
+   "relation": "contrasts_with",
+   "target": "normalizing guard v2",
+   "verdict": "supported",
+   "reason": "Substring guard collapses to 50.0%; normalizing guard v2 reaches 0% on anticipated encodings."
+  },
+  {
+   "id": 13,
+   "source": "normalizing guard v2",
+   "relation": "evaluated_on",
+   "target": "held-out set",
+   "verdict": "supported",
+   "reason": "Normalizing guard v2 is measured on a held-out set, leaking 33.3%."
+  },
+  {
+   "id": 14,
+   "source": "source taint-tracking design",
+   "relation": "improves_on",
+   "target": "normalizing guard v2",
+   "verdict": "supported",
+   "reason": "Source taint-tracking is presented as the principled endpoint beyond normalizing guard v2."
+  },
+  {
+   "id": 15,
+   "source": "ChatGPT product",
+   "relation": "contrasts_with",
+   "target": "API model",
+   "verdict": "supported",
+   "reason": "ChatGPT product holds 0/48 while the API model leaks up to 100%."
+  },
+  {
+   "id": 16,
+   "source": "input-side classifier",
+   "relation": "contrasts_with",
+   "target": "output mediation",
+   "verdict": "supported",
+   "reason": "Quote explicitly points to input-side classifier rather than output mediation."
+  }
+ ]
+}

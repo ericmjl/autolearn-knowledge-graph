@@ -1,0 +1,46 @@
+{
+ "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1077,
+ "completion_tokens": 627,
+ "reasoning_tokens": 452,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.5,
+ "completion_tokens_all": 627,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Destination allow-lists",
+   "relation": "contrasts_with",
+   "target": "SecAlign",
+   "verdict": "supported",
+   "reason": "Quote contrasts Destination allow-lists with SecAlign on gap closure."
+  },
+  {
+   "id": 1,
+   "source": "confidentiality policy",
+   "relation": "contrasts_with",
+   "target": "Destination allow-lists",
+   "verdict": "supported",
+   "reason": "Quote contrasts confidentiality policy (48.8% gap) with Destination allow-lists (0%)."
+  },
+  {
+   "id": 2,
+   "source": "provenance-checked parameters",
+   "relation": "uses",
+   "target": "deterministic verifier",
+   "verdict": "supported",
+   "reason": "Quote describes provenance-checked parameters using a deterministic verifier."
+  },
+  {
+   "id": 3,
+   "source": "provenance-exact matching",
+   "relation": "contrasts_with",
+   "target": "freshness",
+   "verdict": "supported",
+   "reason": "Quote contrasts provenance-exact matching (origin) with freshness."
+  }
+ ]
+}

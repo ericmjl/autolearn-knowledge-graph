@@ -10107,7 +10107,9 @@
   "indirect-prompt-injection": {
    "name": "Indirect prompt injection",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "indirect prompt-injection"
+   ],
    "status": "auto"
   },
   "exfiltration-success-rates": {
@@ -58138,6 +58140,146 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "framing-gap": {
+   "name": "The Framing Gap",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reframing": {
+   "name": "reframing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hand-written-paraphrases": {
+   "name": "hand-written paraphrases",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "payload-blind": {
+   "name": "payload-blind",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "destination-allow-list": {
+   "name": "destination allow-list",
+   "type": "Method",
+   "aliases": [
+    "Destination allow-lists"
+   ],
+   "status": "auto"
+  },
+  "secalign": {
+   "name": "SecAlign",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "channel-separation": {
+   "name": "channel separation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "surface-text-classifiers": {
+   "name": "surface text classifiers",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "overtly-worded-injection": {
+   "name": "Overtly-worded injection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "un-reframed-baseline": {
+   "name": "un-reframed baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "substring-guard": {
+   "name": "substring guard",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "normalizing-guard-v2": {
+   "name": "normalizing guard v2",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "source-taint-tracking-design": {
+   "name": "source taint-tracking design",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chatgpt-product": {
+   "name": "ChatGPT product",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "api-model": {
+   "name": "API model",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "input-side-classifier": {
+   "name": "input-side classifier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-mediation": {
+   "name": "output mediation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "normalizing-guard": {
+   "name": "normalizing guard",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confidentiality-policy": {
+   "name": "confidentiality policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "capability-isolating-planner-reader-split": {
+   "name": "capability-isolating planner/reader split",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "source-taint-tracking": {
+   "name": "source taint-tracking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-checked-parameters": {
+   "name": "provenance-checked parameters",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-exact-matching": {
+   "name": "provenance-exact matching",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -88913,6 +89055,66 @@
    "string": 0.774,
    "cosine": 0.885,
    "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "surface text classifiers",
+   "b": "text classifier",
+   "b_id": "text-classifier",
+   "string": 0.789,
+   "cosine": 0.883,
+   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "API model",
+   "b": "NLI model",
+   "b_id": "nli-model",
+   "string": 0.778,
+   "cosine": 0.757,
+   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "input-side classifier",
+   "b": "Input classifiers",
+   "b_id": "input-classifiers",
+   "string": 0.865,
+   "cosine": 0.896,
+   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "output mediation",
+   "b": "Output validation",
+   "b_id": "output-validation",
+   "string": 0.788,
+   "cosine": 0.769,
+   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "source taint-tracking",
+   "b": "source taint-tracking design",
+   "b_id": "source-taint-tracking-design",
+   "string": 0.857,
+   "cosine": 0.936,
+   "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provenance-checked parameters",
+   "b": "provenance-backed paths",
+   "b_id": "provenance-backed-paths",
+   "string": 0.76,
+   "cosine": 0.776,
+   "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
