@@ -346,6 +346,7 @@
 - [[notes-on-metr-s-follow-up-to-its-ai-coding-slowdown|METR's follow-up to its AI coding slowdown…]]
 - [[notes-on-multi-turn-llm-evaluation-techniques-2026|Multi-Turn LLM Evaluation Techniques 2026]]
 - [[notes-on-dial-position-debiased-llm-judges-with-adaptive-human-preference-calibration|DIAL: Position-Debiased LLM Judges with Adaptive Human Preference Calibration]]
+- [[notes-on-quality-monitoring-drift-detection|Quality Monitoring: Drift Detection]]
 
 ## Notes
 
@@ -716,6 +717,7 @@
 - [[judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline|Judge drift is found by re-running the unchanged calibration set, not by the headline regression]]
 - [[position-debiasing-and-human-anchored-calibration-turn-multi-judge-panels-into|Position debiasing and human-anchored calibration turn multi-judge panels into measurements]]
 - [[blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci|Blessed baselines and behavior diffs catch agent drift in CI]]
+- [[drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate|Drift detection turns launch-day judge honesty into a continuous statistical gate]]
 
 ## Open questions
 

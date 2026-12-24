@@ -386,6 +386,7 @@
 - [[warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate|Warm pool sizing is a control loop over burst shape, cost, and drain rate]]
 - [[deterministic-orchestration-beats-agentic-loops-for-bounded-workflows|Deterministic orchestration beats agentic loops for bounded workflows]]
 - [[cheap-output-checks-match-internal-probes-on-verifiable-rewards|Cheap output checks match internal probes on verifiable rewards]]
+- [[drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate|Drift detection turns launch-day judge honesty into a continuous statistical gate]]
 
 ## Open questions
 
