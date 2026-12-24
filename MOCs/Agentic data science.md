@@ -64,6 +64,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[agreement-detection-is-a-liveness-guard-as-groups-grow|Agreement detection is a liveness guard as groups grow]]
 - [[deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole|Deterministic vector IDs and cardinality asserts close the ingestion-side dedup hole]]
 - [[source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate|Source-aware uncertainty routing decides when an agent should answer, abstain, or escalate]]
+- [[evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents|Evidence trails, not single-sentence verdicts, catch deceptive agents]]
 
 ## Open questions
 

@@ -42141,6 +42141,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent.md"
+    },
+    {
+      "id": "raw-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
+      "type": "RawArticle",
+      "label": "How to Detect AI Agent Deception: Tests, Monitors and Limits",
+      "title": "How to Detect AI Agent Deception: Tests, Monitors and Limits",
+      "url": "https://pcnmobile.com/how-to-detect-deceptive-behavior-in-ai-agents/",
+      "hash_sha256": "144a0f675ef7f4e1",
+      "fetched_at": "2026-12-24T12:02:00Z",
+      "fetch_status": "ok",
+      "domain": "pcnmobile.com",
+      "path": "raw/how-to-detect-ai-agent-deception-tests-monitors-and-limits.md",
+      "created_at": "2026-12-24T12:14:56Z"
+    },
+    {
+      "id": "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
+      "type": "SourceNote",
+      "label": "Notes on: How to Detect AI Agent Deception: Tests, Monitors and Limits",
+      "title": "Notes on: How to Detect AI Agent Deception: Tests, Monitors and Limits",
+      "raw": "how-to-detect-ai-agent-deception-tests-monitors-and-limits",
+      "url": "https://pcnmobile.com/how-to-detect-deceptive-behavior-in-ai-agents/",
+      "created_at": "2026-12-24T12:02:56Z",
+      "updated_at": "2026-12-24T12:02:56Z",
+      "path": "source-notes/notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits.md"
+    },
+    {
+      "id": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
+      "type": "EvergreenNote",
+      "label": "Evidence trails, not single-sentence verdicts, catch deceptive agents",
+      "title": "Evidence trails, not single-sentence verdicts, catch deceptive agents",
+      "slug": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
+      "inputs": [
+        "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
+        "out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors",
+        "real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link"
+      ],
+      "provenance_urls": [
+        "https://pcnmobile.com/how-to-detect-deceptive-behavior-in-ai-agents/",
+        "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+        "https://workos.com/blog/agent-sandbox-egress-defaults",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://metr.org/blog/2026-05-19-frontier-risk-report/"
+      ],
+      "created_at": "2026-12-24T12:11:30Z",
+      "updated_at": "2026-12-24T12:11:30Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents.md"
     }
   ],
   "edges": [
@@ -64435,6 +64486,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-verification-beats-shared-visibility-for-agent-quality",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-misalignment-is-a-count-not-a-rate",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -66023,6 +66144,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
       "target": "raw-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
+      "target": "raw-how-to-detect-ai-agent-deception-tests-monitors-and-limits"
     },
     {
       "type": "SUMMARIZES",
@@ -72009,6 +72135,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
+      "target": "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
+      "target": "out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
+      "target": "real-time-monitors-read-chains-of-thought-and-that-bet-is-the-weak-link"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not",
       "target": "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents"
     },
@@ -77964,71 +78105,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
-      "target": "routing",
+      "source": "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
+      "target": "tools-like",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval",
-      "target": "independent-verification",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
-      "target": "independent-verification",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
-      "target": "independent-verification",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent",
-      "target": "agent-count",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "independent-verification-beats-shared-visibility-for-agent-quality",
-      "target": "independent-verification",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved",
-      "target": "independent-verification",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "perturbation-triples-let-stealthy-attacks-degrade-kg-rag-by-minimal-edits",
-      "target": "independent-verification",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-misalignment-is-a-count-not-a-rate",
-      "target": "independent-verification",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward",
-      "target": "independent-verification",
+      "source": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

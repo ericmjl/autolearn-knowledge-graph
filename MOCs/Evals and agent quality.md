@@ -352,6 +352,7 @@
 - [[notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it|Approval Fatigue in AI Agents and How to Test for It]]
 - [[notes-on-handling-flaky-tests-at-scale-auto-detection-suppression|Handling Flaky Tests at Scale: Auto Detection & Suppression]]
 - [[notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki|Anchored Rubrics: Calibrated Scoring Scales for LLM Evaluation — Wiki]]
+- [[notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits|How to Detect AI Agent Deception: Tests, Monitors and Limits]]
 
 ## Notes
 
@@ -731,6 +732,7 @@
 - [[anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars|Anchored rubrics turn long-form judgment into a comparison against shared exemplars]]
 - [[concealment-pressure-comes-from-the-rewards-not-the-model|Concealment pressure comes from the rewards, not the model]]
 - [[debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent|Debate separates ambiguity from misinformation only when the panel is independent]]
+- [[evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents|Evidence trails, not single-sentence verdicts, catch deceptive agents]]
 
 ## Open questions
 
