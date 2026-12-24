@@ -124,6 +124,7 @@
 - [[notes-on-independent-assessment-of-anthropic-s-agent-control-and-monitoring-systems|Independent Assessment of Anthropic’s Agent Control and Monitoring Systems]]
 - [[notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co|Distributed Tracing Across Agent Service Boundaries: The Context Propagation Gap - TianPan.co]]
 - [[notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection|Linear probes add nothing over string matching for reward hacking detection]]
+- [[notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in|The Framing Gap: Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents]]
 
 ## Notes
 
@@ -244,6 +245,7 @@
 - [[end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap|End-to-end red-team injection quantifies async monitoring's false-negative gap]]
 - [[agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message|Agent boundaries break W3C tracing unless context travels inside the message]]
 - [[cheap-output-checks-match-internal-probes-on-verifiable-rewards|Cheap output checks match internal probes on verifiable rewards]]
+- [[provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to|Provenance-anchored checks defeat reframing, but trust the origins they anchor to]]
 
 ## Open questions
 

@@ -41877,6 +41877,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded.md"
+    },
+    {
+      "id": "raw-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+      "type": "RawArticle",
+      "label": "The Framing Gap: Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents",
+      "title": "The Framing Gap: Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents",
+      "url": "https://arxiv.org/html/2608.27092",
+      "hash_sha256": "f38c282815379d38",
+      "fetched_at": "2026-12-24T07:02:03Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in.md",
+      "created_at": "2026-12-24T07:18:34Z"
+    },
+    {
+      "id": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+      "type": "SourceNote",
+      "label": "Notes on: The Framing Gap: Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents",
+      "title": "Notes on: The Framing Gap: Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents",
+      "raw": "the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+      "url": "https://arxiv.org/html/2608.27092",
+      "created_at": "2026-12-24T07:02:48Z",
+      "updated_at": "2026-12-24T07:02:48Z",
+      "path": "source-notes/notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in.md"
+    },
+    {
+      "id": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+      "type": "EvergreenNote",
+      "label": "Provenance-anchored checks defeat reframing, but trust the origins they anchor to",
+      "title": "Provenance-anchored checks defeat reframing, but trust the origins they anchor to",
+      "slug": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+      "inputs": [
+        "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+        "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2608.27092",
+        "http://arxiv.org/abs/2608.27496",
+        "https://www.harvey.ai/blog/building-harveys-mcp-policy-engine",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-24T07:14:43Z",
+      "updated_at": "2026-12-24T07:14:43Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to.md"
     }
   ],
   "edges": [
@@ -64108,6 +64156,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -67241,6 +67303,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better",
       "target": "raw-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+      "target": "raw-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in"
     },
     {
       "type": "SUMMARIZES",
@@ -74595,6 +74662,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+      "target": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+      "target": "provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits",
       "target": "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in"
     },
@@ -77562,15 +77639,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
-      "target": "claude-code",
+      "source": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+      "target": "exfiltration",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
-      "target": "guardrails",
+      "source": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
