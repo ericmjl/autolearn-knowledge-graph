@@ -1,0 +1,104 @@
+{
+ "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6fd3a2abb9e1ff82",
+ "extracted_at": "2026-12-24T01:17:14-05:00",
+ "prompt_tokens": 1531,
+ "completion_tokens": 3938,
+ "reasoning_tokens": 3230,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 127.2,
+ "completion_tokens_all": 3938,
+ "entities": [
+  {
+   "name": "Approval fatigue",
+   "type": "Concept",
+   "quote": "Approval fatigue erodes the action-layer gate"
+  },
+  {
+   "name": "Action-layer gate",
+   "type": "Concept",
+   "quote": "Approval fatigue erodes the action-layer gate"
+  },
+  {
+   "name": "Prompt-layer guardrails",
+   "type": "Concept",
+   "quote": "Prompt-layer guardrails never see a hijacked action as different from a legitimate one"
+  },
+  {
+   "name": "Human gate",
+   "type": "Concept",
+   "quote": "the human gate's value rests on the reviewer actually checking the card"
+  },
+  {
+   "name": "Trifecta circuit",
+   "type": "Concept",
+   "quote": "The trifecta circuit needs exactly this attention discipline"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic reported that users approved roughly 93% of permission prompts"
+  },
+  {
+   "name": "Parasuraman and Manzey",
+   "type": "Person",
+   "quote": "Parasuraman and Manzey find complacency under multi-task load"
+  },
+  {
+   "name": "Goddard et al",
+   "type": "Person",
+   "quote": "Goddard et al found that erroneous decision-support advice raised the risk of an incorrect decision by 26%"
+  },
+  {
+   "name": "Hospital alert override rates",
+   "type": "Metric",
+   "quote": "Hospital alert override rates run 46.2% to 96.2%"
+  },
+  {
+   "name": "Approval rate",
+   "type": "Metric",
+   "quote": "track the approval rate, time from prompt to decision"
+  },
+  {
+   "name": "Anthropic's sandbox",
+   "type": "Tool",
+   "quote": "Anthropic's sandbox cut permission prompts by 84% internally"
+  },
+  {
+   "name": "Bounded action",
+   "type": "Concept",
+   "quote": "a bounded action from a short list of known operations"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Prompt-layer guardrails",
+   "relation": "contrasts_with",
+   "target": "Human gate",
+   "quote": "Prompt-layer guardrails never see a hijacked action as different from a legitimate one, so the human gate's value rests on the reviewer actually checking the card.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets prompt-layer guardrails against the human gate's value."
+  },
+  {
+   "source": "Trifecta circuit",
+   "relation": "depends_on",
+   "target": "Human gate",
+   "quote": "The trifecta circuit needs exactly this attention discipline. According to the action-layer note, the human gate is the control that closes it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the human gate is the control that closes the trifecta circuit."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

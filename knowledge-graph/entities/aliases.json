@@ -11046,7 +11046,9 @@
   "agent-sdk": {
    "name": "Agent SDK",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Agents SDK"
+   ],
    "status": "auto"
   },
   "agent-development-life-cycle": {
@@ -58046,6 +58048,96 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "approval-fatigue": {
+   "name": "Approval fatigue",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-layer-gate": {
+   "name": "Action-layer gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-gate": {
+   "name": "Human gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parasuraman-and-manzey": {
+   "name": "Parasuraman and Manzey",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "goddard-et-al": {
+   "name": "Goddard et al",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hospital-alert-override-rates": {
+   "name": "Hospital alert override rates",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "approval-rate": {
+   "name": "Approval rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anthropic-s-sandbox": {
+   "name": "Anthropic's sandbox",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bounded-action": {
+   "name": "Bounded action",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automation-bias": {
+   "name": "Automation bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jeremy-cleland": {
+   "name": "Jeremy Cleland",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dora": {
+   "name": "DORA",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "os-sandbox": {
+   "name": "OS sandbox",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "accelerate-report": {
+   "name": "Accelerate report",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "change-failure-rates": {
+   "name": "change failure rates",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -88781,6 +88873,46 @@
    "string": 0.667,
    "cosine": 0.893,
    "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Action-layer gate",
+   "b": "action layer",
+   "b_id": "action-layer",
+   "string": 0.828,
+   "cosine": 0.889,
+   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Human gate",
+   "b": "human raters",
+   "b_id": "human-raters",
+   "string": 0.857,
+   "cosine": 0.693,
+   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Bounded action",
+   "b": "bounded release actions",
+   "b_id": "bounded-release-actions",
+   "string": 0.778,
+   "cosine": 0.844,
+   "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "change failure rates",
+   "b": "failure rates",
+   "b_id": "failure-rates",
+   "string": 0.774,
+   "cosine": 0.885,
+   "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

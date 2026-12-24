@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1010,
+ "completion_tokens": 870,
+ "reasoning_tokens": 654,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.4,
+ "completion_tokens_all": 870,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "OS sandbox",
+   "verdict": "supported",
+   "reason": "Quote says Anthropic enforced boundaries with an OS sandbox."
+  },
+  {
+   "id": 1,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "Claude Code",
+   "verdict": "co_mention",
+   "reason": "Claude Code is mentioned as Anthropic's product, not used by Anthropic."
+  },
+  {
+   "id": 2,
+   "source": "Agents SDK",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote attributes Agents SDK to OpenAI via \"OpenAI's Agents SDK\"."
+  },
+  {
+   "id": 3,
+   "source": "Accelerate report",
+   "relation": "measured_by",
+   "target": "change failure rates",
+   "verdict": "co_mention",
+   "reason": "Change failure rates are discussed as evidence, not as the report's measurement."
+  },
+  {
+   "id": 4,
+   "source": "Accelerate report",
+   "relation": "proposed_by",
+   "target": "DORA",
+   "verdict": "supported",
+   "reason": "Quote attributes the 2019 Accelerate report to DORA."
+  }
+ ]
+}

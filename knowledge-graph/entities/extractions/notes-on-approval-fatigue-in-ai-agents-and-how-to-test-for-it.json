@@ -1,0 +1,126 @@
+{
+ "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b5a0ac3ae66b7fcd",
+ "extracted_at": "2026-12-24T01:18:02-05:00",
+ "prompt_tokens": 1835,
+ "completion_tokens": 5729,
+ "reasoning_tokens": 4898,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 174.5,
+ "completion_tokens_all": 5729,
+ "entities": [
+  {
+   "name": "Approval fatigue",
+   "type": "Concept",
+   "quote": "Approval fatigue is the failure mode where the gate stops separating safe from unsafe actions"
+  },
+  {
+   "name": "Automation bias",
+   "type": "Concept",
+   "quote": "automation bias that cannot be prevented by training or instructions"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic reports that users approved roughly 93% of permission prompts"
+  },
+  {
+   "name": "Jeremy Cleland",
+   "type": "Person",
+   "quote": "Jeremy Cleland argues that an AI agent approval gate only works as oversight"
+  },
+  {
+   "name": "DORA",
+   "type": "Organization",
+   "quote": "DORA's 2019 Accelerate report found no evidence that a more formal approval process lowers change failure rates"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's Agents SDK documentation notes that a paused run can be serialized and resumed"
+  },
+  {
+   "name": "OS sandbox",
+   "type": "Tool",
+   "quote": "enforce boundaries with an OS sandbox"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Anthropic's Claude Code auto mode blocked 0.4 percent of benign actions"
+  },
+  {
+   "name": "Agents SDK",
+   "type": "Tool",
+   "quote": "OpenAI's Agents SDK documentation notes that a paused run can be serialized and resumed"
+  },
+  {
+   "name": "Accelerate report",
+   "type": "Paper",
+   "quote": "DORA's 2019 Accelerate report found no evidence that a more formal approval process lowers change failure rates"
+  },
+  {
+   "name": "change failure rates",
+   "type": "Metric",
+   "quote": "found no evidence that a more formal approval process lowers change failure rates"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "OS sandbox",
+   "quote": "Anthropic's response to its 93% approval rate was to enforce boundaries with an OS sandbox",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Anthropic enforced boundaries with an OS sandbox.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Agents SDK",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI's Agents SDK documentation notes that a paused run can be serialized and resumed",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes Agents SDK to OpenAI via \"OpenAI's Agents SDK\"."
+  },
+  {
+   "source": "Accelerate report",
+   "relation": "proposed_by",
+   "target": "DORA",
+   "quote": "DORA's 2019 Accelerate report found no evidence that a more formal approval process lowers change failure rates",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the 2019 Accelerate report to DORA."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "Claude Code",
+   "quote": "Anthropic's Claude Code auto mode blocked 0.4 percent of benign actions",
+   "verifier": "co_mention",
+   "verifier_reason": "Claude Code is mentioned as Anthropic's product, not used by Anthropic."
+  },
+  {
+   "source": "Accelerate report",
+   "relation": "measured_by",
+   "target": "change failure rates",
+   "quote": "DORA's 2019 Accelerate report found no evidence that a more formal approval process lowers change failure rates",
+   "verifier": "co_mention",
+   "verifier_reason": "Change failure rates are discussed as evidence, not as the report's measurement."
+  }
+ ]
+}

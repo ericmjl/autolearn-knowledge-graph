@@ -1,0 +1,30 @@
+{
+ "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 925,
+ "completion_tokens": 339,
+ "reasoning_tokens": 247,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.9,
+ "completion_tokens_all": 339,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Prompt-layer guardrails",
+   "relation": "contrasts_with",
+   "target": "Human gate",
+   "verdict": "supported",
+   "reason": "Quote sets prompt-layer guardrails against the human gate's value."
+  },
+  {
+   "id": 1,
+   "source": "Trifecta circuit",
+   "relation": "depends_on",
+   "target": "Human gate",
+   "verdict": "supported",
+   "reason": "Quote says the human gate is the control that closes the trifecta circuit."
+  }
+ ]
+}

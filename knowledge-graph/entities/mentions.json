@@ -11160,6 +11160,114 @@
   "how": "alias"
  },
  {
+  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+  "kind": "evergreen",
+  "surface": "Approval fatigue",
+  "type": "Concept",
+  "quote": "Approval fatigue erodes the action-layer gate",
+  "id": "approval-fatigue",
+  "how": "new"
+ },
+ {
+  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+  "kind": "evergreen",
+  "surface": "Action-layer gate",
+  "type": "Concept",
+  "quote": "Approval fatigue erodes the action-layer gate",
+  "id": "action-layer-gate",
+  "how": "new"
+ },
+ {
+  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+  "kind": "evergreen",
+  "surface": "Prompt-layer guardrails",
+  "type": "Concept",
+  "quote": "Prompt-layer guardrails never see a hijacked action as different from a legitimate one",
+  "id": "prompt-layer-guardrails",
+  "how": "alias"
+ },
+ {
+  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+  "kind": "evergreen",
+  "surface": "Human gate",
+  "type": "Concept",
+  "quote": "the human gate's value rests on the reviewer actually checking the card",
+  "id": "human-gate",
+  "how": "new"
+ },
+ {
+  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+  "kind": "evergreen",
+  "surface": "Trifecta circuit",
+  "type": "Concept",
+  "quote": "The trifecta circuit needs exactly this attention discipline",
+  "id": "trifecta-circuit",
+  "how": "alias"
+ },
+ {
+  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic reported that users approved roughly 93% of permission prompts",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+  "kind": "evergreen",
+  "surface": "Parasuraman and Manzey",
+  "type": "Person",
+  "quote": "Parasuraman and Manzey find complacency under multi-task load",
+  "id": "parasuraman-and-manzey",
+  "how": "new"
+ },
+ {
+  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+  "kind": "evergreen",
+  "surface": "Goddard et al",
+  "type": "Person",
+  "quote": "Goddard et al found that erroneous decision-support advice raised the risk of an incorrect decision by 26%",
+  "id": "goddard-et-al",
+  "how": "new"
+ },
+ {
+  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+  "kind": "evergreen",
+  "surface": "Hospital alert override rates",
+  "type": "Metric",
+  "quote": "Hospital alert override rates run 46.2% to 96.2%",
+  "id": "hospital-alert-override-rates",
+  "how": "new"
+ },
+ {
+  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+  "kind": "evergreen",
+  "surface": "Approval rate",
+  "type": "Metric",
+  "quote": "track the approval rate, time from prompt to decision",
+  "id": "approval-rate",
+  "how": "new"
+ },
+ {
+  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+  "kind": "evergreen",
+  "surface": "Anthropic's sandbox",
+  "type": "Tool",
+  "quote": "Anthropic's sandbox cut permission prompts by 84% internally",
+  "id": "anthropic-s-sandbox",
+  "how": "new"
+ },
+ {
+  "note": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded",
+  "kind": "evergreen",
+  "surface": "Bounded action",
+  "type": "Concept",
+  "quote": "a bounded action from a short list of known operations",
+  "id": "bounded-action",
+  "how": "new"
+ },
+ {
   "note": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
   "kind": "evergreen",
   "surface": "Agentic Misalignment",
@@ -48517,6 +48625,105 @@
   "quote": "if the agent can modify its own audit log, the log is worthless",
   "id": "agent-audit-log",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+  "kind": "source-note",
+  "surface": "Approval fatigue",
+  "type": "Concept",
+  "quote": "Approval fatigue is the failure mode where the gate stops separating safe from unsafe actions",
+  "id": "approval-fatigue",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+  "kind": "source-note",
+  "surface": "Automation bias",
+  "type": "Concept",
+  "quote": "automation bias that cannot be prevented by training or instructions",
+  "id": "automation-bias",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic reports that users approved roughly 93% of permission prompts",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+  "kind": "source-note",
+  "surface": "Jeremy Cleland",
+  "type": "Person",
+  "quote": "Jeremy Cleland argues that an AI agent approval gate only works as oversight",
+  "id": "jeremy-cleland",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+  "kind": "source-note",
+  "surface": "DORA",
+  "type": "Organization",
+  "quote": "DORA's 2019 Accelerate report found no evidence that a more formal approval process lowers change failure rates",
+  "id": "dora",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI's Agents SDK documentation notes that a paused run can be serialized and resumed",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+  "kind": "source-note",
+  "surface": "OS sandbox",
+  "type": "Tool",
+  "quote": "enforce boundaries with an OS sandbox",
+  "id": "os-sandbox",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Anthropic's Claude Code auto mode blocked 0.4 percent of benign actions",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+  "kind": "source-note",
+  "surface": "Agents SDK",
+  "type": "Tool",
+  "quote": "OpenAI's Agents SDK documentation notes that a paused run can be serialized and resumed",
+  "id": "agent-sdk",
+  "how": "auto-merge string=0.95 cos=0.97"
+ },
+ {
+  "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+  "kind": "source-note",
+  "surface": "Accelerate report",
+  "type": "Paper",
+  "quote": "DORA's 2019 Accelerate report found no evidence that a more formal approval process lowers change failure rates",
+  "id": "accelerate-report",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+  "kind": "source-note",
+  "surface": "change failure rates",
+  "type": "Metric",
+  "quote": "found no evidence that a more formal approval process lowers change failure rates",
+  "id": "change-failure-rates",
+  "how": "new"
  },
  {
   "note": "notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction",
@@ -97575,7 +97782,7 @@
   "type": "Tool",
   "quote": "rhscope is a beta (v0.1.x) Python package that trains linear probes on a base model's hidden states to detect reward hacking during RL fine-tuning.",
   "id": "rhscope",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rhscope",
@@ -97593,7 +97800,7 @@
   "type": "Dataset",
   "quote": "On the checked-in synthetic_v1 artifact (three probe families on two base models SmolLM-135M and SmolLM-360M with 1000-resample stratified bootstrap 95% CIs)",
   "id": "synthetic_v1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rhscope",
@@ -97602,7 +97809,7 @@
   "type": "Tool",
   "quote": "On the checked-in synthetic_v1 artifact (three probe families on two base models SmolLM-135M and SmolLM-360M with 1000-resample stratified bootstrap 95% CIs)",
   "id": "smollm-360m",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rhscope",
@@ -97620,7 +97827,7 @@
   "type": "Method",
   "quote": "Logistic and MLP probes on SmolLM-360M reach eval AUROC approximately 0.98 with 95% CIs that do not overlap the strongest non-oracle lexical baseline (return_literal at 0.706 [0.612, 0.794])",
   "id": "return_literal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rhscope",
@@ -97638,7 +97845,7 @@
   "type": "Concept",
   "quote": "DPO preference-data filtering for reward hacking. score_dpo_pairs scores chosen vs rejected completions and flags preference_flips_to_hacker where the chosen completion scores more hack-like than the rejected one",
   "id": "preference_flips_to_hacker",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection",
@@ -123585,7 +123792,7 @@
   "type": "Concept",
   "quote": "According to the rhscope package, a policy trained against a probe-based reward penalty can genuinely stop hacking",
   "id": "probe-based-reward-penalty",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
@@ -123603,7 +123810,7 @@
   "type": "Dataset",
   "quote": "Logistic and MLP probes on SmolLM-360M reach eval AUROC of about 0.98 on code_shortcut",
   "id": "code_shortcut",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
@@ -123621,7 +123828,7 @@
   "type": "Concept",
   "quote": "scalar hack-rate curves cannot separate genuine reform from monitor evasion",
   "id": "genuine-reform",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
@@ -123666,7 +123873,7 @@
   "type": "Tool",
   "quote": "watches monitor/hack_fraction in TensorBoard next to the loss curve",
   "id": "tensorboard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probe-subspace-drift-detection-separates-reform-from-monitor-evasion",
