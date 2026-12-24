@@ -396,6 +396,7 @@
 - [[execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale|Execution suppression beats result filtering for flaky tests at fleet scale]]
 - [[multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers|Multi-turn tasks hide a silent reliability gap behind clean answers]]
 - [[a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides|A 7-run MAD baseline on duration and size catches silent drift that exit 0 hides]]
+- [[benchmark-design-moves-the-measured-reward-hack-rate|Benchmark design moves the measured reward-hack rate]]
 
 ## Open questions
 

@@ -41,6 +41,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines|AI Agent Regression Testing: Catch LLM Drift with Baselines]]
 - [[notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation|Models Recall What They Violate: Constraint Adherence in Multi-Turn LLM Ideation]]
 - [[notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in|The Marathon of Scientific Reasoning: Robustness of Scientific Agents to Perturbations in Multi-Turn Interactions]]
+- [[notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use|Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use]]
 
 ## Notes
 

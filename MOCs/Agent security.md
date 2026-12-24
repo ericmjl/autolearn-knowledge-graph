@@ -128,6 +128,7 @@
 - [[notes-on-active-concealment-of-information|Active concealment of information]]
 - [[notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval|Multi-agent LLM failure modes, and how to contain error propagation | LatentEval]]
 - [[notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem|You Can't Patch an AI Model the Way You Patch Software. That's Now a Boardroom Problem. | Pacific Technology Group]]
+- [[notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use|Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use]]
 
 ## Notes
 

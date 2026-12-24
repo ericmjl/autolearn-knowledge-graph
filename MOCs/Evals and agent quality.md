@@ -738,6 +738,7 @@
 - [[debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent|Debate separates ambiguity from misinformation only when the panel is independent]]
 - [[evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents|Evidence trails, not single-sentence verdicts, catch deceptive agents]]
 - [[human-review-routes-the-flagged-tail-not-every-output|Human review routes the flagged tail, not every output]]
+- [[benchmark-design-moves-the-measured-reward-hack-rate|Benchmark design moves the measured reward-hack rate]]
 
 ## Open questions
 

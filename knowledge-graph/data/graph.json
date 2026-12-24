@@ -42433,6 +42433,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/human-review-routes-the-flagged-tail-not-every-output.md"
+    },
+    {
+      "id": "raw-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+      "type": "RawArticle",
+      "label": "Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use",
+      "title": "Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use",
+      "url": "https://arxiv.org/abs/2605.02964",
+      "hash_sha256": "43c92aaf7ceafe30",
+      "fetched_at": "2026-12-24T18:02:30Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use.md",
+      "created_at": "2026-12-24T18:14:42Z"
+    },
+    {
+      "id": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+      "type": "SourceNote",
+      "label": "Notes on: Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use",
+      "title": "Notes on: Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use",
+      "raw": "reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+      "url": "https://arxiv.org/abs/2605.02964",
+      "created_at": "2026-12-24T18:03:01Z",
+      "updated_at": "2026-12-24T18:03:01Z",
+      "path": "source-notes/notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use.md"
+    },
+    {
+      "id": "benchmark-design-moves-the-measured-reward-hack-rate",
+      "type": "EvergreenNote",
+      "label": "Benchmark design moves the measured reward-hack rate",
+      "title": "Benchmark design moves the measured reward-hack rate",
+      "slug": "benchmark-design-moves-the-measured-reward-hack-rate",
+      "inputs": [
+        "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+        "reward-hack-detection-benchmarks-change-the-number-you-trust"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2605.02964",
+        "https://www.patronus.ai/research/trace",
+        "https://facebookresearch.github.io/RAM/blogs/hackbench/",
+        "https://arxiv.org/html/2606.04923v3",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-24T18:11:30Z",
+      "updated_at": "2026-12-24T18:11:30Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/benchmark-design-moves-the-measured-reward-hack-rate.md"
     }
   ],
   "edges": [
@@ -64867,6 +64919,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "human-review-routes-the-flagged-tail-not-every-output",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "human-review-routes-the-flagged-tail-not-every-output",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -67590,6 +67670,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong",
       "target": "raw-reward-hacking-behavior-can-generalize-across-tasks-lesswrong"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+      "target": "raw-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use"
     },
     {
       "type": "SUMMARIZES",
@@ -70560,6 +70645,16 @@
       "type": "SYNTHESIZES",
       "source": "benchjack-patches-agent-benchmarks-from-near-100-hackable-to-under-10",
       "target": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "benchmark-design-moves-the-measured-reward-hack-rate",
+      "target": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "benchmark-design-moves-the-measured-reward-hack-rate",
+      "target": "reward-hack-detection-benchmarks-change-the-number-you-trust"
     },
     {
       "type": "SYNTHESIZES",
@@ -78486,29 +78581,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
-      "target": "routing",
+      "source": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani",
-      "target": "human-in-the-loop",
+      "source": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+      "target": "agent-behavior",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "human-review-routes-the-flagged-tail-not-every-output",
-      "target": "routing",
+      "source": "notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "human-review-routes-the-flagged-tail-not-every-output",
-      "target": "human-in-the-loop",
+      "source": "benchmark-design-moves-the-measured-reward-hack-rate",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
