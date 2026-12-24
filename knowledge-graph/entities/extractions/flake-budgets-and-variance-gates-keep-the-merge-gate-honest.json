@@ -1,0 +1,112 @@
+{
+ "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "50943ac53f266e92",
+ "extracted_at": "2026-12-23T21:16:06-05:00",
+ "prompt_tokens": 1522,
+ "completion_tokens": 3840,
+ "reasoning_tokens": 3087,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 80.3,
+ "completion_tokens_all": 3840,
+ "entities": [
+  {
+   "name": "stochastic eval suite",
+   "type": "Concept",
+   "quote": "A stochastic eval suite earns a merge verdict only when it is gated on measured pass rates and baseline deltas, not on a single green run."
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "requires a minimum pass rate with margin (at least 4 of 5)"
+  },
+  {
+   "name": "single green run",
+   "type": "Concept",
+   "quote": "not on a single green run"
+  },
+  {
+   "name": "majority or rate",
+   "type": "Method",
+   "quote": "prefers majority or rate over best-of-N"
+  },
+  {
+   "name": "best-of-N",
+   "type": "Method",
+   "quote": "prefers majority or rate over best-of-N"
+  },
+  {
+   "name": "QA/Quality Engineering",
+   "type": "Organization",
+   "quote": "with QA/Quality Engineering owning flake detection, quarantine, and the promotion path back into the gate"
+  },
+  {
+   "name": "flake counter",
+   "type": "Concept",
+   "quote": "never assertion failures on the same commit without an explicit flake counter"
+  },
+  {
+   "name": "nightly soak",
+   "type": "Method",
+   "quote": "Unstable cases move to a nightly soak for a rubric fix rather than blocking merges at random"
+  },
+  {
+   "name": "quarantine",
+   "type": "Concept",
+   "quote": "QA/Quality Engineering owning flake detection, quarantine, and the promotion path back into the gate"
+  },
+  {
+   "name": "paired trials",
+   "type": "Concept",
+   "quote": "This is the flake-side complement to paired trials and evidence binding."
+  },
+  {
+   "name": "evidence binding",
+   "type": "Concept",
+   "quote": "This is the flake-side complement to paired trials and evidence binding."
+  },
+  {
+   "name": "merge gate",
+   "type": "Concept",
+   "quote": "keep the merge gate honest"
+  }
+ ],
+ "relations": [
+  {
+   "source": "stochastic eval suite",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "quote": "A stochastic eval suite earns a merge verdict only when it is gated on measured pass rates and baseline deltas",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the suite is gated on measured pass rates."
+  },
+  {
+   "source": "stochastic eval suite",
+   "relation": "contrasts_with",
+   "target": "single green run",
+   "quote": "A stochastic eval suite earns a merge verdict only when it is gated on measured pass rates and baseline deltas, not on a single green run.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts measured gating with a single green run."
+  },
+  {
+   "source": "majority or rate",
+   "relation": "improves_on",
+   "target": "best-of-N",
+   "quote": "prefers majority or rate over best-of-N",
+   "verifier": "supported",
+   "verifier_reason": "Quote says majority or rate is preferred over best-of-N."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

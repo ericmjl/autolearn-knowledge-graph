@@ -888,7 +888,7 @@
   "type": "Tool",
   "quote": "add a local search tool over the wiki pages",
   "id": "local-search-tool",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
@@ -25944,6 +25944,114 @@
   "type": "Method",
   "quote": "carefully chosen questionnaires paired with time-use studies",
   "id": "time-use-studies",
+  "how": "alias"
+ },
+ {
+  "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+  "kind": "evergreen",
+  "surface": "stochastic eval suite",
+  "type": "Concept",
+  "quote": "A stochastic eval suite earns a merge verdict only when it is gated on measured pass rates and baseline deltas, not on a single green run.",
+  "id": "stochastic-eval-suite",
+  "how": "new"
+ },
+ {
+  "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+  "kind": "evergreen",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "requires a minimum pass rate with margin (at least 4 of 5)",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+  "kind": "evergreen",
+  "surface": "single green run",
+  "type": "Concept",
+  "quote": "not on a single green run",
+  "id": "single-green-run",
+  "how": "new"
+ },
+ {
+  "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+  "kind": "evergreen",
+  "surface": "majority or rate",
+  "type": "Method",
+  "quote": "prefers majority or rate over best-of-N",
+  "id": "majority-or-rate",
+  "how": "new"
+ },
+ {
+  "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+  "kind": "evergreen",
+  "surface": "best-of-N",
+  "type": "Method",
+  "quote": "prefers majority or rate over best-of-N",
+  "id": "best-of-n",
+  "how": "alias"
+ },
+ {
+  "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+  "kind": "evergreen",
+  "surface": "QA/Quality Engineering",
+  "type": "Organization",
+  "quote": "with QA/Quality Engineering owning flake detection, quarantine, and the promotion path back into the gate",
+  "id": "qa-quality-engineering",
+  "how": "new"
+ },
+ {
+  "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+  "kind": "evergreen",
+  "surface": "flake counter",
+  "type": "Concept",
+  "quote": "never assertion failures on the same commit without an explicit flake counter",
+  "id": "flake-counter",
+  "how": "new"
+ },
+ {
+  "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+  "kind": "evergreen",
+  "surface": "nightly soak",
+  "type": "Method",
+  "quote": "Unstable cases move to a nightly soak for a rubric fix rather than blocking merges at random",
+  "id": "nightly-soak",
+  "how": "new"
+ },
+ {
+  "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+  "kind": "evergreen",
+  "surface": "quarantine",
+  "type": "Concept",
+  "quote": "QA/Quality Engineering owning flake detection, quarantine, and the promotion path back into the gate",
+  "id": "quarantine",
+  "how": "alias"
+ },
+ {
+  "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+  "kind": "evergreen",
+  "surface": "paired trials",
+  "type": "Concept",
+  "quote": "This is the flake-side complement to paired trials and evidence binding.",
+  "id": "paired-trials",
+  "how": "alias"
+ },
+ {
+  "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+  "kind": "evergreen",
+  "surface": "evidence binding",
+  "type": "Concept",
+  "quote": "This is the flake-side complement to paired trials and evidence binding.",
+  "id": "evidence-binding",
+  "how": "new"
+ },
+ {
+  "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+  "kind": "evergreen",
+  "surface": "merge gate",
+  "type": "Concept",
+  "quote": "keep the merge gate honest",
+  "id": "merge-gate",
   "how": "alias"
  },
  {
@@ -116233,6 +116341,114 @@
   "quote": "authorization-before-execution and controlled call budgets",
   "id": "controlled-call-budgets",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+  "kind": "source-note",
+  "surface": "single-run pass/fail",
+  "type": "Concept",
+  "quote": "**Single-run pass/fail is the wrong gate.**",
+  "id": "single-run-pass-fail",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+  "kind": "source-note",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "a pass rate over N trials compared to a pinned baseline is a measurement",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+  "kind": "source-note",
+  "surface": "baseline deltas",
+  "type": "Concept",
+  "quote": "**Gate on pass rates and baseline deltas.**",
+  "id": "baseline-delta",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+  "kind": "source-note",
+  "surface": "absolute thresholds",
+  "type": "Concept",
+  "quote": "Absolute thresholds create flaky gates; baseline deltas create answerable questions.",
+  "id": "absolute-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+  "kind": "source-note",
+  "surface": "invariants",
+  "type": "Concept",
+  "quote": "Invariants stay binary, cheap, and catch failures that must never average away.",
+  "id": "invariants",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+  "kind": "source-note",
+  "surface": "stochastic cases",
+  "type": "Concept",
+  "quote": "Split invariants from stochastic cases.",
+  "id": "stochastic-cases",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+  "kind": "source-note",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "Score the candidate against the golden set with N repeats",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+  "kind": "source-note",
+  "surface": "flake budget",
+  "type": "Concept",
+  "quote": "**Flake budget with ownership.**",
+  "id": "flake-budget",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+  "kind": "source-note",
+  "surface": "flake rate",
+  "type": "Metric",
+  "quote": "Merge gate requires a stochastic suite flake rate below an agreed ceiling",
+  "id": "flake-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+  "kind": "source-note",
+  "surface": "CI",
+  "type": "Tool",
+  "quote": "CI may retry infrastructure failures but must never retry assertion failures on the same commit without an explicit flake counter",
+  "id": "ci",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+  "kind": "source-note",
+  "surface": "flake counter",
+  "type": "Concept",
+  "quote": "without an explicit flake counter",
+  "id": "flake-counter",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+  "kind": "source-note",
+  "surface": "noise band",
+  "type": "Concept",
+  "quote": "a tolerance informed by the measured noise band",
+  "id": "noise-band",
+  "how": "new"
  },
  {
   "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",

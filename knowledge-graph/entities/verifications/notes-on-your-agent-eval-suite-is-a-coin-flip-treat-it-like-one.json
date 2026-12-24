@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1152,
+ "completion_tokens": 1767,
+ "reasoning_tokens": 1476,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.3,
+ "completion_tokens_all": 1767,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "single-run pass/fail",
+   "relation": "contrasts_with",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts single-run pass/fail with pass rate over N trials."
+  },
+  {
+   "id": 1,
+   "source": "invariants",
+   "relation": "contrasts_with",
+   "target": "stochastic cases",
+   "verdict": "supported",
+   "reason": "“Split invariants from stochastic cases” sets the two against each other."
+  },
+  {
+   "id": 2,
+   "source": "baseline deltas",
+   "relation": "evaluated_on",
+   "target": "golden set",
+   "verdict": "co_mention",
+   "reason": "Golden set is mentioned as scoring target for candidate, not baseline deltas."
+  },
+  {
+   "id": 3,
+   "source": "absolute thresholds",
+   "relation": "contrasts_with",
+   "target": "baseline deltas",
+   "verdict": "supported",
+   "reason": "Quote directly contrasts absolute thresholds with baseline deltas."
+  },
+  {
+   "id": 4,
+   "source": "flake budget",
+   "relation": "measured_by",
+   "target": "flake rate",
+   "verdict": "co_mention",
+   "reason": "Flake budget and flake rate are mentioned together, but budget is not explicitly measured by flake rate."
+  },
+  {
+   "id": 5,
+   "source": "CI",
+   "relation": "depends_on",
+   "target": "flake counter",
+   "verdict": "supported",
+   "reason": "CI must not retry assertion failures without an explicit flake counter."
+  },
+  {
+   "id": 6,
+   "source": "baseline deltas",
+   "relation": "depends_on",
+   "target": "noise band",
+   "verdict": "supported",
+   "reason": "Baseline-delta tolerance is informed by the measured noise band."
+  }
+ ]
+}

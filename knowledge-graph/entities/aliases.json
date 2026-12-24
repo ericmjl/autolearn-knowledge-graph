@@ -45267,7 +45267,9 @@
   "baseline-delta": {
    "name": "baseline delta",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "baseline deltas"
+   ],
    "status": "auto"
   },
   "capability-tasks": {
@@ -57744,6 +57746,84 @@
   "local-search-tool": {
    "name": "local search tool",
    "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stochastic-eval-suite": {
+   "name": "stochastic eval suite",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-green-run": {
+   "name": "single green run",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "majority-or-rate": {
+   "name": "majority or rate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qa-quality-engineering": {
+   "name": "QA/Quality Engineering",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flake-counter": {
+   "name": "flake counter",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nightly-soak": {
+   "name": "nightly soak",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-binding": {
+   "name": "evidence binding",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-run-pass-fail": {
+   "name": "single-run pass/fail",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "absolute-thresholds": {
+   "name": "absolute thresholds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stochastic-cases": {
+   "name": "stochastic cases",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flake-budget": {
+   "name": "flake budget",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flake-rate": {
+   "name": "flake rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "noise-band": {
+   "name": "noise band",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -88251,6 +88331,106 @@
    "string": 0.848,
    "cosine": 0.833,
    "note": "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stochastic eval suite",
+   "b": "static eval set",
+   "b_id": "static-eval-set",
+   "string": 0.778,
+   "cosine": 0.735,
+   "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single green run",
+   "b": "one green test run",
+   "b_id": "one-green-test-run",
+   "string": 0.706,
+   "cosine": 0.892,
+   "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "majority or rate",
+   "b": "Majority Vote",
+   "b_id": "majority-vote",
+   "string": 0.828,
+   "cosine": 0.847,
+   "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flake counter",
+   "b": "token counter",
+   "b_id": "token-counter",
+   "string": 0.769,
+   "cosine": 0.777,
+   "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "nightly soak",
+   "b": "nightly job",
+   "b_id": "nightly-job",
+   "string": 0.783,
+   "cosine": 0.743,
+   "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evidence binding",
+   "b": "evidence condition",
+   "b_id": "evidence-condition",
+   "string": 0.765,
+   "cosine": 0.818,
+   "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "absolute thresholds",
+   "b": "abstention thresholds",
+   "b_id": "abstention-thresholds",
+   "string": 0.789,
+   "cosine": 0.81,
+   "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stochastic cases",
+   "b": "stochastic games",
+   "b_id": "stochastic-games",
+   "string": 0.867,
+   "cosine": 0.842,
+   "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flake budget",
+   "b": "label budget",
+   "b_id": "label-budget",
+   "string": 0.833,
+   "cosine": 0.754,
+   "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flake rate",
+   "b": "Leakage Rate",
+   "b_id": "leakage-rate",
+   "string": 0.818,
+   "cosine": 0.735,
+   "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

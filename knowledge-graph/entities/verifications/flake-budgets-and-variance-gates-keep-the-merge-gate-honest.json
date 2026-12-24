@@ -1,0 +1,38 @@
+{
+ "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 943,
+ "completion_tokens": 442,
+ "reasoning_tokens": 320,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.6,
+ "completion_tokens_all": 442,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "stochastic eval suite",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Quote says the suite is gated on measured pass rates."
+  },
+  {
+   "id": 1,
+   "source": "stochastic eval suite",
+   "relation": "contrasts_with",
+   "target": "single green run",
+   "verdict": "supported",
+   "reason": "Quote contrasts measured gating with a single green run."
+  },
+  {
+   "id": 2,
+   "source": "majority or rate",
+   "relation": "improves_on",
+   "target": "best-of-N",
+   "verdict": "supported",
+   "reason": "Quote says majority or rate is preferred over best-of-N."
+  }
+ ]
+}
