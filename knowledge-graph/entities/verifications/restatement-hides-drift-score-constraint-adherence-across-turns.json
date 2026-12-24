@@ -1,0 +1,38 @@
+{
+ "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 996,
+ "completion_tokens": 630,
+ "reasoning_tokens": 483,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.4,
+ "completion_tokens_all": 630,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "knows-but-violate rate",
+   "verdict": "supported",
+   "reason": "Quote gives GPT-5.4 an 8% knows-but-violate rate."
+  },
+  {
+   "id": 1,
+   "source": "Sonnet 4.6",
+   "relation": "measured_by",
+   "target": "knows-but-violate rate",
+   "verdict": "supported",
+   "reason": "Quote gives Sonnet 4.6 a 99% knows-but-violate rate."
+  },
+  {
+   "id": 2,
+   "source": "Llama-3.3-70B",
+   "relation": "contrasts_with",
+   "target": "Sonnet 4.6",
+   "verdict": "supported",
+   "reason": "Quote compares Sonnet 4.6 and Llama-3.3-70B drops side by side."
+  }
+ ]
+}

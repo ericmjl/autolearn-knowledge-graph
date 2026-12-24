@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1029,
+ "completion_tokens": 616,
+ "reasoning_tokens": 445,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.4,
+ "completion_tokens_all": 616,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Sonnet 4.6",
+   "relation": "measured_by",
+   "target": "KBV",
+   "verdict": "supported",
+   "reason": "Quote states Sonnet 4.6 shows 95% KBV."
+  },
+  {
+   "id": 1,
+   "source": "Gemini Flash",
+   "relation": "measured_by",
+   "target": "KBV",
+   "verdict": "supported",
+   "reason": "Quote states Gemini Flash KBV rises from 76% to 83%."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "KBV",
+   "verdict": "supported",
+   "reason": "Quote places GPT-5.4 at 8% in KBV context."
+  },
+  {
+   "id": 3,
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "human raters",
+   "verdict": "supported",
+   "reason": "Quote contrasts judge under-detection with human raters' findings."
+  }
+ ]
+}

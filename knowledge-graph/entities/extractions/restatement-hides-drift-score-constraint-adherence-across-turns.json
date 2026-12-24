@@ -1,0 +1,118 @@
+{
+ "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2cca5a892ebf53d9",
+ "extracted_at": "2026-12-23T23:22:18-05:00",
+ "prompt_tokens": 1453,
+ "completion_tokens": 5475,
+ "reasoning_tokens": 4598,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 318.2,
+ "completion_tokens_all": 17475,
+ "entities": [
+  {
+   "name": "constraint adherence",
+   "type": "Concept",
+   "quote": "Score constraint adherence across turns against the original brief"
+  },
+  {
+   "name": "restatement probe",
+   "type": "Method",
+   "quote": "The restatement probe is the trap."
+  },
+  {
+   "name": "per-turn adherence record",
+   "type": "Method",
+   "quote": "the fix is not a stricter judge but a per-turn adherence record next to the final success claim"
+  },
+  {
+   "name": "DriftBench",
+   "type": "Dataset",
+   "quote": "According to the DriftBench source, iterative pressure grows structural complexity"
+  },
+  {
+   "name": "structural complexity",
+   "type": "Concept",
+   "quote": "iterative pressure grows structural complexity in all seven models tested"
+  },
+  {
+   "name": "knows-but-violate rate",
+   "type": "Metric",
+   "quote": "knows-but-violate rates from 8% (GPT-5.4) to 99% (Sonnet 4.6)"
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "knows-but-violate rates from 8% (GPT-5.4) to 99% (Sonnet 4.6)"
+  },
+  {
+   "name": "Sonnet 4.6",
+   "type": "Tool",
+   "quote": "knows-but-violate rates from 8% (GPT-5.4) to 99% (Sonnet 4.6)"
+  },
+  {
+   "name": "Llama-3.3-70B",
+   "type": "Tool",
+   "quote": "checkpoints only partly close the gap (Sonnet 4.6 drops from 99% to 87%, Llama-3.3-70B from 93% to 92%)"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Tool",
+   "quote": "Human raters find 34 violations where the LLM judge finds only 7"
+  },
+  {
+   "name": "automated constraint monitor",
+   "type": "Tool",
+   "quote": "An automated constraint monitor leaves Sonnet at 97%."
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "knows-but-violate rate",
+   "quote": "knows-but-violate rates from 8% (GPT-5.4) to 99% (Sonnet 4.6)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives GPT-5.4 an 8% knows-but-violate rate."
+  },
+  {
+   "source": "Sonnet 4.6",
+   "relation": "measured_by",
+   "target": "knows-but-violate rate",
+   "quote": "knows-but-violate rates from 8% (GPT-5.4) to 99% (Sonnet 4.6)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Sonnet 4.6 a 99% knows-but-violate rate."
+  },
+  {
+   "source": "Llama-3.3-70B",
+   "relation": "contrasts_with",
+   "target": "Sonnet 4.6",
+   "quote": "checkpoints only partly close the gap (Sonnet 4.6 drops from 99% to 87%, Llama-3.3-70B from 93% to 92%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares Sonnet 4.6 and Llama-3.3-70B drops side by side."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "automated constraint monitor",
+    "relation": "evaluated_on",
+    "target": "Sonnet 4.6",
+    "quote": "An automated constraint monitor leaves Sonnet at 97%."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

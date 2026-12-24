@@ -788,7 +788,8 @@
    "type": "Tool",
    "aliases": [
     "Llama-3.1-70B",
-    "LLaMA-3.3-70B"
+    "LLaMA-3.3-70B",
+    "Llama-3.3-70B"
    ],
    "status": "auto"
   },
@@ -55388,7 +55389,9 @@
   "qwen3-235b": {
    "name": "Qwen3 235B",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Qwen3-235B"
+   ],
    "status": "auto"
   },
   "probe-monitors": {
@@ -57908,6 +57911,84 @@
   "artificial-analysis-index-v4.1": {
    "name": "Artificial Analysis Index v4.1",
    "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "driftbench": {
+   "name": "DriftBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "models-recall-what-they-violate": {
+   "name": "Models Recall What They Violate",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gemini-flash": {
+   "name": "Gemini Flash",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kbv": {
+   "name": "KBV",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-raters": {
+   "name": "human raters",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "complexity-inflation": {
+   "name": "complexity inflation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recall-adherence-dissociation": {
+   "name": "recall-adherence dissociation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "constraint-adherence": {
+   "name": "constraint adherence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "restatement-probe": {
+   "name": "restatement probe",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-turn-adherence-record": {
+   "name": "per-turn adherence record",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structural-complexity": {
+   "name": "structural complexity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "knows-but-violate-rate": {
+   "name": "knows-but-violate rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-constraint-monitor": {
+   "name": "automated constraint monitor",
+   "type": "Tool",
    "aliases": [],
    "status": "auto"
   }
@@ -88585,6 +88666,56 @@
    "string": 0.822,
    "cosine": 0.948,
    "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "DriftBench",
+   "b": "IFBench",
+   "b_id": "ifbench",
+   "string": 0.824,
+   "cosine": 0.747,
+   "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Gemini Flash",
+   "b": "Gemini-3-Flash",
+   "b_id": "gemini-3-flash",
+   "string": 0.923,
+   "cosine": 0.897,
+   "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human raters",
+   "b": "human ratings",
+   "b_id": "human-ratings",
+   "string": 0.783,
+   "cosine": 0.882,
+   "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "complexity inflation",
+   "b": "Context inflation",
+   "b_id": "context-inflation",
+   "string": 0.811,
+   "cosine": 0.753,
+   "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structural complexity",
+   "b": "structural coupling",
+   "b_id": "structural-coupling",
+   "string": 0.8,
+   "cosine": 0.784,
+   "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

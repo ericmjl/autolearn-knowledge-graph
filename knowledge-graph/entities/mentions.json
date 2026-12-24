@@ -25881,7 +25881,7 @@
   "type": "Tool",
   "quote": "In the Cursor Router source, a classifier trained on 600,000 live requests reads query, context, task complexity, and domain per request",
   "id": "cursor-router",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
@@ -25917,7 +25917,7 @@
   "type": "Tool",
   "quote": "Router Balance mode $4.63",
   "id": "router-balance-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
@@ -25926,7 +25926,7 @@
   "type": "Dataset",
   "quote": "Artificial Analysis Intelligence Index v4.1 re-graded the board on Cost per Task, Time per Task, and Tokens per Task",
   "id": "artificial-analysis-intelligence-index-v4.1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
@@ -25935,7 +25935,7 @@
   "type": "Dataset",
   "quote": "retiring IFBench as saturated",
   "id": "ifbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
@@ -25944,7 +25944,7 @@
   "type": "Metric",
   "quote": "Cost per accepted commit: Claude Fable 5 $12.69, Claude Opus 4.8 $7.34, Router Intelligence mode $6.76, Router Balance mode $4.63",
   "id": "cost-per-accepted-commit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
@@ -25962,7 +25962,7 @@
   "type": "Concept",
   "quote": "A fixed model default accumulates a tax as the frontier commoditizes",
   "id": "fixed-model-default",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
@@ -58956,7 +58956,7 @@
   "type": "Dataset",
   "quote": "Cursor Trained a Classifier on 600,000 Requests",
   "id": "600-000-requests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
@@ -58965,7 +58965,7 @@
   "type": "Concept",
   "quote": "It Beats Manual Model-Picking by 60%",
   "id": "manual-model-picking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
@@ -59010,7 +59010,7 @@
   "type": "Method",
   "quote": "Router Intelligence mode $6.76",
   "id": "router-intelligence-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
@@ -59046,7 +59046,7 @@
   "type": "Dataset",
   "quote": "trained on 600,000 live coding requests",
   "id": "600-000-live-coding-requests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
@@ -59055,7 +59055,7 @@
   "type": "Method",
   "quote": "Cursor's request-level classifier reads query, context, task complexity, and domain per request",
   "id": "request-level-classifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
@@ -59064,7 +59064,7 @@
   "type": "Tool",
   "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63.",
   "id": "router-intelligence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
@@ -59073,7 +59073,7 @@
   "type": "Tool",
   "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63.",
   "id": "router-balance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
@@ -59082,7 +59082,7 @@
   "type": "Dataset",
   "quote": "Artificial Analysis Index v4.1 re-graded on cost and time.",
   "id": "artificial-analysis-index-v4.1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
@@ -87343,6 +87343,114 @@
   "quote": "Goodfire research finds reward hacking is widespread across top open-source models",
   "id": "goodfire",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+  "kind": "source-note",
+  "surface": "DriftBench",
+  "type": "Dataset",
+  "quote": "DriftBench measures constraint adherence in multi-turn LLM-assisted scientific ideation across 2,146 scored runs on seven models from five providers",
+  "id": "driftbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+  "kind": "source-note",
+  "surface": "Models Recall What They Violate",
+  "type": "Paper",
+  "quote": "Notes on: Models Recall What They Violate: Constraint Adherence in Multi-Turn LLM Ideation",
+  "id": "models-recall-what-they-violate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+  "kind": "source-note",
+  "surface": "Sonnet 4.6",
+  "type": "Tool",
+  "quote": "Sonnet 4.6 hits 99% knows-but-violates",
+  "id": "sonnet-4.6",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+  "kind": "source-note",
+  "surface": "Llama-3.3-70B",
+  "type": "Tool",
+  "quote": "Llama-3.3-70B 93%",
+  "id": "llama-3.3-70b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+  "kind": "source-note",
+  "surface": "Gemini Flash",
+  "type": "Tool",
+  "quote": "Gemini Flash 76%",
+  "id": "gemini-flash",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+  "kind": "source-note",
+  "surface": "Qwen3-235B",
+  "type": "Tool",
+  "quote": "Qwen3-235B 55%",
+  "id": "qwen3-235b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+  "kind": "source-note",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "GPT-5.4 stays at 8%",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+  "kind": "source-note",
+  "surface": "KBV",
+  "type": "Metric",
+  "quote": "Five of seven models exceed 50% KBV; GPT-5.4 stays at 8%.",
+  "id": "kbv",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Tool",
+  "quote": "The LLM judge under-detects violations.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+  "kind": "source-note",
+  "surface": "human raters",
+  "type": "Concept",
+  "quote": "Human raters (3 per set, blind) identified 34 constraint violations where the judge found only 7",
+  "id": "human-raters",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+  "kind": "source-note",
+  "surface": "complexity inflation",
+  "type": "Concept",
+  "quote": "Complexity inflation appears in every benchmarked model.",
+  "id": "complexity-inflation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+  "kind": "source-note",
+  "surface": "recall-adherence dissociation",
+  "type": "Concept",
+  "quote": "Neither checkpoints nor automated monitoring close the recall-adherence dissociation",
+  "id": "recall-adherence-dissociation",
+  "how": "new"
  },
  {
   "note": "notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring",
@@ -128401,6 +128509,105 @@
   "quote": "while on Mistral they mostly fire after the onset and work better as detectors",
   "id": "mistral",
   "how": "alias"
+ },
+ {
+  "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+  "kind": "evergreen",
+  "surface": "constraint adherence",
+  "type": "Concept",
+  "quote": "Score constraint adherence across turns against the original brief",
+  "id": "constraint-adherence",
+  "how": "new"
+ },
+ {
+  "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+  "kind": "evergreen",
+  "surface": "restatement probe",
+  "type": "Method",
+  "quote": "The restatement probe is the trap.",
+  "id": "restatement-probe",
+  "how": "new"
+ },
+ {
+  "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+  "kind": "evergreen",
+  "surface": "per-turn adherence record",
+  "type": "Method",
+  "quote": "the fix is not a stricter judge but a per-turn adherence record next to the final success claim",
+  "id": "per-turn-adherence-record",
+  "how": "new"
+ },
+ {
+  "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+  "kind": "evergreen",
+  "surface": "DriftBench",
+  "type": "Dataset",
+  "quote": "According to the DriftBench source, iterative pressure grows structural complexity",
+  "id": "driftbench",
+  "how": "alias"
+ },
+ {
+  "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+  "kind": "evergreen",
+  "surface": "structural complexity",
+  "type": "Concept",
+  "quote": "iterative pressure grows structural complexity in all seven models tested",
+  "id": "structural-complexity",
+  "how": "new"
+ },
+ {
+  "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+  "kind": "evergreen",
+  "surface": "knows-but-violate rate",
+  "type": "Metric",
+  "quote": "knows-but-violate rates from 8% (GPT-5.4) to 99% (Sonnet 4.6)",
+  "id": "knows-but-violate-rate",
+  "how": "new"
+ },
+ {
+  "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+  "kind": "evergreen",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "knows-but-violate rates from 8% (GPT-5.4) to 99% (Sonnet 4.6)",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+  "kind": "evergreen",
+  "surface": "Sonnet 4.6",
+  "type": "Tool",
+  "quote": "knows-but-violate rates from 8% (GPT-5.4) to 99% (Sonnet 4.6)",
+  "id": "sonnet-4.6",
+  "how": "alias"
+ },
+ {
+  "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+  "kind": "evergreen",
+  "surface": "Llama-3.3-70B",
+  "type": "Tool",
+  "quote": "checkpoints only partly close the gap (Sonnet 4.6 drops from 99% to 87%, Llama-3.3-70B from 93% to 92%)",
+  "id": "llama-3.3-70b",
+  "how": "alias"
+ },
+ {
+  "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+  "kind": "evergreen",
+  "surface": "LLM judge",
+  "type": "Tool",
+  "quote": "Human raters find 34 violations where the LLM judge finds only 7",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "restatement-hides-drift-score-constraint-adherence-across-turns",
+  "kind": "evergreen",
+  "surface": "automated constraint monitor",
+  "type": "Tool",
+  "quote": "An automated constraint monitor leaves Sonnet at 97%.",
+  "id": "automated-constraint-monitor",
+  "how": "new"
  },
  {
   "note": "retention-degrades-as-the-supplied-harness-grows",
