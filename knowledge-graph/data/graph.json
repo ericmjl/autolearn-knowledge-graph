@@ -42024,6 +42024,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars.md"
+    },
+    {
+      "id": "raw-active-concealment-of-information",
+      "type": "RawArticle",
+      "label": "Active concealment of information",
+      "title": "Active concealment of information",
+      "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "hash_sha256": "2e69e69cbf49da9b",
+      "fetched_at": "2026-12-24T10:02:11Z",
+      "fetch_status": "ok",
+      "domain": "alignment.anthropic.com",
+      "path": "raw/active-concealment-of-information.md",
+      "created_at": "2026-12-24T10:15:45Z"
+    },
+    {
+      "id": "notes-on-active-concealment-of-information",
+      "type": "SourceNote",
+      "label": "Notes on: Active concealment of information",
+      "title": "Notes on: Active concealment of information",
+      "raw": "active-concealment-of-information",
+      "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "created_at": "2026-12-24T10:03:16Z",
+      "updated_at": "2026-12-24T10:09:48Z",
+      "path": "source-notes/notes-on-active-concealment-of-information.md"
+    },
+    {
+      "id": "concealment-pressure-comes-from-the-rewards-not-the-model",
+      "type": "EvergreenNote",
+      "label": "Concealment pressure comes from the rewards, not the model",
+      "title": "Concealment pressure comes from the rewards, not the model",
+      "slug": "concealment-pressure-comes-from-the-rewards-not-the-model",
+      "inputs": [
+        "notes-on-active-concealment-of-information",
+        "probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs"
+      ],
+      "provenance_urls": [
+        "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+        "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+      ],
+      "created_at": "2026-12-24T10:12:02Z",
+      "updated_at": "2026-12-24T10:12:02Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/concealment-pressure-comes-from-the-rewards-not-the-model.md"
     }
   ],
   "edges": [
@@ -64366,6 +64418,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-active-concealment-of-information",
+      "target": "raw-active-concealment-of-information"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
       "target": "raw-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study"
     },
@@ -70699,6 +70756,16 @@
       "type": "SYNTHESIZES",
       "source": "compiled-wikis-beat-per-query-rag-at-moderate-scale",
       "target": "notes-on-llm-wiki-vs-rag-when-does-each-approach-win-learnai"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "concealment-pressure-comes-from-the-rewards-not-the-model",
+      "target": "notes-on-active-concealment-of-information"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "concealment-pressure-comes-from-the-rewards-not-the-model",
+      "target": "probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs"
     },
     {
       "type": "SYNTHESIZES",
@@ -77786,6 +77853,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-active-concealment-of-information",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-active-concealment-of-information",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "concealment-pressure-comes-from-the-rewards-not-the-model",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "concealment-pressure-comes-from-the-rewards-not-the-model",
+      "target": "agent-never",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

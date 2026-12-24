@@ -729,6 +729,7 @@
 - [[approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded|Approval fatigue breaks the action-layer gate unless approvals stay bounded]]
 - [[execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale|Execution suppression beats result filtering for flaky tests at fleet scale]]
 - [[anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars|Anchored rubrics turn long-form judgment into a comparison against shared exemplars]]
+- [[concealment-pressure-comes-from-the-rewards-not-the-model|Concealment pressure comes from the rewards, not the model]]
 
 ## Open questions
 
