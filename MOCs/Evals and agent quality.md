@@ -351,6 +351,7 @@
 - [[notes-on-rhscope|rhscope]]
 - [[notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it|Approval Fatigue in AI Agents and How to Test for It]]
 - [[notes-on-handling-flaky-tests-at-scale-auto-detection-suppression|Handling Flaky Tests at Scale: Auto Detection & Suppression]]
+- [[notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki|Anchored Rubrics: Calibrated Scoring Scales for LLM Evaluation — Wiki]]
 
 ## Notes
 
@@ -727,6 +728,7 @@
 - [[probe-subspace-drift-detection-separates-reform-from-monitor-evasion|Probe-subspace drift detection separates reform from monitor evasion]]
 - [[approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded|Approval fatigue breaks the action-layer gate unless approvals stay bounded]]
 - [[execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale|Execution suppression beats result filtering for flaky tests at fleet scale]]
+- [[anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars|Anchored rubrics turn long-form judgment into a comparison against shared exemplars]]
 
 ## Open questions
 

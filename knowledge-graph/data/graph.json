@@ -41973,6 +41973,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale.md"
+    },
+    {
+      "id": "raw-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+      "type": "RawArticle",
+      "label": "Anchored Rubrics: Calibrated Scoring Scales for LLM Evaluation \u2014 Wiki",
+      "title": "Anchored Rubrics: Calibrated Scoring Scales for LLM Evaluation \u2014 Wiki",
+      "url": "https://understandingmachine.com/wiki/anchored-rubrics/",
+      "hash_sha256": "8bec5ea14fd07d6a",
+      "fetched_at": "2026-12-24T09:02:22Z",
+      "fetch_status": "ok",
+      "domain": "understandingmachine.com",
+      "path": "raw/anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki.md",
+      "created_at": "2026-12-24T09:17:02Z"
+    },
+    {
+      "id": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+      "type": "SourceNote",
+      "label": "Notes on: Anchored Rubrics: Calibrated Scoring Scales for LLM Evaluation \u2014 Wiki",
+      "title": "Notes on: Anchored Rubrics: Calibrated Scoring Scales for LLM Evaluation \u2014 Wiki",
+      "raw": "anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+      "url": "https://understandingmachine.com/wiki/anchored-rubrics/",
+      "created_at": "2026-12-24T09:02:55Z",
+      "updated_at": "2026-12-24T09:02:55Z",
+      "path": "source-notes/notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki.md"
+    },
+    {
+      "id": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+      "type": "EvergreenNote",
+      "label": "Anchored rubrics turn long-form judgment into a comparison against shared exemplars",
+      "title": "Anchored rubrics turn long-form judgment into a comparison against shared exemplars",
+      "slug": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+      "inputs": [
+        "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+        "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy"
+      ],
+      "provenance_urls": [
+        "https://understandingmachine.com/wiki/anchored-rubrics/",
+        "https://arxiv.org/html/2606.01629",
+        "https://arxiv.org/html/2604.16790",
+        "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-24T09:13:02Z",
+      "updated_at": "2026-12-24T09:13:02Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars.md"
     }
   ],
   "edges": [
@@ -64660,6 +64711,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki",
+      "target": "raw-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
       "target": "raw-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
     },
@@ -69638,6 +69694,16 @@
       "type": "SYNTHESIZES",
       "source": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
       "target": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+      "target": "notes-on-anchored-rubrics-calibrated-scoring-scales-for-llm-evaluation-wiki"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "anchored-rubrics-turn-long-form-judgment-into-a-comparison-against-shared-exemplars",
+      "target": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy"
     },
     {
       "type": "SYNTHESIZES",
