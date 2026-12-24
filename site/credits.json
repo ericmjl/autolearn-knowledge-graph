@@ -608,6 +608,13 @@
   "publication": "DEV Community",
   "date": "2026-05-09"
  },
+ "approval-fatigue-in-ai-agents-and-how-to-test-for-it": {
+  "title": "Approval Fatigue in AI Agents and How to Test for It",
+  "url": "https://jeremycleland.com/blog/approval-fatigue-ai-agent-action-gates",
+  "authors": "Jeremy Cleland",
+  "publication": "Jeremy Cleland",
+  "date": "2026-11-12"
+ },
  "arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction": {
   "title": "ARC-KV: Amortizing Anchor Search for Reconstruction-Based KV Cache Compaction",
   "url": "https://arxiv.org/html/2609.36835",
