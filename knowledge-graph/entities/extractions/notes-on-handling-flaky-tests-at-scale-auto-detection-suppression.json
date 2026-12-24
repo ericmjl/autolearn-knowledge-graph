@@ -1,0 +1,127 @@
+{
+ "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2407200ada29362e",
+ "extracted_at": "2026-12-24T03:23:36-05:00",
+ "prompt_tokens": 1793,
+ "completion_tokens": 4600,
+ "reasoning_tokens": 3776,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 311.7,
+ "completion_tokens_all": 16600,
+ "entities": [
+  {
+   "name": "Slack",
+   "type": "Organization",
+   "quote": "Slack's Mobile DevXp team automated flaky-test handling at scale after manual triage cost about 28 minutes per failure"
+  },
+  {
+   "name": "Mobile DevXp team",
+   "type": "Organization",
+   "quote": "Slack's Mobile DevXp team automated flaky-test handling at scale after manual triage cost about 28 minutes per failure"
+  },
+  {
+   "name": "flaky tests",
+   "type": "Concept",
+   "quote": "Flaky tests split into independent and systemic types."
+  },
+  {
+   "name": "independent flaky tests",
+   "type": "Concept",
+   "quote": "Independent flaky tests fail regardless of isolation and reproduce in isolation; systemic flaky tests only fail within the full test set"
+  },
+  {
+   "name": "systemic flaky tests",
+   "type": "Concept",
+   "quote": "Independent flaky tests fail regardless of isolation and reproduce in isolation; systemic flaky tests only fail within the full test set"
+  },
+  {
+   "name": "flakiness threshold",
+   "type": "Method",
+   "quote": "A first approach that filtered out flaky-test results by flakiness threshold"
+  },
+  {
+   "name": "auto-detection and suppression",
+   "type": "Method",
+   "quote": "Auto-detection and suppression reached 96% main-branch stability."
+  },
+  {
+   "name": "Jira",
+   "type": "Tool",
+   "quote": "auto-create a Jira ticket"
+  },
+  {
+   "name": "bystander effect",
+   "type": "Concept",
+   "quote": "developers want to merge their own PR rather than investigate an unrelated flake (bystander effect)."
+  },
+  {
+   "name": "main-branch stability",
+   "type": "Metric",
+   "quote": "Main-branch stability rose from 19.82% on July 27, 2020 to 96% on Feb 22, 2021"
+  },
+  {
+   "name": "quarantine",
+   "type": "Concept",
+   "quote": "reruns suppressed tests regularly in quarantine"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Mobile DevXp team",
+   "relation": "part_of",
+   "target": "Slack",
+   "quote": "Slack's Mobile DevXp team automated flaky-test handling at scale",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the team to Slack (\"Slack's Mobile DevXp team\"), implying it is part of Slack."
+  },
+  {
+   "source": "independent flaky tests",
+   "relation": "contrasts_with",
+   "target": "systemic flaky tests",
+   "quote": "Independent flaky tests fail regardless of isolation and reproduce in isolation; systemic flaky tests only fail within the full test set",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts independent vs systemic flaky tests with distinct failure behavior."
+  },
+  {
+   "source": "auto-detection and suppression",
+   "relation": "measured_by",
+   "target": "main-branch stability",
+   "quote": "Auto-detection and suppression reached 96% main-branch stability.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states auto-detection and suppression reached 96% main-branch stability, i.e. measured on it."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "suppression",
+    "type": "Method",
+    "quote": "The winning approach suppresses execution, not results."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "suppression",
+    "relation": "uses",
+    "target": "Jira",
+    "quote": "suppression then creates a Jira ticket"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

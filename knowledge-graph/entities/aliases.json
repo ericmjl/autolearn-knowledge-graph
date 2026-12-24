@@ -11112,7 +11112,9 @@
   "detection": {
    "name": "detection",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "detection pipeline"
+   ],
    "status": "auto"
   },
   "semantically-contextualized-hacks": {
@@ -58280,6 +58282,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "execution-suppression": {
+   "name": "Execution suppression",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "result-filtering": {
+   "name": "result filtering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mobile-devxp-team": {
+   "name": "Mobile DevXp team",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-flaky-tests": {
+   "name": "independent flaky tests",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "systemic-flaky-tests": {
+   "name": "systemic flaky tests",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flakiness-threshold": {
+   "name": "flakiness threshold",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auto-detection-and-suppression": {
+   "name": "auto-detection and suppression",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bystander-effect": {
+   "name": "bystander effect",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "main-branch-stability": {
+   "name": "main-branch stability",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -89115,6 +89171,46 @@
    "string": 0.76,
    "cosine": 0.776,
    "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Execution suppression",
+   "b": "execution duration",
+   "b_id": "execution-duration",
+   "string": 0.769,
+   "cosine": 0.718,
+   "note": "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "result filtering",
+   "b": "egress filtering",
+   "b_id": "egress-filtering",
+   "string": 0.812,
+   "cosine": 0.795,
+   "note": "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "systemic flaky tests",
+   "b": "flaky tests",
+   "b_id": "flaky-tests",
+   "string": 0.69,
+   "cosine": 0.882,
+   "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flakiness threshold",
+   "b": "fixed thresholds",
+   "b_id": "fixed-thresholds",
+   "string": 0.765,
+   "cosine": 0.781,
+   "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

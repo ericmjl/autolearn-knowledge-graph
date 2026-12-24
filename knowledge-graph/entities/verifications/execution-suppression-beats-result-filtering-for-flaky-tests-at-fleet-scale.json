@@ -1,0 +1,38 @@
+{
+ "note": "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 940,
+ "completion_tokens": 358,
+ "reasoning_tokens": 229,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.1,
+ "completion_tokens_all": 358,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Execution suppression",
+   "relation": "improves_on",
+   "target": "result filtering",
+   "verdict": "supported",
+   "reason": "Quote says execution suppression \"beats\" result filtering."
+  },
+  {
+   "id": 1,
+   "source": "Execution suppression",
+   "relation": "uses",
+   "target": "detection pipeline",
+   "verdict": "co_mention",
+   "reason": "Detection pipeline is mentioned separately; no use relation asserted."
+  },
+  {
+   "id": 2,
+   "source": "quarantine",
+   "relation": "part_of",
+   "target": "attribution",
+   "verdict": "co_mention",
+   "reason": "Quarantine and attribution are mentioned together, not as component/stage."
+  }
+ ]
+}

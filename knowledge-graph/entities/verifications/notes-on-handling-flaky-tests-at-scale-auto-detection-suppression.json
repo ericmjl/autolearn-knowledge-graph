@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 933,
+ "completion_tokens": 566,
+ "reasoning_tokens": 411,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.2,
+ "completion_tokens_all": 566,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Mobile DevXp team",
+   "relation": "part_of",
+   "target": "Slack",
+   "verdict": "supported",
+   "reason": "Quote attributes the team to Slack (\"Slack's Mobile DevXp team\"), implying it is part of Slack."
+  },
+  {
+   "id": 1,
+   "source": "independent flaky tests",
+   "relation": "contrasts_with",
+   "target": "systemic flaky tests",
+   "verdict": "supported",
+   "reason": "Quote contrasts independent vs systemic flaky tests with distinct failure behavior."
+  },
+  {
+   "id": 2,
+   "source": "auto-detection and suppression",
+   "relation": "measured_by",
+   "target": "main-branch stability",
+   "verdict": "supported",
+   "reason": "Quote states auto-detection and suppression reached 96% main-branch stability, i.e. measured on it."
+  }
+ ]
+}

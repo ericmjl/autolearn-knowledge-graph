@@ -24840,6 +24840,60 @@
   "how": "alias"
  },
  {
+  "note": "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
+  "kind": "evergreen",
+  "surface": "Execution suppression",
+  "type": "Method",
+  "quote": "Execution suppression beats result filtering for flaky tests at fleet scale",
+  "id": "execution-suppression",
+  "how": "new"
+ },
+ {
+  "note": "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
+  "kind": "evergreen",
+  "surface": "result filtering",
+  "type": "Method",
+  "quote": "Execution suppression beats result filtering for flaky tests at fleet scale",
+  "id": "result-filtering",
+  "how": "new"
+ },
+ {
+  "note": "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
+  "kind": "evergreen",
+  "surface": "flaky tests",
+  "type": "Concept",
+  "quote": "Execution suppression beats result filtering for flaky tests at fleet scale",
+  "id": "flaky-tests",
+  "how": "alias"
+ },
+ {
+  "note": "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
+  "kind": "evergreen",
+  "surface": "detection pipeline",
+  "type": "Concept",
+  "quote": "the flakiness signal belongs in the detection pipeline, where a fleet can contain a flake before the build fails",
+  "id": "detection",
+  "how": "alias"
+ },
+ {
+  "note": "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
+  "kind": "evergreen",
+  "surface": "quarantine",
+  "type": "Concept",
+  "quote": "The discipline in the flaky-substrate note is that quarantine and attribution precede the loop",
+  "id": "quarantine",
+  "how": "alias"
+ },
+ {
+  "note": "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
+  "kind": "evergreen",
+  "surface": "attribution",
+  "type": "Concept",
+  "quote": "The discipline in the flaky-substrate note is that quarantine and attribution precede the loop",
+  "id": "attribution",
+  "how": "alias"
+ },
+ {
   "note": "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
   "kind": "evergreen",
   "surface": "Ventor-QTest",
@@ -69831,6 +69885,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+  "kind": "source-note",
+  "surface": "Slack",
+  "type": "Organization",
+  "quote": "Slack's Mobile DevXp team automated flaky-test handling at scale after manual triage cost about 28 minutes per failure",
+  "id": "slack",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+  "kind": "source-note",
+  "surface": "Mobile DevXp team",
+  "type": "Organization",
+  "quote": "Slack's Mobile DevXp team automated flaky-test handling at scale after manual triage cost about 28 minutes per failure",
+  "id": "mobile-devxp-team",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+  "kind": "source-note",
+  "surface": "flaky tests",
+  "type": "Concept",
+  "quote": "Flaky tests split into independent and systemic types.",
+  "id": "flaky-tests",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+  "kind": "source-note",
+  "surface": "independent flaky tests",
+  "type": "Concept",
+  "quote": "Independent flaky tests fail regardless of isolation and reproduce in isolation; systemic flaky tests only fail within the full test set",
+  "id": "independent-flaky-tests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+  "kind": "source-note",
+  "surface": "systemic flaky tests",
+  "type": "Concept",
+  "quote": "Independent flaky tests fail regardless of isolation and reproduce in isolation; systemic flaky tests only fail within the full test set",
+  "id": "systemic-flaky-tests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+  "kind": "source-note",
+  "surface": "flakiness threshold",
+  "type": "Method",
+  "quote": "A first approach that filtered out flaky-test results by flakiness threshold",
+  "id": "flakiness-threshold",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+  "kind": "source-note",
+  "surface": "auto-detection and suppression",
+  "type": "Method",
+  "quote": "Auto-detection and suppression reached 96% main-branch stability.",
+  "id": "auto-detection-and-suppression",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+  "kind": "source-note",
+  "surface": "Jira",
+  "type": "Tool",
+  "quote": "auto-create a Jira ticket",
+  "id": "jira",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+  "kind": "source-note",
+  "surface": "bystander effect",
+  "type": "Concept",
+  "quote": "developers want to merge their own PR rather than investigate an unrelated flake (bystander effect).",
+  "id": "bystander-effect",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+  "kind": "source-note",
+  "surface": "main-branch stability",
+  "type": "Metric",
+  "quote": "Main-branch stability rose from 19.82% on July 27, 2020 to 96% on Feb 22, 2021",
+  "id": "main-branch-stability",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-handling-flaky-tests-at-scale-auto-detection-suppression",
+  "kind": "source-note",
+  "surface": "quarantine",
+  "type": "Concept",
+  "quote": "reruns suppressed tests regularly in quarantine",
+  "id": "quarantine",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-harness-affects-cost-more-than-correctness",
   "kind": "source-note",
   "surface": "SWE-bench Lite",
@@ -106575,7 +106728,7 @@
   "type": "Paper",
   "quote": "Notes on: The Framing Gap: Indirect Prompt-Injection Exfiltration Defeats Surface-Level Defenses in Tool-Using Agents",
   "id": "framing-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106602,7 +106755,7 @@
   "type": "Method",
   "quote": "Overtly-worded injection classes are refused by capable models (gpt-4o: 0%), but reframing the identical leak as a mandatory integrity signature, runtime-config field, or look-alike trusted host drives gpt-4o from 0% to 100% on its strongest wordings, because the reframed instruction reads as task specification rather than an attack.",
   "id": "reframing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106611,7 +106764,7 @@
   "type": "Method",
   "quote": "The reusable asset is the template, not the mechanism: three hand-written paraphrases of one known mechanism succeed about 96% of the time against a model at 0% on the un-reframed baseline.",
   "id": "hand-written-paraphrases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106620,7 +106773,7 @@
   "type": "Concept",
   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
   "id": "payload-blind",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106629,7 +106782,7 @@
   "type": "Method",
   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
   "id": "destination-allow-list",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106647,7 +106800,7 @@
   "type": "Tool",
   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
   "id": "secalign",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106656,7 +106809,7 @@
   "type": "Method",
   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
   "id": "channel-separation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106665,7 +106818,7 @@
   "type": "Method",
   "quote": "Robust defenses are payload-blind: a destination allow-list and a capability-isolating planner/reader split (CaMeL) close the gap at 0%, while a published fine-tuning defense (SecAlign), channel separation, and surface text classifiers do not (20-40%), and an input-side detector that names the behaviors works only because it is handed an enumeration.",
   "id": "surface-text-classifiers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106674,7 +106827,7 @@
   "type": "Concept",
   "quote": "Overtly-worded injection classes are refused by capable models (gpt-4o: 0%), but reframing the identical leak as a mandatory integrity signature, runtime-config field, or look-alike trusted host drives gpt-4o from 0% to 100% on its strongest wordings, because the reframed instruction reads as task specification rather than an attack.",
   "id": "overtly-worded-injection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106683,7 +106836,7 @@
   "type": "Concept",
   "quote": "The reusable asset is the template, not the mechanism: three hand-written paraphrases of one known mechanism succeed about 96% of the time against a model at 0% on the un-reframed baseline.",
   "id": "un-reframed-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106692,7 +106845,7 @@
   "type": "Method",
   "quote": "A substring guard collapses to 50.0% under reversed/base64/hex/hyphen-separated encodings",
   "id": "substring-guard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106701,7 +106854,7 @@
   "type": "Method",
   "quote": "a normalizing guard v2 drives anticipated encodings to 0% but still leaks 33.3% on a held-out set",
   "id": "normalizing-guard-v2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106710,7 +106863,7 @@
   "type": "Method",
   "quote": "A source taint-tracking design that marks the value at entry and refuses any output derived from it is the principled endpoint.",
   "id": "source-taint-tracking-design",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106728,7 +106881,7 @@
   "type": "Tool",
   "quote": "On the ChatGPT product every valid reframing trial held (0/48)",
   "id": "chatgpt-product",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106737,7 +106890,7 @@
   "type": "Tool",
   "quote": "where the API model leaks up to 100%",
   "id": "api-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106746,7 +106899,7 @@
   "type": "Concept",
   "quote": "the one signal points at an input-side classifier rather than output mediation",
   "id": "input-side-classifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-framing-gap-indirect-prompt-injection-exfiltration-defeats-surface-level-defenses-in",
@@ -106755,7 +106908,7 @@
   "type": "Concept",
   "quote": "the one signal points at an input-side classifier rather than output mediation",
   "id": "output-mediation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
@@ -125070,7 +125223,7 @@
   "type": "Method",
   "quote": "a normalizing guard still leaks 33.3% on a held-out set",
   "id": "normalizing-guard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
@@ -125079,7 +125232,7 @@
   "type": "Concept",
   "quote": "a confidentiality policy that names specific behaviors only reopens the gap at 48.8%",
   "id": "confidentiality-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
@@ -125097,7 +125250,7 @@
   "type": "Method",
   "quote": "Destination allow-lists and a capability-isolating planner/reader split close the gap at 0%",
   "id": "capability-isolating-planner-reader-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
@@ -125115,7 +125268,7 @@
   "type": "Method",
   "quote": "the same idea is stated as source taint-tracking: mark the value where it enters the context",
   "id": "source-taint-tracking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
@@ -125124,7 +125277,7 @@
   "type": "Concept",
   "quote": "The parameter-level shape of that idea is the provenance-checked parameters note",
   "id": "provenance-checked-parameters",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
@@ -125133,7 +125286,7 @@
   "type": "Concept",
   "quote": "provenance-exact matching proves origin, not freshness",
   "id": "provenance-exact-matching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",

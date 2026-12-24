@@ -1,0 +1,83 @@
+{
+ "note": "execution-suppression-beats-result-filtering-for-flaky-tests-at-fleet-scale",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3c98d0897bf6eeaf",
+ "extracted_at": "2026-12-24T03:20:22-05:00",
+ "prompt_tokens": 1509,
+ "completion_tokens": 3867,
+ "reasoning_tokens": 3382,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.6,
+ "completion_tokens_all": 3867,
+ "entities": [
+  {
+   "name": "Execution suppression",
+   "type": "Method",
+   "quote": "Execution suppression beats result filtering for flaky tests at fleet scale"
+  },
+  {
+   "name": "result filtering",
+   "type": "Method",
+   "quote": "Execution suppression beats result filtering for flaky tests at fleet scale"
+  },
+  {
+   "name": "flaky tests",
+   "type": "Concept",
+   "quote": "Execution suppression beats result filtering for flaky tests at fleet scale"
+  },
+  {
+   "name": "detection pipeline",
+   "type": "Concept",
+   "quote": "the flakiness signal belongs in the detection pipeline, where a fleet can contain a flake before the build fails"
+  },
+  {
+   "name": "quarantine",
+   "type": "Concept",
+   "quote": "The discipline in the flaky-substrate note is that quarantine and attribution precede the loop"
+  },
+  {
+   "name": "attribution",
+   "type": "Concept",
+   "quote": "The discipline in the flaky-substrate note is that quarantine and attribution precede the loop"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Execution suppression",
+   "relation": "improves_on",
+   "target": "result filtering",
+   "quote": "Execution suppression beats result filtering for flaky tests at fleet scale",
+   "verifier": "supported",
+   "verifier_reason": "Quote says execution suppression \"beats\" result filtering."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Execution suppression",
+   "relation": "uses",
+   "target": "detection pipeline",
+   "quote": "Execution suppression beats result filtering for flaky tests at fleet scale: the flakiness signal belongs in the detection pipeline, where a fleet can contain a flake before the build fails",
+   "verifier": "co_mention",
+   "verifier_reason": "Detection pipeline is mentioned separately; no use relation asserted."
+  },
+  {
+   "source": "quarantine",
+   "relation": "part_of",
+   "target": "attribution",
+   "quote": "The discipline in the flaky-substrate note is that quarantine and attribution precede the loop",
+   "verifier": "co_mention",
+   "verifier_reason": "Quarantine and attribution are mentioned together, not as component/stage."
+  }
+ ]
+}
