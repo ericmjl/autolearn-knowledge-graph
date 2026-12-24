@@ -4703,6 +4703,13 @@
   "publication": "arXiv",
   "date": "2025-03-19"
  },
+ "trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in": {
+  "title": "Trajectory Guard -- A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI",
+  "url": "https://arxiv.org/abs/2601.00516",
+  "authors": "Advani, Laksh",
+  "publication": "arXiv.org",
+  "date": "2026-01-02"
+ },
  "transharness-from-benchmark-overfitting-to-transferable-harness-evolution": {
   "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
   "url": "https://arxiv.org/html/2611.33757v1",
