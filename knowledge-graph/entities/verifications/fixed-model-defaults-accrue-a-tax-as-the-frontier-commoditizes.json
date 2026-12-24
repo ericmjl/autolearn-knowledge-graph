@@ -1,0 +1,62 @@
+{
+ "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1185,
+ "completion_tokens": 1167,
+ "reasoning_tokens": 918,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.6,
+ "completion_tokens_all": 1167,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Fable 5",
+   "relation": "measured_by",
+   "target": "Cost per accepted commit",
+   "verdict": "supported",
+   "reason": "Quote gives Fable 5 a Cost per accepted commit value."
+  },
+  {
+   "id": 1,
+   "source": "Claude Opus 4.8",
+   "relation": "measured_by",
+   "target": "Cost per accepted commit",
+   "verdict": "supported",
+   "reason": "Quote gives Claude Opus 4.8 a Cost per accepted commit value."
+  },
+  {
+   "id": 2,
+   "source": "Router Balance mode",
+   "relation": "measured_by",
+   "target": "Cost per accepted commit",
+   "verdict": "supported",
+   "reason": "Quote gives Router Balance mode a Cost per accepted commit value."
+  },
+  {
+   "id": 3,
+   "source": "Fable 5",
+   "relation": "contrasts_with",
+   "target": "DeepSeek V4 Pro",
+   "verdict": "supported",
+   "reason": "Quote sets Fable 5 against DeepSeek V4 Pro with points and price."
+  },
+  {
+   "id": 4,
+   "source": "Artificial Analysis Intelligence Index v4.1",
+   "relation": "measured_by",
+   "target": "Cost per Task",
+   "verdict": "wrong_type",
+   "reason": "Index re-grades board on Cost per Task; it is not measured by it."
+  },
+  {
+   "id": 5,
+   "source": "Artificial Analysis Intelligence Index v4.1",
+   "relation": "contrasts_with",
+   "target": "IFBench",
+   "verdict": "supported",
+   "reason": "Quote retires IFBench as saturated while re-grading the board."
+  }
+ ]
+}

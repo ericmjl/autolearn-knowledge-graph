@@ -1,0 +1,303 @@
+{
+ "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "1216a33b7dbf5055",
+ "extracted_at": "2026-12-23T22:22:55-05:00",
+ "seconds": 591.8,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 13926,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Cursor",
+   "type": "Organization",
+   "quote": "Cursor Trained a Classifier on 600,000 Requests"
+  },
+  {
+   "name": "classifier",
+   "type": "Method",
+   "quote": "Cursor Trained a Classifier on 600,000 Requests"
+  },
+  {
+   "name": "600,000 requests",
+   "type": "Dataset",
+   "quote": "Cursor Trained a Classifier on 600,000 Requests"
+  },
+  {
+   "name": "manual model-picking",
+   "type": "Concept",
+   "quote": "It Beats Manual Model-Picking by 60%"
+  },
+  {
+   "name": "Cursor Router",
+   "type": "Tool",
+   "quote": "Cursor turned on a request-level classifier (Cursor Router) trained on 600,000 live coding requests"
+  },
+  {
+   "name": "Fable 5",
+   "type": "Tool",
+   "quote": "showed Fable 5 scoring 60 at $3.25/task"
+  },
+  {
+   "name": "Opus 4.8",
+   "type": "Tool",
+   "quote": "Claude Opus 4.8 $7.34"
+  },
+  {
+   "name": "Router Balance mode",
+   "type": "Method",
+   "quote": "Router Balance mode $4.63"
+  },
+  {
+   "name": "Router Intelligence mode",
+   "type": "Method",
+   "quote": "Router Intelligence mode $6.76"
+  },
+  {
+   "name": "Artificial Analysis Intelligence Index v4.1",
+   "type": "Metric",
+   "quote": "Artificial Analysis Intelligence Index v4.1 tracked cost/time/tokens per task for the first time"
+  },
+  {
+   "name": "IFBench",
+   "type": "Dataset",
+   "quote": "retired IFBench as saturated"
+  },
+  {
+   "name": "DeepSeek V4 Pro",
+   "type": "Tool",
+   "quote": "DeepSeek V4 Pro at 44 for $0.04/task"
+  },
+  {
+   "name": "600,000 live coding requests",
+   "type": "Dataset",
+   "quote": "trained on 600,000 live coding requests"
+  },
+  {
+   "name": "request-level classifier",
+   "type": "Method",
+   "quote": "Cursor's request-level classifier reads query, context, task complexity, and domain per request"
+  },
+  {
+   "name": "Router Intelligence",
+   "type": "Tool",
+   "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63."
+  },
+  {
+   "name": "Router Balance",
+   "type": "Tool",
+   "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63."
+  },
+  {
+   "name": "Artificial Analysis Index v4.1",
+   "type": "Dataset",
+   "quote": "Artificial Analysis Index v4.1 re-graded on cost and time."
+  },
+  {
+   "name": "Cost per Task",
+   "type": "Metric",
+   "quote": "Cost per Task, Time per Task, and Tokens per Task became headline metrics for the first time"
+  },
+  {
+   "name": "Cost per accepted commit",
+   "type": "Metric",
+   "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63."
+  },
+  {
+   "name": "static model selection",
+   "type": "Concept",
+   "quote": "Static model selection accumulates a tax."
+  }
+ ],
+ "relations": [
+  {
+   "source": "classifier",
+   "relation": "proposed_by",
+   "target": "Cursor",
+   "quote": "Cursor Trained a Classifier on 600,000 Requests",
+   "verifier": "supported",
+   "verifier_reason": "Cursor trained the classifier, introducing it."
+  },
+  {
+   "source": "classifier",
+   "relation": "uses",
+   "target": "600,000 requests",
+   "quote": "Cursor Trained a Classifier on 600,000 Requests",
+   "verifier": "supported",
+   "verifier_reason": "Classifier was trained on 600,000 requests.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "classifier",
+   "relation": "improves_on",
+   "target": "manual model-picking",
+   "quote": "Cursor Trained a Classifier on 600,000 Requests. It Beats Manual Model-Picking by 60%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it beats manual model-picking by 60%."
+  },
+  {
+   "source": "Cursor",
+   "relation": "uses",
+   "target": "Cursor Router",
+   "quote": "Cursor turned on a request-level classifier (Cursor Router)",
+   "verifier": "supported",
+   "verifier_reason": "Cursor turned on the request-level classifier (Cursor Router).",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Cursor Router",
+   "relation": "uses",
+   "target": "600,000 live coding requests",
+   "quote": "Cursor Router) trained on 600,000 live coding requests",
+   "verifier": "supported",
+   "verifier_reason": "Cursor Router was trained on 600,000 live coding requests.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Fable 5",
+   "relation": "measured_by",
+   "target": "Artificial Analysis Intelligence Index v4.1",
+   "quote": "Artificial Analysis Intelligence Index v4.1 tracked cost/time/tokens per task for the first time, retired IFBench as saturated, and showed Fable 5 scoring 60 at $3.25/task",
+   "verifier": "supported",
+   "verifier_reason": "Index showed Fable 5 scoring 60."
+  },
+  {
+   "source": "DeepSeek V4 Pro",
+   "relation": "measured_by",
+   "target": "Artificial Analysis Intelligence Index v4.1",
+   "quote": "Artificial Analysis Intelligence Index v4.1 tracked cost/time/tokens per task for the first time, retired IFBench as saturated, and showed Fable 5 scoring 60 at $3.25/task versus DeepSeek V4 Pro at 44 for $0.04/task",
+   "verifier": "supported",
+   "verifier_reason": "Index showed DeepSeek V4 Pro at 44."
+  },
+  {
+   "source": "Fable 5",
+   "relation": "contrasts_with",
+   "target": "DeepSeek V4 Pro",
+   "quote": "Fable 5 scoring 60 at $3.25/task versus DeepSeek V4 Pro at 44 for $0.04/task",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets Fable 5 versus DeepSeek V4 Pro."
+  },
+  {
+   "source": "Artificial Analysis Intelligence Index v4.1",
+   "relation": "improves_on",
+   "target": "IFBench",
+   "quote": "Artificial Analysis Intelligence Index v4.1 tracked cost/time/tokens per task for the first time, retired IFBench as saturated",
+   "verifier": "supported",
+   "verifier_reason": "Index retired IFBench as saturated, superseding it."
+  },
+  {
+   "source": "Cursor",
+   "relation": "uses",
+   "target": "request-level classifier",
+   "quote": "Cursor's request-level classifier reads query, context, task complexity, and domain per request",
+   "verifier": "supported",
+   "verifier_reason": "Cursor's request-level classifier is described as reading per request.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Fable 5",
+   "relation": "measured_by",
+   "target": "Cost per Task",
+   "quote": "Cost per Task, Time per Task, and Tokens per Task became headline metrics for the first time; IFBench was retired as saturated. Fable 5 60 at $3.25/task",
+   "verifier": "supported",
+   "verifier_reason": "Fable 5 is scored at $3.25/task under Cost per Task."
+  },
+  {
+   "source": "DeepSeek V4 Pro",
+   "relation": "measured_by",
+   "target": "Cost per Task",
+   "quote": "Cost per Task, Time per Task, and Tokens per Task became headline metrics for the first time; IFBench was retired as saturated. Fable 5 60 at $3.25/task; DeepSeek V4 Pro 44 at $0.04/task.",
+   "verifier": "supported",
+   "verifier_reason": "DeepSeek V4 Pro is scored at $0.04/task."
+  },
+  {
+   "source": "Fable 5",
+   "relation": "measured_by",
+   "target": "Cost per accepted commit",
+   "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63.",
+   "verifier": "supported",
+   "verifier_reason": "Fable 5 is listed at $12.69 cost per accepted commit."
+  },
+  {
+   "source": "Opus 4.8",
+   "relation": "measured_by",
+   "target": "Cost per accepted commit",
+   "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63.",
+   "verifier": "supported",
+   "verifier_reason": "Opus 4.8 is listed at $7.34 cost per accepted commit."
+  },
+  {
+   "source": "Router Intelligence",
+   "relation": "measured_by",
+   "target": "Cost per accepted commit",
+   "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63.",
+   "verifier": "supported",
+   "verifier_reason": "Router Intelligence is listed at $6.76 cost per accepted commit."
+  },
+  {
+   "source": "Router Balance",
+   "relation": "measured_by",
+   "target": "Cost per accepted commit",
+   "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63.",
+   "verifier": "supported",
+   "verifier_reason": "Router Balance is listed at $4.63 cost per accepted commit."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 26,
+  "relations": 22
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Router Balance mode",
+   "relation": "contrasts_with",
+   "target": "Opus 4.8",
+   "quote": "Claude Opus 4.8 $7.34, Router Intelligence mode $6.76, Router Balance mode $4.63",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear in one cost list, no explicit contrast."
+  },
+  {
+   "source": "Artificial Analysis Index v4.1",
+   "relation": "measured_by",
+   "target": "Cost per Task",
+   "quote": "Artificial Analysis Index v4.1 re-graded on cost and time. Cost per Task, Time per Task, and Tokens per Task became headline metrics for the first time",
+   "verifier": "wrong_type",
+   "verifier_reason": "Index is re-graded on cost/time; Cost per Task is a metric it uses."
+  },
+  {
+   "source": "Router Intelligence",
+   "relation": "improves_on",
+   "target": "Opus 4.8",
+   "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63.",
+   "verifier": "co_mention",
+   "verifier_reason": "Values listed, but no explicit improvement claim."
+  },
+  {
+   "source": "Router Balance",
+   "relation": "improves_on",
+   "target": "Opus 4.8",
+   "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63.",
+   "verifier": "co_mention",
+   "verifier_reason": "Values listed, but no explicit improvement claim."
+  },
+  {
+   "source": "Opus 4.8",
+   "relation": "contrasts_with",
+   "target": "Router Balance",
+   "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63.",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear in one list, no explicit contrast."
+  }
+ ]
+}

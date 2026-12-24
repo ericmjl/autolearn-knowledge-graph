@@ -1,0 +1,127 @@
+{
+ "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ca588c0ddffc8524",
+ "extracted_at": "2026-12-23T22:15:11-05:00",
+ "prompt_tokens": 1563,
+ "completion_tokens": 4811,
+ "reasoning_tokens": 3785,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 134.3,
+ "completion_tokens_all": 4811,
+ "entities": [
+  {
+   "name": "Cursor Router",
+   "type": "Tool",
+   "quote": "In the Cursor Router source, a classifier trained on 600,000 live requests reads query, context, task complexity, and domain per request"
+  },
+  {
+   "name": "Fable 5",
+   "type": "Tool",
+   "quote": "showed Fable 5 at 60 points for $3.25 per task against DeepSeek V4 Pro at 44 for $0.04"
+  },
+  {
+   "name": "Claude Opus 4.8",
+   "type": "Tool",
+   "quote": "Claude Opus 4.8 $7.34"
+  },
+  {
+   "name": "DeepSeek V4 Pro",
+   "type": "Tool",
+   "quote": "DeepSeek V4 Pro at 44 for $0.04"
+  },
+  {
+   "name": "Router Balance mode",
+   "type": "Tool",
+   "quote": "Router Balance mode $4.63"
+  },
+  {
+   "name": "Artificial Analysis Intelligence Index v4.1",
+   "type": "Dataset",
+   "quote": "Artificial Analysis Intelligence Index v4.1 re-graded the board on Cost per Task, Time per Task, and Tokens per Task"
+  },
+  {
+   "name": "IFBench",
+   "type": "Dataset",
+   "quote": "retiring IFBench as saturated"
+  },
+  {
+   "name": "Cost per accepted commit",
+   "type": "Metric",
+   "quote": "Cost per accepted commit: Claude Fable 5 $12.69, Claude Opus 4.8 $7.34, Router Intelligence mode $6.76, Router Balance mode $4.63"
+  },
+  {
+   "name": "Cost per Task",
+   "type": "Metric",
+   "quote": "re-graded the board on Cost per Task, Time per Task, and Tokens per Task"
+  },
+  {
+   "name": "fixed model default",
+   "type": "Concept",
+   "quote": "A fixed model default accumulates a tax as the frontier commoditizes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Fable 5",
+   "relation": "measured_by",
+   "target": "Cost per accepted commit",
+   "quote": "Cost per accepted commit: Claude Fable 5 $12.69, Claude Opus 4.8 $7.34, Router Intelligence mode $6.76, Router Balance mode $4.63",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Fable 5 a Cost per accepted commit value."
+  },
+  {
+   "source": "Claude Opus 4.8",
+   "relation": "measured_by",
+   "target": "Cost per accepted commit",
+   "quote": "Cost per accepted commit: Claude Fable 5 $12.69, Claude Opus 4.8 $7.34, Router Intelligence mode $6.76, Router Balance mode $4.63",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Claude Opus 4.8 a Cost per accepted commit value."
+  },
+  {
+   "source": "Router Balance mode",
+   "relation": "measured_by",
+   "target": "Cost per accepted commit",
+   "quote": "Cost per accepted commit: Claude Fable 5 $12.69, Claude Opus 4.8 $7.34, Router Intelligence mode $6.76, Router Balance mode $4.63",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Router Balance mode a Cost per accepted commit value."
+  },
+  {
+   "source": "Fable 5",
+   "relation": "contrasts_with",
+   "target": "DeepSeek V4 Pro",
+   "quote": "showed Fable 5 at 60 points for $3.25 per task against DeepSeek V4 Pro at 44 for $0.04, an 81x price gap for 16 points.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Fable 5 against DeepSeek V4 Pro with points and price."
+  },
+  {
+   "source": "Artificial Analysis Intelligence Index v4.1",
+   "relation": "contrasts_with",
+   "target": "IFBench",
+   "quote": "Artificial Analysis Intelligence Index v4.1 re-graded the board on Cost per Task, Time per Task, and Tokens per Task, retiring IFBench as saturated",
+   "verifier": "supported",
+   "verifier_reason": "Quote retires IFBench as saturated while re-grading the board."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Artificial Analysis Intelligence Index v4.1",
+   "relation": "measured_by",
+   "target": "Cost per Task",
+   "quote": "Artificial Analysis Intelligence Index v4.1 re-graded the board on Cost per Task, Time per Task, and Tokens per Task",
+   "verifier": "wrong_type",
+   "verifier_reason": "Index re-grades board on Cost per Task; it is not measured by it."
+  }
+ ]
+}

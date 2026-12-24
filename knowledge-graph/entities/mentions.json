@@ -25875,6 +25875,96 @@
   "how": "alias"
  },
  {
+  "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+  "kind": "evergreen",
+  "surface": "Cursor Router",
+  "type": "Tool",
+  "quote": "In the Cursor Router source, a classifier trained on 600,000 live requests reads query, context, task complexity, and domain per request",
+  "id": "cursor-router",
+  "how": "new"
+ },
+ {
+  "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+  "kind": "evergreen",
+  "surface": "Fable 5",
+  "type": "Tool",
+  "quote": "showed Fable 5 at 60 points for $3.25 per task against DeepSeek V4 Pro at 44 for $0.04",
+  "id": "fable-5",
+  "how": "alias"
+ },
+ {
+  "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+  "kind": "evergreen",
+  "surface": "Claude Opus 4.8",
+  "type": "Tool",
+  "quote": "Claude Opus 4.8 $7.34",
+  "id": "claude-opus-4-8",
+  "how": "alias"
+ },
+ {
+  "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+  "kind": "evergreen",
+  "surface": "DeepSeek V4 Pro",
+  "type": "Tool",
+  "quote": "DeepSeek V4 Pro at 44 for $0.04",
+  "id": "deepseek-v4-pro",
+  "how": "alias"
+ },
+ {
+  "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+  "kind": "evergreen",
+  "surface": "Router Balance mode",
+  "type": "Tool",
+  "quote": "Router Balance mode $4.63",
+  "id": "router-balance-mode",
+  "how": "new"
+ },
+ {
+  "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+  "kind": "evergreen",
+  "surface": "Artificial Analysis Intelligence Index v4.1",
+  "type": "Dataset",
+  "quote": "Artificial Analysis Intelligence Index v4.1 re-graded the board on Cost per Task, Time per Task, and Tokens per Task",
+  "id": "artificial-analysis-intelligence-index-v4.1",
+  "how": "new"
+ },
+ {
+  "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+  "kind": "evergreen",
+  "surface": "IFBench",
+  "type": "Dataset",
+  "quote": "retiring IFBench as saturated",
+  "id": "ifbench",
+  "how": "new"
+ },
+ {
+  "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+  "kind": "evergreen",
+  "surface": "Cost per accepted commit",
+  "type": "Metric",
+  "quote": "Cost per accepted commit: Claude Fable 5 $12.69, Claude Opus 4.8 $7.34, Router Intelligence mode $6.76, Router Balance mode $4.63",
+  "id": "cost-per-accepted-commit",
+  "how": "new"
+ },
+ {
+  "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+  "kind": "evergreen",
+  "surface": "Cost per Task",
+  "type": "Metric",
+  "quote": "re-graded the board on Cost per Task, Time per Task, and Tokens per Task",
+  "id": "cost-per-task",
+  "how": "alias"
+ },
+ {
+  "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+  "kind": "evergreen",
+  "surface": "fixed model default",
+  "type": "Concept",
+  "quote": "A fixed model default accumulates a tax as the frontier commoditizes",
+  "id": "fixed-model-default",
+  "how": "new"
+ },
+ {
   "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
   "kind": "evergreen",
   "surface": "Claude Code",
@@ -25953,7 +26043,7 @@
   "type": "Concept",
   "quote": "A stochastic eval suite earns a merge verdict only when it is gated on measured pass rates and baseline deltas, not on a single green run.",
   "id": "stochastic-eval-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
@@ -25971,7 +26061,7 @@
   "type": "Concept",
   "quote": "not on a single green run",
   "id": "single-green-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
@@ -25980,7 +26070,7 @@
   "type": "Method",
   "quote": "prefers majority or rate over best-of-N",
   "id": "majority-or-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
@@ -25998,7 +26088,7 @@
   "type": "Organization",
   "quote": "with QA/Quality Engineering owning flake detection, quarantine, and the promotion path back into the gate",
   "id": "qa-quality-engineering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
@@ -26007,7 +26097,7 @@
   "type": "Concept",
   "quote": "never assertion failures on the same commit without an explicit flake counter",
   "id": "flake-counter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
@@ -26016,7 +26106,7 @@
   "type": "Method",
   "quote": "Unstable cases move to a nightly soak for a rubric fix rather than blocking merges at random",
   "id": "nightly-soak",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
@@ -26043,7 +26133,7 @@
   "type": "Concept",
   "quote": "This is the flake-side complement to paired trials and evidence binding.",
   "id": "evidence-binding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest",
@@ -58839,6 +58929,186 @@
   "type": "Tool",
   "quote": "Muse Wonder costs 20% more than the arm B baseline",
   "id": "muse-wonder",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "Cursor",
+  "type": "Organization",
+  "quote": "Cursor Trained a Classifier on 600,000 Requests",
+  "id": "cursor",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "classifier",
+  "type": "Method",
+  "quote": "Cursor Trained a Classifier on 600,000 Requests",
+  "id": "classifiers",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "600,000 requests",
+  "type": "Dataset",
+  "quote": "Cursor Trained a Classifier on 600,000 Requests",
+  "id": "600-000-requests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "manual model-picking",
+  "type": "Concept",
+  "quote": "It Beats Manual Model-Picking by 60%",
+  "id": "manual-model-picking",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "Cursor Router",
+  "type": "Tool",
+  "quote": "Cursor turned on a request-level classifier (Cursor Router) trained on 600,000 live coding requests",
+  "id": "cursor-router",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "Fable 5",
+  "type": "Tool",
+  "quote": "showed Fable 5 scoring 60 at $3.25/task",
+  "id": "fable-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "Opus 4.8",
+  "type": "Tool",
+  "quote": "Claude Opus 4.8 $7.34",
+  "id": "opus-4.8",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "Router Balance mode",
+  "type": "Method",
+  "quote": "Router Balance mode $4.63",
+  "id": "router-balance-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "Router Intelligence mode",
+  "type": "Method",
+  "quote": "Router Intelligence mode $6.76",
+  "id": "router-intelligence-mode",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "Artificial Analysis Intelligence Index v4.1",
+  "type": "Metric",
+  "quote": "Artificial Analysis Intelligence Index v4.1 tracked cost/time/tokens per task for the first time",
+  "id": "artificial-analysis-intelligence-index-v4.1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "IFBench",
+  "type": "Dataset",
+  "quote": "retired IFBench as saturated",
+  "id": "ifbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "DeepSeek V4 Pro",
+  "type": "Tool",
+  "quote": "DeepSeek V4 Pro at 44 for $0.04/task",
+  "id": "deepseek-v4-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "600,000 live coding requests",
+  "type": "Dataset",
+  "quote": "trained on 600,000 live coding requests",
+  "id": "600-000-live-coding-requests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "request-level classifier",
+  "type": "Method",
+  "quote": "Cursor's request-level classifier reads query, context, task complexity, and domain per request",
+  "id": "request-level-classifier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "Router Intelligence",
+  "type": "Tool",
+  "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63.",
+  "id": "router-intelligence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "Router Balance",
+  "type": "Tool",
+  "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63.",
+  "id": "router-balance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "Artificial Analysis Index v4.1",
+  "type": "Dataset",
+  "quote": "Artificial Analysis Index v4.1 re-graded on cost and time.",
+  "id": "artificial-analysis-index-v4.1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "Cost per Task",
+  "type": "Metric",
+  "quote": "Cost per Task, Time per Task, and Tokens per Task became headline metrics for the first time",
+  "id": "cost-per-task",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "Cost per accepted commit",
+  "type": "Metric",
+  "quote": "Cost per accepted commit: Fable 5 $12.69, Opus 4.8 $7.34, Router Intelligence $6.76, Router Balance $4.63.",
+  "id": "cost-per-accepted-commit",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+  "kind": "source-note",
+  "surface": "static model selection",
+  "type": "Concept",
+  "quote": "Static model selection accumulates a tax.",
+  "id": "static-model-selection",
   "how": "alias"
  },
  {
@@ -116349,7 +116619,7 @@
   "type": "Concept",
   "quote": "**Single-run pass/fail is the wrong gate.**",
   "id": "single-run-pass-fail",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
@@ -116376,7 +116646,7 @@
   "type": "Concept",
   "quote": "Absolute thresholds create flaky gates; baseline deltas create answerable questions.",
   "id": "absolute-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
@@ -116394,7 +116664,7 @@
   "type": "Concept",
   "quote": "Split invariants from stochastic cases.",
   "id": "stochastic-cases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
@@ -116412,7 +116682,7 @@
   "type": "Concept",
   "quote": "**Flake budget with ownership.**",
   "id": "flake-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
@@ -116421,7 +116691,7 @@
   "type": "Metric",
   "quote": "Merge gate requires a stochastic suite flake rate below an agreed ceiling",
   "id": "flake-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
@@ -116448,7 +116718,7 @@
   "type": "Concept",
   "quote": "a tolerance informed by the measured noise band",
   "id": "noise-band",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",

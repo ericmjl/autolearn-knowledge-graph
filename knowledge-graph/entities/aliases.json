@@ -57826,6 +57826,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "cursor-router": {
+   "name": "Cursor Router",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "router-balance-mode": {
+   "name": "Router Balance mode",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "artificial-analysis-intelligence-index-v4.1": {
+   "name": "Artificial Analysis Intelligence Index v4.1",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ifbench": {
+   "name": "IFBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-per-accepted-commit": {
+   "name": "Cost per accepted commit",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-model-default": {
+   "name": "fixed model default",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "600-000-requests": {
+   "name": "600,000 requests",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "manual-model-picking": {
+   "name": "manual model-picking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "router-intelligence-mode": {
+   "name": "Router Intelligence mode",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "600-000-live-coding-requests": {
+   "name": "600,000 live coding requests",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "request-level-classifier": {
+   "name": "request-level classifier",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "router-intelligence": {
+   "name": "Router Intelligence",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "router-balance": {
+   "name": "Router Balance",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "artificial-analysis-index-v4.1": {
+   "name": "Artificial Analysis Index v4.1",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -88431,6 +88515,76 @@
    "string": 0.818,
    "cosine": 0.735,
    "note": "notes-on-your-agent-eval-suite-is-a-coin-flip-treat-it-like-one",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Cursor Router",
+   "b": "Cursor Pro",
+   "b_id": "cursor-pro",
+   "string": 0.783,
+   "cosine": 0.821,
+   "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "IFBench",
+   "b": "ITBench",
+   "b_id": "itbench",
+   "string": 0.857,
+   "cosine": 0.814,
+   "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Cost per accepted commit",
+   "b": "cost per accepted unit",
+   "b_id": "cost-per-accepted-unit",
+   "string": 0.87,
+   "cosine": 0.819,
+   "note": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "request-level classifier",
+   "b": "request-level safeguards",
+   "b_id": "request-level-safeguards",
+   "string": 0.766,
+   "cosine": 0.772,
+   "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Router Intelligence",
+   "b": "Router Intelligence mode",
+   "b_id": "router-intelligence-mode",
+   "string": 0.884,
+   "cosine": 0.892,
+   "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Router Balance",
+   "b": "Router Balance mode",
+   "b_id": "router-balance-mode",
+   "string": 0.848,
+   "cosine": 0.903,
+   "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Artificial Analysis Index v4.1",
+   "b": "Artificial Analysis Intelligence Index v4.1",
+   "b_id": "artificial-analysis-intelligence-index-v4.1",
+   "string": 0.822,
+   "cosine": 0.948,
+   "note": "notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
