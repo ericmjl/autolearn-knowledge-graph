@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 987,
+ "completion_tokens": 844,
+ "reasoning_tokens": 652,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.6,
+ "completion_tokens_all": 844,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Taliyo Technologies",
+   "relation": "uses",
+   "target": "automated loop",
+   "verdict": "co_mention",
+   "reason": "Quote describes an automated loop but does not say Taliyo uses it."
+  },
+  {
+   "id": 1,
+   "source": "automated loop",
+   "relation": "uses",
+   "target": "Golden datasets",
+   "verdict": "supported",
+   "reason": "Loop runs versioned golden datasets nightly."
+  },
+  {
+   "id": 2,
+   "source": "automated loop",
+   "relation": "uses",
+   "target": "drift detector",
+   "verdict": "supported",
+   "reason": "Loop streams results to a drift detector."
+  },
+  {
+   "id": 3,
+   "source": "drift detector",
+   "relation": "measured_by",
+   "target": "PSI",
+   "verdict": "wrong_type",
+   "reason": "PSI is listed as a drift-detector metric, not a benchmark."
+  },
+  {
+   "id": 4,
+   "source": "blue-green deployment",
+   "relation": "uses",
+   "target": "Guardian",
+   "verdict": "supported",
+   "reason": "Blue-green deployment uses Guardian to auto-promote."
+  }
+ ]
+}

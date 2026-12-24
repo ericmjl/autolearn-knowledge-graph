@@ -1,0 +1,156 @@
+{
+ "note": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "793074dc26f951c0",
+ "extracted_at": "2026-12-24T15:19:13-05:00",
+ "prompt_tokens": 1643,
+ "completion_tokens": 6375,
+ "reasoning_tokens": 5357,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 195.2,
+ "completion_tokens_all": 6375,
+ "entities": [
+  {
+   "name": "nightly loop",
+   "type": "Method",
+   "quote": "the nightly loop attaches a clock and an action to the fingerprints"
+  },
+  {
+   "name": "production drift",
+   "type": "Concept",
+   "quote": "Nightly automated eval with explicit drift thresholds catches production drift in hours, not the two-week manual lag."
+  },
+  {
+   "name": "golden datasets",
+   "type": "Dataset",
+   "quote": "versioned golden datasets refresh from production weekly"
+  },
+  {
+   "name": "eval runner",
+   "type": "Method",
+   "quote": "a parallel eval runner re-scores the current model against them"
+  },
+  {
+   "name": "drift detector",
+   "type": "Method",
+   "quote": "the drift detector applies PSI, KL, embedding-shift, accuracy-delta, and hallucination-rate thresholds"
+  },
+  {
+   "name": "PSI",
+   "type": "Metric",
+   "quote": "PSI >0.1 warn and >0.25 critical"
+  },
+  {
+   "name": "KL",
+   "type": "Metric",
+   "quote": "KL >0.05 and >0.1"
+  },
+  {
+   "name": "accuracy-delta",
+   "type": "Metric",
+   "quote": "the drift detector applies PSI, KL, embedding-shift, accuracy-delta, and hallucination-rate thresholds"
+  },
+  {
+   "name": "hallucination-rate",
+   "type": "Metric",
+   "quote": "the drift detector applies PSI, KL, embedding-shift, accuracy-delta, and hallucination-rate thresholds"
+  },
+  {
+   "name": "fingerprints",
+   "type": "Method",
+   "quote": "the nightly loop attaches a clock and an action to the fingerprints"
+  },
+  {
+   "name": "auto-remediation tier",
+   "type": "Method",
+   "quote": "an auto-remediation tier (auto-retrain, model rollback, 30-minute auto-swap on MCP-compatible models)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "eval runner",
+   "relation": "uses",
+   "target": "golden datasets",
+   "quote": "versioned golden datasets refresh from production weekly, a parallel eval runner re-scores the current model against them",
+   "verifier": "supported",
+   "verifier_reason": "Eval runner re-scores the current model against the golden datasets.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "nightly loop",
+   "relation": "uses",
+   "target": "fingerprints",
+   "quote": "the nightly loop attaches a clock and an action to the fingerprints",
+   "verifier": "supported",
+   "verifier_reason": "Nightly loop attaches a clock and an action to the fingerprints.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "MCP",
+    "type": "Tool",
+    "quote": "30-minute auto-swap on MCP-compatible models"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "auto-remediation tier",
+    "relation": "uses",
+    "target": "MCP",
+    "quote": "an auto-remediation tier (auto-retrain, model rollback, 30-minute auto-swap on MCP-compatible models)"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "drift detector",
+   "relation": "measured_by",
+   "target": "PSI",
+   "quote": "the drift detector applies PSI, KL, embedding-shift, accuracy-delta, and hallucination-rate thresholds",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says detector applies PSI thresholds; it uses PSI, not is measured by it."
+  },
+  {
+   "source": "drift detector",
+   "relation": "measured_by",
+   "target": "KL",
+   "quote": "the drift detector applies PSI, KL, embedding-shift, accuracy-delta, and hallucination-rate thresholds",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says detector applies KL thresholds; it uses KL, not is measured by it."
+  },
+  {
+   "source": "drift detector",
+   "relation": "measured_by",
+   "target": "accuracy-delta",
+   "quote": "the drift detector applies PSI, KL, embedding-shift, accuracy-delta, and hallucination-rate thresholds",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says detector applies accuracy-delta thresholds; it uses it, not measured by it."
+  },
+  {
+   "source": "drift detector",
+   "relation": "measured_by",
+   "target": "hallucination-rate",
+   "quote": "the drift detector applies PSI, KL, embedding-shift, accuracy-delta, and hallucination-rate thresholds",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says detector applies hallucination-rate thresholds; it uses it, not measured by it."
+  }
+ ]
+}

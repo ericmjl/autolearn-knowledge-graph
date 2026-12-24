@@ -27185,7 +27185,9 @@
   "p95-latency": {
    "name": "p95 latency",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "latency P95"
+   ],
    "status": "auto"
   },
   "per-slice-agreement": {
@@ -54588,7 +54590,9 @@
   "hallucination-rate": {
    "name": "Hallucination rate",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "hallucination-rate"
+   ],
    "status": "auto"
   },
   "selfcheck+atomicfact": {
@@ -59024,6 +59028,74 @@
   "systematic-transcript-analysis": {
    "name": "systematic transcript analysis",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nightly-loop": {
+   "name": "nightly loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-drift": {
+   "name": "production drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-runner": {
+   "name": "eval runner",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kl": {
+   "name": "KL",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "accuracy-delta": {
+   "name": "accuracy-delta",
+   "type": "Metric",
+   "aliases": [
+    "accuracy delta"
+   ],
+   "status": "auto"
+  },
+  "auto-remediation-tier": {
+   "name": "auto-remediation tier",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "taliyo-technologies": {
+   "name": "Taliyo Technologies",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "continuous-eval-drift-detection-2026": {
+   "name": "Continuous Eval & Drift Detection 2026",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-loop": {
+   "name": "automated loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blue-green-deployment": {
+   "name": "blue-green deployment",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "guardian": {
+   "name": "Guardian",
+   "type": "Tool",
    "aliases": [],
    "status": "auto"
   }
@@ -90381,6 +90453,36 @@
    "string": 0.833,
    "cosine": 0.918,
    "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "nightly loop",
+   "b": "nightly job",
+   "b_id": "nightly-job",
+   "string": 0.783,
+   "cosine": 0.773,
+   "note": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "production drift",
+   "b": "product drift",
+   "b_id": "product-drift",
+   "string": 0.897,
+   "cosine": 0.881,
+   "note": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "automated loop",
+   "b": "automated methods",
+   "b_id": "automated-methods",
+   "string": 0.783,
+   "cosine": 0.836,
+   "note": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

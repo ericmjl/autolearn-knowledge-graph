@@ -1,0 +1,62 @@
+{
+ "note": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1057,
+ "completion_tokens": 1073,
+ "reasoning_tokens": 801,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.1,
+ "completion_tokens_all": 1073,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "drift detector",
+   "relation": "measured_by",
+   "target": "PSI",
+   "verdict": "wrong_type",
+   "reason": "Quote says detector applies PSI thresholds; it uses PSI, not is measured by it."
+  },
+  {
+   "id": 1,
+   "source": "drift detector",
+   "relation": "measured_by",
+   "target": "KL",
+   "verdict": "wrong_type",
+   "reason": "Quote says detector applies KL thresholds; it uses KL, not is measured by it."
+  },
+  {
+   "id": 2,
+   "source": "drift detector",
+   "relation": "measured_by",
+   "target": "accuracy-delta",
+   "verdict": "wrong_type",
+   "reason": "Quote says detector applies accuracy-delta thresholds; it uses it, not measured by it."
+  },
+  {
+   "id": 3,
+   "source": "drift detector",
+   "relation": "measured_by",
+   "target": "hallucination-rate",
+   "verdict": "wrong_type",
+   "reason": "Quote says detector applies hallucination-rate thresholds; it uses it, not measured by it."
+  },
+  {
+   "id": 4,
+   "source": "eval runner",
+   "relation": "uses",
+   "target": "golden datasets",
+   "verdict": "supported",
+   "reason": "Eval runner re-scores the current model against the golden datasets."
+  },
+  {
+   "id": 5,
+   "source": "nightly loop",
+   "relation": "uses",
+   "target": "fingerprints",
+   "verdict": "supported",
+   "reason": "Nightly loop attaches a clock and an action to the fingerprints."
+  }
+ ]
+}
