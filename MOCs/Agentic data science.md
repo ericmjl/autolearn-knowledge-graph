@@ -39,6 +39,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-append-only-merkle-trees-for-agent-audit-trails|append-only merkle trees for agent audit trails]]
 - [[notes-on-your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea|Your LLM Got Quietly Dumber Last Week. Your Dashboards Have No Idea.]]
 - [[notes-on-ai-agent-regression-testing-catch-llm-drift-with-baselines|AI Agent Regression Testing: Catch LLM Drift with Baselines]]
+- [[notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation|Models Recall What They Violate: Constraint Adherence in Multi-Turn LLM Ideation]]
 
 ## Notes
 

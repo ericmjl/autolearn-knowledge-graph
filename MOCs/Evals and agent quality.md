@@ -720,6 +720,7 @@
 - [[blessed-baselines-and-behavior-diffs-catch-agent-drift-in-ci|Blessed baselines and behavior diffs catch agent drift in CI]]
 - [[drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate|Drift detection turns launch-day judge honesty into a continuous statistical gate]]
 - [[flake-budgets-and-variance-gates-keep-the-merge-gate-honest|Flake budgets and variance gates keep the merge gate honest]]
+- [[restatement-hides-drift-score-constraint-adherence-across-turns|Restatement hides drift; score constraint adherence across turns]]
 
 ## Open questions
 

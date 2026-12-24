@@ -192,6 +192,7 @@
 - [[notes-on-stop-letting-the-llm-drive-the-deterministic-orchestration-pattern-that-made-our-ai|Stop Letting the LLM Drive: The Deterministic Orchestration Pattern That Made Our AI Workflow 100x Cheaper and 27% Faster]]
 - [[notes-on-linear-probes-add-nothing-over-string-matching-for-reward-hacking-detection|Linear probes add nothing over string matching for reward hacking detection]]
 - [[notes-on-cursor-trained-a-classifier-on-600-000-requests-it-beats-manual-model-picking-by-60|Cursor Trained a Classifier on 600,000 Requests. It Beats Manual Model-Picking by 60%.]]
+- [[notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation|Models Recall What They Violate: Constraint Adherence in Multi-Turn LLM Ideation]]
 
 ## Notes
 
@@ -388,6 +389,7 @@
 - [[deterministic-orchestration-beats-agentic-loops-for-bounded-workflows|Deterministic orchestration beats agentic loops for bounded workflows]]
 - [[cheap-output-checks-match-internal-probes-on-verifiable-rewards|Cheap output checks match internal probes on verifiable rewards]]
 - [[drift-detection-turns-launch-day-judge-honesty-into-a-continuous-statistical-gate|Drift detection turns launch-day judge honesty into a continuous statistical gate]]
+- [[restatement-hides-drift-score-constraint-adherence-across-turns|Restatement hides drift; score constraint adherence across turns]]
 
 ## Open questions
 

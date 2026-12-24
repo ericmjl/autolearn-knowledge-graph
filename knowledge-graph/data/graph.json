@@ -41732,6 +41732,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes.md"
+    },
+    {
+      "id": "raw-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+      "type": "RawArticle",
+      "label": "Models Recall What They Violate: Constraint Adherence in Multi-Turn LLM Ideation",
+      "title": "Models Recall What They Violate: Constraint Adherence in Multi-Turn LLM Ideation",
+      "url": "https://arxiv.org/html/2604.28031v1",
+      "hash_sha256": "15111f661ceacca2",
+      "fetched_at": "2026-12-24T04:02:32Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation.md",
+      "created_at": "2026-12-24T04:16:05Z"
+    },
+    {
+      "id": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+      "type": "SourceNote",
+      "label": "Notes on: Models Recall What They Violate: Constraint Adherence in Multi-Turn LLM Ideation",
+      "title": "Notes on: Models Recall What They Violate: Constraint Adherence in Multi-Turn LLM Ideation",
+      "raw": "models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+      "url": "https://arxiv.org/html/2604.28031v1",
+      "created_at": "2026-12-24T04:03:25Z",
+      "updated_at": "2026-12-24T04:03:25Z",
+      "path": "source-notes/notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation.md"
+    },
+    {
+      "id": "restatement-hides-drift-score-constraint-adherence-across-turns",
+      "type": "EvergreenNote",
+      "label": "Restatement hides drift; score constraint adherence across turns",
+      "title": "Restatement hides drift; score constraint adherence across turns",
+      "slug": "restatement-hides-drift-score-constraint-adherence-across-turns",
+      "inputs": [
+        "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+        "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2604.28031v1",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-24T04:12:18Z",
+      "updated_at": "2026-12-24T04:12:18Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/restatement-hides-drift-score-constraint-adherence-across-turns.md"
     }
   ],
   "edges": [
@@ -63949,6 +63996,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -66152,6 +66206,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire",
       "target": "raw-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation",
+      "target": "raw-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation"
     },
     {
       "type": "SUMMARIZES",
@@ -74997,6 +75056,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "restatement-hides-drift-score-constraint-adherence-across-turns",
+      "target": "notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "restatement-hides-drift-score-constraint-adherence-across-turns",
+      "target": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "retention-degrades-as-the-supplied-harness-grows",
       "target": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness"
     },
@@ -77355,13 +77424,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
