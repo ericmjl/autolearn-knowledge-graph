@@ -3086,6 +3086,13 @@
   "publication": "Goodfire",
   "date": "2026-09-17"
  },
+ "models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation": {
+  "title": "Models Recall What They Violate: Constraint Adherence in Multi-Turn LLM Ideation",
+  "url": "https://arxiv.org/html/2604.28031v1",
+  "authors": "Garvin Kruthof Affiliation Technical University",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "monitor-for-prompt-drift-ai-evaluation-monitoring": {
   "title": "Monitor for Prompt Drift — AI Evaluation & Monitoring",
   "url": "https://www.shiftquality.com/post/tutorial-6-monitor-for-prompt-drift",
