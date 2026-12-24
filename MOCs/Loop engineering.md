@@ -397,6 +397,7 @@
 - [[multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers|Multi-turn tasks hide a silent reliability gap behind clean answers]]
 - [[a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides|A 7-run MAD baseline on duration and size catches silent drift that exit 0 hides]]
 - [[benchmark-design-moves-the-measured-reward-hack-rate|Benchmark design moves the measured reward-hack rate]]
+- [[nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks|Nightly eval with explicit thresholds catches drift in hours, not weeks]]
 
 ## Open questions
 

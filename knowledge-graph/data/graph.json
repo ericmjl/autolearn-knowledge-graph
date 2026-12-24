@@ -42538,6 +42538,72 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/the-solution-variant-is-a-harness-check-not-just-a-task-check.md"
+    },
+    {
+      "id": "loop-runs",
+      "type": "Concept",
+      "label": "Loop Runs",
+      "created_at": "2026-12-24T20:13:58.076250Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+        "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+        "notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon",
+        "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
+        "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+        "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+        "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+        "pinning-in-context-constraints-is-necessary-but-not-sufficient"
+      ]
+    },
+    {
+      "id": "raw-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
+      "type": "RawArticle",
+      "label": "Continuous Eval & Drift Detection 2026: Nightly Regression for Production Agents | Taliyo",
+      "title": "Continuous Eval & Drift Detection 2026: Nightly Regression for Production Agents | Taliyo",
+      "url": "https://taliyotechnologies.com/blog/continuous-eval-drift-detection-2026-nightly-regression-for-production-agents",
+      "hash_sha256": "dd2f38ae6a8fa599",
+      "fetched_at": "2026-12-24T20:01:43Z",
+      "fetch_status": "ok",
+      "domain": "taliyotechnologies.com",
+      "path": "raw/continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo.md",
+      "created_at": "2026-12-24T20:13:58Z"
+    },
+    {
+      "id": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
+      "type": "SourceNote",
+      "label": "Notes on: Continuous Eval & Drift Detection 2026: Nightly Regression for Production Agents | Taliyo",
+      "title": "Notes on: Continuous Eval & Drift Detection 2026: Nightly Regression for Production Agents | Taliyo",
+      "raw": "continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
+      "url": "https://taliyotechnologies.com/blog/continuous-eval-drift-detection-2026-nightly-regression-for-production-agents",
+      "created_at": "2026-12-24T20:02:21Z",
+      "updated_at": "2026-12-24T20:02:21Z",
+      "path": "source-notes/notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo.md"
+    },
+    {
+      "id": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+      "type": "EvergreenNote",
+      "label": "Nightly eval with explicit thresholds catches drift in hours, not weeks",
+      "title": "Nightly eval with explicit thresholds catches drift in hours, not weeks",
+      "slug": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+      "inputs": [
+        "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
+        "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it"
+      ],
+      "provenance_urls": [
+        "https://taliyotechnologies.com/blog/continuous-eval-drift-detection-2026-nightly-regression-for-production-agents",
+        "https://dev.to/aiwithmohit/your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do-4cg2",
+        "https://github.blog/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-24T20:10:14Z",
+      "updated_at": "2026-12-24T20:10:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks.md"
     }
   ],
   "edges": [
@@ -65929,6 +65995,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
+      "target": "raw-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
       "target": "raw-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring"
     },
@@ -74929,6 +75000,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+      "target": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+      "target": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "nine-correlated-judges-carry-about-two-votes-of-information",
       "target": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels"
     },
@@ -78674,6 +78755,83 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-eval-set-is-rotting-build-a-failure-mining-loop-for-google-adk",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "failure-mining-converts-observed-agent-failures-into-owned-regression-cases",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
