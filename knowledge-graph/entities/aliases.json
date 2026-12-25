@@ -60188,6 +60188,66 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "tmas": {
+   "name": "TMAS",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3-30b-a3b-thinking-2507": {
+   "name": "Qwen3-30B-A3B-Thinking-2507",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "imo-answerbench-50": {
+   "name": "IMO-AnswerBench-50",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hybrid-rl": {
+   "name": "Hybrid-RL",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "experience-bank": {
+   "name": "experience bank",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "guideline-bank": {
+   "name": "guideline bank",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "test-time-compute": {
+   "name": "test-time compute",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3-4b-thinking-2507": {
+   "name": "Qwen3-4B-Thinking-2507",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hle-math-100": {
+   "name": "HLE-Math-100",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hybrid-reward-rl-scheme": {
+   "name": "hybrid reward RL scheme",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -92423,6 +92483,46 @@
    "string": 0.75,
    "cosine": 0.639,
    "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "TMAS",
+   "b": "MAS",
+   "b_id": "mas",
+   "string": 0.857,
+   "cosine": 0.793,
+   "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3-30B-A3B-Thinking-2507",
+   "b": "Qwen3-235B-A22B-Thinking-2507",
+   "b_id": "qwen3-235b-a22b-thinking-2507",
+   "string": 0.893,
+   "cosine": 0.947,
+   "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Hybrid-RL",
+   "b": "hybrids",
+   "b_id": "hybrids",
+   "string": 0.8,
+   "cosine": 0.737,
+   "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3-4B-Thinking-2507",
+   "b": "Qwen3-30B-A3B-Thinking-2507",
+   "b_id": "qwen3-30b-a3b-thinking-2507",
+   "string": 0.857,
+   "cosine": 0.946,
+   "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

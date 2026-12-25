@@ -1,0 +1,176 @@
+{
+ "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "66a35883eebdf53c",
+ "extracted_at": "2026-12-25T04:18:05-05:00",
+ "prompt_tokens": 1796,
+ "completion_tokens": 5686,
+ "reasoning_tokens": 4213,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 163.0,
+ "completion_tokens_all": 5686,
+ "entities": [
+  {
+   "name": "TMAS",
+   "type": "Method",
+   "quote": "TMAS scales test-time compute by organizing multi-agent inference as a collaborative process across agents, trajectories, and iterations."
+  },
+  {
+   "name": "Qwen3-30B-A3B-Thinking-2507",
+   "type": "Tool",
+   "quote": "On IMO-AnswerBench, Qwen3-30B-A3B-Thinking-2507 improves from 64.9 to 77.2 Pass@1"
+  },
+  {
+   "name": "Qwen3-4B-Thinking-2507",
+   "type": "Tool",
+   "quote": "With Qwen3-4B-Thinking-2507 and Hybrid-RL, the gap to the 30B model narrows from 23.44 to 9.62 points"
+  },
+  {
+   "name": "IMO-AnswerBench",
+   "type": "Dataset",
+   "quote": "On IMO-AnswerBench, Qwen3-30B-A3B-Thinking-2507 improves from 64.9 to 77.2 Pass@1"
+  },
+  {
+   "name": "HLE-Math-100",
+   "type": "Dataset",
+   "quote": "At iteration 19 with Qwen3-30B-Thinking-2507, TMAS reaches 40.50 on IMO-AnswerBench-50 and 35.38 on HLE-Math-100"
+  },
+  {
+   "name": "Pass@1",
+   "type": "Metric",
+   "quote": "TMAS lifts Pass@1 on the full benchmark."
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "Training uses GRPO with standard correctness reward, an experience utilization reward"
+  },
+  {
+   "name": "Hybrid-RL",
+   "type": "Method",
+   "quote": "With Qwen3-4B-Thinking-2507 and Hybrid-RL, the gap to the 30B model narrows from 23.44 to 9.62 points"
+  },
+  {
+   "name": "experience bank",
+   "type": "Concept",
+   "quote": "The experience bank stores low-level trajectory-specific signals (verified intermediate conclusions, concrete problem-solving skills, verifier-identified errors)"
+  },
+  {
+   "name": "guideline bank",
+   "type": "Concept",
+   "quote": "while the guideline bank stores high-level strategic memory (global directions, structural insights, previously explored strategies)"
+  },
+  {
+   "name": "hybrid reward RL scheme",
+   "type": "Method",
+   "quote": "TMAS pairs the framework with a three-part hybrid reward RL scheme."
+  }
+ ],
+ "relations": [
+  {
+   "source": "TMAS",
+   "relation": "uses",
+   "target": "GRPO",
+   "quote": "TMAS pairs the framework with a three-part hybrid reward RL scheme. Training uses GRPO with standard correctness reward",
+   "verifier": "supported",
+   "verifier_reason": "Quote states training uses GRPO.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TMAS",
+   "relation": "uses",
+   "target": "experience bank",
+   "quote": "TMAS keeps two distinct memory banks with different granularity. The experience bank stores low-level trajectory-specific signals",
+   "verifier": "supported",
+   "verifier_reason": "TMAS keeps the experience bank as one of two memory banks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TMAS",
+   "relation": "evaluated_on",
+   "target": "IMO-AnswerBench",
+   "quote": "TMAS lifts Pass@1 on the full benchmark. On full IMO-AnswerBench, Qwen3-30B-A3B-Thinking-2507 improves from 64.9% to 77.2%",
+   "verifier": "supported",
+   "verifier_reason": "TMAS lifts Pass@1 on full IMO-AnswerBench."
+  },
+  {
+   "source": "TMAS",
+   "relation": "evaluated_on",
+   "target": "HLE-Math-100",
+   "quote": "At iteration 19 with Qwen3-30B-Thinking-2507, TMAS reaches 40.50 on IMO-AnswerBench-50 and 35.38 on HLE-Math-100",
+   "verifier": "supported",
+   "verifier_reason": "TMAS reaches 35.38 on HLE-Math-100."
+  },
+  {
+   "source": "Qwen3-30B-A3B-Thinking-2507",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "On IMO-AnswerBench, Qwen3-30B-A3B-Thinking-2507 improves from 64.9 to 77.2 Pass@1",
+   "verifier": "supported",
+   "verifier_reason": "Model improves from 64.9 to 77.2 Pass@1."
+  },
+  {
+   "source": "Qwen3-4B-Thinking-2507",
+   "relation": "uses",
+   "target": "Hybrid-RL",
+   "quote": "With Qwen3-4B-Thinking-2507 and Hybrid-RL, the gap to the 30B model narrows from 23.44 to 9.62 points",
+   "verifier": "supported",
+   "verifier_reason": "Quote pairs Qwen3-4B-Thinking-2507 with Hybrid-RL.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TMAS",
+   "relation": "uses",
+   "target": "hybrid reward RL scheme",
+   "quote": "TMAS pairs the framework with a three-part hybrid reward RL scheme.",
+   "verifier": "supported",
+   "verifier_reason": "TMAS pairs the framework with a hybrid reward RL scheme.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Qwen3-30B-A3B-Thinking-2507",
+   "relation": "evaluated_on",
+   "target": "IMO-AnswerBench",
+   "quote": "On IMO-AnswerBench, Qwen3-30B-A3B-Thinking-2507 improves from 64.9 to 77.2 Pass@1",
+   "verifier": "supported",
+   "verifier_reason": "Model improves on IMO-AnswerBench."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "TMAS",
+    "relation": "uses",
+    "target": "guideline bank",
+    "quote": "TMAS keeps two distinct memory banks with different granularity. The experience bank stores low-level trajectory-specific signals, while the guideline bank stores high-level strategic memory"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Qwen3-4B-Thinking-2507",
+    "relation": "measured_by",
+    "target": "Pass@1",
+    "quote": "TMAS lifts Pass@1 on the full benchmark. On full IMO-AnswerBench, Qwen3-4B-Thinking-2507 with Hybrid-RL improves from 53.5% to 73.5%"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

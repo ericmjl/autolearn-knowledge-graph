@@ -1,0 +1,70 @@
+{
+ "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1248,
+ "completion_tokens": 844,
+ "reasoning_tokens": 517,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.9,
+ "completion_tokens_all": 844,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "TMAS",
+   "relation": "uses",
+   "target": "experience bank",
+   "verdict": "supported",
+   "reason": "TMAS runs agents with the experience bank storing conclusions; it is used by TMAS."
+  },
+  {
+   "id": 1,
+   "source": "TMAS",
+   "relation": "uses",
+   "target": "guideline bank",
+   "verdict": "supported",
+   "reason": "TMAS runs agents with the guideline bank storing high-level routes; it is used by TMAS."
+  },
+  {
+   "id": 2,
+   "source": "Qwen3-30B-A3B-Thinking-2507",
+   "relation": "evaluated_on",
+   "target": "IMO-AnswerBench",
+   "verdict": "supported",
+   "reason": "Quote states the model climbs Pass@1 on full IMO-AnswerBench."
+  },
+  {
+   "id": 3,
+   "source": "Qwen3-30B-A3B-Thinking-2507",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "verdict": "supported",
+   "reason": "Quote reports Pass@1 scores (64.9 to 77.2), so Pass@1 measures the model."
+  },
+  {
+   "id": 4,
+   "source": "guideline bank",
+   "relation": "contrasts_with",
+   "target": "experience bank",
+   "verdict": "supported",
+   "reason": "\"while\" sets guideline bank and experience bank against each other."
+  },
+  {
+   "id": 5,
+   "source": "guideline bank",
+   "relation": "part_of",
+   "target": "TMAS",
+   "verdict": "supported",
+   "reason": "Guideline bank is one of TMAS's five specialized components."
+  },
+  {
+   "id": 6,
+   "source": "experience bank",
+   "relation": "part_of",
+   "target": "TMAS",
+   "verdict": "supported",
+   "reason": "Experience bank is one of TMAS's five specialized components."
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "20aa8cde531457d1",
+ "extracted_at": "2026-12-25T04:17:30-05:00",
+ "prompt_tokens": 1481,
+ "completion_tokens": 4179,
+ "reasoning_tokens": 3065,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 128.6,
+ "completion_tokens_all": 4179,
+ "entities": [
+  {
+   "name": "TMAS",
+   "type": "Method",
+   "quote": "TMAS runs five specialized agents, solution, verification, summary, experience, and guideline, over N parallel candidates per iteration"
+  },
+  {
+   "name": "Qwen3-30B-A3B-Thinking-2507",
+   "type": "Tool",
+   "quote": "Qwen3-30B-A3B-Thinking-2507 climbs from 64.9 to 77.2 Pass@1 on full IMO-AnswerBench"
+  },
+  {
+   "name": "IMO-AnswerBench",
+   "type": "Dataset",
+   "quote": "Qwen3-30B-A3B-Thinking-2507 climbs from 64.9 to 77.2 Pass@1 on full IMO-AnswerBench"
+  },
+  {
+   "name": "IMO-AnswerBench-50",
+   "type": "Dataset",
+   "quote": "the gap between the two backbones shrinks from 23.44 to 9.62 points on IMO-AnswerBench-50"
+  },
+  {
+   "name": "Pass@1",
+   "type": "Metric",
+   "quote": "Qwen3-30B-A3B-Thinking-2507 climbs from 64.9 to 77.2 Pass@1 on full IMO-AnswerBench"
+  },
+  {
+   "name": "Hybrid-RL",
+   "type": "Method",
+   "quote": "the 4B backbone reaches 73.5 with Hybrid-RL from 53.5"
+  },
+  {
+   "name": "experience bank",
+   "type": "Concept",
+   "quote": "with the experience bank storing low-level verified conclusions"
+  },
+  {
+   "name": "guideline bank",
+   "type": "Concept",
+   "quote": "the guideline bank storing high-level routes that later rollouts are steered away from"
+  },
+  {
+   "name": "test-time compute",
+   "type": "Concept",
+   "quote": "Coordinated memory across agents, not more samples, scales test-time compute"
+  }
+ ],
+ "relations": [
+  {
+   "source": "TMAS",
+   "relation": "uses",
+   "target": "experience bank",
+   "quote": "TMAS runs five specialized agents, solution, verification, summary, experience, and guideline, over N parallel candidates per iteration, with the experience bank storing low-level verified conclusions",
+   "verifier": "supported",
+   "verifier_reason": "TMAS runs agents with the experience bank storing conclusions; it is used by TMAS.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TMAS",
+   "relation": "uses",
+   "target": "guideline bank",
+   "quote": "TMAS runs five specialized agents, solution, verification, summary, experience, and guideline, over N parallel candidates per iteration, with the experience bank storing low-level verified conclusions and the guideline bank storing high-level routes that later rollouts are steered away from",
+   "verifier": "supported",
+   "verifier_reason": "TMAS runs agents with the guideline bank storing high-level routes; it is used by TMAS.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Qwen3-30B-A3B-Thinking-2507",
+   "relation": "evaluated_on",
+   "target": "IMO-AnswerBench",
+   "quote": "Qwen3-30B-A3B-Thinking-2507 climbs from 64.9 to 77.2 Pass@1 on full IMO-AnswerBench",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the model climbs Pass@1 on full IMO-AnswerBench."
+  },
+  {
+   "source": "Qwen3-30B-A3B-Thinking-2507",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "quote": "Qwen3-30B-A3B-Thinking-2507 climbs from 64.9 to 77.2 Pass@1 on full IMO-AnswerBench",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Pass@1 scores (64.9 to 77.2), so Pass@1 measures the model."
+  },
+  {
+   "source": "guideline bank",
+   "relation": "contrasts_with",
+   "target": "experience bank",
+   "quote": "the guideline bank drives early-iteration gains, while the experience bank carries late-iteration refinement",
+   "verifier": "supported",
+   "verifier_reason": "\"while\" sets guideline bank and experience bank against each other."
+  },
+  {
+   "source": "guideline bank",
+   "relation": "part_of",
+   "target": "TMAS",
+   "quote": "TMAS runs five specialized agents, solution, verification, summary, experience, and guideline, over N parallel candidates per iteration, with the experience bank storing low-level verified conclusions and the guideline bank storing high-level routes that later rollouts are steered away from",
+   "verifier": "supported",
+   "verifier_reason": "Guideline bank is one of TMAS's five specialized components."
+  },
+  {
+   "source": "experience bank",
+   "relation": "part_of",
+   "target": "TMAS",
+   "quote": "TMAS runs five specialized agents, solution, verification, summary, experience, and guideline, over N parallel candidates per iteration, with the experience bank storing low-level verified conclusions",
+   "verifier": "supported",
+   "verifier_reason": "Experience bank is one of TMAS's five specialized components."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

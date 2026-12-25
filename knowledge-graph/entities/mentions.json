@@ -18855,6 +18855,87 @@
   "how": "alias"
  },
  {
+  "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+  "kind": "evergreen",
+  "surface": "TMAS",
+  "type": "Method",
+  "quote": "TMAS runs five specialized agents, solution, verification, summary, experience, and guideline, over N parallel candidates per iteration",
+  "id": "tmas",
+  "how": "new"
+ },
+ {
+  "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+  "kind": "evergreen",
+  "surface": "Qwen3-30B-A3B-Thinking-2507",
+  "type": "Tool",
+  "quote": "Qwen3-30B-A3B-Thinking-2507 climbs from 64.9 to 77.2 Pass@1 on full IMO-AnswerBench",
+  "id": "qwen3-30b-a3b-thinking-2507",
+  "how": "new"
+ },
+ {
+  "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+  "kind": "evergreen",
+  "surface": "IMO-AnswerBench",
+  "type": "Dataset",
+  "quote": "Qwen3-30B-A3B-Thinking-2507 climbs from 64.9 to 77.2 Pass@1 on full IMO-AnswerBench",
+  "id": "imo-answerbench",
+  "how": "alias"
+ },
+ {
+  "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+  "kind": "evergreen",
+  "surface": "IMO-AnswerBench-50",
+  "type": "Dataset",
+  "quote": "the gap between the two backbones shrinks from 23.44 to 9.62 points on IMO-AnswerBench-50",
+  "id": "imo-answerbench-50",
+  "how": "new"
+ },
+ {
+  "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+  "kind": "evergreen",
+  "surface": "Pass@1",
+  "type": "Metric",
+  "quote": "Qwen3-30B-A3B-Thinking-2507 climbs from 64.9 to 77.2 Pass@1 on full IMO-AnswerBench",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+  "kind": "evergreen",
+  "surface": "Hybrid-RL",
+  "type": "Method",
+  "quote": "the 4B backbone reaches 73.5 with Hybrid-RL from 53.5",
+  "id": "hybrid-rl",
+  "how": "new"
+ },
+ {
+  "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+  "kind": "evergreen",
+  "surface": "experience bank",
+  "type": "Concept",
+  "quote": "with the experience bank storing low-level verified conclusions",
+  "id": "experience-bank",
+  "how": "new"
+ },
+ {
+  "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+  "kind": "evergreen",
+  "surface": "guideline bank",
+  "type": "Concept",
+  "quote": "the guideline bank storing high-level routes that later rollouts are steered away from",
+  "id": "guideline-bank",
+  "how": "new"
+ },
+ {
+  "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+  "kind": "evergreen",
+  "surface": "test-time compute",
+  "type": "Concept",
+  "quote": "Coordinated memory across agents, not more samples, scales test-time compute",
+  "id": "test-time-compute",
+  "how": "new"
+ },
+ {
   "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
   "kind": "evergreen",
   "surface": "Coordinated sabotage",
@@ -94119,7 +94200,7 @@
   "type": "Method",
   "quote": "Onus is a training-free method for frozen-model tool-using agents",
   "id": "onus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
@@ -94137,7 +94218,7 @@
   "type": "Method",
   "quote": "the naive keep-best-scoring rule accepts pure noise in 30% of single-candidate comparisons",
   "id": "naive-keep-best-scoring-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
@@ -94146,7 +94227,7 @@
   "type": "Tool",
   "quote": "a jury of judges from different vendors reads the agent's runs",
   "id": "jury-of-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
@@ -94155,7 +94236,7 @@
   "type": "Dataset",
   "quote": "the layout suite shows a proven gain of +34 points (95% CI [+11,+63])",
   "id": "layout-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
@@ -94182,7 +94263,7 @@
   "type": "Method",
   "quote": "The interval-only rule cuts false wins to 1.7%, 4.5% and 6.7% at best-of-k (1, 4, 8)",
   "id": "interval-only-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
@@ -94191,7 +94272,7 @@
   "type": "Dataset",
   "quote": "126 paired evaluations of 78 package changes to chip-design agent runs",
   "id": "chip-design-agent-runs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
@@ -94200,7 +94281,7 @@
   "type": "Method",
   "quote": "a pre-registered paired evaluation shows a statistically supported gain",
   "id": "pre-registered-paired-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-openai-ai-sdk",
@@ -113479,6 +113560,105 @@
   "quote": "runs at 25.3 accelerator-seconds vs 123.8 for the teacher in deployment",
   "id": "accelerator-seconds",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+  "kind": "source-note",
+  "surface": "TMAS",
+  "type": "Method",
+  "quote": "TMAS scales test-time compute by organizing multi-agent inference as a collaborative process across agents, trajectories, and iterations.",
+  "id": "tmas",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+  "kind": "source-note",
+  "surface": "Qwen3-30B-A3B-Thinking-2507",
+  "type": "Tool",
+  "quote": "On IMO-AnswerBench, Qwen3-30B-A3B-Thinking-2507 improves from 64.9 to 77.2 Pass@1",
+  "id": "qwen3-30b-a3b-thinking-2507",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+  "kind": "source-note",
+  "surface": "Qwen3-4B-Thinking-2507",
+  "type": "Tool",
+  "quote": "With Qwen3-4B-Thinking-2507 and Hybrid-RL, the gap to the 30B model narrows from 23.44 to 9.62 points",
+  "id": "qwen3-4b-thinking-2507",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+  "kind": "source-note",
+  "surface": "IMO-AnswerBench",
+  "type": "Dataset",
+  "quote": "On IMO-AnswerBench, Qwen3-30B-A3B-Thinking-2507 improves from 64.9 to 77.2 Pass@1",
+  "id": "imo-answerbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+  "kind": "source-note",
+  "surface": "HLE-Math-100",
+  "type": "Dataset",
+  "quote": "At iteration 19 with Qwen3-30B-Thinking-2507, TMAS reaches 40.50 on IMO-AnswerBench-50 and 35.38 on HLE-Math-100",
+  "id": "hle-math-100",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+  "kind": "source-note",
+  "surface": "Pass@1",
+  "type": "Metric",
+  "quote": "TMAS lifts Pass@1 on the full benchmark.",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+  "kind": "source-note",
+  "surface": "GRPO",
+  "type": "Method",
+  "quote": "Training uses GRPO with standard correctness reward, an experience utilization reward",
+  "id": "grpo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+  "kind": "source-note",
+  "surface": "Hybrid-RL",
+  "type": "Method",
+  "quote": "With Qwen3-4B-Thinking-2507 and Hybrid-RL, the gap to the 30B model narrows from 23.44 to 9.62 points",
+  "id": "hybrid-rl",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+  "kind": "source-note",
+  "surface": "experience bank",
+  "type": "Concept",
+  "quote": "The experience bank stores low-level trajectory-specific signals (verified intermediate conclusions, concrete problem-solving skills, verifier-identified errors)",
+  "id": "experience-bank",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+  "kind": "source-note",
+  "surface": "guideline bank",
+  "type": "Concept",
+  "quote": "while the guideline bank stores high-level strategic memory (global directions, structural insights, previously explored strategies)",
+  "id": "guideline-bank",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+  "kind": "source-note",
+  "surface": "hybrid reward RL scheme",
+  "type": "Method",
+  "quote": "TMAS pairs the framework with a three-part hybrid reward RL scheme.",
+  "id": "hybrid-reward-rl-scheme",
+  "how": "new"
  },
  {
   "note": "notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms",
@@ -137022,7 +137202,7 @@
   "type": "Concept",
   "quote": "A self-evolution loop keeps a package change only when a pre-registered paired evaluation shows a statistically supported gain",
   "id": "self-evolution-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
@@ -137040,7 +137220,7 @@
   "type": "Concept",
   "quote": "Naive keep-the-best accepts pure noise in 30% of single-candidate comparisons and 58% for the best of eight",
   "id": "naive-keep-the-best",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
@@ -137049,7 +137229,7 @@
   "type": "Method",
   "quote": "while the Onus rule accepts noise in 0.07% and 0.81%",
   "id": "onus-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
@@ -137058,7 +137238,7 @@
   "type": "Method",
   "quote": "with a hierarchical-bootstrap interval above zero",
   "id": "hierarchical-bootstrap-interval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
@@ -137067,7 +137247,7 @@
   "type": "Method",
   "quote": "a one-sided permutation test at p<0.025",
   "id": "one-sided-permutation-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
@@ -137076,7 +137256,7 @@
   "type": "Concept",
   "quote": "and matched negative controls holding",
   "id": "matched-negative-controls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
@@ -137112,7 +137292,7 @@
   "type": "Concept",
   "quote": "an exact sign-flip test on fewer than six differing pairs cannot reach p<0.025 at any effect size",
   "id": "differing-pairs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
@@ -137121,7 +137301,7 @@
   "type": "Method",
   "quote": "an exact sign-flip test on fewer than six differing pairs cannot reach p<0.025 at any effect size",
   "id": "exact-sign-flip-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-incrimination-exposes-covert-misbehavior-across-long-tool-using-trajectories",

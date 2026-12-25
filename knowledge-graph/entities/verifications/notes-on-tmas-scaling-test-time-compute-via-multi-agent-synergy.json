@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1266,
+ "completion_tokens": 955,
+ "reasoning_tokens": 645,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.2,
+ "completion_tokens_all": 955,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "TMAS",
+   "relation": "uses",
+   "target": "GRPO",
+   "verdict": "supported",
+   "reason": "Quote states training uses GRPO."
+  },
+  {
+   "id": 1,
+   "source": "TMAS",
+   "relation": "uses",
+   "target": "experience bank",
+   "verdict": "supported",
+   "reason": "TMAS keeps the experience bank as one of two memory banks."
+  },
+  {
+   "id": 2,
+   "source": "TMAS",
+   "relation": "evaluated_on",
+   "target": "IMO-AnswerBench",
+   "verdict": "supported",
+   "reason": "TMAS lifts Pass@1 on full IMO-AnswerBench."
+  },
+  {
+   "id": 3,
+   "source": "TMAS",
+   "relation": "evaluated_on",
+   "target": "HLE-Math-100",
+   "verdict": "supported",
+   "reason": "TMAS reaches 35.38 on HLE-Math-100."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3-30B-A3B-Thinking-2507",
+   "relation": "measured_by",
+   "target": "Pass@1",
+   "verdict": "supported",
+   "reason": "Model improves from 64.9 to 77.2 Pass@1."
+  },
+  {
+   "id": 5,
+   "source": "Qwen3-4B-Thinking-2507",
+   "relation": "uses",
+   "target": "Hybrid-RL",
+   "verdict": "supported",
+   "reason": "Quote pairs Qwen3-4B-Thinking-2507 with Hybrid-RL."
+  },
+  {
+   "id": 6,
+   "source": "TMAS",
+   "relation": "uses",
+   "target": "hybrid reward RL scheme",
+   "verdict": "supported",
+   "reason": "TMAS pairs the framework with a hybrid reward RL scheme."
+  },
+  {
+   "id": 7,
+   "source": "Qwen3-30B-A3B-Thinking-2507",
+   "relation": "evaluated_on",
+   "target": "IMO-AnswerBench",
+   "verdict": "supported",
+   "reason": "Model improves on IMO-AnswerBench."
+  }
+ ]
+}
