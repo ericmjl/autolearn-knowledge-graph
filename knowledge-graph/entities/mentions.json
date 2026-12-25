@@ -21771,6 +21771,114 @@
   "how": "alias"
  },
  {
+  "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+  "kind": "evergreen",
+  "surface": "HarnessX",
+  "type": "Tool",
+  "quote": "According to the HarnessX source, the four-stage AEGIS pipeline splits propose from judge",
+  "id": "harnessx",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+  "kind": "evergreen",
+  "surface": "AEGIS pipeline",
+  "type": "Method",
+  "quote": "the four-stage AEGIS pipeline splits propose from judge",
+  "id": "aegis",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+  "kind": "evergreen",
+  "surface": "Planner",
+  "type": "Method",
+  "quote": "the Planner spans an adaptation landscape beyond local repair",
+  "id": "planner",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+  "kind": "evergreen",
+  "surface": "Evolver",
+  "type": "Method",
+  "quote": "the Evolver emits typed edits with manifests and smoke tests",
+  "id": "evolver",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+  "kind": "evergreen",
+  "surface": "Critic",
+  "type": "Method",
+  "quote": "the Critic checks each manifest against trace evidence",
+  "id": "critic",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+  "kind": "evergreen",
+  "surface": "deterministic gate",
+  "type": "Method",
+  "quote": "a deterministic gate applies manifest completeness plus the seesaw constraint",
+  "id": "deterministic-gates",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+  "kind": "evergreen",
+  "surface": "seesaw constraint",
+  "type": "Concept",
+  "quote": "applies manifest completeness plus the seesaw constraint",
+  "id": "seesaw-constraint",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+  "kind": "evergreen",
+  "surface": "GAIA",
+  "type": "Dataset",
+  "quote": "On GAIA, a round-10 composite edit passed the seesaw constraint",
+  "id": "gaia",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+  "kind": "evergreen",
+  "surface": "τ³-Bench Telecom",
+  "type": "Dataset",
+  "quote": "On τ³-Bench Telecom, five rounds of same-type prompt and processor edits accumulated sub-threshold coupling",
+  "id": "τ³-bench-telecom",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+  "kind": "evergreen",
+  "surface": "ALFWorld",
+  "type": "Dataset",
+  "quote": "surfaced on ALFWorld at R4-R7, where ship-prediction accuracy fell from 80% to 0%",
+  "id": "alfworld",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+  "kind": "evergreen",
+  "surface": "ship-prediction accuracy",
+  "type": "Metric",
+  "quote": "ship-prediction accuracy fell from 80% to 0%",
+  "id": "ship-prediction-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+  "kind": "evergreen",
+  "surface": "verifier gaming",
+  "type": "Concept",
+  "quote": "Deterministic gates and a trace-grounded Critic stop verifier gaming",
+  "id": "verifier-gaming",
+  "how": "new"
+ },
+ {
   "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
   "kind": "evergreen",
   "surface": "deterministic orchestration",
@@ -34728,7 +34836,7 @@
   "type": "Organization",
   "quote": "According to the Buildevals source, position bias is the flip rate on order-swapped pairwise runs",
   "id": "buildevals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
@@ -34737,7 +34845,7 @@
   "type": "Method",
   "quote": "Judge failure is caught by a battery of tests, not one agreement number",
   "id": "battery-of-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
@@ -34746,7 +34854,7 @@
   "type": "Method",
   "quote": "The drift re-run is the control experiment underneath the battery.",
   "id": "drift-re-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
@@ -34755,7 +34863,7 @@
   "type": "Concept",
   "quote": "According to the Buildevals source again, the frozen control holds fifty outputs with human labels and baseline numbers (raw agreement, fail-side rate)",
   "id": "frozen-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
@@ -34791,7 +34899,7 @@
   "type": "Method",
   "quote": "Every test reuses the calibration set, the pairwise runs, and the stored verdicts",
   "id": "pairwise-runs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
@@ -34800,7 +34908,7 @@
   "type": "Dataset",
   "quote": "Every test reuses the calibration set, the pairwise runs, and the stored verdicts",
   "id": "stored-verdicts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
@@ -34809,7 +34917,7 @@
   "type": "Dataset",
   "quote": "the frozen control holds fifty outputs with human labels",
   "id": "fifty-outputs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
@@ -73584,6 +73692,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+  "kind": "source-note",
+  "surface": "HarnessX",
+  "type": "Tool",
+  "quote": "HarnessX treats the agent harness as a first-class, typed, substitutable object that can be composed from processors, evolved from execution traces, and co-evolved with model training. The evolution engine AEGIS maps harness adaptation onto reinforcement-learning pathologies",
+  "id": "harnessx",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+  "kind": "source-note",
+  "surface": "AEGIS",
+  "type": "Method",
+  "quote": "AEGIS maps harness adaptation onto reinforcement-learning pathologies (reward hacking, catastrophic forgetting, under-exploration) and defends each with a dedicated stage: the Planner enforces exploration beyond local repair",
+  "id": "aegis",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+  "kind": "source-note",
+  "surface": "Planner",
+  "type": "Method",
+  "quote": "AEGIS maps harness adaptation onto reinforcement-learning pathologies (reward hacking, catastrophic forgetting, under-exploration) and defends each with a dedicated stage: the Planner enforces exploration beyond local repair",
+  "id": "planner",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+  "kind": "source-note",
+  "surface": "deterministic gate",
+  "type": "Method",
+  "quote": "the deterministic gate applies manifest completeness, configuration normalization, smoke tests, and the seesaw constraint (no regressing previously solved tasks under pass@2) before commit.",
+  "id": "deterministic-gates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+  "kind": "source-note",
+  "surface": "pass@2",
+  "type": "Metric",
+  "quote": "the deterministic gate applies manifest completeness, configuration normalization, smoke tests, and the seesaw constraint (no regressing previously solved tasks under pass@2) before commit.",
+  "id": "pass-2",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+  "kind": "source-note",
+  "surface": "ALFWorld",
+  "type": "Dataset",
+  "quote": "On ALFWorld, Qwen3.5-9B gains +44.0% (53.0% to 97.0%) while Sonnet 4.6 gains +11.2% and GPT-5.4 gains +20.9%",
+  "id": "alfworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+  "kind": "source-note",
+  "surface": "GAIA",
+  "type": "Dataset",
+  "quote": "On GAIA (GPT-5.4), Global peaks at R4 (73.8%) then degrades to 49.5% (-24.3% peak-to-final), leaving Δ=0.0.",
+  "id": "gaia",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+  "kind": "source-note",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "On GAIA (GPT-5.4), Global peaks at R4 (73.8%) then degrades to 49.5% (-24.3% peak-to-final), leaving Δ=0.0.",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+  "kind": "source-note",
+  "surface": "Harness-model co-evolution",
+  "type": "Method",
+  "quote": "Harness-model co-evolution adds gains over harness-only evolution.",
+  "id": "harness-model-co-evolution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+  "kind": "source-note",
+  "surface": "harness-only evolution",
+  "type": "Method",
+  "quote": "Harness-model co-evolution adds gains over harness-only evolution.",
+  "id": "harness-only-evolution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+  "kind": "source-note",
+  "surface": "variant isolation",
+  "type": "Method",
+  "quote": "Single-harness Global evolution stagnates on heterogeneous task sets, and variant isolation fixes it.",
+  "id": "variant-isolation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+  "kind": "source-note",
+  "surface": "Global evolution",
+  "type": "Method",
+  "quote": "Single-harness Global evolution stagnates on heterogeneous task sets, and variant isolation fixes it.",
+  "id": "global-evolution",
+  "how": "new"
+ },
+ {
   "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
   "kind": "source-note",
   "surface": "TEE",
@@ -81780,7 +81996,7 @@
   "type": "Concept",
   "quote": "no-reference is re-deriving 20 verdicts yourself",
   "id": "no-reference",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
@@ -81789,7 +82005,7 @@
   "type": "Concept",
   "quote": "score clustering is a 1-to-10 histogram concentrated on 6, 7, or 8",
   "id": "score-clustering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
@@ -81807,7 +82023,7 @@
   "type": "Method",
   "quote": "Buildevals Lesson 2.4 catalogs systematic judge failure modes (position bias, verbosity, leniency, self-enhancement, no-reference, score clustering), gives a detection test for each, and prescribes a drift-re-run protocol",
   "id": "drift-re-run-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",

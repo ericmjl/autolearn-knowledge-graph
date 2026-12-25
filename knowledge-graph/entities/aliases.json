@@ -5630,7 +5630,9 @@
   "aegis": {
    "name": "Aegis",
    "type": "Dataset",
-   "aliases": [],
+   "aliases": [
+    "AEGIS pipeline"
+   ],
    "status": "auto"
   },
   "wildguardtest": {
@@ -60030,6 +60032,72 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "harnessx": {
+   "name": "HarnessX",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "critic": {
+   "name": "Critic",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seesaw-constraint": {
+   "name": "seesaw constraint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "τ³-bench-telecom": {
+   "name": "τ³-Bench Telecom",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ship-prediction-accuracy": {
+   "name": "ship-prediction accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verifier-gaming": {
+   "name": "verifier gaming",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pass-2": {
+   "name": "pass@2",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-model-co-evolution": {
+   "name": "Harness-model co-evolution",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-only-evolution": {
+   "name": "harness-only evolution",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "variant-isolation": {
+   "name": "variant isolation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "global-evolution": {
+   "name": "Global evolution",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -92115,6 +92183,86 @@
    "string": 0.857,
    "cosine": 0.793,
    "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "HarnessX",
+   "b": "RawHarness",
+   "b_id": "rawharness",
+   "string": 0.778,
+   "cosine": 0.545,
+   "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Critic",
+   "b": "MC-Critic",
+   "b_id": "mc-critic",
+   "string": 0.8,
+   "cosine": 0.851,
+   "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ship-prediction accuracy",
+   "b": "selection accuracy",
+   "b_id": "selection-accuracy",
+   "string": 0.762,
+   "cosine": 0.784,
+   "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "verifier gaming",
+   "b": "verifier program",
+   "b_id": "verifier-program",
+   "string": 0.774,
+   "cosine": 0.847,
+   "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pass@2",
+   "b": "pass@5",
+   "b_id": "pass-5",
+   "string": 0.833,
+   "cosine": 0.908,
+   "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Harness-model co-evolution",
+   "b": "harness evolution",
+   "b_id": "harness-evolution",
+   "string": 0.791,
+   "cosine": 0.861,
+   "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harness-only evolution",
+   "b": "harness evolution",
+   "b_id": "harness-evolution",
+   "string": 0.872,
+   "cosine": 0.915,
+   "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Global evolution",
+   "b": "global evaluators",
+   "b_id": "global-evaluators",
+   "string": 0.812,
+   "cosine": 0.746,
+   "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

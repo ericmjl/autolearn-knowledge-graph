@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1229,
+ "completion_tokens": 1888,
+ "reasoning_tokens": 1594,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 53.0,
+ "completion_tokens_all": 1888,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AEGIS",
+   "relation": "part_of",
+   "target": "HarnessX",
+   "verdict": "co_mention",
+   "reason": "Both named, but quote does not explicitly state AEGIS is a component of HarnessX."
+  },
+  {
+   "id": 1,
+   "source": "Planner",
+   "relation": "part_of",
+   "target": "AEGIS",
+   "verdict": "supported",
+   "reason": "AEGIS defends each pathology with a dedicated stage, and the Planner is one such stage."
+  },
+  {
+   "id": 2,
+   "source": "deterministic gate",
+   "relation": "measured_by",
+   "target": "pass@2",
+   "verdict": "wrong_type",
+   "reason": "Gate applies a pass@2 seesaw constraint; it is not stated to be measured by pass@2."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5.4 gains on ALFWorld."
+  },
+  {
+   "id": 4,
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5.4 results on GAIA."
+  },
+  {
+   "id": 5,
+   "source": "Harness-model co-evolution",
+   "relation": "improves_on",
+   "target": "harness-only evolution",
+   "verdict": "supported",
+   "reason": "Quote says co-evolution adds gains over harness-only evolution."
+  },
+  {
+   "id": 6,
+   "source": "variant isolation",
+   "relation": "improves_on",
+   "target": "Global evolution",
+   "verdict": "supported",
+   "reason": "Quote says variant isolation fixes Global evolution stagnation."
+  }
+ ]
+}

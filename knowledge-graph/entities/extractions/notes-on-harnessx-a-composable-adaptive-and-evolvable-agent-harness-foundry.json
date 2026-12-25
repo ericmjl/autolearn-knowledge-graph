@@ -1,0 +1,145 @@
+{
+ "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d35d8954a57d1d70",
+ "extracted_at": "2026-12-25T02:22:16-05:00",
+ "prompt_tokens": 2058,
+ "completion_tokens": 7446,
+ "reasoning_tokens": 6068,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 422.2,
+ "completion_tokens_all": 19446,
+ "entities": [
+  {
+   "name": "HarnessX",
+   "type": "Tool",
+   "quote": "HarnessX treats the agent harness as a first-class, typed, substitutable object that can be composed from processors, evolved from execution traces, and co-evolved with model training. The evolution engine AEGIS maps harness adaptation onto reinforcement-learning pathologies"
+  },
+  {
+   "name": "AEGIS",
+   "type": "Method",
+   "quote": "AEGIS maps harness adaptation onto reinforcement-learning pathologies (reward hacking, catastrophic forgetting, under-exploration) and defends each with a dedicated stage: the Planner enforces exploration beyond local repair"
+  },
+  {
+   "name": "Planner",
+   "type": "Method",
+   "quote": "AEGIS maps harness adaptation onto reinforcement-learning pathologies (reward hacking, catastrophic forgetting, under-exploration) and defends each with a dedicated stage: the Planner enforces exploration beyond local repair"
+  },
+  {
+   "name": "deterministic gate",
+   "type": "Method",
+   "quote": "the deterministic gate applies manifest completeness, configuration normalization, smoke tests, and the seesaw constraint (no regressing previously solved tasks under pass@2) before commit."
+  },
+  {
+   "name": "pass@2",
+   "type": "Metric",
+   "quote": "the deterministic gate applies manifest completeness, configuration normalization, smoke tests, and the seesaw constraint (no regressing previously solved tasks under pass@2) before commit."
+  },
+  {
+   "name": "ALFWorld",
+   "type": "Dataset",
+   "quote": "On ALFWorld, Qwen3.5-9B gains +44.0% (53.0% to 97.0%) while Sonnet 4.6 gains +11.2% and GPT-5.4 gains +20.9%"
+  },
+  {
+   "name": "GAIA",
+   "type": "Dataset",
+   "quote": "On GAIA (GPT-5.4), Global peaks at R4 (73.8%) then degrades to 49.5% (-24.3% peak-to-final), leaving Δ=0.0."
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "On GAIA (GPT-5.4), Global peaks at R4 (73.8%) then degrades to 49.5% (-24.3% peak-to-final), leaving Δ=0.0."
+  },
+  {
+   "name": "Harness-model co-evolution",
+   "type": "Method",
+   "quote": "Harness-model co-evolution adds gains over harness-only evolution."
+  },
+  {
+   "name": "harness-only evolution",
+   "type": "Method",
+   "quote": "Harness-model co-evolution adds gains over harness-only evolution."
+  },
+  {
+   "name": "variant isolation",
+   "type": "Method",
+   "quote": "Single-harness Global evolution stagnates on heterogeneous task sets, and variant isolation fixes it."
+  },
+  {
+   "name": "Global evolution",
+   "type": "Method",
+   "quote": "Single-harness Global evolution stagnates on heterogeneous task sets, and variant isolation fixes it."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Planner",
+   "relation": "part_of",
+   "target": "AEGIS",
+   "quote": "AEGIS maps harness adaptation onto reinforcement-learning pathologies (reward hacking, catastrophic forgetting, under-exploration) and defends each with a dedicated stage: the Planner enforces exploration beyond local repair",
+   "verifier": "supported",
+   "verifier_reason": "AEGIS defends each pathology with a dedicated stage, and the Planner is one such stage."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "quote": "On ALFWorld, Qwen3.5-9B gains +44.0% (53.0% to 97.0%) while Sonnet 4.6 gains +11.2% and GPT-5.4 gains +20.9%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5.4 gains on ALFWorld."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "GAIA",
+   "quote": "On GAIA (GPT-5.4), Global peaks at R4 (73.8%) then degrades to 49.5% (-24.3% peak-to-final), leaving Δ=0.0.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5.4 results on GAIA."
+  },
+  {
+   "source": "Harness-model co-evolution",
+   "relation": "improves_on",
+   "target": "harness-only evolution",
+   "quote": "Harness-model co-evolution adds gains over harness-only evolution.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says co-evolution adds gains over harness-only evolution."
+  },
+  {
+   "source": "variant isolation",
+   "relation": "improves_on",
+   "target": "Global evolution",
+   "quote": "Single-harness Global evolution stagnates on heterogeneous task sets, and variant isolation fixes it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says variant isolation fixes Global evolution stagnation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AEGIS",
+   "relation": "part_of",
+   "target": "HarnessX",
+   "quote": "HarnessX treats the agent harness as a first-class, typed, substitutable object that can be composed from processors, evolved from execution traces, and co-evolved with model training. The evolution engine AEGIS maps harness adaptation onto reinforcement-learning pathologies",
+   "verifier": "co_mention",
+   "verifier_reason": "Both named, but quote does not explicitly state AEGIS is a component of HarnessX."
+  },
+  {
+   "source": "deterministic gate",
+   "relation": "measured_by",
+   "target": "pass@2",
+   "quote": "the deterministic gate applies manifest completeness, configuration normalization, smoke tests, and the seesaw constraint (no regressing previously solved tasks under pass@2) before commit.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Gate applies a pass@2 seesaw constraint; it is not stated to be measured by pass@2."
+  }
+ ]
+}

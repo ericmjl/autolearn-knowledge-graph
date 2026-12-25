@@ -1,0 +1,70 @@
+{
+ "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1188,
+ "completion_tokens": 1338,
+ "reasoning_tokens": 1026,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.7,
+ "completion_tokens_all": 1338,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AEGIS pipeline",
+   "relation": "part_of",
+   "target": "HarnessX",
+   "verdict": "co_mention",
+   "reason": "Quote attributes AEGIS pipeline to HarnessX source but does not say it is part of HarnessX."
+  },
+  {
+   "id": 1,
+   "source": "Planner",
+   "relation": "part_of",
+   "target": "AEGIS pipeline",
+   "verdict": "supported",
+   "reason": "Planner is explicitly one of the four stages of the AEGIS pipeline."
+  },
+  {
+   "id": 2,
+   "source": "Evolver",
+   "relation": "part_of",
+   "target": "AEGIS pipeline",
+   "verdict": "supported",
+   "reason": "Evolver is explicitly listed as a stage of the four-stage AEGIS pipeline."
+  },
+  {
+   "id": 3,
+   "source": "Critic",
+   "relation": "part_of",
+   "target": "AEGIS pipeline",
+   "verdict": "supported",
+   "reason": "Critic is explicitly listed as a stage of the four-stage AEGIS pipeline."
+  },
+  {
+   "id": 4,
+   "source": "deterministic gate",
+   "relation": "part_of",
+   "target": "AEGIS pipeline",
+   "verdict": "supported",
+   "reason": "Deterministic gate is explicitly listed as a stage of the four-stage AEGIS pipeline."
+  },
+  {
+   "id": 5,
+   "source": "deterministic gate",
+   "relation": "uses",
+   "target": "seesaw constraint",
+   "verdict": "supported",
+   "reason": "Quote says the gate applies the seesaw constraint, i.e. uses it."
+  },
+  {
+   "id": 6,
+   "source": "ALFWorld",
+   "relation": "measured_by",
+   "target": "ship-prediction accuracy",
+   "verdict": "supported",
+   "reason": "Quote says ship-prediction accuracy fell on ALFWorld, i.e. ALFWorld is measured by that metric."
+  }
+ ]
+}

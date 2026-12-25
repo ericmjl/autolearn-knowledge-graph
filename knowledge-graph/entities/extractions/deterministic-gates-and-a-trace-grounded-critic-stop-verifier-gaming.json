@@ -1,0 +1,147 @@
+{
+ "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6d86d1416b5e8bd4",
+ "extracted_at": "2026-12-25T02:17:21-05:00",
+ "prompt_tokens": 1466,
+ "completion_tokens": 4553,
+ "reasoning_tokens": 3470,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 129.8,
+ "completion_tokens_all": 4553,
+ "entities": [
+  {
+   "name": "HarnessX",
+   "type": "Tool",
+   "quote": "According to the HarnessX source, the four-stage AEGIS pipeline splits propose from judge"
+  },
+  {
+   "name": "AEGIS pipeline",
+   "type": "Method",
+   "quote": "the four-stage AEGIS pipeline splits propose from judge"
+  },
+  {
+   "name": "Planner",
+   "type": "Method",
+   "quote": "the Planner spans an adaptation landscape beyond local repair"
+  },
+  {
+   "name": "Evolver",
+   "type": "Method",
+   "quote": "the Evolver emits typed edits with manifests and smoke tests"
+  },
+  {
+   "name": "Critic",
+   "type": "Method",
+   "quote": "the Critic checks each manifest against trace evidence"
+  },
+  {
+   "name": "deterministic gate",
+   "type": "Method",
+   "quote": "a deterministic gate applies manifest completeness plus the seesaw constraint"
+  },
+  {
+   "name": "seesaw constraint",
+   "type": "Concept",
+   "quote": "applies manifest completeness plus the seesaw constraint"
+  },
+  {
+   "name": "GAIA",
+   "type": "Dataset",
+   "quote": "On GAIA, a round-10 composite edit passed the seesaw constraint"
+  },
+  {
+   "name": "τ³-Bench Telecom",
+   "type": "Dataset",
+   "quote": "On τ³-Bench Telecom, five rounds of same-type prompt and processor edits accumulated sub-threshold coupling"
+  },
+  {
+   "name": "ALFWorld",
+   "type": "Dataset",
+   "quote": "surfaced on ALFWorld at R4-R7, where ship-prediction accuracy fell from 80% to 0%"
+  },
+  {
+   "name": "ship-prediction accuracy",
+   "type": "Metric",
+   "quote": "ship-prediction accuracy fell from 80% to 0%"
+  },
+  {
+   "name": "verifier gaming",
+   "type": "Concept",
+   "quote": "Deterministic gates and a trace-grounded Critic stop verifier gaming"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Planner",
+   "relation": "part_of",
+   "target": "AEGIS pipeline",
+   "quote": "the four-stage AEGIS pipeline splits propose from judge: the Planner spans an adaptation landscape beyond local repair",
+   "verifier": "supported",
+   "verifier_reason": "Planner is explicitly one of the four stages of the AEGIS pipeline."
+  },
+  {
+   "source": "Evolver",
+   "relation": "part_of",
+   "target": "AEGIS pipeline",
+   "quote": "the four-stage AEGIS pipeline splits propose from judge: the Planner spans an adaptation landscape beyond local repair, the Evolver emits typed edits with manifests and smoke tests",
+   "verifier": "supported",
+   "verifier_reason": "Evolver is explicitly listed as a stage of the four-stage AEGIS pipeline."
+  },
+  {
+   "source": "Critic",
+   "relation": "part_of",
+   "target": "AEGIS pipeline",
+   "quote": "the four-stage AEGIS pipeline splits propose from judge: the Planner spans an adaptation landscape beyond local repair, the Evolver emits typed edits with manifests and smoke tests, the Critic checks each manifest against trace evidence",
+   "verifier": "supported",
+   "verifier_reason": "Critic is explicitly listed as a stage of the four-stage AEGIS pipeline."
+  },
+  {
+   "source": "deterministic gate",
+   "relation": "part_of",
+   "target": "AEGIS pipeline",
+   "quote": "the four-stage AEGIS pipeline splits propose from judge: the Planner spans an adaptation landscape beyond local repair, the Evolver emits typed edits with manifests and smoke tests, the Critic checks each manifest against trace evidence and may issue one revision request, and a deterministic gate applies manifest completeness plus the seesaw constraint before any edit commits",
+   "verifier": "supported",
+   "verifier_reason": "Deterministic gate is explicitly listed as a stage of the four-stage AEGIS pipeline."
+  },
+  {
+   "source": "deterministic gate",
+   "relation": "uses",
+   "target": "seesaw constraint",
+   "quote": "a deterministic gate applies manifest completeness plus the seesaw constraint",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the gate applies the seesaw constraint, i.e. uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ALFWorld",
+   "relation": "measured_by",
+   "target": "ship-prediction accuracy",
+   "quote": "surfaced on ALFWorld at R4-R7, where ship-prediction accuracy fell from 80% to 0%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ship-prediction accuracy fell on ALFWorld, i.e. ALFWorld is measured by that metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AEGIS pipeline",
+   "relation": "part_of",
+   "target": "HarnessX",
+   "quote": "According to the HarnessX source, the four-stage AEGIS pipeline splits propose from judge",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote attributes AEGIS pipeline to HarnessX source but does not say it is part of HarnessX."
+  }
+ ]
+}
