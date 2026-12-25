@@ -3408,6 +3408,13 @@
   "publication": "HoneyHive",
   "date": "2026-11-11"
  },
+ "onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers": {
+  "title": "Onus: Guilty Until Proven Better — Self-Improving Tool-Using Agents Without Verifiers",
+  "url": "https://arxiv.org/html/2612.21080",
+  "authors": "Affiliation , Technology",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "openai-ai-sdk": {
   "title": "OpenAI | AI SDK",
   "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
