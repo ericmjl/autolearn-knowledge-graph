@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-interpretability-probes",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1341,
+ "completion_tokens": 1987,
+ "reasoning_tokens": 1525,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 53.7,
+ "completion_tokens_all": 1987,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Google DeepMind",
+   "relation": "uses",
+   "target": "Gemini 2.5 Flash",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but only says probes were placed in front of Gemini traffic."
+  },
+  {
+   "id": 1,
+   "source": "Google DeepMind",
+   "relation": "uses",
+   "target": "probe",
+   "verdict": "supported",
+   "reason": "DeepMind put activation probes in front of live traffic."
+  },
+  {
+   "id": 2,
+   "source": "probe",
+   "relation": "uses",
+   "target": "logistic regression",
+   "verdict": "wrong_type",
+   "reason": "Quote says the probe is a logistic regression, not that it uses one."
+  },
+  {
+   "id": 3,
+   "source": "probe",
+   "relation": "contrasts_with",
+   "target": "deterministic controls",
+   "verdict": "supported",
+   "reason": "Probe is set against deterministic controls as third vs first control."
+  },
+  {
+   "id": 4,
+   "source": "probe",
+   "relation": "part_of",
+   "target": "cascade",
+   "verdict": "supported",
+   "reason": "Probe is run as part of the cascade deployment shape."
+  },
+  {
+   "id": 5,
+   "source": "cascade",
+   "relation": "uses",
+   "target": "probe",
+   "verdict": "supported",
+   "reason": "Cascade runs the probe on 100% of traffic."
+  },
+  {
+   "id": 6,
+   "source": "cascade",
+   "relation": "uses",
+   "target": "LLM classifier",
+   "verdict": "supported",
+   "reason": "Cascade routes uncertain band to a full LLM classifier."
+  },
+  {
+   "id": 7,
+   "source": "linear classifier",
+   "relation": "improves_on",
+   "target": "LLM classifier",
+   "verdict": "supported",
+   "reason": "Linear classifier beats LLM classifier on accuracy."
+  },
+  {
+   "id": 8,
+   "source": "deception probes",
+   "relation": "measured_by",
+   "target": "AU-ROC",
+   "verdict": "supported",
+   "reason": "AU-ROCs are reported for deception probes."
+  },
+  {
+   "id": 9,
+   "source": "probe",
+   "relation": "improves_on",
+   "target": "LLM classifier",
+   "verdict": "co_mention",
+   "reason": "Better accuracy is attributed to the deployed design, not the probe alone."
+  },
+  {
+   "id": 10,
+   "source": "probe",
+   "relation": "contrasts_with",
+   "target": "SAE-derived features",
+   "verdict": "wrong_type",
+   "reason": "Quote compares probes to SAE features (match/exceed), not contrast."
+  },
+  {
+   "id": 11,
+   "source": "LLM classifier",
+   "relation": "part_of",
+   "target": "cascade",
+   "verdict": "supported",
+   "reason": "LLM classifier is routed to within the cascade."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1069,
+ "completion_tokens": 660,
+ "reasoning_tokens": 429,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.3,
+ "completion_tokens_all": 660,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "probe cascade",
+   "relation": "uses",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Quote says probe cascade routes traffic to the LLM judge."
+  },
+  {
+   "id": 1,
+   "source": "logistic regression",
+   "relation": "uses",
+   "target": "residual-stream activations",
+   "verdict": "supported",
+   "reason": "Quote says logistic regression on residual-stream activations."
+  },
+  {
+   "id": 2,
+   "source": "Probes",
+   "relation": "improves_on",
+   "target": "LLM classifiers",
+   "verdict": "supported",
+   "reason": "Quote says probes beat LLM classifiers on accuracy."
+  },
+  {
+   "id": 3,
+   "source": "deception probes",
+   "relation": "measured_by",
+   "target": "AU-ROC",
+   "verdict": "supported",
+   "reason": "Quote reports AU-ROC 0.96-0.999 for deception probes."
+  },
+  {
+   "id": 4,
+   "source": "deception probes",
+   "relation": "evaluated_on",
+   "target": "held-out evaluation sets",
+   "verdict": "supported",
+   "reason": "Quote says probes generalize on held-out evaluation sets."
+  },
+  {
+   "id": 5,
+   "source": "filter view",
+   "relation": "contrasts_with",
+   "target": "DeepMind shape",
+   "verdict": "supported",
+   "reason": "Quote contrasts filter view with DeepMind shape."
+  }
+ ]
+}

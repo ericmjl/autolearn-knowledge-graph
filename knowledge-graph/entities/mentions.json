@@ -16098,7 +16098,7 @@
   "type": "Tool",
   "quote": "HDBSCAN clusters the inputs (min_cluster_size 3)",
   "id": "hdbscan",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
@@ -16107,7 +16107,7 @@
   "type": "Metric",
   "quote": "A triage score ranks traces on cheap signals",
   "id": "triage-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
@@ -16134,7 +16134,7 @@
   "type": "Metric",
   "quote": "gate releases on per-tag pass rate in CI",
   "id": "per-tag-pass-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
@@ -16143,7 +16143,7 @@
   "type": "Metric",
   "quote": "A flat 92% pass rate can still hide a collapse in one cluster",
   "id": "flat-92-pass-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
@@ -16161,7 +16161,7 @@
   "type": "Concept",
   "quote": "a random slice keeps the scorer from blindfolding the suite",
   "id": "random-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
@@ -21751,6 +21751,105 @@
   "quote": "the two meet as complementary halves of decomposition",
   "id": "decomposition",
   "how": "alias"
+ },
+ {
+  "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+  "kind": "evergreen",
+  "surface": "probe cascade",
+  "type": "Method",
+  "quote": "DeepMind's probe cascade routes ~8% of traffic to the LLM judge",
+  "id": "probe-cascade",
+  "how": "new"
+ },
+ {
+  "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+  "kind": "evergreen",
+  "surface": "LLM judge",
+  "type": "Tool",
+  "quote": "DeepMind's probe cascade routes ~8% of traffic to the LLM judge",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+  "kind": "evergreen",
+  "surface": "logistic regression",
+  "type": "Method",
+  "quote": "a logistic regression on residual-stream activations",
+  "id": "logistic-regression",
+  "how": "alias"
+ },
+ {
+  "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+  "kind": "evergreen",
+  "surface": "residual-stream activations",
+  "type": "Concept",
+  "quote": "a logistic regression on residual-stream activations",
+  "id": "residual-stream-activations",
+  "how": "new"
+ },
+ {
+  "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+  "kind": "evergreen",
+  "surface": "Probes",
+  "type": "Concept",
+  "quote": "Probes beat LLM classifiers on accuracy when they route only the uncertain band of traffic to the judge",
+  "id": "probe",
+  "how": "alias"
+ },
+ {
+  "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+  "kind": "evergreen",
+  "surface": "LLM classifiers",
+  "type": "Tool",
+  "quote": "Probes beat LLM classifiers on accuracy when they route only the uncertain band of traffic to the judge",
+  "id": "llm-classifiers",
+  "how": "alias"
+ },
+ {
+  "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+  "kind": "evergreen",
+  "surface": "deception probes",
+  "type": "Concept",
+  "quote": "deception probes generalizing to multi-turn settings at AU-ROC 0.96-0.999 on held-out evaluation sets",
+  "id": "deception-probes",
+  "how": "new"
+ },
+ {
+  "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+  "kind": "evergreen",
+  "surface": "AU-ROC",
+  "type": "Metric",
+  "quote": "deception probes generalizing to multi-turn settings at AU-ROC 0.96-0.999",
+  "id": "au-roc",
+  "how": "new"
+ },
+ {
+  "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+  "kind": "evergreen",
+  "surface": "held-out evaluation sets",
+  "type": "Dataset",
+  "quote": "deception probes generalizing to multi-turn settings at AU-ROC 0.96-0.999 on held-out evaluation sets",
+  "id": "held-out-evaluation-sets",
+  "how": "new"
+ },
+ {
+  "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+  "kind": "evergreen",
+  "surface": "filter view",
+  "type": "Concept",
+  "quote": "the filter view puts probes at 20-40% false-alarm rates as an 80-90%-of-traffic screen, while the DeepMind shape runs the probe on 100% of traffic",
+  "id": "filter-view",
+  "how": "new"
+ },
+ {
+  "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+  "kind": "evergreen",
+  "surface": "DeepMind shape",
+  "type": "Concept",
+  "quote": "the filter view puts probes at 20-40% false-alarm rates as an 80-90%-of-traffic screen, while the DeepMind shape runs the probe on 100% of traffic",
+  "id": "deepmind-shape",
+  "how": "new"
  },
  {
   "note": "deferred-compression-must-run-off-the-critical-path",
@@ -70197,7 +70296,7 @@
   "type": "Concept",
   "quote": "Promotion requires an expected behaviour, not a bare 'bad' tag.",
   "id": "expected-behavior",
-  "how": "auto-merge string=0.97 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
@@ -80953,6 +81052,114 @@
   "quote": "Notes on: Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold",
   "id": "intent-drift-noise",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-interpretability-probes",
+  "kind": "source-note",
+  "surface": "Google DeepMind",
+  "type": "Organization",
+  "quote": "Google DeepMind put activation probes in front of live traffic on Gemini 2.5 Flash",
+  "id": "google-deepmind",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-interpretability-probes",
+  "kind": "source-note",
+  "surface": "Gemini 2.5 Flash",
+  "type": "Tool",
+  "quote": "Google DeepMind put activation probes in front of live traffic on Gemini 2.5 Flash",
+  "id": "gemini-2.5-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-interpretability-probes",
+  "kind": "source-note",
+  "surface": "probe",
+  "type": "Method",
+  "quote": "The probe is a logistic regression with a good view",
+  "id": "probe",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-interpretability-probes",
+  "kind": "source-note",
+  "surface": "logistic regression",
+  "type": "Method",
+  "quote": "The probe is a logistic regression with a good view",
+  "id": "logistic-regression",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-interpretability-probes",
+  "kind": "source-note",
+  "surface": "deterministic controls",
+  "type": "Concept",
+  "quote": "A probe is a strong third control and a terrible first one; deterministic controls come first.",
+  "id": "deterministic-controls",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-interpretability-probes",
+  "kind": "source-note",
+  "surface": "cascade",
+  "type": "Method",
+  "quote": "Its deployment shape is a cascade: run the probe on 100% of traffic and route only the ~8% uncertain band to a full LLM classifier",
+  "id": "cascade",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-interpretability-probes",
+  "kind": "source-note",
+  "surface": "linear classifier",
+  "type": "Method",
+  "quote": "a linear classifier reading one layer's activations, running at roughly a fiftieth the cost of an LLM classifier and beating it on accuracy",
+  "id": "linear-classifier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-interpretability-probes",
+  "kind": "source-note",
+  "surface": "LLM classifier",
+  "type": "Method",
+  "quote": "a linear classifier reading one layer's activations, running at roughly a fiftieth the cost of an LLM classifier and beating it on accuracy",
+  "id": "llm-classifiers",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-interpretability-probes",
+  "kind": "source-note",
+  "surface": "deception probes",
+  "type": "Method",
+  "quote": "Probes trained to detect strategic deception on simple role-play scenarios generalise to harder multi-turn settings with AU-ROCs reported between 0.96 and 0.999 on held-out evaluation sets.",
+  "id": "deception-probes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-interpretability-probes",
+  "kind": "source-note",
+  "surface": "AU-ROC",
+  "type": "Metric",
+  "quote": "Probes trained to detect strategic deception on simple role-play scenarios generalise to harder multi-turn settings with AU-ROCs reported between 0.96 and 0.999 on held-out evaluation sets.",
+  "id": "au-roc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-interpretability-probes",
+  "kind": "source-note",
+  "surface": "SAE-derived features",
+  "type": "Method",
+  "quote": "plain probes on raw activations match or exceed SAE-derived features",
+  "id": "sae-derived-features",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-interpretability-probes",
+  "kind": "source-note",
+  "surface": "behavioural detection",
+  "type": "Method",
+  "quote": "If you do not run the weights, spend the same effort on behavioural detection, which reads the trajectory instead of the activations and is available to everyone.",
+  "id": "behavioural-detection",
+  "how": "new"
  },
  {
   "note": "notes-on-introducing-advanced-tool-use-for-claude",

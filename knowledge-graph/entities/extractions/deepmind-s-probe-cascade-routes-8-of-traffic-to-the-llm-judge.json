@@ -1,0 +1,135 @@
+{
+ "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "42c71d080b2cbf6c",
+ "extracted_at": "2026-12-25T15:16:54-05:00",
+ "prompt_tokens": 1392,
+ "completion_tokens": 3929,
+ "reasoning_tokens": 2946,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.4,
+ "completion_tokens_all": 3929,
+ "entities": [
+  {
+   "name": "probe cascade",
+   "type": "Method",
+   "quote": "DeepMind's probe cascade routes ~8% of traffic to the LLM judge"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Tool",
+   "quote": "DeepMind's probe cascade routes ~8% of traffic to the LLM judge"
+  },
+  {
+   "name": "logistic regression",
+   "type": "Method",
+   "quote": "a logistic regression on residual-stream activations"
+  },
+  {
+   "name": "residual-stream activations",
+   "type": "Concept",
+   "quote": "a logistic regression on residual-stream activations"
+  },
+  {
+   "name": "Probes",
+   "type": "Concept",
+   "quote": "Probes beat LLM classifiers on accuracy when they route only the uncertain band of traffic to the judge"
+  },
+  {
+   "name": "LLM classifiers",
+   "type": "Tool",
+   "quote": "Probes beat LLM classifiers on accuracy when they route only the uncertain band of traffic to the judge"
+  },
+  {
+   "name": "deception probes",
+   "type": "Concept",
+   "quote": "deception probes generalizing to multi-turn settings at AU-ROC 0.96-0.999 on held-out evaluation sets"
+  },
+  {
+   "name": "AU-ROC",
+   "type": "Metric",
+   "quote": "deception probes generalizing to multi-turn settings at AU-ROC 0.96-0.999"
+  },
+  {
+   "name": "held-out evaluation sets",
+   "type": "Dataset",
+   "quote": "deception probes generalizing to multi-turn settings at AU-ROC 0.96-0.999 on held-out evaluation sets"
+  },
+  {
+   "name": "filter view",
+   "type": "Concept",
+   "quote": "the filter view puts probes at 20-40% false-alarm rates as an 80-90%-of-traffic screen, while the DeepMind shape runs the probe on 100% of traffic"
+  },
+  {
+   "name": "DeepMind shape",
+   "type": "Concept",
+   "quote": "the filter view puts probes at 20-40% false-alarm rates as an 80-90%-of-traffic screen, while the DeepMind shape runs the probe on 100% of traffic"
+  }
+ ],
+ "relations": [
+  {
+   "source": "probe cascade",
+   "relation": "uses",
+   "target": "LLM judge",
+   "quote": "DeepMind's probe cascade routes ~8% of traffic to the LLM judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote says probe cascade routes traffic to the LLM judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "logistic regression",
+   "relation": "uses",
+   "target": "residual-stream activations",
+   "quote": "a logistic regression on residual-stream activations",
+   "verifier": "supported",
+   "verifier_reason": "Quote says logistic regression on residual-stream activations.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Probes",
+   "relation": "improves_on",
+   "target": "LLM classifiers",
+   "quote": "Probes beat LLM classifiers on accuracy when they route only the uncertain band of traffic to the judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote says probes beat LLM classifiers on accuracy."
+  },
+  {
+   "source": "deception probes",
+   "relation": "measured_by",
+   "target": "AU-ROC",
+   "quote": "deception probes generalizing to multi-turn settings at AU-ROC 0.96-0.999",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports AU-ROC 0.96-0.999 for deception probes."
+  },
+  {
+   "source": "deception probes",
+   "relation": "evaluated_on",
+   "target": "held-out evaluation sets",
+   "quote": "deception probes generalizing to multi-turn settings at AU-ROC 0.96-0.999 on held-out evaluation sets",
+   "verifier": "supported",
+   "verifier_reason": "Quote says probes generalize on held-out evaluation sets."
+  },
+  {
+   "source": "filter view",
+   "relation": "contrasts_with",
+   "target": "DeepMind shape",
+   "quote": "the filter view puts probes at 20-40% false-alarm rates as an 80-90%-of-traffic screen, while the DeepMind shape runs the probe on 100% of traffic",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts filter view with DeepMind shape."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

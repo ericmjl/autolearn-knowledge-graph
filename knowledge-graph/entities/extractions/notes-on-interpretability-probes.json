@@ -1,0 +1,191 @@
+{
+ "note": "notes-on-interpretability-probes",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "547938aaa60e1058",
+ "extracted_at": "2026-12-25T15:18:12-05:00",
+ "prompt_tokens": 2018,
+ "completion_tokens": 7061,
+ "reasoning_tokens": 5590,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 198.5,
+ "completion_tokens_all": 7061,
+ "entities": [
+  {
+   "name": "Google DeepMind",
+   "type": "Organization",
+   "quote": "Google DeepMind put activation probes in front of live traffic on Gemini 2.5 Flash"
+  },
+  {
+   "name": "Gemini 2.5 Flash",
+   "type": "Tool",
+   "quote": "Google DeepMind put activation probes in front of live traffic on Gemini 2.5 Flash"
+  },
+  {
+   "name": "probe",
+   "type": "Method",
+   "quote": "The probe is a logistic regression with a good view"
+  },
+  {
+   "name": "logistic regression",
+   "type": "Method",
+   "quote": "The probe is a logistic regression with a good view"
+  },
+  {
+   "name": "deterministic controls",
+   "type": "Concept",
+   "quote": "A probe is a strong third control and a terrible first one; deterministic controls come first."
+  },
+  {
+   "name": "cascade",
+   "type": "Method",
+   "quote": "Its deployment shape is a cascade: run the probe on 100% of traffic and route only the ~8% uncertain band to a full LLM classifier"
+  },
+  {
+   "name": "linear classifier",
+   "type": "Method",
+   "quote": "a linear classifier reading one layer's activations, running at roughly a fiftieth the cost of an LLM classifier and beating it on accuracy"
+  },
+  {
+   "name": "LLM classifier",
+   "type": "Method",
+   "quote": "a linear classifier reading one layer's activations, running at roughly a fiftieth the cost of an LLM classifier and beating it on accuracy"
+  },
+  {
+   "name": "deception probes",
+   "type": "Method",
+   "quote": "Probes trained to detect strategic deception on simple role-play scenarios generalise to harder multi-turn settings with AU-ROCs reported between 0.96 and 0.999 on held-out evaluation sets."
+  },
+  {
+   "name": "AU-ROC",
+   "type": "Metric",
+   "quote": "Probes trained to detect strategic deception on simple role-play scenarios generalise to harder multi-turn settings with AU-ROCs reported between 0.96 and 0.999 on held-out evaluation sets."
+  },
+  {
+   "name": "SAE-derived features",
+   "type": "Method",
+   "quote": "plain probes on raw activations match or exceed SAE-derived features"
+  },
+  {
+   "name": "behavioural detection",
+   "type": "Method",
+   "quote": "If you do not run the weights, spend the same effort on behavioural detection, which reads the trajectory instead of the activations and is available to everyone."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Google DeepMind",
+   "relation": "uses",
+   "target": "probe",
+   "quote": "Google DeepMind put activation probes in front of live traffic on Gemini 2.5 Flash",
+   "verifier": "supported",
+   "verifier_reason": "DeepMind put activation probes in front of live traffic.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "probe",
+   "relation": "contrasts_with",
+   "target": "deterministic controls",
+   "quote": "A probe is a strong third control and a terrible first one; deterministic controls come first.",
+   "verifier": "supported",
+   "verifier_reason": "Probe is set against deterministic controls as third vs first control."
+  },
+  {
+   "source": "probe",
+   "relation": "part_of",
+   "target": "cascade",
+   "quote": "Its deployment shape is a cascade: run the probe on 100% of traffic and route only the ~8% uncertain band to a full LLM classifier",
+   "verifier": "supported",
+   "verifier_reason": "Probe is run as part of the cascade deployment shape."
+  },
+  {
+   "source": "cascade",
+   "relation": "uses",
+   "target": "probe",
+   "quote": "Its deployment shape is a cascade: run the probe on 100% of traffic and route only the ~8% uncertain band to a full LLM classifier",
+   "verifier": "supported",
+   "verifier_reason": "Cascade runs the probe on 100% of traffic.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "cascade",
+   "relation": "uses",
+   "target": "LLM classifier",
+   "quote": "Its deployment shape is a cascade: run the probe on 100% of traffic and route only the ~8% uncertain band to a full LLM classifier",
+   "verifier": "supported",
+   "verifier_reason": "Cascade routes uncertain band to a full LLM classifier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "linear classifier",
+   "relation": "improves_on",
+   "target": "LLM classifier",
+   "quote": "a linear classifier reading one layer's activations, running at roughly a fiftieth the cost of an LLM classifier and beating it on accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Linear classifier beats LLM classifier on accuracy."
+  },
+  {
+   "source": "deception probes",
+   "relation": "measured_by",
+   "target": "AU-ROC",
+   "quote": "Probes trained to detect strategic deception on simple role-play scenarios generalise to harder multi-turn settings with AU-ROCs reported between 0.96 and 0.999 on held-out evaluation sets.",
+   "verifier": "supported",
+   "verifier_reason": "AU-ROCs are reported for deception probes."
+  },
+  {
+   "source": "LLM classifier",
+   "relation": "part_of",
+   "target": "cascade",
+   "quote": "Its deployment shape is a cascade: run the probe on 100% of traffic and route only the ~8% uncertain band to a full LLM classifier",
+   "verifier": "supported",
+   "verifier_reason": "LLM classifier is routed to within the cascade."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Google DeepMind",
+   "relation": "uses",
+   "target": "Gemini 2.5 Flash",
+   "quote": "Google DeepMind put activation probes in front of live traffic on Gemini 2.5 Flash",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but only says probes were placed in front of Gemini traffic."
+  },
+  {
+   "source": "probe",
+   "relation": "uses",
+   "target": "logistic regression",
+   "quote": "The probe is a logistic regression with a good view",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says the probe is a logistic regression, not that it uses one."
+  },
+  {
+   "source": "probe",
+   "relation": "improves_on",
+   "target": "LLM classifier",
+   "quote": "The deployed DeepMind design routes roughly 8% of traffic - the probe's uncertain band - to a full LLM classifier, and lands better accuracy than the LLM alone at about 1/50th of its inference cost.",
+   "verifier": "co_mention",
+   "verifier_reason": "Better accuracy is attributed to the deployed design, not the probe alone."
+  },
+  {
+   "source": "probe",
+   "relation": "contrasts_with",
+   "target": "SAE-derived features",
+   "quote": "plain probes on raw activations match or exceed SAE-derived features",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote compares probes to SAE features (match/exceed), not contrast."
+  }
+ ]
+}

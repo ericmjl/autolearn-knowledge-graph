@@ -60865,6 +60865,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "probe-cascade": {
+   "name": "probe cascade",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "residual-stream-activations": {
+   "name": "residual-stream activations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deception-probes": {
+   "name": "deception probes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "au-roc": {
+   "name": "AU-ROC",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-evaluation-sets": {
+   "name": "held-out evaluation sets",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "filter-view": {
+   "name": "filter view",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deepmind-shape": {
+   "name": "DeepMind shape",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-controls": {
+   "name": "deterministic controls",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "linear-classifier": {
+   "name": "linear classifier",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sae-derived-features": {
+   "name": "SAE-derived features",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavioural-detection": {
+   "name": "behavioural detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -93550,6 +93616,76 @@
    "string": 0.8,
    "cosine": 0.865,
    "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "probe cascade",
+   "b": "probe-Flash cascade",
+   "b_id": "probe-flash-cascade",
+   "string": 0.812,
+   "cosine": 0.9,
+   "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "residual-stream activations",
+   "b": "residual stream",
+   "b_id": "residual-stream",
+   "string": 0.732,
+   "cosine": 0.863,
+   "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deception probes",
+   "b": "deception-probe sweep",
+   "b_id": "deception-probe-sweep",
+   "string": 0.833,
+   "cosine": 0.9,
+   "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AU-ROC",
+   "b": "AUROC",
+   "b_id": "auroc",
+   "string": 0.909,
+   "cosine": 0.748,
+   "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deterministic controls",
+   "b": "deterministic core",
+   "b_id": "deterministic-core",
+   "string": 0.872,
+   "cosine": 0.791,
+   "note": "notes-on-interpretability-probes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "linear classifier",
+   "b": "Input classifiers",
+   "b_id": "input-classifiers",
+   "string": 0.788,
+   "cosine": 0.801,
+   "note": "notes-on-interpretability-probes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SAE-derived features",
+   "b": "SAE features",
+   "b_id": "sae-features",
+   "string": 0.733,
+   "cosine": 0.891,
+   "note": "notes-on-interpretability-probes",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
