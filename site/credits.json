@@ -3380,6 +3380,13 @@
   "publication": "Groundy",
   "date": "2026-11-03"
  },
+ "multi-llm-systems-exhibit-robust-semantic-collapse": {
+  "title": "Multi-LLM Systems Exhibit Robust Semantic Collapse",
+  "url": "https://arxiv.org/abs/2605.17193",
+  "authors": "Kong, Weiyi, Lai, Shiyang, Piao, Jinghua, Evans, James",
+  "publication": "arXiv.org",
+  "date": "2026-05-16"
+ },
  "multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer": {
   "title": "Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
   "url": "https://www.alphaxiv.org/abs/2609.38372",
