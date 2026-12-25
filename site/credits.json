@@ -2575,6 +2575,13 @@
   "publication": "alignment.anthropic.com",
   "date": "2026-04-28"
  },
+ "investigating-reward-tampering-in-language-models": {
+  "title": "Investigating reward tampering in language models",
+  "url": "https://www.anthropic.com/research/reward-tampering",
+  "authors": "",
+  "publication": "Anthropic",
+  "date": "2024-06-17"
+ },
  "investigating-unintended-model-actions-in-our-evaluations-and-internal-use": {
   "title": "Investigating unintended model actions in our evaluations and internal use",
   "url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
