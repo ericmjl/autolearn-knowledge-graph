@@ -1,0 +1,112 @@
+{
+ "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0232df7ac588b86b",
+ "extracted_at": "2026-12-25T00:20:22-05:00",
+ "prompt_tokens": 1944,
+ "completion_tokens": 5125,
+ "reasoning_tokens": 4247,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 159.5,
+ "completion_tokens_all": 5125,
+ "entities": [
+  {
+   "name": "AI oncall",
+   "type": "Concept",
+   "quote": "The source argues that AI oncall is a distinct discipline: infrastructure being green does not mean the system is working."
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "Run an LLM-as-judge to score a random sample of live responses on factual accuracy, task completion, format adherence, and absence of harmful content."
+  },
+  {
+   "name": "token-spend ratios",
+   "type": "Metric",
+   "quote": "Alert on token-spend ratios, not absolute cost."
+  },
+  {
+   "name": "absolute cost",
+   "type": "Metric",
+   "quote": "Alert on token-spend ratios, not absolute cost."
+  },
+  {
+   "name": "Refusal rate",
+   "type": "Metric",
+   "quote": "Refusal rate is a leading indicator in both directions."
+  },
+  {
+   "name": "Session step count",
+   "type": "Metric",
+   "quote": "Session step count exposes loops before cost or errors."
+  },
+  {
+   "name": "multi-metric alerting",
+   "type": "Method",
+   "quote": "multi-metric alerting combining quality, engagement proxies, and session length reduces false positives by roughly 40% versus any single signal."
+  },
+  {
+   "name": "single signal",
+   "type": "Concept",
+   "quote": "multi-metric alerting combining quality, engagement proxies, and session length reduces false positives by roughly 40% versus any single signal."
+  },
+  {
+   "name": "golden eval dataset",
+   "type": "Dataset",
+   "quote": "fan out and strengthen in the first 24 hours (golden eval dataset, log automation)"
+  },
+  {
+   "name": "staged approach",
+   "type": "Concept",
+   "quote": "The staged approach: contain in the first hour (fallback model, feature flag, output filtering, temperature reduction), fan out and strengthen in the first 24 hours (golden eval dataset, log automation), then fix at the source and build regression tests from every failure mode."
+  },
+  {
+   "name": "GetOnStack incident",
+   "type": "Concept",
+   "quote": "The GetOnStack incident is the canonical example: context accumulation grew token usage from 5,000 to 80,000+ tokens per session step, a 16x ratio"
+  },
+  {
+   "name": "LangChain",
+   "type": "Tool",
+   "quote": "four LangChain agents looped indefinitely"
+  }
+ ],
+ "relations": [
+  {
+   "source": "token-spend ratios",
+   "relation": "contrasts_with",
+   "target": "absolute cost",
+   "quote": "Alert on token-spend ratios, not absolute cost.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets token-spend ratios against absolute cost as alternatives."
+  },
+  {
+   "source": "multi-metric alerting",
+   "relation": "improves_on",
+   "target": "single signal",
+   "quote": "multi-metric alerting combining quality, engagement proxies, and session length reduces false positives by roughly 40% versus any single signal.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says multi-metric alerting reduces false positives versus any single signal."
+  },
+  {
+   "source": "golden eval dataset",
+   "relation": "part_of",
+   "target": "staged approach",
+   "quote": "The staged approach: contain in the first hour (fallback model, feature flag, output filtering, temperature reduction), fan out and strengthen in the first 24 hours (golden eval dataset, log automation), then fix at the source and build regression tests from every failure mode.",
+   "verifier": "supported",
+   "verifier_reason": "Golden eval dataset is listed as a component of the staged approach."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

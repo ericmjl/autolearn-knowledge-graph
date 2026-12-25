@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 973,
+ "completion_tokens": 374,
+ "reasoning_tokens": 247,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.2,
+ "completion_tokens_all": 374,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "token-spend ratios",
+   "relation": "contrasts_with",
+   "target": "absolute cost",
+   "verdict": "supported",
+   "reason": "Quote sets token-spend ratios against absolute cost as alternatives."
+  },
+  {
+   "id": 1,
+   "source": "multi-metric alerting",
+   "relation": "improves_on",
+   "target": "single signal",
+   "verdict": "supported",
+   "reason": "Quote says multi-metric alerting reduces false positives versus any single signal."
+  },
+  {
+   "id": 2,
+   "source": "golden eval dataset",
+   "relation": "part_of",
+   "target": "staged approach",
+   "verdict": "supported",
+   "reason": "Golden eval dataset is listed as a component of the staged approach."
+  }
+ ]
+}

@@ -59898,6 +59898,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "ai-oncall": {
+   "name": "AI oncall",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-spend-ratios": {
+   "name": "token-spend ratios",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "absolute-cost": {
+   "name": "absolute cost",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "session-step-count": {
+   "name": "Session step count",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-metric-alerting": {
+   "name": "multi-metric alerting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-signal": {
+   "name": "single signal",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "staged-approach": {
+   "name": "staged approach",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "getonstack-incident": {
+   "name": "GetOnStack incident",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runaway-agents": {
+   "name": "runaway agents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "budget-checkpoint": {
+   "name": "budget checkpoint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-execution-reservation": {
+   "name": "pre-execution reservation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-cap": {
+   "name": "hard cap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -91873,6 +91945,56 @@
    "string": 0.811,
    "cosine": 0.847,
    "note": "notes-on-verify-what-agents-produce",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Session step count",
+   "b": "step count",
+   "b_id": "step-count",
+   "string": 0.714,
+   "cosine": 0.886,
+   "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "staged approach",
+   "b": "stages",
+   "b_id": "stages",
+   "string": 0.909,
+   "cosine": 0.725,
+   "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "budget checkpoint",
+   "b": "SFT checkpoint",
+   "b_id": "sft-checkpoint",
+   "string": 0.774,
+   "cosine": 0.748,
+   "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pre-execution reservation",
+   "b": "pre-execution estimates",
+   "b_id": "pre-execution-estimates",
+   "string": 0.766,
+   "cosine": 0.836,
+   "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hard cap",
+   "b": "hard cases",
+   "b_id": "hard-cases",
+   "string": 0.824,
+   "cosine": 0.762,
+   "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

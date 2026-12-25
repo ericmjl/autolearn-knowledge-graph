@@ -1,0 +1,38 @@
+{
+ "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 956,
+ "completion_tokens": 632,
+ "reasoning_tokens": 508,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.2,
+ "completion_tokens_all": 632,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "multi-metric alerting",
+   "relation": "contrasts_with",
+   "target": "absolute cost",
+   "verdict": "supported",
+   "reason": "Quote sets multi-metric alerting against absolute cost."
+  },
+  {
+   "id": 1,
+   "source": "multi-metric alerting",
+   "relation": "improves_on",
+   "target": "single signal",
+   "verdict": "supported",
+   "reason": "Quote says it cuts false positives versus any single signal."
+  },
+  {
+   "id": 2,
+   "source": "multi-metric alerting",
+   "relation": "measured_by",
+   "target": "false positives",
+   "verdict": "co_mention",
+   "reason": "False positives are a reported metric, not a benchmark/evaluation target."
+  }
+ ]
+}

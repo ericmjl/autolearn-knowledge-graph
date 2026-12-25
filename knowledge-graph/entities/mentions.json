@@ -36240,7 +36240,7 @@
   "type": "Concept",
   "quote": "verification has to move into a layered set of checks that read the work product",
   "id": "layered-set-of-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
@@ -36249,7 +36249,7 @@
   "type": "Concept",
   "quote": "In the GitLab verification playbook, objective checks such as formatting, types, dependency policy",
   "id": "gitlab-verification-playbook",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
@@ -36258,7 +36258,7 @@
   "type": "Concept",
   "quote": "objective checks such as formatting, types, dependency policy, and security and correctness rules",
   "id": "objective-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
@@ -36276,7 +36276,7 @@
   "type": "Concept",
   "quote": "Deterministic checks handle the rules, agent reasoning handles the reasoning",
   "id": "agent-reasoning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
@@ -36285,7 +36285,7 @@
   "type": "Concept",
   "quote": "selective human judgment stays for the close calls",
   "id": "selective-human-judgment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
@@ -36294,7 +36294,7 @@
   "type": "Concept",
   "quote": "The checks split into three layers.",
   "id": "three-layers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
@@ -48273,6 +48273,114 @@
   "type": "Metric",
   "quote": "A Welch's t-test on per-trace scores plus Cohen's d above the per-dimension floor",
   "id": "cohen-s-d",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+  "kind": "source-note",
+  "surface": "AI oncall",
+  "type": "Concept",
+  "quote": "The source argues that AI oncall is a distinct discipline: infrastructure being green does not mean the system is working.",
+  "id": "ai-oncall",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "Run an LLM-as-judge to score a random sample of live responses on factual accuracy, task completion, format adherence, and absence of harmful content.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+  "kind": "source-note",
+  "surface": "token-spend ratios",
+  "type": "Metric",
+  "quote": "Alert on token-spend ratios, not absolute cost.",
+  "id": "token-spend-ratios",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+  "kind": "source-note",
+  "surface": "absolute cost",
+  "type": "Metric",
+  "quote": "Alert on token-spend ratios, not absolute cost.",
+  "id": "absolute-cost",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+  "kind": "source-note",
+  "surface": "Refusal rate",
+  "type": "Metric",
+  "quote": "Refusal rate is a leading indicator in both directions.",
+  "id": "refusal-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+  "kind": "source-note",
+  "surface": "Session step count",
+  "type": "Metric",
+  "quote": "Session step count exposes loops before cost or errors.",
+  "id": "session-step-count",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+  "kind": "source-note",
+  "surface": "multi-metric alerting",
+  "type": "Method",
+  "quote": "multi-metric alerting combining quality, engagement proxies, and session length reduces false positives by roughly 40% versus any single signal.",
+  "id": "multi-metric-alerting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+  "kind": "source-note",
+  "surface": "single signal",
+  "type": "Concept",
+  "quote": "multi-metric alerting combining quality, engagement proxies, and session length reduces false positives by roughly 40% versus any single signal.",
+  "id": "single-signal",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+  "kind": "source-note",
+  "surface": "golden eval dataset",
+  "type": "Dataset",
+  "quote": "fan out and strengthen in the first 24 hours (golden eval dataset, log automation)",
+  "id": "golden-eval-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+  "kind": "source-note",
+  "surface": "staged approach",
+  "type": "Concept",
+  "quote": "The staged approach: contain in the first hour (fallback model, feature flag, output filtering, temperature reduction), fan out and strengthen in the first 24 hours (golden eval dataset, log automation), then fix at the source and build regression tests from every failure mode.",
+  "id": "staged-approach",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+  "kind": "source-note",
+  "surface": "GetOnStack incident",
+  "type": "Concept",
+  "quote": "The GetOnStack incident is the canonical example: context accumulation grew token usage from 5,000 to 80,000+ tokens per session step, a 16x ratio",
+  "id": "getonstack-incident",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+  "kind": "source-note",
+  "surface": "LangChain",
+  "type": "Tool",
+  "quote": "four LangChain agents looped indefinitely",
+  "id": "langchain",
   "how": "alias"
  },
  {
@@ -115683,7 +115791,7 @@
   "type": "Organization",
   "quote": "GitLab's AI-native playbook argues that when agents generate more than people can read",
   "id": "gitlab",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verify-what-agents-produce",
@@ -115692,7 +115800,7 @@
   "type": "Paper",
   "quote": "GitLab's AI-native playbook argues that when agents generate more than people can read",
   "id": "ai-native-playbook",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verify-what-agents-produce",
@@ -115719,7 +115827,7 @@
   "type": "Concept",
   "quote": "the tension between agent-written tests and the classic test pyramid",
   "id": "test-pyramid",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verify-what-agents-produce",
@@ -115728,7 +115836,7 @@
   "type": "Method",
   "quote": "a production CI verification pipeline with parallel specialized reviewers, retries, telemetry, and human break-glass overrides",
   "id": "ci-verification-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verify-what-agents-produce",
@@ -115737,7 +115845,7 @@
   "type": "Method",
   "quote": "a production CI verification pipeline with parallel specialized reviewers, retries, telemetry, and human break-glass overrides",
   "id": "parallel-specialized-reviewers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verify-what-agents-produce",
@@ -115746,7 +115854,7 @@
   "type": "Concept",
   "quote": "a production CI verification pipeline with parallel specialized reviewers, retries, telemetry, and human break-glass overrides",
   "id": "human-break-glass-overrides",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verify-what-agents-produce",
@@ -115755,7 +115863,7 @@
   "type": "Concept",
   "quote": "Err toward a cylinder test shape as agent effort cheapens.",
   "id": "cylinder-test-shape",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verify-what-agents-produce",
@@ -115764,7 +115872,7 @@
   "type": "Concept",
   "quote": "the tension between agent-written tests and the classic test pyramid",
   "id": "agent-written-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verify-what-agents-produce",
@@ -139893,6 +140001,87 @@
   "type": "Method",
   "quote": "Catching the gap needs evals that score the full interaction, not just the final answer",
   "id": "evals",
+  "how": "alias"
+ },
+ {
+  "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+  "kind": "evergreen",
+  "surface": "runaway agents",
+  "type": "Concept",
+  "quote": "Spend ratios and multi-metric alerting, not absolute cost, expose runaway agents",
+  "id": "runaway-agents",
+  "how": "new"
+ },
+ {
+  "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+  "kind": "evergreen",
+  "surface": "multi-metric alerting",
+  "type": "Method",
+  "quote": "Multi-metric alerting across response quality, engagement proxies, and session length cuts false positives by roughly 40% versus any single signal.",
+  "id": "multi-metric-alerting",
+  "how": "alias"
+ },
+ {
+  "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+  "kind": "evergreen",
+  "surface": "absolute cost",
+  "type": "Metric",
+  "quote": "while the absolute cost still looked unremarkable at the time",
+  "id": "absolute-cost",
+  "how": "alias"
+ },
+ {
+  "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+  "kind": "evergreen",
+  "surface": "false positives",
+  "type": "Metric",
+  "quote": "cuts false positives by roughly 40% versus any single signal",
+  "id": "false-positives",
+  "how": "alias"
+ },
+ {
+  "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+  "kind": "evergreen",
+  "surface": "single signal",
+  "type": "Concept",
+  "quote": "versus any single signal",
+  "id": "single-signal",
+  "how": "alias"
+ },
+ {
+  "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+  "kind": "evergreen",
+  "surface": "budget checkpoint",
+  "type": "Method",
+  "quote": "the budget checkpoint records the attempted spend before the action commits",
+  "id": "budget-checkpoint",
+  "how": "new"
+ },
+ {
+  "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+  "kind": "evergreen",
+  "surface": "pre-execution reservation",
+  "type": "Method",
+  "quote": "The pre-execution reservation, the ratio and multi-metric alerts, and the hard cap turn the signature into an action instead of a dashboard row.",
+  "id": "pre-execution-reservation",
+  "how": "new"
+ },
+ {
+  "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+  "kind": "evergreen",
+  "surface": "hard cap",
+  "type": "Concept",
+  "quote": "The pre-execution reservation, the ratio and multi-metric alerts, and the hard cap turn the signature into an action instead of a dashboard row.",
+  "id": "hard-cap",
+  "how": "new"
+ },
+ {
+  "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+  "kind": "evergreen",
+  "surface": "token usage",
+  "type": "Metric",
+  "quote": "context accumulation grew token usage from 5,000 to 80,000+ tokens per session step",
+  "id": "token-usage",
   "how": "alias"
  },
  {

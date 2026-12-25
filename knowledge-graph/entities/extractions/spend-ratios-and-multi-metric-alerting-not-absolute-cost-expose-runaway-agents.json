@@ -1,0 +1,98 @@
+{
+ "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ae0c76a34344c8c2",
+ "extracted_at": "2026-12-25T00:23:48-05:00",
+ "prompt_tokens": 1373,
+ "completion_tokens": 4339,
+ "reasoning_tokens": 3676,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 362.5,
+ "completion_tokens_all": 16339,
+ "entities": [
+  {
+   "name": "runaway agents",
+   "type": "Concept",
+   "quote": "Spend ratios and multi-metric alerting, not absolute cost, expose runaway agents"
+  },
+  {
+   "name": "multi-metric alerting",
+   "type": "Method",
+   "quote": "Multi-metric alerting across response quality, engagement proxies, and session length cuts false positives by roughly 40% versus any single signal."
+  },
+  {
+   "name": "absolute cost",
+   "type": "Metric",
+   "quote": "while the absolute cost still looked unremarkable at the time"
+  },
+  {
+   "name": "false positives",
+   "type": "Metric",
+   "quote": "cuts false positives by roughly 40% versus any single signal"
+  },
+  {
+   "name": "single signal",
+   "type": "Concept",
+   "quote": "versus any single signal"
+  },
+  {
+   "name": "budget checkpoint",
+   "type": "Method",
+   "quote": "the budget checkpoint records the attempted spend before the action commits"
+  },
+  {
+   "name": "pre-execution reservation",
+   "type": "Method",
+   "quote": "The pre-execution reservation, the ratio and multi-metric alerts, and the hard cap turn the signature into an action instead of a dashboard row."
+  },
+  {
+   "name": "hard cap",
+   "type": "Concept",
+   "quote": "The pre-execution reservation, the ratio and multi-metric alerts, and the hard cap turn the signature into an action instead of a dashboard row."
+  },
+  {
+   "name": "token usage",
+   "type": "Metric",
+   "quote": "context accumulation grew token usage from 5,000 to 80,000+ tokens per session step"
+  }
+ ],
+ "relations": [
+  {
+   "source": "multi-metric alerting",
+   "relation": "contrasts_with",
+   "target": "absolute cost",
+   "quote": "Spend ratios and multi-metric alerting, not absolute cost, expose runaway agents",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets multi-metric alerting against absolute cost."
+  },
+  {
+   "source": "multi-metric alerting",
+   "relation": "improves_on",
+   "target": "single signal",
+   "quote": "Multi-metric alerting across response quality, engagement proxies, and session length cuts false positives by roughly 40% versus any single signal.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it cuts false positives versus any single signal."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "multi-metric alerting",
+   "relation": "measured_by",
+   "target": "false positives",
+   "quote": "Multi-metric alerting across response quality, engagement proxies, and session length cuts false positives by roughly 40% versus any single signal.",
+   "verifier": "co_mention",
+   "verifier_reason": "False positives are a reported metric, not a benchmark/evaluation target."
+  }
+ ]
+}
