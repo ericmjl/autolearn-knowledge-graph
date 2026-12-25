@@ -45,6 +45,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates|Evidently AI Data Drift Checks: Thresholds and CI Gates]]
 - [[notes-on-multi-llm-systems-exhibit-robust-semantic-collapse|Multi-LLM Systems Exhibit Robust Semantic Collapse]]
 - [[notes-on-interpretability-probes|Interpretability & Probes]]
+- [[notes-on-neo-autonomous-ml-engineer|Neo — Autonomous ML Engineer]]
 
 ## Notes
 

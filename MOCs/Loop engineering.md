@@ -205,6 +205,7 @@
 - [[notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents|From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents]]
 - [[notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates|Evidently AI Data Drift Checks: Thresholds and CI Gates]]
 - [[notes-on-multi-llm-systems-exhibit-robust-semantic-collapse|Multi-LLM Systems Exhibit Robust Semantic Collapse]]
+- [[notes-on-neo-autonomous-ml-engineer|Neo — Autonomous ML Engineer]]
 
 ## Notes
 
@@ -414,6 +415,7 @@
 - [[warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path|Warm pools buy fast startup only when image pull and hydration leave the wait path]]
 - [[apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings|Apply compaction at prefix lookup and budget admission on the planned savings]]
 - [[deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge|DeepMind's probe cascade routes ~8% of traffic to the LLM judge]]
+- [[convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars|Convergence and real-scenario replay gate judge re-audits, not calendars]]
 
 ## Open questions
 

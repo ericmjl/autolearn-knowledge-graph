@@ -43880,6 +43880,62 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge.md"
+    },
+    {
+      "id": "raw-neo-autonomous-ml-engineer",
+      "type": "RawArticle",
+      "label": "Neo \u2014 Autonomous ML Engineer",
+      "title": "Neo \u2014 Autonomous ML Engineer",
+      "url": "https://heyneo.com/blog/assert-drift",
+      "hash_sha256": "f3e6715f0852f5ba",
+      "fetched_at": "2026-12-25T21:02:10Z",
+      "fetch_status": "ok",
+      "domain": "heyneo.com",
+      "path": "raw/neo-autonomous-ml-engineer.md",
+      "created_at": "2026-12-25T21:19:12Z"
+    },
+    {
+      "id": "notes-on-neo-autonomous-ml-engineer",
+      "type": "SourceNote",
+      "label": "Notes on: Neo \u2014 Autonomous ML Engineer",
+      "title": "Notes on: Neo \u2014 Autonomous ML Engineer",
+      "raw": "neo-autonomous-ml-engineer",
+      "url": "https://heyneo.com/blog/assert-drift",
+      "created_at": "2026-12-25T21:06:12Z",
+      "updated_at": "2026-12-25T21:06:12Z",
+      "path": "source-notes/notes-on-neo-autonomous-ml-engineer.md"
+    },
+    {
+      "id": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+      "type": "EvergreenNote",
+      "label": "Convergence and real-scenario replay gate judge re-audits, not calendars",
+      "title": "Convergence and real-scenario replay gate judge re-audits, not calendars",
+      "slug": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+      "inputs": [
+        "notes-on-neo-autonomous-ml-engineer",
+        "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest"
+      ],
+      "provenance_urls": [
+        "https://heyneo.com/blog/assert-drift",
+        "https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://metix.ai/research/agent-performance-drift"
+      ],
+      "created_at": "2026-12-25T21:15:34Z",
+      "updated_at": "2026-12-25T21:15:34Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars.md"
     }
   ],
   "edges": [
@@ -67070,6 +67126,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-interpretability-probes",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-interpretability-probes",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-interpretability-probes",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -69528,6 +69619,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
       "target": "raw-naive-retries-are-quietly-wrecking-your-production-agent"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-neo-autonomous-ml-engineer",
+      "target": "raw-neo-autonomous-ml-engineer"
     },
     {
       "type": "SUMMARIZES",
@@ -73934,6 +74030,16 @@
       "target": "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable",
       "why": "Note A builds on Note B\u2019s auditability claim by adding per-agent contribution accounting and removal-test measurement.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+      "target": "notes-on-neo-autonomous-ml-engineer"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+      "target": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest"
     },
     {
       "type": "SYNTHESIZES",
@@ -81099,35 +81205,7 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-interpretability-probes",
-      "target": "inference-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-interpretability-probes",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-interpretability-probes",
-      "target": "context-length",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
-      "target": "inference-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
+      "source": "notes-on-neo-autonomous-ml-engineer",
       "target": "long-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
