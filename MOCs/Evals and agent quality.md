@@ -362,6 +362,7 @@
 - [[notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold|Detecting silent model drift with recorded baselines… — Rightshold]]
 - [[notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm|From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents]]
 - [[notes-on-verify-what-agents-produce|Verify what agents produce]]
+- [[notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co|AI Oncall: What to Page On When Your System Thinks - TianPan.co]]
 
 ## Notes
 

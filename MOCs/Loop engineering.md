@@ -198,6 +198,7 @@
 - [[notes-on-your-agent-didn-t-fail-it-drifted-detecting-output-and|Your agent didn't fail, it drifted. Detecting output and…]]
 - [[notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e|AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents]]
 - [[notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold|Detecting silent model drift with recorded baselines… — Rightshold]]
+- [[notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co|AI Oncall: What to Page On When Your System Thinks - TianPan.co]]
 
 ## Notes
 

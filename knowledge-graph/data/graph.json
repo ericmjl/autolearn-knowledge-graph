@@ -43048,6 +43048,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run.md"
+    },
+    {
+      "id": "raw-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "type": "RawArticle",
+      "label": "AI Oncall: What to Page On When Your System Thinks - TianPan.co",
+      "title": "AI Oncall: What to Page On When Your System Thinks - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/04/17/ai-oncall-alerting-nondeterministic-systems",
+      "hash_sha256": "52127f4233c1c1c3",
+      "fetched_at": "2026-12-25T05:03:12Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co.md",
+      "created_at": "2026-12-25T05:16:13Z"
+    },
+    {
+      "id": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "type": "SourceNote",
+      "label": "Notes on: AI Oncall: What to Page On When Your System Thinks - TianPan.co",
+      "title": "Notes on: AI Oncall: What to Page On When Your System Thinks - TianPan.co",
+      "raw": "ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "url": "https://tianpan.co/blog/2026/04/17/ai-oncall-alerting-nondeterministic-systems",
+      "created_at": "2026-12-25T05:05:00Z",
+      "updated_at": "2026-12-25T05:05:00Z",
+      "path": "source-notes/notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co.md"
+    },
+    {
+      "id": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+      "type": "EvergreenNote",
+      "label": "Spend ratios and multi-metric alerting, not absolute cost, expose runaway agents",
+      "title": "Spend ratios and multi-metric alerting, not absolute cost, expose runaway agents",
+      "slug": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+      "inputs": [
+        "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+        "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026/04/17/ai-oncall-alerting-nondeterministic-systems",
+        "https://runcycles.io/blog/ai-agent-silent-failures-why-200-ok-is-the-most-dangerous-response",
+        "https://dev.to/opsveritas/your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts-1nc2",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://dev.to/oolongtea2026/the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing-55co"
+      ],
+      "created_at": "2026-12-25T05:12:53Z",
+      "updated_at": "2026-12-25T05:12:53Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents.md"
     }
   ],
   "edges": [
@@ -65895,6 +65945,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-verify-what-agents-produce",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-verify-what-agents-produce",
+      "target": "agent-reasoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+      "target": "agent-reasoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -66273,6 +66351,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
       "target": "raw-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "target": "raw-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co"
     },
     {
       "type": "SUMMARIZES",
@@ -78286,6 +78369,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+      "target": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+      "target": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
       "target": "notes-on-tool-calling"
     },
@@ -79684,29 +79777,50 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-verify-what-agents-produce",
-      "target": "unit-tests",
+      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-verify-what-agents-produce",
-      "target": "agent-reasoning",
+      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "target": "golden-eval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
-      "target": "exit-code",
+      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "target": "token-spend",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
-      "target": "agent-reasoning",
+      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "target": "non-determinism",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+      "target": "token-usage",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

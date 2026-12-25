@@ -82,6 +82,7 @@
 - [[benchmark-price-falls-fastest-at-sota-debut|Benchmark price falls fastest at SOTA debut]]
 - [[warm-pool-sizing-is-a-control-loop-over-burst-shape-cost-and-drain-rate|Warm pool sizing is a control loop over burst shape, cost, and drain rate]]
 - [[fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes|Fixed model defaults accrue a tax as the frontier commoditizes]]
+- [[spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents|Spend ratios and multi-metric alerting, not absolute cost, expose runaway agents]]
 
 ## Open questions
 
