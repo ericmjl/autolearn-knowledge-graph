@@ -4885,6 +4885,13 @@
   "publication": "AI.info",
   "date": "2026-12-11"
  },
+ "verify-what-agents-produce": {
+  "title": "Verify what agents produce",
+  "url": "https://about.gitlab.com/ai-native-playbook/topics/governing-and-scaling/verify-what-agents-produce/",
+  "authors": "",
+  "publication": "about.gitlab.com",
+  "date": "2026-01-01"
+ },
  "verifying-the-verifiers-towards-autonomous-policy-evaluation": {
   "title": "Verifying the Verifiers: Towards Autonomous Policy Evaluation",
   "url": "https://ape.socialcatalystlab.org/verify",
