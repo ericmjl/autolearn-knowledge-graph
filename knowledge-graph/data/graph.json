@@ -43167,6 +43167,78 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number.md"
+    },
+    {
+      "id": "optimization-target",
+      "type": "Concept",
+      "label": "Optimization Target",
+      "created_at": "2026-12-25T07:13:51.550157Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+        "harness-evolution-makes-the-harness-itself-the-optimization-target",
+        "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest",
+        "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+        "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+        "notes-on-skillopt",
+        "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
+        "same-model-verification-inherits-the-agent-s-blind-spots"
+      ]
+    },
+    {
+      "id": "raw-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+      "type": "RawArticle",
+      "label": "HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry",
+      "title": "HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry",
+      "url": "https://arxiv.org/html/2606.14249",
+      "hash_sha256": "aef7f6c7b88884d6",
+      "fetched_at": "2026-12-25T07:01:44Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry.md",
+      "created_at": "2026-12-25T07:13:51Z"
+    },
+    {
+      "id": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+      "type": "SourceNote",
+      "label": "Notes on: HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry",
+      "title": "Notes on: HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry",
+      "raw": "harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+      "url": "https://arxiv.org/html/2606.14249",
+      "created_at": "2026-12-25T07:03:38Z",
+      "updated_at": "2026-12-25T07:03:38Z",
+      "path": "source-notes/notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry.md"
+    },
+    {
+      "id": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+      "type": "EvergreenNote",
+      "label": "Deterministic gates and a trace-grounded Critic stop verifier gaming",
+      "title": "Deterministic gates and a trace-grounded Critic stop verifier gaming",
+      "slug": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+      "inputs": [
+        "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+        "harness-evolution-makes-the-harness-itself-the-optimization-target"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.14249",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-25T07:10:07Z",
+      "updated_at": "2026-12-25T07:10:07Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming.md"
     }
   ],
   "edges": [
@@ -67607,6 +67679,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+      "target": "raw-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
       "target": "raw-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking"
     },
@@ -73303,6 +73380,16 @@
       "target": "agentic-coding-expands-what-s-buildable-but-atrophies-skills",
       "why": "A builds on B's atrophy/supervision-paradox claim by adding concrete mechanisms, interventions, and a supervision rule.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+      "target": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+      "target": "harness-evolution-makes-the-harness-itself-the-optimization-target"
     },
     {
       "type": "SYNTHESIZES",
@@ -79907,6 +79994,90 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+      "target": "optimization-target",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+      "target": "five-benchmarks",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-skillopt",
+      "target": "optimization-target",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+      "target": "optimization-target",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evolution-makes-the-harness-itself-the-optimization-target",
+      "target": "optimization-target",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest",
+      "target": "optimization-target",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+      "target": "optimization-target",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
+      "target": "optimization-target",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "same-model-verification-inherits-the-agent-s-blind-spots",
+      "target": "optimization-target",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

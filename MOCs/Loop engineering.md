@@ -199,6 +199,7 @@
 - [[notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e|AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents]]
 - [[notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold|Detecting silent model drift with recorded baselines… — Rightshold]]
 - [[notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co|AI Oncall: What to Page On When Your System Thinks - TianPan.co]]
+- [[notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry|HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry]]
 
 ## Notes
 
@@ -403,6 +404,7 @@
 - [[nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks|Nightly eval with explicit thresholds catches drift in hours, not weeks]]
 - [[onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge|Onset gates need a lightweight independent detector, not a slow LLM judge]]
 - [[learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation|Learned compaction shifts the failure mode from the trigger to the continuation]]
+- [[deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming|Deterministic gates and a trace-grounded Critic stop verifier gaming]]
 
 ## Open questions
 
