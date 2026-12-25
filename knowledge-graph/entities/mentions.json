@@ -16083,6 +16083,87 @@
   "how": "alias"
  },
  {
+  "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+  "kind": "evergreen",
+  "surface": "Failure mining",
+  "type": "Method",
+  "quote": "Failure mining works on themes, not on raw traces",
+  "id": "failure-mining",
+  "how": "alias"
+ },
+ {
+  "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+  "kind": "evergreen",
+  "surface": "HDBSCAN",
+  "type": "Tool",
+  "quote": "HDBSCAN clusters the inputs (min_cluster_size 3)",
+  "id": "hdbscan",
+  "how": "new"
+ },
+ {
+  "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+  "kind": "evergreen",
+  "surface": "triage score",
+  "type": "Metric",
+  "quote": "A triage score ranks traces on cheap signals",
+  "id": "triage-score",
+  "how": "new"
+ },
+ {
+  "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "grows the golden set by 10-20 cases",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+  "kind": "evergreen",
+  "surface": "expected behavior",
+  "type": "Concept",
+  "quote": "each promoted case carries an expected behavior (must_cite, must_not_contain, judge rubric)",
+  "id": "expected-behavior",
+  "how": "alias"
+ },
+ {
+  "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+  "kind": "evergreen",
+  "surface": "per-tag pass rate",
+  "type": "Metric",
+  "quote": "gate releases on per-tag pass rate in CI",
+  "id": "per-tag-pass-rate",
+  "how": "new"
+ },
+ {
+  "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+  "kind": "evergreen",
+  "surface": "flat 92% pass rate",
+  "type": "Metric",
+  "quote": "A flat 92% pass rate can still hide a collapse in one cluster",
+  "id": "flat-92-pass-rate",
+  "how": "new"
+ },
+ {
+  "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+  "kind": "evergreen",
+  "surface": "CI",
+  "type": "Tool",
+  "quote": "wire them into CI before any fancier step",
+  "id": "ci",
+  "how": "alias"
+ },
+ {
+  "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+  "kind": "evergreen",
+  "surface": "random slice",
+  "type": "Concept",
+  "quote": "a random slice keeps the scorer from blindfolding the suite",
+  "id": "random-slice",
+  "how": "new"
+ },
+ {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
   "kind": "evergreen",
   "surface": "Qwen",
@@ -23388,7 +23469,7 @@
   "type": "Concept",
   "quote": "The in-turn diversity scorer in the in-turn scoring evergreen catches the lexical decay inside the session",
   "id": "lexical-decay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
@@ -23397,7 +23478,7 @@
   "type": "Method",
   "quote": "The in-turn diversity scorer in the in-turn scoring evergreen catches the lexical decay inside the session",
   "id": "in-turn-diversity-scorer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
@@ -23406,7 +23487,7 @@
   "type": "Concept",
   "quote": "The mechanistic analyses attribute the collapse to intrinsic properties of autoregressive generation, not to the alignment or conformity biases examined there.",
   "id": "autoregressive-generation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
@@ -23415,7 +23496,7 @@
   "type": "Concept",
   "quote": "The lexical layer is monitorable; the semantic layer is not.",
   "id": "lexical-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
@@ -23424,7 +23505,7 @@
   "type": "Concept",
   "quote": "The lexical layer is monitorable; the semantic layer is not.",
   "id": "semantic-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
@@ -23433,7 +23514,7 @@
   "type": "Concept",
   "quote": "Sparse topology, diverse design, and independence at the design level do more than any prompt-side intervention",
   "id": "sparse-topology",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
@@ -23442,7 +23523,7 @@
   "type": "Concept",
   "quote": "Sparse topology, diverse design, and independence at the design level do more than any prompt-side intervention",
   "id": "prompt-side-intervention",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
@@ -23451,7 +23532,7 @@
   "type": "Concept",
   "quote": "interacting multi-LLM systems converge semantically over 200 to 1,000 rounds despite apparent lexical variation",
   "id": "multi-llm-systems",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
@@ -23460,7 +23541,7 @@
   "type": "Concept",
   "quote": "interacting multi-LLM systems converge semantically over 200 to 1,000 rounds despite apparent lexical variation",
   "id": "lexical-variation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
@@ -70020,6 +70101,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+  "kind": "source-note",
+  "surface": "production traces",
+  "type": "Concept",
+  "quote": "turns production traces into a golden eval set",
+  "id": "production-traces",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+  "kind": "source-note",
+  "surface": "golden eval set",
+  "type": "Concept",
+  "quote": "turns production traces into a golden eval set",
+  "id": "golden-eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+  "kind": "source-note",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "gates releases on the golden set in CI",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+  "kind": "source-note",
+  "surface": "HDBSCAN",
+  "type": "Method",
+  "quote": "The source uses HDBSCAN with min_cluster_size 3",
+  "id": "hdbscan",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Tool",
+  "quote": "2.0 times (1.0 minus judge score) if an LLM judge ran",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+  "kind": "source-note",
+  "surface": "judge score",
+  "type": "Metric",
+  "quote": "2.0 times (1.0 minus judge score) if an LLM judge ran",
+  "id": "judge-score",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+  "kind": "source-note",
+  "surface": "CI",
+  "type": "Tool",
+  "quote": "gates releases on the golden set in CI",
+  "id": "ci",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+  "kind": "source-note",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "CI gates releases on golden-set pass rate",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+  "kind": "source-note",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "Common pitfalls include training on the eval set, dataset rot, and judge drift.",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+  "kind": "source-note",
+  "surface": "PII",
+  "type": "Concept",
+  "quote": "PII is redacted at capture",
+  "id": "pii",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+  "kind": "source-note",
+  "surface": "expected behaviour",
+  "type": "Concept",
+  "quote": "Promotion requires an expected behaviour, not a bare 'bad' tag.",
+  "id": "expected-behavior",
+  "how": "auto-merge string=0.97 cos=0.96"
+ },
+ {
+  "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+  "kind": "source-note",
+  "surface": "random sample",
+  "type": "Concept",
+  "quote": "adds a random sample of about 20% of the batch",
+  "id": "random-samples",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-frontier-risk-report-february-to-march-2026",
   "kind": "source-note",
   "surface": "METR",
@@ -94002,7 +94191,7 @@
   "type": "Paper",
   "quote": "# Notes on: Multi-LLM Systems Exhibit Robust Semantic Collapse",
   "id": "multi-llm-systems-exhibit-robust-semantic-collapse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
@@ -94011,7 +94200,7 @@
   "type": "Concept",
   "quote": "The authors show interacting multi-LLM systems exhibit semantic collapse, systematic convergence in semantic representations despite apparent lexical variation, with no retraining or weight updates.",
   "id": "semantic-collapse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
@@ -94038,7 +94227,7 @@
   "type": "Concept",
   "quote": "to sustain open-ended exploration in closed-loop settings",
   "id": "open-ended-exploration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
@@ -94047,7 +94236,7 @@
   "type": "Method",
   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
   "id": "intervention-implementations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
@@ -94056,7 +94245,7 @@
   "type": "Method",
   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
   "id": "decoding-parameters",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
@@ -94065,7 +94254,7 @@
   "type": "Method",
   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
   "id": "prompt-design",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
@@ -94074,7 +94263,7 @@
   "type": "Method",
   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
   "id": "agent-composition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
@@ -94083,7 +94272,7 @@
   "type": "Method",
   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
   "id": "activation-engineering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
@@ -94092,7 +94281,7 @@
   "type": "Method",
   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
   "id": "reinforcement-learning-run",
-  "how": "auto-merge string=0.92 cos=0.93"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",

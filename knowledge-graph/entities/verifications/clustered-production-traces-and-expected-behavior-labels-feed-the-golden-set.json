@@ -1,0 +1,38 @@
+{
+ "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 938,
+ "completion_tokens": 514,
+ "reasoning_tokens": 383,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.0,
+ "completion_tokens_all": 514,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Failure mining",
+   "relation": "uses",
+   "target": "random slice",
+   "verdict": "co_mention",
+   "reason": "Random slice is mentioned but not said to be used by failure mining."
+  },
+  {
+   "id": 1,
+   "source": "CI",
+   "relation": "uses",
+   "target": "per-tag pass rate",
+   "verdict": "supported",
+   "reason": "Quote says releases are gated on per-tag pass rate in CI."
+  },
+  {
+   "id": 2,
+   "source": "flat 92% pass rate",
+   "relation": "contrasts_with",
+   "target": "per-tag pass rate",
+   "verdict": "supported",
+   "reason": "Flat 92% pass rate is contrasted with per-tag pass rate."
+  }
+ ]
+}

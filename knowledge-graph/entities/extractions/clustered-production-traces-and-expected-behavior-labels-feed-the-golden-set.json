@@ -1,0 +1,99 @@
+{
+ "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5a1b781d0a25ffc3",
+ "extracted_at": "2026-12-25T14:17:12-05:00",
+ "prompt_tokens": 1369,
+ "completion_tokens": 5432,
+ "reasoning_tokens": 4845,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 160.5,
+ "completion_tokens_all": 5432,
+ "entities": [
+  {
+   "name": "Failure mining",
+   "type": "Method",
+   "quote": "Failure mining works on themes, not on raw traces"
+  },
+  {
+   "name": "HDBSCAN",
+   "type": "Tool",
+   "quote": "HDBSCAN clusters the inputs (min_cluster_size 3)"
+  },
+  {
+   "name": "triage score",
+   "type": "Metric",
+   "quote": "A triage score ranks traces on cheap signals"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "grows the golden set by 10-20 cases"
+  },
+  {
+   "name": "expected behavior",
+   "type": "Concept",
+   "quote": "each promoted case carries an expected behavior (must_cite, must_not_contain, judge rubric)"
+  },
+  {
+   "name": "per-tag pass rate",
+   "type": "Metric",
+   "quote": "gate releases on per-tag pass rate in CI"
+  },
+  {
+   "name": "flat 92% pass rate",
+   "type": "Metric",
+   "quote": "A flat 92% pass rate can still hide a collapse in one cluster"
+  },
+  {
+   "name": "CI",
+   "type": "Tool",
+   "quote": "wire them into CI before any fancier step"
+  },
+  {
+   "name": "random slice",
+   "type": "Concept",
+   "quote": "a random slice keeps the scorer from blindfolding the suite"
+  }
+ ],
+ "relations": [
+  {
+   "source": "flat 92% pass rate",
+   "relation": "contrasts_with",
+   "target": "per-tag pass rate",
+   "quote": "A flat 92% pass rate can still hide a collapse in one cluster, so gate releases on per-tag pass rate in CI",
+   "verifier": "supported",
+   "verifier_reason": "Flat 92% pass rate is contrasted with per-tag pass rate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Failure mining",
+   "relation": "uses",
+   "target": "random slice",
+   "quote": "Failure mining works on themes, not on raw traces, and a random slice keeps the scorer from blindfolding the suite.",
+   "verifier": "co_mention",
+   "verifier_reason": "Random slice is mentioned but not said to be used by failure mining."
+  },
+  {
+   "source": "CI",
+   "relation": "uses",
+   "target": "per-tag pass rate",
+   "quote": "so gate releases on per-tag pass rate in CI",
+   "verifier": "supported",
+   "verifier_reason": "Quote says releases are gated on per-tag pass rate in CI.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -26727,7 +26727,9 @@
   "random-samples": {
    "name": "Random samples",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "random sample"
+   ],
    "status": "auto"
   },
   "regression-set-refreshes": {
@@ -29438,7 +29440,9 @@
   "expected-behavior": {
    "name": "expected behavior",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "expected behaviour"
+   ],
    "status": "auto"
   },
   "healthy-controls": {
@@ -60829,6 +60833,36 @@
   "activation-engineering": {
    "name": "activation engineering",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hdbscan": {
+   "name": "HDBSCAN",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "triage-score": {
+   "name": "triage score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-tag-pass-rate": {
+   "name": "per-tag pass rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flat-92-pass-rate": {
+   "name": "flat 92% pass rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "random-slice": {
+   "name": "random slice",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -93466,6 +93500,56 @@
    "string": 0.81,
    "cosine": 0.749,
    "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "HDBSCAN",
+   "b": "DBSCAN",
+   "b_id": "dbscan",
+   "string": 0.923,
+   "cosine": 0.722,
+   "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "triage score",
+   "b": "train score",
+   "b_id": "train-score",
+   "string": 0.783,
+   "cosine": 0.734,
+   "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-tag pass rate",
+   "b": "average pass rate",
+   "b_id": "average-pass-rate",
+   "string": 0.824,
+   "cosine": 0.784,
+   "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flat 92% pass rate",
+   "b": "false-pass rate",
+   "b_id": "false-pass-rate",
+   "string": 0.75,
+   "cosine": 0.772,
+   "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "random slice",
+   "b": "Random samples",
+   "b_id": "random-samples",
+   "string": 0.8,
+   "cosine": 0.865,
+   "note": "clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

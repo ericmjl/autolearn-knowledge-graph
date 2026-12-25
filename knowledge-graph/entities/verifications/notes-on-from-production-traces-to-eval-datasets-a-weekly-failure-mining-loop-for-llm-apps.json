@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 898,
+ "completion_tokens": 782,
+ "reasoning_tokens": 646,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.3,
+ "completion_tokens_all": 782,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CI",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "CI gates releases on the golden set, actively using it."
+  },
+  {
+   "id": 1,
+   "source": "CI",
+   "relation": "uses",
+   "target": "pass rate",
+   "verdict": "co_mention",
+   "reason": "Pass rate is a metric CI is gated/scored on, not a tool it uses."
+  },
+  {
+   "id": 2,
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "judge score",
+   "verdict": "co_mention",
+   "reason": "Quote only gives a formula using judge score; no measurement relation asserted."
+  }
+ ]
+}
