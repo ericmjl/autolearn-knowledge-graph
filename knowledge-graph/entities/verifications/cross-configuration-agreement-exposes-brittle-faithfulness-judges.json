@@ -1,0 +1,62 @@
+{
+ "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1104,
+ "completion_tokens": 747,
+ "reasoning_tokens": 472,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.8,
+ "completion_tokens_all": 747,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RAGVue",
+   "relation": "measured_by",
+   "target": "agreement score",
+   "verdict": "co_mention",
+   "reason": "Quote mentions agreement score as surfaced by RAGVue, not as its measurement."
+  },
+  {
+   "id": 1,
+   "source": "RAGAS",
+   "relation": "contrasts_with",
+   "target": "RAGVue",
+   "verdict": "supported",
+   "reason": "\"while\" sets RAGAS and RAGVue against each other on faithfulness."
+  },
+  {
+   "id": 2,
+   "source": "RAGAS",
+   "relation": "evaluated_on",
+   "target": "StrategyQA-derived triplets",
+   "verdict": "supported",
+   "reason": "RAGAS faithfulness averaged 0.52 over StrategyQA-derived triplets."
+  },
+  {
+   "id": 3,
+   "source": "RAGVue",
+   "relation": "evaluated_on",
+   "target": "StrategyQA-derived triplets",
+   "verdict": "supported",
+   "reason": "RAGVue strict faithfulness averaged 0.40 over StrategyQA-derived triplets."
+  },
+  {
+   "id": 4,
+   "source": "RAGAS",
+   "relation": "measured_by",
+   "target": "faithfulness",
+   "verdict": "supported",
+   "reason": "RAGAS faithfulness averaged 0.52; faithfulness is the metric."
+  },
+  {
+   "id": 5,
+   "source": "RAGVue",
+   "relation": "measured_by",
+   "target": "strict faithfulness",
+   "verdict": "supported",
+   "reason": "RAGVue's strict faithfulness averaged 0.40; strict faithfulness is the metric."
+  }
+ ]
+}

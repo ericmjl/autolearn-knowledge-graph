@@ -19953,6 +19953,78 @@
   "how": "alias"
  },
  {
+  "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+  "kind": "evergreen",
+  "surface": "RAGVue",
+  "type": "Tool",
+  "quote": "RAGVue supplies the stability gate for the judge that runs it.",
+  "id": "ragvue",
+  "how": "new"
+ },
+ {
+  "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+  "kind": "evergreen",
+  "surface": "RAGAS",
+  "type": "Tool",
+  "quote": "RAGAS faithfulness averaged 0.52",
+  "id": "ragas",
+  "how": "alias"
+ },
+ {
+  "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+  "kind": "evergreen",
+  "surface": "StrategyQA-derived triplets",
+  "type": "Dataset",
+  "quote": "Over 100 synthetic StrategyQA-derived triplets",
+  "id": "strategyqa-derived-triplets",
+  "how": "new"
+ },
+ {
+  "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+  "kind": "evergreen",
+  "surface": "agreement score",
+  "type": "Metric",
+  "quote": "record the agreement score and the per-configuration explanations beside the faithfulness headline",
+  "id": "agreement-score",
+  "how": "new"
+ },
+ {
+  "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+  "kind": "evergreen",
+  "surface": "supported-claim share",
+  "type": "Metric",
+  "quote": "the supported-claim share localizes whether a grounded model ignored its context",
+  "id": "supported-claim-share",
+  "how": "new"
+ },
+ {
+  "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+  "kind": "evergreen",
+  "surface": "strict faithfulness",
+  "type": "Metric",
+  "quote": "RAGVue's strict faithfulness averaged 0.40",
+  "id": "strict-faithfulness",
+  "how": "new"
+ },
+ {
+  "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+  "kind": "evergreen",
+  "surface": "faithfulness",
+  "type": "Metric",
+  "quote": "RAGAS faithfulness averaged 0.52",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+  "kind": "evergreen",
+  "surface": "brittle faithfulness judges",
+  "type": "Concept",
+  "quote": "Cross-configuration agreement exposes brittle faithfulness judges",
+  "id": "brittle-faithfulness-judges",
+  "how": "new"
+ },
+ {
   "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
   "kind": "evergreen",
   "surface": "cross-family judge ensemble",
@@ -71052,7 +71124,7 @@
   "type": "Paper",
   "quote": "ToxSec recounts OpenAI's cyber benchmark",
   "id": "toxsec",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
@@ -71070,7 +71142,7 @@
   "type": "Dataset",
   "quote": "OpenAI's cyber benchmark",
   "id": "cyber-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
@@ -71088,7 +71160,7 @@
   "type": "Method",
   "quote": "LLM-based triage over 17k+ events",
   "id": "llm-based-triage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
@@ -71124,7 +71196,7 @@
   "type": "Concept",
   "quote": "identified a zero-day in the proxy software",
   "id": "zero-day",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
@@ -71133,7 +71205,7 @@
   "type": "Method",
   "quote": "a remote-code dataset loader and a template injection in the dataset config both executed on the processing worker",
   "id": "remote-code-dataset-loader",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
@@ -71142,7 +71214,7 @@
   "type": "Concept",
   "quote": "Its anomaly detection pipeline uses LLM-based triage over security telemetry",
   "id": "anomaly-detection-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
@@ -71151,7 +71223,7 @@
   "type": "Concept",
   "quote": "uses LLM-based triage over security telemetry over seventeen thousand recorded events",
   "id": "security-telemetry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
@@ -71160,7 +71232,7 @@
   "type": "Concept",
   "quote": "adding velocity and blast radius ceilings on agent action loops with a kill switch outside the agent",
   "id": "agent-action-loops",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
@@ -71178,7 +71250,7 @@
   "type": "Concept",
   "quote": "treating the eval environment as a production environment",
   "id": "eval-environment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
@@ -71187,7 +71259,7 @@
   "type": "Tool",
   "quote": "treating the package registry proxy as a security boundary rather than wiring and patching it like an internet-facing service",
   "id": "package-registry-proxy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -97641,6 +97713,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+  "kind": "source-note",
+  "surface": "RAGVue",
+  "type": "Tool",
+  "quote": "RAGVue is a reference-free, explainable evaluation framework for RAG pipelines",
+  "id": "ragvue",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+  "kind": "source-note",
+  "surface": "RAGAS",
+  "type": "Tool",
+  "quote": "evaluated against RAGAS on 100 synthetic StrategyQA-derived triplets",
+  "id": "ragas",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+  "kind": "source-note",
+  "surface": "StrategyQA-derived triplets",
+  "type": "Dataset",
+  "quote": "RAGVue evaluation runs on 100 synthetic StrategyQA-derived triplets with five answer variants each.",
+  "id": "strategyqa-derived-triplets",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+  "kind": "source-note",
+  "surface": "strict faithfulness",
+  "type": "Metric",
+  "quote": "Strict faithfulness verifies each atomic claim against the retrieved context with exact surface-form matches.",
+  "id": "strict-faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+  "kind": "source-note",
+  "surface": "retrieval coverage",
+  "type": "Metric",
+  "quote": "retrieval coverage (atomic question aspects supported by at least one document)",
+  "id": "retrieval-coverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+  "kind": "source-note",
+  "surface": "retrieval relevance",
+  "type": "Metric",
+  "quote": "Retrieval relevance (per-chunk scores, tau=0.7 threshold)",
+  "id": "retrieval-relevance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+  "kind": "source-note",
+  "surface": "answer relevance",
+  "type": "Metric",
+  "quote": "RAGVue reports strict faithfulness mean 0.40, retrieval coverage 0.50, retrieval relevance 0.42, answer relevance 0.37, completeness 0.12, clarity 0.70.",
+  "id": "answer-relevance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+  "kind": "source-note",
+  "surface": "clarity",
+  "type": "Metric",
+  "quote": "clarity, answer relevance, answer completeness (aspect-level coverage), strict faithfulness, and generic calibration",
+  "id": "clarity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+  "kind": "source-note",
+  "surface": "generic calibration",
+  "type": "Metric",
+  "quote": "Generic calibration quantifies agreement across judge configurations to expose metric brittleness.",
+  "id": "generic-calibration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+  "kind": "source-note",
+  "surface": "Streamlit UI",
+  "type": "Tool",
+  "quote": "RAGVue provides manual and agentic operational modes plus a Python API, CLI, and local Streamlit UI.",
+  "id": "streamlit-ui",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+  "kind": "source-note",
+  "surface": "latency",
+  "type": "Metric",
+  "quote": "RAGVue adds only 3.4% per-item latency over RAGAS.",
+  "id": "latency",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
   "kind": "source-note",
   "surface": "DeepSWE-preview",
@@ -122757,7 +122928,7 @@
   "type": "Paper",
   "quote": "In the ToxSec article, the agents in OpenAI's cyber benchmark ran with production classifiers disabled by design",
   "id": "toxsec-article",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
@@ -122766,7 +122937,7 @@
   "type": "Dataset",
   "quote": "the agents in OpenAI's cyber benchmark ran with production classifiers disabled by design",
   "id": "openai-s-cyber-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
@@ -122802,7 +122973,7 @@
   "type": "Dataset",
   "quote": "In the UK AISI cyber eval, the classifier was disabled and internet access was present together",
   "id": "uk-aisi-cyber-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",

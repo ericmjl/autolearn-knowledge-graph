@@ -59456,6 +59456,72 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "ragvue": {
+   "name": "RAGVue",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "strategyqa-derived-triplets": {
+   "name": "StrategyQA-derived triplets",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agreement-score": {
+   "name": "agreement score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "supported-claim-share": {
+   "name": "supported-claim share",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "strict-faithfulness": {
+   "name": "strict faithfulness",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "brittle-faithfulness-judges": {
+   "name": "brittle faithfulness judges",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrieval-coverage": {
+   "name": "retrieval coverage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrieval-relevance": {
+   "name": "retrieval relevance",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clarity": {
+   "name": "clarity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "generic-calibration": {
+   "name": "generic calibration",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "streamlit-ui": {
+   "name": "Streamlit UI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -91081,6 +91147,66 @@
    "string": 0.667,
    "cosine": 0.89,
    "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agreement score",
+   "b": "alignment score",
+   "b_id": "alignment-score",
+   "string": 0.8,
+   "cosine": 0.835,
+   "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "supported-claim share",
+   "b": "Unsupported-claim rate",
+   "b_id": "unsupported-claim-rate",
+   "string": 0.837,
+   "cosine": 0.716,
+   "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "strict faithfulness",
+   "b": "mean faithfulness",
+   "b_id": "mean-faithfulness",
+   "string": 0.722,
+   "cosine": 0.862,
+   "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "brittle faithfulness judges",
+   "b": "Faithfulness judge",
+   "b_id": "faithfulness-judge",
+   "string": 0.818,
+   "cosine": 0.867,
+   "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "retrieval coverage",
+   "b": "retrieval rank",
+   "b_id": "retrieval-rank",
+   "string": 0.75,
+   "cosine": 0.704,
+   "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "retrieval relevance",
+   "b": "retrieval rank",
+   "b_id": "retrieval-rank",
+   "string": 0.788,
+   "cosine": 0.791,
+   "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,117 @@
+{
+ "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "82f28905f31fee78",
+ "extracted_at": "2026-12-24T20:17:56-05:00",
+ "prompt_tokens": 1454,
+ "completion_tokens": 3093,
+ "reasoning_tokens": 2309,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 160.6,
+ "completion_tokens_all": 3093,
+ "entities": [
+  {
+   "name": "RAGVue",
+   "type": "Tool",
+   "quote": "RAGVue supplies the stability gate for the judge that runs it."
+  },
+  {
+   "name": "RAGAS",
+   "type": "Tool",
+   "quote": "RAGAS faithfulness averaged 0.52"
+  },
+  {
+   "name": "StrategyQA-derived triplets",
+   "type": "Dataset",
+   "quote": "Over 100 synthetic StrategyQA-derived triplets"
+  },
+  {
+   "name": "agreement score",
+   "type": "Metric",
+   "quote": "record the agreement score and the per-configuration explanations beside the faithfulness headline"
+  },
+  {
+   "name": "supported-claim share",
+   "type": "Metric",
+   "quote": "the supported-claim share localizes whether a grounded model ignored its context"
+  },
+  {
+   "name": "strict faithfulness",
+   "type": "Metric",
+   "quote": "RAGVue's strict faithfulness averaged 0.40"
+  },
+  {
+   "name": "faithfulness",
+   "type": "Metric",
+   "quote": "RAGAS faithfulness averaged 0.52"
+  },
+  {
+   "name": "brittle faithfulness judges",
+   "type": "Concept",
+   "quote": "Cross-configuration agreement exposes brittle faithfulness judges"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RAGAS",
+   "relation": "contrasts_with",
+   "target": "RAGVue",
+   "quote": "Over 100 synthetic StrategyQA-derived triplets, RAGAS faithfulness averaged 0.52 while RAGVue's strict faithfulness averaged 0.40",
+   "verifier": "supported",
+   "verifier_reason": "\"while\" sets RAGAS and RAGVue against each other on faithfulness."
+  },
+  {
+   "source": "RAGAS",
+   "relation": "evaluated_on",
+   "target": "StrategyQA-derived triplets",
+   "quote": "Over 100 synthetic StrategyQA-derived triplets, RAGAS faithfulness averaged 0.52 while RAGVue's strict faithfulness averaged 0.40",
+   "verifier": "supported",
+   "verifier_reason": "RAGAS faithfulness averaged 0.52 over StrategyQA-derived triplets."
+  },
+  {
+   "source": "RAGVue",
+   "relation": "evaluated_on",
+   "target": "StrategyQA-derived triplets",
+   "quote": "Over 100 synthetic StrategyQA-derived triplets, RAGAS faithfulness averaged 0.52 while RAGVue's strict faithfulness averaged 0.40",
+   "verifier": "supported",
+   "verifier_reason": "RAGVue strict faithfulness averaged 0.40 over StrategyQA-derived triplets."
+  },
+  {
+   "source": "RAGAS",
+   "relation": "measured_by",
+   "target": "faithfulness",
+   "quote": "RAGAS faithfulness averaged 0.52",
+   "verifier": "supported",
+   "verifier_reason": "RAGAS faithfulness averaged 0.52; faithfulness is the metric."
+  },
+  {
+   "source": "RAGVue",
+   "relation": "measured_by",
+   "target": "strict faithfulness",
+   "quote": "RAGVue's strict faithfulness averaged 0.40",
+   "verifier": "supported",
+   "verifier_reason": "RAGVue's strict faithfulness averaged 0.40; strict faithfulness is the metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "RAGVue",
+   "relation": "measured_by",
+   "target": "agreement score",
+   "quote": "RAGVue puts the judge's own stability next to that share: the agreement score and the per-configuration disagreements surface which configuration moved the number",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions agreement score as surfaced by RAGVue, not as its measurement."
+  }
+ ]
+}

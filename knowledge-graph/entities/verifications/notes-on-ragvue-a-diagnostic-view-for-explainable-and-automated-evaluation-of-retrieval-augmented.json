@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1341,
+ "completion_tokens": 1474,
+ "reasoning_tokens": 1082,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.5,
+ "completion_tokens_all": 1474,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RAGVue",
+   "relation": "evaluated_on",
+   "target": "StrategyQA-derived triplets",
+   "verdict": "supported",
+   "reason": "Evaluation explicitly runs on 100 synthetic StrategyQA-derived triplets."
+  },
+  {
+   "id": 1,
+   "source": "RAGVue",
+   "relation": "contrasts_with",
+   "target": "RAGAS",
+   "verdict": "supported",
+   "reason": "Quote contrasts RAGVue's separation with RAGAS's conflation."
+  },
+  {
+   "id": 2,
+   "source": "RAGVue",
+   "relation": "improves_on",
+   "target": "RAGAS",
+   "verdict": "supported",
+   "reason": "RAGVue reports finer, more actionable statistics than RAGAS."
+  },
+  {
+   "id": 3,
+   "source": "RAGVue",
+   "relation": "measured_by",
+   "target": "strict faithfulness",
+   "verdict": "supported",
+   "reason": "RAGVue reports strict faithfulness mean 0.40."
+  },
+  {
+   "id": 4,
+   "source": "RAGVue",
+   "relation": "measured_by",
+   "target": "retrieval coverage",
+   "verdict": "supported",
+   "reason": "RAGVue reports retrieval coverage 0.50."
+  },
+  {
+   "id": 5,
+   "source": "RAGVue",
+   "relation": "measured_by",
+   "target": "retrieval relevance",
+   "verdict": "supported",
+   "reason": "RAGVue reports retrieval relevance 0.42."
+  },
+  {
+   "id": 6,
+   "source": "RAGVue",
+   "relation": "measured_by",
+   "target": "answer relevance",
+   "verdict": "supported",
+   "reason": "RAGVue reports answer relevance 0.37."
+  },
+  {
+   "id": 7,
+   "source": "RAGVue",
+   "relation": "measured_by",
+   "target": "clarity",
+   "verdict": "supported",
+   "reason": "RAGVue reports clarity 0.70."
+  },
+  {
+   "id": 8,
+   "source": "RAGVue",
+   "relation": "uses",
+   "target": "Streamlit UI",
+   "verdict": "co_mention",
+   "reason": "Quote says RAGVue provides a local Streamlit UI, not that it uses it."
+  },
+  {
+   "id": 9,
+   "source": "RAGVue",
+   "relation": "measured_by",
+   "target": "latency",
+   "verdict": "supported",
+   "reason": "RAGVue reports per-item latency overhead of 3.4%."
+  }
+ ]
+}
