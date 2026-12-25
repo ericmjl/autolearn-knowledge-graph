@@ -131,6 +131,7 @@
 - [[notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use|Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use]]
 - [[notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape|Quantifying Frontier LLM Capabilities for Container Sandbox Escape]]
 - [[notes-on-hacking-hugging-face-to-cheat-a-benchmark|Hacking Hugging Face to Cheat a Benchmark]]
+- [[notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi|Context Compaction in LLM Agents: Part 4 - Theory and Safety | Nazmi]]
 
 ## Notes
 
@@ -256,6 +257,7 @@
 - [[silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review|Silent vendor security changes force contractual notification and quarterly risk review]]
 - [[the-solution-variant-is-a-harness-check-not-just-a-task-check|The solution variant is a harness check, not just a task check]]
 - [[one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network|One proxied egress hop makes an eval sandbox a flat network]]
+- [[protect-governance-rules-as-state-the-compactor-cannot-read|Protect governance rules as state the compactor cannot read]]
 
 ## Open questions
 
