@@ -21313,15 +21313,17 @@
       "slug": "false-success-needs-a-witness-the-agent-cannot-author",
       "inputs": [
         "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
-        "agents-degrade-on-repo-tasks-and-may-falsely-report-success"
+        "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
+        "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents"
       ],
       "provenance_urls": [
         "https://clelp.ai/blog/agent-false-success-self-report-verification",
         "https://arxiv.org/abs/2401.07339",
-        "https://addyosmani.com/blog/ai-coding-workflow/"
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://ai.axisterian.com/news/from-confident-closing-to-silent-failure-characterizing-false--0be86ebbe9"
       ],
       "created_at": "2026-12-08T10:05:16Z",
-      "updated_at": "2026-12-08T10:05:16Z",
+      "updated_at": "2026-12-25T14:06:22Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -43554,6 +43556,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path.md"
+    },
+    {
+      "id": "raw-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+      "type": "RawArticle",
+      "label": "From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents",
+      "title": "From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents",
+      "url": "https://ai.axisterian.com/news/from-confident-closing-to-silent-failure-characterizing-false--0be86ebbe9",
+      "hash_sha256": "894686aa5be50929",
+      "fetched_at": "2026-12-25T14:01:58Z",
+      "fetch_status": "ok",
+      "domain": "ai.axisterian.com",
+      "path": "raw/from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents.md",
+      "created_at": "2026-12-25T14:10:18Z"
+    },
+    {
+      "id": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+      "type": "SourceNote",
+      "label": "Notes on: From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents",
+      "title": "Notes on: From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents",
+      "raw": "from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+      "url": "https://ai.axisterian.com/news/from-confident-closing-to-silent-failure-characterizing-false--0be86ebbe9",
+      "created_at": "2026-12-25T14:02:18Z",
+      "updated_at": "2026-12-25T14:02:18Z",
+      "path": "source-notes/notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents.md"
     }
   ],
   "edges": [
@@ -66625,6 +66651,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -67943,6 +67997,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents",
       "target": "raw-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+      "target": "raw-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents"
     },
     {
       "type": "SUMMARIZES",
@@ -74561,6 +74620,11 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success"
     },
     {
+      "type": "SYNTHESIZES",
+      "source": "false-success-needs-a-witness-the-agent-cannot-author",
+      "target": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents"
+    },
+    {
       "type": "EXTENDS",
       "source": "false-success-needs-a-witness-the-agent-cannot-author",
       "target": "independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment",
@@ -80554,29 +80618,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
-      "target": "coding-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
-      "target": "every-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
-      "target": "every-agent",
+      "source": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+      "target": "agent-trajectories",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

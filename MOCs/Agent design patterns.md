@@ -110,6 +110,7 @@
 - [[notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e|AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents]]
 - [[notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy|TMAS: Scaling Test-Time Compute via Multi-Agent Synergy]]
 - [[notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start|Multi-Tenant AI Agent Sandboxing on Kubernetes: gVisor, Kata, Warm Pools and Cold-Start Latency]]
+- [[notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents|From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents]]
 
 ## Notes
 

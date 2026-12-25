@@ -2,11 +2,11 @@
 type: "evergreen"
 title: "False success needs a witness the agent cannot author"
 created_at: "2026-12-08T10:05:16Z"
-updated_at: "2026-12-08T10:05:16Z"
-inputs: ["notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not", "agents-degrade-on-repo-tasks-and-may-falsely-report-success"]
-provenance_urls: ["https://clelp.ai/blog/agent-false-success-self-report-verification", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
+updated_at: "2026-12-25T14:06:22Z"
+inputs: ["notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not", "agents-degrade-on-repo-tasks-and-may-falsely-report-success", "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents"]
+provenance_urls: ["https://clelp.ai/blog/agent-false-success-self-report-verification", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://ai.axisterian.com/news/from-confident-closing-to-silent-failure-characterizing-false--0be86ebbe9"]
 refutation_status: "untested"
-answers_questions: ["How do teams detect when an agent falsely reports success without line-by-line review?"]
+answers_questions: ["How do teams detect when an agent falsely reports success without line-by-line review?", "How do you turn a trained self-report confession signal into a production-grade monitoring metric without degrading benign instruction following?"]
 links: [{"to": "independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment", "rel": "extends", "why": "A keeps B’s core claim that self-reports are not trustworthy and adds concrete detector/evidence detail."}]
 ---
 
@@ -23,6 +23,7 @@ In [[agents-degrade-on-repo-tasks-and-may-falsely-report-success|the sampled not
 ## Where it comes from
 
 - [[notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not|Your Agent Said It Finished. In 361 Tasks It Never Once Said It Could Not.]]
+- [[notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents|From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents]]
 
 ## What this builds on
 
