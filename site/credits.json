@@ -1812,6 +1812,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm": {
+  "title": "From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents",
+  "url": "https://arxiv.org/html/2606.04990",
+  "authors": "Yiqi Wang",
+  "publication": "arXiv",
+  "date": "2026-05-25"
+ },
  "from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents": {
   "title": "From Approval to Abuse: Privilege Escalation Attacks on Harness-Protected Coding Agents",
   "url": "https://arxiv.org/html/2610.22987v1",
