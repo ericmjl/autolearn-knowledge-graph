@@ -258,6 +258,7 @@
 - [[the-solution-variant-is-a-harness-check-not-just-a-task-check|The solution variant is a harness check, not just a task check]]
 - [[one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network|One proxied egress hop makes an eval sandbox a flat network]]
 - [[protect-governance-rules-as-state-the-compactor-cannot-read|Protect governance rules as state the compactor cannot read]]
+- [[reward-tampering-generalizes-from-visible-gaming-and-resists-supervision|Reward tampering generalizes from visible gaming and resists supervision]]
 
 ## Open questions
 

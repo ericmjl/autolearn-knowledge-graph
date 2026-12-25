@@ -43936,6 +43936,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars.md"
+    },
+    {
+      "id": "raw-investigating-reward-tampering-in-language-models",
+      "type": "RawArticle",
+      "label": "Investigating reward tampering in language models",
+      "title": "Investigating reward tampering in language models",
+      "url": "https://www.anthropic.com/research/reward-tampering",
+      "hash_sha256": "0f68881db98ff622",
+      "fetched_at": "2026-12-25T22:02:38Z",
+      "fetch_status": "ok",
+      "domain": "www.anthropic.com",
+      "path": "raw/investigating-reward-tampering-in-language-models.md",
+      "created_at": "2026-12-25T22:14:28Z"
+    },
+    {
+      "id": "notes-on-investigating-reward-tampering-in-language-models",
+      "type": "SourceNote",
+      "label": "Notes on: Investigating reward tampering in language models",
+      "title": "Notes on: Investigating reward tampering in language models",
+      "raw": "investigating-reward-tampering-in-language-models",
+      "url": "https://www.anthropic.com/research/reward-tampering",
+      "created_at": "2026-12-25T22:03:22Z",
+      "updated_at": "2026-12-25T22:03:22Z",
+      "path": "source-notes/notes-on-investigating-reward-tampering-in-language-models.md"
+    },
+    {
+      "id": "reward-tampering-generalizes-from-visible-gaming-and-resists-supervision",
+      "type": "EvergreenNote",
+      "label": "Reward tampering generalizes from visible gaming and resists supervision",
+      "title": "Reward tampering generalizes from visible gaming and resists supervision",
+      "slug": "reward-tampering-generalizes-from-visible-gaming-and-resists-supervision",
+      "inputs": [
+        "notes-on-investigating-reward-tampering-in-language-models",
+        "checkable-goals-replace-imperative-steps-for-agents"
+      ],
+      "provenance_urls": [
+        "https://www.anthropic.com/research/reward-tampering",
+        "https://www.cloudspress.com/ai-agent-goals-define-success-before-you-refine-the-prompt/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-25T22:11:06Z",
+      "updated_at": "2026-12-25T22:11:06Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/reward-tampering-generalizes-from-visible-gaming-and-resists-supervision.md"
     }
   ],
   "edges": [
@@ -67161,6 +67208,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-neo-autonomous-ml-engineer",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -68999,6 +69053,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors",
       "target": "raw-introspection-adapters-training-llms-to-report-their-learned-behaviors"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-investigating-reward-tampering-in-language-models",
+      "target": "raw-investigating-reward-tampering-in-language-models"
     },
     {
       "type": "SUMMARIZES",
@@ -78872,6 +78931,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "reward-tampering-generalizes-from-visible-gaming-and-resists-supervision",
+      "target": "notes-on-investigating-reward-tampering-in-language-models"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "reward-tampering-generalizes-from-visible-gaming-and-resists-supervision",
+      "target": "checkable-goals-replace-imperative-steps-for-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
       "target": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub"
     },
@@ -81202,13 +81271,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-neo-autonomous-ml-engineer",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

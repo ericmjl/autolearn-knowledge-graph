@@ -46,6 +46,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-multi-llm-systems-exhibit-robust-semantic-collapse|Multi-LLM Systems Exhibit Robust Semantic Collapse]]
 - [[notes-on-interpretability-probes|Interpretability & Probes]]
 - [[notes-on-neo-autonomous-ml-engineer|Neo — Autonomous ML Engineer]]
+- [[notes-on-investigating-reward-tampering-in-language-models|Investigating reward tampering in language models]]
 
 ## Notes
 
