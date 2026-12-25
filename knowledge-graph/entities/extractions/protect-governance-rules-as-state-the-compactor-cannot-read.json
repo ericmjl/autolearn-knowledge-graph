@@ -1,0 +1,117 @@
+{
+ "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "66f9d6a8d8b46923",
+ "extracted_at": "2026-12-25T05:24:11-05:00",
+ "prompt_tokens": 1436,
+ "completion_tokens": 4426,
+ "reasoning_tokens": 3739,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 385.1,
+ "completion_tokens_all": 16426,
+ "entities": [
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "after one compaction step, pooled violations hit 30%"
+  },
+  {
+   "name": "rate-distortion lens",
+   "type": "Concept",
+   "quote": "a rate-distortion lens makes the choice explicit across layer, granularity, signal, timing, reversibility, adaptivity, and budget"
+  },
+  {
+   "name": "pinning",
+   "type": "Method",
+   "quote": "pinning restores 0% violation across all seven models at about 47 pinned tokens"
+  },
+  {
+   "name": "online compaction",
+   "type": "Method",
+   "quote": "production shape of online compaction for the task history"
+  },
+  {
+   "name": "naive pinning",
+   "type": "Method",
+   "quote": "lifts naive pinning from 0% to 17%"
+  },
+  {
+   "name": "explicit provenance instruction",
+   "type": "Method",
+   "quote": "only an explicit provenance instruction halves the residual to 10%"
+  },
+  {
+   "name": "violation",
+   "type": "Metric",
+   "quote": "after one compaction step, pooled violations hit 30%"
+  },
+  {
+   "name": "pinned tokens",
+   "type": "Concept",
+   "quote": "pinning restores 0% violation across all seven models at about 47 pinned tokens"
+  }
+ ],
+ "relations": [
+  {
+   "source": "compaction",
+   "relation": "measured_by",
+   "target": "violation",
+   "quote": "after one compaction step, pooled violations hit 30%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports violations after compaction, measuring it by violation rate."
+  },
+  {
+   "source": "pinning",
+   "relation": "measured_by",
+   "target": "violation",
+   "quote": "pinning restores 0% violation across all seven models at about 47 pinned tokens",
+   "verifier": "supported",
+   "verifier_reason": "Quote states pinning restores 0% violation, measuring pinning by violation."
+  },
+  {
+   "source": "explicit provenance instruction",
+   "relation": "improves_on",
+   "target": "naive pinning",
+   "quote": "operator-impersonation message in recent, non-summarized context lifts naive pinning from 0% to 17%, and only an explicit provenance instruction halves the residual to 10%",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts explicit provenance instruction with naive pinning, reducing residual."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "protected state",
+    "type": "Concept",
+    "quote": "governance rules must be protected state, not summary content"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "pinned tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "pinning",
+   "relation": "measured_by",
+   "target": "pinned tokens",
+   "quote": "pinning restores 0% violation across all seven models at about 47 pinned tokens",
+   "verifier": "co_mention",
+   "verifier_reason": "Pinned tokens is mentioned as amount, not as the metric measuring pinning."
+  }
+ ]
+}

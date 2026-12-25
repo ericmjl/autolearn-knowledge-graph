@@ -8282,7 +8282,9 @@
   "violation": {
    "name": "violation",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "violations"
+   ],
    "status": "auto"
   },
   "constraint-survival": {
@@ -8368,7 +8370,9 @@
   "compaction-eviction-attack": {
    "name": "Compaction-Eviction Attack",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "compaction-eviction attacks"
+   ],
    "status": "auto"
   },
   "kimi-k2.5": {
@@ -60248,6 +60252,60 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "context-compaction-in-llm-agents-part-4---theory-and-safety": {
+   "name": "Context Compaction in LLM Agents: Part 4 - Theory and Safety",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nazmi": {
+   "name": "Nazmi",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "governance-decay": {
+   "name": "governance decay",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "constraintrot-benchmark": {
+   "name": "ConstraintRot benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rate-distortion-lens": {
+   "name": "rate-distortion lens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-injection": {
+   "name": "fixed injection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-compaction": {
+   "name": "online compaction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "explicit-provenance-instruction": {
+   "name": "explicit provenance instruction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pinned-tokens": {
+   "name": "pinned tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -92523,6 +92581,56 @@
    "string": 0.857,
    "cosine": 0.946,
    "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "governance decay",
+   "b": "Governance dial",
+   "b_id": "governance-dial",
+   "string": 0.839,
+   "cosine": 0.737,
+   "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ConstraintRot benchmark",
+   "b": "ConstraintRot",
+   "b_id": "constraintrot",
+   "string": 0.722,
+   "cosine": 0.888,
+   "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "online compaction",
+   "b": "context compaction",
+   "b_id": "context-compaction",
+   "string": 0.8,
+   "cosine": 0.786,
+   "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "explicit provenance instruction",
+   "b": "Provenance Destruction",
+   "b_id": "provenance-destruction",
+   "string": 0.755,
+   "cosine": 0.738,
+   "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pinned tokens",
+   "b": "pinned model",
+   "b_id": "pinned-model",
+   "string": 0.75,
+   "cosine": 0.817,
+   "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

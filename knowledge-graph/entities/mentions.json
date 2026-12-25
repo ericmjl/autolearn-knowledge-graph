@@ -18861,7 +18861,7 @@
   "type": "Method",
   "quote": "TMAS runs five specialized agents, solution, verification, summary, experience, and guideline, over N parallel candidates per iteration",
   "id": "tmas",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
@@ -18870,7 +18870,7 @@
   "type": "Tool",
   "quote": "Qwen3-30B-A3B-Thinking-2507 climbs from 64.9 to 77.2 Pass@1 on full IMO-AnswerBench",
   "id": "qwen3-30b-a3b-thinking-2507",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
@@ -18888,7 +18888,7 @@
   "type": "Dataset",
   "quote": "the gap between the two backbones shrinks from 23.44 to 9.62 points on IMO-AnswerBench-50",
   "id": "imo-answerbench-50",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
@@ -18906,7 +18906,7 @@
   "type": "Method",
   "quote": "the 4B backbone reaches 73.5 with Hybrid-RL from 53.5",
   "id": "hybrid-rl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
@@ -18915,7 +18915,7 @@
   "type": "Concept",
   "quote": "with the experience bank storing low-level verified conclusions",
   "id": "experience-bank",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
@@ -18924,7 +18924,7 @@
   "type": "Concept",
   "quote": "the guideline bank storing high-level routes that later rollouts are steered away from",
   "id": "guideline-bank",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
@@ -18933,7 +18933,7 @@
   "type": "Concept",
   "quote": "Coordinated memory across agents, not more samples, scales test-time compute",
   "id": "test-time-compute",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coordinated-sabotage-evasion-needs-an-attacker-optimized-against-the-monitor",
@@ -59371,6 +59371,96 @@
   "quote": "a cheap model answers each request and reports a numeric self-confidence score, and the routing code sends requests below a threshold to a stronger model.",
   "id": "stronger-model",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+  "kind": "source-note",
+  "surface": "Context Compaction in LLM Agents: Part 4 - Theory and Safety",
+  "type": "Paper",
+  "quote": "Notes on: Context Compaction in LLM Agents: Part 4 - Theory and Safety | Nazmi",
+  "id": "context-compaction-in-llm-agents-part-4---theory-and-safety",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+  "kind": "source-note",
+  "surface": "Nazmi",
+  "type": "Person",
+  "quote": "Notes on: Context Compaction in LLM Agents: Part 4 - Theory and Safety | Nazmi",
+  "id": "nazmi",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+  "kind": "source-note",
+  "surface": "governance decay",
+  "type": "Concept",
+  "quote": "Compaction causes governance decay: policy delivered in a user turn or memory is not preserved by the harness.",
+  "id": "governance-decay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+  "kind": "source-note",
+  "surface": "constraint pinning",
+  "type": "Method",
+  "quote": "Constraint pinning extracts the governance rule into a separate buffer, re-injects it, and checks entailment.",
+  "id": "constraint-pinning",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+  "kind": "source-note",
+  "surface": "ConstraintRot benchmark",
+  "type": "Dataset",
+  "quote": "The ConstraintRot benchmark holds nine tasks, three repetitions, 1,323 episodes, seven model families",
+  "id": "constraintrot-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+  "kind": "source-note",
+  "surface": "violations",
+  "type": "Metric",
+  "quote": "Control condition: 0% violations. After one compaction step: 30% pooled violations",
+  "id": "violation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+  "kind": "source-note",
+  "surface": "compaction-eviction attacks",
+  "type": "Concept",
+  "quote": "Compaction-eviction attacks bias the benchmark via ingested context only.",
+  "id": "compaction-eviction-attack",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+  "kind": "source-note",
+  "surface": "rate-distortion lens",
+  "type": "Concept",
+  "quote": "The page surveys the rate-distortion lens on memory compaction",
+  "id": "rate-distortion-lens",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+  "kind": "source-note",
+  "surface": "DeepSeek-V4",
+  "type": "Tool",
+  "quote": "ranging 0% for GLM-5.1 to 59% for DeepSeek-V4 and Kimi-K2.5",
+  "id": "deepseek-v4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+  "kind": "source-note",
+  "surface": "fixed injection",
+  "type": "Method",
+  "quote": "fixed injection places an instruction in that content aimed at the summarizer",
+  "id": "fixed-injection",
+  "how": "new"
  },
  {
   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
@@ -113586,7 +113676,7 @@
   "type": "Tool",
   "quote": "With Qwen3-4B-Thinking-2507 and Hybrid-RL, the gap to the 30B model narrows from 23.44 to 9.62 points",
   "id": "qwen3-4b-thinking-2507",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
@@ -113604,7 +113694,7 @@
   "type": "Dataset",
   "quote": "At iteration 19 with Qwen3-30B-Thinking-2507, TMAS reaches 40.50 on IMO-AnswerBench-50 and 35.38 on HLE-Math-100",
   "id": "hle-math-100",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
@@ -113658,7 +113748,7 @@
   "type": "Method",
   "quote": "TMAS pairs the framework with a three-part hybrid reward RL scheme.",
   "id": "hybrid-reward-rl-scheme",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms",
@@ -129967,6 +130057,78 @@
   "quote": "LLMs cannot reliably distinguish instructions by origin",
   "id": "llms",
   "how": "alias"
+ },
+ {
+  "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
+  "kind": "evergreen",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "after one compaction step, pooled violations hit 30%",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
+  "kind": "evergreen",
+  "surface": "rate-distortion lens",
+  "type": "Concept",
+  "quote": "a rate-distortion lens makes the choice explicit across layer, granularity, signal, timing, reversibility, adaptivity, and budget",
+  "id": "rate-distortion-lens",
+  "how": "alias"
+ },
+ {
+  "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
+  "kind": "evergreen",
+  "surface": "pinning",
+  "type": "Method",
+  "quote": "pinning restores 0% violation across all seven models at about 47 pinned tokens",
+  "id": "pinning",
+  "how": "alias"
+ },
+ {
+  "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
+  "kind": "evergreen",
+  "surface": "online compaction",
+  "type": "Method",
+  "quote": "production shape of online compaction for the task history",
+  "id": "online-compaction",
+  "how": "new"
+ },
+ {
+  "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
+  "kind": "evergreen",
+  "surface": "naive pinning",
+  "type": "Method",
+  "quote": "lifts naive pinning from 0% to 17%",
+  "id": "naive-pinning",
+  "how": "alias"
+ },
+ {
+  "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
+  "kind": "evergreen",
+  "surface": "explicit provenance instruction",
+  "type": "Method",
+  "quote": "only an explicit provenance instruction halves the residual to 10%",
+  "id": "explicit-provenance-instruction",
+  "how": "new"
+ },
+ {
+  "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
+  "kind": "evergreen",
+  "surface": "violation",
+  "type": "Metric",
+  "quote": "after one compaction step, pooled violations hit 30%",
+  "id": "violation",
+  "how": "alias"
+ },
+ {
+  "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
+  "kind": "evergreen",
+  "surface": "pinned tokens",
+  "type": "Concept",
+  "quote": "pinning restores 0% violation across all seven models at about 47 pinned tokens",
+  "id": "pinned-tokens",
+  "how": "new"
  },
  {
   "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",

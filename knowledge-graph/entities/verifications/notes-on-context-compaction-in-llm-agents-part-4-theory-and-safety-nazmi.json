@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1169,
+ "completion_tokens": 1014,
+ "reasoning_tokens": 808,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 43.3,
+ "completion_tokens_all": 1014,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Context Compaction in LLM Agents: Part 4 - Theory and Safety",
+   "relation": "proposed_by",
+   "target": "Nazmi",
+   "verdict": "co_mention",
+   "reason": "Quote only lists Nazmi as author/notes source, not as introducer."
+  },
+  {
+   "id": 1,
+   "source": "constraint pinning",
+   "relation": "measured_by",
+   "target": "violations",
+   "verdict": "supported",
+   "reason": "Quote reports violations observed with constraint pinning."
+  },
+  {
+   "id": 2,
+   "source": "ConstraintRot benchmark",
+   "relation": "measured_by",
+   "target": "violations",
+   "verdict": "co_mention",
+   "reason": "Quote describes benchmark conditions and violation rates, not benchmark measured by violations."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek-V4",
+   "relation": "measured_by",
+   "target": "violations",
+   "verdict": "supported",
+   "reason": "Quote gives DeepSeek-V4 a 59% violation rate."
+  },
+  {
+   "id": 4,
+   "source": "fixed injection",
+   "relation": "part_of",
+   "target": "compaction-eviction attacks",
+   "verdict": "supported",
+   "reason": "Quote contrasts fixed injection with volume attack as compaction-eviction attack types."
+  }
+ ]
+}
