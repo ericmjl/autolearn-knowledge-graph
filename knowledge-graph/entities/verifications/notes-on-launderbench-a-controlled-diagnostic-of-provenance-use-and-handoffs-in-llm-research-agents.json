@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 992,
+ "completion_tokens": 997,
+ "reasoning_tokens": 830,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.3,
+ "completion_tokens_all": 997,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "retrieved-answering step",
+   "relation": "part_of",
+   "target": "LLM research agents",
+   "verdict": "supported",
+   "reason": "Quote explicitly identifies the step as part of LLM research agents."
+  },
+  {
+   "id": 1,
+   "source": "LaunderBench",
+   "relation": "uses",
+   "target": "retrieved-answering step",
+   "verdict": "co_mention",
+   "reason": "LaunderBench isolates the step; it does not say it uses it."
+  },
+  {
+   "id": 2,
+   "source": "weak-origin scenarios",
+   "relation": "contrasts_with",
+   "target": "solid controls",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned as matched sets, but no explicit contrast is asserted."
+  },
+  {
+   "id": 3,
+   "source": "explicit handoff",
+   "relation": "uses",
+   "target": "JSON field",
+   "verdict": "supported",
+   "reason": "The handoff carries the verdict as a JSON field."
+  }
+ ]
+}

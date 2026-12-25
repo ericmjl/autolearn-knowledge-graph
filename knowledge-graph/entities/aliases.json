@@ -9727,7 +9727,8 @@
    "name": "handoff patterns",
    "type": "Concept",
    "aliases": [
-    "handoff"
+    "handoff",
+    "Handoffs"
    ],
    "status": "auto"
   },
@@ -60360,6 +60361,72 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "launderbench": {
+   "name": "LaunderBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-use": {
+   "name": "Provenance Use",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-research-agents": {
+   "name": "LLM research agents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrieved-answering-step": {
+   "name": "retrieved-answering step",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weak-origin-scenarios": {
+   "name": "weak-origin scenarios",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "solid-controls": {
+   "name": "solid controls",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "explicit-handoff": {
+   "name": "explicit handoff",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "json-field": {
+   "name": "JSON field",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-verdict": {
+   "name": "provenance verdict",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "page-counts": {
+   "name": "page counts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "type-once-carry-the-license-handoff": {
+   "name": "type-once, carry-the-license handoff",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -92705,6 +92772,36 @@
    "string": 0.8,
    "cosine": 0.72,
    "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Provenance Use",
+   "b": "provenance",
+   "b_id": "provenance",
+   "string": 0.833,
+   "cosine": 0.915,
+   "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM research agents",
+   "b": "re-research",
+   "b_id": "re-research",
+   "string": 0.783,
+   "cosine": 0.666,
+   "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provenance verdict",
+   "b": "provenance contract",
+   "b_id": "provenance-contract",
+   "string": 0.757,
+   "cosine": 0.803,
+   "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

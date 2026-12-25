@@ -1,0 +1,162 @@
+{
+ "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "e55a10ccf574ec85",
+ "extracted_at": "2026-12-25T07:28:38-05:00",
+ "seconds": 882.1,
+ "chunks": 3,
+ "chunk_errors": [
+  {
+   "chunk": 2,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 31409,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "LaunderBench",
+   "type": "Dataset",
+   "quote": "LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents"
+  },
+  {
+   "name": "Provenance Use",
+   "type": "Concept",
+   "quote": "A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents"
+  },
+  {
+   "name": "Handoffs",
+   "type": "Concept",
+   "quote": "A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents"
+  },
+  {
+   "name": "LLM research agents",
+   "type": "Concept",
+   "quote": "LaunderBench isolates the retrieved-answering step of LLM research agents"
+  },
+  {
+   "name": "retrieved-answering step",
+   "type": "Concept",
+   "quote": "LaunderBench isolates the retrieved-answering step of LLM research agents"
+  },
+  {
+   "name": "weak-origin scenarios",
+   "type": "Concept",
+   "quote": "The benchmark holds 100 prior-free weak-origin scenarios across 20 domains and 96 matched solid controls"
+  },
+  {
+   "name": "solid controls",
+   "type": "Concept",
+   "quote": "The benchmark holds 100 prior-free weak-origin scenarios across 20 domains and 96 matched solid controls"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "GPT-4o marks 97 of 100 weak-origin cases correctly"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "five (GPT-5.5, o3, Claude Opus, Haiku, Sonnet) launder 0-5% while still accepting 79-100% of the solid controls"
+  },
+  {
+   "name": "o3",
+   "type": "Tool",
+   "quote": "five (GPT-5.5, o3, Claude Opus, Haiku, Sonnet) launder 0-5% while still accepting 79-100% of the solid controls"
+  },
+  {
+   "name": "Claude Opus",
+   "type": "Tool",
+   "quote": "five (GPT-5.5, o3, Claude Opus, Haiku, Sonnet) launder 0-5% while still accepting 79-100% of the solid controls"
+  },
+  {
+   "name": "explicit handoff",
+   "type": "Method",
+   "quote": "The repair is an explicit handoff: one upstream typer records the provenance verdict once"
+  },
+  {
+   "name": "JSON field",
+   "type": "Tool",
+   "quote": "With a correct verdict carried as a JSON field or templated sentence"
+  }
+ ],
+ "relations": [
+  {
+   "source": "retrieved-answering step",
+   "relation": "part_of",
+   "target": "LLM research agents",
+   "quote": "LaunderBench isolates the retrieved-answering step of LLM research agents",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly identifies the step as part of LLM research agents."
+  },
+  {
+   "source": "explicit handoff",
+   "relation": "uses",
+   "target": "JSON field",
+   "quote": "The repair is an explicit handoff: one upstream typer records the provenance verdict once, and cheaper carriers consume a briefing plus that verdict. With a correct verdict carried as a JSON field or templated sentence",
+   "verifier": "supported",
+   "verifier_reason": "The handoff carries the verdict as a JSON field.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "GPT-5.5",
+    "relation": "evaluated_on",
+    "target": "solid controls",
+    "quote": "five (GPT-5.5, o3, Claude Opus, Haiku, Sonnet) launder 0-5% while still accepting 79-100% of the solid controls"
+   },
+   "reason": "evaluated_on target is Concept"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "o3",
+    "relation": "evaluated_on",
+    "target": "solid controls",
+    "quote": "five (GPT-5.5, o3, Claude Opus, Haiku, Sonnet) launder 0-5% while still accepting 79-100% of the solid controls"
+   },
+   "reason": "evaluated_on target is Concept"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Claude Opus",
+    "relation": "evaluated_on",
+    "target": "solid controls",
+    "quote": "five (GPT-5.5, o3, Claude Opus, Haiku, Sonnet) launder 0-5% while still accepting 79-100% of the solid controls"
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 14,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LaunderBench",
+   "relation": "uses",
+   "target": "retrieved-answering step",
+   "quote": "LaunderBench isolates the retrieved-answering step of LLM research agents",
+   "verifier": "co_mention",
+   "verifier_reason": "LaunderBench isolates the step; it does not say it uses it."
+  },
+  {
+   "source": "weak-origin scenarios",
+   "relation": "contrasts_with",
+   "target": "solid controls",
+   "quote": "The benchmark holds 100 prior-free weak-origin scenarios across 20 domains and 96 matched solid controls",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned as matched sets, but no explicit contrast is asserted."
+  }
+ ]
+}

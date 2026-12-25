@@ -6144,7 +6144,7 @@
   "type": "Method",
   "quote": "A token canary catches silent model change before accuracy does",
   "id": "token-canary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
@@ -6162,7 +6162,7 @@
   "type": "Metric",
   "quote": "treats the output token count per sample as the leading indicator",
   "id": "output-token-count-per-sample",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
@@ -6207,7 +6207,7 @@
   "type": "Dataset",
   "quote": "A screen of 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026",
   "id": "aime-2025-to-2026",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
@@ -6216,7 +6216,7 @@
   "type": "Person",
   "quote": "livenerf holds a frozen 90-item panel",
   "id": "livenerf",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
@@ -6225,7 +6225,7 @@
   "type": "Concept",
   "quote": "livenerf holds a frozen 90-item panel",
   "id": "frozen-90-item-panel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
@@ -6243,7 +6243,7 @@
   "type": "Paper",
   "quote": "Catching a silent model change with a canary probe in your harness, Blog, SygentAI",
   "id": "catching-a-silent-model-change-with-a-canary-probe-in-your-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
@@ -57327,7 +57327,7 @@
   "type": "Dataset",
   "quote": "The project screened 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026 (four samples each)",
   "id": "aime-2025",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
@@ -57336,7 +57336,7 @@
   "type": "Metric",
   "quote": "The paired per-item score difference against baseline is the primary metric.",
   "id": "paired-per-item-score-difference",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
@@ -57354,7 +57354,7 @@
   "type": "Method",
   "quote": "The article then maps the pattern onto an own-harness canary probe",
   "id": "canary-probe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
@@ -82204,6 +82204,123 @@
   "quote": "A KV-cache fork suffix closes 95% of the gap.",
   "id": "kv-cache-fork-suffix",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+  "kind": "source-note",
+  "surface": "LaunderBench",
+  "type": "Dataset",
+  "quote": "LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
+  "id": "launderbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+  "kind": "source-note",
+  "surface": "Provenance Use",
+  "type": "Concept",
+  "quote": "A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
+  "id": "provenance-use",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+  "kind": "source-note",
+  "surface": "Handoffs",
+  "type": "Concept",
+  "quote": "A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
+  "id": "handoff-patterns",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+  "kind": "source-note",
+  "surface": "LLM research agents",
+  "type": "Concept",
+  "quote": "LaunderBench isolates the retrieved-answering step of LLM research agents",
+  "id": "llm-research-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+  "kind": "source-note",
+  "surface": "retrieved-answering step",
+  "type": "Concept",
+  "quote": "LaunderBench isolates the retrieved-answering step of LLM research agents",
+  "id": "retrieved-answering-step",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+  "kind": "source-note",
+  "surface": "weak-origin scenarios",
+  "type": "Concept",
+  "quote": "The benchmark holds 100 prior-free weak-origin scenarios across 20 domains and 96 matched solid controls",
+  "id": "weak-origin-scenarios",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+  "kind": "source-note",
+  "surface": "solid controls",
+  "type": "Concept",
+  "quote": "The benchmark holds 100 prior-free weak-origin scenarios across 20 domains and 96 matched solid controls",
+  "id": "solid-controls",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+  "kind": "source-note",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "GPT-4o marks 97 of 100 weak-origin cases correctly",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+  "kind": "source-note",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "five (GPT-5.5, o3, Claude Opus, Haiku, Sonnet) launder 0-5% while still accepting 79-100% of the solid controls",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+  "kind": "source-note",
+  "surface": "o3",
+  "type": "Tool",
+  "quote": "five (GPT-5.5, o3, Claude Opus, Haiku, Sonnet) launder 0-5% while still accepting 79-100% of the solid controls",
+  "id": "o3",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+  "kind": "source-note",
+  "surface": "Claude Opus",
+  "type": "Tool",
+  "quote": "five (GPT-5.5, o3, Claude Opus, Haiku, Sonnet) launder 0-5% while still accepting 79-100% of the solid controls",
+  "id": "claude-opus",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+  "kind": "source-note",
+  "surface": "explicit handoff",
+  "type": "Method",
+  "quote": "The repair is an explicit handoff: one upstream typer records the provenance verdict once",
+  "id": "explicit-handoff",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
+  "kind": "source-note",
+  "surface": "JSON field",
+  "type": "Tool",
+  "quote": "With a correct verdict carried as a JSON field or templated sentence",
+  "id": "json-field",
+  "how": "new"
  },
  {
   "note": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
@@ -130839,6 +130956,105 @@
   "type": "Concept",
   "quote": "a deterministic verifier requires each origin-guarded value to match a value in an accepted source before any sensitive tool executes",
   "id": "accepted-source",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+  "kind": "evergreen",
+  "surface": "provenance verdict",
+  "type": "Concept",
+  "quote": "the provenance verdict sets what the answer is allowed to claim",
+  "id": "provenance-verdict",
+  "how": "new"
+ },
+ {
+  "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+  "kind": "evergreen",
+  "surface": "page counts",
+  "type": "Concept",
+  "quote": "Provenance verdicts, not page counts, set what an agent may claim",
+  "id": "page-counts",
+  "how": "new"
+ },
+ {
+  "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+  "kind": "evergreen",
+  "surface": "LaunderBench",
+  "type": "Dataset",
+  "quote": "According to the LaunderBench source, models split into two cohorts",
+  "id": "launderbench",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+  "kind": "evergreen",
+  "surface": "weak-origin scenarios",
+  "type": "Concept",
+  "quote": "seven of twelve tested models launder 29-96% of weak-origin scenarios",
+  "id": "weak-origin-scenarios",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+  "kind": "evergreen",
+  "surface": "type-once, carry-the-license handoff",
+  "type": "Method",
+  "quote": "The fix is a type-once, carry-the-license handoff.",
+  "id": "type-once-carry-the-license-handoff",
+  "how": "new"
+ },
+ {
+  "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+  "kind": "evergreen",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "GPT-4o marks 97 of 100 weak-origin cases correctly",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+  "kind": "evergreen",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+  "kind": "evergreen",
+  "surface": "o3",
+  "type": "Tool",
+  "quote": "GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%",
+  "id": "o3",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+  "kind": "evergreen",
+  "surface": "Claude Opus",
+  "type": "Tool",
+  "quote": "GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%",
+  "id": "claude-opus",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+  "kind": "evergreen",
+  "surface": "Haiku",
+  "type": "Tool",
+  "quote": "GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%",
+  "id": "haiku",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+  "kind": "evergreen",
+  "surface": "Sonnet",
+  "type": "Tool",
+  "quote": "GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%",
+  "id": "sonnet",
   "how": "alias"
  },
  {

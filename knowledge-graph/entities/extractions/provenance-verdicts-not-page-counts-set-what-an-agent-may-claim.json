@@ -1,0 +1,141 @@
+{
+ "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f9e64e6a848ba361",
+ "extracted_at": "2026-12-25T07:15:05-05:00",
+ "prompt_tokens": 1424,
+ "completion_tokens": 4193,
+ "reasoning_tokens": 2974,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 80.7,
+ "completion_tokens_all": 4193,
+ "entities": [
+  {
+   "name": "provenance verdict",
+   "type": "Concept",
+   "quote": "the provenance verdict sets what the answer is allowed to claim"
+  },
+  {
+   "name": "page counts",
+   "type": "Concept",
+   "quote": "Provenance verdicts, not page counts, set what an agent may claim"
+  },
+  {
+   "name": "LaunderBench",
+   "type": "Dataset",
+   "quote": "According to the LaunderBench source, models split into two cohorts"
+  },
+  {
+   "name": "weak-origin scenarios",
+   "type": "Concept",
+   "quote": "seven of twelve tested models launder 29-96% of weak-origin scenarios"
+  },
+  {
+   "name": "type-once, carry-the-license handoff",
+   "type": "Method",
+   "quote": "The fix is a type-once, carry-the-license handoff."
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "GPT-4o marks 97 of 100 weak-origin cases correctly"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%"
+  },
+  {
+   "name": "o3",
+   "type": "Tool",
+   "quote": "GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%"
+  },
+  {
+   "name": "Claude Opus",
+   "type": "Tool",
+   "quote": "GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%"
+  },
+  {
+   "name": "Haiku",
+   "type": "Tool",
+   "quote": "GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%"
+  },
+  {
+   "name": "Sonnet",
+   "type": "Tool",
+   "quote": "GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "provenance verdict",
+   "relation": "contrasts_with",
+   "target": "page counts",
+   "quote": "Provenance verdicts, not page counts, set what an agent may claim",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets provenance verdicts against page counts."
+  },
+  {
+   "source": "type-once, carry-the-license handoff",
+   "relation": "uses",
+   "target": "provenance verdict",
+   "quote": "The fix is a type-once, carry-the-license handoff. One upstream typer records the provenance verdict once; cheaper carriers consume a briefing plus that verdict",
+   "verifier": "supported",
+   "verifier_reason": "Handoff records/carries the provenance verdict for carriers to consume.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-5.5",
+   "relation": "evaluated_on",
+   "target": "LaunderBench",
+   "quote": "According to the LaunderBench source, models split into two cohorts: seven of twelve tested models launder 29-96% of weak-origin scenarios, while GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.5 is reported among models tested on LaunderBench."
+  },
+  {
+   "source": "o3",
+   "relation": "evaluated_on",
+   "target": "LaunderBench",
+   "quote": "According to the LaunderBench source, models split into two cohorts: seven of twelve tested models launder 29-96% of weak-origin scenarios, while GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%",
+   "verifier": "supported",
+   "verifier_reason": "o3 is reported among models tested on LaunderBench."
+  },
+  {
+   "source": "Claude Opus",
+   "relation": "evaluated_on",
+   "target": "LaunderBench",
+   "quote": "According to the LaunderBench source, models split into two cohorts: seven of twelve tested models launder 29-96% of weak-origin scenarios, while GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus is reported among models tested on LaunderBench."
+  },
+  {
+   "source": "Haiku",
+   "relation": "evaluated_on",
+   "target": "LaunderBench",
+   "quote": "According to the LaunderBench source, models split into two cohorts: seven of twelve tested models launder 29-96% of weak-origin scenarios, while GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%",
+   "verifier": "supported",
+   "verifier_reason": "Haiku is reported among models tested on LaunderBench."
+  },
+  {
+   "source": "Sonnet",
+   "relation": "evaluated_on",
+   "target": "LaunderBench",
+   "quote": "According to the LaunderBench source, models split into two cohorts: seven of twelve tested models launder 29-96% of weak-origin scenarios, while GPT-5.5, o3, Claude Opus, Haiku, and Sonnet launder 0-5%",
+   "verifier": "supported",
+   "verifier_reason": "Sonnet is reported among models tested on LaunderBench."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

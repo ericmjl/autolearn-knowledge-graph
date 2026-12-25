@@ -1,0 +1,70 @@
+{
+ "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1311,
+ "completion_tokens": 665,
+ "reasoning_tokens": 394,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.7,
+ "completion_tokens_all": 665,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "provenance verdict",
+   "relation": "contrasts_with",
+   "target": "page counts",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets provenance verdicts against page counts."
+  },
+  {
+   "id": 1,
+   "source": "type-once, carry-the-license handoff",
+   "relation": "uses",
+   "target": "provenance verdict",
+   "verdict": "supported",
+   "reason": "Handoff records/carries the provenance verdict for carriers to consume."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5.5",
+   "relation": "evaluated_on",
+   "target": "LaunderBench",
+   "verdict": "supported",
+   "reason": "GPT-5.5 is reported among models tested on LaunderBench."
+  },
+  {
+   "id": 3,
+   "source": "o3",
+   "relation": "evaluated_on",
+   "target": "LaunderBench",
+   "verdict": "supported",
+   "reason": "o3 is reported among models tested on LaunderBench."
+  },
+  {
+   "id": 4,
+   "source": "Claude Opus",
+   "relation": "evaluated_on",
+   "target": "LaunderBench",
+   "verdict": "supported",
+   "reason": "Claude Opus is reported among models tested on LaunderBench."
+  },
+  {
+   "id": 5,
+   "source": "Haiku",
+   "relation": "evaluated_on",
+   "target": "LaunderBench",
+   "verdict": "supported",
+   "reason": "Haiku is reported among models tested on LaunderBench."
+  },
+  {
+   "id": 6,
+   "source": "Sonnet",
+   "relation": "evaluated_on",
+   "target": "LaunderBench",
+   "verdict": "supported",
+   "reason": "Sonnet is reported among models tested on LaunderBench."
+  }
+ ]
+}
