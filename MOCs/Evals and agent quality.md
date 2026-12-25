@@ -363,6 +363,7 @@
 - [[notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm|From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents]]
 - [[notes-on-verify-what-agents-produce|Verify what agents produce]]
 - [[notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co|AI Oncall: What to Page On When Your System Thinks - TianPan.co]]
+- [[notes-on-lesson-2-4-common-judge-failure-modes-buildevals|Lesson 2.4: Common judge failure modes | buildevals]]
 
 ## Notes
 
@@ -751,6 +752,7 @@
 - [[a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see|A sealed recorded baseline catches the drift a flat score cannot see]]
 - [[an-agent-asserted-citation-is-the-weakest-provenance-edge|An agent-asserted citation is the weakest provenance edge]]
 - [[layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run|Layered artifact checks, not the loop's green exit, verify an agent run]]
+- [[judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number|Judge failure is caught by a battery of tests, not one agreement number]]
 
 ## Open questions
 

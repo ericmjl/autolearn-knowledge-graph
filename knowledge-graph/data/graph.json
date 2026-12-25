@@ -43098,6 +43098,75 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents.md"
+    },
+    {
+      "id": "raw-lesson-2-4-common-judge-failure-modes-buildevals",
+      "type": "RawArticle",
+      "label": "Lesson 2.4: Common judge failure modes | buildevals",
+      "title": "Lesson 2.4: Common judge failure modes | buildevals",
+      "url": "https://buildevals.com/lessons/2-4-common-judge-failure-modes",
+      "hash_sha256": "515d5a136b14f82b",
+      "fetched_at": "2026-12-25T06:02:17Z",
+      "fetch_status": "ok",
+      "domain": "buildevals.com",
+      "path": "raw/lesson-2-4-common-judge-failure-modes-buildevals.md",
+      "created_at": "2026-12-25T06:16:51Z"
+    },
+    {
+      "id": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+      "type": "SourceNote",
+      "label": "Notes on: Lesson 2.4: Common judge failure modes | buildevals",
+      "title": "Notes on: Lesson 2.4: Common judge failure modes | buildevals",
+      "raw": "lesson-2-4-common-judge-failure-modes-buildevals",
+      "url": "https://buildevals.com/lessons/2-4-common-judge-failure-modes",
+      "created_at": "2026-12-25T06:03:00Z",
+      "updated_at": "2026-12-25T06:03:00Z",
+      "path": "source-notes/notes-on-lesson-2-4-common-judge-failure-modes-buildevals.md"
+    },
+    {
+      "id": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+      "type": "EvergreenNote",
+      "label": "Judge failure is caught by a battery of tests, not one agreement number",
+      "title": "Judge failure is caught by a battery of tests, not one agreement number",
+      "slug": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+      "inputs": [
+        "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+        "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline"
+      ],
+      "provenance_urls": [
+        "https://buildevals.com/lessons/2-4-common-judge-failure-modes",
+        "https://scorable.ai/post/multi-turn-llm-evaluation-techniques-2026",
+        "https://latenteval.ai/research/llm-as-a-judge-bias",
+        "https://aclanthology.org/2026.findings-emnlp.1571/",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://futureagi.com/blog/llm-as-judge-best-practices-2026/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://aitechconnect.in/tips/production-drift-detection-llm-evals",
+        "https://www.braintrust.dev/articles/agent-observability-complete-guide-2026",
+        "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.honeyhive.ai/learn/online-vs-offline-evaluation",
+        "https://arize.com/resources/agent-evals-from-traces/",
+        "https://www.evidentlyai.com/blog/how-to-align-llm-judge-with-human-labels",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4"
+      ],
+      "created_at": "2026-12-25T06:13:25Z",
+      "updated_at": "2026-12-25T06:13:25Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number.md"
     }
   ],
   "edges": [
@@ -65973,6 +66042,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "target": "golden-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "target": "token-spend",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "target": "non-determinism",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -67846,6 +67964,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
       "target": "raw-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+      "target": "raw-lesson-2-4-common-judge-failure-modes-buildevals"
     },
     {
       "type": "SUMMARIZES",
@@ -75220,6 +75343,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+      "target": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+      "target": "judge-drift-is-found-by-re-running-the-unchanged-calibration-set-not-by-the-headline"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
       "target": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems"
     },
@@ -79774,55 +79907,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
-      "target": "golden-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
-      "target": "token-spend",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
-      "target": "non-determinism",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
-      "target": "token-usage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
-      "target": "token-usage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
