@@ -201,6 +201,7 @@
 - [[notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co|AI Oncall: What to Page On When Your System Thinks - TianPan.co]]
 - [[notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry|HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry]]
 - [[notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai|Catching a silent model change with a canary probe in your harness, Blog, SygentAI]]
+- [[notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start|Multi-Tenant AI Agent Sandboxing on Kubernetes: gVisor, Kata, Warm Pools and Cold-Start Latency]]
 
 ## Notes
 
@@ -407,6 +408,7 @@
 - [[learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation|Learned compaction shifts the failure mode from the trigger to the continuation]]
 - [[deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming|Deterministic gates and a trace-grounded Critic stop verifier gaming]]
 - [[self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score|Self-evolution loops need a paired-evaluation gate, not the best score]]
+- [[warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path|Warm pools buy fast startup only when image pull and hydration leave the wait path]]
 
 ## Open questions
 

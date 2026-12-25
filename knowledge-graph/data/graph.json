@@ -43508,6 +43508,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/provenance-verdicts-not-page-counts-set-what-an-agent-may-claim.md"
+    },
+    {
+      "id": "raw-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+      "type": "RawArticle",
+      "label": "Multi-Tenant AI Agent Sandboxing on Kubernetes: gVisor, Kata, Warm Pools and Cold-Start Latency",
+      "title": "Multi-Tenant AI Agent Sandboxing on Kubernetes: gVisor, Kata, Warm Pools and Cold-Start Latency",
+      "url": "https://aiinfrainterviews.com/blog/kubernetes-agent-sandbox-isolation-warm-pools",
+      "hash_sha256": "64968798367209b5",
+      "fetched_at": "2026-12-25T13:02:04Z",
+      "fetch_status": "ok",
+      "domain": "aiinfrainterviews.com",
+      "path": "raw/multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start.md",
+      "created_at": "2026-12-25T13:15:07Z"
+    },
+    {
+      "id": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+      "type": "SourceNote",
+      "label": "Notes on: Multi-Tenant AI Agent Sandboxing on Kubernetes: gVisor, Kata, Warm Pools and Cold-Start Latency",
+      "title": "Notes on: Multi-Tenant AI Agent Sandboxing on Kubernetes: gVisor, Kata, Warm Pools and Cold-Start Latency",
+      "raw": "multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+      "url": "https://aiinfrainterviews.com/blog/kubernetes-agent-sandbox-isolation-warm-pools",
+      "created_at": "2026-12-25T13:02:35Z",
+      "updated_at": "2026-12-25T13:02:35Z",
+      "path": "source-notes/notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start.md"
+    },
+    {
+      "id": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+      "type": "EvergreenNote",
+      "label": "Warm pools buy fast startup only when image pull and hydration leave the wait path",
+      "title": "Warm pools buy fast startup only when image pull and hydration leave the wait path",
+      "slug": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+      "inputs": [
+        "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+        "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
+      ],
+      "provenance_urls": [
+        "https://aiinfrainterviews.com/blog/kubernetes-agent-sandbox-isolation-warm-pools",
+        "https://docs.openhands.dev/cookbook/warm-sandbox-pool",
+        "https://dev.to/aiagentengineering/how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies-14pk"
+      ],
+      "created_at": "2026-12-25T13:11:42Z",
+      "updated_at": "2026-12-25T13:11:42Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path.md"
     }
   ],
   "edges": [
@@ -68980,6 +69026,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+      "target": "raw-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-multi-turn-llm-evaluation-techniques-2026",
       "target": "raw-multi-turn-llm-evaluation-techniques-2026"
     },
@@ -80315,6 +80366,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+      "target": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+      "target": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity",
       "target": "notes-on-warm-sandbox-pool-openhands-docs"
     },
@@ -80490,6 +80551,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
