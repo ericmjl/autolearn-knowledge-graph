@@ -43580,6 +43580,56 @@
       "created_at": "2026-12-25T14:02:18Z",
       "updated_at": "2026-12-25T14:02:18Z",
       "path": "source-notes/notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents.md"
+    },
+    {
+      "id": "raw-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+      "type": "RawArticle",
+      "label": "Evidently AI Data Drift Checks: Thresholds and CI Gates",
+      "title": "Evidently AI Data Drift Checks: Thresholds and CI Gates",
+      "url": "https://fdetimes.net/en/tools/evidently-ai-data-drift-checks/",
+      "hash_sha256": "00889fccd1459dd6",
+      "fetched_at": "2026-12-25T15:02:11Z",
+      "fetch_status": "ok",
+      "domain": "fdetimes.net",
+      "path": "raw/evidently-ai-data-drift-checks-thresholds-and-ci-gates.md",
+      "created_at": "2026-12-25T15:14:13Z"
+    },
+    {
+      "id": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+      "type": "SourceNote",
+      "label": "Notes on: Evidently AI Data Drift Checks: Thresholds and CI Gates",
+      "title": "Notes on: Evidently AI Data Drift Checks: Thresholds and CI Gates",
+      "raw": "evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+      "url": "https://fdetimes.net/en/tools/evidently-ai-data-drift-checks/",
+      "created_at": "2026-12-25T15:02:41Z",
+      "updated_at": "2026-12-25T15:02:41Z",
+      "path": "source-notes/notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates.md"
+    },
+    {
+      "id": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+      "type": "EvergreenNote",
+      "label": "Reference dataset size sets the drift metric and the threshold",
+      "title": "Reference dataset size sets the drift metric and the threshold",
+      "slug": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+      "inputs": [
+        "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+        "reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch"
+      ],
+      "provenance_urls": [
+        "https://fdetimes.net/en/tools/evidently-ai-data-drift-checks/",
+        "https://www.codexical.com/posts/2026-06-18-llm-production-drift-reference-dataset",
+        "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-25T15:10:37Z",
+      "updated_at": "2026-12-25T15:10:37Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/reference-dataset-size-sets-the-drift-metric-and-the-threshold.md"
     }
   ],
   "edges": [
@@ -66679,6 +66729,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -67942,6 +67999,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
       "target": "raw-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+      "target": "raw-evidently-ai-data-drift-checks-thresholds-and-ci-gates"
     },
     {
       "type": "SUMMARIZES",
@@ -77978,6 +78040,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+      "target": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+      "target": "reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch",
       "target": "notes-on-your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical"
     },
@@ -80615,13 +80687,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
-      "target": "agent-trajectories",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

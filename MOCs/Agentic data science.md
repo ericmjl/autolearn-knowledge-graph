@@ -42,6 +42,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-models-recall-what-they-violate-constraint-adherence-in-multi-turn-llm-ideation|Models Recall What They Violate: Constraint Adherence in Multi-Turn LLM Ideation]]
 - [[notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in|The Marathon of Scientific Reasoning: Robustness of Scientific Agents to Perturbations in Multi-Turn Interactions]]
 - [[notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use|Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use]]
+- [[notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates|Evidently AI Data Drift Checks: Thresholds and CI Gates]]
 
 ## Notes
 
@@ -68,6 +69,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[source-aware-uncertainty-routing-decides-when-an-agent-should-answer-abstain-or-escalate|Source-aware uncertainty routing decides when an agent should answer, abstain, or escalate]]
 - [[evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents|Evidence trails, not single-sentence verdicts, catch deceptive agents]]
 - [[multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers|Multi-turn tasks hide a silent reliability gap behind clean answers]]
+- [[reference-dataset-size-sets-the-drift-metric-and-the-threshold|Reference dataset size sets the drift metric and the threshold]]
 
 ## Open questions
 

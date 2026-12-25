@@ -203,6 +203,7 @@
 - [[notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai|Catching a silent model change with a canary probe in your harness, Blog, SygentAI]]
 - [[notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start|Multi-Tenant AI Agent Sandboxing on Kubernetes: gVisor, Kata, Warm Pools and Cold-Start Latency]]
 - [[notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents|From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents]]
+- [[notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates|Evidently AI Data Drift Checks: Thresholds and CI Gates]]
 
 ## Notes
 

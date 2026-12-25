@@ -758,6 +758,7 @@
 - [[judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number|Judge failure is caught by a battery of tests, not one agreement number]]
 - [[a-token-canary-catches-silent-model-change-before-accuracy-does|A token canary catches silent model change before accuracy does]]
 - [[provenance-verdicts-not-page-counts-set-what-an-agent-may-claim|Provenance verdicts, not page counts, set what an agent may claim]]
+- [[reference-dataset-size-sets-the-drift-metric-and-the-threshold|Reference dataset size sets the drift metric and the threshold]]
 
 ## Open questions
 
