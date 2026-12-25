@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1111,
+ "completion_tokens": 477,
+ "reasoning_tokens": 254,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.3,
+ "completion_tokens_all": 477,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "semantic collapse",
+   "relation": "contrasts_with",
+   "target": "lexical variation",
+   "verdict": "supported",
+   "reason": "Quote sets semantic collapse against apparent lexical variation with \"despite\"."
+  },
+  {
+   "id": 1,
+   "source": "decoding parameters",
+   "relation": "part_of",
+   "target": "intervention implementations",
+   "verdict": "supported",
+   "reason": "Decoding parameters is listed among the intervention implementations tested."
+  },
+  {
+   "id": 2,
+   "source": "prompt design",
+   "relation": "part_of",
+   "target": "intervention implementations",
+   "verdict": "supported",
+   "reason": "Prompt design is listed among the intervention implementations tested."
+  },
+  {
+   "id": 3,
+   "source": "agent composition",
+   "relation": "part_of",
+   "target": "intervention implementations",
+   "verdict": "supported",
+   "reason": "Agent composition is listed among the intervention implementations tested."
+  },
+  {
+   "id": 4,
+   "source": "activation engineering",
+   "relation": "part_of",
+   "target": "intervention implementations",
+   "verdict": "supported",
+   "reason": "Activation engineering is listed among the intervention implementations tested."
+  },
+  {
+   "id": 5,
+   "source": "reinforcement learning",
+   "relation": "part_of",
+   "target": "intervention implementations",
+   "verdict": "supported",
+   "reason": "Reinforcement learning is listed among the intervention implementations tested."
+  }
+ ]
+}

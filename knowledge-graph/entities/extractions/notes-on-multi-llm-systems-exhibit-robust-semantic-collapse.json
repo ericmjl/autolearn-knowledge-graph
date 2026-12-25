@@ -1,0 +1,136 @@
+{
+ "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1fcdb784a8bd33ae",
+ "extracted_at": "2026-12-25T13:19:46-05:00",
+ "prompt_tokens": 1364,
+ "completion_tokens": 4134,
+ "reasoning_tokens": 2813,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 116.1,
+ "completion_tokens_all": 4134,
+ "entities": [
+  {
+   "name": "Multi-LLM Systems Exhibit Robust Semantic Collapse",
+   "type": "Paper",
+   "quote": "# Notes on: Multi-LLM Systems Exhibit Robust Semantic Collapse"
+  },
+  {
+   "name": "semantic collapse",
+   "type": "Concept",
+   "quote": "The authors show interacting multi-LLM systems exhibit semantic collapse, systematic convergence in semantic representations despite apparent lexical variation, with no retraining or weight updates."
+  },
+  {
+   "name": "lexical variation",
+   "type": "Concept",
+   "quote": "The authors show interacting multi-LLM systems exhibit semantic collapse, systematic convergence in semantic representations despite apparent lexical variation, with no retraining or weight updates."
+  },
+  {
+   "name": "autoregressive generation",
+   "type": "Concept",
+   "quote": "but is consistent with intrinsic properties of autoregressive generation."
+  },
+  {
+   "name": "open-ended exploration",
+   "type": "Concept",
+   "quote": "to sustain open-ended exploration in closed-loop settings"
+  },
+  {
+   "name": "intervention implementations",
+   "type": "Method",
+   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity."
+  },
+  {
+   "name": "decoding parameters",
+   "type": "Method",
+   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity."
+  },
+  {
+   "name": "prompt design",
+   "type": "Method",
+   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity."
+  },
+  {
+   "name": "agent composition",
+   "type": "Method",
+   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity."
+  },
+  {
+   "name": "activation engineering",
+   "type": "Method",
+   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity."
+  },
+  {
+   "name": "reinforcement learning",
+   "type": "Method",
+   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity."
+  },
+  {
+   "name": "semantic diversity",
+   "type": "Concept",
+   "quote": "did not reliably restore semantic diversity."
+  }
+ ],
+ "relations": [
+  {
+   "source": "semantic collapse",
+   "relation": "contrasts_with",
+   "target": "lexical variation",
+   "quote": "The authors show interacting multi-LLM systems exhibit semantic collapse, systematic convergence in semantic representations despite apparent lexical variation, with no retraining or weight updates.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets semantic collapse against apparent lexical variation with \"despite\"."
+  },
+  {
+   "source": "decoding parameters",
+   "relation": "part_of",
+   "target": "intervention implementations",
+   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
+   "verifier": "supported",
+   "verifier_reason": "Decoding parameters is listed among the intervention implementations tested."
+  },
+  {
+   "source": "prompt design",
+   "relation": "part_of",
+   "target": "intervention implementations",
+   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
+   "verifier": "supported",
+   "verifier_reason": "Prompt design is listed among the intervention implementations tested."
+  },
+  {
+   "source": "agent composition",
+   "relation": "part_of",
+   "target": "intervention implementations",
+   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
+   "verifier": "supported",
+   "verifier_reason": "Agent composition is listed among the intervention implementations tested."
+  },
+  {
+   "source": "activation engineering",
+   "relation": "part_of",
+   "target": "intervention implementations",
+   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
+   "verifier": "supported",
+   "verifier_reason": "Activation engineering is listed among the intervention implementations tested."
+  },
+  {
+   "source": "reinforcement learning",
+   "relation": "part_of",
+   "target": "intervention implementations",
+   "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
+   "verifier": "supported",
+   "verifier_reason": "Reinforcement learning is listed among the intervention implementations tested."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

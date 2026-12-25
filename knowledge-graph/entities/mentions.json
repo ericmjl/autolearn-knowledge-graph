@@ -11589,7 +11589,7 @@
   "type": "Paper",
   "quote": "According to the CARTA source, the harness prices each tool result by the tokens saved across remaining requests against the re-fetch cost",
   "id": "carta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
@@ -11598,7 +11598,7 @@
   "type": "Tool",
   "quote": "mean request throughput rises 14-32% over Concur",
   "id": "concur",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
@@ -11634,7 +11634,7 @@
   "type": "Method",
   "quote": "71.7% resolve with the masking plan",
   "id": "masking-plan",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
@@ -11643,7 +11643,7 @@
   "type": "Method",
   "quote": "rolling masking leaves 71% of returning requests cold",
   "id": "rolling-masking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
@@ -11661,7 +11661,7 @@
   "type": "Concept",
   "quote": "cumulative context tokens fall 36%",
   "id": "cumulative-context-tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
@@ -11670,7 +11670,7 @@
   "type": "Concept",
   "quote": "the engine applies the plan at prefix lookup only when the cached prefix ends at or before the first masked token",
   "id": "prefix-lookup",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
@@ -23370,6 +23370,105 @@
   "type": "Concept",
   "quote": "the check splits into six layers",
   "id": "six-layers",
+  "how": "alias"
+ },
+ {
+  "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+  "kind": "evergreen",
+  "surface": "semantic diversity",
+  "type": "Concept",
+  "quote": "Thirteen interventions, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, fail to restore semantic diversity.",
+  "id": "semantic-diversity",
+  "how": "alias"
+ },
+ {
+  "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+  "kind": "evergreen",
+  "surface": "lexical decay",
+  "type": "Concept",
+  "quote": "The in-turn diversity scorer in the in-turn scoring evergreen catches the lexical decay inside the session",
+  "id": "lexical-decay",
+  "how": "new"
+ },
+ {
+  "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+  "kind": "evergreen",
+  "surface": "in-turn diversity scorer",
+  "type": "Method",
+  "quote": "The in-turn diversity scorer in the in-turn scoring evergreen catches the lexical decay inside the session",
+  "id": "in-turn-diversity-scorer",
+  "how": "new"
+ },
+ {
+  "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+  "kind": "evergreen",
+  "surface": "autoregressive generation",
+  "type": "Concept",
+  "quote": "The mechanistic analyses attribute the collapse to intrinsic properties of autoregressive generation, not to the alignment or conformity biases examined there.",
+  "id": "autoregressive-generation",
+  "how": "new"
+ },
+ {
+  "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+  "kind": "evergreen",
+  "surface": "lexical layer",
+  "type": "Concept",
+  "quote": "The lexical layer is monitorable; the semantic layer is not.",
+  "id": "lexical-layer",
+  "how": "new"
+ },
+ {
+  "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+  "kind": "evergreen",
+  "surface": "semantic layer",
+  "type": "Concept",
+  "quote": "The lexical layer is monitorable; the semantic layer is not.",
+  "id": "semantic-layer",
+  "how": "new"
+ },
+ {
+  "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+  "kind": "evergreen",
+  "surface": "sparse topology",
+  "type": "Concept",
+  "quote": "Sparse topology, diverse design, and independence at the design level do more than any prompt-side intervention",
+  "id": "sparse-topology",
+  "how": "new"
+ },
+ {
+  "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+  "kind": "evergreen",
+  "surface": "prompt-side intervention",
+  "type": "Concept",
+  "quote": "Sparse topology, diverse design, and independence at the design level do more than any prompt-side intervention",
+  "id": "prompt-side-intervention",
+  "how": "new"
+ },
+ {
+  "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+  "kind": "evergreen",
+  "surface": "multi-LLM systems",
+  "type": "Concept",
+  "quote": "interacting multi-LLM systems converge semantically over 200 to 1,000 rounds despite apparent lexical variation",
+  "id": "multi-llm-systems",
+  "how": "new"
+ },
+ {
+  "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+  "kind": "evergreen",
+  "surface": "lexical variation",
+  "type": "Concept",
+  "quote": "interacting multi-LLM systems converge semantically over 200 to 1,000 rounds despite apparent lexical variation",
+  "id": "lexical-variation",
+  "how": "new"
+ },
+ {
+  "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+  "kind": "evergreen",
+  "surface": "aggregate metric",
+  "type": "Concept",
+  "quote": "before any aggregate metric moves",
+  "id": "aggregate-metrics",
   "how": "alias"
  },
  {
@@ -57480,7 +57579,7 @@
   "type": "Tool",
   "quote": "CARTA coordinates session admission, context compaction, and cache eviction for memory-constrained LLM agent serving on vLLM.",
   "id": "vllm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
@@ -57507,7 +57606,7 @@
   "type": "Metric",
   "quote": "CARTA improves throughput 14-32% over Concur on the same engine.",
   "id": "throughput",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
@@ -93894,6 +93993,114 @@
   "type": "Concept",
   "quote": "DeFT-RAG packages decomposition as self-contained sub-questions",
   "id": "decomposition",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+  "kind": "source-note",
+  "surface": "Multi-LLM Systems Exhibit Robust Semantic Collapse",
+  "type": "Paper",
+  "quote": "# Notes on: Multi-LLM Systems Exhibit Robust Semantic Collapse",
+  "id": "multi-llm-systems-exhibit-robust-semantic-collapse",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+  "kind": "source-note",
+  "surface": "semantic collapse",
+  "type": "Concept",
+  "quote": "The authors show interacting multi-LLM systems exhibit semantic collapse, systematic convergence in semantic representations despite apparent lexical variation, with no retraining or weight updates.",
+  "id": "semantic-collapse",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+  "kind": "source-note",
+  "surface": "lexical variation",
+  "type": "Concept",
+  "quote": "The authors show interacting multi-LLM systems exhibit semantic collapse, systematic convergence in semantic representations despite apparent lexical variation, with no retraining or weight updates.",
+  "id": "lexical-variation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+  "kind": "source-note",
+  "surface": "autoregressive generation",
+  "type": "Concept",
+  "quote": "but is consistent with intrinsic properties of autoregressive generation.",
+  "id": "autoregressive-generation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+  "kind": "source-note",
+  "surface": "open-ended exploration",
+  "type": "Concept",
+  "quote": "to sustain open-ended exploration in closed-loop settings",
+  "id": "open-ended-exploration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+  "kind": "source-note",
+  "surface": "intervention implementations",
+  "type": "Method",
+  "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
+  "id": "intervention-implementations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+  "kind": "source-note",
+  "surface": "decoding parameters",
+  "type": "Method",
+  "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
+  "id": "decoding-parameters",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+  "kind": "source-note",
+  "surface": "prompt design",
+  "type": "Method",
+  "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
+  "id": "prompt-design",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+  "kind": "source-note",
+  "surface": "agent composition",
+  "type": "Method",
+  "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
+  "id": "agent-composition",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+  "kind": "source-note",
+  "surface": "activation engineering",
+  "type": "Method",
+  "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
+  "id": "activation-engineering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+  "kind": "source-note",
+  "surface": "reinforcement learning",
+  "type": "Method",
+  "quote": "Thirteen intervention implementations tested, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, did not reliably restore semantic diversity.",
+  "id": "reinforcement-learning-run",
+  "how": "auto-merge string=0.92 cos=0.93"
+ },
+ {
+  "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+  "kind": "source-note",
+  "surface": "semantic diversity",
+  "type": "Concept",
+  "quote": "did not reliably restore semantic diversity.",
+  "id": "semantic-diversity",
   "how": "alias"
  },
  {

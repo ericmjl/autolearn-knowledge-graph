@@ -1,0 +1,116 @@
+{
+ "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f2a5d2240c742a77",
+ "extracted_at": "2026-12-25T13:19:45-05:00",
+ "prompt_tokens": 1309,
+ "completion_tokens": 4295,
+ "reasoning_tokens": 3446,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 114.9,
+ "completion_tokens_all": 4295,
+ "entities": [
+  {
+   "name": "semantic diversity",
+   "type": "Concept",
+   "quote": "Thirteen interventions, spanning decoding parameters, prompt design, agent composition, activation engineering, and reinforcement learning, fail to restore semantic diversity."
+  },
+  {
+   "name": "lexical decay",
+   "type": "Concept",
+   "quote": "The in-turn diversity scorer in the in-turn scoring evergreen catches the lexical decay inside the session"
+  },
+  {
+   "name": "in-turn diversity scorer",
+   "type": "Method",
+   "quote": "The in-turn diversity scorer in the in-turn scoring evergreen catches the lexical decay inside the session"
+  },
+  {
+   "name": "autoregressive generation",
+   "type": "Concept",
+   "quote": "The mechanistic analyses attribute the collapse to intrinsic properties of autoregressive generation, not to the alignment or conformity biases examined there."
+  },
+  {
+   "name": "lexical layer",
+   "type": "Concept",
+   "quote": "The lexical layer is monitorable; the semantic layer is not."
+  },
+  {
+   "name": "semantic layer",
+   "type": "Concept",
+   "quote": "The lexical layer is monitorable; the semantic layer is not."
+  },
+  {
+   "name": "sparse topology",
+   "type": "Concept",
+   "quote": "Sparse topology, diverse design, and independence at the design level do more than any prompt-side intervention"
+  },
+  {
+   "name": "prompt-side intervention",
+   "type": "Concept",
+   "quote": "Sparse topology, diverse design, and independence at the design level do more than any prompt-side intervention"
+  },
+  {
+   "name": "multi-LLM systems",
+   "type": "Concept",
+   "quote": "interacting multi-LLM systems converge semantically over 200 to 1,000 rounds despite apparent lexical variation"
+  },
+  {
+   "name": "lexical variation",
+   "type": "Concept",
+   "quote": "interacting multi-LLM systems converge semantically over 200 to 1,000 rounds despite apparent lexical variation"
+  },
+  {
+   "name": "aggregate metric",
+   "type": "Concept",
+   "quote": "before any aggregate metric moves"
+  }
+ ],
+ "relations": [
+  {
+   "source": "lexical layer",
+   "relation": "contrasts_with",
+   "target": "semantic layer",
+   "quote": "The lexical layer is monitorable; the semantic layer is not.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets lexical and semantic layers against each other."
+  },
+  {
+   "source": "sparse topology",
+   "relation": "improves_on",
+   "target": "prompt-side intervention",
+   "quote": "Sparse topology, diverse design, and independence at the design level do more than any prompt-side intervention",
+   "verifier": "supported",
+   "verifier_reason": "Quote says sparse topology does more than prompt-side intervention."
+  },
+  {
+   "source": "in-turn diversity scorer",
+   "relation": "improves_on",
+   "target": "aggregate metric",
+   "quote": "The in-turn diversity scorer in the in-turn scoring evergreen catches the lexical decay inside the session: a 0.6 threshold on the last 10 messages triggers up to 3 rephrase attempts, and a template re-entering the window gets corrected before any aggregate metric moves.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says in-turn scorer catches decay before aggregate metric moves."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "multi-LLM systems",
+   "relation": "contrasts_with",
+   "target": "lexical variation",
+   "quote": "interacting multi-LLM systems converge semantically over 200 to 1,000 rounds despite apparent lexical variation",
+   "verifier": "co_mention",
+   "verifier_reason": "Lexical variation is contrasted with semantic convergence, not systems."
+  }
+ ]
+}

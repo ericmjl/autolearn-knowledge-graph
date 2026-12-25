@@ -1,0 +1,46 @@
+{
+ "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1013,
+ "completion_tokens": 640,
+ "reasoning_tokens": 480,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.8,
+ "completion_tokens_all": 640,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "lexical layer",
+   "relation": "contrasts_with",
+   "target": "semantic layer",
+   "verdict": "supported",
+   "reason": "Quote sets lexical and semantic layers against each other."
+  },
+  {
+   "id": 1,
+   "source": "sparse topology",
+   "relation": "improves_on",
+   "target": "prompt-side intervention",
+   "verdict": "supported",
+   "reason": "Quote says sparse topology does more than prompt-side intervention."
+  },
+  {
+   "id": 2,
+   "source": "multi-LLM systems",
+   "relation": "contrasts_with",
+   "target": "lexical variation",
+   "verdict": "co_mention",
+   "reason": "Lexical variation is contrasted with semantic convergence, not systems."
+  },
+  {
+   "id": 3,
+   "source": "in-turn diversity scorer",
+   "relation": "improves_on",
+   "target": "aggregate metric",
+   "verdict": "supported",
+   "reason": "Quote says in-turn scorer catches decay before aggregate metric moves."
+  }
+ ]
+}

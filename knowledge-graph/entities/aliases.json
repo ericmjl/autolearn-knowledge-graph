@@ -13683,7 +13683,9 @@
   "aggregate-metrics": {
    "name": "aggregate metrics",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "aggregate metric"
+   ],
    "status": "auto"
   },
   "component-level-traces": {
@@ -51428,7 +51430,9 @@
   "reinforcement-learning-run": {
    "name": "reinforcement learning run",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "reinforcement learning"
+   ],
    "status": "auto"
   },
   "auto-memory": {
@@ -60723,6 +60727,108 @@
   "throughput": {
    "name": "throughput",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lexical-decay": {
+   "name": "lexical decay",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "in-turn-diversity-scorer": {
+   "name": "in-turn diversity scorer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "autoregressive-generation": {
+   "name": "autoregressive generation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lexical-layer": {
+   "name": "lexical layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-layer": {
+   "name": "semantic layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sparse-topology": {
+   "name": "sparse topology",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-side-intervention": {
+   "name": "prompt-side intervention",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-llm-systems": {
+   "name": "multi-LLM systems",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lexical-variation": {
+   "name": "lexical variation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-llm-systems-exhibit-robust-semantic-collapse": {
+   "name": "Multi-LLM Systems Exhibit Robust Semantic Collapse",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-collapse": {
+   "name": "semantic collapse",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "open-ended-exploration": {
+   "name": "open-ended exploration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "intervention-implementations": {
+   "name": "intervention implementations",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decoding-parameters": {
+   "name": "decoding parameters",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-design": {
+   "name": "prompt design",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-composition": {
+   "name": "agent composition",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "activation-engineering": {
+   "name": "activation engineering",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -93300,6 +93406,66 @@
    "string": 0.857,
    "cosine": 0.848,
    "note": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "in-turn diversity scorer",
+   "b": "In-turn diversity scoring",
+   "b_id": "in-turn-diversity-scoring",
+   "string": 0.898,
+   "cosine": 0.951,
+   "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "lexical layer",
+   "b": "eval layer",
+   "b_id": "eval-layer",
+   "string": 0.783,
+   "cosine": 0.762,
+   "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic layer",
+   "b": "semantic graders",
+   "b_id": "semantic-graders",
+   "string": 0.828,
+   "cosine": 0.78,
+   "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prompt-side intervention",
+   "b": "readout-side interventions",
+   "b_id": "readout-side-interventions",
+   "string": 0.857,
+   "cosine": 0.825,
+   "note": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic collapse",
+   "b": "semantic class",
+   "b_id": "semantic-class",
+   "string": 0.839,
+   "cosine": 0.776,
+   "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent composition",
+   "b": "multi-agent decomposition",
+   "b_id": "multi-agent-decomposition",
+   "string": 0.81,
+   "cosine": 0.749,
+   "note": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
