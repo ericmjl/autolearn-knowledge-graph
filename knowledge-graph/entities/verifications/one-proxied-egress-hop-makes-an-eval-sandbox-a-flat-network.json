@@ -1,0 +1,22 @@
+{
+ "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 858,
+ "completion_tokens": 308,
+ "reasoning_tokens": 255,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.1,
+ "completion_tokens_all": 308,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "LLM-based triage",
+   "verdict": "supported",
+   "reason": "Quote says Hugging Face's anomaly pipeline uses LLM-based triage."
+  }
+ ]
+}

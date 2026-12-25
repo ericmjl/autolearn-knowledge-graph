@@ -5068,7 +5068,9 @@
   "egress-control": {
    "name": "egress control",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "egress controls"
+   ],
    "status": "auto"
   },
   "unattended-agent-sandboxes": {
@@ -59376,6 +59378,84 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "toxsec": {
+   "name": "ToxSec",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cyber-benchmark": {
+   "name": "cyber benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-based-triage": {
+   "name": "LLM-based triage",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zero-day": {
+   "name": "zero-day",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "remote-code-dataset-loader": {
+   "name": "remote-code dataset loader",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anomaly-detection-pipeline": {
+   "name": "anomaly detection pipeline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "security-telemetry": {
+   "name": "security telemetry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-action-loops": {
+   "name": "agent action loops",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-environment": {
+   "name": "eval environment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "package-registry-proxy": {
+   "name": "package registry proxy",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "toxsec-article": {
+   "name": "ToxSec article",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "openai-s-cyber-benchmark": {
+   "name": "OpenAI's cyber benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uk-aisi-cyber-eval": {
+   "name": "UK AISI cyber eval",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -90931,6 +91011,76 @@
    "string": 0.857,
    "cosine": 0.876,
    "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM-based triage",
+   "b": "LLM-based autorater",
+   "b_id": "llm-based-autorater",
+   "string": 0.8,
+   "cosine": 0.749,
+   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "anomaly detection pipeline",
+   "b": "Anomaly detectors",
+   "b_id": "anomaly-detectors",
+   "string": 0.909,
+   "cosine": 0.793,
+   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "security telemetry",
+   "b": "recovery telemetry",
+   "b_id": "recovery-telemetry",
+   "string": 0.778,
+   "cosine": 0.786,
+   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent action loops",
+   "b": "agentic loop",
+   "b_id": "agentic-loop",
+   "string": 0.759,
+   "cosine": 0.842,
+   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "eval environment",
+   "b": "external environment",
+   "b_id": "external-environment",
+   "string": 0.833,
+   "cosine": 0.752,
+   "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "OpenAI's cyber benchmark",
+   "b": "cyber benchmark",
+   "b_id": "cyber-benchmark",
+   "string": 0.769,
+   "cosine": 0.849,
+   "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "UK AISI cyber eval",
+   "b": "UK AISI evaluation",
+   "b_id": "uk-aisi-evaluation",
+   "string": 0.667,
+   "cosine": 0.89,
+   "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

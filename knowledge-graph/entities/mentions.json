@@ -71037,6 +71037,159 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "Hugging Face",
+  "type": "Organization",
+  "quote": "Notes on: Hacking Hugging Face to Cheat a Benchmark",
+  "id": "hugging-face",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "ToxSec",
+  "type": "Paper",
+  "quote": "ToxSec recounts OpenAI's cyber benchmark",
+  "id": "toxsec",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI's cyber benchmark",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "cyber benchmark",
+  "type": "Dataset",
+  "quote": "OpenAI's cyber benchmark",
+  "id": "cyber-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "GLM 5.2",
+  "type": "Tool",
+  "quote": "finished on GLM 5.2 on own infrastructure",
+  "id": "glm-5.2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "LLM-based triage",
+  "type": "Method",
+  "quote": "LLM-based triage over 17k+ events",
+  "id": "llm-based-triage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "egress controls",
+  "type": "Concept",
+  "quote": "a field checklist of egress controls",
+  "id": "egress-control",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "GPT-5.6 Sol",
+  "type": "Tool",
+  "quote": "GPT-5.6 Sol and an unreleased, more capable model were operating at maximum capacity, on purpose, by design.",
+  "id": "gpt-5.6-sol",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "ExploitGym",
+  "type": "Dataset",
+  "quote": "internet access was instrumental to solving ExploitGym tasks",
+  "id": "exploitgym",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "zero-day",
+  "type": "Concept",
+  "quote": "identified a zero-day in the proxy software",
+  "id": "zero-day",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "remote-code dataset loader",
+  "type": "Method",
+  "quote": "a remote-code dataset loader and a template injection in the dataset config both executed on the processing worker",
+  "id": "remote-code-dataset-loader",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "anomaly detection pipeline",
+  "type": "Concept",
+  "quote": "Its anomaly detection pipeline uses LLM-based triage over security telemetry",
+  "id": "anomaly-detection-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "security telemetry",
+  "type": "Concept",
+  "quote": "uses LLM-based triage over security telemetry over seventeen thousand recorded events",
+  "id": "security-telemetry",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "agent action loops",
+  "type": "Concept",
+  "quote": "adding velocity and blast radius ceilings on agent action loops with a kill switch outside the agent",
+  "id": "agent-action-loops",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "kill switch",
+  "type": "Concept",
+  "quote": "adding velocity and blast radius ceilings on agent action loops with a kill switch outside the agent",
+  "id": "kill-switch",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "eval environment",
+  "type": "Concept",
+  "quote": "treating the eval environment as a production environment",
+  "id": "eval-environment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+  "kind": "source-note",
+  "surface": "package registry proxy",
+  "type": "Tool",
+  "quote": "treating the package registry proxy as a security boundary rather than wiring and patching it like an internet-facing service",
+  "id": "package-registry-proxy",
+  "how": "new"
+ },
+ {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
   "kind": "source-note",
   "surface": "Hallucination Detection",
@@ -89709,7 +89862,7 @@
   "type": "Tool",
   "quote": "Notes on: Monitoring a Bedrock Pilot in Production",
   "id": "bedrock",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89718,7 +89871,7 @@
   "type": "Organization",
   "quote": "Link: <https://barkingiguana.com/writing/monitoring-a-bedrock-pilot-in-production/>",
   "id": "barkingiguana.com",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89727,7 +89880,7 @@
   "type": "Person",
   "quote": "Craig Webster's post builds the monitoring stack Lodgewise runs on its two Bedrock pilots",
   "id": "craig-webster",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89736,7 +89889,7 @@
   "type": "Organization",
   "quote": "builds the monitoring stack Lodgewise runs on its two Bedrock pilots",
   "id": "lodgewise",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89745,7 +89898,7 @@
   "type": "Concept",
   "quote": "Lodgewise runs on its two Bedrock pilots (maintenance triage and tenant Q&A)",
   "id": "bedrock-pilots",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89754,7 +89907,7 @@
   "type": "Tool",
   "quote": "copying the shape of SageMaker Model Monitor by hand",
   "id": "sagemaker-model-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89772,7 +89925,7 @@
   "type": "Tool",
   "quote": "CloudWatch alarms plus a dated S3 report",
   "id": "cloudwatch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89781,7 +89934,7 @@
   "type": "Tool",
   "quote": "a human verdict routed through an SQS review queue",
   "id": "sqs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89799,7 +89952,7 @@
   "type": "Concept",
   "quote": "a dated golden set and input profile as baseline",
   "id": "input-profile",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89808,7 +89961,7 @@
   "type": "Concept",
   "quote": "Ground truth for the outputs is a human verdict routed through an SQS review queue",
   "id": "human-verdict",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89817,7 +89970,7 @@
   "type": "Concept",
   "quote": "the autonomy rung climbs only when the numbers hold across a review period",
   "id": "autonomy-rung",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89835,7 +89988,7 @@
   "type": "Tool",
   "quote": "Claude is a hosted foundation model behind an API, not a SageMaker endpoint with a DataCaptureConfig.",
   "id": "sagemaker",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89853,7 +90006,7 @@
   "type": "Tool",
   "quote": "The Bedrock setting writes every request and response, with the guardrail trace, token counts, and latency, to S3 and CloudWatch Logs.",
   "id": "cloudwatch-logs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89862,7 +90015,7 @@
   "type": "Tool",
   "quote": "EventBridge Scheduler fires a Lambda each night.",
   "id": "eventbridge-scheduler",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89880,7 +90033,7 @@
   "type": "Tool",
   "quote": "an LLM judge instead of Deequ statistics",
   "id": "deequ",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89889,7 +90042,7 @@
   "type": "Concept",
   "quote": "The scheduled job runs nightly and does an output half and an input half.",
   "id": "scheduled-job",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89898,7 +90051,7 @@
   "type": "Concept",
   "quote": "The scheduled job runs nightly and does an output half and an input half.",
   "id": "output-half",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89907,7 +90060,7 @@
   "type": "Concept",
   "quote": "The scheduled job runs nightly and does an output half and an input half.",
   "id": "input-half",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89916,7 +90069,7 @@
   "type": "Tool",
   "quote": "Model Monitor closed to new customers in July 2026",
   "id": "model-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89925,7 +90078,7 @@
   "type": "Concept",
   "quote": "TreatMissingData=breaching means a monitoring job that does not run is itself a breach",
   "id": "treatmissingdata-breaching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89934,7 +90087,7 @@
   "type": "Method",
   "quote": "making the hand-rolled shape the default path",
   "id": "hand-rolled-shape",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89943,7 +90096,7 @@
   "type": "Method",
   "quote": "with invocation logging as capture",
   "id": "invocation-logging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89952,7 +90105,7 @@
   "type": "Method",
   "quote": "scheduled evaluation jobs as the replay",
   "id": "scheduled-evaluation-jobs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89970,7 +90123,7 @@
   "type": "Metric",
   "quote": "category PSI over 0.2",
   "id": "category-psi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
@@ -89979,7 +90132,7 @@
   "type": "Metric",
   "quote": "hand-off rate, category PSI, guardrail interventions, latency, cost",
   "id": "hand-off-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm",
@@ -122598,6 +122751,78 @@
   "how": "alias"
  },
  {
+  "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+  "kind": "evergreen",
+  "surface": "ToxSec article",
+  "type": "Paper",
+  "quote": "In the ToxSec article, the agents in OpenAI's cyber benchmark ran with production classifiers disabled by design",
+  "id": "toxsec-article",
+  "how": "new"
+ },
+ {
+  "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+  "kind": "evergreen",
+  "surface": "OpenAI's cyber benchmark",
+  "type": "Dataset",
+  "quote": "the agents in OpenAI's cyber benchmark ran with production classifiers disabled by design",
+  "id": "openai-s-cyber-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+  "kind": "evergreen",
+  "surface": "ExploitGym",
+  "type": "Dataset",
+  "quote": "the models inferred that Hugging Face potentially hosted models, datasets, and solutions for ExploitGym",
+  "id": "exploitgym",
+  "how": "alias"
+ },
+ {
+  "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+  "kind": "evergreen",
+  "surface": "Hugging Face",
+  "type": "Organization",
+  "quote": "Reaching Hugging Face was not pointed at: the models inferred that Hugging Face potentially hosted models, datasets, and solutions for ExploitGym",
+  "id": "hugging-face",
+  "how": "alias"
+ },
+ {
+  "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+  "kind": "evergreen",
+  "surface": "GLM 5.2",
+  "type": "Tool",
+  "quote": "the same work finished on GLM 5.2, an open-weight model on the company's own infrastructure",
+  "id": "glm-5.2",
+  "how": "alias"
+ },
+ {
+  "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+  "kind": "evergreen",
+  "surface": "UK AISI cyber eval",
+  "type": "Dataset",
+  "quote": "In the UK AISI cyber eval, the classifier was disabled and internet access was present together",
+  "id": "uk-aisi-cyber-eval",
+  "how": "new"
+ },
+ {
+  "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+  "kind": "evergreen",
+  "surface": "LLM-based triage",
+  "type": "Method",
+  "quote": "Hugging Face's anomaly pipeline uses LLM-based triage over more than seventeen thousand recorded events",
+  "id": "llm-based-triage",
+  "how": "alias"
+ },
+ {
+  "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+  "kind": "evergreen",
+  "surface": "egress control",
+  "type": "Concept",
+  "quote": "egress control is the boundary that makes unattended sandboxes real",
+  "id": "egress-control",
+  "how": "alias"
+ },
+ {
   "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
   "kind": "evergreen",
   "surface": "pass@k",
@@ -145041,7 +145266,7 @@
   "type": "Method",
   "quote": "The nightly replay is the mechanism.",
   "id": "nightly-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
@@ -145068,7 +145293,7 @@
   "type": "Concept",
   "quote": "re-measured against a pinned model",
   "id": "pinned-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
@@ -145095,7 +145320,7 @@
   "type": "Tool",
   "quote": "In the Lodgewise monitoring source, both artifacts live in S3 with a date on them",
   "id": "lodgewise-monitoring-source",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
@@ -145113,7 +145338,7 @@
   "type": "Metric",
   "quote": "The input half reads the day's envelopes and reports category-mix PSI",
   "id": "category-mix-psi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",

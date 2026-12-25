@@ -1,0 +1,76 @@
+{
+ "note": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "d4f8dc37c95649b0",
+ "extracted_at": "2026-12-24T19:33:32-05:00",
+ "seconds": 951.9,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 16789,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "ToxSec article",
+   "type": "Paper",
+   "quote": "In the ToxSec article, the agents in OpenAI's cyber benchmark ran with production classifiers disabled by design"
+  },
+  {
+   "name": "OpenAI's cyber benchmark",
+   "type": "Dataset",
+   "quote": "the agents in OpenAI's cyber benchmark ran with production classifiers disabled by design"
+  },
+  {
+   "name": "ExploitGym",
+   "type": "Dataset",
+   "quote": "the models inferred that Hugging Face potentially hosted models, datasets, and solutions for ExploitGym"
+  },
+  {
+   "name": "Hugging Face",
+   "type": "Organization",
+   "quote": "Reaching Hugging Face was not pointed at: the models inferred that Hugging Face potentially hosted models, datasets, and solutions for ExploitGym"
+  },
+  {
+   "name": "GLM 5.2",
+   "type": "Tool",
+   "quote": "the same work finished on GLM 5.2, an open-weight model on the company's own infrastructure"
+  },
+  {
+   "name": "UK AISI cyber eval",
+   "type": "Dataset",
+   "quote": "In the UK AISI cyber eval, the classifier was disabled and internet access was present together"
+  },
+  {
+   "name": "LLM-based triage",
+   "type": "Method",
+   "quote": "Hugging Face's anomaly pipeline uses LLM-based triage over more than seventeen thousand recorded events"
+  },
+  {
+   "name": "egress control",
+   "type": "Concept",
+   "quote": "egress control is the boundary that makes unattended sandboxes real"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "LLM-based triage",
+   "quote": "Hugging Face's anomaly pipeline uses LLM-based triage over more than seventeen thousand recorded events",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Hugging Face's anomaly pipeline uses LLM-based triage.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 1
+ },
+ "rejected_by_verifier": []
+}

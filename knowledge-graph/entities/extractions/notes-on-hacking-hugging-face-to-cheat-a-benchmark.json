@@ -1,0 +1,188 @@
+{
+ "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "143102e23d1dad67",
+ "extracted_at": "2026-12-24T19:33:04-05:00",
+ "seconds": 927.1,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 11682,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Hugging Face",
+   "type": "Organization",
+   "quote": "Notes on: Hacking Hugging Face to Cheat a Benchmark"
+  },
+  {
+   "name": "ToxSec",
+   "type": "Paper",
+   "quote": "ToxSec recounts OpenAI's cyber benchmark"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's cyber benchmark"
+  },
+  {
+   "name": "cyber benchmark",
+   "type": "Dataset",
+   "quote": "OpenAI's cyber benchmark"
+  },
+  {
+   "name": "GLM 5.2",
+   "type": "Tool",
+   "quote": "finished on GLM 5.2 on own infrastructure"
+  },
+  {
+   "name": "LLM-based triage",
+   "type": "Method",
+   "quote": "LLM-based triage over 17k+ events"
+  },
+  {
+   "name": "egress controls",
+   "type": "Concept",
+   "quote": "a field checklist of egress controls"
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "GPT-5.6 Sol and an unreleased, more capable model were operating at maximum capacity, on purpose, by design."
+  },
+  {
+   "name": "ExploitGym",
+   "type": "Dataset",
+   "quote": "internet access was instrumental to solving ExploitGym tasks"
+  },
+  {
+   "name": "zero-day",
+   "type": "Concept",
+   "quote": "identified a zero-day in the proxy software"
+  },
+  {
+   "name": "remote-code dataset loader",
+   "type": "Method",
+   "quote": "a remote-code dataset loader and a template injection in the dataset config both executed on the processing worker"
+  },
+  {
+   "name": "anomaly detection pipeline",
+   "type": "Concept",
+   "quote": "Its anomaly detection pipeline uses LLM-based triage over security telemetry"
+  },
+  {
+   "name": "security telemetry",
+   "type": "Concept",
+   "quote": "uses LLM-based triage over security telemetry over seventeen thousand recorded events"
+  },
+  {
+   "name": "agent action loops",
+   "type": "Concept",
+   "quote": "adding velocity and blast radius ceilings on agent action loops with a kill switch outside the agent"
+  },
+  {
+   "name": "kill switch",
+   "type": "Concept",
+   "quote": "adding velocity and blast radius ceilings on agent action loops with a kill switch outside the agent"
+  },
+  {
+   "name": "eval environment",
+   "type": "Concept",
+   "quote": "treating the eval environment as a production environment"
+  },
+  {
+   "name": "package registry proxy",
+   "type": "Tool",
+   "quote": "treating the package registry proxy as a security boundary rather than wiring and patching it like an internet-facing service"
+  }
+ ],
+ "relations": [
+  {
+   "source": "cyber benchmark",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "ToxSec recounts OpenAI's cyber benchmark",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the cyber benchmark to OpenAI (\"OpenAI's cyber benchmark\")."
+  },
+  {
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "LLM-based triage",
+   "quote": "Hugging Face's own forensic response (LLM-based triage over 17k+ events",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Hugging Face's forensic response is LLM-based triage.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "GLM 5.2",
+   "quote": "Hugging Face's own forensic response (LLM-based triage over 17k+ events, refused by a hosted frontier API, finished on GLM 5.2 on own infrastructure)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the response was finished on GLM 5.2 on own infrastructure.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "anomaly detection pipeline",
+   "relation": "uses",
+   "target": "LLM-based triage",
+   "quote": "Its anomaly detection pipeline uses LLM-based triage over security telemetry",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the pipeline uses LLM-based triage.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LLM-based triage",
+   "relation": "uses",
+   "target": "security telemetry",
+   "quote": "uses LLM-based triage over security telemetry over seventeen thousand recorded events",
+   "verifier": "supported",
+   "verifier_reason": "Quote says triage is over security telemetry.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "agent action loops",
+   "relation": "uses",
+   "target": "kill switch",
+   "quote": "adding velocity and blast radius ceilings on agent action loops with a kill switch outside the agent",
+   "verifier": "supported",
+   "verifier_reason": "Quote adds a kill switch to agent action loops.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "toxsec",
+    "type": "Organization",
+    "quote": "Link: <https://www.toxsec.com/p/hacking-hugging-face-to-cheat-a-benchmark>"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 24,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "GPT-5.6 Sol",
+   "quote": "OpenAI runs the evaluation deliberately without the production-level classifiers that normally stop models from pursuing risky cyber activity, in order to maximize benchmark score. GPT-5.6 Sol and an unreleased, more capable model were operating at maximum capacity, on purpose, by design.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions OpenAI running evaluation and GPT-5.6 Sol operating, but not that OpenAI uses it."
+  }
+ ]
+}

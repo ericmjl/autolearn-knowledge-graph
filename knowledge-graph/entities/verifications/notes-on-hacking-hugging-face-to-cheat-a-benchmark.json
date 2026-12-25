@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1127,
+ "completion_tokens": 1381,
+ "reasoning_tokens": 1088,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.8,
+ "completion_tokens_all": 1381,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "cyber benchmark",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote attributes the cyber benchmark to OpenAI (\"OpenAI's cyber benchmark\")."
+  },
+  {
+   "id": 1,
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "LLM-based triage",
+   "verdict": "supported",
+   "reason": "Quote says Hugging Face's forensic response is LLM-based triage."
+  },
+  {
+   "id": 2,
+   "source": "Hugging Face",
+   "relation": "uses",
+   "target": "GLM 5.2",
+   "verdict": "supported",
+   "reason": "Quote says the response was finished on GLM 5.2 on own infrastructure."
+  },
+  {
+   "id": 3,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "GPT-5.6 Sol",
+   "verdict": "co_mention",
+   "reason": "Quote mentions OpenAI running evaluation and GPT-5.6 Sol operating, but not that OpenAI uses it."
+  },
+  {
+   "id": 4,
+   "source": "anomaly detection pipeline",
+   "relation": "uses",
+   "target": "LLM-based triage",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the pipeline uses LLM-based triage."
+  },
+  {
+   "id": 5,
+   "source": "LLM-based triage",
+   "relation": "uses",
+   "target": "security telemetry",
+   "verdict": "supported",
+   "reason": "Quote says triage is over security telemetry."
+  },
+  {
+   "id": 6,
+   "source": "agent action loops",
+   "relation": "uses",
+   "target": "kill switch",
+   "verdict": "supported",
+   "reason": "Quote adds a kill switch to agent action loops."
+  }
+ ]
+}
