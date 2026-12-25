@@ -1,0 +1,127 @@
+{
+ "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "72a268064ac46a0c",
+ "extracted_at": "2026-12-25T10:16:39-05:00",
+ "prompt_tokens": 1477,
+ "completion_tokens": 3884,
+ "reasoning_tokens": 2952,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 79.2,
+ "completion_tokens_all": 3884,
+ "entities": [
+  {
+   "name": "Evidently",
+   "type": "Tool",
+   "quote": "In the Evidently source, references of 1000 observations or fewer get statistical tests"
+  },
+  {
+   "name": "reference size",
+   "type": "Concept",
+   "quote": "the reference size and the metric rule belong to the anchor selection"
+  },
+  {
+   "name": "statistical tests",
+   "type": "Method",
+   "quote": "references of 1000 observations or fewer get statistical tests (KS, chi-squared, Z-score)"
+  },
+  {
+   "name": "distance metrics",
+   "type": "Method",
+   "quote": "larger references switch to distance metrics (Wasserstein, Jensen-Shannon) with a 0.1 default"
+  },
+  {
+   "name": "CI gate",
+   "type": "Concept",
+   "quote": "The CI gate is the shared move. In the Evidently source, pass/fail conditions run as a step that can fail in CI"
+  },
+  {
+   "name": "dataset-level drift",
+   "type": "Concept",
+   "quote": "Dataset-level drift is declared, not inherited. In the Evidently source, the whole dataset reads as drifted when 50% of columns drift"
+  },
+  {
+   "name": "anchor selection",
+   "type": "Concept",
+   "quote": "the reference size and the metric rule belong to the anchor selection"
+  },
+  {
+   "name": "50% of columns",
+   "type": "Metric",
+   "quote": "the whole dataset reads as drifted when 50% of columns drift"
+  },
+  {
+   "name": "quarterly review scaffold",
+   "type": "Concept",
+   "quote": "The quarterly review scaffold comes from the reference-dataset note, which keeps the anchors quarterly"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Evidently",
+   "relation": "uses",
+   "target": "statistical tests",
+   "quote": "In the Evidently source, references of 1000 observations or fewer get statistical tests (KS, chi-squared, Z-score)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Evidently source references get statistical tests.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Evidently",
+   "relation": "uses",
+   "target": "distance metrics",
+   "quote": "In the Evidently source, references of 1000 observations or fewer get statistical tests (KS, chi-squared, Z-score) with a p <= 0.05 cutoff at 0.95 confidence, while larger references switch to distance metrics (Wasserstein, Jensen-Shannon) with a 0.1 default.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says larger references switch to distance metrics.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "statistical tests",
+   "relation": "contrasts_with",
+   "target": "distance metrics",
+   "quote": "references of 1000 observations or fewer get statistical tests (KS, chi-squared, Z-score) with a p <= 0.05 cutoff at 0.95 confidence, while larger references switch to distance metrics (Wasserstein, Jensen-Shannon) with a 0.1 default",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets statistical tests against distance metrics as alternatives."
+  },
+  {
+   "source": "Evidently",
+   "relation": "uses",
+   "target": "CI gate",
+   "quote": "The CI gate is the shared move. In the Evidently source, pass/fail conditions run as a step that can fail in CI",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Evidently pass/fail conditions run as a CI-failing step.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "dataset-level drift",
+   "relation": "measured_by",
+   "target": "50% of columns",
+   "quote": "Dataset-level drift is declared, not inherited. In the Evidently source, the whole dataset reads as drifted when 50% of columns drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote says dataset reads as drifted when 50% of columns drift."
+  },
+  {
+   "source": "reference size",
+   "relation": "part_of",
+   "target": "anchor selection",
+   "quote": "the reference size and the metric rule belong to the anchor selection",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says reference size belongs to anchor selection."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

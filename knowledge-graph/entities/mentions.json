@@ -26448,7 +26448,7 @@
   "type": "Concept",
   "quote": "False success needs a witness the agent cannot author",
   "id": "witness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-success-needs-a-witness-the-agent-cannot-author",
@@ -68112,6 +68112,123 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+  "kind": "source-note",
+  "surface": "Evidently AI",
+  "type": "Tool",
+  "quote": "Notes on: Evidently AI Data Drift Checks: Thresholds and CI Gates",
+  "id": "evidently-ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+  "kind": "source-note",
+  "surface": "data drift checks",
+  "type": "Concept",
+  "quote": "Evidently AI Data Drift Checks: Thresholds and CI Gates",
+  "id": "data-drift-checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+  "kind": "source-note",
+  "surface": "CI gates",
+  "type": "Concept",
+  "quote": "Evidently AI Data Drift Checks: Thresholds and CI Gates",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+  "kind": "source-note",
+  "surface": "Evidently",
+  "type": "Tool",
+  "quote": "data drift checking with Evidently",
+  "id": "evidently",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+  "kind": "source-note",
+  "surface": "drift",
+  "type": "Concept",
+  "quote": "so drift runs as a CI gate rather than a report nobody opens",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+  "kind": "source-note",
+  "surface": "reference dataset",
+  "type": "Concept",
+  "quote": "choosing a reference dataset from a period when the model worked",
+  "id": "reference-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+  "kind": "source-note",
+  "surface": "baseline",
+  "type": "Concept",
+  "quote": "a skewed baseline skews every alert downstream",
+  "id": "baselines",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+  "kind": "source-note",
+  "surface": "KS",
+  "type": "Method",
+  "quote": "use statistical tests such as KS, chi-squared or Z-score",
+  "id": "ks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+  "kind": "source-note",
+  "surface": "Wasserstein",
+  "type": "Method",
+  "quote": "larger references switch to distance metrics such as Wasserstein or Jensen-Shannon",
+  "id": "wasserstein",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+  "kind": "source-note",
+  "surface": "p-value",
+  "type": "Metric",
+  "quote": "with a p-value at 0.95 confidence, flagging any column with p <= 0.05",
+  "id": "p-value",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+  "kind": "source-note",
+  "surface": "default threshold",
+  "type": "Metric",
+  "quote": "with a 0.1 default threshold",
+  "id": "default-threshold",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+  "kind": "source-note",
+  "surface": "prediction failure",
+  "type": "Concept",
+  "quote": "Drift is not prediction failure. Drift tells you the data distribution changed",
+  "id": "prediction-failure",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+  "kind": "source-note",
+  "surface": "declarative testing API",
+  "type": "Tool",
+  "quote": "The declarative testing API writes pass/fail conditions",
+  "id": "declarative-testing-api",
+  "how": "new"
+ },
+ {
   "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
   "kind": "source-note",
   "surface": "EvoHarnessBench",
@@ -69333,7 +69450,7 @@
   "type": "Method",
   "quote": "The authors recommend lightweight, domain-calibrated detectors as triage signals rather than LLM judges as the primary monitor.",
   "id": "lightweight-domain-calibrated-detectors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
@@ -133495,6 +133612,87 @@
   "quote": "observability-comprehensibility gaps, and even monitoring evasion",
   "id": "monitoring-evasion",
   "how": "alias"
+ },
+ {
+  "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+  "kind": "evergreen",
+  "surface": "Evidently",
+  "type": "Tool",
+  "quote": "In the Evidently source, references of 1000 observations or fewer get statistical tests",
+  "id": "evidently",
+  "how": "alias"
+ },
+ {
+  "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+  "kind": "evergreen",
+  "surface": "reference size",
+  "type": "Concept",
+  "quote": "the reference size and the metric rule belong to the anchor selection",
+  "id": "reference-size",
+  "how": "new"
+ },
+ {
+  "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+  "kind": "evergreen",
+  "surface": "statistical tests",
+  "type": "Method",
+  "quote": "references of 1000 observations or fewer get statistical tests (KS, chi-squared, Z-score)",
+  "id": "statistical-tests",
+  "how": "new"
+ },
+ {
+  "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+  "kind": "evergreen",
+  "surface": "distance metrics",
+  "type": "Method",
+  "quote": "larger references switch to distance metrics (Wasserstein, Jensen-Shannon) with a 0.1 default",
+  "id": "distance-metrics",
+  "how": "new"
+ },
+ {
+  "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+  "kind": "evergreen",
+  "surface": "CI gate",
+  "type": "Concept",
+  "quote": "The CI gate is the shared move. In the Evidently source, pass/fail conditions run as a step that can fail in CI",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
+  "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+  "kind": "evergreen",
+  "surface": "dataset-level drift",
+  "type": "Concept",
+  "quote": "Dataset-level drift is declared, not inherited. In the Evidently source, the whole dataset reads as drifted when 50% of columns drift",
+  "id": "dataset-level-drift",
+  "how": "new"
+ },
+ {
+  "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+  "kind": "evergreen",
+  "surface": "anchor selection",
+  "type": "Concept",
+  "quote": "the reference size and the metric rule belong to the anchor selection",
+  "id": "anchor-selection",
+  "how": "new"
+ },
+ {
+  "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+  "kind": "evergreen",
+  "surface": "50% of columns",
+  "type": "Metric",
+  "quote": "the whole dataset reads as drifted when 50% of columns drift",
+  "id": "50-of-columns",
+  "how": "new"
+ },
+ {
+  "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+  "kind": "evergreen",
+  "surface": "quarterly review scaffold",
+  "type": "Concept",
+  "quote": "The quarterly review scaffold comes from the reference-dataset note, which keeps the anchors quarterly",
+  "id": "quarterly-review-scaffold",
+  "how": "new"
  },
  {
   "note": "reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch",

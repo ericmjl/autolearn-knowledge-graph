@@ -1,0 +1,62 @@
+{
+ "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1154,
+ "completion_tokens": 1039,
+ "reasoning_tokens": 810,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.9,
+ "completion_tokens_all": 1039,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Evidently",
+   "relation": "uses",
+   "target": "statistical tests",
+   "verdict": "supported",
+   "reason": "Quote says Evidently source references get statistical tests."
+  },
+  {
+   "id": 1,
+   "source": "Evidently",
+   "relation": "uses",
+   "target": "distance metrics",
+   "verdict": "supported",
+   "reason": "Quote says larger references switch to distance metrics."
+  },
+  {
+   "id": 2,
+   "source": "statistical tests",
+   "relation": "contrasts_with",
+   "target": "distance metrics",
+   "verdict": "supported",
+   "reason": "Quote sets statistical tests against distance metrics as alternatives."
+  },
+  {
+   "id": 3,
+   "source": "Evidently",
+   "relation": "uses",
+   "target": "CI gate",
+   "verdict": "supported",
+   "reason": "Quote says Evidently pass/fail conditions run as a CI-failing step."
+  },
+  {
+   "id": 4,
+   "source": "dataset-level drift",
+   "relation": "measured_by",
+   "target": "50% of columns",
+   "verdict": "supported",
+   "reason": "Quote says dataset reads as drifted when 50% of columns drift."
+  },
+  {
+   "id": 5,
+   "source": "reference size",
+   "relation": "part_of",
+   "target": "anchor selection",
+   "verdict": "supported",
+   "reason": "Quote explicitly says reference size belongs to anchor selection."
+  }
+ ]
+}

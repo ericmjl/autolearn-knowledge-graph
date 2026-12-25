@@ -60525,6 +60525,90 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "evidently-ai": {
+   "name": "Evidently AI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "data-drift-checks": {
+   "name": "data drift checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidently": {
+   "name": "Evidently",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wasserstein": {
+   "name": "Wasserstein",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "default-threshold": {
+   "name": "default threshold",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prediction-failure": {
+   "name": "prediction failure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "declarative-testing-api": {
+   "name": "declarative testing API",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reference-size": {
+   "name": "reference size",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "statistical-tests": {
+   "name": "statistical tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distance-metrics": {
+   "name": "distance metrics",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dataset-level-drift": {
+   "name": "dataset-level drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchor-selection": {
+   "name": "anchor selection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "50-of-columns": {
+   "name": "50% of columns",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarterly-review-scaffold": {
+   "name": "quarterly review scaffold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -92950,6 +93034,86 @@
    "string": 0.765,
    "cosine": 0.799,
    "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "data drift checks",
+   "b": "drift check",
+   "b_id": "drift-check",
+   "string": 0.815,
+   "cosine": 0.914,
+   "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Evidently",
+   "b": "Evidently AI",
+   "b_id": "evidently-ai",
+   "string": 0.857,
+   "cosine": 0.894,
+   "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prediction failure",
+   "b": "production failure",
+   "b_id": "production-failure",
+   "string": 0.889,
+   "cosine": 0.802,
+   "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reference size",
+   "b": "Reference",
+   "b_id": "reference",
+   "string": 0.783,
+   "cosine": 0.898,
+   "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "statistical tests",
+   "b": "statistical gate",
+   "b_id": "statistical-gate",
+   "string": 0.875,
+   "cosine": 0.758,
+   "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "distance metrics",
+   "b": "Difference metrics",
+   "b_id": "difference-metrics",
+   "string": 0.75,
+   "cosine": 0.852,
+   "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "dataset-level drift",
+   "b": "dataset drift",
+   "b_id": "dataset-drift",
+   "string": 0.812,
+   "cosine": 0.925,
+   "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "anchor selection",
+   "b": "Anchor selection bias",
+   "b_id": "anchor-selection-bias",
+   "string": 0.889,
+   "cosine": 0.871,
+   "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

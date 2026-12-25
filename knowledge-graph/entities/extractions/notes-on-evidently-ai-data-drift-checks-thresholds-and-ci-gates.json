@@ -1,0 +1,154 @@
+{
+ "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "04dc3b39f2526aef",
+ "extracted_at": "2026-12-25T10:23:27-05:00",
+ "seconds": 480.7,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 7765,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Evidently AI",
+   "type": "Tool",
+   "quote": "Notes on: Evidently AI Data Drift Checks: Thresholds and CI Gates"
+  },
+  {
+   "name": "data drift checks",
+   "type": "Concept",
+   "quote": "Evidently AI Data Drift Checks: Thresholds and CI Gates"
+  },
+  {
+   "name": "CI gates",
+   "type": "Concept",
+   "quote": "Evidently AI Data Drift Checks: Thresholds and CI Gates"
+  },
+  {
+   "name": "Evidently",
+   "type": "Tool",
+   "quote": "data drift checking with Evidently"
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "so drift runs as a CI gate rather than a report nobody opens"
+  },
+  {
+   "name": "reference dataset",
+   "type": "Concept",
+   "quote": "choosing a reference dataset from a period when the model worked"
+  },
+  {
+   "name": "baseline",
+   "type": "Concept",
+   "quote": "a skewed baseline skews every alert downstream"
+  },
+  {
+   "name": "KS",
+   "type": "Method",
+   "quote": "use statistical tests such as KS, chi-squared or Z-score"
+  },
+  {
+   "name": "Wasserstein",
+   "type": "Method",
+   "quote": "larger references switch to distance metrics such as Wasserstein or Jensen-Shannon"
+  },
+  {
+   "name": "p-value",
+   "type": "Metric",
+   "quote": "with a p-value at 0.95 confidence, flagging any column with p <= 0.05"
+  },
+  {
+   "name": "default threshold",
+   "type": "Metric",
+   "quote": "with a 0.1 default threshold"
+  },
+  {
+   "name": "prediction failure",
+   "type": "Concept",
+   "quote": "Drift is not prediction failure. Drift tells you the data distribution changed"
+  },
+  {
+   "name": "declarative testing API",
+   "type": "Tool",
+   "quote": "The declarative testing API writes pass/fail conditions"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Evidently AI",
+   "relation": "uses",
+   "target": "data drift checks",
+   "quote": "Evidently AI Data Drift Checks: Thresholds and CI Gates",
+   "verifier": "supported",
+   "verifier_reason": "Title names Evidently AI Data Drift Checks as its feature.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Evidently",
+   "relation": "uses",
+   "target": "reference dataset",
+   "quote": "data drift checking with Evidently: choosing a reference dataset",
+   "verifier": "supported",
+   "verifier_reason": "Quote frames Evidently drift checking around choosing a reference dataset.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "drift",
+   "relation": "uses",
+   "target": "CI gates",
+   "quote": "so drift runs as a CI gate rather than a report nobody opens",
+   "verifier": "supported",
+   "verifier_reason": "Quote says drift runs as a CI gate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "drift",
+   "relation": "contrasts_with",
+   "target": "prediction failure",
+   "quote": "Drift is not prediction failure. Drift tells you the data distribution changed, not that the model predicts wrongly",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts drift with prediction failure."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 17,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Evidently",
+   "relation": "uses",
+   "target": "baseline",
+   "quote": "the blog post announcing Evidently's version 0.0.1 recommended choosing data from a period when the model was performing well, and a skewed baseline skews every alert downstream",
+   "verifier": "co_mention",
+   "verifier_reason": "Baseline is mentioned, but not as something Evidently uses."
+  },
+  {
+   "source": "KS",
+   "relation": "measured_by",
+   "target": "p-value",
+   "quote": "Reference datasets of 1000 observations or fewer use statistical tests such as KS, chi-squared or Z-score with a p-value at 0.95 confidence, flagging any column with p <= 0.05",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says KS is used with a p-value, not measured by it."
+  },
+  {
+   "source": "Wasserstein",
+   "relation": "measured_by",
+   "target": "default threshold",
+   "quote": "larger references switch to distance metrics such as Wasserstein or Jensen-Shannon with a 0.1 default threshold",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says Wasserstein uses a 0.1 default threshold, not measured by it."
+  }
+ ]
+}

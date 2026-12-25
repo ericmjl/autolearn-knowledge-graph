@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1106,
+ "completion_tokens": 1448,
+ "reasoning_tokens": 1168,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.9,
+ "completion_tokens_all": 1448,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Evidently AI",
+   "relation": "uses",
+   "target": "data drift checks",
+   "verdict": "supported",
+   "reason": "Title names Evidently AI Data Drift Checks as its feature."
+  },
+  {
+   "id": 1,
+   "source": "Evidently",
+   "relation": "uses",
+   "target": "reference dataset",
+   "verdict": "supported",
+   "reason": "Quote frames Evidently drift checking around choosing a reference dataset."
+  },
+  {
+   "id": 2,
+   "source": "drift",
+   "relation": "uses",
+   "target": "CI gates",
+   "verdict": "supported",
+   "reason": "Quote says drift runs as a CI gate."
+  },
+  {
+   "id": 3,
+   "source": "Evidently",
+   "relation": "uses",
+   "target": "baseline",
+   "verdict": "co_mention",
+   "reason": "Baseline is mentioned, but not as something Evidently uses."
+  },
+  {
+   "id": 4,
+   "source": "KS",
+   "relation": "measured_by",
+   "target": "p-value",
+   "verdict": "wrong_type",
+   "reason": "Quote says KS is used with a p-value, not measured by it."
+  },
+  {
+   "id": 5,
+   "source": "Wasserstein",
+   "relation": "measured_by",
+   "target": "default threshold",
+   "verdict": "wrong_type",
+   "reason": "Quote says Wasserstein uses a 0.1 default threshold, not measured by it."
+  },
+  {
+   "id": 6,
+   "source": "drift",
+   "relation": "contrasts_with",
+   "target": "prediction failure",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts drift with prediction failure."
+  }
+ ]
+}
