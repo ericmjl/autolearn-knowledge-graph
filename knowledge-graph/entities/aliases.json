@@ -59632,6 +59632,186 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "agent-asserted-citation": {
+   "name": "agent-asserted citation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "declared": {
+   "name": "Declared",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "instrumented": {
+   "name": "Instrumented",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fine-grained-nli": {
+   "name": "fine-grained NLI",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "defense-quality": {
+   "name": "defense quality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blocked-fabrication-counts": {
+   "name": "blocked-fabrication counts",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm-agents": {
+   "name": "From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "execution-provenance": {
+   "name": "execution provenance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-tracing": {
+   "name": "evidence tracing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "final-answer-correctness": {
+   "name": "final-answer correctness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "process-level-trust": {
+   "name": "process-level trust",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-origin": {
+   "name": "provenance origin",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trace-assurance": {
+   "name": "trace assurance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attested-traces": {
+   "name": "attested traces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "typed-execution-provenance-graph": {
+   "name": "Typed execution-provenance graph",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-tracing-projection": {
+   "name": "Evidence-tracing projection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "declared-citation": {
+   "name": "Declared citation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "instrumented-edges": {
+   "name": "Instrumented edges",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cited": {
+   "name": "Cited",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "support": {
+   "name": "Support",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dependency-coverage": {
+   "name": "Dependency coverage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-availability": {
+   "name": "Evidence availability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-sentry": {
+   "name": "Agent-Sentry",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "user-intent-alignment": {
+   "name": "user-intent alignment",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fides": {
+   "name": "Fides",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "neurotaint": {
+   "name": "NeuroTaint",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conflict-handling": {
+   "name": "conflict handling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-aware-verification": {
+   "name": "evidence-aware verification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runtime-enforcement": {
+   "name": "runtime enforcement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "information-flow-auditing": {
+   "name": "information-flow auditing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -91407,6 +91587,146 @@
    "string": 0.8,
    "cosine": 0.817,
    "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Instrumented",
+   "b": "instrument layer",
+   "b_id": "instrument-layer",
+   "string": 0.786,
+   "cosine": 0.73,
+   "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fine-grained NLI",
+   "b": "fine-grained NLI model",
+   "b_id": "fine-grained-nli-model",
+   "string": 0.842,
+   "cosine": 0.928,
+   "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "execution provenance",
+   "b": "execution traces",
+   "b_id": "execution-traces",
+   "string": 0.8,
+   "cosine": 0.794,
+   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evidence tracing",
+   "b": "Evidence trail",
+   "b_id": "evidence-trail",
+   "string": 0.867,
+   "cosine": 0.852,
+   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provenance origin",
+   "b": "provenance tracking",
+   "b_id": "provenance-tracking",
+   "string": 0.778,
+   "cosine": 0.819,
+   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "attested traces",
+   "b": "Stored traces",
+   "b_id": "stored-traces",
+   "string": 0.769,
+   "cosine": 0.811,
+   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Typed execution-provenance graph",
+   "b": "execution provenance",
+   "b_id": "execution-provenance",
+   "string": 0.769,
+   "cosine": 0.847,
+   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Evidence-tracing projection",
+   "b": "evidence-bearing objection",
+   "b_id": "evidence-bearing-objection",
+   "string": 0.83,
+   "cosine": 0.752,
+   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Instrumented edges",
+   "b": "Instrumented",
+   "b_id": "instrumented",
+   "string": 0.828,
+   "cosine": 0.854,
+   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Support",
+   "b": "answer support",
+   "b_id": "answer-support",
+   "string": 0.667,
+   "cosine": 0.891,
+   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Dependency coverage",
+   "b": "dependency DAG",
+   "b_id": "dependency-dag",
+   "string": 0.788,
+   "cosine": 0.793,
+   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Fides",
+   "b": "FIRE",
+   "b_id": "fire",
+   "string": 0.75,
+   "cosine": 0.708,
+   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evidence-aware verification",
+   "b": "Source-aware verification",
+   "b_id": "source-aware-verification",
+   "string": 0.808,
+   "cosine": 0.852,
+   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "runtime enforcement",
+   "b": "Runtime policy enforcement",
+   "b_id": "runtime-policy-enforcement",
+   "string": 0.844,
+   "cosine": 0.908,
+   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1312,
+ "completion_tokens": 1469,
+ "reasoning_tokens": 1019,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.9,
+ "completion_tokens_all": 1469,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "final-answer correctness",
+   "relation": "contrasts_with",
+   "target": "process-level trust",
+   "verdict": "supported",
+   "reason": "Quote sets final-answer correctness against process-level trust."
+  },
+  {
+   "id": 1,
+   "source": "evidence tracing",
+   "relation": "part_of",
+   "target": "execution provenance",
+   "verdict": "co_mention",
+   "reason": "Evidence tracing is described as a projection, not a component."
+  },
+  {
+   "id": 2,
+   "source": "Evidence-tracing projection",
+   "relation": "part_of",
+   "target": "Typed execution-provenance graph",
+   "verdict": "co_mention",
+   "reason": "Projection is mentioned as derived from the graph, not as part_of."
+  },
+  {
+   "id": 3,
+   "source": "Declared citation",
+   "relation": "contrasts_with",
+   "target": "Instrumented edges",
+   "verdict": "supported",
+   "reason": "Declared citation/edges are contrasted with instrumented edges."
+  },
+  {
+   "id": 4,
+   "source": "Cited",
+   "relation": "contrasts_with",
+   "target": "Support",
+   "verdict": "supported",
+   "reason": "Cited is described as distinct from Support."
+  },
+  {
+   "id": 5,
+   "source": "Task success",
+   "relation": "contrasts_with",
+   "target": "Defense quality",
+   "verdict": "supported",
+   "reason": "Task success is explicitly not a proxy for defense quality."
+  },
+  {
+   "id": 6,
+   "source": "Dependency coverage",
+   "relation": "contrasts_with",
+   "target": "Answer accuracy",
+   "verdict": "supported",
+   "reason": "Dependency coverage is to be reported separately from answer accuracy."
+  },
+  {
+   "id": 7,
+   "source": "Evidence availability",
+   "relation": "contrasts_with",
+   "target": "Evidence use",
+   "verdict": "supported",
+   "reason": "Evidence graphs distinguish availability from use."
+  },
+  {
+   "id": 8,
+   "source": "Agent-Sentry",
+   "relation": "uses",
+   "target": "user-intent alignment",
+   "verdict": "supported",
+   "reason": "Agent-Sentry explicitly uses user-intent alignment."
+  },
+  {
+   "id": 9,
+   "source": "Agent-Sentry",
+   "relation": "uses",
+   "target": "provenance",
+   "verdict": "co_mention",
+   "reason": "Provenance is mentioned as complementary, not used by Agent-Sentry."
+  },
+  {
+   "id": 10,
+   "source": "Fides",
+   "relation": "uses",
+   "target": "conflict handling",
+   "verdict": "supported",
+   "reason": "Fides is said to reach full support on conflict handling."
+  },
+  {
+   "id": 11,
+   "source": "NeuroTaint",
+   "relation": "uses",
+   "target": "evidence-aware verification",
+   "verdict": "supported",
+   "reason": "NeuroTaint is said to reach full support on evidence-aware verification."
+  }
+ ]
+}

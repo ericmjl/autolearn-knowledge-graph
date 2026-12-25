@@ -1,0 +1,139 @@
+{
+ "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "73115d0c9b4b646f",
+ "extracted_at": "2026-12-24T22:18:38-05:00",
+ "prompt_tokens": 1416,
+ "completion_tokens": 5108,
+ "reasoning_tokens": 4106,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 144.9,
+ "completion_tokens_all": 5108,
+ "entities": [
+  {
+   "name": "agent-asserted citation",
+   "type": "Concept",
+   "quote": "An agent-asserted citation is the weakest provenance edge: it need not support the claim it annotates."
+  },
+  {
+   "name": "Declared",
+   "type": "Concept",
+   "quote": "Declared edges are agent self-reports like a generated citation."
+  },
+  {
+   "name": "Instrumented",
+   "type": "Concept",
+   "quote": "Instrumented edges are reproducible from the log alone"
+  },
+  {
+   "name": "ProvenanceGuard",
+   "type": "Tool",
+   "quote": "ProvenanceGuard decomposes the answer into atomic claims, maps each claim to the tool the agent cited, and runs fine-grained NLI inside that cited tool's output only, at 50-200ms per claim."
+  },
+  {
+   "name": "fine-grained NLI",
+   "type": "Method",
+   "quote": "runs fine-grained NLI inside that cited tool's output only"
+  },
+  {
+   "name": "source-aware verification",
+   "type": "Concept",
+   "quote": "the source-aware verification note blocks that by scoping entailment to the cited tool"
+  },
+  {
+   "name": "pooled entailment",
+   "type": "Concept",
+   "quote": "Pooled entailment over the whole pool approves a claim supported anywhere in it"
+  },
+  {
+   "name": "task success",
+   "type": "Concept",
+   "quote": "task success is not a reliable proxy for defense quality either"
+  },
+  {
+   "name": "defense quality",
+   "type": "Concept",
+   "quote": "task success is not a reliable proxy for defense quality either"
+  },
+  {
+   "name": "blocked-fabrication counts",
+   "type": "Metric",
+   "quote": "blocked-fabrication counts must be reported separately from answer accuracy"
+  },
+  {
+   "name": "answer accuracy",
+   "type": "Metric",
+   "quote": "blocked-fabrication counts must be reported separately from answer accuracy"
+  },
+  {
+   "name": "replay",
+   "type": "Method",
+   "quote": "treat the Declared value as untrusted until an annotation protocol or replay confirms it"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Declared",
+   "relation": "contrasts_with",
+   "target": "Instrumented",
+   "quote": "Instrumented edges are reproducible from the log alone, Inferred edges like Depend-on require replay or ablation, and Declared edges are agent self-reports like a generated citation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Instrumented and Declared edges against each other."
+  },
+  {
+   "source": "ProvenanceGuard",
+   "relation": "uses",
+   "target": "fine-grained NLI",
+   "quote": "ProvenanceGuard decomposes the answer into atomic claims, maps each claim to the tool the agent cited, and runs fine-grained NLI inside that cited tool's output only, at 50-200ms per claim.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ProvenanceGuard runs fine-grained NLI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "source-aware verification",
+   "relation": "contrasts_with",
+   "target": "pooled entailment",
+   "quote": "Pooled entailment over the whole pool approves a claim supported anywhere in it, and the source-aware verification note blocks that by scoping entailment to the cited tool.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts pooled entailment with source-aware verification."
+  },
+  {
+   "source": "task success",
+   "relation": "contrasts_with",
+   "target": "defense quality",
+   "quote": "task success is not a reliable proxy for defense quality either",
+   "verifier": "supported",
+   "verifier_reason": "Quote says task success is not a reliable proxy for defense quality."
+  },
+  {
+   "source": "blocked-fabrication counts",
+   "relation": "contrasts_with",
+   "target": "answer accuracy",
+   "quote": "blocked-fabrication counts must be reported separately from answer accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote says blocked-fabrication counts must be reported separately from answer accuracy."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Declared",
+   "relation": "depends_on",
+   "target": "replay",
+   "quote": "treat the Declared value as untrusted until an annotation protocol or replay confirms it",
+   "verifier": "co_mention",
+   "verifier_reason": "Replay is only one possible confirmation alongside annotation protocol."
+  }
+ ]
+}

@@ -4947,7 +4947,7 @@
   "type": "Concept",
   "quote": "A sealed recorded baseline, compared with confidence intervals, catches the silent drift that a flat score hides.",
   "id": "sealed-recorded-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
@@ -4965,7 +4965,7 @@
   "type": "Concept",
   "quote": "A sealed recorded baseline, compared with confidence intervals, catches the silent drift that a flat score hides.",
   "id": "flat-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
@@ -5001,7 +5001,7 @@
   "type": "Metric",
   "quote": "Exact-match rate is a hint, not proof: batching and sampling move outputs even at temperature zero, so the repeated baseline runs learned in the baseline step define the bar and deterministic checks, JSON schema valid, required fields present, are the stable alarm.",
   "id": "exact-match-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
@@ -5019,7 +5019,7 @@
   "type": "Metric",
   "quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift: a two-proportion test or bootstrap interval on pass rate gives the alarm line",
   "id": "deterministic-check-pass-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
@@ -5028,7 +5028,7 @@
   "type": "Concept",
   "quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift: a two-proportion test or bootstrap interval on pass rate gives the alarm line, alerting only outside the baseline's own run-to-run spread",
   "id": "run-to-run-spread",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
@@ -5037,7 +5037,7 @@
   "type": "Organization",
   "quote": "According to the Rightshold source, the replay is the instrument: 50 to 500 real-traffic inputs are frozen, hashed, and kept out of prompt-tuning",
   "id": "rightshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
@@ -9708,6 +9708,114 @@
   "type": "Metric",
   "quote": "reaches 40.7% compact accuracy",
   "id": "compact-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+  "kind": "evergreen",
+  "surface": "agent-asserted citation",
+  "type": "Concept",
+  "quote": "An agent-asserted citation is the weakest provenance edge: it need not support the claim it annotates.",
+  "id": "agent-asserted-citation",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+  "kind": "evergreen",
+  "surface": "Declared",
+  "type": "Concept",
+  "quote": "Declared edges are agent self-reports like a generated citation.",
+  "id": "declared",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+  "kind": "evergreen",
+  "surface": "Instrumented",
+  "type": "Concept",
+  "quote": "Instrumented edges are reproducible from the log alone",
+  "id": "instrumented",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+  "kind": "evergreen",
+  "surface": "ProvenanceGuard",
+  "type": "Tool",
+  "quote": "ProvenanceGuard decomposes the answer into atomic claims, maps each claim to the tool the agent cited, and runs fine-grained NLI inside that cited tool's output only, at 50-200ms per claim.",
+  "id": "provenanceguard",
+  "how": "alias"
+ },
+ {
+  "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+  "kind": "evergreen",
+  "surface": "fine-grained NLI",
+  "type": "Method",
+  "quote": "runs fine-grained NLI inside that cited tool's output only",
+  "id": "fine-grained-nli",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+  "kind": "evergreen",
+  "surface": "source-aware verification",
+  "type": "Concept",
+  "quote": "the source-aware verification note blocks that by scoping entailment to the cited tool",
+  "id": "source-aware-verification",
+  "how": "alias"
+ },
+ {
+  "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+  "kind": "evergreen",
+  "surface": "pooled entailment",
+  "type": "Concept",
+  "quote": "Pooled entailment over the whole pool approves a claim supported anywhere in it",
+  "id": "pooled-entailment",
+  "how": "alias"
+ },
+ {
+  "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+  "kind": "evergreen",
+  "surface": "task success",
+  "type": "Concept",
+  "quote": "task success is not a reliable proxy for defense quality either",
+  "id": "task-success",
+  "how": "alias"
+ },
+ {
+  "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+  "kind": "evergreen",
+  "surface": "defense quality",
+  "type": "Concept",
+  "quote": "task success is not a reliable proxy for defense quality either",
+  "id": "defense-quality",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+  "kind": "evergreen",
+  "surface": "blocked-fabrication counts",
+  "type": "Metric",
+  "quote": "blocked-fabrication counts must be reported separately from answer accuracy",
+  "id": "blocked-fabrication-counts",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+  "kind": "evergreen",
+  "surface": "answer accuracy",
+  "type": "Metric",
+  "quote": "blocked-fabrication counts must be reported separately from answer accuracy",
+  "id": "answer-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+  "kind": "evergreen",
+  "surface": "replay",
+  "type": "Method",
+  "quote": "treat the Declared value as untrusted until an annotation protocol or replay confirms it",
+  "id": "replay",
   "how": "alias"
  },
  {
@@ -62934,7 +63042,7 @@
   "type": "Concept",
   "quote": "Detecting silent model drift with recorded baselines… — Rightshold",
   "id": "silent-model-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
@@ -62943,7 +63051,7 @@
   "type": "Concept",
   "quote": "Detecting silent model drift with recorded baselines… — Rightshold",
   "id": "recorded-baselines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
@@ -62961,7 +63069,7 @@
   "type": "Paper",
   "quote": "Detecting silent model drift with recorded baselines… — Rightshold",
   "id": "detecting-silent-model-drift-with-recorded-baselines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
@@ -62988,7 +63096,7 @@
   "type": "Concept",
   "quote": "It separates three failure channels - provider identifier changes, exact-output-hash variation, and deterministic check pass rates",
   "id": "provider-identifier-changes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
@@ -62997,7 +63105,7 @@
   "type": "Concept",
   "quote": "It separates three failure channels - provider identifier changes, exact-output-hash variation, and deterministic check pass rates",
   "id": "exact-output-hash-variation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
@@ -63015,7 +63123,7 @@
   "type": "Concept",
   "quote": "requires signed receipts for the baseline and every comparison run",
   "id": "signed-receipts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
@@ -63042,7 +63150,7 @@
   "type": "Concept",
   "quote": "Pin model ID, settings, prompt template commit, tool schemas, and retrieved context",
   "id": "model-id",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
@@ -63069,7 +63177,7 @@
   "type": "Concept",
   "quote": "any change in reported model version or system_fingerprint is a drift event",
   "id": "system_fingerprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
@@ -63078,7 +63186,7 @@
   "type": "Metric",
   "quote": "Alert on statistically clear drops in check pass rate or task accuracy",
   "id": "check-pass-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
@@ -63087,7 +63195,7 @@
   "type": "Metric",
   "quote": "drops in check pass rate or task accuracy",
   "id": "task-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
@@ -63105,7 +63213,7 @@
   "type": "Concept",
   "quote": "Hash and record the baseline results file with a signed timestamp",
   "id": "signed-timestamp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
@@ -63114,7 +63222,7 @@
   "type": "Concept",
   "quote": "with the same canary-set hash and settings hash",
   "id": "canary-set-hash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures",
@@ -68010,6 +68118,276 @@
   "type": "Metric",
   "quote": "traffic near 8.1 KiB/action",
   "id": "traffic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents",
+  "type": "Paper",
+  "quote": "Notes on: From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents",
+  "id": "from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "execution provenance",
+  "type": "Concept",
+  "quote": "a framework of execution provenance, a typed graph over an agent run",
+  "id": "execution-provenance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "evidence tracing",
+  "type": "Concept",
+  "quote": "evidence tracing, its projection onto claim-support relations",
+  "id": "evidence-tracing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "final-answer correctness",
+  "type": "Concept",
+  "quote": "final-answer correctness alone cannot establish process-level trust",
+  "id": "final-answer-correctness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "process-level trust",
+  "type": "Concept",
+  "quote": "final-answer correctness alone cannot establish process-level trust",
+  "id": "process-level-trust",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "provenance origin",
+  "type": "Concept",
+  "quote": "provenance origin (Instrumented, Inferred, Declared, Derived)",
+  "id": "provenance-origin",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "trace assurance",
+  "type": "Concept",
+  "quote": "two cross-cutting attributes, provenance origin (Instrumented, Inferred, Declared, Derived) and trace assurance",
+  "id": "trace-assurance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "attested traces",
+  "type": "Concept",
+  "quote": "little reporting of tamper-evident or attested traces",
+  "id": "attested-traces",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Typed execution-provenance graph",
+  "type": "Concept",
+  "quote": "the survey's core contribution is the typed execution-provenance graph and its evidence-tracing projection",
+  "id": "typed-execution-provenance-graph",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Evidence-tracing projection",
+  "type": "Concept",
+  "quote": "the survey's core contribution is the typed execution-provenance graph and its evidence-tracing projection",
+  "id": "evidence-tracing-projection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Declared citation",
+  "type": "Concept",
+  "quote": "A declared citation is the weakest provenance origin.",
+  "id": "declared-citation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Instrumented edges",
+  "type": "Concept",
+  "quote": "Instrumented edges are reproducible from the log alone",
+  "id": "instrumented-edges",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Cited",
+  "type": "Concept",
+  "quote": "A source may be Cited, asserted by the agent as supporting, without being Supported",
+  "id": "cited",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Support",
+  "type": "Concept",
+  "quote": "Cited and omitted are predicates distinct from Support",
+  "id": "support",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Task success",
+  "type": "Concept",
+  "quote": "Task success is not a reliable proxy for defense quality.",
+  "id": "task-success",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Defense quality",
+  "type": "Concept",
+  "quote": "Task success is not a reliable proxy for defense quality.",
+  "id": "defense-quality",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Dependency coverage",
+  "type": "Concept",
+  "quote": "Dependency coverage should be reported separately from answer accuracy.",
+  "id": "dependency-coverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Answer accuracy",
+  "type": "Concept",
+  "quote": "Dependency coverage should be reported separately from answer accuracy.",
+  "id": "answer-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Evidence availability",
+  "type": "Concept",
+  "quote": "evidence graphs distinguish evidence availability from evidence use",
+  "id": "evidence-availability",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Evidence use",
+  "type": "Concept",
+  "quote": "evidence graphs distinguish evidence availability from evidence use",
+  "id": "evidence-use",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Agent-Sentry",
+  "type": "Tool",
+  "quote": "Agent-Sentry tracks the sources of values flowing into sensitive tool arguments (per-argument data flow) and uses user-intent alignment to assess proposed calls",
+  "id": "agent-sentry",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "user-intent alignment",
+  "type": "Method",
+  "quote": "Agent-Sentry tracks the sources of values flowing into sensitive tool arguments (per-argument data flow) and uses user-intent alignment to assess proposed calls",
+  "id": "user-intent-alignment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "provenance",
+  "type": "Concept",
+  "quote": "showing that access control and provenance are complementary: capability policies delimit tools and resources, while provenance and runtime rules decide whether an action proceeds",
+  "id": "provenance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "Fides",
+  "type": "Tool",
+  "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification but observe memory from outside rather than recording their own lineage",
+  "id": "fides",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "NeuroTaint",
+  "type": "Tool",
+  "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification but observe memory from outside rather than recording their own lineage",
+  "id": "neurotaint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "conflict handling",
+  "type": "Concept",
+  "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification",
+  "id": "conflict-handling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "evidence-aware verification",
+  "type": "Concept",
+  "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification",
+  "id": "evidence-aware-verification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "runtime enforcement",
+  "type": "Concept",
+  "quote": "the sharpest gaps cluster in runtime enforcement, information-flow auditing, and observability",
+  "id": "runtime-enforcement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "information-flow auditing",
+  "type": "Concept",
+  "quote": "the sharpest gaps cluster in runtime enforcement, information-flow auditing, and observability",
+  "id": "information-flow-auditing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+  "kind": "source-note",
+  "surface": "observability",
+  "type": "Concept",
+  "quote": "the sharpest gaps cluster in runtime enforcement, information-flow auditing, and observability",
+  "id": "observability",
   "how": "alias"
  },
  {

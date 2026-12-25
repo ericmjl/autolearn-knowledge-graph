@@ -1,0 +1,279 @@
+{
+ "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "698c9ec336cfc04a",
+ "extracted_at": "2026-12-24T22:27:17-05:00",
+ "seconds": 658.0,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 9772,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents",
+   "type": "Paper",
+   "quote": "Notes on: From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents"
+  },
+  {
+   "name": "execution provenance",
+   "type": "Concept",
+   "quote": "a framework of execution provenance, a typed graph over an agent run"
+  },
+  {
+   "name": "evidence tracing",
+   "type": "Concept",
+   "quote": "evidence tracing, its projection onto claim-support relations"
+  },
+  {
+   "name": "final-answer correctness",
+   "type": "Concept",
+   "quote": "final-answer correctness alone cannot establish process-level trust"
+  },
+  {
+   "name": "process-level trust",
+   "type": "Concept",
+   "quote": "final-answer correctness alone cannot establish process-level trust"
+  },
+  {
+   "name": "provenance origin",
+   "type": "Concept",
+   "quote": "provenance origin (Instrumented, Inferred, Declared, Derived)"
+  },
+  {
+   "name": "trace assurance",
+   "type": "Concept",
+   "quote": "two cross-cutting attributes, provenance origin (Instrumented, Inferred, Declared, Derived) and trace assurance"
+  },
+  {
+   "name": "attested traces",
+   "type": "Concept",
+   "quote": "little reporting of tamper-evident or attested traces"
+  },
+  {
+   "name": "Typed execution-provenance graph",
+   "type": "Concept",
+   "quote": "the survey's core contribution is the typed execution-provenance graph and its evidence-tracing projection"
+  },
+  {
+   "name": "Evidence-tracing projection",
+   "type": "Concept",
+   "quote": "the survey's core contribution is the typed execution-provenance graph and its evidence-tracing projection"
+  },
+  {
+   "name": "Declared citation",
+   "type": "Concept",
+   "quote": "A declared citation is the weakest provenance origin."
+  },
+  {
+   "name": "Instrumented edges",
+   "type": "Concept",
+   "quote": "Instrumented edges are reproducible from the log alone"
+  },
+  {
+   "name": "Cited",
+   "type": "Concept",
+   "quote": "A source may be Cited, asserted by the agent as supporting, without being Supported"
+  },
+  {
+   "name": "Support",
+   "type": "Concept",
+   "quote": "Cited and omitted are predicates distinct from Support"
+  },
+  {
+   "name": "Task success",
+   "type": "Concept",
+   "quote": "Task success is not a reliable proxy for defense quality."
+  },
+  {
+   "name": "Defense quality",
+   "type": "Concept",
+   "quote": "Task success is not a reliable proxy for defense quality."
+  },
+  {
+   "name": "Dependency coverage",
+   "type": "Concept",
+   "quote": "Dependency coverage should be reported separately from answer accuracy."
+  },
+  {
+   "name": "Answer accuracy",
+   "type": "Concept",
+   "quote": "Dependency coverage should be reported separately from answer accuracy."
+  },
+  {
+   "name": "Evidence availability",
+   "type": "Concept",
+   "quote": "evidence graphs distinguish evidence availability from evidence use"
+  },
+  {
+   "name": "Evidence use",
+   "type": "Concept",
+   "quote": "evidence graphs distinguish evidence availability from evidence use"
+  },
+  {
+   "name": "Agent-Sentry",
+   "type": "Tool",
+   "quote": "Agent-Sentry tracks the sources of values flowing into sensitive tool arguments (per-argument data flow) and uses user-intent alignment to assess proposed calls"
+  },
+  {
+   "name": "user-intent alignment",
+   "type": "Method",
+   "quote": "Agent-Sentry tracks the sources of values flowing into sensitive tool arguments (per-argument data flow) and uses user-intent alignment to assess proposed calls"
+  },
+  {
+   "name": "provenance",
+   "type": "Concept",
+   "quote": "showing that access control and provenance are complementary: capability policies delimit tools and resources, while provenance and runtime rules decide whether an action proceeds"
+  },
+  {
+   "name": "Fides",
+   "type": "Tool",
+   "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification but observe memory from outside rather than recording their own lineage"
+  },
+  {
+   "name": "NeuroTaint",
+   "type": "Tool",
+   "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification but observe memory from outside rather than recording their own lineage"
+  },
+  {
+   "name": "conflict handling",
+   "type": "Concept",
+   "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification"
+  },
+  {
+   "name": "evidence-aware verification",
+   "type": "Concept",
+   "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification"
+  },
+  {
+   "name": "runtime enforcement",
+   "type": "Concept",
+   "quote": "the sharpest gaps cluster in runtime enforcement, information-flow auditing, and observability"
+  },
+  {
+   "name": "information-flow auditing",
+   "type": "Concept",
+   "quote": "the sharpest gaps cluster in runtime enforcement, information-flow auditing, and observability"
+  },
+  {
+   "name": "observability",
+   "type": "Concept",
+   "quote": "the sharpest gaps cluster in runtime enforcement, information-flow auditing, and observability"
+  }
+ ],
+ "relations": [
+  {
+   "source": "final-answer correctness",
+   "relation": "contrasts_with",
+   "target": "process-level trust",
+   "quote": "final-answer correctness alone cannot establish process-level trust",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets final-answer correctness against process-level trust."
+  },
+  {
+   "source": "Declared citation",
+   "relation": "contrasts_with",
+   "target": "Instrumented edges",
+   "quote": "Declared edges are agent self-reports, such as a generated citation, and are the weakest: a declared citation need not support the claim it annotates, which is precisely the failure that source-checking work measures (Wu et al., 2025). Instrumented edges are reproducible from the log alone",
+   "verifier": "supported",
+   "verifier_reason": "Declared citation/edges are contrasted with instrumented edges."
+  },
+  {
+   "source": "Cited",
+   "relation": "contrasts_with",
+   "target": "Support",
+   "quote": "Cited and omitted are predicates distinct from Support",
+   "verifier": "supported",
+   "verifier_reason": "Cited is described as distinct from Support."
+  },
+  {
+   "source": "Task success",
+   "relation": "contrasts_with",
+   "target": "Defense quality",
+   "quote": "Task success is not a reliable proxy for defense quality.",
+   "verifier": "supported",
+   "verifier_reason": "Task success is explicitly not a proxy for defense quality."
+  },
+  {
+   "source": "Dependency coverage",
+   "relation": "contrasts_with",
+   "target": "Answer accuracy",
+   "quote": "Dependency coverage should be reported separately from answer accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Dependency coverage is to be reported separately from answer accuracy."
+  },
+  {
+   "source": "Evidence availability",
+   "relation": "contrasts_with",
+   "target": "Evidence use",
+   "quote": "evidence graphs distinguish evidence availability from evidence use",
+   "verifier": "supported",
+   "verifier_reason": "Evidence graphs distinguish availability from use."
+  },
+  {
+   "source": "Agent-Sentry",
+   "relation": "uses",
+   "target": "user-intent alignment",
+   "quote": "Agent-Sentry tracks the sources of values flowing into sensitive tool arguments (per-argument data flow) and uses user-intent alignment to assess proposed calls",
+   "verifier": "supported",
+   "verifier_reason": "Agent-Sentry explicitly uses user-intent alignment.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Fides",
+   "relation": "uses",
+   "target": "conflict handling",
+   "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification",
+   "verifier": "supported",
+   "verifier_reason": "Fides is said to reach full support on conflict handling.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "NeuroTaint",
+   "relation": "uses",
+   "target": "evidence-aware verification",
+   "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification",
+   "verifier": "supported",
+   "verifier_reason": "NeuroTaint is said to reach full support on evidence-aware verification.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 30,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "evidence tracing",
+   "relation": "part_of",
+   "target": "execution provenance",
+   "quote": "execution provenance, a typed graph over an agent run, and evidence tracing, its projection onto claim-support relations",
+   "verifier": "co_mention",
+   "verifier_reason": "Evidence tracing is described as a projection, not a component."
+  },
+  {
+   "source": "Evidence-tracing projection",
+   "relation": "part_of",
+   "target": "Typed execution-provenance graph",
+   "quote": "the survey's core contribution is the typed execution-provenance graph and its evidence-tracing projection",
+   "verifier": "co_mention",
+   "verifier_reason": "Projection is mentioned as derived from the graph, not as part_of."
+  },
+  {
+   "source": "Agent-Sentry",
+   "relation": "uses",
+   "target": "provenance",
+   "quote": "Agent-Sentry tracks the sources of values flowing into sensitive tool arguments (per-argument data flow) and uses user-intent alignment to assess proposed calls, showing that access control and provenance are complementary",
+   "verifier": "co_mention",
+   "verifier_reason": "Provenance is mentioned as complementary, not used by Agent-Sentry."
+  }
+ ]
+}

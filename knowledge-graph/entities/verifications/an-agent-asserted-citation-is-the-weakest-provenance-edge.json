@@ -1,0 +1,62 @@
+{
+ "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1103,
+ "completion_tokens": 895,
+ "reasoning_tokens": 658,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.8,
+ "completion_tokens_all": 895,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Declared",
+   "relation": "contrasts_with",
+   "target": "Instrumented",
+   "verdict": "supported",
+   "reason": "Quote sets Instrumented and Declared edges against each other."
+  },
+  {
+   "id": 1,
+   "source": "ProvenanceGuard",
+   "relation": "uses",
+   "target": "fine-grained NLI",
+   "verdict": "supported",
+   "reason": "Quote says ProvenanceGuard runs fine-grained NLI."
+  },
+  {
+   "id": 2,
+   "source": "source-aware verification",
+   "relation": "contrasts_with",
+   "target": "pooled entailment",
+   "verdict": "supported",
+   "reason": "Quote contrasts pooled entailment with source-aware verification."
+  },
+  {
+   "id": 3,
+   "source": "task success",
+   "relation": "contrasts_with",
+   "target": "defense quality",
+   "verdict": "supported",
+   "reason": "Quote says task success is not a reliable proxy for defense quality."
+  },
+  {
+   "id": 4,
+   "source": "blocked-fabrication counts",
+   "relation": "contrasts_with",
+   "target": "answer accuracy",
+   "verdict": "supported",
+   "reason": "Quote says blocked-fabrication counts must be reported separately from answer accuracy."
+  },
+  {
+   "id": 5,
+   "source": "Declared",
+   "relation": "depends_on",
+   "target": "replay",
+   "verdict": "co_mention",
+   "reason": "Replay is only one possible confirmation alongside annotation protocol."
+  }
+ ]
+}
