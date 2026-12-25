@@ -1042,6 +1042,13 @@
   "publication": "MIT Media Lab",
   "date": "2026-07-24"
  },
+ "carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory": {
+  "title": "CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+  "url": "https://arxiv.org/html/2612.14381",
+  "authors": "Yanhang Shi Affiliation Stony Brook University Email yanhang shi edu",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai": {
   "title": "Catching a silent model change with a canary probe in your harness, Blog, SygentAI",
   "url": "https://sygentai.com/blog/2026-09-30-catching-a-silent-model-change-with-a-canary-probe-in-your-harness",
