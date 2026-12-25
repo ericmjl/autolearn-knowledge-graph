@@ -77,6 +77,7 @@
 - [[notes-on-context-window-economics-and-budgeting-engineersofai-technical-education-for-ai-engineers|Context Window Economics and Budgeting | EngineersOfAI - Technical Education for AI Engineers]]
 - [[notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape|Quantifying Frontier LLM Capabilities for Container Sandbox Escape]]
 - [[notes-on-monitoring-a-bedrock-pilot-in-production|Monitoring a Bedrock Pilot in Production]]
+- [[notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory|CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving]]
 
 ## Notes
 

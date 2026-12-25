@@ -43677,6 +43677,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate.md"
+    },
+    {
+      "id": "raw-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+      "type": "RawArticle",
+      "label": "CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+      "title": "CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+      "url": "https://arxiv.org/html/2612.14381",
+      "hash_sha256": "1df39a51ac5095ad",
+      "fetched_at": "2026-12-25T17:02:08Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory.md",
+      "created_at": "2026-12-25T17:16:56Z"
+    },
+    {
+      "id": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+      "type": "SourceNote",
+      "label": "Notes on: CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+      "title": "Notes on: CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+      "raw": "carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+      "url": "https://arxiv.org/html/2612.14381",
+      "created_at": "2026-12-25T17:03:13Z",
+      "updated_at": "2026-12-25T17:03:13Z",
+      "path": "source-notes/notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory.md"
+    },
+    {
+      "id": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+      "type": "EvergreenNote",
+      "label": "Apply compaction at prefix lookup and budget admission on the planned savings",
+      "title": "Apply compaction at prefix lookup and budget admission on the planned savings",
+      "slug": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+      "inputs": [
+        "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+        "compaction-pays-twice-inference-plus-cache-collapse"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2612.14381",
+        "https://codex.danielvaughan.com/2026/08/07/agentic-coding-in-the-wild-github-copilot-production-traces-codex-cli-session-strategy/",
+        "https://www.ahood.dev/blog/model-managed-context-compaction",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-25T17:13:23Z",
+      "updated_at": "2026-12-25T17:13:23Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings.md"
     }
   ],
   "edges": [
@@ -66783,6 +66833,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -67526,6 +67625,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab",
       "target": "raw-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+      "target": "raw-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory"
     },
     {
       "type": "SUMMARIZES",
@@ -72427,6 +72531,16 @@
       "type": "SYNTHESIZES",
       "source": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
       "target": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+      "target": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+      "target": "compaction-pays-twice-inference-plus-cache-collapse"
     },
     {
       "type": "SYNTHESIZES",
@@ -80752,50 +80866,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
-      "target": "single-agent",
+      "source": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+      "target": "context-compaction",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
-      "target": "every-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
-      "target": "chain-of-thought",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
-      "target": "agent-cannot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
-      "target": "chain-of-thought",
+      "source": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+      "target": "tool-results",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

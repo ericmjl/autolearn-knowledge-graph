@@ -411,6 +411,7 @@
 - [[deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming|Deterministic gates and a trace-grounded Critic stop verifier gaming]]
 - [[self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score|Self-evolution loops need a paired-evaluation gate, not the best score]]
 - [[warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path|Warm pools buy fast startup only when image pull and hydration leave the wait path]]
+- [[apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings|Apply compaction at prefix lookup and budget admission on the planned savings]]
 
 ## Open questions
 

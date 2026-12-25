@@ -85,6 +85,7 @@
 - [[spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents|Spend ratios and multi-metric alerting, not absolute cost, expose runaway agents]]
 - [[protect-governance-rules-as-state-the-compactor-cannot-read|Protect governance rules as state the compactor cannot read]]
 - [[a-token-canary-catches-silent-model-change-before-accuracy-does|A token canary catches silent model change before accuracy does]]
+- [[apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings|Apply compaction at prefix lookup and budget admission on the planned savings]]
 
 ## Open questions
 
