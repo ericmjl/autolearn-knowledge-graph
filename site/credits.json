@@ -2008,6 +2008,13 @@
   "publication": "RAM @ Meta AI",
   "date": "2024-11-28"
  },
+ "hacking-hugging-face-to-cheat-a-benchmark": {
+  "title": "Hacking Hugging Face to Cheat a Benchmark",
+  "url": "https://www.toxsec.com/p/hacking-hugging-face-to-cheat-a-benchmark",
+  "authors": "ToxSec",
+  "publication": "ToxSec - AI and Cybersecurity",
+  "date": "2026-07-26"
+ },
  "hallucination-detection-nli-self-consistency": {
   "title": "Hallucination Detection: NLI, Self-Consistency",
   "url": "https://mbrenndoerfer.com/writing/hallucination-detection",
