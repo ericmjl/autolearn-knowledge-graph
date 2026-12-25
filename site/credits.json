@@ -1462,6 +1462,13 @@
   "publication": "arXiv",
   "date": "2024-10-22"
  },
+ "detecting-silent-model-drift-with-recorded-baselines-rightshold": {
+  "title": "Detecting silent model drift with recorded baselines… — Rightshold",
+  "url": "https://www.rightshold.com/answers/how-to-detect-silent-model-drift-between-ai-runs-with-recorded-baselines",
+  "authors": "",
+  "publication": "Rightshold",
+  "date": "2026-11-07"
+ },
  "detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures": {
   "title": "Detection Is Not Early Warning: Evaluating Token-Level Alarms on Language Model Failures",
   "url": "https://hub.valency.io/works/W_uja6fz5f_v1",
