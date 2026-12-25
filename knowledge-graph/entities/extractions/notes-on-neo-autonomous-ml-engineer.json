@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-neo-autonomous-ml-engineer",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ffd4f2f3f790fc0e",
+ "extracted_at": "2026-12-25T16:24:14-05:00",
+ "prompt_tokens": 1658,
+ "completion_tokens": 5464,
+ "reasoning_tokens": 4213,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 210.0,
+ "completion_tokens_all": 5464,
+ "entities": [
+  {
+   "name": "Neo",
+   "type": "Tool",
+   "quote": "Neo uses multi-step reasoning with its extensive knowledge base and GPU sandbox to perform iterative ML experimentation"
+  },
+  {
+   "name": "multi-step reasoning",
+   "type": "Method",
+   "quote": "Neo uses multi-step reasoning with its extensive knowledge base and GPU sandbox to perform iterative ML experimentation"
+  },
+  {
+   "name": "GPU sandbox",
+   "type": "Tool",
+   "quote": "Neo uses multi-step reasoning with its extensive knowledge base and GPU sandbox to perform iterative ML experimentation"
+  },
+  {
+   "name": "closed-loop optimizer",
+   "type": "Method",
+   "quote": "whose central mechanism is a closed-loop optimizer (an optimizer LLM writes prompts and reads failure summaries, a target LLM runs batches against synthetic data, and a JSON ledger tracks every iteration until scores converge)"
+  },
+  {
+   "name": "JSON ledger",
+   "type": "Tool",
+   "quote": "whose central mechanism is a closed-loop optimizer (an optimizer LLM writes prompts and reads failure summaries, a target LLM runs batches against synthetic data, and a JSON ledger tracks every iteration until scores converge)"
+  },
+  {
+   "name": "async LLM benchmarking platform",
+   "type": "Tool",
+   "quote": "Neo is an async LLM benchmarking platform evaluating models from OpenAI, Anthropic, Google, and more across 150+ real-world tasks"
+  },
+  {
+   "name": "MLEBench",
+   "type": "Dataset",
+   "quote": "Neo claims 34.2% #1 on MLEBench in Aug 2025"
+  },
+  {
+   "name": "RD-Agent",
+   "type": "Tool",
+   "quote": "Neo claims 34.2% #1 on MLEBench in Aug 2025, 75 competitions, 10x faster ML development. 34.2% is the #1 score on MLEBench in Aug 2025; 75 competitions entered; #1 vs RD-Agent and AIDE on MLE-bench"
+  },
+  {
+   "name": "AIDE",
+   "type": "Tool",
+   "quote": "Neo claims 34.2% #1 on MLEBench in Aug 2025, 75 competitions, 10x faster ML development. 34.2% is the #1 score on MLEBench in Aug 2025; 75 competitions entered; #1 vs RD-Agent and AIDE on MLE-bench"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Neo",
+   "relation": "uses",
+   "target": "multi-step reasoning",
+   "quote": "Neo uses multi-step reasoning with its extensive knowledge base and GPU sandbox to perform iterative ML experimentation",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Neo uses multi-step reasoning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Neo",
+   "relation": "uses",
+   "target": "GPU sandbox",
+   "quote": "Neo uses multi-step reasoning with its extensive knowledge base and GPU sandbox to perform iterative ML experimentation",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Neo uses reasoning with knowledge base and GPU sandbox.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Neo",
+   "relation": "uses",
+   "target": "closed-loop optimizer",
+   "quote": "it is the Neo promotional page for an autonomous ML-engineer platform, dated 2026-10-30, whose central mechanism is a closed-loop optimizer",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies closed-loop optimizer as Neo's central mechanism.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "JSON ledger",
+   "relation": "part_of",
+   "target": "closed-loop optimizer",
+   "quote": "whose central mechanism is a closed-loop optimizer (an optimizer LLM writes prompts and reads failure summaries, a target LLM runs batches against synthetic data, and a JSON ledger tracks every iteration until scores converge)",
+   "verifier": "supported",
+   "verifier_reason": "JSON ledger is listed as a component of the closed-loop optimizer."
+  },
+  {
+   "source": "Neo",
+   "relation": "evaluated_on",
+   "target": "MLEBench",
+   "quote": "Neo claims 34.2% #1 on MLEBench in Aug 2025",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Neo's 34.2% #1 score on MLEBench."
+  },
+  {
+   "source": "Neo",
+   "relation": "improves_on",
+   "target": "RD-Agent",
+   "quote": "Neo claims 34.2% #1 on MLEBench in Aug 2025, 75 competitions, 10x faster ML development. 34.2% is the #1 score on MLEBench in Aug 2025; 75 competitions entered; #1 vs RD-Agent and AIDE on MLE-bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Neo is #1 vs RD-Agent on MLE-bench."
+  },
+  {
+   "source": "Neo",
+   "relation": "improves_on",
+   "target": "AIDE",
+   "quote": "Neo claims 34.2% #1 on MLEBench in Aug 2025, 75 competitions, 10x faster ML development. 34.2% is the #1 score on MLEBench in Aug 2025; 75 competitions entered; #1 vs RD-Agent and AIDE on MLE-bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Neo is #1 vs AIDE on MLE-bench."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Neo",
+   "relation": "uses",
+   "target": "async LLM benchmarking platform",
+   "quote": "Neo is an async LLM benchmarking platform evaluating models from OpenAI, Anthropic, Google, and more across 150+ real-world tasks",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says Neo is an async LLM benchmarking platform, not that it uses one."
+  }
+ ]
+}

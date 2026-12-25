@@ -1,0 +1,54 @@
+{
+ "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 986,
+ "completion_tokens": 952,
+ "reasoning_tokens": 741,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.1,
+ "completion_tokens_all": 952,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "JSON ledger",
+   "relation": "measured_by",
+   "target": "scores",
+   "verdict": "co_mention",
+   "reason": "Ledger tracks iterations until scores converge; no measured_by relation asserted."
+  },
+  {
+   "id": 1,
+   "source": "re-audit",
+   "relation": "uses",
+   "target": "SPC departure",
+   "verdict": "co_mention",
+   "reason": "SPC departure is listed as a re-audit trigger, not a tool the re-audit uses."
+  },
+  {
+   "id": 2,
+   "source": "distribution",
+   "relation": "contrasts_with",
+   "target": "pass/fail",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts diffing by distribution vs pass/fail."
+  },
+  {
+   "id": 3,
+   "source": "distribution diff",
+   "relation": "depends_on",
+   "target": "event-driven rule",
+   "verdict": "supported",
+   "reason": "Distribution diff comes from the same event-driven rule."
+  },
+  {
+   "id": 4,
+   "source": "re-audit",
+   "relation": "contrasts_with",
+   "target": "dates",
+   "verdict": "supported",
+   "reason": "Re-audits belong to events, not dates; explicit contrast."
+  }
+ ]
+}

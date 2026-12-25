@@ -19062,6 +19062,114 @@
   "how": "alias"
  },
  {
+  "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+  "kind": "evergreen",
+  "surface": "closed-loop optimizer",
+  "type": "Method",
+  "quote": "the closed-loop optimizer writes prompts and reads failure summaries while a target LLM runs batches against synthetic data",
+  "id": "closed-loop-optimizer",
+  "how": "new"
+ },
+ {
+  "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+  "kind": "evergreen",
+  "surface": "JSON ledger",
+  "type": "Tool",
+  "quote": "a JSON ledger tracks every iteration until scores converge",
+  "id": "json-ledger",
+  "how": "new"
+ },
+ {
+  "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+  "kind": "evergreen",
+  "surface": "scores",
+  "type": "Metric",
+  "quote": "a JSON ledger tracks every iteration until scores converge",
+  "id": "score",
+  "how": "alias"
+ },
+ {
+  "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+  "kind": "evergreen",
+  "surface": "drift",
+  "type": "Concept",
+  "quote": "the loop that fires them converges on the drift signal itself",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+  "kind": "evergreen",
+  "surface": "re-audit",
+  "type": "Method",
+  "quote": "re-audit on judge or simulator change, candidate-pool shift, near-equal candidate set, behavioral-snapshot divergence, or SPC departure",
+  "id": "re-audit",
+  "how": "new"
+ },
+ {
+  "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+  "kind": "evergreen",
+  "surface": "SPC departure",
+  "type": "Concept",
+  "quote": "re-audit on judge or simulator change, candidate-pool shift, near-equal candidate set, behavioral-snapshot divergence, or SPC departure",
+  "id": "spc-departure",
+  "how": "new"
+ },
+ {
+  "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+  "kind": "evergreen",
+  "surface": "dates",
+  "type": "Concept",
+  "quote": "Judge re-audits belong to events, not dates",
+  "id": "dates",
+  "how": "new"
+ },
+ {
+  "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+  "kind": "evergreen",
+  "surface": "distribution",
+  "type": "Concept",
+  "quote": "diff behavioral snapshots by distribution, not by pass/fail",
+  "id": "distribution",
+  "how": "new"
+ },
+ {
+  "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+  "kind": "evergreen",
+  "surface": "pass/fail",
+  "type": "Metric",
+  "quote": "diff behavioral snapshots by distribution, not by pass/fail",
+  "id": "pass-fail",
+  "how": "new"
+ },
+ {
+  "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+  "kind": "evergreen",
+  "surface": "distribution diff",
+  "type": "Method",
+  "quote": "the audit discipline and the distribution diff come from the same event-driven rule",
+  "id": "distribution-diff",
+  "how": "new"
+ },
+ {
+  "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+  "kind": "evergreen",
+  "surface": "event-driven rule",
+  "type": "Concept",
+  "quote": "the audit discipline and the distribution diff come from the same event-driven rule",
+  "id": "event-driven-rule",
+  "how": "new"
+ },
+ {
+  "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+  "kind": "evergreen",
+  "surface": "human-adjudicated golden set",
+  "type": "Dataset",
+  "quote": "keep a human-adjudicated golden set as the absolute reference when everything else moves",
+  "id": "human-adjudicated-golden-set",
+  "how": "new"
+ },
+ {
   "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
   "kind": "evergreen",
   "surface": "Conversational inertia",
@@ -21759,7 +21867,7 @@
   "type": "Method",
   "quote": "DeepMind's probe cascade routes ~8% of traffic to the LLM judge",
   "id": "probe-cascade",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
@@ -21786,7 +21894,7 @@
   "type": "Concept",
   "quote": "a logistic regression on residual-stream activations",
   "id": "residual-stream-activations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
@@ -21813,7 +21921,7 @@
   "type": "Concept",
   "quote": "deception probes generalizing to multi-turn settings at AU-ROC 0.96-0.999 on held-out evaluation sets",
   "id": "deception-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
@@ -21822,7 +21930,7 @@
   "type": "Metric",
   "quote": "deception probes generalizing to multi-turn settings at AU-ROC 0.96-0.999",
   "id": "au-roc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
@@ -21831,7 +21939,7 @@
   "type": "Dataset",
   "quote": "deception probes generalizing to multi-turn settings at AU-ROC 0.96-0.999 on held-out evaluation sets",
   "id": "held-out-evaluation-sets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
@@ -21840,7 +21948,7 @@
   "type": "Concept",
   "quote": "the filter view puts probes at 20-40% false-alarm rates as an 80-90%-of-traffic screen, while the DeepMind shape runs the probe on 100% of traffic",
   "id": "filter-view",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
@@ -21849,7 +21957,7 @@
   "type": "Concept",
   "quote": "the filter view puts probes at 20-40% false-alarm rates as an 80-90%-of-traffic screen, while the DeepMind shape runs the probe on 100% of traffic",
   "id": "deepmind-shape",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deferred-compression-must-run-off-the-critical-path",
@@ -81096,7 +81204,7 @@
   "type": "Concept",
   "quote": "A probe is a strong third control and a terrible first one; deterministic controls come first.",
   "id": "deterministic-controls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-interpretability-probes",
@@ -81114,7 +81222,7 @@
   "type": "Method",
   "quote": "a linear classifier reading one layer's activations, running at roughly a fiftieth the cost of an LLM classifier and beating it on accuracy",
   "id": "linear-classifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-interpretability-probes",
@@ -81150,7 +81258,7 @@
   "type": "Method",
   "quote": "plain probes on raw activations match or exceed SAE-derived features",
   "id": "sae-derived-features",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-interpretability-probes",
@@ -81159,7 +81267,7 @@
   "type": "Method",
   "quote": "If you do not run the weights, spend the same effort on behavioural detection, which reads the trajectory instead of the activations and is available to everyone.",
   "id": "behavioural-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-introducing-advanced-tool-use-for-claude",
@@ -95110,6 +95218,87 @@
   "quote": "The DLQ is also the best source of real edge cases for the eval set.",
   "id": "eval-set",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer",
+  "kind": "source-note",
+  "surface": "Neo",
+  "type": "Tool",
+  "quote": "Neo uses multi-step reasoning with its extensive knowledge base and GPU sandbox to perform iterative ML experimentation",
+  "id": "neo",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer",
+  "kind": "source-note",
+  "surface": "multi-step reasoning",
+  "type": "Method",
+  "quote": "Neo uses multi-step reasoning with its extensive knowledge base and GPU sandbox to perform iterative ML experimentation",
+  "id": "multi-step-reasoning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer",
+  "kind": "source-note",
+  "surface": "GPU sandbox",
+  "type": "Tool",
+  "quote": "Neo uses multi-step reasoning with its extensive knowledge base and GPU sandbox to perform iterative ML experimentation",
+  "id": "gpu-sandbox",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer",
+  "kind": "source-note",
+  "surface": "closed-loop optimizer",
+  "type": "Method",
+  "quote": "whose central mechanism is a closed-loop optimizer (an optimizer LLM writes prompts and reads failure summaries, a target LLM runs batches against synthetic data, and a JSON ledger tracks every iteration until scores converge)",
+  "id": "closed-loop-optimizer",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer",
+  "kind": "source-note",
+  "surface": "JSON ledger",
+  "type": "Tool",
+  "quote": "whose central mechanism is a closed-loop optimizer (an optimizer LLM writes prompts and reads failure summaries, a target LLM runs batches against synthetic data, and a JSON ledger tracks every iteration until scores converge)",
+  "id": "json-ledger",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer",
+  "kind": "source-note",
+  "surface": "async LLM benchmarking platform",
+  "type": "Tool",
+  "quote": "Neo is an async LLM benchmarking platform evaluating models from OpenAI, Anthropic, Google, and more across 150+ real-world tasks",
+  "id": "async-llm-benchmarking-platform",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer",
+  "kind": "source-note",
+  "surface": "MLEBench",
+  "type": "Dataset",
+  "quote": "Neo claims 34.2% #1 on MLEBench in Aug 2025",
+  "id": "mlebench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer",
+  "kind": "source-note",
+  "surface": "RD-Agent",
+  "type": "Tool",
+  "quote": "Neo claims 34.2% #1 on MLEBench in Aug 2025, 75 competitions, 10x faster ML development. 34.2% is the #1 score on MLEBench in Aug 2025; 75 competitions entered; #1 vs RD-Agent and AIDE on MLE-bench",
+  "id": "rd-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer",
+  "kind": "source-note",
+  "surface": "AIDE",
+  "type": "Tool",
+  "quote": "Neo claims 34.2% #1 on MLEBench in Aug 2025, 75 competitions, 10x faster ML development. 34.2% is the #1 score on MLEBench in Aug 2025; 75 competitions entered; #1 vs RD-Agent and AIDE on MLE-bench",
+  "id": "aide",
+  "how": "new"
  },
  {
   "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",

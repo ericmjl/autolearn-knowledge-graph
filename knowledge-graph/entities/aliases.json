@@ -12789,7 +12789,8 @@
    "name": "score",
    "type": "Concept",
    "aliases": [
-    "SCORE framework"
+    "SCORE framework",
+    "scores"
    ],
    "status": "auto"
   },
@@ -60931,6 +60932,108 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "closed-loop-optimizer": {
+   "name": "closed-loop optimizer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "json-ledger": {
+   "name": "JSON ledger",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-audit": {
+   "name": "re-audit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "spc-departure": {
+   "name": "SPC departure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dates": {
+   "name": "dates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distribution": {
+   "name": "distribution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pass-fail": {
+   "name": "pass/fail",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distribution-diff": {
+   "name": "distribution diff",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "event-driven-rule": {
+   "name": "event-driven rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-adjudicated-golden-set": {
+   "name": "human-adjudicated golden set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "neo": {
+   "name": "Neo",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-step-reasoning": {
+   "name": "multi-step reasoning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpu-sandbox": {
+   "name": "GPU sandbox",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "async-llm-benchmarking-platform": {
+   "name": "async LLM benchmarking platform",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mlebench": {
+   "name": "MLEBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rd-agent": {
+   "name": "RD-Agent",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aide": {
+   "name": "AIDE",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -93686,6 +93789,126 @@
    "string": 0.733,
    "cosine": 0.891,
    "note": "notes-on-interpretability-probes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "closed-loop optimizer",
+   "b": "closed-loop control system",
+   "b_id": "closed-loop-control-system",
+   "string": 0.75,
+   "cosine": 0.795,
+   "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "JSON ledger",
+   "b": "LEDGER",
+   "b_id": "ledger",
+   "string": 0.706,
+   "cosine": 0.866,
+   "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-audit",
+   "b": "three audits",
+   "b_id": "three-audits",
+   "string": 0.842,
+   "cosine": 0.728,
+   "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "dates",
+   "b": "DAT",
+   "b_id": "dat",
+   "string": 0.857,
+   "cosine": 0.775,
+   "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "distribution",
+   "b": "distribution skew",
+   "b_id": "distribution-skew",
+   "string": 0.828,
+   "cosine": 0.846,
+   "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "distribution diff",
+   "b": "distribution drift",
+   "b_id": "distribution-drift",
+   "string": 0.914,
+   "cosine": 0.833,
+   "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "event-driven rule",
+   "b": "event-driven gate",
+   "b_id": "event-driven-gate",
+   "string": 0.824,
+   "cosine": 0.833,
+   "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human-adjudicated golden set",
+   "b": "human golden set",
+   "b_id": "human-golden-set",
+   "string": 0.75,
+   "cosine": 0.869,
+   "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-step reasoning",
+   "b": "multi-step tasks",
+   "b_id": "multi-step-tasks",
+   "string": 0.743,
+   "cosine": 0.864,
+   "note": "notes-on-neo-autonomous-ml-engineer",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GPU sandbox",
+   "b": "OS sandbox",
+   "b_id": "os-sandbox",
+   "string": 0.762,
+   "cosine": 0.84,
+   "note": "notes-on-neo-autonomous-ml-engineer",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MLEBench",
+   "b": "MLE-Bench",
+   "b_id": "mle-bench",
+   "string": 0.941,
+   "cosine": 0.782,
+   "note": "notes-on-neo-autonomous-ml-engineer",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AIDE",
+   "b": "Aider",
+   "b_id": "aider",
+   "string": 0.889,
+   "cosine": 0.883,
+   "note": "notes-on-neo-autonomous-ml-engineer",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

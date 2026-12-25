@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-neo-autonomous-ml-engineer",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1261,
+ "completion_tokens": 1465,
+ "reasoning_tokens": 1142,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 50.1,
+ "completion_tokens_all": 1465,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Neo",
+   "relation": "uses",
+   "target": "multi-step reasoning",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Neo uses multi-step reasoning."
+  },
+  {
+   "id": 1,
+   "source": "Neo",
+   "relation": "uses",
+   "target": "GPU sandbox",
+   "verdict": "supported",
+   "reason": "Quote says Neo uses reasoning with knowledge base and GPU sandbox."
+  },
+  {
+   "id": 2,
+   "source": "Neo",
+   "relation": "uses",
+   "target": "closed-loop optimizer",
+   "verdict": "supported",
+   "reason": "Quote identifies closed-loop optimizer as Neo's central mechanism."
+  },
+  {
+   "id": 3,
+   "source": "JSON ledger",
+   "relation": "part_of",
+   "target": "closed-loop optimizer",
+   "verdict": "supported",
+   "reason": "JSON ledger is listed as a component of the closed-loop optimizer."
+  },
+  {
+   "id": 4,
+   "source": "Neo",
+   "relation": "uses",
+   "target": "async LLM benchmarking platform",
+   "verdict": "co_mention",
+   "reason": "Quote says Neo is an async LLM benchmarking platform, not that it uses one."
+  },
+  {
+   "id": 5,
+   "source": "Neo",
+   "relation": "evaluated_on",
+   "target": "MLEBench",
+   "verdict": "supported",
+   "reason": "Quote reports Neo's 34.2% #1 score on MLEBench."
+  },
+  {
+   "id": 6,
+   "source": "Neo",
+   "relation": "improves_on",
+   "target": "RD-Agent",
+   "verdict": "supported",
+   "reason": "Quote says Neo is #1 vs RD-Agent on MLE-bench."
+  },
+  {
+   "id": 7,
+   "source": "Neo",
+   "relation": "improves_on",
+   "target": "AIDE",
+   "verdict": "supported",
+   "reason": "Quote says Neo is #1 vs AIDE on MLE-bench."
+  }
+ ]
+}

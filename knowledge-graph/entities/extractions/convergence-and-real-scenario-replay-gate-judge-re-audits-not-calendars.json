@@ -1,0 +1,129 @@
+{
+ "note": "convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "135eafbe442db798",
+ "extracted_at": "2026-12-25T16:25:05-05:00",
+ "prompt_tokens": 1365,
+ "completion_tokens": 6913,
+ "reasoning_tokens": 6106,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 260.7,
+ "completion_tokens_all": 6913,
+ "entities": [
+  {
+   "name": "closed-loop optimizer",
+   "type": "Method",
+   "quote": "the closed-loop optimizer writes prompts and reads failure summaries while a target LLM runs batches against synthetic data"
+  },
+  {
+   "name": "JSON ledger",
+   "type": "Tool",
+   "quote": "a JSON ledger tracks every iteration until scores converge"
+  },
+  {
+   "name": "scores",
+   "type": "Metric",
+   "quote": "a JSON ledger tracks every iteration until scores converge"
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "the loop that fires them converges on the drift signal itself"
+  },
+  {
+   "name": "re-audit",
+   "type": "Method",
+   "quote": "re-audit on judge or simulator change, candidate-pool shift, near-equal candidate set, behavioral-snapshot divergence, or SPC departure"
+  },
+  {
+   "name": "SPC departure",
+   "type": "Concept",
+   "quote": "re-audit on judge or simulator change, candidate-pool shift, near-equal candidate set, behavioral-snapshot divergence, or SPC departure"
+  },
+  {
+   "name": "dates",
+   "type": "Concept",
+   "quote": "Judge re-audits belong to events, not dates"
+  },
+  {
+   "name": "distribution",
+   "type": "Concept",
+   "quote": "diff behavioral snapshots by distribution, not by pass/fail"
+  },
+  {
+   "name": "pass/fail",
+   "type": "Metric",
+   "quote": "diff behavioral snapshots by distribution, not by pass/fail"
+  },
+  {
+   "name": "distribution diff",
+   "type": "Method",
+   "quote": "the audit discipline and the distribution diff come from the same event-driven rule"
+  },
+  {
+   "name": "event-driven rule",
+   "type": "Concept",
+   "quote": "the audit discipline and the distribution diff come from the same event-driven rule"
+  },
+  {
+   "name": "human-adjudicated golden set",
+   "type": "Dataset",
+   "quote": "keep a human-adjudicated golden set as the absolute reference when everything else moves"
+  }
+ ],
+ "relations": [
+  {
+   "source": "distribution",
+   "relation": "contrasts_with",
+   "target": "pass/fail",
+   "quote": "diff behavioral snapshots by distribution, not by pass/fail",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts diffing by distribution vs pass/fail."
+  },
+  {
+   "source": "distribution diff",
+   "relation": "depends_on",
+   "target": "event-driven rule",
+   "quote": "the audit discipline and the distribution diff come from the same event-driven rule",
+   "verifier": "supported",
+   "verifier_reason": "Distribution diff comes from the same event-driven rule."
+  },
+  {
+   "source": "re-audit",
+   "relation": "contrasts_with",
+   "target": "dates",
+   "quote": "Judge re-audits belong to events, not dates",
+   "verifier": "supported",
+   "verifier_reason": "Re-audits belong to events, not dates; explicit contrast."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "JSON ledger",
+   "relation": "measured_by",
+   "target": "scores",
+   "quote": "a JSON ledger tracks every iteration until scores converge",
+   "verifier": "co_mention",
+   "verifier_reason": "Ledger tracks iterations until scores converge; no measured_by relation asserted."
+  },
+  {
+   "source": "re-audit",
+   "relation": "uses",
+   "target": "SPC departure",
+   "quote": "re-audit on judge or simulator change, candidate-pool shift, near-equal candidate set, behavioral-snapshot divergence, or SPC departure",
+   "verifier": "co_mention",
+   "verifier_reason": "SPC departure is listed as a re-audit trigger, not a tool the re-audit uses."
+  }
+ ]
+}
