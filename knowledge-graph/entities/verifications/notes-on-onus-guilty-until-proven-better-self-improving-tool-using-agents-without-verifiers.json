@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1172,
+ "completion_tokens": 1068,
+ "reasoning_tokens": 867,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 53.1,
+ "completion_tokens_all": 1068,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Onus",
+   "relation": "uses",
+   "target": "jury of judges",
+   "verdict": "supported",
+   "reason": "Quote says Onus uses a jury of judges to read runs."
+  },
+  {
+   "id": 1,
+   "source": "Onus",
+   "relation": "improves_on",
+   "target": "naive keep-best-scoring rule",
+   "verdict": "supported",
+   "reason": "Quote contrasts Onus noise acceptance with naive rule."
+  },
+  {
+   "id": 2,
+   "source": "layout suite",
+   "relation": "measured_by",
+   "target": "95% CI",
+   "verdict": "co_mention",
+   "reason": "Quote reports gain and CI; does not assert measured_by relation."
+  },
+  {
+   "id": 3,
+   "source": "permutation test",
+   "relation": "improves_on",
+   "target": "interval-only rule",
+   "verdict": "supported",
+   "reason": "Quote shows permutation test lowers noise acceptance vs interval-only rule."
+  },
+  {
+   "id": 4,
+   "source": "Onus",
+   "relation": "depends_on",
+   "target": "pre-registered paired evaluation",
+   "verdict": "supported",
+   "reason": "Quote says changes kept only with pre-registered paired evaluation gain."
+  }
+ ]
+}

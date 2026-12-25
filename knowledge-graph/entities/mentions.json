@@ -21777,7 +21777,7 @@
   "type": "Tool",
   "quote": "According to the HarnessX source, the four-stage AEGIS pipeline splits propose from judge",
   "id": "harnessx",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
@@ -21813,7 +21813,7 @@
   "type": "Method",
   "quote": "the Critic checks each manifest against trace evidence",
   "id": "critic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
@@ -21831,7 +21831,7 @@
   "type": "Concept",
   "quote": "applies manifest completeness plus the seesaw constraint",
   "id": "seesaw-constraint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
@@ -21849,7 +21849,7 @@
   "type": "Dataset",
   "quote": "On τ³-Bench Telecom, five rounds of same-type prompt and processor edits accumulated sub-threshold coupling",
   "id": "τ³-bench-telecom",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
@@ -21867,7 +21867,7 @@
   "type": "Metric",
   "quote": "ship-prediction accuracy fell from 80% to 0%",
   "id": "ship-prediction-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
@@ -21876,7 +21876,7 @@
   "type": "Concept",
   "quote": "Deterministic gates and a trace-grounded Critic stop verifier gaming",
   "id": "verifier-gaming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-orchestration-beats-agentic-loops-for-bounded-workflows",
@@ -73734,7 +73734,7 @@
   "type": "Metric",
   "quote": "the deterministic gate applies manifest completeness, configuration normalization, smoke tests, and the seesaw constraint (no regressing previously solved tasks under pass@2) before commit.",
   "id": "pass-2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
@@ -73770,7 +73770,7 @@
   "type": "Method",
   "quote": "Harness-model co-evolution adds gains over harness-only evolution.",
   "id": "harness-model-co-evolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
@@ -73779,7 +73779,7 @@
   "type": "Method",
   "quote": "Harness-model co-evolution adds gains over harness-only evolution.",
   "id": "harness-only-evolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
@@ -73788,7 +73788,7 @@
   "type": "Method",
   "quote": "Single-harness Global evolution stagnates on heterogeneous task sets, and variant isolation fixes it.",
   "id": "variant-isolation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
@@ -73797,7 +73797,7 @@
   "type": "Method",
   "quote": "Single-harness Global evolution stagnates on heterogeneous task sets, and variant isolation fixes it.",
   "id": "global-evolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking",
@@ -94111,6 +94111,96 @@
   "quote": "Production failures become offline test cases through error analysis",
   "id": "offline-test-cases",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+  "kind": "source-note",
+  "surface": "Onus",
+  "type": "Method",
+  "quote": "Onus is a training-free method for frozen-model tool-using agents",
+  "id": "onus",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+  "kind": "source-note",
+  "surface": "RRSI",
+  "type": "Method",
+  "quote": "Adapting RRSI (a gain must exceed half-split base-arm noise, median 16 points)",
+  "id": "rrsi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+  "kind": "source-note",
+  "surface": "naive keep-best-scoring rule",
+  "type": "Method",
+  "quote": "the naive keep-best-scoring rule accepts pure noise in 30% of single-candidate comparisons",
+  "id": "naive-keep-best-scoring-rule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+  "kind": "source-note",
+  "surface": "jury of judges",
+  "type": "Tool",
+  "quote": "a jury of judges from different vendors reads the agent's runs",
+  "id": "jury-of-judges",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+  "kind": "source-note",
+  "surface": "layout suite",
+  "type": "Dataset",
+  "quote": "the layout suite shows a proven gain of +34 points (95% CI [+11,+63])",
+  "id": "layout-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+  "kind": "source-note",
+  "surface": "95% CI",
+  "type": "Metric",
+  "quote": "layout (+34 points, 95% CI [+11,+63])",
+  "id": "95-ci",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+  "kind": "source-note",
+  "surface": "permutation test",
+  "type": "Method",
+  "quote": "adding the permutation test drops it to 0.20%",
+  "id": "permutation-test",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+  "kind": "source-note",
+  "surface": "interval-only rule",
+  "type": "Method",
+  "quote": "The interval-only rule cuts false wins to 1.7%, 4.5% and 6.7% at best-of-k (1, 4, 8)",
+  "id": "interval-only-rule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+  "kind": "source-note",
+  "surface": "chip-design agent runs",
+  "type": "Dataset",
+  "quote": "126 paired evaluations of 78 package changes to chip-design agent runs",
+  "id": "chip-design-agent-runs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+  "kind": "source-note",
+  "surface": "pre-registered paired evaluation",
+  "type": "Method",
+  "quote": "a pre-registered paired evaluation shows a statistically supported gain",
+  "id": "pre-registered-paired-evaluation",
+  "how": "new"
  },
  {
   "note": "notes-on-openai-ai-sdk",
@@ -136924,6 +137014,114 @@
   "quote": "at equal or lower total-token cost",
   "id": "total-token-cost",
   "how": "alias"
+ },
+ {
+  "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+  "kind": "evergreen",
+  "surface": "self-evolution loop",
+  "type": "Concept",
+  "quote": "A self-evolution loop keeps a package change only when a pre-registered paired evaluation shows a statistically supported gain",
+  "id": "self-evolution-loop",
+  "how": "new"
+ },
+ {
+  "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+  "kind": "evergreen",
+  "surface": "paired evaluation",
+  "type": "Concept",
+  "quote": "A self-evolution loop keeps a package change only when a pre-registered paired evaluation shows a statistically supported gain",
+  "id": "paired-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+  "kind": "evergreen",
+  "surface": "naive keep-the-best",
+  "type": "Concept",
+  "quote": "Naive keep-the-best accepts pure noise in 30% of single-candidate comparisons and 58% for the best of eight",
+  "id": "naive-keep-the-best",
+  "how": "new"
+ },
+ {
+  "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+  "kind": "evergreen",
+  "surface": "Onus rule",
+  "type": "Method",
+  "quote": "while the Onus rule accepts noise in 0.07% and 0.81%",
+  "id": "onus-rule",
+  "how": "new"
+ },
+ {
+  "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+  "kind": "evergreen",
+  "surface": "hierarchical-bootstrap interval",
+  "type": "Method",
+  "quote": "with a hierarchical-bootstrap interval above zero",
+  "id": "hierarchical-bootstrap-interval",
+  "how": "new"
+ },
+ {
+  "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+  "kind": "evergreen",
+  "surface": "one-sided permutation test",
+  "type": "Method",
+  "quote": "a one-sided permutation test at p<0.025",
+  "id": "one-sided-permutation-test",
+  "how": "new"
+ },
+ {
+  "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+  "kind": "evergreen",
+  "surface": "matched negative controls",
+  "type": "Concept",
+  "quote": "and matched negative controls holding",
+  "id": "matched-negative-controls",
+  "how": "new"
+ },
+ {
+  "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+  "kind": "evergreen",
+  "surface": "tolerance band",
+  "type": "Concept",
+  "quote": "a 0.12 tolerance band on a 20-instance evolution split holds the loop inside a trust region",
+  "id": "tolerance-band",
+  "how": "alias"
+ },
+ {
+  "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+  "kind": "evergreen",
+  "surface": "evolution split",
+  "type": "Concept",
+  "quote": "a 0.12 tolerance band on a 20-instance evolution split holds the loop inside a trust region",
+  "id": "evolution-split",
+  "how": "alias"
+ },
+ {
+  "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+  "kind": "evergreen",
+  "surface": "held-out oracle",
+  "type": "Concept",
+  "quote": "while the held-out oracle audits the loop at the end",
+  "id": "held-out-oracle",
+  "how": "alias"
+ },
+ {
+  "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+  "kind": "evergreen",
+  "surface": "differing pairs",
+  "type": "Concept",
+  "quote": "an exact sign-flip test on fewer than six differing pairs cannot reach p<0.025 at any effect size",
+  "id": "differing-pairs",
+  "how": "new"
+ },
+ {
+  "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+  "kind": "evergreen",
+  "surface": "exact sign-flip test",
+  "type": "Method",
+  "quote": "an exact sign-flip test on fewer than six differing pairs cannot reach p<0.025 at any effect size",
+  "id": "exact-sign-flip-test",
+  "how": "new"
  },
  {
   "note": "self-incrimination-exposes-covert-misbehavior-across-long-tool-using-trajectories",

@@ -60098,6 +60098,96 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "onus": {
+   "name": "Onus",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-keep-best-scoring-rule": {
+   "name": "naive keep-best-scoring rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jury-of-judges": {
+   "name": "jury of judges",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "layout-suite": {
+   "name": "layout suite",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "interval-only-rule": {
+   "name": "interval-only rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chip-design-agent-runs": {
+   "name": "chip-design agent runs",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-registered-paired-evaluation": {
+   "name": "pre-registered paired evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-evolution-loop": {
+   "name": "self-evolution loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-keep-the-best": {
+   "name": "naive keep-the-best",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "onus-rule": {
+   "name": "Onus rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hierarchical-bootstrap-interval": {
+   "name": "hierarchical-bootstrap interval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "one-sided-permutation-test": {
+   "name": "one-sided permutation test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "matched-negative-controls": {
+   "name": "matched negative controls",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "differing-pairs": {
+   "name": "differing pairs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-sign-flip-test": {
+   "name": "exact sign-flip test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -92263,6 +92353,76 @@
    "string": 0.812,
    "cosine": 0.746,
    "note": "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Onus",
+   "b": "Opus",
+   "b_id": "opus",
+   "string": 0.75,
+   "cosine": 0.697,
+   "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "interval-only rule",
+   "b": "Read-only rules",
+   "b_id": "read-only-rules",
+   "string": 0.75,
+   "cosine": 0.768,
+   "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pre-registered paired evaluation",
+   "b": "pre-registered paired statistical tests",
+   "b_id": "pre-registered-paired-statistical-tests",
+   "string": 0.714,
+   "cosine": 0.882,
+   "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "naive keep-the-best",
+   "b": "naive keep-best-scoring rule",
+   "b_id": "naive-keep-best-scoring-rule",
+   "string": 0.638,
+   "cosine": 0.867,
+   "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Onus rule",
+   "b": "OR rule",
+   "b_id": "or-rule",
+   "string": 0.75,
+   "cosine": 0.77,
+   "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "one-sided permutation test",
+   "b": "permutation test",
+   "b_id": "permutation-test",
+   "string": 0.762,
+   "cosine": 0.872,
+   "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "matched negative controls",
+   "b": "A2' naive control",
+   "b_id": "a2-naive-control",
+   "string": 0.75,
+   "cosine": 0.639,
+   "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

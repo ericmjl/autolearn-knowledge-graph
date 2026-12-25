@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dd6a707448cf9cb3",
+ "extracted_at": "2026-12-25T03:21:09-05:00",
+ "prompt_tokens": 1974,
+ "completion_tokens": 5531,
+ "reasoning_tokens": 4497,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 252.1,
+ "completion_tokens_all": 5531,
+ "entities": [
+  {
+   "name": "Onus",
+   "type": "Method",
+   "quote": "Onus is a training-free method for frozen-model tool-using agents"
+  },
+  {
+   "name": "RRSI",
+   "type": "Method",
+   "quote": "Adapting RRSI (a gain must exceed half-split base-arm noise, median 16 points)"
+  },
+  {
+   "name": "naive keep-best-scoring rule",
+   "type": "Method",
+   "quote": "the naive keep-best-scoring rule accepts pure noise in 30% of single-candidate comparisons"
+  },
+  {
+   "name": "jury of judges",
+   "type": "Tool",
+   "quote": "a jury of judges from different vendors reads the agent's runs"
+  },
+  {
+   "name": "layout suite",
+   "type": "Dataset",
+   "quote": "the layout suite shows a proven gain of +34 points (95% CI [+11,+63])"
+  },
+  {
+   "name": "95% CI",
+   "type": "Metric",
+   "quote": "layout (+34 points, 95% CI [+11,+63])"
+  },
+  {
+   "name": "permutation test",
+   "type": "Method",
+   "quote": "adding the permutation test drops it to 0.20%"
+  },
+  {
+   "name": "interval-only rule",
+   "type": "Method",
+   "quote": "The interval-only rule cuts false wins to 1.7%, 4.5% and 6.7% at best-of-k (1, 4, 8)"
+  },
+  {
+   "name": "chip-design agent runs",
+   "type": "Dataset",
+   "quote": "126 paired evaluations of 78 package changes to chip-design agent runs"
+  },
+  {
+   "name": "pre-registered paired evaluation",
+   "type": "Method",
+   "quote": "a pre-registered paired evaluation shows a statistically supported gain"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Onus",
+   "relation": "uses",
+   "target": "jury of judges",
+   "quote": "Onus is a training-free method for frozen-model tool-using agents, where a jury of judges from different vendors reads the agent's runs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Onus uses a jury of judges to read runs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Onus",
+   "relation": "improves_on",
+   "target": "naive keep-best-scoring rule",
+   "quote": "the naive keep-best-scoring rule accepts pure noise in 30% of single-candidate comparisons (58% for the best of eight), while Onus accepts noise in 0.07% (0.81%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Onus noise acceptance with naive rule."
+  },
+  {
+   "source": "permutation test",
+   "relation": "improves_on",
+   "target": "interval-only rule",
+   "quote": "The interval-only rule cuts false wins to 1.7%, 4.5% and 6.7% at best-of-k (1, 4, 8), but in split-half comparisons a bootstrap lower bound above zero accepts 12% of noise; adding the permutation test drops it to 0.20%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote shows permutation test lowers noise acceptance vs interval-only rule."
+  },
+  {
+   "source": "Onus",
+   "relation": "depends_on",
+   "target": "pre-registered paired evaluation",
+   "quote": "Onus is a training-free method for frozen-model tool-using agents, where a jury of judges from different vendors reads the agent's runs and proposes package changes from failures at least two judges agree on, but a change is kept only if its test flips fail-to-pass and a pre-registered paired evaluation shows a statistically supported gain",
+   "verifier": "supported",
+   "verifier_reason": "Quote says changes kept only with pre-registered paired evaluation gain."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "RRSI",
+    "relation": "improves_on",
+    "target": "Onus",
+    "quote": "RRSI-style noise tolerance beats Onus at these sample sizes"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "layout suite",
+   "relation": "measured_by",
+   "target": "95% CI",
+   "quote": "the layout suite shows a proven gain of +34 points (95% CI [+11,+63])",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote reports gain and CI; does not assert measured_by relation."
+  }
+ ]
+}

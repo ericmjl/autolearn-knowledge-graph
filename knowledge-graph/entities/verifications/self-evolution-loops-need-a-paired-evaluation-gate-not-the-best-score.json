@@ -1,0 +1,78 @@
+{
+ "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1202,
+ "completion_tokens": 1149,
+ "reasoning_tokens": 832,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.3,
+ "completion_tokens_all": 1149,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "self-evolution loop",
+   "relation": "uses",
+   "target": "paired evaluation",
+   "verdict": "supported",
+   "reason": "Loop keeps changes only when paired evaluation shows supported gain."
+  },
+  {
+   "id": 1,
+   "source": "Onus rule",
+   "relation": "improves_on",
+   "target": "naive keep-the-best",
+   "verdict": "supported",
+   "reason": "Onus accepts far less noise than naive keep-the-best."
+  },
+  {
+   "id": 2,
+   "source": "paired evaluation",
+   "relation": "uses",
+   "target": "hierarchical-bootstrap interval",
+   "verdict": "supported",
+   "reason": "Paired evaluation shows gain with hierarchical-bootstrap interval."
+  },
+  {
+   "id": 3,
+   "source": "paired evaluation",
+   "relation": "uses",
+   "target": "one-sided permutation test",
+   "verdict": "supported",
+   "reason": "Paired evaluation includes one-sided permutation test at p<0.025."
+  },
+  {
+   "id": 4,
+   "source": "paired evaluation",
+   "relation": "depends_on",
+   "target": "matched negative controls",
+   "verdict": "co_mention",
+   "reason": "Matched negative controls are mentioned alongside, not as a dependency."
+  },
+  {
+   "id": 5,
+   "source": "exact sign-flip test",
+   "relation": "depends_on",
+   "target": "differing pairs",
+   "verdict": "supported",
+   "reason": "Test on fewer than six differing pairs cannot reach p<0.025."
+  },
+  {
+   "id": 6,
+   "source": "tolerance band",
+   "relation": "depends_on",
+   "target": "evolution split",
+   "verdict": "supported",
+   "reason": "Tolerance band is applied on the 20-instance evolution split."
+  },
+  {
+   "id": 7,
+   "source": "held-out oracle",
+   "relation": "contrasts_with",
+   "target": "evolution split",
+   "verdict": "supported",
+   "reason": "Gating is on evolution split, not held-out oracle."
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "note": "self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "11fc49da18a3a6e9",
+ "extracted_at": "2026-12-25T03:22:33-05:00",
+ "prompt_tokens": 1658,
+ "completion_tokens": 8366,
+ "reasoning_tokens": 7199,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 336.1,
+ "completion_tokens_all": 8366,
+ "entities": [
+  {
+   "name": "self-evolution loop",
+   "type": "Concept",
+   "quote": "A self-evolution loop keeps a package change only when a pre-registered paired evaluation shows a statistically supported gain"
+  },
+  {
+   "name": "paired evaluation",
+   "type": "Concept",
+   "quote": "A self-evolution loop keeps a package change only when a pre-registered paired evaluation shows a statistically supported gain"
+  },
+  {
+   "name": "naive keep-the-best",
+   "type": "Concept",
+   "quote": "Naive keep-the-best accepts pure noise in 30% of single-candidate comparisons and 58% for the best of eight"
+  },
+  {
+   "name": "Onus rule",
+   "type": "Method",
+   "quote": "while the Onus rule accepts noise in 0.07% and 0.81%"
+  },
+  {
+   "name": "hierarchical-bootstrap interval",
+   "type": "Method",
+   "quote": "with a hierarchical-bootstrap interval above zero"
+  },
+  {
+   "name": "one-sided permutation test",
+   "type": "Method",
+   "quote": "a one-sided permutation test at p<0.025"
+  },
+  {
+   "name": "matched negative controls",
+   "type": "Concept",
+   "quote": "and matched negative controls holding"
+  },
+  {
+   "name": "tolerance band",
+   "type": "Concept",
+   "quote": "a 0.12 tolerance band on a 20-instance evolution split holds the loop inside a trust region"
+  },
+  {
+   "name": "evolution split",
+   "type": "Concept",
+   "quote": "a 0.12 tolerance band on a 20-instance evolution split holds the loop inside a trust region"
+  },
+  {
+   "name": "held-out oracle",
+   "type": "Concept",
+   "quote": "while the held-out oracle audits the loop at the end"
+  },
+  {
+   "name": "differing pairs",
+   "type": "Concept",
+   "quote": "an exact sign-flip test on fewer than six differing pairs cannot reach p<0.025 at any effect size"
+  },
+  {
+   "name": "exact sign-flip test",
+   "type": "Method",
+   "quote": "an exact sign-flip test on fewer than six differing pairs cannot reach p<0.025 at any effect size"
+  }
+ ],
+ "relations": [
+  {
+   "source": "self-evolution loop",
+   "relation": "uses",
+   "target": "paired evaluation",
+   "quote": "A self-evolution loop keeps a package change only when a pre-registered paired evaluation shows a statistically supported gain",
+   "verifier": "supported",
+   "verifier_reason": "Loop keeps changes only when paired evaluation shows supported gain.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Onus rule",
+   "relation": "improves_on",
+   "target": "naive keep-the-best",
+   "quote": "Naive keep-the-best accepts pure noise in 30% of single-candidate comparisons and 58% for the best of eight, while the Onus rule accepts noise in 0.07% and 0.81%",
+   "verifier": "supported",
+   "verifier_reason": "Onus accepts far less noise than naive keep-the-best."
+  },
+  {
+   "source": "paired evaluation",
+   "relation": "uses",
+   "target": "hierarchical-bootstrap interval",
+   "quote": "an offline paired evaluation shows the gain on the staged cases with a hierarchical-bootstrap interval above zero",
+   "verifier": "supported",
+   "verifier_reason": "Paired evaluation shows gain with hierarchical-bootstrap interval.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "paired evaluation",
+   "relation": "uses",
+   "target": "one-sided permutation test",
+   "quote": "an offline paired evaluation shows the gain on the staged cases with a hierarchical-bootstrap interval above zero, a one-sided permutation test at p<0.025, and matched negative controls holding",
+   "verifier": "supported",
+   "verifier_reason": "Paired evaluation includes one-sided permutation test at p<0.025.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "exact sign-flip test",
+   "relation": "depends_on",
+   "target": "differing pairs",
+   "quote": "an exact sign-flip test on fewer than six differing pairs cannot reach p<0.025 at any effect size",
+   "verifier": "supported",
+   "verifier_reason": "Test on fewer than six differing pairs cannot reach p<0.025."
+  },
+  {
+   "source": "tolerance band",
+   "relation": "depends_on",
+   "target": "evolution split",
+   "quote": "a 0.12 tolerance band on a 20-instance evolution split holds the loop inside a trust region",
+   "verifier": "supported",
+   "verifier_reason": "Tolerance band is applied on the 20-instance evolution split."
+  },
+  {
+   "source": "held-out oracle",
+   "relation": "contrasts_with",
+   "target": "evolution split",
+   "quote": "non-regression gating lives on the evolution split, not the held-out oracle",
+   "verifier": "supported",
+   "verifier_reason": "Gating is on evolution split, not held-out oracle."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "paired evaluation",
+   "relation": "depends_on",
+   "target": "matched negative controls",
+   "quote": "an offline paired evaluation shows the gain on the staged cases with a hierarchical-bootstrap interval above zero, a one-sided permutation test at p<0.025, and matched negative controls holding",
+   "verifier": "co_mention",
+   "verifier_reason": "Matched negative controls are mentioned alongside, not as a dependency."
+  }
+ ]
+}
