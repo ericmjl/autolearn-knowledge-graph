@@ -43395,6 +43395,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/protect-governance-rules-as-state-the-compactor-cannot-read.md"
+    },
+    {
+      "id": "raw-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+      "type": "RawArticle",
+      "label": "Catching a silent model change with a canary probe in your harness, Blog, SygentAI",
+      "title": "Catching a silent model change with a canary probe in your harness, Blog, SygentAI",
+      "url": "https://sygentai.com/blog/2026-09-30-catching-a-silent-model-change-with-a-canary-probe-in-your-harness",
+      "hash_sha256": "0fbf8bf4b3d4e609",
+      "fetched_at": "2026-12-25T11:02:03Z",
+      "fetch_status": "ok",
+      "domain": "sygentai.com",
+      "path": "raw/catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai.md",
+      "created_at": "2026-12-25T11:17:43Z"
+    },
+    {
+      "id": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+      "type": "SourceNote",
+      "label": "Notes on: Catching a silent model change with a canary probe in your harness, Blog, SygentAI",
+      "title": "Notes on: Catching a silent model change with a canary probe in your harness, Blog, SygentAI",
+      "raw": "catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+      "url": "https://sygentai.com/blog/2026-09-30-catching-a-silent-model-change-with-a-canary-probe-in-your-harness",
+      "created_at": "2026-12-25T11:03:07Z",
+      "updated_at": "2026-12-25T11:03:07Z",
+      "path": "source-notes/notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai.md"
+    },
+    {
+      "id": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+      "type": "EvergreenNote",
+      "label": "A token canary catches silent model change before accuracy does",
+      "title": "A token canary catches silent model change before accuracy does",
+      "slug": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+      "inputs": [
+        "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+        "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+        "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes"
+      ],
+      "provenance_urls": [
+        "https://sygentai.com/blog/2026-09-30-catching-a-silent-model-change-with-a-canary-probe-in-your-harness",
+        "https://menuagentic.com/deep-dives/reasoning-and-test-time-compute/latent-reasoning/",
+        "https://www.goodfire.com/blog/probe-monitors-101",
+        "https://commandline.microsoft.com/misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak/",
+        "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors",
+        "https://arxiv.org/abs/2201.11903",
+        "https://arxiv.org/abs/2305.10601",
+        "https://www.shipwithjev.com/blog/judge-drift-monitoring",
+        "https://futureagi.com/blog/llm-as-judge-best-practices-2026/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression"
+      ],
+      "created_at": "2026-12-25T11:14:02Z",
+      "updated_at": "2026-12-25T11:14:02Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-token-canary-catches-silent-model-change-before-accuracy-does.md"
     }
   ],
   "edges": [
@@ -66424,6 +66489,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "protect-governance-rules-as-state-the-compactor-cannot-read",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -67167,6 +67253,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab",
       "target": "raw-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+      "target": "raw-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai"
     },
     {
       "type": "SUMMARIZES",
@@ -71222,6 +71313,21 @@
       "type": "SYNTHESIZES",
       "source": "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
       "target": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+      "target": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+      "target": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+      "target": "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes"
     },
     {
       "type": "SYNTHESIZES",
@@ -80303,22 +80409,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
-      "target": "tool-calls",
+      "source": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
-      "target": "context-compaction",
+      "source": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+      "target": "output-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "protect-governance-rules-as-state-the-compactor-cannot-read",
-      "target": "full-context",
+      "source": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+      "target": "output-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

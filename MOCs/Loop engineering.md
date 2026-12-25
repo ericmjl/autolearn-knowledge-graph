@@ -200,6 +200,7 @@
 - [[notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold|Detecting silent model drift with recorded baselines… — Rightshold]]
 - [[notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co|AI Oncall: What to Page On When Your System Thinks - TianPan.co]]
 - [[notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry|HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry]]
+- [[notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai|Catching a silent model change with a canary probe in your harness, Blog, SygentAI]]
 
 ## Notes
 

@@ -84,6 +84,7 @@
 - [[fixed-model-defaults-accrue-a-tax-as-the-frontier-commoditizes|Fixed model defaults accrue a tax as the frontier commoditizes]]
 - [[spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents|Spend ratios and multi-metric alerting, not absolute cost, expose runaway agents]]
 - [[protect-governance-rules-as-state-the-compactor-cannot-read|Protect governance rules as state the compactor cannot read]]
+- [[a-token-canary-catches-silent-model-change-before-accuracy-does|A token canary catches silent model change before accuracy does]]
 
 ## Open questions
 

@@ -365,6 +365,7 @@
 - [[notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co|AI Oncall: What to Page On When Your System Thinks - TianPan.co]]
 - [[notes-on-lesson-2-4-common-judge-failure-modes-buildevals|Lesson 2.4: Common judge failure modes | buildevals]]
 - [[notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers|Onus: Guilty Until Proven Better — Self-Improving Tool-Using Agents Without Verifiers]]
+- [[notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai|Catching a silent model change with a canary probe in your harness, Blog, SygentAI]]
 
 ## Notes
 
@@ -754,6 +755,7 @@
 - [[an-agent-asserted-citation-is-the-weakest-provenance-edge|An agent-asserted citation is the weakest provenance edge]]
 - [[layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run|Layered artifact checks, not the loop's green exit, verify an agent run]]
 - [[judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number|Judge failure is caught by a battery of tests, not one agreement number]]
+- [[a-token-canary-catches-silent-model-change-before-accuracy-does|A token canary catches silent model change before accuracy does]]
 
 ## Open questions
 
