@@ -2540,6 +2540,13 @@
   "publication": "Manifold",
   "date": "2026-07-16"
  },
+ "interpretability-probes": {
+  "title": "Interpretability & Probes",
+  "url": "https://menuagentic.com/concepts/interpretability-and-probes/",
+  "authors": "",
+  "publication": "Agentic AI Wiki",
+  "date": "2026-01-01"
+ },
  "introducing-advanced-tool-use-for-claude": {
   "title": "Introducing advanced tool use for Claude",
   "url": "https://www.anthropic.com/research/advanced-tool-use",
