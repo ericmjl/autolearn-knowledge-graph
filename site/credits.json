@@ -1770,6 +1770,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "evidently-ai-data-drift-checks-thresholds-and-ci-gates": {
+  "title": "Evidently AI Data Drift Checks: Thresholds and CI Gates",
+  "url": "https://fdetimes.net/en/tools/evidently-ai-data-drift-checks/",
+  "authors": "Stephane Trinh",
+  "publication": "FDE Times",
+  "date": "2026-10-27"
+ },
  "evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness": {
   "title": "EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?",
   "url": "https://arxiv.org/html/2609.04280",
