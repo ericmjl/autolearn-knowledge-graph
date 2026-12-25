@@ -1,0 +1,78 @@
+{
+ "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1189,
+ "completion_tokens": 2590,
+ "reasoning_tokens": 2276,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 100.3,
+ "completion_tokens_all": 2590,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "golden set",
+   "relation": "part_of",
+   "target": "re-baseline",
+   "verdict": "supported",
+   "reason": "Re-baseline is defined as including a versioned golden set."
+  },
+  {
+   "id": 1,
+   "source": "input profile",
+   "relation": "part_of",
+   "target": "re-baseline",
+   "verdict": "supported",
+   "reason": "Re-baseline is defined as including a versioned input profile."
+  },
+  {
+   "id": 2,
+   "source": "re-baseline",
+   "relation": "uses",
+   "target": "pinned model",
+   "verdict": "wrong_type",
+   "reason": "Re-baseline is re-measured against pinned model, not shown to use it."
+  },
+  {
+   "id": 3,
+   "source": "nightly replay",
+   "relation": "uses",
+   "target": "Lambda",
+   "verdict": "supported",
+   "reason": "Nightly replay is the EventBridge-scheduled Lambda mechanism."
+  },
+  {
+   "id": 4,
+   "source": "nightly replay",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "The replay mechanism replays the golden set."
+  },
+  {
+   "id": 5,
+   "source": "Lambda",
+   "relation": "uses",
+   "target": "pinned model",
+   "verdict": "supported",
+   "reason": "Lambda replays the golden set against the pinned model id."
+  },
+  {
+   "id": 6,
+   "source": "Lodgewise monitoring source",
+   "relation": "uses",
+   "target": "S3",
+   "verdict": "co_mention",
+   "reason": "Artifacts live in S3; quote does not say source uses S3."
+  },
+  {
+   "id": 7,
+   "source": "input half",
+   "relation": "measured_by",
+   "target": "category-mix PSI",
+   "verdict": "supported",
+   "reason": "Input half reports category-mix PSI."
+  }
+ ]
+}

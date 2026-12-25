@@ -1,0 +1,378 @@
+{
+ "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "457ac1f437c0426a",
+ "extracted_at": "2026-12-24T18:35:49-05:00",
+ "seconds": 951.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 24754,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Bedrock",
+   "type": "Tool",
+   "quote": "Notes on: Monitoring a Bedrock Pilot in Production"
+  },
+  {
+   "name": "barkingiguana.com",
+   "type": "Organization",
+   "quote": "Link: <https://barkingiguana.com/writing/monitoring-a-bedrock-pilot-in-production/>"
+  },
+  {
+   "name": "Craig Webster",
+   "type": "Person",
+   "quote": "Craig Webster's post builds the monitoring stack Lodgewise runs on its two Bedrock pilots"
+  },
+  {
+   "name": "Lodgewise",
+   "type": "Organization",
+   "quote": "builds the monitoring stack Lodgewise runs on its two Bedrock pilots"
+  },
+  {
+   "name": "Bedrock pilots",
+   "type": "Concept",
+   "quote": "Lodgewise runs on its two Bedrock pilots (maintenance triage and tenant Q&A)"
+  },
+  {
+   "name": "SageMaker Model Monitor",
+   "type": "Tool",
+   "quote": "copying the shape of SageMaker Model Monitor by hand"
+  },
+  {
+   "name": "Lambda",
+   "type": "Tool",
+   "quote": "an EventBridge-scheduled Lambda that replays the golden set and measures the input distribution"
+  },
+  {
+   "name": "CloudWatch",
+   "type": "Tool",
+   "quote": "CloudWatch alarms plus a dated S3 report"
+  },
+  {
+   "name": "SQS",
+   "type": "Tool",
+   "quote": "a human verdict routed through an SQS review queue"
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "a dated golden set and input profile as baseline"
+  },
+  {
+   "name": "input profile",
+   "type": "Concept",
+   "quote": "a dated golden set and input profile as baseline"
+  },
+  {
+   "name": "human verdict",
+   "type": "Concept",
+   "quote": "Ground truth for the outputs is a human verdict routed through an SQS review queue"
+  },
+  {
+   "name": "autonomy rung",
+   "type": "Concept",
+   "quote": "the autonomy rung climbs only when the numbers hold across a review period"
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "Claude is a hosted foundation model behind an API, not a SageMaker endpoint with a DataCaptureConfig."
+  },
+  {
+   "name": "SageMaker",
+   "type": "Tool",
+   "quote": "Claude is a hosted foundation model behind an API, not a SageMaker endpoint with a DataCaptureConfig."
+  },
+  {
+   "name": "S3",
+   "type": "Tool",
+   "quote": "The Bedrock setting writes every request and response, with the guardrail trace, token counts, and latency, to S3 and CloudWatch Logs."
+  },
+  {
+   "name": "CloudWatch Logs",
+   "type": "Tool",
+   "quote": "The Bedrock setting writes every request and response, with the guardrail trace, token counts, and latency, to S3 and CloudWatch Logs."
+  },
+  {
+   "name": "EventBridge Scheduler",
+   "type": "Tool",
+   "quote": "EventBridge Scheduler fires a Lambda each night."
+  },
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "an LLM judge instead of Deequ statistics"
+  },
+  {
+   "name": "Deequ",
+   "type": "Tool",
+   "quote": "an LLM judge instead of Deequ statistics"
+  },
+  {
+   "name": "scheduled job",
+   "type": "Concept",
+   "quote": "The scheduled job runs nightly and does an output half and an input half."
+  },
+  {
+   "name": "output half",
+   "type": "Concept",
+   "quote": "The scheduled job runs nightly and does an output half and an input half."
+  },
+  {
+   "name": "input half",
+   "type": "Concept",
+   "quote": "The scheduled job runs nightly and does an output half and an input half."
+  },
+  {
+   "name": "Model Monitor",
+   "type": "Tool",
+   "quote": "Model Monitor closed to new customers in July 2026"
+  },
+  {
+   "name": "TreatMissingData=breaching",
+   "type": "Concept",
+   "quote": "TreatMissingData=breaching means a monitoring job that does not run is itself a breach"
+  },
+  {
+   "name": "hand-rolled shape",
+   "type": "Method",
+   "quote": "making the hand-rolled shape the default path"
+  },
+  {
+   "name": "invocation logging",
+   "type": "Method",
+   "quote": "with invocation logging as capture"
+  },
+  {
+   "name": "scheduled evaluation jobs",
+   "type": "Method",
+   "quote": "scheduled evaluation jobs as the replay"
+  },
+  {
+   "name": "Faithfulness",
+   "type": "Metric",
+   "quote": "Faithfulness under 0.95"
+  },
+  {
+   "name": "category PSI",
+   "type": "Metric",
+   "quote": "category PSI over 0.2"
+  },
+  {
+   "name": "hand-off rate",
+   "type": "Metric",
+   "quote": "hand-off rate, category PSI, guardrail interventions, latency, cost"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Lodgewise",
+   "relation": "uses",
+   "target": "Bedrock pilots",
+   "quote": "Lodgewise runs on its two Bedrock pilots (maintenance triage and tenant Q&A)",
+   "verifier": "supported",
+   "verifier_reason": "Lodgewise runs on its two Bedrock pilots.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "human verdict",
+   "relation": "uses",
+   "target": "SQS",
+   "quote": "Ground truth for the outputs is a human verdict routed through an SQS review queue",
+   "verifier": "supported",
+   "verifier_reason": "Human verdict is routed through an SQS review queue.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Lambda",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "an EventBridge-scheduled Lambda that replays the golden set and measures the input distribution",
+   "verifier": "supported",
+   "verifier_reason": "Lambda replays the golden set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude",
+   "relation": "contrasts_with",
+   "target": "SageMaker",
+   "quote": "Claude is a hosted foundation model behind an API, not a SageMaker endpoint with a DataCaptureConfig.",
+   "verifier": "supported",
+   "verifier_reason": "Claude is explicitly not a SageMaker endpoint."
+  },
+  {
+   "source": "Bedrock",
+   "relation": "uses",
+   "target": "S3",
+   "quote": "The Bedrock setting writes every request and response, with the guardrail trace, token counts, and latency, to S3 and CloudWatch Logs.",
+   "verifier": "supported",
+   "verifier_reason": "Bedrock writes requests/responses to S3.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Bedrock",
+   "relation": "uses",
+   "target": "CloudWatch Logs",
+   "quote": "The Bedrock setting writes every request and response, with the guardrail trace, token counts, and latency, to S3 and CloudWatch Logs.",
+   "verifier": "supported",
+   "verifier_reason": "Bedrock writes requests/responses to CloudWatch Logs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "EventBridge Scheduler",
+   "relation": "uses",
+   "target": "Lambda",
+   "quote": "EventBridge Scheduler fires a Lambda each night.",
+   "verifier": "supported",
+   "verifier_reason": "EventBridge Scheduler fires a Lambda.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "Deequ",
+   "quote": "an LLM judge instead of Deequ statistics",
+   "verifier": "supported",
+   "verifier_reason": "LLM judge is used instead of Deequ statistics."
+  },
+  {
+   "source": "output half",
+   "relation": "part_of",
+   "target": "scheduled job",
+   "quote": "The scheduled job runs nightly and does an output half and an input half.",
+   "verifier": "supported",
+   "verifier_reason": "Scheduled job does an output half."
+  },
+  {
+   "source": "input half",
+   "relation": "part_of",
+   "target": "scheduled job",
+   "quote": "The scheduled job runs nightly and does an output half and an input half.",
+   "verifier": "supported",
+   "verifier_reason": "Scheduled job does an input half."
+  },
+  {
+   "source": "Bedrock",
+   "relation": "uses",
+   "target": "hand-rolled shape",
+   "quote": "The hand-rolled version of the same shape, with invocation logging as capture and scheduled evaluation jobs as the replay, is the path AWS points Bedrock workloads at.",
+   "verifier": "supported",
+   "verifier_reason": "Hand-rolled shape is the path AWS points Bedrock workloads at.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "golden set",
+   "relation": "uses",
+   "target": "S3",
+   "quote": "A reviewer's verdict appends to the golden set in S3 as a new permanent case",
+   "verifier": "supported",
+   "verifier_reason": "Golden set is appended to in S3.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Model Monitor",
+   "relation": "contrasts_with",
+   "target": "hand-rolled shape",
+   "quote": "Model Monitor closed to new customers in July 2026, making the hand-rolled shape the default path.",
+   "verifier": "supported",
+   "verifier_reason": "Model Monitor closure makes hand-rolled shape the default path."
+  },
+  {
+   "source": "hand-rolled shape",
+   "relation": "uses",
+   "target": "invocation logging",
+   "quote": "The hand-rolled version of the same shape, with invocation logging as capture",
+   "verifier": "supported",
+   "verifier_reason": "Invocation logging is used as capture.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "hand-rolled shape",
+   "relation": "uses",
+   "target": "scheduled evaluation jobs",
+   "quote": "The hand-rolled version of the same shape, with invocation logging as capture and scheduled evaluation jobs as the replay, is the path AWS points Bedrock workloads at.",
+   "verifier": "supported",
+   "verifier_reason": "Scheduled evaluation jobs are used as the replay.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "EventBridge",
+    "type": "Tool",
+    "quote": "an EventBridge-scheduled Lambda that replays the golden set"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Lodgewise",
+    "relation": "uses",
+    "target": "EventBridge",
+    "quote": "builds the monitoring stack Lodgewise runs on its two Bedrock pilots (maintenance triage and tenant Q&A), copying the shape of SageMaker Model Monitor by hand: model invocation logging as capture, a dated golden set and input profile as baseline, an EventBridge-scheduled Lambda"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Lodgewise",
+    "relation": "uses",
+    "target": "Lambda",
+    "quote": "an EventBridge-scheduled Lambda that replays the golden set and measures the input distribution"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Lodgewise",
+    "relation": "uses",
+    "target": "CloudWatch",
+    "quote": "an EventBridge-scheduled Lambda that replays the golden set and measures the input distribution, and CloudWatch alarms plus a dated S3 report"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 38,
+  "relations": 21
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Lodgewise",
+   "relation": "uses",
+   "target": "SageMaker Model Monitor",
+   "quote": "builds the monitoring stack Lodgewise runs on its two Bedrock pilots (maintenance triage and tenant Q&A), copying the shape of SageMaker Model Monitor by hand",
+   "verifier": "co_mention",
+   "verifier_reason": "It copies SageMaker Model Monitor's shape, not uses it."
+  },
+  {
+   "source": "golden set",
+   "relation": "depends_on",
+   "target": "SQS",
+   "quote": "Ground truth for the outputs is a human verdict routed through an SQS review queue, so the golden set hardens as incidents and overturns flow in",
+   "verifier": "co_mention",
+   "verifier_reason": "SQS routes verdicts; golden set hardens as they flow in."
+  }
+ ]
+}

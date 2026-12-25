@@ -59202,6 +59202,180 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "bedrock": {
+   "name": "Bedrock",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "barkingiguana.com": {
+   "name": "barkingiguana.com",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "craig-webster": {
+   "name": "Craig Webster",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lodgewise": {
+   "name": "Lodgewise",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bedrock-pilots": {
+   "name": "Bedrock pilots",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sagemaker-model-monitor": {
+   "name": "SageMaker Model Monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cloudwatch": {
+   "name": "CloudWatch",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sqs": {
+   "name": "SQS",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "input-profile": {
+   "name": "input profile",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-verdict": {
+   "name": "human verdict",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "autonomy-rung": {
+   "name": "autonomy rung",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sagemaker": {
+   "name": "SageMaker",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cloudwatch-logs": {
+   "name": "CloudWatch Logs",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eventbridge-scheduler": {
+   "name": "EventBridge Scheduler",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deequ": {
+   "name": "Deequ",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scheduled-job": {
+   "name": "scheduled job",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-half": {
+   "name": "output half",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "input-half": {
+   "name": "input half",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-monitor": {
+   "name": "Model Monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "treatmissingdata-breaching": {
+   "name": "TreatMissingData=breaching",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hand-rolled-shape": {
+   "name": "hand-rolled shape",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "invocation-logging": {
+   "name": "invocation logging",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scheduled-evaluation-jobs": {
+   "name": "scheduled evaluation jobs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "category-psi": {
+   "name": "category PSI",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hand-off-rate": {
+   "name": "hand-off rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nightly-replay": {
+   "name": "nightly replay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pinned-model": {
+   "name": "pinned model",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lodgewise-monitoring-source": {
+   "name": "Lodgewise monitoring source",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "category-mix-psi": {
+   "name": "category-mix PSI",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -90677,6 +90851,86 @@
    "string": 0.773,
    "cosine": 0.809,
    "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Bedrock",
+   "b": "Amazon Bedrock",
+   "b_id": "amazon-bedrock",
+   "string": 0.667,
+   "cosine": 0.872,
+   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human verdict",
+   "b": "human oversight",
+   "b_id": "human-oversight",
+   "string": 0.786,
+   "cosine": 0.782,
+   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CloudWatch Logs",
+   "b": "CloudWatch",
+   "b_id": "cloudwatch",
+   "string": 0.833,
+   "cosine": 0.864,
+   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "input half",
+   "b": "output half",
+   "b_id": "output-half",
+   "string": 0.762,
+   "cosine": 0.844,
+   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Model Monitor",
+   "b": "probe monitors",
+   "b_id": "probe-monitors",
+   "string": 0.769,
+   "cosine": 0.778,
+   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "scheduled evaluation jobs",
+   "b": "scheduled batch evaluation",
+   "b_id": "scheduled-batch-evaluation",
+   "string": 0.8,
+   "cosine": 0.824,
+   "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pinned model",
+   "b": "Pinned judge",
+   "b_id": "pinned-judge",
+   "string": 0.75,
+   "cosine": 0.799,
+   "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "category-mix PSI",
+   "b": "category PSI",
+   "b_id": "category-psi",
+   "string": 0.857,
+   "cosine": 0.876,
+   "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

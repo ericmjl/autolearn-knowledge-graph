@@ -1,0 +1,169 @@
+{
+ "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c46b5350a34940e9",
+ "extracted_at": "2026-12-24T18:22:29-05:00",
+ "prompt_tokens": 1470,
+ "completion_tokens": 5628,
+ "reasoning_tokens": 4510,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 159.9,
+ "completion_tokens_all": 5628,
+ "entities": [
+  {
+   "name": "re-baseline",
+   "type": "Concept",
+   "quote": "A re-baseline is a cadence with an owner, not an event: a versioned golden set and a versioned input profile, re-measured against a pinned model, refreshed monthly."
+  },
+  {
+   "name": "nightly replay",
+   "type": "Method",
+   "quote": "The nightly replay is the mechanism."
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "a versioned golden set and a versioned input profile"
+  },
+  {
+   "name": "input profile",
+   "type": "Concept",
+   "quote": "a versioned golden set and a versioned input profile"
+  },
+  {
+   "name": "pinned model",
+   "type": "Concept",
+   "quote": "re-measured against a pinned model"
+  },
+  {
+   "name": "Lambda",
+   "type": "Tool",
+   "quote": "An EventBridge-scheduled Lambda replays the golden set against the pinned model id"
+  },
+  {
+   "name": "S3",
+   "type": "Tool",
+   "quote": "both artifacts live in S3 with a date on them"
+  },
+  {
+   "name": "Lodgewise monitoring source",
+   "type": "Tool",
+   "quote": "In the Lodgewise monitoring source, both artifacts live in S3 with a date on them"
+  },
+  {
+   "name": "input half",
+   "type": "Concept",
+   "quote": "The input half reads the day's envelopes and reports category-mix PSI"
+  },
+  {
+   "name": "category-mix PSI",
+   "type": "Metric",
+   "quote": "The input half reads the day's envelopes and reports category-mix PSI"
+  }
+ ],
+ "relations": [
+  {
+   "source": "golden set",
+   "relation": "part_of",
+   "target": "re-baseline",
+   "quote": "A re-baseline is a cadence with an owner, not an event: a versioned golden set and a versioned input profile, re-measured against a pinned model, refreshed monthly.",
+   "verifier": "supported",
+   "verifier_reason": "Re-baseline is defined as including a versioned golden set."
+  },
+  {
+   "source": "input profile",
+   "relation": "part_of",
+   "target": "re-baseline",
+   "quote": "A re-baseline is a cadence with an owner, not an event: a versioned golden set and a versioned input profile, re-measured against a pinned model, refreshed monthly.",
+   "verifier": "supported",
+   "verifier_reason": "Re-baseline is defined as including a versioned input profile."
+  },
+  {
+   "source": "nightly replay",
+   "relation": "uses",
+   "target": "Lambda",
+   "quote": "The nightly replay is the mechanism. An EventBridge-scheduled Lambda replays the golden set against the pinned model id",
+   "verifier": "supported",
+   "verifier_reason": "Nightly replay is the EventBridge-scheduled Lambda mechanism.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "nightly replay",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "The nightly replay is the mechanism. An EventBridge-scheduled Lambda replays the golden set against the pinned model id",
+   "verifier": "supported",
+   "verifier_reason": "The replay mechanism replays the golden set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Lambda",
+   "relation": "uses",
+   "target": "pinned model",
+   "quote": "An EventBridge-scheduled Lambda replays the golden set against the pinned model id",
+   "verifier": "supported",
+   "verifier_reason": "Lambda replays the golden set against the pinned model id.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "input half",
+   "relation": "measured_by",
+   "target": "category-mix PSI",
+   "quote": "The input half reads the day's envelopes and reports category-mix PSI (over 0.2 is meaningful)",
+   "verifier": "supported",
+   "verifier_reason": "Input half reports category-mix PSI."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "EventBridge",
+    "type": "Tool",
+    "quote": "An EventBridge-scheduled Lambda replays the golden set against the pinned model id"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Lambda",
+    "relation": "uses",
+    "target": "EventBridge",
+    "quote": "An EventBridge-scheduled Lambda replays the golden set against the pinned model id"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "re-baseline",
+   "relation": "uses",
+   "target": "pinned model",
+   "quote": "A re-baseline is a cadence with an owner, not an event: a versioned golden set and a versioned input profile, re-measured against a pinned model, refreshed monthly.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Re-baseline is re-measured against pinned model, not shown to use it."
+  },
+  {
+   "source": "Lodgewise monitoring source",
+   "relation": "uses",
+   "target": "S3",
+   "quote": "In the Lodgewise monitoring source, both artifacts live in S3 with a date on them",
+   "verifier": "co_mention",
+   "verifier_reason": "Artifacts live in S3; quote does not say source uses S3."
+  }
+ ]
+}

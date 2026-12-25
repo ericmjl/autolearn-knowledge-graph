@@ -36249,7 +36249,7 @@
   "type": "Concept",
   "quote": "Learned compaction shifts the failure mode from when to compact to how the agent continues from the compacted state.",
   "id": "learned-compaction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
@@ -36258,7 +36258,7 @@
   "type": "Concept",
   "quote": "the authors call that gap summary self-consistency",
   "id": "summary-self-consistency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
@@ -36285,7 +36285,7 @@
   "type": "Method",
   "quote": "Their fix is to judge-correct the trigger, the summary, and the first post-compaction action",
   "id": "judge-correct",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
@@ -36312,7 +36312,7 @@
   "type": "Tool",
   "quote": "AutoCompact uses a terminal-REPL harness",
   "id": "terminal-repl-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation",
@@ -36339,7 +36339,7 @@
   "type": "Method",
   "quote": "After outcome-based RL with a binary task-success reward",
   "id": "outcome-based-rl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "lineage-validity-not-state-freshness-authorizes-an-action",
@@ -50568,7 +50568,7 @@
   "type": "Dataset",
   "quote": "24.5% on SWE-PolyBench Verified",
   "id": "swe-polybench-verified",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
@@ -50586,7 +50586,7 @@
   "type": "Dataset",
   "quote": "trained with GRPO on SWE-Gym",
   "id": "swe-gym",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
@@ -50604,7 +50604,7 @@
   "type": "Concept",
   "quote": "then fine-tunes on the corrected trajectories",
   "id": "corrected-trajectories",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
@@ -50613,7 +50613,7 @@
   "type": "Tool",
   "quote": "AutoCompact beats base model, fixed compaction, SelfCompact, and SWE-Compressor.",
   "id": "swe-compressor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e",
@@ -50640,7 +50640,7 @@
   "type": "Method",
   "quote": "computed on all 500 SWE-bench Verified tasks via keyword-based screening",
   "id": "keyword-based-screening",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents",
@@ -89701,6 +89701,285 @@
   "quote": "raises the true-pass rate from 11.2% to 48.6%",
   "id": "true-pass-rate",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "Bedrock",
+  "type": "Tool",
+  "quote": "Notes on: Monitoring a Bedrock Pilot in Production",
+  "id": "bedrock",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "barkingiguana.com",
+  "type": "Organization",
+  "quote": "Link: <https://barkingiguana.com/writing/monitoring-a-bedrock-pilot-in-production/>",
+  "id": "barkingiguana.com",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "Craig Webster",
+  "type": "Person",
+  "quote": "Craig Webster's post builds the monitoring stack Lodgewise runs on its two Bedrock pilots",
+  "id": "craig-webster",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "Lodgewise",
+  "type": "Organization",
+  "quote": "builds the monitoring stack Lodgewise runs on its two Bedrock pilots",
+  "id": "lodgewise",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "Bedrock pilots",
+  "type": "Concept",
+  "quote": "Lodgewise runs on its two Bedrock pilots (maintenance triage and tenant Q&A)",
+  "id": "bedrock-pilots",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "SageMaker Model Monitor",
+  "type": "Tool",
+  "quote": "copying the shape of SageMaker Model Monitor by hand",
+  "id": "sagemaker-model-monitor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "Lambda",
+  "type": "Tool",
+  "quote": "an EventBridge-scheduled Lambda that replays the golden set and measures the input distribution",
+  "id": "lambda",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "CloudWatch",
+  "type": "Tool",
+  "quote": "CloudWatch alarms plus a dated S3 report",
+  "id": "cloudwatch",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "SQS",
+  "type": "Tool",
+  "quote": "a human verdict routed through an SQS review queue",
+  "id": "sqs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "a dated golden set and input profile as baseline",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "input profile",
+  "type": "Concept",
+  "quote": "a dated golden set and input profile as baseline",
+  "id": "input-profile",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "human verdict",
+  "type": "Concept",
+  "quote": "Ground truth for the outputs is a human verdict routed through an SQS review queue",
+  "id": "human-verdict",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "autonomy rung",
+  "type": "Concept",
+  "quote": "the autonomy rung climbs only when the numbers hold across a review period",
+  "id": "autonomy-rung",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "Claude",
+  "type": "Tool",
+  "quote": "Claude is a hosted foundation model behind an API, not a SageMaker endpoint with a DataCaptureConfig.",
+  "id": "claude",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "SageMaker",
+  "type": "Tool",
+  "quote": "Claude is a hosted foundation model behind an API, not a SageMaker endpoint with a DataCaptureConfig.",
+  "id": "sagemaker",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "S3",
+  "type": "Tool",
+  "quote": "The Bedrock setting writes every request and response, with the guardrail trace, token counts, and latency, to S3 and CloudWatch Logs.",
+  "id": "s3",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "CloudWatch Logs",
+  "type": "Tool",
+  "quote": "The Bedrock setting writes every request and response, with the guardrail trace, token counts, and latency, to S3 and CloudWatch Logs.",
+  "id": "cloudwatch-logs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "EventBridge Scheduler",
+  "type": "Tool",
+  "quote": "EventBridge Scheduler fires a Lambda each night.",
+  "id": "eventbridge-scheduler",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Method",
+  "quote": "an LLM judge instead of Deequ statistics",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "Deequ",
+  "type": "Tool",
+  "quote": "an LLM judge instead of Deequ statistics",
+  "id": "deequ",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "scheduled job",
+  "type": "Concept",
+  "quote": "The scheduled job runs nightly and does an output half and an input half.",
+  "id": "scheduled-job",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "output half",
+  "type": "Concept",
+  "quote": "The scheduled job runs nightly and does an output half and an input half.",
+  "id": "output-half",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "input half",
+  "type": "Concept",
+  "quote": "The scheduled job runs nightly and does an output half and an input half.",
+  "id": "input-half",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "Model Monitor",
+  "type": "Tool",
+  "quote": "Model Monitor closed to new customers in July 2026",
+  "id": "model-monitor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "TreatMissingData=breaching",
+  "type": "Concept",
+  "quote": "TreatMissingData=breaching means a monitoring job that does not run is itself a breach",
+  "id": "treatmissingdata-breaching",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "hand-rolled shape",
+  "type": "Method",
+  "quote": "making the hand-rolled shape the default path",
+  "id": "hand-rolled-shape",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "invocation logging",
+  "type": "Method",
+  "quote": "with invocation logging as capture",
+  "id": "invocation-logging",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "scheduled evaluation jobs",
+  "type": "Method",
+  "quote": "scheduled evaluation jobs as the replay",
+  "id": "scheduled-evaluation-jobs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "Faithfulness",
+  "type": "Metric",
+  "quote": "Faithfulness under 0.95",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "category PSI",
+  "type": "Metric",
+  "quote": "category PSI over 0.2",
+  "id": "category-psi",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+  "kind": "source-note",
+  "surface": "hand-off rate",
+  "type": "Metric",
+  "quote": "hand-off rate, category PSI, guardrail interventions, latency, cost",
+  "id": "hand-off-rate",
+  "how": "new"
  },
  {
   "note": "notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm",
@@ -144745,6 +145024,96 @@
   "quote": "A frozen eval rots on two axes, so a two-sided fingerprint trips the re-baseline instead of a calendar date.",
   "id": "calendar-date",
   "how": "alias"
+ },
+ {
+  "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+  "kind": "evergreen",
+  "surface": "re-baseline",
+  "type": "Concept",
+  "quote": "A re-baseline is a cadence with an owner, not an event: a versioned golden set and a versioned input profile, re-measured against a pinned model, refreshed monthly.",
+  "id": "re-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+  "kind": "evergreen",
+  "surface": "nightly replay",
+  "type": "Method",
+  "quote": "The nightly replay is the mechanism.",
+  "id": "nightly-replay",
+  "how": "new"
+ },
+ {
+  "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "a versioned golden set and a versioned input profile",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+  "kind": "evergreen",
+  "surface": "input profile",
+  "type": "Concept",
+  "quote": "a versioned golden set and a versioned input profile",
+  "id": "input-profile",
+  "how": "alias"
+ },
+ {
+  "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+  "kind": "evergreen",
+  "surface": "pinned model",
+  "type": "Concept",
+  "quote": "re-measured against a pinned model",
+  "id": "pinned-model",
+  "how": "new"
+ },
+ {
+  "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+  "kind": "evergreen",
+  "surface": "Lambda",
+  "type": "Tool",
+  "quote": "An EventBridge-scheduled Lambda replays the golden set against the pinned model id",
+  "id": "lambda",
+  "how": "alias"
+ },
+ {
+  "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+  "kind": "evergreen",
+  "surface": "S3",
+  "type": "Tool",
+  "quote": "both artifacts live in S3 with a date on them",
+  "id": "s3",
+  "how": "alias"
+ },
+ {
+  "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+  "kind": "evergreen",
+  "surface": "Lodgewise monitoring source",
+  "type": "Tool",
+  "quote": "In the Lodgewise monitoring source, both artifacts live in S3 with a date on them",
+  "id": "lodgewise-monitoring-source",
+  "how": "new"
+ },
+ {
+  "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+  "kind": "evergreen",
+  "surface": "input half",
+  "type": "Concept",
+  "quote": "The input half reads the day's envelopes and reports category-mix PSI",
+  "id": "input-half",
+  "how": "alias"
+ },
+ {
+  "note": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+  "kind": "evergreen",
+  "surface": "category-mix PSI",
+  "type": "Metric",
+  "quote": "The input half reads the day's envelopes and reports category-mix PSI",
+  "id": "category-mix-psi",
+  "how": "new"
  },
  {
   "note": "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",

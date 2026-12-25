@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-monitoring-a-bedrock-pilot-in-production",
+ "verifier_version": "v2",
+ "candidates": 17,
+ "prompt_tokens": 1500,
+ "completion_tokens": 1708,
+ "reasoning_tokens": 1099,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.8,
+ "completion_tokens_all": 1708,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Lodgewise",
+   "relation": "uses",
+   "target": "Bedrock pilots",
+   "verdict": "supported",
+   "reason": "Lodgewise runs on its two Bedrock pilots."
+  },
+  {
+   "id": 1,
+   "source": "Lodgewise",
+   "relation": "uses",
+   "target": "SageMaker Model Monitor",
+   "verdict": "co_mention",
+   "reason": "It copies SageMaker Model Monitor's shape, not uses it."
+  },
+  {
+   "id": 2,
+   "source": "human verdict",
+   "relation": "uses",
+   "target": "SQS",
+   "verdict": "supported",
+   "reason": "Human verdict is routed through an SQS review queue."
+  },
+  {
+   "id": 3,
+   "source": "golden set",
+   "relation": "depends_on",
+   "target": "SQS",
+   "verdict": "co_mention",
+   "reason": "SQS routes verdicts; golden set hardens as they flow in."
+  },
+  {
+   "id": 4,
+   "source": "Lambda",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Lambda replays the golden set."
+  },
+  {
+   "id": 5,
+   "source": "Claude",
+   "relation": "contrasts_with",
+   "target": "SageMaker",
+   "verdict": "supported",
+   "reason": "Claude is explicitly not a SageMaker endpoint."
+  },
+  {
+   "id": 6,
+   "source": "Bedrock",
+   "relation": "uses",
+   "target": "S3",
+   "verdict": "supported",
+   "reason": "Bedrock writes requests/responses to S3."
+  },
+  {
+   "id": 7,
+   "source": "Bedrock",
+   "relation": "uses",
+   "target": "CloudWatch Logs",
+   "verdict": "supported",
+   "reason": "Bedrock writes requests/responses to CloudWatch Logs."
+  },
+  {
+   "id": 8,
+   "source": "EventBridge Scheduler",
+   "relation": "uses",
+   "target": "Lambda",
+   "verdict": "supported",
+   "reason": "EventBridge Scheduler fires a Lambda."
+  },
+  {
+   "id": 9,
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "Deequ",
+   "verdict": "supported",
+   "reason": "LLM judge is used instead of Deequ statistics."
+  },
+  {
+   "id": 10,
+   "source": "output half",
+   "relation": "part_of",
+   "target": "scheduled job",
+   "verdict": "supported",
+   "reason": "Scheduled job does an output half."
+  },
+  {
+   "id": 11,
+   "source": "input half",
+   "relation": "part_of",
+   "target": "scheduled job",
+   "verdict": "supported",
+   "reason": "Scheduled job does an input half."
+  },
+  {
+   "id": 12,
+   "source": "Bedrock",
+   "relation": "uses",
+   "target": "hand-rolled shape",
+   "verdict": "supported",
+   "reason": "Hand-rolled shape is the path AWS points Bedrock workloads at."
+  },
+  {
+   "id": 13,
+   "source": "golden set",
+   "relation": "uses",
+   "target": "S3",
+   "verdict": "supported",
+   "reason": "Golden set is appended to in S3."
+  },
+  {
+   "id": 14,
+   "source": "Model Monitor",
+   "relation": "contrasts_with",
+   "target": "hand-rolled shape",
+   "verdict": "supported",
+   "reason": "Model Monitor closure makes hand-rolled shape the default path."
+  },
+  {
+   "id": 15,
+   "source": "hand-rolled shape",
+   "relation": "uses",
+   "target": "invocation logging",
+   "verdict": "supported",
+   "reason": "Invocation logging is used as capture."
+  },
+  {
+   "id": 16,
+   "source": "hand-rolled shape",
+   "relation": "uses",
+   "target": "scheduled evaluation jobs",
+   "verdict": "supported",
+   "reason": "Scheduled evaluation jobs are used as the replay."
+  }
+ ]
+}
