@@ -2120,6 +2120,13 @@
   "publication": "arXiv",
   "date": "2023-06-23"
  },
+ "harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry": {
+  "title": "HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry",
+  "url": "https://arxiv.org/html/2606.14249",
+  "authors": "Darwin Agent Team",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "hidden-measurement-error-in-llm-pipelines-distorts-annotation-evaluation-and-benchmarking": {
   "title": "Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking",
   "url": "https://arxiv.org/html/2604.11581v3",
