@@ -3716,6 +3716,13 @@
   "publication": "arXiv",
   "date": "2002-12-18"
  },
+ "ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented": {
+  "title": "RAGVue: A Diagnostic View for Explainable and Automated Evaluation of Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/html/2601.04196",
+  "authors": "Cruz Blandón et al",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "randomness-in-agent-evals-research-insights-made-simple": {
   "title": "Randomness in Agent Evals… - Research Insights Made Simple",
   "url": "https://polomodov.tech/en/research-insights/randomness-in-agentic-evals/",
