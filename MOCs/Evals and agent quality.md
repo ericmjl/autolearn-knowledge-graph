@@ -366,6 +366,7 @@
 - [[notes-on-lesson-2-4-common-judge-failure-modes-buildevals|Lesson 2.4: Common judge failure modes | buildevals]]
 - [[notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers|Onus: Guilty Until Proven Better — Self-Improving Tool-Using Agents Without Verifiers]]
 - [[notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai|Catching a silent model change with a canary probe in your harness, Blog, SygentAI]]
+- [[notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents|LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents]]
 
 ## Notes
 
@@ -756,6 +757,7 @@
 - [[layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run|Layered artifact checks, not the loop's green exit, verify an agent run]]
 - [[judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number|Judge failure is caught by a battery of tests, not one agreement number]]
 - [[a-token-canary-catches-silent-model-change-before-accuracy-does|A token canary catches silent model change before accuracy does]]
+- [[provenance-verdicts-not-page-counts-set-what-an-agent-may-claim|Provenance verdicts, not page counts, set what an agent may claim]]
 
 ## Open questions
 
