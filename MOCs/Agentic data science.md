@@ -72,6 +72,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers|Multi-turn tasks hide a silent reliability gap behind clean answers]]
 - [[reference-dataset-size-sets-the-drift-metric-and-the-threshold|Reference dataset size sets the drift metric and the threshold]]
 - [[early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied|Early diversity monitoring trips before aggregates move, but restoration cannot be relied on]]
+- [[clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set|Clustered production traces and expected-behavior labels feed the golden set]]
 
 ## Open questions
 

@@ -368,6 +368,7 @@
 - [[notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai|Catching a silent model change with a canary probe in your harness, Blog, SygentAI]]
 - [[notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents|LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents]]
 - [[notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive|Dissent: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control]]
+- [[notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps|From Production Traces to Eval Datasets: A Weekly Failure-Mining Loop for LLM Apps]]
 
 ## Notes
 
@@ -761,6 +762,7 @@
 - [[provenance-verdicts-not-page-counts-set-what-an-agent-may-claim|Provenance verdicts, not page counts, set what an agent may claim]]
 - [[reference-dataset-size-sets-the-drift-metric-and-the-threshold|Reference dataset size sets the drift metric and the threshold]]
 - [[evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate|Evidence saturation, not verbal agreement, ends a multi-agent debate]]
+- [[clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set|Clustered production traces and expected-behavior labels feed the golden set]]
 
 ## Open questions
 
