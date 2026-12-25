@@ -1896,6 +1896,13 @@
   "publication": "METR Blog",
   "date": "2026-05-19"
  },
+ "gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai": {
+  "title": "Gate Generation on Retrieval Sufficiency, Not Model Confidence — AgentPatterns.ai",
+  "url": "https://agentpatterns.ai/context-engineering/retrieval-sufficiency-gate/",
+  "authors": "",
+  "publication": "AgentPatterns.ai",
+  "date": "2026-09-13"
+ },
  "gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented": {
   "title": "GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents",
   "url": "https://arxiv.org/html/2609.12191v1",
