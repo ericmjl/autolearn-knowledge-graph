@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1204,
+ "completion_tokens": 647,
+ "reasoning_tokens": 367,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.7,
+ "completion_tokens_all": 647,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM judges",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "verdict": "supported",
+   "reason": "Quote reports LLM judge configurations scored on tau2-bench."
+  },
+  {
+   "id": 1,
+   "source": "LLM judges",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "verdict": "supported",
+   "reason": "Quote reports LLM judges scored on AppWorld API-call traces."
+  },
+  {
+   "id": 2,
+   "source": "TF-IDF detectors",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "verdict": "supported",
+   "reason": "Quote reports TF-IDF detectors achieving AUROC on tau2-bench."
+  },
+  {
+   "id": 3,
+   "source": "TF-IDF detectors",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "verdict": "supported",
+   "reason": "Quote reports TF-IDF detectors achieving AUROC on AppWorld."
+  },
+  {
+   "id": 4,
+   "source": "TF-IDF detectors",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote says TF-IDF detectors achieve task-disjoint AUROC."
+  },
+  {
+   "id": 5,
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote says LLM judge configurations are bounded by AUROC."
+  },
+  {
+   "id": 6,
+   "source": "lightweight, domain-calibrated detectors",
+   "relation": "contrasts_with",
+   "target": "LLM judges",
+   "verdict": "supported",
+   "reason": "Quote contrasts lightweight detectors with LLM judges as alternatives."
+  }
+ ]
+}

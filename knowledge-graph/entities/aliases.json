@@ -29895,7 +29895,9 @@
   "tf-idf-detector": {
    "name": "TF-IDF detector",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "TF-IDF detectors"
+   ],
    "status": "auto"
   },
   "agentprop-bench": {
@@ -60509,6 +60511,18 @@
   "idle-capacity": {
    "name": "idle capacity",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "witness": {
+   "name": "witness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lightweight-domain-calibrated-detectors": {
+   "name": "lightweight, domain-calibrated detectors",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }

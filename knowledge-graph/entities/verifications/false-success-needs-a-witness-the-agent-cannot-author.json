@@ -1,62 +1,62 @@
 {
  "note": "false-success-needs-a-witness-the-agent-cannot-author",
  "verifier_version": "v2",
- "candidates": 9,
- "prompt_tokens": 1295,
- "completion_tokens": 1197,
- "reasoning_tokens": 819,
+ "candidates": 7,
+ "prompt_tokens": 1154,
+ "completion_tokens": 878,
+ "reasoning_tokens": 609,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 29.6,
- "completion_tokens_all": 1197,
+ "seconds": 18.5,
+ "completion_tokens_all": 878,
  "judgments": [
   {
    "id": 0,
-   "source": "LLM judges",
-   "relation": "evaluated_on",
-   "target": "tau2-bench",
+   "source": "False success",
+   "relation": "depends_on",
+   "target": "witness",
    "verdict": "supported",
-   "reason": "Quote reports LLM judges' AUROC performance on tau2-bench."
+   "reason": "Quote says false success needs a witness."
   },
   {
    "id": 1,
-   "source": "LLM judges",
+   "source": "False success",
    "relation": "evaluated_on",
-   "target": "AppWorld",
-   "verdict": "supported",
-   "reason": "Quote reports no configuration beat 0.54 on AppWorld API-call traces."
+   "target": "tau2-bench",
+   "verdict": "co_mention",
+   "reason": "Tau2-bench trajectories are mentioned; false success is not tested on it."
   },
   {
    "id": 2,
-   "source": "TF-IDF",
-   "relation": "evaluated_on",
-   "target": "tau2-bench",
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "AUROC",
    "verdict": "supported",
-   "reason": "Quote states TF-IDF hit 0.83 AUROC on tau2-bench."
+   "reason": "Quote reports LLM judges against AUROC."
   },
   {
    "id": 3,
    "source": "TF-IDF",
    "relation": "evaluated_on",
-   "target": "AppWorld",
+   "target": "tau2-bench",
    "verdict": "supported",
-   "reason": "Quote states TF-IDF hit 0.95 on AppWorld."
+   "reason": "TF-IDF hit 0.83 on tau2-bench."
   },
   {
    "id": 4,
    "source": "TF-IDF",
-   "relation": "measured_by",
-   "target": "AUROC",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
    "verdict": "supported",
-   "reason": "Quote says TF-IDF hit task-disjoint AUROC."
+   "reason": "TF-IDF hit 0.95 on AppWorld."
   },
   {
    "id": 5,
-   "source": "substring heuristics",
+   "source": "Substring heuristics",
    "relation": "measured_by",
    "target": "kappa",
    "verdict": "supported",
-   "reason": "Quote says substring heuristics scored kappa 0.049."
+   "reason": "Substring heuristics scored kappa 0.049."
   },
   {
    "id": 6,
@@ -64,23 +64,7 @@
    "relation": "contrasts_with",
    "target": "GPT-4o-mini",
    "verdict": "supported",
-   "reason": "Quote sets three-LLM ensemble against single GPT-4o-mini."
-  },
-  {
-   "id": 7,
-   "source": "false success",
-   "relation": "evaluated_on",
-   "target": "tau2-bench",
-   "verdict": "co_mention",
-   "reason": "Quote uses tau2-bench trajectories to describe false success, not test it."
-  },
-  {
-   "id": 8,
-   "source": "AppWorld",
-   "relation": "measured_by",
-   "target": "AUROC",
-   "verdict": "co_mention",
-   "reason": "Quote mentions AppWorld and AUROC separately; does not measure AppWorld by AUROC."
+   "reason": "Ensemble trailed single GPT-4o-mini, set against it."
   }
  ]
 }

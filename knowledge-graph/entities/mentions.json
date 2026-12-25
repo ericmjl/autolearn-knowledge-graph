@@ -26435,18 +26435,27 @@
  {
   "note": "false-success-needs-a-witness-the-agent-cannot-author",
   "kind": "evergreen",
-  "surface": "false success",
+  "surface": "False success",
   "type": "Concept",
-  "quote": "false success accounts for 45 to 48 percent of failures",
+  "quote": "False success needs a witness the agent cannot author",
   "id": "false-success",
   "how": "alias"
  },
  {
   "note": "false-success-needs-a-witness-the-agent-cannot-author",
   "kind": "evergreen",
+  "surface": "witness",
+  "type": "Concept",
+  "quote": "False success needs a witness the agent cannot author",
+  "id": "witness",
+  "how": "new"
+ },
+ {
+  "note": "false-success-needs-a-witness-the-agent-cannot-author",
+  "kind": "evergreen",
   "surface": "tau2-bench",
   "type": "Dataset",
-  "quote": "Across 9,876 tau2-bench trajectories",
+  "quote": "Across 9,876 tau2-bench trajectories, false success accounts for 45 to 48 percent of failures",
   "id": "tau-2-bench",
   "how": "alias"
  },
@@ -26455,7 +26464,7 @@
   "kind": "evergreen",
   "surface": "AppWorld",
   "type": "Dataset",
-  "quote": "75.8 percent of AppWorld coding trajectories",
+  "quote": "75.8 percent of AppWorld coding trajectories that assessed themselves emitted a status claim",
   "id": "appworld",
   "how": "alias"
  },
@@ -26498,7 +26507,7 @@
  {
   "note": "false-success-needs-a-witness-the-agent-cannot-author",
   "kind": "evergreen",
-  "surface": "substring heuristics",
+  "surface": "Substring heuristics",
   "type": "Method",
   "quote": "Substring heuristics scored kappa 0.049",
   "id": "substring-heuristics",
@@ -69282,6 +69291,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+  "kind": "source-note",
+  "surface": "False success",
+  "type": "Concept",
+  "quote": "False success is a common failure mode where LLM agents assert task completion while the environment state shows otherwise.",
+  "id": "false-success",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+  "kind": "source-note",
+  "surface": "LLM agents",
+  "type": "Concept",
+  "quote": "LLM agents can fail silently by asserting task completion when the environment state shows otherwise.",
+  "id": "llm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+  "kind": "source-note",
+  "surface": "LLM judges",
+  "type": "Method",
+  "quote": "LLM judges fail reliably: no configuration across 5 judges, 5 prompt strategies, and full task specifications exceeds AUROC 0.65 on tau2-bench and only 0.54 on AppWorld API-call traces.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+  "kind": "source-note",
+  "surface": "TF-IDF detectors",
+  "type": "Method",
+  "quote": "Lightweight TF-IDF detectors outperform judges. TF-IDF detectors achieve task-disjoint AUROC 0.83 on tau2-bench and 0.95 on AppWorld",
+  "id": "tf-idf-detector",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+  "kind": "source-note",
+  "surface": "lightweight, domain-calibrated detectors",
+  "type": "Method",
+  "quote": "The authors recommend lightweight, domain-calibrated detectors as triage signals rather than LLM judges as the primary monitor.",
+  "id": "lightweight-domain-calibrated-detectors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+  "kind": "source-note",
+  "surface": "tau2-bench",
+  "type": "Dataset",
+  "quote": "Across 9,876 tau2-bench trajectories from 8 model families",
+  "id": "tau-2-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+  "kind": "source-note",
+  "surface": "AppWorld",
+  "type": "Dataset",
+  "quote": "and 1,879 AppWorld trajectories from 4 model families",
+  "id": "appworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "exceeds AUROC 0.65 on tau2-bench",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
   "kind": "source-note",
   "surface": "From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research",
@@ -93453,7 +93534,7 @@
   "type": "Tool",
   "quote": "Kata microVMs for full kernel compatibility",
   "id": "kata",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
@@ -93462,7 +93543,7 @@
   "type": "Tool",
   "quote": "Running untrusted agent code in ordinary runc pods puts arbitrary user code against a shared host Linux kernel",
   "id": "runc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
@@ -93489,7 +93570,7 @@
   "type": "Tool",
   "quote": "Production platforms pair RuntimeClass isolation with a pre-warmed sandbox pool",
   "id": "runtimeclass",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
@@ -93498,7 +93579,7 @@
   "type": "Tool",
   "quote": "the pattern standardized in kubernetes-sigs/agent-sandbox",
   "id": "kubernetes-sigs-agent-sandbox",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
@@ -93507,7 +93588,7 @@
   "type": "Person",
   "quote": "Jonas Weber's 2026-12-12 post lays out how platform teams isolate AI coding agents on shared Kubernetes",
   "id": "jonas-weber",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
@@ -93534,7 +93615,7 @@
   "type": "Tool",
   "quote": "A deny-all NetworkPolicy blocks DNS and package downloads as well as private subnets",
   "id": "networkpolicy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
@@ -149469,7 +149550,7 @@
   "type": "Concept",
   "quote": "Warm pools buy fast startup only when image pull and hydration leave the wait path",
   "id": "image-pull-and-hydration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
@@ -149478,7 +149559,7 @@
   "type": "Concept",
   "quote": "the fix is a pre-warmed pool over a RuntimeClass such as gVisor for dense fast Python/JS sandboxes or Kata microVMs for kernel-compatible builds.",
   "id": "pre-warmed-pool",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
@@ -149505,7 +149586,7 @@
   "type": "Tool",
   "quote": "the fix is a pre-warmed pool over a RuntimeClass such as gVisor for dense fast Python/JS sandboxes or Kata microVMs for kernel-compatible builds.",
   "id": "kata-microvm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
@@ -149523,7 +149604,7 @@
   "type": "Method",
   "quote": "a fresh Kata microVM cold start, a 1.5 GB Python/Node image pull and a pip install on every agent turn is what makes interactive coding sluggish",
   "id": "pip-install",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
@@ -149532,7 +149613,7 @@
   "type": "Concept",
   "quote": "Keep sandboxes zero-reuse: bind one sandbox to a single session and destroy it on exit or idle timeout.",
   "id": "zero-reuse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
@@ -149541,7 +149622,7 @@
   "type": "Concept",
   "quote": "The security discipline is what keeps the pool worth its speed.",
   "id": "security-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
@@ -149550,7 +149631,7 @@
   "type": "Concept",
   "quote": "the pool is a latency win bought with idle capacity",
   "id": "latency-win",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
@@ -149559,7 +149640,7 @@
   "type": "Concept",
   "quote": "the pool is a latency win bought with idle capacity",
   "id": "idle-capacity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity",
