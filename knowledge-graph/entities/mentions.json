@@ -82212,7 +82212,7 @@
   "type": "Dataset",
   "quote": "LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
   "id": "launderbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
@@ -82221,7 +82221,7 @@
   "type": "Concept",
   "quote": "A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
   "id": "provenance-use",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
@@ -82239,7 +82239,7 @@
   "type": "Concept",
   "quote": "LaunderBench isolates the retrieved-answering step of LLM research agents",
   "id": "llm-research-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
@@ -82248,7 +82248,7 @@
   "type": "Concept",
   "quote": "LaunderBench isolates the retrieved-answering step of LLM research agents",
   "id": "retrieved-answering-step",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
@@ -82257,7 +82257,7 @@
   "type": "Concept",
   "quote": "The benchmark holds 100 prior-free weak-origin scenarios across 20 domains and 96 matched solid controls",
   "id": "weak-origin-scenarios",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
@@ -82266,7 +82266,7 @@
   "type": "Concept",
   "quote": "The benchmark holds 100 prior-free weak-origin scenarios across 20 domains and 96 matched solid controls",
   "id": "solid-controls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
@@ -82311,7 +82311,7 @@
   "type": "Method",
   "quote": "The repair is an explicit handoff: one upstream typer records the provenance verdict once",
   "id": "explicit-handoff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents",
@@ -82320,7 +82320,7 @@
   "type": "Tool",
   "quote": "With a correct verdict carried as a JSON field or templated sentence",
   "id": "json-field",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
@@ -93436,6 +93436,105 @@
   "quote": "gain about 5 points",
   "id": "points",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+  "kind": "source-note",
+  "surface": "gVisor",
+  "type": "Tool",
+  "quote": "gVisor (runsc) gives a user-space kernel boundary, dense bin-packing and strong syscall interception for typical Python, Node or Go coding agents",
+  "id": "gvisor",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+  "kind": "source-note",
+  "surface": "Kata",
+  "type": "Tool",
+  "quote": "Kata microVMs for full kernel compatibility",
+  "id": "kata",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+  "kind": "source-note",
+  "surface": "runc",
+  "type": "Tool",
+  "quote": "Running untrusted agent code in ordinary runc pods puts arbitrary user code against a shared host Linux kernel",
+  "id": "runc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+  "kind": "source-note",
+  "surface": "warm pools",
+  "type": "Method",
+  "quote": "warm pools combine RuntimeClass with a clean pre-warmed sandbox pool",
+  "id": "warm-pools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+  "kind": "source-note",
+  "surface": "cold start",
+  "type": "Concept",
+  "quote": "cold start includes image pull and install cost.",
+  "id": "cold-start",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+  "kind": "source-note",
+  "surface": "RuntimeClass",
+  "type": "Tool",
+  "quote": "Production platforms pair RuntimeClass isolation with a pre-warmed sandbox pool",
+  "id": "runtimeclass",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+  "kind": "source-note",
+  "surface": "kubernetes-sigs/agent-sandbox",
+  "type": "Tool",
+  "quote": "the pattern standardized in kubernetes-sigs/agent-sandbox",
+  "id": "kubernetes-sigs-agent-sandbox",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+  "kind": "source-note",
+  "surface": "Jonas Weber",
+  "type": "Person",
+  "quote": "Jonas Weber's 2026-12-12 post lays out how platform teams isolate AI coding agents on shared Kubernetes",
+  "id": "jonas-weber",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+  "kind": "source-note",
+  "surface": "Kubernetes",
+  "type": "Tool",
+  "quote": "platform teams isolate AI coding agents on shared Kubernetes",
+  "id": "kubernetes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+  "kind": "source-note",
+  "surface": "Firecracker",
+  "type": "Tool",
+  "quote": "Kata Containers (microVMs via Firecracker or Cloud Hypervisor)",
+  "id": "firecracker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+  "kind": "source-note",
+  "surface": "NetworkPolicy",
+  "type": "Tool",
+  "quote": "A deny-all NetworkPolicy blocks DNS and package downloads as well as private subnets",
+  "id": "networkpolicy",
+  "how": "new"
  },
  {
   "note": "notes-on-multi-turn-llm-evaluation-techniques-2026",
@@ -130965,7 +131064,7 @@
   "type": "Concept",
   "quote": "the provenance verdict sets what the answer is allowed to claim",
   "id": "provenance-verdict",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
@@ -130974,7 +131073,7 @@
   "type": "Concept",
   "quote": "Provenance verdicts, not page counts, set what an agent may claim",
   "id": "page-counts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
@@ -131001,7 +131100,7 @@
   "type": "Method",
   "quote": "The fix is a type-once, carry-the-license handoff.",
   "id": "type-once-carry-the-license-handoff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
@@ -149353,6 +149452,114 @@
   "quote": "the loop closes through observability, not a sizing chart",
   "id": "observability",
   "how": "alias"
+ },
+ {
+  "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+  "kind": "evergreen",
+  "surface": "Warm pools",
+  "type": "Concept",
+  "quote": "Warm pools buy fast startup only when image pull and hydration leave the wait path",
+  "id": "warm-pools",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+  "kind": "evergreen",
+  "surface": "image pull and hydration",
+  "type": "Concept",
+  "quote": "Warm pools buy fast startup only when image pull and hydration leave the wait path",
+  "id": "image-pull-and-hydration",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+  "kind": "evergreen",
+  "surface": "pre-warmed pool",
+  "type": "Concept",
+  "quote": "the fix is a pre-warmed pool over a RuntimeClass such as gVisor for dense fast Python/JS sandboxes or Kata microVMs for kernel-compatible builds.",
+  "id": "pre-warmed-pool",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+  "kind": "evergreen",
+  "surface": "RuntimeClass",
+  "type": "Tool",
+  "quote": "the fix is a pre-warmed pool over a RuntimeClass such as gVisor for dense fast Python/JS sandboxes or Kata microVMs for kernel-compatible builds.",
+  "id": "runtimeclass",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+  "kind": "evergreen",
+  "surface": "gVisor",
+  "type": "Tool",
+  "quote": "the fix is a pre-warmed pool over a RuntimeClass such as gVisor for dense fast Python/JS sandboxes or Kata microVMs for kernel-compatible builds.",
+  "id": "gvisor",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+  "kind": "evergreen",
+  "surface": "Kata microVM",
+  "type": "Tool",
+  "quote": "the fix is a pre-warmed pool over a RuntimeClass such as gVisor for dense fast Python/JS sandboxes or Kata microVMs for kernel-compatible builds.",
+  "id": "kata-microvm",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+  "kind": "evergreen",
+  "surface": "Cold start",
+  "type": "Concept",
+  "quote": "A cold start that re-pulls a 1.5 GB toolchain image and reinstalls packages on every turn keeps interactive coding slow no matter how clean the pool is",
+  "id": "cold-start",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+  "kind": "evergreen",
+  "surface": "pip install",
+  "type": "Method",
+  "quote": "a fresh Kata microVM cold start, a 1.5 GB Python/Node image pull and a pip install on every agent turn is what makes interactive coding sluggish",
+  "id": "pip-install",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+  "kind": "evergreen",
+  "surface": "zero-reuse",
+  "type": "Concept",
+  "quote": "Keep sandboxes zero-reuse: bind one sandbox to a single session and destroy it on exit or idle timeout.",
+  "id": "zero-reuse",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+  "kind": "evergreen",
+  "surface": "security discipline",
+  "type": "Concept",
+  "quote": "The security discipline is what keeps the pool worth its speed.",
+  "id": "security-discipline",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+  "kind": "evergreen",
+  "surface": "latency win",
+  "type": "Concept",
+  "quote": "the pool is a latency win bought with idle capacity",
+  "id": "latency-win",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+  "kind": "evergreen",
+  "surface": "idle capacity",
+  "type": "Concept",
+  "quote": "the pool is a latency win bought with idle capacity",
+  "id": "idle-capacity",
+  "how": "new"
  },
  {
   "note": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity",

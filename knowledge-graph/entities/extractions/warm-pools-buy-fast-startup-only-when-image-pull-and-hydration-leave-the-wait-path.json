@@ -1,0 +1,161 @@
+{
+ "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "610928df42eb1491",
+ "extracted_at": "2026-12-25T08:18:42-05:00",
+ "prompt_tokens": 1542,
+ "completion_tokens": 5570,
+ "reasoning_tokens": 4321,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 124.7,
+ "completion_tokens_all": 5570,
+ "entities": [
+  {
+   "name": "Warm pools",
+   "type": "Concept",
+   "quote": "Warm pools buy fast startup only when image pull and hydration leave the wait path"
+  },
+  {
+   "name": "image pull and hydration",
+   "type": "Concept",
+   "quote": "Warm pools buy fast startup only when image pull and hydration leave the wait path"
+  },
+  {
+   "name": "pre-warmed pool",
+   "type": "Concept",
+   "quote": "the fix is a pre-warmed pool over a RuntimeClass such as gVisor for dense fast Python/JS sandboxes or Kata microVMs for kernel-compatible builds."
+  },
+  {
+   "name": "RuntimeClass",
+   "type": "Tool",
+   "quote": "the fix is a pre-warmed pool over a RuntimeClass such as gVisor for dense fast Python/JS sandboxes or Kata microVMs for kernel-compatible builds."
+  },
+  {
+   "name": "gVisor",
+   "type": "Tool",
+   "quote": "the fix is a pre-warmed pool over a RuntimeClass such as gVisor for dense fast Python/JS sandboxes or Kata microVMs for kernel-compatible builds."
+  },
+  {
+   "name": "Kata microVM",
+   "type": "Tool",
+   "quote": "the fix is a pre-warmed pool over a RuntimeClass such as gVisor for dense fast Python/JS sandboxes or Kata microVMs for kernel-compatible builds."
+  },
+  {
+   "name": "Cold start",
+   "type": "Concept",
+   "quote": "A cold start that re-pulls a 1.5 GB toolchain image and reinstalls packages on every turn keeps interactive coding slow no matter how clean the pool is"
+  },
+  {
+   "name": "pip install",
+   "type": "Method",
+   "quote": "a fresh Kata microVM cold start, a 1.5 GB Python/Node image pull and a pip install on every agent turn is what makes interactive coding sluggish"
+  },
+  {
+   "name": "zero-reuse",
+   "type": "Concept",
+   "quote": "Keep sandboxes zero-reuse: bind one sandbox to a single session and destroy it on exit or idle timeout."
+  },
+  {
+   "name": "security discipline",
+   "type": "Concept",
+   "quote": "The security discipline is what keeps the pool worth its speed."
+  },
+  {
+   "name": "latency win",
+   "type": "Concept",
+   "quote": "the pool is a latency win bought with idle capacity"
+  },
+  {
+   "name": "idle capacity",
+   "type": "Concept",
+   "quote": "the pool is a latency win bought with idle capacity"
+  }
+ ],
+ "relations": [
+  {
+   "source": "pre-warmed pool",
+   "relation": "uses",
+   "target": "RuntimeClass",
+   "quote": "the fix is a pre-warmed pool over a RuntimeClass such as gVisor for dense fast Python/JS sandboxes or Kata microVMs for kernel-compatible builds.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says pre-warmed pool is over a RuntimeClass.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pre-warmed pool",
+   "relation": "uses",
+   "target": "gVisor",
+   "quote": "the fix is a pre-warmed pool over a RuntimeClass such as gVisor for dense fast Python/JS sandboxes or Kata microVMs for kernel-compatible builds.",
+   "verifier": "supported",
+   "verifier_reason": "Quote names gVisor as an example RuntimeClass for the pool.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pre-warmed pool",
+   "relation": "uses",
+   "target": "Kata microVM",
+   "quote": "the fix is a pre-warmed pool over a RuntimeClass such as gVisor for dense fast Python/JS sandboxes or Kata microVMs for kernel-compatible builds.",
+   "verifier": "supported",
+   "verifier_reason": "Quote names Kata microVMs as an example RuntimeClass for the pool.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Cold start",
+   "relation": "uses",
+   "target": "Kata microVM",
+   "quote": "a fresh Kata microVM cold start, a 1.5 GB Python/Node image pull and a pip install on every agent turn is what makes interactive coding sluggish",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes a fresh Kata microVM cold start.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "zero-reuse",
+   "relation": "part_of",
+   "target": "security discipline",
+   "quote": "The security discipline is what keeps the pool worth its speed. Keep sandboxes zero-reuse: bind one sandbox to a single session and destroy it on exit or idle timeout.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties zero-reuse sandboxes to the security discipline."
+  },
+  {
+   "source": "latency win",
+   "relation": "depends_on",
+   "target": "idle capacity",
+   "quote": "the pool is a latency win bought with idle capacity",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the latency win is bought with idle capacity."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Warm pools",
+   "relation": "depends_on",
+   "target": "image pull and hydration",
+   "quote": "Warm pools buy fast startup only when image pull and hydration leave the wait path",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but only states a condition for fast startup, not a dependency."
+  },
+  {
+   "source": "Cold start",
+   "relation": "uses",
+   "target": "pip install",
+   "quote": "a fresh Kata microVM cold start, a 1.5 GB Python/Node image pull and a pip install on every agent turn is what makes interactive coding sluggish",
+   "verifier": "co_mention",
+   "verifier_reason": "pip install is listed separately as a sluggishness cause, not used by cold start."
+  }
+ ]
+}

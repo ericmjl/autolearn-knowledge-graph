@@ -60427,6 +60427,90 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "kata": {
+   "name": "Kata",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runc": {
+   "name": "runc",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runtimeclass": {
+   "name": "RuntimeClass",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kubernetes-sigs-agent-sandbox": {
+   "name": "kubernetes-sigs/agent-sandbox",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jonas-weber": {
+   "name": "Jonas Weber",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "networkpolicy": {
+   "name": "NetworkPolicy",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "image-pull-and-hydration": {
+   "name": "image pull and hydration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-warmed-pool": {
+   "name": "pre-warmed pool",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kata-microvm": {
+   "name": "Kata microVM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pip-install": {
+   "name": "pip install",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zero-reuse": {
+   "name": "zero-reuse",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "security-discipline": {
+   "name": "security discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latency-win": {
+   "name": "latency win",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "idle-capacity": {
+   "name": "idle capacity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -92802,6 +92886,56 @@
    "string": 0.757,
    "cosine": 0.803,
    "note": "provenance-verdicts-not-page-counts-set-what-an-agent-may-claim",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RuntimeClass",
+   "b": "runtime",
+   "b_id": "runtime",
+   "string": 0.737,
+   "cosine": 0.895,
+   "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "kubernetes-sigs/agent-sandbox",
+   "b": "Kubernetes agent-sandbox project",
+   "b_id": "kubernetes-agent-sandbox-project",
+   "string": 0.787,
+   "cosine": 0.907,
+   "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pre-warmed pool",
+   "b": "warm pools",
+   "b_id": "warm-pools",
+   "string": 0.75,
+   "cosine": 0.831,
+   "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "security discipline",
+   "b": "checker discipline",
+   "b_id": "checker-discipline",
+   "string": 0.757,
+   "cosine": 0.798,
+   "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "idle capacity",
+   "b": "idle sandbox capacity",
+   "b_id": "idle-sandbox-capacity",
+   "string": 0.765,
+   "cosine": 0.799,
+   "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

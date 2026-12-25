@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 988,
+ "completion_tokens": 645,
+ "reasoning_tokens": 421,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.8,
+ "completion_tokens_all": 645,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Kubernetes",
+   "relation": "uses",
+   "target": "gVisor",
+   "verdict": "co_mention",
+   "reason": "Quote mentions gVisor on shared Kubernetes but does not assert Kubernetes uses it."
+  },
+  {
+   "id": 1,
+   "source": "Kubernetes",
+   "relation": "uses",
+   "target": "Kata",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Kata microVMs on shared Kubernetes without asserting Kubernetes uses Kata."
+  },
+  {
+   "id": 2,
+   "source": "Kata",
+   "relation": "uses",
+   "target": "Firecracker",
+   "verdict": "supported",
+   "reason": "Quote states Kata Containers are microVMs via Firecracker."
+  },
+  {
+   "id": 3,
+   "source": "gVisor",
+   "relation": "contrasts_with",
+   "target": "Kata",
+   "verdict": "co_mention",
+   "reason": "Quote says gVisor and Kata are complementary tiers, not contrasted."
+  },
+  {
+   "id": 4,
+   "source": "warm pools",
+   "relation": "uses",
+   "target": "RuntimeClass",
+   "verdict": "supported",
+   "reason": "Quote says warm pools combine RuntimeClass with a pre-warmed sandbox pool."
+  }
+ ]
+}

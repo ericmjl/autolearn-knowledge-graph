@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9493988c9722fed3",
+ "extracted_at": "2026-12-25T08:18:29-05:00",
+ "prompt_tokens": 1758,
+ "completion_tokens": 4865,
+ "reasoning_tokens": 4053,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 111.9,
+ "completion_tokens_all": 4865,
+ "entities": [
+  {
+   "name": "gVisor",
+   "type": "Tool",
+   "quote": "gVisor (runsc) gives a user-space kernel boundary, dense bin-packing and strong syscall interception for typical Python, Node or Go coding agents"
+  },
+  {
+   "name": "Kata",
+   "type": "Tool",
+   "quote": "Kata microVMs for full kernel compatibility"
+  },
+  {
+   "name": "runc",
+   "type": "Tool",
+   "quote": "Running untrusted agent code in ordinary runc pods puts arbitrary user code against a shared host Linux kernel"
+  },
+  {
+   "name": "warm pools",
+   "type": "Method",
+   "quote": "warm pools combine RuntimeClass with a clean pre-warmed sandbox pool"
+  },
+  {
+   "name": "cold start",
+   "type": "Concept",
+   "quote": "cold start includes image pull and install cost."
+  },
+  {
+   "name": "RuntimeClass",
+   "type": "Tool",
+   "quote": "Production platforms pair RuntimeClass isolation with a pre-warmed sandbox pool"
+  },
+  {
+   "name": "kubernetes-sigs/agent-sandbox",
+   "type": "Tool",
+   "quote": "the pattern standardized in kubernetes-sigs/agent-sandbox"
+  },
+  {
+   "name": "Jonas Weber",
+   "type": "Person",
+   "quote": "Jonas Weber's 2026-12-12 post lays out how platform teams isolate AI coding agents on shared Kubernetes"
+  },
+  {
+   "name": "Kubernetes",
+   "type": "Tool",
+   "quote": "platform teams isolate AI coding agents on shared Kubernetes"
+  },
+  {
+   "name": "Firecracker",
+   "type": "Tool",
+   "quote": "Kata Containers (microVMs via Firecracker or Cloud Hypervisor)"
+  },
+  {
+   "name": "NetworkPolicy",
+   "type": "Tool",
+   "quote": "A deny-all NetworkPolicy blocks DNS and package downloads as well as private subnets"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Kata",
+   "relation": "uses",
+   "target": "Firecracker",
+   "quote": "Kata Containers (microVMs via Firecracker or Cloud Hypervisor)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Kata Containers are microVMs via Firecracker.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "warm pools",
+   "relation": "uses",
+   "target": "RuntimeClass",
+   "quote": "warm pools combine RuntimeClass with a clean pre-warmed sandbox pool",
+   "verifier": "supported",
+   "verifier_reason": "Quote says warm pools combine RuntimeClass with a pre-warmed sandbox pool.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Kubernetes",
+   "relation": "uses",
+   "target": "gVisor",
+   "quote": "platform teams isolate AI coding agents on shared Kubernetes: gVisor for dense fast sandboxes",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions gVisor on shared Kubernetes but does not assert Kubernetes uses it."
+  },
+  {
+   "source": "Kubernetes",
+   "relation": "uses",
+   "target": "Kata",
+   "quote": "platform teams isolate AI coding agents on shared Kubernetes: gVisor for dense fast sandboxes, Kata microVMs for full kernel compatibility",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Kata microVMs on shared Kubernetes without asserting Kubernetes uses Kata."
+  },
+  {
+   "source": "gVisor",
+   "relation": "contrasts_with",
+   "target": "Kata",
+   "quote": "gVisor and Kata are complementary isolation tiers.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says gVisor and Kata are complementary tiers, not contrasted."
+  }
+ ]
+}

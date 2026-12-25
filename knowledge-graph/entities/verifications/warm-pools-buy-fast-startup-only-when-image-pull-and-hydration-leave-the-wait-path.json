@@ -1,0 +1,78 @@
+{
+ "note": "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1207,
+ "completion_tokens": 1691,
+ "reasoning_tokens": 1371,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.0,
+ "completion_tokens_all": 1691,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Warm pools",
+   "relation": "depends_on",
+   "target": "image pull and hydration",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but only states a condition for fast startup, not a dependency."
+  },
+  {
+   "id": 1,
+   "source": "pre-warmed pool",
+   "relation": "uses",
+   "target": "RuntimeClass",
+   "verdict": "supported",
+   "reason": "Quote says pre-warmed pool is over a RuntimeClass."
+  },
+  {
+   "id": 2,
+   "source": "pre-warmed pool",
+   "relation": "uses",
+   "target": "gVisor",
+   "verdict": "supported",
+   "reason": "Quote names gVisor as an example RuntimeClass for the pool."
+  },
+  {
+   "id": 3,
+   "source": "pre-warmed pool",
+   "relation": "uses",
+   "target": "Kata microVM",
+   "verdict": "supported",
+   "reason": "Quote names Kata microVMs as an example RuntimeClass for the pool."
+  },
+  {
+   "id": 4,
+   "source": "Cold start",
+   "relation": "uses",
+   "target": "Kata microVM",
+   "verdict": "supported",
+   "reason": "Quote describes a fresh Kata microVM cold start."
+  },
+  {
+   "id": 5,
+   "source": "Cold start",
+   "relation": "uses",
+   "target": "pip install",
+   "verdict": "co_mention",
+   "reason": "pip install is listed separately as a sluggishness cause, not used by cold start."
+  },
+  {
+   "id": 6,
+   "source": "zero-reuse",
+   "relation": "part_of",
+   "target": "security discipline",
+   "verdict": "supported",
+   "reason": "Quote ties zero-reuse sandboxes to the security discipline."
+  },
+  {
+   "id": 7,
+   "source": "latency win",
+   "relation": "depends_on",
+   "target": "idle capacity",
+   "verdict": "supported",
+   "reason": "Quote says the latency win is bought with idle capacity."
+  }
+ ]
+}
