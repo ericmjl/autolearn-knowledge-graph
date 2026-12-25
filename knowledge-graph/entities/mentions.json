@@ -11583,6 +11583,96 @@
   "how": "alias"
  },
  {
+  "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+  "kind": "evergreen",
+  "surface": "CARTA",
+  "type": "Paper",
+  "quote": "According to the CARTA source, the harness prices each tool result by the tokens saved across remaining requests against the re-fetch cost",
+  "id": "carta",
+  "how": "new"
+ },
+ {
+  "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+  "kind": "evergreen",
+  "surface": "Concur",
+  "type": "Tool",
+  "quote": "mean request throughput rises 14-32% over Concur",
+  "id": "concur",
+  "how": "new"
+ },
+ {
+  "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+  "kind": "evergreen",
+  "surface": "Qwen3.5-9B",
+  "type": "Tool",
+  "quote": "24% and 14% on Qwen3.5-9B at 10.9 and 15.7 GiB",
+  "id": "qwen3.5-4b",
+  "how": "alias"
+ },
+ {
+  "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+  "kind": "evergreen",
+  "surface": "Qwen3.5-27B",
+  "type": "Tool",
+  "quote": "32% and 17% on Qwen3.5-27B at 20.0 and 34.0 GiB",
+  "id": "qwen3.8-27b",
+  "how": "alias"
+ },
+ {
+  "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+  "kind": "evergreen",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "49 SWE-bench Verified tasks",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+  "kind": "evergreen",
+  "surface": "masking plan",
+  "type": "Method",
+  "quote": "71.7% resolve with the masking plan",
+  "id": "masking-plan",
+  "how": "new"
+ },
+ {
+  "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+  "kind": "evergreen",
+  "surface": "rolling masking",
+  "type": "Method",
+  "quote": "rolling masking leaves 71% of returning requests cold",
+  "id": "rolling-masking",
+  "how": "new"
+ },
+ {
+  "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+  "kind": "evergreen",
+  "surface": "post-compaction hit rate",
+  "type": "Metric",
+  "quote": "Gate any trigger change on the post-compaction hit rate",
+  "id": "post-compaction-hit-rate",
+  "how": "alias"
+ },
+ {
+  "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+  "kind": "evergreen",
+  "surface": "cumulative context tokens",
+  "type": "Concept",
+  "quote": "cumulative context tokens fall 36%",
+  "id": "cumulative-context-tokens",
+  "how": "new"
+ },
+ {
+  "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+  "kind": "evergreen",
+  "surface": "prefix lookup",
+  "type": "Concept",
+  "quote": "the engine applies the plan at prefix lookup only when the cached prefix ends at or before the first masked token",
+  "id": "prefix-lookup",
+  "how": "new"
+ },
+ {
   "note": "approval-decays-silently-so-change-after-approval-routes-through-admit-hold-revalidate",
   "kind": "evergreen",
   "surface": "material change",
@@ -25593,7 +25683,7 @@
   "type": "Concept",
   "quote": "Evidence saturation, not verbal agreement, ends a multi-agent debate",
   "id": "evidence-saturation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
@@ -25602,7 +25692,7 @@
   "type": "Concept",
   "quote": "Evidence saturation, not verbal agreement, ends a multi-agent debate",
   "id": "verbal-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
@@ -25620,7 +25710,7 @@
   "type": "Method",
   "quote": "multi-agent debate underperforms single-agent chain-of-thought reasoning",
   "id": "single-agent-chain-of-thought-reasoning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
@@ -25629,7 +25719,7 @@
   "type": "Method",
   "quote": "Isolation-Triggered Steering fires only when an agent changes its answer to diverge from the contextual majority",
   "id": "isolation-triggered-steering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
@@ -25638,7 +25728,7 @@
   "type": "Method",
   "quote": "In the Dissent source, that adjudication gains a process: each agent must ground its argument in evidence and the agents it cites",
   "id": "dissent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
@@ -25647,7 +25737,7 @@
   "type": "Dataset",
   "quote": "Dissent reaches 72.98 on CSQA against a fixed-round baseline of 65.78",
   "id": "csqa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
@@ -25656,7 +25746,7 @@
   "type": "Dataset",
   "quote": "and 24.40 on LIAR-Raw against 20.60",
   "id": "liar-raw",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
@@ -25665,7 +25755,7 @@
   "type": "Concept",
   "quote": "Dissent reaches 72.98 on CSQA against a fixed-round baseline of 65.78",
   "id": "fixed-round-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
@@ -57375,6 +57465,60 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+  "kind": "source-note",
+  "surface": "CARTA",
+  "type": "Method",
+  "quote": "CARTA coordinates session admission, context compaction, and cache eviction for memory-constrained LLM agent serving on vLLM.",
+  "id": "carta",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+  "kind": "source-note",
+  "surface": "vLLM",
+  "type": "Tool",
+  "quote": "CARTA coordinates session admission, context compaction, and cache eviction for memory-constrained LLM agent serving on vLLM.",
+  "id": "vllm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+  "kind": "source-note",
+  "surface": "Concur",
+  "type": "Tool",
+  "quote": "CARTA improves throughput 14-32% over Concur on the same engine.",
+  "id": "concur",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+  "kind": "source-note",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "In a model-in-the-loop study of 106 continuations from 49 SWE-bench Verified tasks, CARTA's re-fetch-aware masking resolves 71.7% of tasks versus 72.6% without compaction (a -0.9 percentage point difference), using 36% fewer cumulative context tokens.",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+  "kind": "source-note",
+  "surface": "throughput",
+  "type": "Metric",
+  "quote": "CARTA improves throughput 14-32% over Concur on the same engine.",
+  "id": "throughput",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+  "kind": "source-note",
+  "surface": "cumulative context tokens",
+  "type": "Concept",
+  "quote": "In a model-in-the-loop study of 106 continuations from 49 SWE-bench Verified tasks, CARTA's re-fetch-aware masking resolves 71.7% of tasks versus 72.6% without compaction (a -0.9 percentage point difference), using 36% fewer cumulative context tokens.",
+  "id": "cumulative-context-tokens",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
   "kind": "source-note",
   "surface": "livenerf",
@@ -64617,7 +64761,7 @@
   "type": "Method",
   "quote": "Evidence Citation Augmentation grounds arguments and traces hallucination propagation.",
   "id": "evidence-citation-augmentation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
@@ -64626,7 +64770,7 @@
   "type": "Method",
   "quote": "Isolation-triggered self-steering injects an activation vector only when an agent diverges from the contextual majority.",
   "id": "isolation-triggered-steering",
-  "how": "auto-merge string=0.92 cos=0.92"
+  "how": "alias"
  },
  {
   "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
@@ -64635,7 +64779,7 @@
   "type": "Tool",
   "quote": "ECA evidence is encoded with a frozen OPT-2.7B model",
   "id": "opt-2.7b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
@@ -64707,7 +64851,7 @@
   "type": "Concept",
   "quote": "Dissent beats conventional termination methods with at most 25 self-steering examples.",
   "id": "conventional-termination-methods",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",

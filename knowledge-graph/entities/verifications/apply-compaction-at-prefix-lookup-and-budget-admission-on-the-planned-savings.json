@@ -1,0 +1,46 @@
+{
+ "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1135,
+ "completion_tokens": 1032,
+ "reasoning_tokens": 852,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.7,
+ "completion_tokens_all": 1032,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen3.5-9B",
+   "relation": "improves_on",
+   "target": "Concur",
+   "verdict": "supported",
+   "reason": "Quote states Qwen3.5-9B throughput rises 24%/14% over Concur."
+  },
+  {
+   "id": 1,
+   "source": "Qwen3.5-27B",
+   "relation": "improves_on",
+   "target": "Concur",
+   "verdict": "supported",
+   "reason": "Quote states Qwen3.5-27B throughput rises 32%/17% over Concur."
+  },
+  {
+   "id": 2,
+   "source": "masking plan",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Quote tests masking plan across SWE-bench Verified tasks."
+  },
+  {
+   "id": 3,
+   "source": "masking plan",
+   "relation": "measured_by",
+   "target": "cumulative context tokens",
+   "verdict": "supported",
+   "reason": "Quote reports cumulative context tokens fall 36% with masking plan."
+  }
+ ]
+}

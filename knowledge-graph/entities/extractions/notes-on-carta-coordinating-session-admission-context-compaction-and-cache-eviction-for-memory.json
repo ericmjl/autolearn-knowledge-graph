@@ -1,0 +1,106 @@
+{
+ "note": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "29834e251f6b6324",
+ "extracted_at": "2026-12-25T12:22:24-05:00",
+ "prompt_tokens": 1806,
+ "completion_tokens": 3162,
+ "reasoning_tokens": 2312,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 233.5,
+ "completion_tokens_all": 15162,
+ "entities": [
+  {
+   "name": "CARTA",
+   "type": "Method",
+   "quote": "CARTA coordinates session admission, context compaction, and cache eviction for memory-constrained LLM agent serving on vLLM."
+  },
+  {
+   "name": "vLLM",
+   "type": "Tool",
+   "quote": "CARTA coordinates session admission, context compaction, and cache eviction for memory-constrained LLM agent serving on vLLM."
+  },
+  {
+   "name": "Concur",
+   "type": "Tool",
+   "quote": "CARTA improves throughput 14-32% over Concur on the same engine."
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "In a model-in-the-loop study of 106 continuations from 49 SWE-bench Verified tasks, CARTA's re-fetch-aware masking resolves 71.7% of tasks versus 72.6% without compaction (a -0.9 percentage point difference), using 36% fewer cumulative context tokens."
+  },
+  {
+   "name": "throughput",
+   "type": "Metric",
+   "quote": "CARTA improves throughput 14-32% over Concur on the same engine."
+  },
+  {
+   "name": "cumulative context tokens",
+   "type": "Concept",
+   "quote": "In a model-in-the-loop study of 106 continuations from 49 SWE-bench Verified tasks, CARTA's re-fetch-aware masking resolves 71.7% of tasks versus 72.6% without compaction (a -0.9 percentage point difference), using 36% fewer cumulative context tokens."
+  }
+ ],
+ "relations": [
+  {
+   "source": "CARTA",
+   "relation": "uses",
+   "target": "vLLM",
+   "quote": "CARTA coordinates session admission, context compaction, and cache eviction for memory-constrained LLM agent serving on vLLM.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CARTA serves memory-constrained LLM agent serving on vLLM.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CARTA",
+   "relation": "improves_on",
+   "target": "Concur",
+   "quote": "CARTA improves throughput 14-32% over Concur on the same engine.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says CARTA improves throughput over Concur."
+  },
+  {
+   "source": "CARTA",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "In a model-in-the-loop study of 106 continuations from 49 SWE-bench Verified tasks, CARTA's re-fetch-aware masking resolves 71.7% of tasks versus 72.6% without compaction (a -0.9 percentage point difference), using 36% fewer cumulative context tokens.",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes CARTA tested on 49 SWE-bench Verified tasks."
+  },
+  {
+   "source": "CARTA",
+   "relation": "measured_by",
+   "target": "throughput",
+   "quote": "CARTA improves throughput 14-32% over Concur on the same engine.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CARTA improving throughput versus Concur."
+  },
+  {
+   "source": "CARTA",
+   "relation": "measured_by",
+   "target": "cumulative context tokens",
+   "quote": "In a model-in-the-loop study of 106 continuations from 49 SWE-bench Verified tasks, CARTA's re-fetch-aware masking resolves 71.7% of tasks versus 72.6% without compaction (a -0.9 percentage point difference), using 36% fewer cumulative context tokens.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CARTA using 36% fewer cumulative context tokens."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "cumulative context tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,114 @@
+{
+ "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "c41a264c77f9d179",
+ "extracted_at": "2026-12-25T12:25:17-05:00",
+ "seconds": 403.6,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 4606,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "CARTA",
+   "type": "Paper",
+   "quote": "According to the CARTA source, the harness prices each tool result by the tokens saved across remaining requests against the re-fetch cost"
+  },
+  {
+   "name": "Concur",
+   "type": "Tool",
+   "quote": "mean request throughput rises 14-32% over Concur"
+  },
+  {
+   "name": "Qwen3.5-9B",
+   "type": "Tool",
+   "quote": "24% and 14% on Qwen3.5-9B at 10.9 and 15.7 GiB"
+  },
+  {
+   "name": "Qwen3.5-27B",
+   "type": "Tool",
+   "quote": "32% and 17% on Qwen3.5-27B at 20.0 and 34.0 GiB"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "49 SWE-bench Verified tasks"
+  },
+  {
+   "name": "masking plan",
+   "type": "Method",
+   "quote": "71.7% resolve with the masking plan"
+  },
+  {
+   "name": "rolling masking",
+   "type": "Method",
+   "quote": "rolling masking leaves 71% of returning requests cold"
+  },
+  {
+   "name": "post-compaction hit rate",
+   "type": "Metric",
+   "quote": "Gate any trigger change on the post-compaction hit rate"
+  },
+  {
+   "name": "cumulative context tokens",
+   "type": "Concept",
+   "quote": "cumulative context tokens fall 36%"
+  },
+  {
+   "name": "prefix lookup",
+   "type": "Concept",
+   "quote": "the engine applies the plan at prefix lookup only when the cached prefix ends at or before the first masked token"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qwen3.5-9B",
+   "relation": "improves_on",
+   "target": "Concur",
+   "quote": "mean request throughput rises 14-32% over Concur (24% and 14% on Qwen3.5-9B at 10.9 and 15.7 GiB, 32% and 17% on Qwen3.5-27B at 20.0 and 34.0 GiB)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Qwen3.5-9B throughput rises 24%/14% over Concur."
+  },
+  {
+   "source": "Qwen3.5-27B",
+   "relation": "improves_on",
+   "target": "Concur",
+   "quote": "mean request throughput rises 14-32% over Concur (24% and 14% on Qwen3.5-9B at 10.9 and 15.7 GiB, 32% and 17% on Qwen3.5-27B at 20.0 and 34.0 GiB)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Qwen3.5-27B throughput rises 32%/17% over Concur."
+  },
+  {
+   "source": "masking plan",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "Across 106 continuations from 49 SWE-bench Verified tasks, 71.7% resolve with the masking plan against 72.6% without compaction",
+   "verifier": "supported",
+   "verifier_reason": "Quote tests masking plan across SWE-bench Verified tasks."
+  },
+  {
+   "source": "masking plan",
+   "relation": "measured_by",
+   "target": "cumulative context tokens",
+   "quote": "Across 106 continuations from 49 SWE-bench Verified tasks, 71.7% resolve with the masking plan against 72.6% without compaction (a 0.9-point drop) while cumulative context tokens fall 36%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports cumulative context tokens fall 36% with masking plan."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "cumulative context tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

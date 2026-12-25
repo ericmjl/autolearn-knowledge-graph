@@ -60677,6 +60677,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "carta": {
+   "name": "CARTA",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "concur": {
+   "name": "Concur",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "masking-plan": {
+   "name": "masking plan",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rolling-masking": {
+   "name": "rolling masking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cumulative-context-tokens": {
+   "name": "cumulative context tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prefix-lookup": {
+   "name": "prefix lookup",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vllm": {
+   "name": "vLLM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "throughput": {
+   "name": "throughput",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -93222,6 +93270,36 @@
    "string": 0.824,
    "cosine": 0.895,
    "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rolling masking",
+   "b": "rolling baseline",
+   "b_id": "rolling-baseline",
+   "string": 0.774,
+   "cosine": 0.746,
+   "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cumulative context tokens",
+   "b": "cumulative input tokens",
+   "b_id": "cumulative-input-tokens",
+   "string": 0.826,
+   "cosine": 0.883,
+   "note": "apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "vLLM",
+   "b": "LLM",
+   "b_id": "llm",
+   "string": 0.857,
+   "cosine": 0.848,
+   "note": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

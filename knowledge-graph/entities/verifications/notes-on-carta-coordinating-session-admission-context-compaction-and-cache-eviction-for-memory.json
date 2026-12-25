@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1115,
+ "completion_tokens": 644,
+ "reasoning_tokens": 446,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.1,
+ "completion_tokens_all": 644,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CARTA",
+   "relation": "uses",
+   "target": "vLLM",
+   "verdict": "supported",
+   "reason": "Quote says CARTA serves memory-constrained LLM agent serving on vLLM."
+  },
+  {
+   "id": 1,
+   "source": "CARTA",
+   "relation": "improves_on",
+   "target": "Concur",
+   "verdict": "supported",
+   "reason": "Quote explicitly says CARTA improves throughput over Concur."
+  },
+  {
+   "id": 2,
+   "source": "CARTA",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Quote describes CARTA tested on 49 SWE-bench Verified tasks."
+  },
+  {
+   "id": 3,
+   "source": "CARTA",
+   "relation": "measured_by",
+   "target": "throughput",
+   "verdict": "supported",
+   "reason": "Quote reports CARTA improving throughput versus Concur."
+  },
+  {
+   "id": 4,
+   "source": "CARTA",
+   "relation": "measured_by",
+   "target": "cumulative context tokens",
+   "verdict": "supported",
+   "reason": "Quote reports CARTA using 36% fewer cumulative context tokens."
+  }
+ ]
+}
