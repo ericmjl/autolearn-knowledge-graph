@@ -43297,6 +43297,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score.md"
+    },
+    {
+      "id": "raw-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+      "type": "RawArticle",
+      "label": "TMAS: Scaling Test-Time Compute via Multi-Agent Synergy",
+      "title": "TMAS: Scaling Test-Time Compute via Multi-Agent Synergy",
+      "url": "https://arxiv.org/html/2605.10344",
+      "hash_sha256": "42fc5382aef2065f",
+      "fetched_at": "2026-12-25T09:01:55Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/tmas-scaling-test-time-compute-via-multi-agent-synergy.md",
+      "created_at": "2026-12-25T09:13:50Z"
+    },
+    {
+      "id": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+      "type": "SourceNote",
+      "label": "Notes on: TMAS: Scaling Test-Time Compute via Multi-Agent Synergy",
+      "title": "Notes on: TMAS: Scaling Test-Time Compute via Multi-Agent Synergy",
+      "raw": "tmas-scaling-test-time-compute-via-multi-agent-synergy",
+      "url": "https://arxiv.org/html/2605.10344",
+      "created_at": "2026-12-25T09:02:42Z",
+      "updated_at": "2026-12-25T09:02:42Z",
+      "path": "source-notes/notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy.md"
+    },
+    {
+      "id": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+      "type": "EvergreenNote",
+      "label": "Coordinated memory across agents, not sample count, scales test-time compute",
+      "title": "Coordinated memory across agents, not sample count, scales test-time compute",
+      "slug": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+      "inputs": [
+        "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+        "rollout-model-diversity-beats-deeper-search-in-one-tree"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2605.10344",
+        "https://arxiv.org/html/2506.12928v1",
+        "https://arxiv.org/html/2412.09078v5",
+        "https://arxiv.org/abs/2201.11903",
+        "https://arxiv.org/abs/2305.10601"
+      ],
+      "created_at": "2026-12-25T09:10:12Z",
+      "updated_at": "2026-12-25T09:10:12Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/coordinated-memory-across-agents-not-sample-count-scales-test-time-compute.md"
     }
   ],
   "edges": [
@@ -66305,6 +66353,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -69658,6 +69713,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents",
       "target": "raw-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+      "target": "raw-tmas-scaling-test-time-compute-via-multi-agent-synergy"
     },
     {
       "type": "SUMMARIZES",
@@ -73091,6 +73151,16 @@
       "target": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal",
       "why": "Note A builds on the focused-vs-full gap metric from Note B by adding a multi-turn mechanism (conversational inertia) and new interventions.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+      "target": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "coordinated-memory-across-agents-not-sample-count-scales-test-time-compute",
+      "target": "rollout-model-diversity-beats-deeper-search-in-one-tree"
     },
     {
       "type": "SYNTHESIZES",
@@ -80154,7 +80224,14 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers",
+      "source": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
+      "target": "independent-verification",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy",
       "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true

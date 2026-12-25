@@ -108,6 +108,7 @@
 - [[notes-on-multi-agent-llm-failure-modes-and-how-to-contain-error-propagation-latenteval|Multi-agent LLM failure modes, and how to contain error propagation | LatentEval]]
 - [[notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in|Trajectory Guard -- A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI]]
 - [[notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e|AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents]]
+- [[notes-on-tmas-scaling-test-time-compute-via-multi-agent-synergy|TMAS: Scaling Test-Time Compute via Multi-Agent Synergy]]
 
 ## Notes
 
@@ -179,6 +180,7 @@
 - [[a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps|A fixed canary with a pinned cross-provider judge isolates silent provider swaps]]
 - [[a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend|A shared ceiling leaks unless each sub-agent thread tracks its own spend]]
 - [[debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent|Debate separates ambiguity from misinformation only when the panel is independent]]
+- [[coordinated-memory-across-agents-not-sample-count-scales-test-time-compute|Coordinated memory across agents, not sample count, scales test-time compute]]
 
 ## Open questions
 
