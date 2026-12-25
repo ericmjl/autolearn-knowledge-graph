@@ -1882,6 +1882,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps": {
+  "title": "From Production Traces to Eval Datasets: A Weekly Failure-Mining Loop for LLM Apps",
+  "url": "https://joinloop.co.in/blog/production-traces-to-eval-dataset-failure-mining",
+  "authors": "",
+  "publication": "Joinloop",
+  "date": "2024-09-01"
+ },
  "frontier-risk-report-february-to-march-2026": {
   "title": "Frontier Risk Report (February to March 2026)",
   "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
