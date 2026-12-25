@@ -43727,6 +43727,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings.md"
+    },
+    {
+      "id": "raw-multi-llm-systems-exhibit-robust-semantic-collapse",
+      "type": "RawArticle",
+      "label": "Multi-LLM Systems Exhibit Robust Semantic Collapse",
+      "title": "Multi-LLM Systems Exhibit Robust Semantic Collapse",
+      "url": "https://arxiv.org/abs/2605.17193",
+      "hash_sha256": "f024d68f995816de",
+      "fetched_at": "2026-12-25T18:04:04Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/multi-llm-systems-exhibit-robust-semantic-collapse.md",
+      "created_at": "2026-12-25T18:16:18Z"
+    },
+    {
+      "id": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+      "type": "SourceNote",
+      "label": "Notes on: Multi-LLM Systems Exhibit Robust Semantic Collapse",
+      "title": "Notes on: Multi-LLM Systems Exhibit Robust Semantic Collapse",
+      "raw": "multi-llm-systems-exhibit-robust-semantic-collapse",
+      "url": "https://arxiv.org/abs/2605.17193",
+      "created_at": "2026-12-25T18:04:35Z",
+      "updated_at": "2026-12-25T18:04:35Z",
+      "path": "source-notes/notes-on-multi-llm-systems-exhibit-robust-semantic-collapse.md"
+    },
+    {
+      "id": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+      "type": "EvergreenNote",
+      "label": "Early diversity monitoring trips before aggregates move, but restoration cannot be relied on",
+      "title": "Early diversity monitoring trips before aggregates move, but restoration cannot be relied on",
+      "slug": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+      "inputs": [
+        "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+        "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2605.17193",
+        "https://gist.github.com/robertdcurrier/c81485c0576ec0183c81746f3555f61d",
+        "https://arxiv.org/abs/2604.18005v2?ref=mail.cyberneticforests.com",
+        "https://preneurial.works/research/sentinel.html",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-25T18:12:41Z",
+      "updated_at": "2026-12-25T18:12:41Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied.md"
     }
   ],
   "edges": [
@@ -66882,6 +66931,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -69295,6 +69358,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy",
       "target": "raw-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse",
+      "target": "raw-multi-llm-systems-exhibit-robust-semantic-collapse"
     },
     {
       "type": "SUMMARIZES",
@@ -74346,6 +74414,16 @@
       "type": "SYNTHESIZES",
       "source": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
       "target": "test-scopes-mirror-eval-layers"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+      "target": "notes-on-multi-llm-systems-exhibit-robust-semantic-collapse"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied",
+      "target": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move"
     },
     {
       "type": "SYNTHESIZES",
@@ -80863,20 +80941,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
-      "target": "context-compaction",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
-      "target": "tool-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

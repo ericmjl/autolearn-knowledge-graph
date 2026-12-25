@@ -43,6 +43,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-the-marathon-of-scientific-reasoning-robustness-of-scientific-agents-to-perturbations-in|The Marathon of Scientific Reasoning: Robustness of Scientific Agents to Perturbations in Multi-Turn Interactions]]
 - [[notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use|Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use]]
 - [[notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates|Evidently AI Data Drift Checks: Thresholds and CI Gates]]
+- [[notes-on-multi-llm-systems-exhibit-robust-semantic-collapse|Multi-LLM Systems Exhibit Robust Semantic Collapse]]
 
 ## Notes
 
@@ -70,6 +71,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents|Evidence trails, not single-sentence verdicts, catch deceptive agents]]
 - [[multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers|Multi-turn tasks hide a silent reliability gap behind clean answers]]
 - [[reference-dataset-size-sets-the-drift-metric-and-the-threshold|Reference dataset size sets the drift metric and the threshold]]
+- [[early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied|Early diversity monitoring trips before aggregates move, but restoration cannot be relied on]]
 
 ## Open questions
 

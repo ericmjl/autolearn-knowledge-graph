@@ -204,6 +204,7 @@
 - [[notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start|Multi-Tenant AI Agent Sandboxing on Kubernetes: gVisor, Kata, Warm Pools and Cold-Start Latency]]
 - [[notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents|From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents]]
 - [[notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates|Evidently AI Data Drift Checks: Thresholds and CI Gates]]
+- [[notes-on-multi-llm-systems-exhibit-robust-semantic-collapse|Multi-LLM Systems Exhibit Robust Semantic Collapse]]
 
 ## Notes
 

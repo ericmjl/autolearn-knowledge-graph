@@ -183,6 +183,7 @@
 - [[a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend|A shared ceiling leaks unless each sub-agent thread tracks its own spend]]
 - [[debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent|Debate separates ambiguity from misinformation only when the panel is independent]]
 - [[coordinated-memory-across-agents-not-sample-count-scales-test-time-compute|Coordinated memory across agents, not sample count, scales test-time compute]]
+- [[early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied|Early diversity monitoring trips before aggregates move, but restoration cannot be relied on]]
 
 ## Open questions
 
