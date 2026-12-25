@@ -361,6 +361,7 @@
 - [[notes-on-monitoring-a-bedrock-pilot-in-production|Monitoring a Bedrock Pilot in Production]]
 - [[notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold|Detecting silent model drift with recorded baselines… — Rightshold]]
 - [[notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm|From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents]]
+- [[notes-on-verify-what-agents-produce|Verify what agents produce]]
 
 ## Notes
 
@@ -748,6 +749,7 @@
 - [[cross-configuration-agreement-exposes-brittle-faithfulness-judges|Cross-configuration agreement exposes brittle faithfulness judges]]
 - [[a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see|A sealed recorded baseline catches the drift a flat score cannot see]]
 - [[an-agent-asserted-citation-is-the-weakest-provenance-edge|An agent-asserted citation is the weakest provenance edge]]
+- [[layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run|Layered artifact checks, not the loop's green exit, verify an agent run]]
 
 ## Open questions
 
