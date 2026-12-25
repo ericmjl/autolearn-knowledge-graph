@@ -1,0 +1,126 @@
+{
+ "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6c24bef7e414e50c",
+ "extracted_at": "2026-12-25T06:20:54-05:00",
+ "prompt_tokens": 1689,
+ "completion_tokens": 4632,
+ "reasoning_tokens": 3728,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.5,
+ "completion_tokens_all": 4632,
+ "entities": [
+  {
+   "name": "token canary",
+   "type": "Method",
+   "quote": "A token canary catches silent model change before accuracy does"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Dropping to low effort lost 8.3 +/- 4.5 accuracy points"
+  },
+  {
+   "name": "output token count per sample",
+   "type": "Metric",
+   "quote": "treats the output token count per sample as the leading indicator"
+  },
+  {
+   "name": "Claude Opus 5.5",
+   "type": "Tool",
+   "quote": "reruns it once a day for 30 days against Claude Opus 5.5"
+  },
+  {
+   "name": "Opus 5",
+   "type": "Tool",
+   "quote": "a same-family swap (Opus 5 in for Opus 5.5)"
+  },
+  {
+   "name": "GPQA Diamond",
+   "type": "Dataset",
+   "quote": "A screen of 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026"
+  },
+  {
+   "name": "MMLU-Pro",
+   "type": "Dataset",
+   "quote": "A screen of 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026"
+  },
+  {
+   "name": "AIME 2025 to 2026",
+   "type": "Dataset",
+   "quote": "A screen of 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026"
+  },
+  {
+   "name": "livenerf",
+   "type": "Person",
+   "quote": "livenerf holds a frozen 90-item panel"
+  },
+  {
+   "name": "frozen 90-item panel",
+   "type": "Concept",
+   "quote": "livenerf holds a frozen 90-item panel"
+  },
+  {
+   "name": "raw transcripts",
+   "type": "Concept",
+   "quote": "Logged raw transcripts matter more than any threshold"
+  },
+  {
+   "name": "Catching a silent model change with a canary probe in your harness",
+   "type": "Paper",
+   "quote": "Catching a silent model change with a canary probe in your harness, Blog, SygentAI"
+  }
+ ],
+ "relations": [
+  {
+   "source": "token canary",
+   "relation": "contrasts_with",
+   "target": "accuracy",
+   "quote": "A token canary catches silent model change before accuracy does",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets token canary against accuracy (catches before accuracy does)."
+  },
+  {
+   "source": "livenerf",
+   "relation": "uses",
+   "target": "Claude Opus 5.5",
+   "quote": "livenerf holds a frozen 90-item panel, a pinned CLI version, and a frozen prompt, reruns it once a day for 30 days against Claude Opus 5.5",
+   "verifier": "supported",
+   "verifier_reason": "livenerf reruns its panel against Claude Opus 5.5, i.e. runs/uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Opus 5",
+    "relation": "contrasts_with",
+    "target": "Claude Opus 5.5",
+    "quote": "a same-family swap (Opus 5 in for Opus 5.5) came out -3.8 +/- 6.3 points of accuracy and -23 percent tokens"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "livenerf",
+   "relation": "uses",
+   "target": "frozen 90-item panel",
+   "quote": "livenerf holds a frozen 90-item panel",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only says livenerf holds the panel, not that it actively uses it."
+  }
+ ]
+}

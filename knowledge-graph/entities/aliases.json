@@ -60306,6 +60306,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "token-canary": {
+   "name": "token canary",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-token-count-per-sample": {
+   "name": "output token count per sample",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aime-2025-to-2026": {
+   "name": "AIME 2025 to 2026",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "livenerf": {
+   "name": "livenerf",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-90-item-panel": {
+   "name": "frozen 90-item panel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "catching-a-silent-model-change-with-a-canary-probe-in-your-harness": {
+   "name": "Catching a silent model change with a canary probe in your harness",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aime-2025": {
+   "name": "AIME 2025",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paired-per-item-score-difference": {
+   "name": "paired per-item score difference",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canary-probe": {
+   "name": "canary probe",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -92631,6 +92685,26 @@
    "string": 0.75,
    "cosine": 0.817,
    "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "output token count per sample",
+   "b": "Output token count",
+   "b_id": "output-token-count",
+   "string": 0.766,
+   "cosine": 0.921,
+   "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "canary probe",
+   "b": "canary prompts",
+   "b_id": "canary-prompts",
+   "string": 0.8,
+   "cosine": 0.72,
+   "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,38 @@
+{
+ "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 940,
+ "completion_tokens": 984,
+ "reasoning_tokens": 841,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 39.6,
+ "completion_tokens_all": 984,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "token canary",
+   "relation": "contrasts_with",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote sets token canary against accuracy (catches before accuracy does)."
+  },
+  {
+   "id": 1,
+   "source": "livenerf",
+   "relation": "uses",
+   "target": "Claude Opus 5.5",
+   "verdict": "supported",
+   "reason": "livenerf reruns its panel against Claude Opus 5.5, i.e. runs/uses it."
+  },
+  {
+   "id": 2,
+   "source": "livenerf",
+   "relation": "uses",
+   "target": "frozen 90-item panel",
+   "verdict": "co_mention",
+   "reason": "Quote only says livenerf holds the panel, not that it actively uses it."
+  }
+ ]
+}

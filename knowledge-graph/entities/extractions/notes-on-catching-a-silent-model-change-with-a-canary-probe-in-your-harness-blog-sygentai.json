@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "eba6cd4875476161",
+ "extracted_at": "2026-12-25T06:21:34-05:00",
+ "prompt_tokens": 1891,
+ "completion_tokens": 6392,
+ "reasoning_tokens": 5386,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 160.5,
+ "completion_tokens_all": 6392,
+ "entities": [
+  {
+   "name": "livenerf",
+   "type": "Dataset",
+   "quote": "The livenerf series runs a frozen 90-sample probe against Claude Opus 5.5 once a day for 30 days."
+  },
+  {
+   "name": "Opus 5.5",
+   "type": "Tool",
+   "quote": "Opus 5.5 got about 93 percent right on the first try"
+  },
+  {
+   "name": "Opus 5",
+   "type": "Tool",
+   "quote": "Swapping Opus 5 in for Opus 5.5 was not distinguishable at 99 percent confidence"
+  },
+  {
+   "name": "GPQA Diamond",
+   "type": "Dataset",
+   "quote": "The project screened 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026 (four samples each)"
+  },
+  {
+   "name": "MMLU-Pro",
+   "type": "Dataset",
+   "quote": "The project screened 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026 (four samples each)"
+  },
+  {
+   "name": "AIME 2025",
+   "type": "Dataset",
+   "quote": "The project screened 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026 (four samples each)"
+  },
+  {
+   "name": "paired per-item score difference",
+   "type": "Metric",
+   "quote": "The paired per-item score difference against baseline is the primary metric."
+  },
+  {
+   "name": "output token count",
+   "type": "Metric",
+   "quote": "Output token count per sample is the secondary metric and the leading indicator."
+  },
+  {
+   "name": "canary probe",
+   "type": "Method",
+   "quote": "The article then maps the pattern onto an own-harness canary probe"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "the v0 series runs on a Claude Max subscription through headless Claude Code (claude -p) with no API key."
+  }
+ ],
+ "relations": [
+  {
+   "source": "livenerf",
+   "relation": "uses",
+   "target": "Opus 5.5",
+   "quote": "The livenerf series runs a frozen 90-sample probe against Claude Opus 5.5 once a day for 30 days.",
+   "verifier": "supported",
+   "verifier_reason": "livenerf runs a probe against Claude Opus 5.5.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Opus 5",
+   "relation": "contrasts_with",
+   "target": "Opus 5.5",
+   "quote": "Swapping Opus 5 in for Opus 5.5 was not distinguishable at 99 percent confidence",
+   "verifier": "supported",
+   "verifier_reason": "Opus 5 is swapped in for Opus 5.5 as alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Opus 5.5",
+   "relation": "evaluated_on",
+   "target": "GPQA Diamond",
+   "quote": "The project screened 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026 (four samples each); Opus 5.5 got about 93 percent right on the first try",
+   "verifier": "co_mention",
+   "verifier_reason": "GPQA Diamond questions are mentioned, but 93% is not tied to it specifically."
+  },
+  {
+   "source": "Opus 5.5",
+   "relation": "evaluated_on",
+   "target": "MMLU-Pro",
+   "quote": "The project screened 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026 (four samples each); Opus 5.5 got about 93 percent right on the first try",
+   "verifier": "co_mention",
+   "verifier_reason": "MMLU-Pro is mentioned among screened questions; no specific Opus 5.5 result is tied to it."
+  },
+  {
+   "source": "Opus 5.5",
+   "relation": "evaluated_on",
+   "target": "AIME 2025",
+   "quote": "The project screened 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026 (four samples each); Opus 5.5 got about 93 percent right on the first try",
+   "verifier": "co_mention",
+   "verifier_reason": "AIME 2025 is mentioned among screened questions; no specific Opus 5.5 result is tied to it."
+  }
+ ]
+}

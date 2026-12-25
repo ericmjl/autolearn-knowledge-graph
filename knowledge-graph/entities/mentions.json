@@ -6138,6 +6138,114 @@
   "how": "alias"
  },
  {
+  "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+  "kind": "evergreen",
+  "surface": "token canary",
+  "type": "Method",
+  "quote": "A token canary catches silent model change before accuracy does",
+  "id": "token-canary",
+  "how": "new"
+ },
+ {
+  "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Dropping to low effort lost 8.3 +/- 4.5 accuracy points",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+  "kind": "evergreen",
+  "surface": "output token count per sample",
+  "type": "Metric",
+  "quote": "treats the output token count per sample as the leading indicator",
+  "id": "output-token-count-per-sample",
+  "how": "new"
+ },
+ {
+  "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+  "kind": "evergreen",
+  "surface": "Claude Opus 5.5",
+  "type": "Tool",
+  "quote": "reruns it once a day for 30 days against Claude Opus 5.5",
+  "id": "claude-opus-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+  "kind": "evergreen",
+  "surface": "Opus 5",
+  "type": "Tool",
+  "quote": "a same-family swap (Opus 5 in for Opus 5.5)",
+  "id": "opus-5",
+  "how": "alias"
+ },
+ {
+  "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+  "kind": "evergreen",
+  "surface": "GPQA Diamond",
+  "type": "Dataset",
+  "quote": "A screen of 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026",
+  "id": "gpqa-diamond",
+  "how": "alias"
+ },
+ {
+  "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+  "kind": "evergreen",
+  "surface": "MMLU-Pro",
+  "type": "Dataset",
+  "quote": "A screen of 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026",
+  "id": "mmlu-pro",
+  "how": "alias"
+ },
+ {
+  "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+  "kind": "evergreen",
+  "surface": "AIME 2025 to 2026",
+  "type": "Dataset",
+  "quote": "A screen of 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026",
+  "id": "aime-2025-to-2026",
+  "how": "new"
+ },
+ {
+  "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+  "kind": "evergreen",
+  "surface": "livenerf",
+  "type": "Person",
+  "quote": "livenerf holds a frozen 90-item panel",
+  "id": "livenerf",
+  "how": "new"
+ },
+ {
+  "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+  "kind": "evergreen",
+  "surface": "frozen 90-item panel",
+  "type": "Concept",
+  "quote": "livenerf holds a frozen 90-item panel",
+  "id": "frozen-90-item-panel",
+  "how": "new"
+ },
+ {
+  "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+  "kind": "evergreen",
+  "surface": "raw transcripts",
+  "type": "Concept",
+  "quote": "Logged raw transcripts matter more than any threshold",
+  "id": "raw-transcripts",
+  "how": "alias"
+ },
+ {
+  "note": "a-token-canary-catches-silent-model-change-before-accuracy-does",
+  "kind": "evergreen",
+  "surface": "Catching a silent model change with a canary probe in your harness",
+  "type": "Paper",
+  "quote": "Catching a silent model change with a canary probe in your harness, Blog, SygentAI",
+  "id": "catching-a-silent-model-change-with-a-canary-probe-in-your-harness",
+  "how": "new"
+ },
+ {
   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
   "kind": "evergreen",
   "surface": "trial-level canary",
@@ -57168,6 +57276,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+  "kind": "source-note",
+  "surface": "livenerf",
+  "type": "Dataset",
+  "quote": "The livenerf series runs a frozen 90-sample probe against Claude Opus 5.5 once a day for 30 days.",
+  "id": "livenerf",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+  "kind": "source-note",
+  "surface": "Opus 5.5",
+  "type": "Tool",
+  "quote": "Opus 5.5 got about 93 percent right on the first try",
+  "id": "opus-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+  "kind": "source-note",
+  "surface": "Opus 5",
+  "type": "Tool",
+  "quote": "Swapping Opus 5 in for Opus 5.5 was not distinguishable at 99 percent confidence",
+  "id": "opus-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+  "kind": "source-note",
+  "surface": "GPQA Diamond",
+  "type": "Dataset",
+  "quote": "The project screened 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026 (four samples each)",
+  "id": "gpqa-diamond",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+  "kind": "source-note",
+  "surface": "MMLU-Pro",
+  "type": "Dataset",
+  "quote": "The project screened 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026 (four samples each)",
+  "id": "mmlu-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+  "kind": "source-note",
+  "surface": "AIME 2025",
+  "type": "Dataset",
+  "quote": "The project screened 2,336 questions from GPQA Diamond, MMLU-Pro, competition math, and AIME 2025 to 2026 (four samples each)",
+  "id": "aime-2025",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+  "kind": "source-note",
+  "surface": "paired per-item score difference",
+  "type": "Metric",
+  "quote": "The paired per-item score difference against baseline is the primary metric.",
+  "id": "paired-per-item-score-difference",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+  "kind": "source-note",
+  "surface": "output token count",
+  "type": "Metric",
+  "quote": "Output token count per sample is the secondary metric and the leading indicator.",
+  "id": "output-token-count",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+  "kind": "source-note",
+  "surface": "canary probe",
+  "type": "Method",
+  "quote": "The article then maps the pattern onto an own-harness canary probe",
+  "id": "canary-probe",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "the v0 series runs on a Claude Max subscription through headless Claude Code (claude -p) with no API key.",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al",
   "kind": "source-note",
   "surface": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
@@ -59379,7 +59577,7 @@
   "type": "Paper",
   "quote": "Notes on: Context Compaction in LLM Agents: Part 4 - Theory and Safety | Nazmi",
   "id": "context-compaction-in-llm-agents-part-4---theory-and-safety",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
@@ -59388,7 +59586,7 @@
   "type": "Person",
   "quote": "Notes on: Context Compaction in LLM Agents: Part 4 - Theory and Safety | Nazmi",
   "id": "nazmi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
@@ -59397,7 +59595,7 @@
   "type": "Concept",
   "quote": "Compaction causes governance decay: policy delivered in a user turn or memory is not preserved by the harness.",
   "id": "governance-decay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
@@ -59415,7 +59613,7 @@
   "type": "Dataset",
   "quote": "The ConstraintRot benchmark holds nine tasks, three repetitions, 1,323 episodes, seven model families",
   "id": "constraintrot-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
@@ -59442,7 +59640,7 @@
   "type": "Concept",
   "quote": "The page surveys the rate-distortion lens on memory compaction",
   "id": "rate-distortion-lens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
@@ -59460,7 +59658,7 @@
   "type": "Method",
   "quote": "fixed injection places an instruction in that content aimed at the summarizer",
   "id": "fixed-injection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
@@ -130092,7 +130290,7 @@
   "type": "Method",
   "quote": "production shape of online compaction for the task history",
   "id": "online-compaction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
@@ -130110,7 +130308,7 @@
   "type": "Method",
   "quote": "only an explicit provenance instruction halves the residual to 10%",
   "id": "explicit-provenance-instruction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "protect-governance-rules-as-state-the-compactor-cannot-read",
@@ -130128,7 +130326,7 @@
   "type": "Concept",
   "quote": "pinning restores 0% violation across all seven models at about 47 pinned tokens",
   "id": "pinned-tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-anchored-checks-defeat-reframing-but-trust-the-origins-they-anchor-to",
