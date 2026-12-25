@@ -42899,6 +42899,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/cross-configuration-agreement-exposes-brittle-faithfulness-judges.md"
+    },
+    {
+      "id": "raw-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+      "type": "RawArticle",
+      "label": "Detecting silent model drift with recorded baselines\u2026 \u2014 Rightshold",
+      "title": "Detecting silent model drift with recorded baselines\u2026 \u2014 Rightshold",
+      "url": "https://www.rightshold.com/answers/how-to-detect-silent-model-drift-between-ai-runs-with-recorded-baselines",
+      "hash_sha256": "caab199a1a37a13e",
+      "fetched_at": "2026-12-25T02:02:09Z",
+      "fetch_status": "ok",
+      "domain": "www.rightshold.com",
+      "path": "raw/detecting-silent-model-drift-with-recorded-baselines-rightshold.md",
+      "created_at": "2026-12-25T02:13:59Z"
+    },
+    {
+      "id": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+      "type": "SourceNote",
+      "label": "Notes on: Detecting silent model drift with recorded baselines\u2026 \u2014 Rightshold",
+      "title": "Notes on: Detecting silent model drift with recorded baselines\u2026 \u2014 Rightshold",
+      "raw": "detecting-silent-model-drift-with-recorded-baselines-rightshold",
+      "url": "https://www.rightshold.com/answers/how-to-detect-silent-model-drift-between-ai-runs-with-recorded-baselines",
+      "created_at": "2026-12-25T02:02:44Z",
+      "updated_at": "2026-12-25T02:02:44Z",
+      "path": "source-notes/notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold.md"
+    },
+    {
+      "id": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+      "type": "EvergreenNote",
+      "label": "A sealed recorded baseline catches the drift a flat score cannot see",
+      "title": "A sealed recorded baseline catches the drift a flat score cannot see",
+      "slug": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+      "inputs": [
+        "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+        "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see"
+      ],
+      "provenance_urls": [
+        "https://www.rightshold.com/answers/how-to-detect-silent-model-drift-between-ai-runs-with-recorded-baselines",
+        "https://arize.com/glossary/evaluation-drift/",
+        "https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-25T02:10:32Z",
+      "updated_at": "2026-12-25T02:10:32Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see.md"
     }
   ],
   "edges": [
@@ -65599,6 +65650,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
+      "target": "evaluation-framework",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
+      "target": "evaluation-framework",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+      "target": "evaluation-framework",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana",
+      "target": "evaluation-framework",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "evaluation-framework",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "target": "evaluation-framework",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "target": "retrieval-augmented-generation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "target": "retrieval-metrics",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
+      "target": "evaluation-framework",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+      "target": "evaluation-framework",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -66642,6 +66777,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
       "target": "raw-detecting-safety-violations-across-many-agent-traces"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+      "target": "raw-detecting-silent-model-drift-with-recorded-baselines-rightshold"
     },
     {
       "type": "SUMMARIZES",
@@ -70194,6 +70334,16 @@
       "type": "SYNTHESIZES",
       "source": "a-saturated-review-queue-is-a-routing-problem-not-a-staffing-problem",
       "target": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+      "target": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+      "target": "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see"
     },
     {
       "type": "SYNTHESIZES",
@@ -79343,85 +79493,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
-      "target": "evaluation-framework",
+      "source": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+      "target": "tool-schemas",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
-      "target": "evaluation-framework",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-evaluation-framework-implementation-vuihoc-ai",
-      "target": "evaluation-framework",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana",
-      "target": "evaluation-framework",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
-      "target": "evaluation-framework",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
-      "target": "evaluation-framework",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "source": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
       "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
-      "target": "evaluation-runs",
+      "source": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+      "target": "tool-schemas",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
-      "target": "retrieval-augmented-generation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
-      "target": "retrieval-metrics",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
-      "target": "evaluation-framework",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
-      "target": "evaluation-framework",
+      "source": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

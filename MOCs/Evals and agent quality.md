@@ -359,6 +359,7 @@
 - [[notes-on-human-in-the-loop-evaluation-that-scales-alpesh-nakrani|Human-in-the-Loop Evaluation That Scales | Alpesh Nakrani]]
 - [[notes-on-continuous-eval-drift-detection-2026-nightly-regression-for-production-agents-taliyo|Continuous Eval & Drift Detection 2026: Nightly Regression for Production Agents | Taliyo]]
 - [[notes-on-monitoring-a-bedrock-pilot-in-production|Monitoring a Bedrock Pilot in Production]]
+- [[notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold|Detecting silent model drift with recorded baselines… — Rightshold]]
 
 ## Notes
 
@@ -744,6 +745,7 @@
 - [[nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks|Nightly eval with explicit thresholds catches drift in hours, not weeks]]
 - [[two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest|Two versioned baselines, refreshed monthly, keep the nightly replay honest]]
 - [[cross-configuration-agreement-exposes-brittle-faithfulness-judges|Cross-configuration agreement exposes brittle faithfulness judges]]
+- [[a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see|A sealed recorded baseline catches the drift a flat score cannot see]]
 
 ## Open questions
 
