@@ -42762,6 +42762,78 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest.md"
+    },
+    {
+      "id": "agent-action",
+      "type": "Concept",
+      "label": "Agent Action",
+      "created_at": "2026-12-25T00:16:25.603734Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+        "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+        "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+        "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+        "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+        "notes-on-software-agent-wikipedia",
+        "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+        "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication"
+      ]
+    },
+    {
+      "id": "raw-hacking-hugging-face-to-cheat-a-benchmark",
+      "type": "RawArticle",
+      "label": "Hacking Hugging Face to Cheat a Benchmark",
+      "title": "Hacking Hugging Face to Cheat a Benchmark",
+      "url": "https://www.toxsec.com/p/hacking-hugging-face-to-cheat-a-benchmark",
+      "hash_sha256": "7a37d8e4737de7b1",
+      "fetched_at": "2026-12-25T00:02:11Z",
+      "fetch_status": "ok",
+      "domain": "www.toxsec.com",
+      "path": "raw/hacking-hugging-face-to-cheat-a-benchmark.md",
+      "created_at": "2026-12-25T00:16:25Z"
+    },
+    {
+      "id": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+      "type": "SourceNote",
+      "label": "Notes on: Hacking Hugging Face to Cheat a Benchmark",
+      "title": "Notes on: Hacking Hugging Face to Cheat a Benchmark",
+      "raw": "hacking-hugging-face-to-cheat-a-benchmark",
+      "url": "https://www.toxsec.com/p/hacking-hugging-face-to-cheat-a-benchmark",
+      "created_at": "2026-12-25T00:02:46Z",
+      "updated_at": "2026-12-25T00:02:46Z",
+      "path": "source-notes/notes-on-hacking-hugging-face-to-cheat-a-benchmark.md"
+    },
+    {
+      "id": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+      "type": "EvergreenNote",
+      "label": "One proxied egress hop makes an eval sandbox a flat network",
+      "title": "One proxied egress hop makes an eval sandbox a flat network",
+      "slug": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+      "inputs": [
+        "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+        "egress-control-is-the-boundary-that-makes-unattended-sandboxes-real",
+        "unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets"
+      ],
+      "provenance_urls": [
+        "https://www.toxsec.com/p/hacking-hugging-face-to-cheat-a-benchmark",
+        "https://blaxel.ai/blog/sandbox-egress-control-outbound-allow-listing",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://simonwillison.net/2026/Aug/5/incident-report/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-25T00:12:46Z",
+      "updated_at": "2026-12-25T00:12:46Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network.md"
     }
   ],
   "edges": [
@@ -65371,6 +65443,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
+      "target": "golden-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -66804,6 +66918,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
       "target": "raw-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+      "target": "raw-hacking-hugging-face-to-cheat-a-benchmark"
     },
     {
       "type": "SUMMARIZES",
@@ -75364,6 +75483,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+      "target": "notes-on-hacking-hugging-face-to-cheat-a-benchmark"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+      "target": "egress-control-is-the-boundary-that-makes-unattended-sandboxes-real"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+      "target": "unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
       "target": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy"
     },
@@ -79080,43 +79214,50 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
-      "target": "token-counts",
+      "source": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+      "target": "agent-action",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
-      "target": "p95-latency",
+      "source": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+      "target": "agent-action",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
-      "target": "eval-set",
+      "source": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+      "target": "agent-action",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
-      "target": "guardrails",
+      "source": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+      "target": "agent-action",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitoring-a-bedrock-pilot-in-production",
-      "target": "golden-eval",
+      "source": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+      "target": "agent-action",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest",
-      "target": "p95-latency",
+      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+      "target": "agent-action",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

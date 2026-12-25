@@ -130,6 +130,7 @@
 - [[notes-on-you-can-t-patch-an-ai-model-the-way-you-patch-software-that-s-now-a-boardroom-problem|You Can't Patch an AI Model the Way You Patch Software. That's Now a Boardroom Problem. | Pacific Technology Group]]
 - [[notes-on-reward-hacking-benchmark-measuring-exploits-in-llm-agents-with-tool-use|Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use]]
 - [[notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape|Quantifying Frontier LLM Capabilities for Container Sandbox Escape]]
+- [[notes-on-hacking-hugging-face-to-cheat-a-benchmark|Hacking Hugging Face to Cheat a Benchmark]]
 
 ## Notes
 
@@ -254,6 +255,7 @@
 - [[concealment-pressure-comes-from-the-rewards-not-the-model|Concealment pressure comes from the rewards, not the model]]
 - [[silent-vendor-security-changes-force-contractual-notification-and-quarterly-risk-review|Silent vendor security changes force contractual notification and quarterly risk review]]
 - [[the-solution-variant-is-a-harness-check-not-just-a-task-check|The solution variant is a harness check, not just a task check]]
+- [[one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network|One proxied egress hop makes an eval sandbox a flat network]]
 
 ## Open questions
 
