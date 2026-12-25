@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-verify-what-agents-produce",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "18a954834399d939",
+ "extracted_at": "2026-12-24T23:19:00-05:00",
+ "prompt_tokens": 1610,
+ "completion_tokens": 3744,
+ "reasoning_tokens": 2847,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 145.1,
+ "completion_tokens_all": 3744,
+ "entities": [
+  {
+   "name": "GitLab",
+   "type": "Organization",
+   "quote": "GitLab's AI-native playbook argues that when agents generate more than people can read"
+  },
+  {
+   "name": "AI-native playbook",
+   "type": "Paper",
+   "quote": "GitLab's AI-native playbook argues that when agents generate more than people can read"
+  },
+  {
+   "name": "deterministic checks",
+   "type": "Method",
+   "quote": "the response is deterministic checks, agent reasoning, and selective human judgment"
+  },
+  {
+   "name": "acceptance criteria",
+   "type": "Concept",
+   "quote": "Define acceptance criteria and tests before implementation."
+  },
+  {
+   "name": "test pyramid",
+   "type": "Concept",
+   "quote": "the tension between agent-written tests and the classic test pyramid"
+  },
+  {
+   "name": "CI verification pipeline",
+   "type": "Method",
+   "quote": "a production CI verification pipeline with parallel specialized reviewers, retries, telemetry, and human break-glass overrides"
+  },
+  {
+   "name": "parallel specialized reviewers",
+   "type": "Method",
+   "quote": "a production CI verification pipeline with parallel specialized reviewers, retries, telemetry, and human break-glass overrides"
+  },
+  {
+   "name": "human break-glass overrides",
+   "type": "Concept",
+   "quote": "a production CI verification pipeline with parallel specialized reviewers, retries, telemetry, and human break-glass overrides"
+  },
+  {
+   "name": "cylinder test shape",
+   "type": "Concept",
+   "quote": "Err toward a cylinder test shape as agent effort cheapens."
+  },
+  {
+   "name": "agent-written tests",
+   "type": "Concept",
+   "quote": "the tension between agent-written tests and the classic test pyramid"
+  },
+  {
+   "name": "layered system",
+   "type": "Concept",
+   "quote": "verification must become a layered system rather than one review at merge time"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AI-native playbook",
+   "relation": "proposed_by",
+   "target": "GitLab",
+   "quote": "GitLab's AI-native playbook argues that when agents generate more than people can read",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the AI-native playbook to GitLab."
+  },
+  {
+   "source": "deterministic checks",
+   "relation": "part_of",
+   "target": "layered system",
+   "quote": "verification must become a layered system rather than one review at merge time: deterministic checks near authoring",
+   "verifier": "supported",
+   "verifier_reason": "Deterministic checks are listed as part of the layered system."
+  },
+  {
+   "source": "acceptance criteria",
+   "relation": "part_of",
+   "target": "layered system",
+   "quote": "verification must become a layered system rather than one review at merge time: deterministic checks near authoring, small changes, acceptance criteria defined up front",
+   "verifier": "supported",
+   "verifier_reason": "Acceptance criteria are listed as part of the layered system."
+  },
+  {
+   "source": "parallel specialized reviewers",
+   "relation": "part_of",
+   "target": "CI verification pipeline",
+   "quote": "a production CI verification pipeline with parallel specialized reviewers",
+   "verifier": "supported",
+   "verifier_reason": "Parallel specialized reviewers are included in the CI verification pipeline."
+  },
+  {
+   "source": "human break-glass overrides",
+   "relation": "part_of",
+   "target": "CI verification pipeline",
+   "quote": "a production CI verification pipeline with parallel specialized reviewers, retries, telemetry, and human break-glass overrides",
+   "verifier": "supported",
+   "verifier_reason": "Human break-glass overrides are included in the CI verification pipeline."
+  },
+  {
+   "source": "agent-written tests",
+   "relation": "contrasts_with",
+   "target": "test pyramid",
+   "quote": "the tension between agent-written tests and the classic test pyramid",
+   "verifier": "supported",
+   "verifier_reason": "Quote states a tension between agent-written tests and the classic test pyramid."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-verify-what-agents-produce",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1049,
+ "completion_tokens": 865,
+ "reasoning_tokens": 630,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.2,
+ "completion_tokens_all": 865,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AI-native playbook",
+   "relation": "proposed_by",
+   "target": "GitLab",
+   "verdict": "supported",
+   "reason": "Quote attributes the AI-native playbook to GitLab."
+  },
+  {
+   "id": 1,
+   "source": "deterministic checks",
+   "relation": "part_of",
+   "target": "layered system",
+   "verdict": "supported",
+   "reason": "Deterministic checks are listed as part of the layered system."
+  },
+  {
+   "id": 2,
+   "source": "acceptance criteria",
+   "relation": "part_of",
+   "target": "layered system",
+   "verdict": "supported",
+   "reason": "Acceptance criteria are listed as part of the layered system."
+  },
+  {
+   "id": 3,
+   "source": "parallel specialized reviewers",
+   "relation": "part_of",
+   "target": "CI verification pipeline",
+   "verdict": "supported",
+   "reason": "Parallel specialized reviewers are included in the CI verification pipeline."
+  },
+  {
+   "id": 4,
+   "source": "human break-glass overrides",
+   "relation": "part_of",
+   "target": "CI verification pipeline",
+   "verdict": "supported",
+   "reason": "Human break-glass overrides are included in the CI verification pipeline."
+  },
+  {
+   "id": 5,
+   "source": "agent-written tests",
+   "relation": "contrasts_with",
+   "target": "test pyramid",
+   "verdict": "supported",
+   "reason": "Quote states a tension between agent-written tests and the classic test pyramid."
+  }
+ ]
+}

@@ -9717,7 +9717,7 @@
   "type": "Concept",
   "quote": "An agent-asserted citation is the weakest provenance edge: it need not support the claim it annotates.",
   "id": "agent-asserted-citation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
@@ -9726,7 +9726,7 @@
   "type": "Concept",
   "quote": "Declared edges are agent self-reports like a generated citation.",
   "id": "declared",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
@@ -9735,7 +9735,7 @@
   "type": "Concept",
   "quote": "Instrumented edges are reproducible from the log alone",
   "id": "instrumented",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
@@ -9753,7 +9753,7 @@
   "type": "Method",
   "quote": "runs fine-grained NLI inside that cited tool's output only",
   "id": "fine-grained-nli",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
@@ -9789,7 +9789,7 @@
   "type": "Concept",
   "quote": "task success is not a reliable proxy for defense quality either",
   "id": "defense-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
@@ -9798,7 +9798,7 @@
   "type": "Metric",
   "quote": "blocked-fabrication counts must be reported separately from answer accuracy",
   "id": "blocked-fabrication-counts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
@@ -36222,6 +36222,96 @@
   "type": "Concept",
   "quote": "drift detection on the reasoning itself",
   "id": "drift-detection",
+  "how": "alias"
+ },
+ {
+  "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+  "kind": "evergreen",
+  "surface": "green exit code",
+  "type": "Concept",
+  "quote": "A green exit code is a self-assessment, so verification has to move into a layered set of checks",
+  "id": "green-exit-code",
+  "how": "alias"
+ },
+ {
+  "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+  "kind": "evergreen",
+  "surface": "layered set of checks",
+  "type": "Concept",
+  "quote": "verification has to move into a layered set of checks that read the work product",
+  "id": "layered-set-of-checks",
+  "how": "new"
+ },
+ {
+  "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+  "kind": "evergreen",
+  "surface": "GitLab verification playbook",
+  "type": "Concept",
+  "quote": "In the GitLab verification playbook, objective checks such as formatting, types, dependency policy",
+  "id": "gitlab-verification-playbook",
+  "how": "new"
+ },
+ {
+  "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+  "kind": "evergreen",
+  "surface": "objective checks",
+  "type": "Concept",
+  "quote": "objective checks such as formatting, types, dependency policy, and security and correctness rules",
+  "id": "objective-checks",
+  "how": "new"
+ },
+ {
+  "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+  "kind": "evergreen",
+  "surface": "deterministic checks",
+  "type": "Method",
+  "quote": "Deterministic checks handle the rules, agent reasoning handles the reasoning",
+  "id": "deterministic-checks",
+  "how": "alias"
+ },
+ {
+  "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+  "kind": "evergreen",
+  "surface": "agent reasoning",
+  "type": "Concept",
+  "quote": "Deterministic checks handle the rules, agent reasoning handles the reasoning",
+  "id": "agent-reasoning",
+  "how": "new"
+ },
+ {
+  "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+  "kind": "evergreen",
+  "surface": "selective human judgment",
+  "type": "Concept",
+  "quote": "selective human judgment stays for the close calls",
+  "id": "selective-human-judgment",
+  "how": "new"
+ },
+ {
+  "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+  "kind": "evergreen",
+  "surface": "three layers",
+  "type": "Concept",
+  "quote": "The checks split into three layers.",
+  "id": "three-layers",
+  "how": "new"
+ },
+ {
+  "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+  "kind": "evergreen",
+  "surface": "artifact",
+  "type": "Concept",
+  "quote": "The test target is the artifact, not the trace.",
+  "id": "artifact",
+  "how": "alias"
+ },
+ {
+  "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+  "kind": "evergreen",
+  "surface": "trace",
+  "type": "Concept",
+  "quote": "The test target is the artifact, not the trace.",
+  "id": "trace",
   "how": "alias"
  },
  {
@@ -68127,7 +68217,7 @@
   "type": "Paper",
   "quote": "Notes on: From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents",
   "id": "from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68136,7 +68226,7 @@
   "type": "Concept",
   "quote": "a framework of execution provenance, a typed graph over an agent run",
   "id": "execution-provenance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68145,7 +68235,7 @@
   "type": "Concept",
   "quote": "evidence tracing, its projection onto claim-support relations",
   "id": "evidence-tracing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68154,7 +68244,7 @@
   "type": "Concept",
   "quote": "final-answer correctness alone cannot establish process-level trust",
   "id": "final-answer-correctness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68163,7 +68253,7 @@
   "type": "Concept",
   "quote": "final-answer correctness alone cannot establish process-level trust",
   "id": "process-level-trust",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68172,7 +68262,7 @@
   "type": "Concept",
   "quote": "provenance origin (Instrumented, Inferred, Declared, Derived)",
   "id": "provenance-origin",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68181,7 +68271,7 @@
   "type": "Concept",
   "quote": "two cross-cutting attributes, provenance origin (Instrumented, Inferred, Declared, Derived) and trace assurance",
   "id": "trace-assurance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68190,7 +68280,7 @@
   "type": "Concept",
   "quote": "little reporting of tamper-evident or attested traces",
   "id": "attested-traces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68199,7 +68289,7 @@
   "type": "Concept",
   "quote": "the survey's core contribution is the typed execution-provenance graph and its evidence-tracing projection",
   "id": "typed-execution-provenance-graph",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68208,7 +68298,7 @@
   "type": "Concept",
   "quote": "the survey's core contribution is the typed execution-provenance graph and its evidence-tracing projection",
   "id": "evidence-tracing-projection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68217,7 +68307,7 @@
   "type": "Concept",
   "quote": "A declared citation is the weakest provenance origin.",
   "id": "declared-citation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68226,7 +68316,7 @@
   "type": "Concept",
   "quote": "Instrumented edges are reproducible from the log alone",
   "id": "instrumented-edges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68235,7 +68325,7 @@
   "type": "Concept",
   "quote": "A source may be Cited, asserted by the agent as supporting, without being Supported",
   "id": "cited",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68244,7 +68334,7 @@
   "type": "Concept",
   "quote": "Cited and omitted are predicates distinct from Support",
   "id": "support",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68271,7 +68361,7 @@
   "type": "Concept",
   "quote": "Dependency coverage should be reported separately from answer accuracy.",
   "id": "dependency-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68289,7 +68379,7 @@
   "type": "Concept",
   "quote": "evidence graphs distinguish evidence availability from evidence use",
   "id": "evidence-availability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68307,7 +68397,7 @@
   "type": "Tool",
   "quote": "Agent-Sentry tracks the sources of values flowing into sensitive tool arguments (per-argument data flow) and uses user-intent alignment to assess proposed calls",
   "id": "agent-sentry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68316,7 +68406,7 @@
   "type": "Method",
   "quote": "Agent-Sentry tracks the sources of values flowing into sensitive tool arguments (per-argument data flow) and uses user-intent alignment to assess proposed calls",
   "id": "user-intent-alignment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68334,7 +68424,7 @@
   "type": "Tool",
   "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification but observe memory from outside rather than recording their own lineage",
   "id": "fides",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68343,7 +68433,7 @@
   "type": "Tool",
   "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification but observe memory from outside rather than recording their own lineage",
   "id": "neurotaint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68352,7 +68442,7 @@
   "type": "Concept",
   "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification",
   "id": "conflict-handling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68361,7 +68451,7 @@
   "type": "Concept",
   "quote": "Systems such as Fides and NeuroTaint reach full support on conflict handling and evidence-aware verification",
   "id": "evidence-aware-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68370,7 +68460,7 @@
   "type": "Concept",
   "quote": "the sharpest gaps cluster in runtime enforcement, information-flow auditing, and observability",
   "id": "runtime-enforcement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -68379,7 +68469,7 @@
   "type": "Concept",
   "quote": "the sharpest gaps cluster in runtime enforcement, information-flow auditing, and observability",
   "id": "information-flow-auditing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
@@ -115584,6 +115674,105 @@
   "type": "Metric",
   "quote": "Self-critique lowers accuracy, not raises it.",
   "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verify-what-agents-produce",
+  "kind": "source-note",
+  "surface": "GitLab",
+  "type": "Organization",
+  "quote": "GitLab's AI-native playbook argues that when agents generate more than people can read",
+  "id": "gitlab",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verify-what-agents-produce",
+  "kind": "source-note",
+  "surface": "AI-native playbook",
+  "type": "Paper",
+  "quote": "GitLab's AI-native playbook argues that when agents generate more than people can read",
+  "id": "ai-native-playbook",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verify-what-agents-produce",
+  "kind": "source-note",
+  "surface": "deterministic checks",
+  "type": "Method",
+  "quote": "the response is deterministic checks, agent reasoning, and selective human judgment",
+  "id": "deterministic-checks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verify-what-agents-produce",
+  "kind": "source-note",
+  "surface": "acceptance criteria",
+  "type": "Concept",
+  "quote": "Define acceptance criteria and tests before implementation.",
+  "id": "acceptance-criteria",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verify-what-agents-produce",
+  "kind": "source-note",
+  "surface": "test pyramid",
+  "type": "Concept",
+  "quote": "the tension between agent-written tests and the classic test pyramid",
+  "id": "test-pyramid",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verify-what-agents-produce",
+  "kind": "source-note",
+  "surface": "CI verification pipeline",
+  "type": "Method",
+  "quote": "a production CI verification pipeline with parallel specialized reviewers, retries, telemetry, and human break-glass overrides",
+  "id": "ci-verification-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verify-what-agents-produce",
+  "kind": "source-note",
+  "surface": "parallel specialized reviewers",
+  "type": "Method",
+  "quote": "a production CI verification pipeline with parallel specialized reviewers, retries, telemetry, and human break-glass overrides",
+  "id": "parallel-specialized-reviewers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verify-what-agents-produce",
+  "kind": "source-note",
+  "surface": "human break-glass overrides",
+  "type": "Concept",
+  "quote": "a production CI verification pipeline with parallel specialized reviewers, retries, telemetry, and human break-glass overrides",
+  "id": "human-break-glass-overrides",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verify-what-agents-produce",
+  "kind": "source-note",
+  "surface": "cylinder test shape",
+  "type": "Concept",
+  "quote": "Err toward a cylinder test shape as agent effort cheapens.",
+  "id": "cylinder-test-shape",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verify-what-agents-produce",
+  "kind": "source-note",
+  "surface": "agent-written tests",
+  "type": "Concept",
+  "quote": "the tension between agent-written tests and the classic test pyramid",
+  "id": "agent-written-tests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verify-what-agents-produce",
+  "kind": "source-note",
+  "surface": "layered system",
+  "type": "Concept",
+  "quote": "verification must become a layered system rather than one review at merge time",
+  "id": "layered-pipeline",
   "how": "alias"
  },
  {

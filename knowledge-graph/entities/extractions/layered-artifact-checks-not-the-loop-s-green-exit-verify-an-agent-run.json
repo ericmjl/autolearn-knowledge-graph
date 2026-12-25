@@ -1,0 +1,128 @@
+{
+ "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8edd13d2e1730288",
+ "extracted_at": "2026-12-24T23:19:56-05:00",
+ "prompt_tokens": 1416,
+ "completion_tokens": 5900,
+ "reasoning_tokens": 5052,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 201.2,
+ "completion_tokens_all": 5900,
+ "entities": [
+  {
+   "name": "green exit code",
+   "type": "Concept",
+   "quote": "A green exit code is a self-assessment, so verification has to move into a layered set of checks"
+  },
+  {
+   "name": "layered set of checks",
+   "type": "Concept",
+   "quote": "verification has to move into a layered set of checks that read the work product"
+  },
+  {
+   "name": "GitLab verification playbook",
+   "type": "Concept",
+   "quote": "In the GitLab verification playbook, objective checks such as formatting, types, dependency policy"
+  },
+  {
+   "name": "objective checks",
+   "type": "Concept",
+   "quote": "objective checks such as formatting, types, dependency policy, and security and correctness rules"
+  },
+  {
+   "name": "deterministic checks",
+   "type": "Method",
+   "quote": "Deterministic checks handle the rules, agent reasoning handles the reasoning"
+  },
+  {
+   "name": "agent reasoning",
+   "type": "Concept",
+   "quote": "Deterministic checks handle the rules, agent reasoning handles the reasoning"
+  },
+  {
+   "name": "selective human judgment",
+   "type": "Concept",
+   "quote": "selective human judgment stays for the close calls"
+  },
+  {
+   "name": "three layers",
+   "type": "Concept",
+   "quote": "The checks split into three layers."
+  },
+  {
+   "name": "artifact",
+   "type": "Concept",
+   "quote": "The test target is the artifact, not the trace."
+  },
+  {
+   "name": "trace",
+   "type": "Concept",
+   "quote": "The test target is the artifact, not the trace."
+  }
+ ],
+ "relations": [
+  {
+   "source": "green exit code",
+   "relation": "contrasts_with",
+   "target": "layered set of checks",
+   "quote": "A green exit code is a self-assessment, so verification has to move into a layered set of checks",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts self-assessment green exit code with layered checks."
+  },
+  {
+   "source": "GitLab verification playbook",
+   "relation": "uses",
+   "target": "objective checks",
+   "quote": "In the GitLab verification playbook, objective checks such as formatting, types, dependency policy, and security and correctness rules run as close to authoring as possible",
+   "verifier": "supported",
+   "verifier_reason": "Quote states objective checks run within the GitLab verification playbook.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "deterministic checks",
+   "relation": "part_of",
+   "target": "three layers",
+   "quote": "The checks split into three layers. Deterministic checks handle the rules, agent reasoning handles the reasoning, and selective human judgment stays for the close calls",
+   "verifier": "supported",
+   "verifier_reason": "Quote splits checks into three layers, with deterministic checks one."
+  },
+  {
+   "source": "agent reasoning",
+   "relation": "part_of",
+   "target": "three layers",
+   "quote": "The checks split into three layers. Deterministic checks handle the rules, agent reasoning handles the reasoning, and selective human judgment stays for the close calls",
+   "verifier": "supported",
+   "verifier_reason": "Quote splits checks into three layers, with agent reasoning one."
+  },
+  {
+   "source": "selective human judgment",
+   "relation": "part_of",
+   "target": "three layers",
+   "quote": "The checks split into three layers. Deterministic checks handle the rules, agent reasoning handles the reasoning, and selective human judgment stays for the close calls",
+   "verifier": "supported",
+   "verifier_reason": "Quote splits checks into three layers, with selective human judgment one."
+  },
+  {
+   "source": "artifact",
+   "relation": "contrasts_with",
+   "target": "trace",
+   "quote": "The test target is the artifact, not the trace.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts artifact as test target with trace."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

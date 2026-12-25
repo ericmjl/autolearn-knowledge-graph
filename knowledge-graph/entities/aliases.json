@@ -23273,7 +23273,9 @@
   "layered-pipeline": {
    "name": "layered pipeline",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "layered system"
+   ],
    "status": "auto"
   },
   "hugging-face-escape": {
@@ -59812,6 +59814,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "layered-set-of-checks": {
+   "name": "layered set of checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gitlab-verification-playbook": {
+   "name": "GitLab verification playbook",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "objective-checks": {
+   "name": "objective checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-reasoning": {
+   "name": "agent reasoning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selective-human-judgment": {
+   "name": "selective human judgment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-layers": {
+   "name": "three layers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gitlab": {
+   "name": "GitLab",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-native-playbook": {
+   "name": "AI-native playbook",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "test-pyramid": {
+   "name": "test pyramid",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-verification-pipeline": {
+   "name": "CI verification pipeline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parallel-specialized-reviewers": {
+   "name": "parallel specialized reviewers",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-break-glass-overrides": {
+   "name": "human break-glass overrides",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cylinder-test-shape": {
+   "name": "cylinder test shape",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-written-tests": {
+   "name": "agent-written tests",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -91727,6 +91813,66 @@
    "string": 0.844,
    "cosine": 0.908,
    "note": "notes-on-from-agent-traces-to-trust-a-survey-of-evidence-tracing-and-execution-provenance-in-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent reasoning",
+   "b": "Latent reasoning",
+   "b_id": "latent-reasoning",
+   "string": 0.903,
+   "cosine": 0.78,
+   "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "selective human judgment",
+   "b": "human judgment",
+   "b_id": "human-judgment",
+   "string": 0.737,
+   "cosine": 0.886,
+   "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "three layers",
+   "b": "three gates",
+   "b_id": "three-gates",
+   "string": 0.762,
+   "cosine": 0.713,
+   "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "test pyramid",
+   "b": "The LLM Test Pyramid",
+   "b_id": "llm-test-pyramid",
+   "string": 0.857,
+   "cosine": 0.853,
+   "note": "notes-on-verify-what-agents-produce",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CI verification pipeline",
+   "b": "verification",
+   "b_id": "verification",
+   "string": 0.889,
+   "cosine": 0.735,
+   "note": "notes-on-verify-what-agents-produce",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent-written tests",
+   "b": "Agent-written prose",
+   "b_id": "agent-written-prose",
+   "string": 0.811,
+   "cosine": 0.847,
+   "note": "notes-on-verify-what-agents-produce",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,62 @@
+{
+ "note": "layered-artifact-checks-not-the-loop-s-green-exit-verify-an-agent-run",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1081,
+ "completion_tokens": 542,
+ "reasoning_tokens": 308,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.9,
+ "completion_tokens_all": 542,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "green exit code",
+   "relation": "contrasts_with",
+   "target": "layered set of checks",
+   "verdict": "supported",
+   "reason": "Quote contrasts self-assessment green exit code with layered checks."
+  },
+  {
+   "id": 1,
+   "source": "GitLab verification playbook",
+   "relation": "uses",
+   "target": "objective checks",
+   "verdict": "supported",
+   "reason": "Quote states objective checks run within the GitLab verification playbook."
+  },
+  {
+   "id": 2,
+   "source": "deterministic checks",
+   "relation": "part_of",
+   "target": "three layers",
+   "verdict": "supported",
+   "reason": "Quote splits checks into three layers, with deterministic checks one."
+  },
+  {
+   "id": 3,
+   "source": "agent reasoning",
+   "relation": "part_of",
+   "target": "three layers",
+   "verdict": "supported",
+   "reason": "Quote splits checks into three layers, with agent reasoning one."
+  },
+  {
+   "id": 4,
+   "source": "selective human judgment",
+   "relation": "part_of",
+   "target": "three layers",
+   "verdict": "supported",
+   "reason": "Quote splits checks into three layers, with selective human judgment one."
+  },
+  {
+   "id": 5,
+   "source": "artifact",
+   "relation": "contrasts_with",
+   "target": "trace",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts artifact as test target with trace."
+  }
+ ]
+}
