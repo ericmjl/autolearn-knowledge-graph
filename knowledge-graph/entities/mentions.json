@@ -4941,6 +4941,114 @@
   "how": "alias"
  },
  {
+  "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+  "kind": "evergreen",
+  "surface": "sealed recorded baseline",
+  "type": "Concept",
+  "quote": "A sealed recorded baseline, compared with confidence intervals, catches the silent drift that a flat score hides.",
+  "id": "sealed-recorded-baseline",
+  "how": "new"
+ },
+ {
+  "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+  "kind": "evergreen",
+  "surface": "silent drift",
+  "type": "Concept",
+  "quote": "A sealed recorded baseline, compared with confidence intervals, catches the silent drift that a flat score hides.",
+  "id": "silent-drift",
+  "how": "alias"
+ },
+ {
+  "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+  "kind": "evergreen",
+  "surface": "flat score",
+  "type": "Concept",
+  "quote": "A sealed recorded baseline, compared with confidence intervals, catches the silent drift that a flat score hides.",
+  "id": "flat-score",
+  "how": "new"
+ },
+ {
+  "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+  "kind": "evergreen",
+  "surface": "confidence intervals",
+  "type": "Method",
+  "quote": "A sealed recorded baseline, compared with confidence intervals, catches the silent drift that a flat score hides.",
+  "id": "confidence-intervals",
+  "how": "alias"
+ },
+ {
+  "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+  "kind": "evergreen",
+  "surface": "two-proportion test",
+  "type": "Method",
+  "quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift: a two-proportion test or bootstrap interval on pass rate gives the alarm line",
+  "id": "two-proportion-test",
+  "how": "alias"
+ },
+ {
+  "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+  "kind": "evergreen",
+  "surface": "bootstrap interval",
+  "type": "Method",
+  "quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift: a two-proportion test or bootstrap interval on pass rate gives the alarm line",
+  "id": "bootstrap-interval",
+  "how": "alias"
+ },
+ {
+  "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+  "kind": "evergreen",
+  "surface": "exact-match rate",
+  "type": "Metric",
+  "quote": "Exact-match rate is a hint, not proof: batching and sampling move outputs even at temperature zero, so the repeated baseline runs learned in the baseline step define the bar and deterministic checks, JSON schema valid, required fields present, are the stable alarm.",
+  "id": "exact-match-rate",
+  "how": "new"
+ },
+ {
+  "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+  "kind": "evergreen",
+  "surface": "deterministic checks",
+  "type": "Concept",
+  "quote": "Exact-match rate is a hint, not proof: batching and sampling move outputs even at temperature zero, so the repeated baseline runs learned in the baseline step define the bar and deterministic checks, JSON schema valid, required fields present, are the stable alarm.",
+  "id": "deterministic-checks",
+  "how": "alias"
+ },
+ {
+  "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+  "kind": "evergreen",
+  "surface": "deterministic check pass rate",
+  "type": "Metric",
+  "quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift: a two-proportion test or bootstrap interval on pass rate gives the alarm line",
+  "id": "deterministic-check-pass-rate",
+  "how": "new"
+ },
+ {
+  "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+  "kind": "evergreen",
+  "surface": "run-to-run spread",
+  "type": "Concept",
+  "quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift: a two-proportion test or bootstrap interval on pass rate gives the alarm line, alerting only outside the baseline's own run-to-run spread",
+  "id": "run-to-run-spread",
+  "how": "new"
+ },
+ {
+  "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+  "kind": "evergreen",
+  "surface": "Rightshold",
+  "type": "Organization",
+  "quote": "According to the Rightshold source, the replay is the instrument: 50 to 500 real-traffic inputs are frozen, hashed, and kept out of prompt-tuning",
+  "id": "rightshold",
+  "how": "new"
+ },
+ {
+  "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+  "kind": "evergreen",
+  "surface": "replay",
+  "type": "Method",
+  "quote": "According to the Rightshold source, the replay is the instrument: 50 to 500 real-traffic inputs are frozen, hashed, and kept out of prompt-tuning",
+  "id": "replay",
+  "how": "alias"
+ },
+ {
   "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
   "kind": "evergreen",
   "surface": "semantic external check",
@@ -19959,7 +20067,7 @@
   "type": "Tool",
   "quote": "RAGVue supplies the stability gate for the judge that runs it.",
   "id": "ragvue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
@@ -19977,7 +20085,7 @@
   "type": "Dataset",
   "quote": "Over 100 synthetic StrategyQA-derived triplets",
   "id": "strategyqa-derived-triplets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
@@ -19986,7 +20094,7 @@
   "type": "Metric",
   "quote": "record the agreement score and the per-configuration explanations beside the faithfulness headline",
   "id": "agreement-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
@@ -19995,7 +20103,7 @@
   "type": "Metric",
   "quote": "the supported-claim share localizes whether a grounded model ignored its context",
   "id": "supported-claim-share",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
@@ -20004,7 +20112,7 @@
   "type": "Metric",
   "quote": "RAGVue's strict faithfulness averaged 0.40",
   "id": "strict-faithfulness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
@@ -20022,7 +20130,7 @@
   "type": "Concept",
   "quote": "Cross-configuration agreement exposes brittle faithfulness judges",
   "id": "brittle-faithfulness-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
@@ -62820,6 +62928,195 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "silent model drift",
+  "type": "Concept",
+  "quote": "Detecting silent model drift with recorded baselines… — Rightshold",
+  "id": "silent-model-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "recorded baselines",
+  "type": "Concept",
+  "quote": "Detecting silent model drift with recorded baselines… — Rightshold",
+  "id": "recorded-baselines",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "Rightshold",
+  "type": "Organization",
+  "quote": "Detecting silent model drift with recorded baselines… — Rightshold",
+  "id": "rightshold",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "Detecting silent model drift with recorded baselines…",
+  "type": "Paper",
+  "quote": "Detecting silent model drift with recorded baselines… — Rightshold",
+  "id": "detecting-silent-model-drift-with-recorded-baselines",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "canary set",
+  "type": "Concept",
+  "quote": "keep a fixed canary set of real inputs",
+  "id": "canary-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "confidence intervals",
+  "type": "Metric",
+  "quote": "compare runs with confidence intervals rather than a single number",
+  "id": "confidence-intervals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "provider identifier changes",
+  "type": "Concept",
+  "quote": "It separates three failure channels - provider identifier changes, exact-output-hash variation, and deterministic check pass rates",
+  "id": "provider-identifier-changes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "exact-output-hash variation",
+  "type": "Concept",
+  "quote": "It separates three failure channels - provider identifier changes, exact-output-hash variation, and deterministic check pass rates",
+  "id": "exact-output-hash-variation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "deterministic check pass rates",
+  "type": "Metric",
+  "quote": "It separates three failure channels - provider identifier changes, exact-output-hash variation, and deterministic check pass rates",
+  "id": "deterministic-check-pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "signed receipts",
+  "type": "Concept",
+  "quote": "requires signed receipts for the baseline and every comparison run",
+  "id": "signed-receipts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "real traffic",
+  "type": "Concept",
+  "quote": "Pick 50 to 500 canary inputs from real traffic",
+  "id": "real-traffic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "model drift",
+  "type": "Concept",
+  "quote": "so drift you introduce yourself is not mistaken for model drift",
+  "id": "model-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "model ID",
+  "type": "Concept",
+  "quote": "Pin model ID, settings, prompt template commit, tool schemas, and retrieved context",
+  "id": "model-id",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "baseline",
+  "type": "Concept",
+  "quote": "Run each canary item several times (example 5) in the baseline",
+  "id": "baselines",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "exact-match rate",
+  "type": "Metric",
+  "quote": "learn the exact-match rate between repeats",
+  "id": "exact-match-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "system_fingerprint",
+  "type": "Concept",
+  "quote": "any change in reported model version or system_fingerprint is a drift event",
+  "id": "system_fingerprint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "check pass rate",
+  "type": "Metric",
+  "quote": "Alert on statistically clear drops in check pass rate or task accuracy",
+  "id": "check-pass-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "task accuracy",
+  "type": "Metric",
+  "quote": "drops in check pass rate or task accuracy",
+  "id": "task-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "two-proportion test",
+  "type": "Method",
+  "quote": "use a two-proportion test or bootstrap interval",
+  "id": "two-proportion-test",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "signed timestamp",
+  "type": "Concept",
+  "quote": "Hash and record the baseline results file with a signed timestamp",
+  "id": "signed-timestamp",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+  "kind": "source-note",
+  "surface": "canary-set hash",
+  "type": "Concept",
+  "quote": "with the same canary-set hash and settings hash",
+  "id": "canary-set-hash",
+  "how": "new"
+ },
+ {
   "note": "notes-on-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures",
   "kind": "source-note",
   "surface": "degeneration",
@@ -97755,7 +98052,7 @@
   "type": "Metric",
   "quote": "retrieval coverage (atomic question aspects supported by at least one document)",
   "id": "retrieval-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
@@ -97764,7 +98061,7 @@
   "type": "Metric",
   "quote": "Retrieval relevance (per-chunk scores, tau=0.7 threshold)",
   "id": "retrieval-relevance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
@@ -97782,7 +98079,7 @@
   "type": "Metric",
   "quote": "clarity, answer relevance, answer completeness (aspect-level coverage), strict faithfulness, and generic calibration",
   "id": "clarity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
@@ -97791,7 +98088,7 @@
   "type": "Metric",
   "quote": "Generic calibration quantifies agreement across judge configurations to expose metric brittleness.",
   "id": "generic-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
@@ -97800,7 +98097,7 @@
   "type": "Tool",
   "quote": "RAGVue provides manual and agentic operational modes plus a Python API, CLI, and local Streamlit UI.",
   "id": "streamlit-ui",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",

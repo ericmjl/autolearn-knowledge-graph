@@ -1,0 +1,157 @@
+{
+ "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5b93636caf28a0c8",
+ "extracted_at": "2026-12-24T21:23:36-05:00",
+ "prompt_tokens": 1465,
+ "completion_tokens": 5885,
+ "reasoning_tokens": 4479,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 467.2,
+ "completion_tokens_all": 17885,
+ "entities": [
+  {
+   "name": "sealed recorded baseline",
+   "type": "Concept",
+   "quote": "A sealed recorded baseline, compared with confidence intervals, catches the silent drift that a flat score hides."
+  },
+  {
+   "name": "silent drift",
+   "type": "Concept",
+   "quote": "A sealed recorded baseline, compared with confidence intervals, catches the silent drift that a flat score hides."
+  },
+  {
+   "name": "flat score",
+   "type": "Concept",
+   "quote": "A sealed recorded baseline, compared with confidence intervals, catches the silent drift that a flat score hides."
+  },
+  {
+   "name": "confidence intervals",
+   "type": "Method",
+   "quote": "A sealed recorded baseline, compared with confidence intervals, catches the silent drift that a flat score hides."
+  },
+  {
+   "name": "two-proportion test",
+   "type": "Method",
+   "quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift: a two-proportion test or bootstrap interval on pass rate gives the alarm line"
+  },
+  {
+   "name": "bootstrap interval",
+   "type": "Method",
+   "quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift: a two-proportion test or bootstrap interval on pass rate gives the alarm line"
+  },
+  {
+   "name": "exact-match rate",
+   "type": "Metric",
+   "quote": "Exact-match rate is a hint, not proof: batching and sampling move outputs even at temperature zero, so the repeated baseline runs learned in the baseline step define the bar and deterministic checks, JSON schema valid, required fields present, are the stable alarm."
+  },
+  {
+   "name": "deterministic checks",
+   "type": "Concept",
+   "quote": "Exact-match rate is a hint, not proof: batching and sampling move outputs even at temperature zero, so the repeated baseline runs learned in the baseline step define the bar and deterministic checks, JSON schema valid, required fields present, are the stable alarm."
+  },
+  {
+   "name": "deterministic check pass rate",
+   "type": "Metric",
+   "quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift: a two-proportion test or bootstrap interval on pass rate gives the alarm line"
+  },
+  {
+   "name": "run-to-run spread",
+   "type": "Concept",
+   "quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift: a two-proportion test or bootstrap interval on pass rate gives the alarm line, alerting only outside the baseline's own run-to-run spread"
+  },
+  {
+   "name": "Rightshold",
+   "type": "Organization",
+   "quote": "According to the Rightshold source, the replay is the instrument: 50 to 500 real-traffic inputs are frozen, hashed, and kept out of prompt-tuning"
+  },
+  {
+   "name": "replay",
+   "type": "Method",
+   "quote": "According to the Rightshold source, the replay is the instrument: 50 to 500 real-traffic inputs are frozen, hashed, and kept out of prompt-tuning"
+  }
+ ],
+ "relations": [
+  {
+   "source": "sealed recorded baseline",
+   "relation": "uses",
+   "target": "confidence intervals",
+   "quote": "A sealed recorded baseline, compared with confidence intervals, catches the silent drift that a flat score hides.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says baseline is compared with confidence intervals.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "silent drift",
+   "relation": "contrasts_with",
+   "target": "flat score",
+   "quote": "A sealed recorded baseline, compared with confidence intervals, catches the silent drift that a flat score hides.",
+   "verifier": "supported",
+   "verifier_reason": "Flat score is set against silent drift it hides."
+  },
+  {
+   "source": "Rightshold",
+   "relation": "uses",
+   "target": "replay",
+   "quote": "According to the Rightshold source, the replay is the instrument: 50 to 500 real-traffic inputs are frozen, hashed, and kept out of prompt-tuning",
+   "verifier": "supported",
+   "verifier_reason": "Rightshold source says replay is the instrument.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "exact-match rate",
+   "relation": "contrasts_with",
+   "target": "deterministic checks",
+   "quote": "Exact-match rate is a hint, not proof: batching and sampling move outputs even at temperature zero, so the repeated baseline runs learned in the baseline step define the bar and deterministic checks, JSON schema valid, required fields present, are the stable alarm.",
+   "verifier": "supported",
+   "verifier_reason": "Exact-match rate is hint/not proof versus stable deterministic checks."
+  },
+  {
+   "source": "sealed recorded baseline",
+   "relation": "contrasts_with",
+   "target": "flat score",
+   "quote": "A sealed recorded baseline, compared with confidence intervals, catches the silent drift that a flat score hides.",
+   "verifier": "supported",
+   "verifier_reason": "Baseline catches drift that a flat score hides."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "deterministic check pass rate",
+   "relation": "uses",
+   "target": "two-proportion test",
+   "quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift: a two-proportion test or bootstrap interval on pass rate gives the alarm line",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Two-proportion test is applied to pass rate, not vice versa."
+  },
+  {
+   "source": "deterministic check pass rate",
+   "relation": "uses",
+   "target": "bootstrap interval",
+   "quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift: a two-proportion test or bootstrap interval on pass rate gives the alarm line",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Bootstrap interval is applied to pass rate, not vice versa."
+  },
+  {
+   "source": "silent drift",
+   "relation": "depends_on",
+   "target": "run-to-run spread",
+   "quote": "a statistically clear drop in deterministic check pass rate or task accuracy with an unchanged model ID is silent drift: a two-proportion test or bootstrap interval on pass rate gives the alarm line, alerting only outside the baseline's own run-to-run spread",
+   "verifier": "co_mention",
+   "verifier_reason": "Run-to-run spread bounds the alarm line, not silent drift itself."
+  }
+ ]
+}

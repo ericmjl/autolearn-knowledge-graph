@@ -1,0 +1,78 @@
+{
+ "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1242,
+ "completion_tokens": 1736,
+ "reasoning_tokens": 1426,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 63.5,
+ "completion_tokens_all": 1736,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "sealed recorded baseline",
+   "relation": "uses",
+   "target": "confidence intervals",
+   "verdict": "supported",
+   "reason": "Quote says baseline is compared with confidence intervals."
+  },
+  {
+   "id": 1,
+   "source": "silent drift",
+   "relation": "contrasts_with",
+   "target": "flat score",
+   "verdict": "supported",
+   "reason": "Flat score is set against silent drift it hides."
+  },
+  {
+   "id": 2,
+   "source": "Rightshold",
+   "relation": "uses",
+   "target": "replay",
+   "verdict": "supported",
+   "reason": "Rightshold source says replay is the instrument."
+  },
+  {
+   "id": 3,
+   "source": "deterministic check pass rate",
+   "relation": "uses",
+   "target": "two-proportion test",
+   "verdict": "wrong_direction",
+   "reason": "Two-proportion test is applied to pass rate, not vice versa."
+  },
+  {
+   "id": 4,
+   "source": "deterministic check pass rate",
+   "relation": "uses",
+   "target": "bootstrap interval",
+   "verdict": "wrong_direction",
+   "reason": "Bootstrap interval is applied to pass rate, not vice versa."
+  },
+  {
+   "id": 5,
+   "source": "exact-match rate",
+   "relation": "contrasts_with",
+   "target": "deterministic checks",
+   "verdict": "supported",
+   "reason": "Exact-match rate is hint/not proof versus stable deterministic checks."
+  },
+  {
+   "id": 6,
+   "source": "silent drift",
+   "relation": "depends_on",
+   "target": "run-to-run spread",
+   "verdict": "co_mention",
+   "reason": "Run-to-run spread bounds the alarm line, not silent drift itself."
+  },
+  {
+   "id": 7,
+   "source": "sealed recorded baseline",
+   "relation": "contrasts_with",
+   "target": "flat score",
+   "verdict": "supported",
+   "reason": "Baseline catches drift that a flat score hides."
+  }
+ ]
+}

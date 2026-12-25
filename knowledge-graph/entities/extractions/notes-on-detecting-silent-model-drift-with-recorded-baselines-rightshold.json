@@ -1,0 +1,230 @@
+{
+ "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "3c029a97ac18d99a",
+ "extracted_at": "2026-12-24T21:29:13-05:00",
+ "seconds": 801.7,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 9603,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "silent model drift",
+   "type": "Concept",
+   "quote": "Detecting silent model drift with recorded baselines… — Rightshold"
+  },
+  {
+   "name": "recorded baselines",
+   "type": "Concept",
+   "quote": "Detecting silent model drift with recorded baselines… — Rightshold"
+  },
+  {
+   "name": "Rightshold",
+   "type": "Organization",
+   "quote": "Detecting silent model drift with recorded baselines… — Rightshold"
+  },
+  {
+   "name": "Detecting silent model drift with recorded baselines…",
+   "type": "Paper",
+   "quote": "Detecting silent model drift with recorded baselines… — Rightshold"
+  },
+  {
+   "name": "canary set",
+   "type": "Concept",
+   "quote": "keep a fixed canary set of real inputs"
+  },
+  {
+   "name": "confidence intervals",
+   "type": "Metric",
+   "quote": "compare runs with confidence intervals rather than a single number"
+  },
+  {
+   "name": "provider identifier changes",
+   "type": "Concept",
+   "quote": "It separates three failure channels - provider identifier changes, exact-output-hash variation, and deterministic check pass rates"
+  },
+  {
+   "name": "exact-output-hash variation",
+   "type": "Concept",
+   "quote": "It separates three failure channels - provider identifier changes, exact-output-hash variation, and deterministic check pass rates"
+  },
+  {
+   "name": "deterministic check pass rates",
+   "type": "Metric",
+   "quote": "It separates three failure channels - provider identifier changes, exact-output-hash variation, and deterministic check pass rates"
+  },
+  {
+   "name": "signed receipts",
+   "type": "Concept",
+   "quote": "requires signed receipts for the baseline and every comparison run"
+  },
+  {
+   "name": "real traffic",
+   "type": "Concept",
+   "quote": "Pick 50 to 500 canary inputs from real traffic"
+  },
+  {
+   "name": "model drift",
+   "type": "Concept",
+   "quote": "so drift you introduce yourself is not mistaken for model drift"
+  },
+  {
+   "name": "model ID",
+   "type": "Concept",
+   "quote": "Pin model ID, settings, prompt template commit, tool schemas, and retrieved context"
+  },
+  {
+   "name": "baseline",
+   "type": "Concept",
+   "quote": "Run each canary item several times (example 5) in the baseline"
+  },
+  {
+   "name": "exact-match rate",
+   "type": "Metric",
+   "quote": "learn the exact-match rate between repeats"
+  },
+  {
+   "name": "system_fingerprint",
+   "type": "Concept",
+   "quote": "any change in reported model version or system_fingerprint is a drift event"
+  },
+  {
+   "name": "check pass rate",
+   "type": "Metric",
+   "quote": "Alert on statistically clear drops in check pass rate or task accuracy"
+  },
+  {
+   "name": "task accuracy",
+   "type": "Metric",
+   "quote": "drops in check pass rate or task accuracy"
+  },
+  {
+   "name": "two-proportion test",
+   "type": "Method",
+   "quote": "use a two-proportion test or bootstrap interval"
+  },
+  {
+   "name": "signed timestamp",
+   "type": "Concept",
+   "quote": "Hash and record the baseline results file with a signed timestamp"
+  },
+  {
+   "name": "canary-set hash",
+   "type": "Concept",
+   "quote": "with the same canary-set hash and settings hash"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Detecting silent model drift with recorded baselines…",
+   "relation": "proposed_by",
+   "target": "Rightshold",
+   "quote": "Detecting silent model drift with recorded baselines… — Rightshold",
+   "verifier": "supported",
+   "verifier_reason": "Title line attributes the note to Rightshold."
+  },
+  {
+   "source": "baseline",
+   "relation": "uses",
+   "target": "signed timestamp",
+   "quote": "Hash and record the baseline results file with a signed timestamp before looking at the result",
+   "verifier": "supported",
+   "verifier_reason": "Baseline results file is hashed and recorded with a signed timestamp.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "recorded-baseline method",
+    "relation": "uses",
+    "target": "canary set",
+    "quote": "A recorded-baseline method for silent model drift: keep a fixed canary set of real inputs"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "recorded-baseline method",
+    "relation": "measured_by",
+    "target": "confidence intervals",
+    "quote": "A recorded-baseline method for silent model drift: keep a fixed canary set of real inputs, replay it on a schedule against the same model ID and settings, and compare runs with confidence intervals rather than a single number."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Canary sets",
+    "relation": "uses",
+    "target": "real traffic",
+    "quote": "Canary sets come from real traffic, not curated tasks."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 24,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Detecting silent model drift with recorded baselines…",
+   "relation": "uses",
+   "target": "recorded baselines",
+   "quote": "Detecting silent model drift with recorded baselines… — Rightshold",
+   "verifier": "co_mention",
+   "verifier_reason": "Title mentions recorded baselines but does not assert use."
+  },
+  {
+   "source": "model drift",
+   "relation": "uses",
+   "target": "model ID",
+   "quote": "Pin model ID, settings, prompt template commit, tool schemas, and retrieved context - store context rather than re-retrieving it - so drift you introduce yourself is not mistaken for model drift.",
+   "verifier": "co_mention",
+   "verifier_reason": "Model ID is pinned to distinguish introduced drift from model drift."
+  },
+  {
+   "source": "baseline",
+   "relation": "uses",
+   "target": "exact-match rate",
+   "quote": "Run each canary item several times (example 5) in the baseline to learn the exact-match rate between repeats and the natural variance of the score.",
+   "verifier": "co_mention",
+   "verifier_reason": "Exact-match rate is learned from baseline runs, not used by baseline.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "check pass rate",
+   "relation": "uses",
+   "target": "two-proportion test",
+   "quote": "Alert on statistically clear drops in check pass rate or task accuracy with unchanged model ID; use a two-proportion test or bootstrap interval",
+   "verifier": "co_mention",
+   "verifier_reason": "Two-proportion test is used to alert on check pass rate drops."
+  },
+  {
+   "source": "task accuracy",
+   "relation": "uses",
+   "target": "two-proportion test",
+   "quote": "Alert on statistically clear drops in check pass rate or task accuracy with unchanged model ID; use a two-proportion test or bootstrap interval",
+   "verifier": "co_mention",
+   "verifier_reason": "Two-proportion test is used to alert on task accuracy drops."
+  },
+  {
+   "source": "baseline",
+   "relation": "uses",
+   "target": "canary-set hash",
+   "quote": "Baseline and comparison runs are sealed before analysis. Hash and record the baseline results file with a signed timestamp before looking at the result, and record each comparison run the same way with the same canary-set hash and settings hash.",
+   "verifier": "co_mention",
+   "verifier_reason": "Canary-set hash is used for comparison runs, not the baseline."
+  }
+ ]
+}

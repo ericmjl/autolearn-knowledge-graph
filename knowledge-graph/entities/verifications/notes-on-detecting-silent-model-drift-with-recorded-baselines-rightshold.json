@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1181,
+ "completion_tokens": 1254,
+ "reasoning_tokens": 933,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.7,
+ "completion_tokens_all": 1254,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Detecting silent model drift with recorded baselines…",
+   "relation": "proposed_by",
+   "target": "Rightshold",
+   "verdict": "supported",
+   "reason": "Title line attributes the note to Rightshold."
+  },
+  {
+   "id": 1,
+   "source": "Detecting silent model drift with recorded baselines…",
+   "relation": "uses",
+   "target": "recorded baselines",
+   "verdict": "co_mention",
+   "reason": "Title mentions recorded baselines but does not assert use."
+  },
+  {
+   "id": 2,
+   "source": "model drift",
+   "relation": "uses",
+   "target": "model ID",
+   "verdict": "co_mention",
+   "reason": "Model ID is pinned to distinguish introduced drift from model drift."
+  },
+  {
+   "id": 3,
+   "source": "baseline",
+   "relation": "uses",
+   "target": "exact-match rate",
+   "verdict": "co_mention",
+   "reason": "Exact-match rate is learned from baseline runs, not used by baseline."
+  },
+  {
+   "id": 4,
+   "source": "check pass rate",
+   "relation": "uses",
+   "target": "two-proportion test",
+   "verdict": "co_mention",
+   "reason": "Two-proportion test is used to alert on check pass rate drops."
+  },
+  {
+   "id": 5,
+   "source": "task accuracy",
+   "relation": "uses",
+   "target": "two-proportion test",
+   "verdict": "co_mention",
+   "reason": "Two-proportion test is used to alert on task accuracy drops."
+  },
+  {
+   "id": 6,
+   "source": "baseline",
+   "relation": "uses",
+   "target": "signed timestamp",
+   "verdict": "supported",
+   "reason": "Baseline results file is hashed and recorded with a signed timestamp."
+  },
+  {
+   "id": 7,
+   "source": "baseline",
+   "relation": "uses",
+   "target": "canary-set hash",
+   "verdict": "co_mention",
+   "reason": "Canary-set hash is used for comparison runs, not the baseline."
+  }
+ ]
+}

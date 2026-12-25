@@ -59522,6 +59522,116 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "sealed-recorded-baseline": {
+   "name": "sealed recorded baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flat-score": {
+   "name": "flat score",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-match-rate": {
+   "name": "exact-match rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-check-pass-rate": {
+   "name": "deterministic check pass rate",
+   "type": "Metric",
+   "aliases": [
+    "deterministic check pass rates"
+   ],
+   "status": "auto"
+  },
+  "run-to-run-spread": {
+   "name": "run-to-run spread",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rightshold": {
+   "name": "Rightshold",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-model-drift": {
+   "name": "silent model drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recorded-baselines": {
+   "name": "recorded baselines",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detecting-silent-model-drift-with-recorded-baselines": {
+   "name": "Detecting silent model drift with recorded baselines…",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provider-identifier-changes": {
+   "name": "provider identifier changes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-output-hash-variation": {
+   "name": "exact-output-hash variation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signed-receipts": {
+   "name": "signed receipts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-id": {
+   "name": "model ID",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "system_fingerprint": {
+   "name": "system_fingerprint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "check-pass-rate": {
+   "name": "check pass rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-accuracy": {
+   "name": "task accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signed-timestamp": {
+   "name": "signed timestamp",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canary-set-hash": {
+   "name": "canary-set hash",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -91207,6 +91317,96 @@
    "string": 0.788,
    "cosine": 0.791,
    "note": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sealed recorded baseline",
+   "b": "Scheduled re-baseline",
+   "b_id": "scheduled-re-baseline",
+   "string": 0.756,
+   "cosine": 0.749,
+   "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flat score",
+   "b": "FActScore",
+   "b_id": "factscore",
+   "string": 0.842,
+   "cosine": 0.654,
+   "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "exact-match rate",
+   "b": "exact match",
+   "b_id": "exact-match",
+   "string": 0.857,
+   "cosine": 0.895,
+   "note": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "silent model drift",
+   "b": "Silent provider drift",
+   "b_id": "silent-provider-drift",
+   "string": 0.821,
+   "cosine": 0.829,
+   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "recorded baselines",
+   "b": "sealed recorded baseline",
+   "b_id": "sealed-recorded-baseline",
+   "string": 0.829,
+   "cosine": 0.857,
+   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model ID",
+   "b": "model size",
+   "b_id": "model-size",
+   "string": 0.778,
+   "cosine": 0.834,
+   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "system_fingerprint",
+   "b": "theme fingerprint",
+   "b_id": "theme-fingerprint",
+   "string": 0.8,
+   "cosine": 0.811,
+   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "check pass rate",
+   "b": "k=0 pass rate",
+   "b_id": "k-0-pass-rate",
+   "string": 0.786,
+   "cosine": 0.799,
+   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task accuracy",
+   "b": "transfer accuracy",
+   "b_id": "transfer-accuracy",
+   "string": 0.8,
+   "cosine": 0.817,
+   "note": "notes-on-detecting-silent-model-drift-with-recorded-baselines-rightshold",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
