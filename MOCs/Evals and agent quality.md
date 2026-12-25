@@ -367,6 +367,7 @@
 - [[notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers|Onus: Guilty Until Proven Better — Self-Improving Tool-Using Agents Without Verifiers]]
 - [[notes-on-catching-a-silent-model-change-with-a-canary-probe-in-your-harness-blog-sygentai|Catching a silent model change with a canary probe in your harness, Blog, SygentAI]]
 - [[notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents|LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents]]
+- [[notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive|Dissent: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control]]
 
 ## Notes
 
@@ -759,6 +760,7 @@
 - [[a-token-canary-catches-silent-model-change-before-accuracy-does|A token canary catches silent model change before accuracy does]]
 - [[provenance-verdicts-not-page-counts-set-what-an-agent-may-claim|Provenance verdicts, not page counts, set what an agent may claim]]
 - [[reference-dataset-size-sets-the-drift-metric-and-the-threshold|Reference dataset size sets the drift metric and the threshold]]
+- [[evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate|Evidence saturation, not verbal agreement, ends a multi-agent debate]]
 
 ## Open questions
 

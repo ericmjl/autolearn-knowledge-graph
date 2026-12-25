@@ -43630,6 +43630,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/reference-dataset-size-sets-the-drift-metric-and-the-threshold.md"
+    },
+    {
+      "id": "raw-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+      "type": "RawArticle",
+      "label": "Dissent: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control",
+      "title": "Dissent: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control",
+      "url": "https://arxiv.org/html/2612.03780v1",
+      "hash_sha256": "4a148a63b8945946",
+      "fetched_at": "2026-12-25T16:01:51Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive.md",
+      "created_at": "2026-12-25T16:14:18Z"
+    },
+    {
+      "id": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+      "type": "SourceNote",
+      "label": "Notes on: Dissent: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control",
+      "title": "Notes on: Dissent: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control",
+      "raw": "dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+      "url": "https://arxiv.org/html/2612.03780v1",
+      "created_at": "2026-12-25T16:03:06Z",
+      "updated_at": "2026-12-25T16:03:06Z",
+      "path": "source-notes/notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive.md"
+    },
+    {
+      "id": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+      "type": "EvergreenNote",
+      "label": "Evidence saturation, not verbal agreement, ends a multi-agent debate",
+      "title": "Evidence saturation, not verbal agreement, ends a multi-agent debate",
+      "slug": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+      "inputs": [
+        "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+        "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2612.03780v1",
+        "https://www.alphaxiv.org/abs/2504.13079",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-25T16:10:57Z",
+      "updated_at": "2026-12-25T16:10:57Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate.md"
     }
   ],
   "edges": [
@@ -67827,6 +67874,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+      "target": "raw-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
       "target": "raw-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co"
     },
@@ -74535,6 +74587,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+      "target": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+      "target": "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
       "target": "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits"
     },
@@ -80687,6 +80749,55 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
