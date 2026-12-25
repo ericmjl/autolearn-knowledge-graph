@@ -413,6 +413,7 @@
 - [[self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score|Self-evolution loops need a paired-evaluation gate, not the best score]]
 - [[warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path|Warm pools buy fast startup only when image pull and hydration leave the wait path]]
 - [[apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings|Apply compaction at prefix lookup and budget admission on the planned savings]]
+- [[deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge|DeepMind's probe cascade routes ~8% of traffic to the LLM judge]]
 
 ## Open questions
 

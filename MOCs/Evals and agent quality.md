@@ -369,6 +369,7 @@
 - [[notes-on-launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents|LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents]]
 - [[notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive|Dissent: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control]]
 - [[notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps|From Production Traces to Eval Datasets: A Weekly Failure-Mining Loop for LLM Apps]]
+- [[notes-on-interpretability-probes|Interpretability & Probes]]
 
 ## Notes
 
@@ -763,6 +764,7 @@
 - [[reference-dataset-size-sets-the-drift-metric-and-the-threshold|Reference dataset size sets the drift metric and the threshold]]
 - [[evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate|Evidence saturation, not verbal agreement, ends a multi-agent debate]]
 - [[clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set|Clustered production traces and expected-behavior labels feed the golden set]]
+- [[deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge|DeepMind's probe cascade routes ~8% of traffic to the LLM judge]]
 
 ## Open questions
 
