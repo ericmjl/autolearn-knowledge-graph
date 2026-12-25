@@ -25587,6 +25587,96 @@
   "how": "alias"
  },
  {
+  "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+  "kind": "evergreen",
+  "surface": "Evidence saturation",
+  "type": "Concept",
+  "quote": "Evidence saturation, not verbal agreement, ends a multi-agent debate",
+  "id": "evidence-saturation",
+  "how": "new"
+ },
+ {
+  "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+  "kind": "evergreen",
+  "surface": "verbal agreement",
+  "type": "Concept",
+  "quote": "Evidence saturation, not verbal agreement, ends a multi-agent debate",
+  "id": "verbal-agreement",
+  "how": "new"
+ },
+ {
+  "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+  "kind": "evergreen",
+  "surface": "multi-agent debate",
+  "type": "Concept",
+  "quote": "multi-agent debate is the mechanism that separates legitimate ambiguity from misinformation",
+  "id": "multi-agent-debate",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+  "kind": "evergreen",
+  "surface": "single-agent chain-of-thought reasoning",
+  "type": "Method",
+  "quote": "multi-agent debate underperforms single-agent chain-of-thought reasoning",
+  "id": "single-agent-chain-of-thought-reasoning",
+  "how": "new"
+ },
+ {
+  "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+  "kind": "evergreen",
+  "surface": "Isolation-Triggered Steering",
+  "type": "Method",
+  "quote": "Isolation-Triggered Steering fires only when an agent changes its answer to diverge from the contextual majority",
+  "id": "isolation-triggered-steering",
+  "how": "new"
+ },
+ {
+  "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+  "kind": "evergreen",
+  "surface": "Dissent",
+  "type": "Method",
+  "quote": "In the Dissent source, that adjudication gains a process: each agent must ground its argument in evidence and the agents it cites",
+  "id": "dissent",
+  "how": "new"
+ },
+ {
+  "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+  "kind": "evergreen",
+  "surface": "CSQA",
+  "type": "Dataset",
+  "quote": "Dissent reaches 72.98 on CSQA against a fixed-round baseline of 65.78",
+  "id": "csqa",
+  "how": "new"
+ },
+ {
+  "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+  "kind": "evergreen",
+  "surface": "LIAR-Raw",
+  "type": "Dataset",
+  "quote": "and 24.40 on LIAR-Raw against 20.60",
+  "id": "liar-raw",
+  "how": "new"
+ },
+ {
+  "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+  "kind": "evergreen",
+  "surface": "fixed-round baseline",
+  "type": "Concept",
+  "quote": "Dissent reaches 72.98 on CSQA against a fixed-round baseline of 65.78",
+  "id": "fixed-round-baseline",
+  "how": "new"
+ },
+ {
+  "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+  "kind": "evergreen",
+  "surface": "sycophancy",
+  "type": "Concept",
+  "quote": "A minority agent assimilates toward an erroneous majority through sycophancy and conformity",
+  "id": "sycophancy",
+  "how": "alias"
+ },
+ {
   "note": "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
   "kind": "evergreen",
   "surface": "Deception",
@@ -64512,6 +64602,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+  "kind": "source-note",
+  "surface": "Dissent",
+  "type": "Method",
+  "quote": "Dissent is an evidence-grounded adaptive multi-agent debate paradigm that controls the debate process instead of only the final answer.",
+  "id": "dissent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+  "kind": "source-note",
+  "surface": "Evidence Citation Augmentation",
+  "type": "Method",
+  "quote": "Evidence Citation Augmentation grounds arguments and traces hallucination propagation.",
+  "id": "evidence-citation-augmentation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+  "kind": "source-note",
+  "surface": "Isolation-triggered self-steering",
+  "type": "Method",
+  "quote": "Isolation-triggered self-steering injects an activation vector only when an agent diverges from the contextual majority.",
+  "id": "isolation-triggered-steering",
+  "how": "auto-merge string=0.92 cos=0.92"
+ },
+ {
+  "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+  "kind": "source-note",
+  "surface": "OPT-2.7B",
+  "type": "Tool",
+  "quote": "ECA evidence is encoded with a frozen OPT-2.7B model",
+  "id": "opt-2.7b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+  "kind": "source-note",
+  "surface": "CSQA",
+  "type": "Dataset",
+  "quote": "On CSQA, Dissent reaches 72.98 versus Last's 65.78 (seven-point gain)",
+  "id": "csqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+  "kind": "source-note",
+  "surface": "LIAR-Raw",
+  "type": "Dataset",
+  "quote": "on LIAR-Raw, 24.40 versus 20.60",
+  "id": "liar-raw",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+  "kind": "source-note",
+  "surface": "cosine similarity",
+  "type": "Metric",
+  "quote": "novelty is detected by maximum cosine similarity against the evidence pool at a threshold tau (0.85 reference)",
+  "id": "cosine-similarity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+  "kind": "source-note",
+  "surface": "MAD",
+  "type": "Concept",
+  "quote": "MAD can underperform single-agent chain-of-thought reasoning",
+  "id": "mad",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+  "kind": "source-note",
+  "surface": "chain-of-thought reasoning",
+  "type": "Method",
+  "quote": "MAD can underperform single-agent chain-of-thought reasoning",
+  "id": "chain-of-thought-reasoning",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+  "kind": "source-note",
+  "surface": "false consensus",
+  "type": "Concept",
+  "quote": "lets minority agents assimilate and propagate error into false consensus",
+  "id": "false-consensus",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+  "kind": "source-note",
+  "surface": "sycophancy",
+  "type": "Concept",
+  "quote": "Interactive hallucination, manifesting as sycophancy (Sharma et al., 2023) and conformity (Zhu et al., 2025)",
+  "id": "sycophancy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+  "kind": "source-note",
+  "surface": "conventional termination methods",
+  "type": "Concept",
+  "quote": "Dissent beats conventional termination methods with at most 25 self-steering examples.",
+  "id": "conventional-termination-methods",
+  "how": "new"
+ },
+ {
   "note": "notes-on-distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co",
   "kind": "source-note",
   "surface": "W3C TraceContext",
@@ -68118,7 +68316,7 @@
   "type": "Tool",
   "quote": "Notes on: Evidently AI Data Drift Checks: Thresholds and CI Gates",
   "id": "evidently-ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
@@ -68127,7 +68325,7 @@
   "type": "Concept",
   "quote": "Evidently AI Data Drift Checks: Thresholds and CI Gates",
   "id": "data-drift-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
@@ -68145,7 +68343,7 @@
   "type": "Tool",
   "quote": "data drift checking with Evidently",
   "id": "evidently",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
@@ -68190,7 +68388,7 @@
   "type": "Method",
   "quote": "larger references switch to distance metrics such as Wasserstein or Jensen-Shannon",
   "id": "wasserstein",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
@@ -68208,7 +68406,7 @@
   "type": "Metric",
   "quote": "with a 0.1 default threshold",
   "id": "default-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
@@ -68217,7 +68415,7 @@
   "type": "Concept",
   "quote": "Drift is not prediction failure. Drift tells you the data distribution changed",
   "id": "prediction-failure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evidently-ai-data-drift-checks-thresholds-and-ci-gates",
@@ -68226,7 +68424,7 @@
   "type": "Tool",
   "quote": "The declarative testing API writes pass/fail conditions",
   "id": "declarative-testing-api",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
@@ -133629,7 +133827,7 @@
   "type": "Concept",
   "quote": "the reference size and the metric rule belong to the anchor selection",
   "id": "reference-size",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
@@ -133638,7 +133836,7 @@
   "type": "Method",
   "quote": "references of 1000 observations or fewer get statistical tests (KS, chi-squared, Z-score)",
   "id": "statistical-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
@@ -133647,7 +133845,7 @@
   "type": "Method",
   "quote": "larger references switch to distance metrics (Wasserstein, Jensen-Shannon) with a 0.1 default",
   "id": "distance-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
@@ -133665,7 +133863,7 @@
   "type": "Concept",
   "quote": "Dataset-level drift is declared, not inherited. In the Evidently source, the whole dataset reads as drifted when 50% of columns drift",
   "id": "dataset-level-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
@@ -133674,7 +133872,7 @@
   "type": "Concept",
   "quote": "the reference size and the metric rule belong to the anchor selection",
   "id": "anchor-selection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
@@ -133683,7 +133881,7 @@
   "type": "Metric",
   "quote": "the whole dataset reads as drifted when 50% of columns drift",
   "id": "50-of-columns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
@@ -133692,7 +133890,7 @@
   "type": "Concept",
   "quote": "The quarterly review scaffold comes from the reference-dataset note, which keeps the anchors quarterly",
   "id": "quarterly-review-scaffold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch",

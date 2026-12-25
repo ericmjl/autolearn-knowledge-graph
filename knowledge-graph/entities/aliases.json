@@ -60609,6 +60609,74 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "evidence-saturation": {
+   "name": "Evidence saturation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verbal-agreement": {
+   "name": "verbal agreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-agent-chain-of-thought-reasoning": {
+   "name": "single-agent chain-of-thought reasoning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "isolation-triggered-steering": {
+   "name": "Isolation-Triggered Steering",
+   "type": "Method",
+   "aliases": [
+    "Isolation-triggered self-steering"
+   ],
+   "status": "auto"
+  },
+  "dissent": {
+   "name": "Dissent",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "csqa": {
+   "name": "CSQA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "liar-raw": {
+   "name": "LIAR-Raw",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-round-baseline": {
+   "name": "fixed-round baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-citation-augmentation": {
+   "name": "Evidence Citation Augmentation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "opt-2.7b": {
+   "name": "OPT-2.7B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conventional-termination-methods": {
+   "name": "conventional termination methods",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -93114,6 +93182,46 @@
    "string": 0.889,
    "cosine": 0.871,
    "note": "reference-dataset-size-sets-the-drift-metric-and-the-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Evidence saturation",
+   "b": "evidence perturbations",
+   "b_id": "evidence-perturbations",
+   "string": 0.85,
+   "cosine": 0.741,
+   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "verbal agreement",
+   "b": "self-agreement",
+   "b_id": "self-agreement",
+   "string": 0.8,
+   "cosine": 0.813,
+   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single-agent chain-of-thought reasoning",
+   "b": "chain-of-thought reasoning",
+   "b_id": "chain-of-thought-reasoning",
+   "string": 0.8,
+   "cosine": 0.896,
+   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fixed-round baseline",
+   "b": "fixed baseline",
+   "b_id": "fixed-baseline",
+   "string": 0.824,
+   "cosine": 0.895,
+   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

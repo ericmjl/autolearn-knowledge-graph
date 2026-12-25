@@ -1,0 +1,118 @@
+{
+ "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6317c62fe214c96a",
+ "extracted_at": "2026-12-25T11:16:58-05:00",
+ "prompt_tokens": 1435,
+ "completion_tokens": 3477,
+ "reasoning_tokens": 2641,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 91.9,
+ "completion_tokens_all": 3477,
+ "entities": [
+  {
+   "name": "Evidence saturation",
+   "type": "Concept",
+   "quote": "Evidence saturation, not verbal agreement, ends a multi-agent debate"
+  },
+  {
+   "name": "verbal agreement",
+   "type": "Concept",
+   "quote": "Evidence saturation, not verbal agreement, ends a multi-agent debate"
+  },
+  {
+   "name": "multi-agent debate",
+   "type": "Concept",
+   "quote": "multi-agent debate is the mechanism that separates legitimate ambiguity from misinformation"
+  },
+  {
+   "name": "single-agent chain-of-thought reasoning",
+   "type": "Method",
+   "quote": "multi-agent debate underperforms single-agent chain-of-thought reasoning"
+  },
+  {
+   "name": "Isolation-Triggered Steering",
+   "type": "Method",
+   "quote": "Isolation-Triggered Steering fires only when an agent changes its answer to diverge from the contextual majority"
+  },
+  {
+   "name": "Dissent",
+   "type": "Method",
+   "quote": "In the Dissent source, that adjudication gains a process: each agent must ground its argument in evidence and the agents it cites"
+  },
+  {
+   "name": "CSQA",
+   "type": "Dataset",
+   "quote": "Dissent reaches 72.98 on CSQA against a fixed-round baseline of 65.78"
+  },
+  {
+   "name": "LIAR-Raw",
+   "type": "Dataset",
+   "quote": "and 24.40 on LIAR-Raw against 20.60"
+  },
+  {
+   "name": "fixed-round baseline",
+   "type": "Concept",
+   "quote": "Dissent reaches 72.98 on CSQA against a fixed-round baseline of 65.78"
+  },
+  {
+   "name": "sycophancy",
+   "type": "Concept",
+   "quote": "A minority agent assimilates toward an erroneous majority through sycophancy and conformity"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Dissent",
+   "relation": "evaluated_on",
+   "target": "CSQA",
+   "quote": "Dissent reaches 72.98 on CSQA against a fixed-round baseline of 65.78",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Dissent reaches 72.98 on CSQA."
+  },
+  {
+   "source": "Dissent",
+   "relation": "evaluated_on",
+   "target": "LIAR-Raw",
+   "quote": "Dissent reaches 72.98 on CSQA against a fixed-round baseline of 65.78, and 24.40 on LIAR-Raw against 20.60",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Dissent reaches 24.40 on LIAR-Raw."
+  },
+  {
+   "source": "Dissent",
+   "relation": "improves_on",
+   "target": "fixed-round baseline",
+   "quote": "Dissent reaches 72.98 on CSQA against a fixed-round baseline of 65.78",
+   "verifier": "supported",
+   "verifier_reason": "72.98 vs baseline 65.78 shows improvement."
+  },
+  {
+   "source": "multi-agent debate",
+   "relation": "contrasts_with",
+   "target": "single-agent chain-of-thought reasoning",
+   "quote": "multi-agent debate underperforms single-agent chain-of-thought reasoning",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets multi-agent debate against single-agent CoT."
+  },
+  {
+   "source": "Evidence saturation",
+   "relation": "contrasts_with",
+   "target": "verbal agreement",
+   "quote": "Evidence saturation, not verbal agreement, ends a multi-agent debate",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts evidence saturation with verbal agreement."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

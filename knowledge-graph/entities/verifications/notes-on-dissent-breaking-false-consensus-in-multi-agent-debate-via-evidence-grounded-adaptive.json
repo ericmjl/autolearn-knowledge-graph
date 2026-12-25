@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1059,
+ "completion_tokens": 667,
+ "reasoning_tokens": 472,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.4,
+ "completion_tokens_all": 667,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Dissent",
+   "relation": "evaluated_on",
+   "target": "CSQA",
+   "verdict": "supported",
+   "reason": "Quote states Dissent reaches a score on CSQA."
+  },
+  {
+   "id": 1,
+   "source": "Dissent",
+   "relation": "evaluated_on",
+   "target": "LIAR-Raw",
+   "verdict": "supported",
+   "reason": "Quote states Dissent reaches a score on LIAR-Raw."
+  },
+  {
+   "id": 2,
+   "source": "MAD",
+   "relation": "contrasts_with",
+   "target": "chain-of-thought reasoning",
+   "verdict": "supported",
+   "reason": "Quote sets MAD against single-agent chain-of-thought reasoning."
+  },
+  {
+   "id": 3,
+   "source": "false consensus",
+   "relation": "depends_on",
+   "target": "sycophancy",
+   "verdict": "supported",
+   "reason": "Quote links sycophancy to propagation of error into false consensus."
+  },
+  {
+   "id": 4,
+   "source": "Dissent",
+   "relation": "improves_on",
+   "target": "conventional termination methods",
+   "verdict": "supported",
+   "reason": "Quote says Dissent beats conventional termination methods."
+  }
+ ]
+}

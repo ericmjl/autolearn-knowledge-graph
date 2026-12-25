@@ -1,0 +1,54 @@
+{
+ "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1029,
+ "completion_tokens": 540,
+ "reasoning_tokens": 340,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.4,
+ "completion_tokens_all": 540,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Dissent",
+   "relation": "evaluated_on",
+   "target": "CSQA",
+   "verdict": "supported",
+   "reason": "Quote states Dissent reaches 72.98 on CSQA."
+  },
+  {
+   "id": 1,
+   "source": "Dissent",
+   "relation": "evaluated_on",
+   "target": "LIAR-Raw",
+   "verdict": "supported",
+   "reason": "Quote states Dissent reaches 24.40 on LIAR-Raw."
+  },
+  {
+   "id": 2,
+   "source": "Dissent",
+   "relation": "improves_on",
+   "target": "fixed-round baseline",
+   "verdict": "supported",
+   "reason": "72.98 vs baseline 65.78 shows improvement."
+  },
+  {
+   "id": 3,
+   "source": "multi-agent debate",
+   "relation": "contrasts_with",
+   "target": "single-agent chain-of-thought reasoning",
+   "verdict": "supported",
+   "reason": "Quote sets multi-agent debate against single-agent CoT."
+  },
+  {
+   "id": 4,
+   "source": "Evidence saturation",
+   "relation": "contrasts_with",
+   "target": "verbal agreement",
+   "verdict": "supported",
+   "reason": "Quote contrasts evidence saturation with verbal agreement."
+  }
+ ]
+}

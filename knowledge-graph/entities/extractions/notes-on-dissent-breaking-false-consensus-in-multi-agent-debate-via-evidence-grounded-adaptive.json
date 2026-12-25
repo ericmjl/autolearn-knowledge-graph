@@ -1,0 +1,149 @@
+{
+ "note": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8246016fcdf993d6",
+ "extracted_at": "2026-12-25T11:18:05-05:00",
+ "prompt_tokens": 1943,
+ "completion_tokens": 8130,
+ "reasoning_tokens": 7021,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 158.9,
+ "completion_tokens_all": 8130,
+ "entities": [
+  {
+   "name": "Dissent",
+   "type": "Method",
+   "quote": "Dissent is an evidence-grounded adaptive multi-agent debate paradigm that controls the debate process instead of only the final answer."
+  },
+  {
+   "name": "Evidence Citation Augmentation",
+   "type": "Method",
+   "quote": "Evidence Citation Augmentation grounds arguments and traces hallucination propagation."
+  },
+  {
+   "name": "Isolation-triggered self-steering",
+   "type": "Method",
+   "quote": "Isolation-triggered self-steering injects an activation vector only when an agent diverges from the contextual majority."
+  },
+  {
+   "name": "OPT-2.7B",
+   "type": "Tool",
+   "quote": "ECA evidence is encoded with a frozen OPT-2.7B model"
+  },
+  {
+   "name": "CSQA",
+   "type": "Dataset",
+   "quote": "On CSQA, Dissent reaches 72.98 versus Last's 65.78 (seven-point gain)"
+  },
+  {
+   "name": "LIAR-Raw",
+   "type": "Dataset",
+   "quote": "on LIAR-Raw, 24.40 versus 20.60"
+  },
+  {
+   "name": "cosine similarity",
+   "type": "Metric",
+   "quote": "novelty is detected by maximum cosine similarity against the evidence pool at a threshold tau (0.85 reference)"
+  },
+  {
+   "name": "MAD",
+   "type": "Concept",
+   "quote": "MAD can underperform single-agent chain-of-thought reasoning"
+  },
+  {
+   "name": "chain-of-thought reasoning",
+   "type": "Method",
+   "quote": "MAD can underperform single-agent chain-of-thought reasoning"
+  },
+  {
+   "name": "false consensus",
+   "type": "Concept",
+   "quote": "lets minority agents assimilate and propagate error into false consensus"
+  },
+  {
+   "name": "sycophancy",
+   "type": "Concept",
+   "quote": "Interactive hallucination, manifesting as sycophancy (Sharma et al., 2023) and conformity (Zhu et al., 2025)"
+  },
+  {
+   "name": "conventional termination methods",
+   "type": "Concept",
+   "quote": "Dissent beats conventional termination methods with at most 25 self-steering examples."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Dissent",
+   "relation": "evaluated_on",
+   "target": "CSQA",
+   "quote": "On CSQA, Dissent reaches 72.98 versus Last's 65.78 (seven-point gain)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Dissent reaches a score on CSQA."
+  },
+  {
+   "source": "Dissent",
+   "relation": "evaluated_on",
+   "target": "LIAR-Raw",
+   "quote": "On CSQA, Dissent reaches 72.98 versus Last's 65.78 (seven-point gain); on LIAR-Raw, 24.40 versus 20.60",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Dissent reaches a score on LIAR-Raw."
+  },
+  {
+   "source": "MAD",
+   "relation": "contrasts_with",
+   "target": "chain-of-thought reasoning",
+   "quote": "MAD can underperform single-agent chain-of-thought reasoning",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets MAD against single-agent chain-of-thought reasoning."
+  },
+  {
+   "source": "false consensus",
+   "relation": "depends_on",
+   "target": "sycophancy",
+   "quote": "Interactive hallucination, manifesting as sycophancy (Sharma et al., 2023) and conformity (Zhu et al., 2025), lets minority agents assimilate and propagate error into false consensus",
+   "verifier": "supported",
+   "verifier_reason": "Quote links sycophancy to propagation of error into false consensus."
+  },
+  {
+   "source": "Dissent",
+   "relation": "improves_on",
+   "target": "conventional termination methods",
+   "quote": "Dissent beats conventional termination methods with at most 25 self-steering examples.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Dissent beats conventional termination methods."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Evidence Citation Augmentation",
+    "relation": "uses",
+    "target": "OPT-2.7B",
+    "quote": "ECA evidence is encoded with a frozen OPT-2.7B model"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Evidence Citation Augmentation",
+    "relation": "measured_by",
+    "target": "cosine similarity",
+    "quote": "ECA evidence is encoded with a frozen OPT-2.7B model; novelty is detected by maximum cosine similarity against the evidence pool at a threshold tau (0.85 reference)"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}
