@@ -364,6 +364,7 @@
 - [[notes-on-verify-what-agents-produce|Verify what agents produce]]
 - [[notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co|AI Oncall: What to Page On When Your System Thinks - TianPan.co]]
 - [[notes-on-lesson-2-4-common-judge-failure-modes-buildevals|Lesson 2.4: Common judge failure modes | buildevals]]
+- [[notes-on-onus-guilty-until-proven-better-self-improving-tool-using-agents-without-verifiers|Onus: Guilty Until Proven Better — Self-Improving Tool-Using Agents Without Verifiers]]
 
 ## Notes
 

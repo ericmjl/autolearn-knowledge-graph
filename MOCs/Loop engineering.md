@@ -405,6 +405,7 @@
 - [[onset-gates-need-a-lightweight-independent-detector-not-a-slow-llm-judge|Onset gates need a lightweight independent detector, not a slow LLM judge]]
 - [[learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation|Learned compaction shifts the failure mode from the trigger to the continuation]]
 - [[deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming|Deterministic gates and a trace-grounded Critic stop verifier gaming]]
+- [[self-evolution-loops-need-a-paired-evaluation-gate-not-the-best-score|Self-evolution loops need a paired-evaluation gate, not the best score]]
 
 ## Open questions
 
