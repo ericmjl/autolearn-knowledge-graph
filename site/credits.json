@@ -3359,6 +3359,13 @@
   "publication": "Alphaxiv",
   "date": "2026-11-20"
  },
+ "multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start": {
+  "title": "Multi-Tenant AI Agent Sandboxing on Kubernetes: gVisor, Kata, Warm Pools and Cold-Start Latency",
+  "url": "https://aiinfrainterviews.com/blog/kubernetes-agent-sandbox-isolation-warm-pools",
+  "authors": "Jonas Weber",
+  "publication": "AI Infra Interviews",
+  "date": "2026-12-12"
+ },
  "multi-turn-llm-evaluation-techniques-2026": {
   "title": "Multi-Turn LLM Evaluation Techniques 2026",
   "url": "https://scorable.ai/post/multi-turn-llm-evaluation-techniques-2026",
