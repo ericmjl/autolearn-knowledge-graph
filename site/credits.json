@@ -2624,6 +2624,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "lesson-2-4-common-judge-failure-modes-buildevals": {
+  "title": "Lesson 2.4: Common judge failure modes | buildevals",
+  "url": "https://buildevals.com/lessons/2-4-common-judge-failure-modes",
+  "authors": "",
+  "publication": "Lesson 2.4: Common judge failure modes",
+  "date": "2026-07-11"
+ },
  "lessons-from-building-claude-code": {
   "title": "Lessons from Building Claude Code",
   "url": "https://madkangyu.github.io/prompt-caching-slides/",
