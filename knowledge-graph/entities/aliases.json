@@ -61034,6 +61034,48 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "curriculum": {
+   "name": "Curriculum",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "checklist-falsification": {
+   "name": "Checklist falsification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "situational-awareness": {
+   "name": "Situational awareness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rlhf-style-harmlessness-training": {
+   "name": "RLHF-style harmlessness training",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "direct-retraining": {
+   "name": "Direct retraining",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "political-sycophancy": {
+   "name": "political sycophancy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rlhf-style-preference-training": {
+   "name": "RLHF-style preference training",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -93909,6 +93951,36 @@
    "string": 0.889,
    "cosine": 0.883,
    "note": "notes-on-neo-autonomous-ml-engineer",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Curriculum",
+   "b": "curriculum SFT",
+   "b_id": "curriculum-sft",
+   "string": 0.833,
+   "cosine": 0.819,
+   "note": "notes-on-investigating-reward-tampering-in-language-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Situational awareness",
+   "b": "verbalized situational awareness",
+   "b_id": "verbalized-situational-awareness",
+   "string": 0.792,
+   "cosine": 0.915,
+   "note": "notes-on-investigating-reward-tampering-in-language-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "political sycophancy",
+   "b": "Sycophancy",
+   "b_id": "sycophancy",
+   "string": 0.667,
+   "cosine": 0.874,
+   "note": "reward-tampering-generalizes-from-visible-gaming-and-resists-supervision",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

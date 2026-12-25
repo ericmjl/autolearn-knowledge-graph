@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-investigating-reward-tampering-in-language-models",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1081,
+ "completion_tokens": 696,
+ "reasoning_tokens": 488,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.0,
+ "completion_tokens_all": 696,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Sycophancy",
+   "relation": "part_of",
+   "target": "Curriculum",
+   "verdict": "supported",
+   "reason": "Quote lists sycophancy as a stage within the curriculum."
+  },
+  {
+   "id": 1,
+   "source": "Checklist falsification",
+   "relation": "part_of",
+   "target": "Curriculum",
+   "verdict": "supported",
+   "reason": "Quote lists checklist falsification as a curriculum stage."
+  },
+  {
+   "id": 2,
+   "source": "Reward tampering",
+   "relation": "depends_on",
+   "target": "Situational awareness",
+   "verdict": "supported",
+   "reason": "Quote says situational awareness is necessary for reward tampering."
+  },
+  {
+   "id": 3,
+   "source": "Direct retraining",
+   "relation": "improves_on",
+   "target": "RLHF-style harmlessness training",
+   "verdict": "supported",
+   "reason": "Quote contrasts ineffective RLHF with reduced tampering from direct retraining."
+  },
+  {
+   "id": 4,
+   "source": "Direct retraining",
+   "relation": "contrasts_with",
+   "target": "Sycophancy",
+   "verdict": "co_mention",
+   "reason": "Quote mentions retraining away from sycophancy, not contrast/alternatives."
+  }
+ ]
+}

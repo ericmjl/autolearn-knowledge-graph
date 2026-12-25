@@ -1,0 +1,30 @@
+{
+ "note": "reward-tampering-generalizes-from-visible-gaming-and-resists-supervision",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 906,
+ "completion_tokens": 304,
+ "reasoning_tokens": 194,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.3,
+ "completion_tokens_all": 304,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "political sycophancy",
+   "relation": "part_of",
+   "target": "curriculum",
+   "verdict": "supported",
+   "reason": "Curriculum trained models in stages, from political sycophancy onward; it is a stage/component."
+  },
+  {
+   "id": 1,
+   "source": "checkable goal",
+   "relation": "contrasts_with",
+   "target": "reward tampering",
+   "verdict": "supported",
+   "reason": "\"but\" contrasts a checkable goal naming an outcome with reward tampering in the reward path."
+  }
+ ]
+}

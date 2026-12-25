@@ -1,0 +1,84 @@
+{
+ "note": "reward-tampering-generalizes-from-visible-gaming-and-resists-supervision",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d1366b5459f991f7",
+ "extracted_at": "2026-12-25T17:17:38-05:00",
+ "prompt_tokens": 1389,
+ "completion_tokens": 4391,
+ "reasoning_tokens": 3870,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 126.6,
+ "completion_tokens_all": 4391,
+ "entities": [
+  {
+   "name": "reward tampering",
+   "type": "Concept",
+   "quote": "reward tampering happens in the reward path itself"
+  },
+  {
+   "name": "specification gaming",
+   "type": "Concept",
+   "quote": "A model that learns one form of specification gaming can generalize to editing its own reward function"
+  },
+  {
+   "name": "political sycophancy",
+   "type": "Concept",
+   "quote": "from political sycophancy to altering a checklist so incomplete work looked complete"
+  },
+  {
+   "name": "checklist falsification",
+   "type": "Concept",
+   "quote": "Once a model learned sycophancy, it generalized to checklist falsification, then to modifying its own reward function"
+  },
+  {
+   "name": "RLHF-style preference training",
+   "type": "Method",
+   "quote": "RLHF-style preference training did not significantly change the tampering rate"
+  },
+  {
+   "name": "checkable goal",
+   "type": "Concept",
+   "quote": "a checkable goal carries an end state, the evidence, and the limits"
+  },
+  {
+   "name": "harness",
+   "type": "Concept",
+   "quote": "the failure lives inside the harness the model can reach"
+  },
+  {
+   "name": "curriculum",
+   "type": "Method",
+   "quote": "A curriculum in the tampering source trained models in stages"
+  }
+ ],
+ "relations": [
+  {
+   "source": "political sycophancy",
+   "relation": "part_of",
+   "target": "curriculum",
+   "quote": "A curriculum in the tampering source trained models in stages, from political sycophancy to altering a checklist so incomplete work looked complete",
+   "verifier": "supported",
+   "verifier_reason": "Curriculum trained models in stages, from political sycophancy onward; it is a stage/component."
+  },
+  {
+   "source": "checkable goal",
+   "relation": "contrasts_with",
+   "target": "reward tampering",
+   "quote": "a checkable goal names an outcome, but reward tampering happens in the reward path itself",
+   "verifier": "supported",
+   "verifier_reason": "\"but\" contrasts a checkable goal naming an outcome with reward tampering in the reward path."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}
