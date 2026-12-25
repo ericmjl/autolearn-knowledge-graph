@@ -34722,6 +34722,114 @@
   "how": "alias"
  },
  {
+  "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+  "kind": "evergreen",
+  "surface": "Buildevals",
+  "type": "Organization",
+  "quote": "According to the Buildevals source, position bias is the flip rate on order-swapped pairwise runs",
+  "id": "buildevals",
+  "how": "new"
+ },
+ {
+  "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+  "kind": "evergreen",
+  "surface": "battery of tests",
+  "type": "Method",
+  "quote": "Judge failure is caught by a battery of tests, not one agreement number",
+  "id": "battery-of-tests",
+  "how": "new"
+ },
+ {
+  "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+  "kind": "evergreen",
+  "surface": "drift re-run",
+  "type": "Method",
+  "quote": "The drift re-run is the control experiment underneath the battery.",
+  "id": "drift-re-run",
+  "how": "new"
+ },
+ {
+  "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+  "kind": "evergreen",
+  "surface": "frozen control",
+  "type": "Concept",
+  "quote": "According to the Buildevals source again, the frozen control holds fifty outputs with human labels and baseline numbers (raw agreement, fail-side rate)",
+  "id": "frozen-control",
+  "how": "new"
+ },
+ {
+  "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+  "kind": "evergreen",
+  "surface": "position bias",
+  "type": "Concept",
+  "quote": "position bias is the flip rate on order-swapped pairwise runs",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+  "kind": "evergreen",
+  "surface": "leniency",
+  "type": "Concept",
+  "quote": "leniency is the fail-side row of the confusion matrix",
+  "id": "leniency",
+  "how": "alias"
+ },
+ {
+  "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+  "kind": "evergreen",
+  "surface": "calibration set",
+  "type": "Dataset",
+  "quote": "Every test reuses the calibration set, the pairwise runs, and the stored verdicts",
+  "id": "calibration-set",
+  "how": "alias"
+ },
+ {
+  "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+  "kind": "evergreen",
+  "surface": "pairwise runs",
+  "type": "Method",
+  "quote": "Every test reuses the calibration set, the pairwise runs, and the stored verdicts",
+  "id": "pairwise-runs",
+  "how": "new"
+ },
+ {
+  "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+  "kind": "evergreen",
+  "surface": "stored verdicts",
+  "type": "Dataset",
+  "quote": "Every test reuses the calibration set, the pairwise runs, and the stored verdicts",
+  "id": "stored-verdicts",
+  "how": "new"
+ },
+ {
+  "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+  "kind": "evergreen",
+  "surface": "fifty outputs",
+  "type": "Dataset",
+  "quote": "the frozen control holds fifty outputs with human labels",
+  "id": "fifty-outputs",
+  "how": "new"
+ },
+ {
+  "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+  "kind": "evergreen",
+  "surface": "confusion matrix",
+  "type": "Concept",
+  "quote": "leniency is the fail-side row of the confusion matrix",
+  "id": "confusion-matrix",
+  "how": "alias"
+ },
+ {
+  "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+  "kind": "evergreen",
+  "surface": "raw agreement",
+  "type": "Metric",
+  "quote": "baseline numbers (raw agreement, fail-side rate)",
+  "id": "raw-agreement",
+  "how": "alias"
+ },
+ {
   "note": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
   "kind": "evergreen",
   "surface": "PromptOps",
@@ -48282,7 +48390,7 @@
   "type": "Concept",
   "quote": "The source argues that AI oncall is a distinct discipline: infrastructure being green does not mean the system is working.",
   "id": "ai-oncall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
@@ -48300,7 +48408,7 @@
   "type": "Metric",
   "quote": "Alert on token-spend ratios, not absolute cost.",
   "id": "token-spend-ratios",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
@@ -48309,7 +48417,7 @@
   "type": "Metric",
   "quote": "Alert on token-spend ratios, not absolute cost.",
   "id": "absolute-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
@@ -48327,7 +48435,7 @@
   "type": "Metric",
   "quote": "Session step count exposes loops before cost or errors.",
   "id": "session-step-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
@@ -48336,7 +48444,7 @@
   "type": "Method",
   "quote": "multi-metric alerting combining quality, engagement proxies, and session length reduces false positives by roughly 40% versus any single signal.",
   "id": "multi-metric-alerting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
@@ -48345,7 +48453,7 @@
   "type": "Concept",
   "quote": "multi-metric alerting combining quality, engagement proxies, and session length reduces false positives by roughly 40% versus any single signal.",
   "id": "single-signal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
@@ -48363,7 +48471,7 @@
   "type": "Concept",
   "quote": "The staged approach: contain in the first hour (fallback model, feature flag, output filtering, temperature reduction), fan out and strengthen in the first 24 hours (golden eval dataset, log automation), then fix at the source and build regression tests from every failure mode.",
   "id": "staged-approach",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
@@ -48372,7 +48480,7 @@
   "type": "Concept",
   "quote": "The GetOnStack incident is the canonical example: context accumulation grew token usage from 5,000 to 80,000+ tokens per session step, a 16x ratio",
   "id": "getonstack-incident",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
@@ -81618,6 +81726,114 @@
   "type": "Concept",
   "quote": "The graph replaces hand-reconstruction with a traversable audit path.",
   "id": "hand-reconstruction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+  "kind": "source-note",
+  "surface": "Buildevals",
+  "type": "Organization",
+  "quote": "Buildevals Lesson 2.4 catalogs systematic judge failure modes (position bias, verbosity, leniency, self-enhancement, no-reference, score clustering), gives a detection test for each, and prescribes a drift-re-run protocol",
+  "id": "buildevals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+  "kind": "source-note",
+  "surface": "Position bias",
+  "type": "Concept",
+  "quote": "Position bias is the flip rate on order-swapped pairwise comparisons",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+  "kind": "source-note",
+  "surface": "verbosity",
+  "type": "Concept",
+  "quote": "verbosity is a gap in pass rate per length bucket",
+  "id": "verbosity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+  "kind": "source-note",
+  "surface": "leniency",
+  "type": "Concept",
+  "quote": "leniency is the fail-side row of the confusion matrix",
+  "id": "leniency",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+  "kind": "source-note",
+  "surface": "self-enhancement",
+  "type": "Concept",
+  "quote": "self-enhancement is disagreement split by judge family",
+  "id": "self-enhancement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+  "kind": "source-note",
+  "surface": "no-reference",
+  "type": "Concept",
+  "quote": "no-reference is re-deriving 20 verdicts yourself",
+  "id": "no-reference",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+  "kind": "source-note",
+  "surface": "score clustering",
+  "type": "Concept",
+  "quote": "score clustering is a 1-to-10 histogram concentrated on 6, 7, or 8",
+  "id": "score-clustering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+  "kind": "source-note",
+  "surface": "calibration set",
+  "type": "Dataset",
+  "quote": "The calibration set is fifty outputs with human labels and baseline numbers",
+  "id": "calibration-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+  "kind": "source-note",
+  "surface": "drift-re-run protocol",
+  "type": "Method",
+  "quote": "Buildevals Lesson 2.4 catalogs systematic judge failure modes (position bias, verbosity, leniency, self-enhancement, no-reference, score clustering), gives a detection test for each, and prescribes a drift-re-run protocol",
+  "id": "drift-re-run-protocol",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+  "kind": "source-note",
+  "surface": "human labels",
+  "type": "Concept",
+  "quote": "The calibration set is fifty outputs with human labels and baseline numbers",
+  "id": "human-labels",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+  "kind": "source-note",
+  "surface": "flip rate",
+  "type": "Metric",
+  "quote": "Position bias is the flip rate on order-swapped pairwise comparisons",
+  "id": "flip-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+  "kind": "source-note",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "verbosity is a gap in pass rate per length bucket",
+  "id": "pass-rate",
   "how": "alias"
  },
  {
@@ -140010,7 +140226,7 @@
   "type": "Concept",
   "quote": "Spend ratios and multi-metric alerting, not absolute cost, expose runaway agents",
   "id": "runaway-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
@@ -140055,7 +140271,7 @@
   "type": "Method",
   "quote": "the budget checkpoint records the attempted spend before the action commits",
   "id": "budget-checkpoint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
@@ -140064,7 +140280,7 @@
   "type": "Method",
   "quote": "The pre-execution reservation, the ratio and multi-metric alerts, and the hard cap turn the signature into an action instead of a dashboard row.",
   "id": "pre-execution-reservation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
@@ -140073,7 +140289,7 @@
   "type": "Concept",
   "quote": "The pre-execution reservation, the ratio and multi-metric alerts, and the hard cap turn the signature into an action instead of a dashboard row.",
   "id": "hard-cap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",

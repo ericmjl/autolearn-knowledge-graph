@@ -1,0 +1,102 @@
+{
+ "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1332,
+ "completion_tokens": 1633,
+ "reasoning_tokens": 1259,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.1,
+ "completion_tokens_all": 1633,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "position bias",
+   "relation": "proposed_by",
+   "target": "Buildevals",
+   "verdict": "supported",
+   "reason": "Buildevals source defines position bias."
+  },
+  {
+   "id": 1,
+   "source": "leniency",
+   "relation": "proposed_by",
+   "target": "Buildevals",
+   "verdict": "supported",
+   "reason": "Buildevals source defines leniency."
+  },
+  {
+   "id": 2,
+   "source": "battery of tests",
+   "relation": "uses",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Tests reuse the calibration set."
+  },
+  {
+   "id": 3,
+   "source": "battery of tests",
+   "relation": "uses",
+   "target": "pairwise runs",
+   "verdict": "supported",
+   "reason": "Tests reuse the pairwise runs."
+  },
+  {
+   "id": 4,
+   "source": "battery of tests",
+   "relation": "uses",
+   "target": "stored verdicts",
+   "verdict": "supported",
+   "reason": "Tests reuse the stored verdicts."
+  },
+  {
+   "id": 5,
+   "source": "frozen control",
+   "relation": "proposed_by",
+   "target": "Buildevals",
+   "verdict": "supported",
+   "reason": "Buildevals source defines the frozen control."
+  },
+  {
+   "id": 6,
+   "source": "frozen control",
+   "relation": "uses",
+   "target": "fifty outputs",
+   "verdict": "co_mention",
+   "reason": "Frozen control holds outputs, not clearly uses them."
+  },
+  {
+   "id": 7,
+   "source": "frozen control",
+   "relation": "uses",
+   "target": "raw agreement",
+   "verdict": "co_mention",
+   "reason": "Raw agreement is held as a baseline number."
+  },
+  {
+   "id": 8,
+   "source": "leniency",
+   "relation": "uses",
+   "target": "confusion matrix",
+   "verdict": "supported",
+   "reason": "Leniency is defined from the confusion matrix."
+  },
+  {
+   "id": 9,
+   "source": "position bias",
+   "relation": "uses",
+   "target": "pairwise runs",
+   "verdict": "supported",
+   "reason": "Position bias is computed on pairwise runs."
+  },
+  {
+   "id": 10,
+   "source": "raw agreement",
+   "relation": "proposed_by",
+   "target": "Buildevals",
+   "verdict": "co_mention",
+   "reason": "Raw agreement is only listed as a baseline number."
+  }
+ ]
+}

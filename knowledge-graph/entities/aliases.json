@@ -59970,6 +59970,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "buildevals": {
+   "name": "Buildevals",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "battery-of-tests": {
+   "name": "battery of tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-re-run": {
+   "name": "drift re-run",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-control": {
+   "name": "frozen control",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pairwise-runs": {
+   "name": "pairwise runs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stored-verdicts": {
+   "name": "stored verdicts",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fifty-outputs": {
+   "name": "fifty outputs",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "no-reference": {
+   "name": "no-reference",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "score-clustering": {
+   "name": "score clustering",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-re-run-protocol": {
+   "name": "drift-re-run protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -91995,6 +92055,66 @@
    "string": 0.824,
    "cosine": 0.762,
    "note": "spend-ratios-and-multi-metric-alerting-not-absolute-cost-expose-runaway-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drift re-run",
+   "b": "drift-aware routing",
+   "b_id": "drift-aware-routing",
+   "string": 0.774,
+   "cosine": 0.721,
+   "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen control",
+   "b": "token control",
+   "b_id": "token-control",
+   "string": 0.815,
+   "cosine": 0.777,
+   "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pairwise runs",
+   "b": "pairwise judge",
+   "b_id": "pairwise-judge",
+   "string": 0.769,
+   "cosine": 0.83,
+   "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "no-reference",
+   "b": "Reference",
+   "b_id": "reference",
+   "string": 0.857,
+   "cosine": 0.852,
+   "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "score clustering",
+   "b": "clustering",
+   "b_id": "clustering",
+   "string": 0.769,
+   "cosine": 0.888,
+   "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drift-re-run protocol",
+   "b": "drift-aware routing protocols",
+   "b_id": "drift-aware-routing-protocols",
+   "string": 0.857,
+   "cosine": 0.793,
+   "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

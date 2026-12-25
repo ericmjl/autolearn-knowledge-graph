@@ -1,0 +1,199 @@
+{
+ "note": "judge-failure-is-caught-by-a-battery-of-tests-not-one-agreement-number",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9bbdf990be7b16aa",
+ "extracted_at": "2026-12-25T01:21:40-05:00",
+ "prompt_tokens": 1532,
+ "completion_tokens": 8039,
+ "reasoning_tokens": 6667,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 217.8,
+ "completion_tokens_all": 8039,
+ "entities": [
+  {
+   "name": "Buildevals",
+   "type": "Organization",
+   "quote": "According to the Buildevals source, position bias is the flip rate on order-swapped pairwise runs"
+  },
+  {
+   "name": "battery of tests",
+   "type": "Method",
+   "quote": "Judge failure is caught by a battery of tests, not one agreement number"
+  },
+  {
+   "name": "drift re-run",
+   "type": "Method",
+   "quote": "The drift re-run is the control experiment underneath the battery."
+  },
+  {
+   "name": "frozen control",
+   "type": "Concept",
+   "quote": "According to the Buildevals source again, the frozen control holds fifty outputs with human labels and baseline numbers (raw agreement, fail-side rate)"
+  },
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "position bias is the flip rate on order-swapped pairwise runs"
+  },
+  {
+   "name": "leniency",
+   "type": "Concept",
+   "quote": "leniency is the fail-side row of the confusion matrix"
+  },
+  {
+   "name": "calibration set",
+   "type": "Dataset",
+   "quote": "Every test reuses the calibration set, the pairwise runs, and the stored verdicts"
+  },
+  {
+   "name": "pairwise runs",
+   "type": "Method",
+   "quote": "Every test reuses the calibration set, the pairwise runs, and the stored verdicts"
+  },
+  {
+   "name": "stored verdicts",
+   "type": "Dataset",
+   "quote": "Every test reuses the calibration set, the pairwise runs, and the stored verdicts"
+  },
+  {
+   "name": "fifty outputs",
+   "type": "Dataset",
+   "quote": "the frozen control holds fifty outputs with human labels"
+  },
+  {
+   "name": "confusion matrix",
+   "type": "Concept",
+   "quote": "leniency is the fail-side row of the confusion matrix"
+  },
+  {
+   "name": "raw agreement",
+   "type": "Metric",
+   "quote": "baseline numbers (raw agreement, fail-side rate)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "position bias",
+   "relation": "proposed_by",
+   "target": "Buildevals",
+   "quote": "According to the Buildevals source, position bias is the flip rate on order-swapped pairwise runs",
+   "verifier": "supported",
+   "verifier_reason": "Buildevals source defines position bias."
+  },
+  {
+   "source": "leniency",
+   "relation": "proposed_by",
+   "target": "Buildevals",
+   "quote": "According to the Buildevals source, position bias is the flip rate on order-swapped pairwise runs (95% same-order agreement is usable, 70% is a coin with extra steps), verbosity is the pass-rate gap per length bucket against human labels (under 50 words, 50 to 150, over 150), leniency is the fail-side row of the confusion matrix",
+   "verifier": "supported",
+   "verifier_reason": "Buildevals source defines leniency."
+  },
+  {
+   "source": "battery of tests",
+   "relation": "uses",
+   "target": "calibration set",
+   "quote": "Every test reuses the calibration set, the pairwise runs, and the stored verdicts, so the full battery is an afternoon",
+   "verifier": "supported",
+   "verifier_reason": "Tests reuse the calibration set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "battery of tests",
+   "relation": "uses",
+   "target": "pairwise runs",
+   "quote": "Every test reuses the calibration set, the pairwise runs, and the stored verdicts, so the full battery is an afternoon",
+   "verifier": "supported",
+   "verifier_reason": "Tests reuse the pairwise runs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "battery of tests",
+   "relation": "uses",
+   "target": "stored verdicts",
+   "quote": "Every test reuses the calibration set, the pairwise runs, and the stored verdicts, so the full battery is an afternoon",
+   "verifier": "supported",
+   "verifier_reason": "Tests reuse the stored verdicts.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "frozen control",
+   "relation": "proposed_by",
+   "target": "Buildevals",
+   "quote": "According to the Buildevals source again, the frozen control holds fifty outputs with human labels and baseline numbers (raw agreement, fail-side rate)",
+   "verifier": "supported",
+   "verifier_reason": "Buildevals source defines the frozen control."
+  },
+  {
+   "source": "leniency",
+   "relation": "uses",
+   "target": "confusion matrix",
+   "quote": "leniency is the fail-side row of the confusion matrix",
+   "verifier": "supported",
+   "verifier_reason": "Leniency is defined from the confusion matrix.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "position bias",
+   "relation": "uses",
+   "target": "pairwise runs",
+   "quote": "position bias is the flip rate on order-swapped pairwise runs",
+   "verifier": "supported",
+   "verifier_reason": "Position bias is computed on pairwise runs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "drift re-run",
+    "relation": "part_of",
+    "target": "battery of tests",
+    "quote": "The drift re-run is the control experiment underneath the battery."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "frozen control",
+   "relation": "uses",
+   "target": "fifty outputs",
+   "quote": "According to the Buildevals source again, the frozen control holds fifty outputs with human labels and baseline numbers (raw agreement, fail-side rate)",
+   "verifier": "co_mention",
+   "verifier_reason": "Frozen control holds outputs, not clearly uses them."
+  },
+  {
+   "source": "frozen control",
+   "relation": "uses",
+   "target": "raw agreement",
+   "quote": "According to the Buildevals source again, the frozen control holds fifty outputs with human labels and baseline numbers (raw agreement, fail-side rate)",
+   "verifier": "co_mention",
+   "verifier_reason": "Raw agreement is held as a baseline number.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "raw agreement",
+   "relation": "proposed_by",
+   "target": "Buildevals",
+   "quote": "According to the Buildevals source again, the frozen control holds fifty outputs with human labels and baseline numbers (raw agreement, fail-side rate)",
+   "verifier": "co_mention",
+   "verifier_reason": "Raw agreement is only listed as a baseline number."
+  }
+ ]
+}

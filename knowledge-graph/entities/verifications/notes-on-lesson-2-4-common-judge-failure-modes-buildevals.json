@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-lesson-2-4-common-judge-failure-modes-buildevals",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 983,
+ "completion_tokens": 663,
+ "reasoning_tokens": 501,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.4,
+ "completion_tokens_all": 663,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "drift-re-run protocol",
+   "relation": "proposed_by",
+   "target": "Buildevals",
+   "verdict": "supported",
+   "reason": "Buildevals prescribes the drift-re-run protocol."
+  },
+  {
+   "id": 1,
+   "source": "Position bias",
+   "relation": "measured_by",
+   "target": "flip rate",
+   "verdict": "supported",
+   "reason": "Quote defines position bias as flip rate on order-swapped comparisons."
+  },
+  {
+   "id": 2,
+   "source": "verbosity",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Quote defines verbosity as a gap in pass rate per length bucket."
+  },
+  {
+   "id": 3,
+   "source": "human labels",
+   "relation": "part_of",
+   "target": "calibration set",
+   "verdict": "supported",
+   "reason": "Calibration set is outputs with human labels and baseline numbers."
+  }
+ ]
+}
