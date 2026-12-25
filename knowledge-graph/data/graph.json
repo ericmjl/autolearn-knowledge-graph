@@ -42834,6 +42834,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network.md"
+    },
+    {
+      "id": "evaluation-framework",
+      "type": "Concept",
+      "label": "Evaluation Framework",
+      "created_at": "2026-12-25T01:13:23.685380Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
+        "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
+        "notes-on-evaluation-framework-implementation-vuihoc-ai",
+        "notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana",
+        "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+        "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+        "notes-on-technical-implementation-of-llm-evaluation-systems",
+        "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent"
+      ]
+    },
+    {
+      "id": "raw-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "type": "RawArticle",
+      "label": "RAGVue: A Diagnostic View for Explainable and Automated Evaluation of Retrieval-Augmented Generation",
+      "title": "RAGVue: A Diagnostic View for Explainable and Automated Evaluation of Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/html/2601.04196",
+      "hash_sha256": "45f0027cf6729c27",
+      "fetched_at": "2026-12-25T01:01:49Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented.md",
+      "created_at": "2026-12-25T01:13:23Z"
+    },
+    {
+      "id": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "type": "SourceNote",
+      "label": "Notes on: RAGVue: A Diagnostic View for Explainable and Automated Evaluation of Retrieval-Augmented Generation",
+      "title": "Notes on: RAGVue: A Diagnostic View for Explainable and Automated Evaluation of Retrieval-Augmented Generation",
+      "raw": "ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "url": "https://arxiv.org/html/2601.04196",
+      "created_at": "2026-12-25T01:02:33Z",
+      "updated_at": "2026-12-25T01:02:33Z",
+      "path": "source-notes/notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented.md"
+    },
+    {
+      "id": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+      "type": "EvergreenNote",
+      "label": "Cross-configuration agreement exposes brittle faithfulness judges",
+      "title": "Cross-configuration agreement exposes brittle faithfulness judges",
+      "slug": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+      "inputs": [
+        "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+        "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2601.04196",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-25T01:09:54Z",
+      "updated_at": "2026-12-25T01:09:54Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/cross-configuration-agreement-exposes-brittle-faithfulness-judges.md"
     }
   ],
   "edges": [
@@ -65485,6 +65550,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -68138,6 +68252,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference",
       "target": "raw-ragsieve-detecting-knowledge-poisoned-documents-in-rag-without-a-trusted-reference"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "target": "raw-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented"
     },
     {
       "type": "SUMMARIZES",
@@ -72374,6 +72493,16 @@
       "target": "when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol",
       "why": "A builds on B's stress-test/protocol-bound claim and adds the credit rule and evidence for when a harness gain may be credited.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+      "target": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+      "target": "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context"
     },
     {
       "type": "SYNTHESIZES",
@@ -79214,50 +79343,85 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-approval-fatigue-in-ai-agents-and-how-to-test-for-it",
-      "target": "agent-action",
+      "source": "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
+      "target": "evaluation-framework",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-closing-the-audit-gap-in-human-to-agent-delegation",
-      "target": "agent-action",
+      "source": "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
+      "target": "evaluation-framework",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-kamanaka5502-elyria-ai-revalidation-engine-enterprise-ai-revalidation-reference",
-      "target": "agent-action",
+      "source": "notes-on-evaluation-framework-implementation-vuihoc-ai",
+      "target": "evaluation-framework",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
-      "target": "agent-action",
+      "source": "notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana",
+      "target": "evaluation-framework",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
-      "target": "agent-action",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "evaluation-framework",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
-      "target": "agent-action",
+      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "target": "evaluation-framework",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network",
-      "target": "agent-action",
+      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "target": "retrieval-augmented-generation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented",
+      "target": "retrieval-metrics",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-technical-implementation-of-llm-evaluation-systems",
+      "target": "evaluation-framework",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+      "target": "evaluation-framework",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

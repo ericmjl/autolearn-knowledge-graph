@@ -90,6 +90,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-arc-kv-amortizing-anchor-search-for-reconstruction-based-kv-cache-compaction|ARC-KV: Amortizing Anchor Search for Reconstruction-Based KV Cache Compaction]]
 - [[notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa|Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA]]
 - [[notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag|Karpathy's LLM Wiki Pattern: When Compiled Knowledge Beats RAG]]
+- [[notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented|RAGVue: A Diagnostic View for Explainable and Automated Evaluation of Retrieval-Augmented Generation]]
 
 ## Notes
 

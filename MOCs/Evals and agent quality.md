@@ -743,6 +743,7 @@
 - [[benchmark-design-moves-the-measured-reward-hack-rate|Benchmark design moves the measured reward-hack rate]]
 - [[nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks|Nightly eval with explicit thresholds catches drift in hours, not weeks]]
 - [[two-versioned-baselines-refreshed-monthly-keep-the-nightly-replay-honest|Two versioned baselines, refreshed monthly, keep the nightly replay honest]]
+- [[cross-configuration-agreement-exposes-brittle-faithfulness-judges|Cross-configuration agreement exposes brittle faithfulness judges]]
 
 ## Open questions
 
