@@ -1525,6 +1525,13 @@
   "publication": "OpenAI",
   "date": "2026-09-30"
  },
+ "dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive": {
+  "title": "Dissent: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control",
+  "url": "https://arxiv.org/html/2612.03780v1",
+  "authors": "Chuyi Kong Affiliation Hong Kong Baptist University Email kongchuyi hkbu edu hk",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "distributed-tracing-across-agent-service-boundaries-the-context-propagation-gap-tianpan-co": {
   "title": "Distributed Tracing Across Agent Service Boundaries: The Context Propagation Gap - TianPan.co",
   "url": "https://tianpan.co/blog/2026-04-19-distributed-tracing-agent-service-boundaries",
