@@ -43983,6 +43983,74 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/reward-tampering-generalizes-from-visible-gaming-and-resists-supervision.md"
+    },
+    {
+      "id": "insufficient-context",
+      "type": "Concept",
+      "label": "Insufficient Context",
+      "created_at": "2026-12-25T23:14:03.044310Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+        "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
+        "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+        "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+        "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+        "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+        "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
+        "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating"
+      ]
+    },
+    {
+      "id": "raw-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+      "type": "RawArticle",
+      "label": "Gate Generation on Retrieval Sufficiency, Not Model Confidence \u2014 AgentPatterns.ai",
+      "title": "Gate Generation on Retrieval Sufficiency, Not Model Confidence \u2014 AgentPatterns.ai",
+      "url": "https://agentpatterns.ai/context-engineering/retrieval-sufficiency-gate/",
+      "hash_sha256": "47ab625752b75798",
+      "fetched_at": "2026-12-25T23:01:52Z",
+      "fetch_status": "ok",
+      "domain": "agentpatterns.ai",
+      "path": "raw/gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai.md",
+      "created_at": "2026-12-25T23:14:03Z"
+    },
+    {
+      "id": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+      "type": "SourceNote",
+      "label": "Notes on: Gate Generation on Retrieval Sufficiency, Not Model Confidence \u2014 AgentPatterns.ai",
+      "title": "Notes on: Gate Generation on Retrieval Sufficiency, Not Model Confidence \u2014 AgentPatterns.ai",
+      "raw": "gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+      "url": "https://agentpatterns.ai/context-engineering/retrieval-sufficiency-gate/",
+      "created_at": "2026-12-25T23:02:25Z",
+      "updated_at": "2026-12-25T23:02:25Z",
+      "path": "source-notes/notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai.md"
+    },
+    {
+      "id": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+      "type": "EvergreenNote",
+      "label": "Per-repository calibration is the load-bearing assumption of a sufficiency gate",
+      "title": "Per-repository calibration is the load-bearing assumption of a sufficiency gate",
+      "slug": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+      "inputs": [
+        "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+        "a-calibrated-set-level-gate-trades-coverage-for-reliability"
+      ],
+      "provenance_urls": [
+        "https://agentpatterns.ai/context-engineering/retrieval-sufficiency-gate/",
+        "https://www.techscience.com/cmc/online/detail/28681",
+        "https://en.wikipedia.org/wiki/Rag",
+        "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://www.techscience.com/cmc/v90n1/70078"
+      ],
+      "created_at": "2026-12-25T23:10:26Z",
+      "updated_at": "2026-12-25T23:10:26Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate.md"
     }
   ],
   "edges": [
@@ -68571,6 +68639,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+      "target": "raw-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
       "target": "raw-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented"
     },
@@ -77798,6 +77871,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+      "target": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+      "target": "a-calibrated-set-level-gate-trades-coverage-for-reliability"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
       "target": "notes-on-calibrating-guardrail-thresholds-against-over-refusal"
     },
@@ -81271,6 +81354,76 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

@@ -766,6 +766,7 @@
 - [[clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set|Clustered production traces and expected-behavior labels feed the golden set]]
 - [[deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge|DeepMind's probe cascade routes ~8% of traffic to the LLM judge]]
 - [[convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars|Convergence and real-scenario replay gate judge re-audits, not calendars]]
+- [[per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate|Per-repository calibration is the load-bearing assumption of a sufficiency gate]]
 
 ## Open questions
 
