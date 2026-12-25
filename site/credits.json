@@ -2638,6 +2638,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "launderbench-a-controlled-diagnostic-of-provenance-use-and-handoffs-in-llm-research-agents": {
+  "title": "LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
+  "url": "https://arxiv.org/html/2611.38579",
+  "authors": "Jiajun Jiao Affiliation Independent Researcher Email jiaojiajunqd com",
+  "publication": "arXiv",
+  "date": "2026-07-01"
+ },
  "ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents": {
   "title": "LEDGER: Claim-to-Evidence Trace Graphs for Auditing LLM Agents",
   "url": "https://arxiv.org/html/2608.18398",
