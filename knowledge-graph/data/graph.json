@@ -45027,6 +45027,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss.md"
+    },
+    {
+      "id": "raw-snapshot-restore-vs-warm-pools-for-cold-starts",
+      "type": "RawArticle",
+      "label": "Snapshot-Restore vs Warm Pools for Cold Starts",
+      "title": "Snapshot-Restore vs Warm Pools for Cold Starts",
+      "url": "https://www.pandastack.ai/blog/snapshot-restore-vs-warm-pools/",
+      "hash_sha256": "3d15384459f9a02b",
+      "fetched_at": "2026-12-26T18:01:59Z",
+      "fetch_status": "ok",
+      "domain": "www.pandastack.ai",
+      "path": "raw/snapshot-restore-vs-warm-pools-for-cold-starts.md",
+      "created_at": "2026-12-26T18:14:22Z"
+    },
+    {
+      "id": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+      "type": "SourceNote",
+      "label": "Notes on: Snapshot-Restore vs Warm Pools for Cold Starts",
+      "title": "Notes on: Snapshot-Restore vs Warm Pools for Cold Starts",
+      "raw": "snapshot-restore-vs-warm-pools-for-cold-starts",
+      "url": "https://www.pandastack.ai/blog/snapshot-restore-vs-warm-pools/",
+      "created_at": "2026-12-26T18:02:50Z",
+      "updated_at": "2026-12-26T18:02:50Z",
+      "path": "source-notes/notes-on-snapshot-restore-vs-warm-pools-for-cold-starts.md"
+    },
+    {
+      "id": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+      "type": "EvergreenNote",
+      "label": "Warm pools hand cold starts back at the burst peak",
+      "title": "Warm pools hand cold starts back at the burst peak",
+      "slug": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+      "inputs": [
+        "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+        "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot"
+      ],
+      "provenance_urls": [
+        "https://www.pandastack.ai/blog/snapshot-restore-vs-warm-pools/",
+        "https://www.getqpro.com/blog/sandbox-startup-benchmark-2026",
+        "https://docs.openhands.dev/cookbook/warm-sandbox-pool",
+        "https://dev.to/aiagentengineering/how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies-14pk"
+      ],
+      "created_at": "2026-12-26T18:10:59Z",
+      "updated_at": "2026-12-26T18:10:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/warm-pools-hand-cold-starts-back-at-the-burst-peak.md"
     }
   ],
   "edges": [
@@ -72009,6 +72056,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+      "target": "raw-snapshot-restore-vs-warm-pools-for-cold-starts"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-software-agent-wikipedia",
       "target": "raw-software-agent-wikipedia"
     },
@@ -83041,6 +83093,16 @@
       "type": "SYNTHESIZES",
       "source": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity",
       "target": "notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+      "target": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+      "target": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot"
     },
     {
       "type": "SYNTHESIZES",

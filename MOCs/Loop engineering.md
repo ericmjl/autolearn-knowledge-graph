@@ -213,6 +213,7 @@
 - [[notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko|Knowing when to stop: budget-aware termination for agent loops | Dennis Darko]]
 - [[notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale|Flaky Test Triage: Separating Infrastructure Noise from Real Code Signal at Scale]]
 - [[notes-on-deterministic-replay-for-nondeterministic-ai-agents|Deterministic Replay for Nondeterministic AI Agents]]
+- [[notes-on-snapshot-restore-vs-warm-pools-for-cold-starts|Snapshot-Restore vs Warm Pools for Cold Starts]]
 
 ## Notes
 
@@ -433,6 +434,7 @@
 - [[budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop|Budget-aware stopping turns shared filesystem state into a bounded loop]]
 - [[adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model|Adaptive parallel reasoning hands the branch-and-join decision to the model]]
 - [[replay-scales-by-recording-nondeterminism-and-causal-order|Replay scales by recording nondeterminism and causal order]]
+- [[warm-pools-hand-cold-starts-back-at-the-burst-peak|Warm pools hand cold starts back at the burst peak]]
 
 ## Open questions
 
