@@ -1721,6 +1721,13 @@
   "publication": "DEV Community",
   "date": "2026-05-24"
  },
+ "eval-set-refresh-saturation-drift-leakage-sourcex": {
+  "title": "Eval Set Refresh: Saturation, Drift, Leakage | SourceX",
+  "url": "https://sourcex.si/ai-data/evaluation/eval-set-refresh-cadence-saturation",
+  "authors": "SourceX Editorial",
+  "publication": "SourceX",
+  "date": "2026-10-10"
+ },
  "eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co": {
   "title": "Eval Sets Have Seasons: Why Quality Drops on the First Monday of Tax Season - TianPan.co",
   "url": "https://tianpan.co/blog/2026/04/28/eval-sets-have-seasons-tax-monday-traffic-drift",
