@@ -44975,6 +44975,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/replay-scales-by-recording-nondeterminism-and-causal-order.md"
+    },
+    {
+      "id": "raw-red-teaming-openai-s-internal-agent-monitoring-systems",
+      "type": "RawArticle",
+      "label": "Red-Teaming OpenAI's Internal Agent Monitoring Systems",
+      "title": "Red-Teaming OpenAI's Internal Agent Monitoring Systems",
+      "url": "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/",
+      "hash_sha256": "eb224e0d854edda4",
+      "fetched_at": "2026-12-26T17:01:59Z",
+      "fetch_status": "ok",
+      "domain": "metr.org",
+      "path": "raw/red-teaming-openai-s-internal-agent-monitoring-systems.md",
+      "created_at": "2026-12-26T17:15:01Z"
+    },
+    {
+      "id": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+      "type": "SourceNote",
+      "label": "Notes on: Red-Teaming OpenAI's Internal Agent Monitoring Systems",
+      "title": "Notes on: Red-Teaming OpenAI's Internal Agent Monitoring Systems",
+      "raw": "red-teaming-openai-s-internal-agent-monitoring-systems",
+      "url": "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/",
+      "created_at": "2026-12-26T17:02:52Z",
+      "updated_at": "2026-12-26T17:02:52Z",
+      "path": "source-notes/notes-on-red-teaming-openai-s-internal-agent-monitoring-systems.md"
+    },
+    {
+      "id": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+      "type": "EvergreenNote",
+      "label": "Deep-access red-teaming exposes blind spots that percentiles miss",
+      "title": "Deep-access red-teaming exposes blind spots that percentiles miss",
+      "slug": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+      "inputs": [
+        "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+        "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+        "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap"
+      ],
+      "provenance_urls": [
+        "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/",
+        "https://arxiv.org/html/2604.15384v1",
+        "https://arxiv.org/html/2512.20798v1",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/",
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      ],
+      "created_at": "2026-12-26T17:10:57Z",
+      "updated_at": "2026-12-26T17:10:57Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss.md"
     }
   ],
   "edges": [
@@ -68795,6 +68847,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "replay-scales-by-recording-nondeterminism-and-causal-order",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "replay-scales-by-recording-nondeterminism-and-causal-order",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -71648,6 +71721,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
       "target": "raw-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+      "target": "raw-red-teaming-openai-s-internal-agent-monitoring-systems"
     },
     {
       "type": "SUMMARIZES",
@@ -76245,6 +76323,21 @@
       "target": "grounding-alone-cannot-show-which-source-controlled-the-answer",
       "why": "A builds on B\u2019s decompose-then-filter framing and adds a new condition/scope: real-RAG coverage only works when paired with a precision filter/reranker.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+      "target": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+      "target": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+      "target": "end-to-end-red-team-injection-quantifies-async-monitoring-s-false-negative-gap"
     },
     {
       "type": "SYNTHESIZES",
@@ -83126,27 +83219,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
-      "target": "tool-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "replay-scales-by-recording-nondeterminism-and-causal-order",
-      "target": "tool-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "replay-scales-by-recording-nondeterminism-and-causal-order",
-      "target": "tool-schemas",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
