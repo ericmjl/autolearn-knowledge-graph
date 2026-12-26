@@ -13680,6 +13680,105 @@
   "how": "alias"
  },
  {
+  "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+  "kind": "evergreen",
+  "surface": "official graders",
+  "type": "Concept",
+  "quote": "official graders across 20 frontier benchmarks reject 31% of valid solutions (69% Recall)",
+  "id": "official-graders",
+  "how": "new"
+ },
+ {
+  "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+  "kind": "evergreen",
+  "surface": "Terminal-Bench 4.1",
+  "type": "Dataset",
+  "quote": "73% on Terminal-Bench 4.1 and 29% on Harvey LAB",
+  "id": "terminal-bench-4.0",
+  "how": "auto-merge string=0.94 cos=0.94"
+ },
+ {
+  "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+  "kind": "evergreen",
+  "surface": "Harvey LAB",
+  "type": "Dataset",
+  "quote": "73% on Terminal-Bench 4.1 and 29% on Harvey LAB",
+  "id": "harvey-lab",
+  "how": "alias"
+ },
+ {
+  "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+  "kind": "evergreen",
+  "surface": "LiveCodeBench",
+  "type": "Dataset",
+  "quote": "LiveCodeBench, with 98% Precision and 90% Recall",
+  "id": "livecodebench",
+  "how": "alias"
+ },
+ {
+  "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+  "kind": "evergreen",
+  "surface": "DeepSWE 1.1",
+  "type": "Dataset",
+  "quote": "With 83 targeted test patches on Terminal-Bench 4.1 and DeepSWE 1.1",
+  "id": "deepswe-v1.1",
+  "how": "auto-merge string=0.96 cos=0.96"
+ },
+ {
+  "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+  "kind": "evergreen",
+  "surface": "GPT-6.2 Astra",
+  "type": "Tool",
+  "quote": "drops a 100%-accurate GPT-6.2 Astra from 1st to 12th",
+  "id": "gpt-6-astra",
+  "how": "alias"
+ },
+ {
+  "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+  "kind": "evergreen",
+  "surface": "Recall",
+  "type": "Metric",
+  "quote": "(69% Recall)",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+  "kind": "evergreen",
+  "surface": "Precision",
+  "type": "Metric",
+  "quote": "(79% Precision)",
+  "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+  "kind": "evergreen",
+  "surface": "Manual patching",
+  "type": "Method",
+  "quote": "Manual patching does not close the gap.",
+  "id": "manual-patching",
+  "how": "new"
+ },
+ {
+  "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+  "kind": "evergreen",
+  "surface": "sandboxed judges",
+  "type": "Method",
+  "quote": "sandboxed judges running in the task environment",
+  "id": "sandboxed-judges",
+  "how": "new"
+ },
+ {
+  "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+  "kind": "evergreen",
+  "surface": "one-shot LLM judges",
+  "type": "Method",
+  "quote": "instead of static tests and one-shot LLM judges",
+  "id": "one-shot-llm-judges",
+  "how": "new"
+ },
+ {
   "note": "budget-contracts-turn-sufficiency-gates-into-a-termination-condition",
   "kind": "evergreen",
   "surface": "Sufficiency gates",
@@ -23622,7 +23721,7 @@
   "type": "Concept",
   "quote": "The append-only delegation chain is only as auditable as its failure-recovery machinery",
   "id": "append-only-delegation-chain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
@@ -23631,7 +23730,7 @@
   "type": "Concept",
   "quote": "The append-only delegation chain is only as auditable as its failure-recovery machinery",
   "id": "failure-recovery-machinery",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
@@ -23640,7 +23739,7 @@
   "type": "Paper",
   "quote": "In the Hermes delegation source, background completions are stored in a durable state.db before publishing to the fresh-turn queue",
   "id": "hermes-delegation-source",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
@@ -23649,7 +23748,7 @@
   "type": "Tool",
   "quote": "In the Hermes delegation source, background completions are stored in a durable state.db before publishing to the fresh-turn queue",
   "id": "state.db",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
@@ -23658,7 +23757,7 @@
   "type": "Tool",
   "quote": "In the Hermes delegation source, background completions are stored in a durable state.db before publishing to the fresh-turn queue",
   "id": "fresh-turn-queue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
@@ -23667,7 +23766,7 @@
   "type": "Concept",
   "quote": "A child that stalls past the stale threshold (450s idle, 1200s inside a tool) is interrupted with a 120s grace window",
   "id": "stale-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
@@ -23676,7 +23775,7 @@
   "type": "Concept",
   "quote": "Within a batch, results are sorted by task index regardless of completion order",
   "id": "task-index",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
@@ -23685,7 +23784,7 @@
   "type": "Concept",
   "quote": "Within a batch, results are sorted by task index regardless of completion order",
   "id": "completion-order",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
@@ -23694,7 +23793,7 @@
   "type": "Concept",
   "quote": "The delivery side is deliberately at least once",
   "id": "at-least-once",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
@@ -23703,7 +23802,7 @@
   "type": "Tool",
   "quote": "the durable completion store plus task-index ordering are what let a chain be reconstructed even when one hop fails, stalls, or arrives last.",
   "id": "durable-completion-store",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
@@ -23712,7 +23811,7 @@
   "type": "Method",
   "quote": "the durable completion store plus task-index ordering are what let a chain be reconstructed even when one hop fails, stalls, or arrives last.",
   "id": "task-index-ordering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
@@ -23721,7 +23820,7 @@
   "type": "Concept",
   "quote": "Durable completion records let append-only delegation chains survive partial failure",
   "id": "durable-completion-records",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "dynamic-per-query-alpha-beats-fixed-hybrid-weighting",
@@ -54907,6 +55006,114 @@
   "quote": "the ratio of benign to hacked trajectories and analysis cluster sizes substantially impact detection performance",
   "id": "detection-performance",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-the-benchmarks-fidian",
+  "kind": "source-note",
+  "surface": "Fidian",
+  "type": "Organization",
+  "quote": "Fidian audited ~50k agent rollouts across 20 frontier benchmarks from 17 frontier models with a tabular ground-truth Oracle to measure official verifiers.",
+  "id": "fidian",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmarking-the-benchmarks-fidian",
+  "kind": "source-note",
+  "surface": "Oracle",
+  "type": "Tool",
+  "quote": "Fidian built a tabular ground-truth Oracle via scaled verification compute, multi-round adversarial review, and targeted human verification, running independent judge models in the task sandbox",
+  "id": "oracle",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-the-benchmarks-fidian",
+  "kind": "source-note",
+  "surface": "official graders",
+  "type": "Concept",
+  "quote": "official graders reject valid solutions 31% of the time (69% Recall, macro-average 68.5%) and pass broken solutions 21% of the time (79% Precision, macro-average 79.2%)",
+  "id": "official-graders",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-the-benchmarks-fidian",
+  "kind": "source-note",
+  "surface": "Recall",
+  "type": "Metric",
+  "quote": "official graders reject valid solutions 31% of the time (69% Recall, macro-average 68.5%)",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-the-benchmarks-fidian",
+  "kind": "source-note",
+  "surface": "Precision",
+  "type": "Metric",
+  "quote": "pass broken solutions 21% of the time (79% Precision, macro-average 79.2%)",
+  "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-the-benchmarks-fidian",
+  "kind": "source-note",
+  "surface": "Terminal-Bench 4.1",
+  "type": "Dataset",
+  "quote": "Terminal-Bench 4.1 holds 73% Recall and tau +0.90",
+  "id": "terminal-bench-4.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-the-benchmarks-fidian",
+  "kind": "source-note",
+  "surface": "Harvey LAB",
+  "type": "Dataset",
+  "quote": "Harvey LAB (29% Recall; GPT-6.3 Astra solves 92.0% under Oracle vs 15.0% official)",
+  "id": "harvey-lab",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-the-benchmarks-fidian",
+  "kind": "source-note",
+  "surface": "GPT-6.2 Astra",
+  "type": "Tool",
+  "quote": "GPT-6.2 Astra, 100% accurate under Oracle, drops to 12th officially on LiveCodeBench (11-spot flip)",
+  "id": "gpt-6-astra",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-the-benchmarks-fidian",
+  "kind": "source-note",
+  "surface": "GPT-6.3 Astra",
+  "type": "Tool",
+  "quote": "Harvey LAB (29% Recall; GPT-6.3 Astra solves 92.0% under Oracle vs 15.0% official)",
+  "id": "gpt-6-astra",
+  "how": "auto-merge string=0.92 cos=0.94"
+ },
+ {
+  "note": "notes-on-benchmarking-the-benchmarks-fidian",
+  "kind": "source-note",
+  "surface": "LiveCodeBench",
+  "type": "Dataset",
+  "quote": "GPT-6.2 Astra, 100% accurate under Oracle, drops to 12th officially on LiveCodeBench (11-spot flip)",
+  "id": "livecodebench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-the-benchmarks-fidian",
+  "kind": "source-note",
+  "surface": "tau",
+  "type": "Metric",
+  "quote": "Terminal-Bench 4.1 holds 73% Recall and tau +0.90",
+  "id": "tau",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-the-benchmarks-fidian",
+  "kind": "source-note",
+  "surface": "Best-of-5",
+  "type": "Method",
+  "quote": "On DeepSWE 1.1, Harvey LAB, and Terminal-Bench 4.1, Best-of-5 selection climbs 14-16 pp on official self-scores",
+  "id": "best-of-5",
+  "how": "new"
  },
  {
   "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
@@ -110643,7 +110850,7 @@
   "type": "Concept",
   "quote": "parent agents spawn background subagents with isolated context",
   "id": "background-subagents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110652,7 +110859,7 @@
   "type": "Concept",
   "quote": "background completions are stored in state.db before publishing",
   "id": "background-completions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110670,7 +110877,7 @@
   "type": "Method",
   "quote": "timeouts and stalls are detected by a progress-based heartbeat monitor (450s idle, 1200s while inside a tool)",
   "id": "progress-based-heartbeat-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110679,7 +110886,7 @@
   "type": "Method",
   "quote": "Opt-in auto-resume continues stopped background children with at most two attempts",
   "id": "auto-resume",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110688,7 +110895,7 @@
   "type": "Concept",
   "quote": "Opt-in auto-resume continues stopped background children with at most two attempts",
   "id": "background-children",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110724,7 +110931,7 @@
   "type": "Concept",
   "quote": "Stall detection uses a progress-based monitor, not a wall-clock stopwatch.",
   "id": "stall-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110733,7 +110940,7 @@
   "type": "Method",
   "quote": "Stall detection uses a progress-based monitor, not a wall-clock stopwatch.",
   "id": "progress-based-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110742,7 +110949,7 @@
   "type": "Concept",
   "quote": "Stall detection uses a progress-based monitor, not a wall-clock stopwatch.",
   "id": "wall-clock-stopwatch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110778,7 +110985,7 @@
   "type": "Tool",
   "quote": "gateway platforms deliver the same line as a chat notice",
   "id": "gateway-platforms",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110787,7 +110994,7 @@
   "type": "Concept",
   "quote": "force-finalized with a terminal stalled event whose metadata mirrors the sync timeout fields",
   "id": "terminal-stalled-event",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110796,7 +111003,7 @@
   "type": "Method",
   "quote": "on validation failure the parent sends exactly one bounded correction turn carrying the validation errors verbatim",
   "id": "bounded-correction-turn",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110805,7 +111012,7 @@
   "type": "Concept",
   "quote": "Each task can carry an optional output_schema",
   "id": "output_schema",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110814,7 +111021,7 @@
   "type": "Tool",
   "quote": "With delegation.auto_resume enabled the gateway continues stopped background children",
   "id": "delegation.auto_resume",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110832,7 +111039,7 @@
   "type": "Tool",
   "quote": "delegate_task writes a structured diagnostic",
   "id": "delegate_task",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110841,7 +111048,7 @@
   "type": "Concept",
   "quote": "delegate_task writes a structured diagnostic to ~/.hermes/logs/subagent-timeout-<subagent_id>-<timestamp>.log",
   "id": "structured-diagnostic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent-delegation",
@@ -110850,7 +111057,7 @@
   "type": "Concept",
   "quote": "A zero-call timeout writes a structured diagnostic.",
   "id": "zero-call-timeout",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",

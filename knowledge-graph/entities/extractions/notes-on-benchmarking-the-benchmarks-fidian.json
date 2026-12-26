@@ -1,0 +1,186 @@
+{
+ "note": "notes-on-benchmarking-the-benchmarks-fidian",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "82ffd67fbea3fa42",
+ "extracted_at": "2026-12-26T00:20:06-05:00",
+ "prompt_tokens": 2001,
+ "completion_tokens": 6596,
+ "reasoning_tokens": 4939,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 170.5,
+ "completion_tokens_all": 6596,
+ "entities": [
+  {
+   "name": "Fidian",
+   "type": "Organization",
+   "quote": "Fidian audited ~50k agent rollouts across 20 frontier benchmarks from 17 frontier models with a tabular ground-truth Oracle to measure official verifiers."
+  },
+  {
+   "name": "Oracle",
+   "type": "Tool",
+   "quote": "Fidian built a tabular ground-truth Oracle via scaled verification compute, multi-round adversarial review, and targeted human verification, running independent judge models in the task sandbox"
+  },
+  {
+   "name": "official graders",
+   "type": "Concept",
+   "quote": "official graders reject valid solutions 31% of the time (69% Recall, macro-average 68.5%) and pass broken solutions 21% of the time (79% Precision, macro-average 79.2%)"
+  },
+  {
+   "name": "Recall",
+   "type": "Metric",
+   "quote": "official graders reject valid solutions 31% of the time (69% Recall, macro-average 68.5%)"
+  },
+  {
+   "name": "Precision",
+   "type": "Metric",
+   "quote": "pass broken solutions 21% of the time (79% Precision, macro-average 79.2%)"
+  },
+  {
+   "name": "Terminal-Bench 4.1",
+   "type": "Dataset",
+   "quote": "Terminal-Bench 4.1 holds 73% Recall and tau +0.90"
+  },
+  {
+   "name": "Harvey LAB",
+   "type": "Dataset",
+   "quote": "Harvey LAB (29% Recall; GPT-6.3 Astra solves 92.0% under Oracle vs 15.0% official)"
+  },
+  {
+   "name": "GPT-6.2 Astra",
+   "type": "Tool",
+   "quote": "GPT-6.2 Astra, 100% accurate under Oracle, drops to 12th officially on LiveCodeBench (11-spot flip)"
+  },
+  {
+   "name": "GPT-6.3 Astra",
+   "type": "Tool",
+   "quote": "Harvey LAB (29% Recall; GPT-6.3 Astra solves 92.0% under Oracle vs 15.0% official)"
+  },
+  {
+   "name": "LiveCodeBench",
+   "type": "Dataset",
+   "quote": "GPT-6.2 Astra, 100% accurate under Oracle, drops to 12th officially on LiveCodeBench (11-spot flip)"
+  },
+  {
+   "name": "tau",
+   "type": "Metric",
+   "quote": "Terminal-Bench 4.1 holds 73% Recall and tau +0.90"
+  },
+  {
+   "name": "Best-of-5",
+   "type": "Method",
+   "quote": "On DeepSWE 1.1, Harvey LAB, and Terminal-Bench 4.1, Best-of-5 selection climbs 14-16 pp on official self-scores"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Fidian",
+   "relation": "uses",
+   "target": "Oracle",
+   "quote": "Fidian audited ~50k agent rollouts across 20 frontier benchmarks from 17 frontier models with a tabular ground-truth Oracle to measure official verifiers.",
+   "verifier": "supported",
+   "verifier_reason": "Fidian audited rollouts with a tabular ground-truth Oracle.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Oracle",
+   "relation": "proposed_by",
+   "target": "Fidian",
+   "quote": "Fidian built a tabular ground-truth Oracle via scaled verification compute, multi-round adversarial review, and targeted human verification, running independent judge models in the task sandbox",
+   "verifier": "supported",
+   "verifier_reason": "Fidian built the tabular ground-truth Oracle."
+  },
+  {
+   "source": "official graders",
+   "relation": "measured_by",
+   "target": "Recall",
+   "quote": "official graders reject valid solutions 31% of the time (69% Recall, macro-average 68.5%) and pass broken solutions 21% of the time (79% Precision, macro-average 79.2%)",
+   "verifier": "supported",
+   "verifier_reason": "Official graders are reported with 69% Recall."
+  },
+  {
+   "source": "official graders",
+   "relation": "measured_by",
+   "target": "Precision",
+   "quote": "official graders reject valid solutions 31% of the time (69% Recall, macro-average 68.5%) and pass broken solutions 21% of the time (79% Precision, macro-average 79.2%)",
+   "verifier": "supported",
+   "verifier_reason": "Official graders are reported with 79% Precision."
+  },
+  {
+   "source": "GPT-6.2 Astra",
+   "relation": "evaluated_on",
+   "target": "LiveCodeBench",
+   "quote": "GPT-6.2 Astra, 100% accurate under Oracle, drops to 12th officially on LiveCodeBench (11-spot flip)",
+   "verifier": "supported",
+   "verifier_reason": "GPT-6.2 Astra is ranked officially on LiveCodeBench."
+  },
+  {
+   "source": "GPT-6.3 Astra",
+   "relation": "evaluated_on",
+   "target": "Harvey LAB",
+   "quote": "Harvey LAB (29% Recall; GPT-6.3 Astra solves 92.0% under Oracle vs 15.0% official)",
+   "verifier": "supported",
+   "verifier_reason": "GPT-6.3 Astra solves on Harvey LAB."
+  },
+  {
+   "source": "Terminal-Bench 4.1",
+   "relation": "measured_by",
+   "target": "tau",
+   "quote": "Terminal-Bench 4.1 holds 73% Recall and tau +0.90",
+   "verifier": "supported",
+   "verifier_reason": "Terminal-Bench 4.1 holds tau +0.90."
+  },
+  {
+   "source": "Terminal-Bench 4.1",
+   "relation": "measured_by",
+   "target": "Recall",
+   "quote": "Terminal-Bench 4.1 holds 73% Recall and tau +0.90",
+   "verifier": "supported",
+   "verifier_reason": "Terminal-Bench 4.1 holds 73% Recall."
+  },
+  {
+   "source": "Best-of-5",
+   "relation": "evaluated_on",
+   "target": "Harvey LAB",
+   "quote": "On DeepSWE 1.1, Harvey LAB, and Terminal-Bench 4.1, Best-of-5 selection climbs 14-16 pp on official self-scores",
+   "verifier": "supported",
+   "verifier_reason": "Best-of-5 climbs on Harvey LAB."
+  },
+  {
+   "source": "Best-of-5",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 4.1",
+   "quote": "On DeepSWE 1.1, Harvey LAB, and Terminal-Bench 4.1, Best-of-5 selection climbs 14-16 pp on official self-scores",
+   "verifier": "supported",
+   "verifier_reason": "Best-of-5 climbs on Terminal-Bench 4.1."
+  },
+  {
+   "source": "Harvey LAB",
+   "relation": "measured_by",
+   "target": "Recall",
+   "quote": "Harvey LAB (29% Recall; GPT-6.3 Astra solves 92.0% under Oracle vs 15.0% official)",
+   "verifier": "supported",
+   "verifier_reason": "Harvey LAB is reported with 29% Recall."
+  },
+  {
+   "source": "Harvey LAB",
+   "relation": "measured_by",
+   "target": "Precision",
+   "quote": "Harvey LAB's official All-Pass grader achieves 38.6% Precision and 28.6% Recall",
+   "verifier": "supported",
+   "verifier_reason": "Harvey LAB's grader achieves 38.6% Precision."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": []
+}

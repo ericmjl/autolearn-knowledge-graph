@@ -1796,7 +1796,8 @@
    "type": "Tool",
    "aliases": [
     "GPT-6.2 Astra",
-    "GPT-6-Astra"
+    "GPT-6-Astra",
+    "GPT-6.3 Astra"
    ],
    "status": "auto"
   },
@@ -15090,7 +15091,8 @@
    "name": "Terminal Bench 4.0",
    "type": "Dataset",
    "aliases": [
-    "Terminal-Bench 4.0"
+    "Terminal-Bench 4.0",
+    "Terminal-Bench 4.1"
    ],
    "status": "auto"
   },
@@ -21206,7 +21208,9 @@
   "deepswe-v1.1": {
    "name": "DeepSWE v1.1",
    "type": "Dataset",
-   "aliases": [],
+   "aliases": [
+    "DeepSWE 1.1"
+   ],
    "status": "auto"
   },
   "independent-evolution-set": {
@@ -61613,6 +61617,42 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "official-graders": {
+   "name": "official graders",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "manual-patching": {
+   "name": "Manual patching",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sandboxed-judges": {
+   "name": "sandboxed judges",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "one-shot-llm-judges": {
+   "name": "one-shot LLM judges",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fidian": {
+   "name": "Fidian",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "best-of-5": {
+   "name": "Best-of-5",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -94898,6 +94938,16 @@
    "string": 0.773,
    "cosine": 0.767,
    "note": "notes-on-subagent-delegation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Best-of-5",
+   "b": "Best-of-7",
+   "b_id": "best-of-7",
+   "string": 0.889,
+   "cosine": 0.902,
+   "note": "notes-on-benchmarking-the-benchmarks-fidian",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

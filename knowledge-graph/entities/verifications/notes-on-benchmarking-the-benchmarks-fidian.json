@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-benchmarking-the-benchmarks-fidian",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1458,
+ "completion_tokens": 1715,
+ "reasoning_tokens": 1255,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 50.6,
+ "completion_tokens_all": 1715,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Fidian",
+   "relation": "uses",
+   "target": "Oracle",
+   "verdict": "supported",
+   "reason": "Fidian audited rollouts with a tabular ground-truth Oracle."
+  },
+  {
+   "id": 1,
+   "source": "Oracle",
+   "relation": "proposed_by",
+   "target": "Fidian",
+   "verdict": "supported",
+   "reason": "Fidian built the tabular ground-truth Oracle."
+  },
+  {
+   "id": 2,
+   "source": "official graders",
+   "relation": "measured_by",
+   "target": "Recall",
+   "verdict": "supported",
+   "reason": "Official graders are reported with 69% Recall."
+  },
+  {
+   "id": 3,
+   "source": "official graders",
+   "relation": "measured_by",
+   "target": "Precision",
+   "verdict": "supported",
+   "reason": "Official graders are reported with 79% Precision."
+  },
+  {
+   "id": 4,
+   "source": "GPT-6.2 Astra",
+   "relation": "evaluated_on",
+   "target": "LiveCodeBench",
+   "verdict": "supported",
+   "reason": "GPT-6.2 Astra is ranked officially on LiveCodeBench."
+  },
+  {
+   "id": 5,
+   "source": "GPT-6.3 Astra",
+   "relation": "evaluated_on",
+   "target": "Harvey LAB",
+   "verdict": "supported",
+   "reason": "GPT-6.3 Astra solves on Harvey LAB."
+  },
+  {
+   "id": 6,
+   "source": "Terminal-Bench 4.1",
+   "relation": "measured_by",
+   "target": "tau",
+   "verdict": "supported",
+   "reason": "Terminal-Bench 4.1 holds tau +0.90."
+  },
+  {
+   "id": 7,
+   "source": "Terminal-Bench 4.1",
+   "relation": "measured_by",
+   "target": "Recall",
+   "verdict": "supported",
+   "reason": "Terminal-Bench 4.1 holds 73% Recall."
+  },
+  {
+   "id": 8,
+   "source": "Best-of-5",
+   "relation": "evaluated_on",
+   "target": "Harvey LAB",
+   "verdict": "supported",
+   "reason": "Best-of-5 climbs on Harvey LAB."
+  },
+  {
+   "id": 9,
+   "source": "Best-of-5",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 4.1",
+   "verdict": "supported",
+   "reason": "Best-of-5 climbs on Terminal-Bench 4.1."
+  },
+  {
+   "id": 10,
+   "source": "Harvey LAB",
+   "relation": "measured_by",
+   "target": "Recall",
+   "verdict": "supported",
+   "reason": "Harvey LAB is reported with 29% Recall."
+  },
+  {
+   "id": 11,
+   "source": "Harvey LAB",
+   "relation": "measured_by",
+   "target": "Precision",
+   "verdict": "supported",
+   "reason": "Harvey LAB's grader achieves 38.6% Precision."
+  }
+ ]
+}

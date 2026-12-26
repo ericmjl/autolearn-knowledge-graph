@@ -1,0 +1,167 @@
+{
+ "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9dc3317f04b29cc6",
+ "extracted_at": "2026-12-26T00:20:35-05:00",
+ "prompt_tokens": 1497,
+ "completion_tokens": 6998,
+ "reasoning_tokens": 5733,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 199.2,
+ "completion_tokens_all": 6998,
+ "entities": [
+  {
+   "name": "official graders",
+   "type": "Concept",
+   "quote": "official graders across 20 frontier benchmarks reject 31% of valid solutions (69% Recall)"
+  },
+  {
+   "name": "Terminal-Bench 4.1",
+   "type": "Dataset",
+   "quote": "73% on Terminal-Bench 4.1 and 29% on Harvey LAB"
+  },
+  {
+   "name": "Harvey LAB",
+   "type": "Dataset",
+   "quote": "73% on Terminal-Bench 4.1 and 29% on Harvey LAB"
+  },
+  {
+   "name": "LiveCodeBench",
+   "type": "Dataset",
+   "quote": "LiveCodeBench, with 98% Precision and 90% Recall"
+  },
+  {
+   "name": "DeepSWE 1.1",
+   "type": "Dataset",
+   "quote": "With 83 targeted test patches on Terminal-Bench 4.1 and DeepSWE 1.1"
+  },
+  {
+   "name": "GPT-6.2 Astra",
+   "type": "Tool",
+   "quote": "drops a 100%-accurate GPT-6.2 Astra from 1st to 12th"
+  },
+  {
+   "name": "Recall",
+   "type": "Metric",
+   "quote": "(69% Recall)"
+  },
+  {
+   "name": "Precision",
+   "type": "Metric",
+   "quote": "(79% Precision)"
+  },
+  {
+   "name": "Manual patching",
+   "type": "Method",
+   "quote": "Manual patching does not close the gap."
+  },
+  {
+   "name": "sandboxed judges",
+   "type": "Method",
+   "quote": "sandboxed judges running in the task environment"
+  },
+  {
+   "name": "one-shot LLM judges",
+   "type": "Method",
+   "quote": "instead of static tests and one-shot LLM judges"
+  }
+ ],
+ "relations": [
+  {
+   "source": "official graders",
+   "relation": "measured_by",
+   "target": "Recall",
+   "quote": "In the Fidian audit, official graders across 20 frontier benchmarks reject 31% of valid solutions (69% Recall)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly ties official graders to 69% Recall."
+  },
+  {
+   "source": "official graders",
+   "relation": "measured_by",
+   "target": "Precision",
+   "quote": "official graders across 20 frontier benchmarks reject 31% of valid solutions (69% Recall) and pass 21% of broken solutions (79% Precision)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly ties official graders to 79% Precision."
+  },
+  {
+   "source": "GPT-6.2 Astra",
+   "relation": "evaluated_on",
+   "target": "LiveCodeBench",
+   "quote": "LiveCodeBench, with 98% Precision and 90% Recall, drops a 100%-accurate GPT-6.2 Astra from 1st to 12th",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LiveCodeBench drops GPT-6.2 Astra, implying evaluation on it."
+  },
+  {
+   "source": "Terminal-Bench 4.1",
+   "relation": "measured_by",
+   "target": "Recall",
+   "quote": "an Oracle-perfect agent scores only the verifier's Recall on its own solutions, 73% on Terminal-Bench 4.1 and 29% on Harvey LAB",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives 73% Recall on Terminal-Bench 4.1."
+  },
+  {
+   "source": "Harvey LAB",
+   "relation": "measured_by",
+   "target": "Recall",
+   "quote": "an Oracle-perfect agent scores only the verifier's Recall on its own solutions, 73% on Terminal-Bench 4.1 and 29% on Harvey LAB",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives 29% Recall on Harvey LAB."
+  },
+  {
+   "source": "LiveCodeBench",
+   "relation": "measured_by",
+   "target": "Precision",
+   "quote": "LiveCodeBench, with 98% Precision and 90% Recall, drops a 100%-accurate GPT-6.2 Astra from 1st to 12th",
+   "verifier": "supported",
+   "verifier_reason": "Quote states LiveCodeBench has 98% Precision."
+  },
+  {
+   "source": "LiveCodeBench",
+   "relation": "measured_by",
+   "target": "Recall",
+   "quote": "LiveCodeBench, with 98% Precision and 90% Recall, drops a 100%-accurate GPT-6.2 Astra from 1st to 12th",
+   "verifier": "supported",
+   "verifier_reason": "Quote states LiveCodeBench has 90% Recall."
+  },
+  {
+   "source": "Manual patching",
+   "relation": "uses",
+   "target": "Terminal-Bench 4.1",
+   "quote": "Manual patching does not close the gap. With 83 targeted test patches on Terminal-Bench 4.1 and DeepSWE 1.1",
+   "verifier": "supported",
+   "verifier_reason": "Quote says manual patching uses 83 patches on Terminal-Bench 4.1.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Manual patching",
+   "relation": "uses",
+   "target": "DeepSWE 1.1",
+   "quote": "Manual patching does not close the gap. With 83 targeted test patches on Terminal-Bench 4.1 and DeepSWE 1.1",
+   "verifier": "supported",
+   "verifier_reason": "Quote says manual patching uses patches on DeepSWE 1.1.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "sandboxed judges",
+   "relation": "contrasts_with",
+   "target": "one-shot LLM judges",
+   "quote": "sandboxed judges running in the task environment with multi-round review, instead of static tests and one-shot LLM judges",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts sandboxed judges with one-shot LLM judges via \"instead of\"."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

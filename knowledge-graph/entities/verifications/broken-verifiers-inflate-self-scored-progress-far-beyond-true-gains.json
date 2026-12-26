@@ -1,0 +1,94 @@
+{
+ "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1349,
+ "completion_tokens": 1786,
+ "reasoning_tokens": 1385,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 46.5,
+ "completion_tokens_all": 1786,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "official graders",
+   "relation": "measured_by",
+   "target": "Recall",
+   "verdict": "supported",
+   "reason": "Quote explicitly ties official graders to 69% Recall."
+  },
+  {
+   "id": 1,
+   "source": "official graders",
+   "relation": "measured_by",
+   "target": "Precision",
+   "verdict": "supported",
+   "reason": "Quote explicitly ties official graders to 79% Precision."
+  },
+  {
+   "id": 2,
+   "source": "GPT-6.2 Astra",
+   "relation": "evaluated_on",
+   "target": "LiveCodeBench",
+   "verdict": "supported",
+   "reason": "Quote says LiveCodeBench drops GPT-6.2 Astra, implying evaluation on it."
+  },
+  {
+   "id": 3,
+   "source": "Terminal-Bench 4.1",
+   "relation": "measured_by",
+   "target": "Recall",
+   "verdict": "supported",
+   "reason": "Quote gives 73% Recall on Terminal-Bench 4.1."
+  },
+  {
+   "id": 4,
+   "source": "Harvey LAB",
+   "relation": "measured_by",
+   "target": "Recall",
+   "verdict": "supported",
+   "reason": "Quote gives 29% Recall on Harvey LAB."
+  },
+  {
+   "id": 5,
+   "source": "LiveCodeBench",
+   "relation": "measured_by",
+   "target": "Precision",
+   "verdict": "supported",
+   "reason": "Quote states LiveCodeBench has 98% Precision."
+  },
+  {
+   "id": 6,
+   "source": "LiveCodeBench",
+   "relation": "measured_by",
+   "target": "Recall",
+   "verdict": "supported",
+   "reason": "Quote states LiveCodeBench has 90% Recall."
+  },
+  {
+   "id": 7,
+   "source": "Manual patching",
+   "relation": "uses",
+   "target": "Terminal-Bench 4.1",
+   "verdict": "supported",
+   "reason": "Quote says manual patching uses 83 patches on Terminal-Bench 4.1."
+  },
+  {
+   "id": 8,
+   "source": "Manual patching",
+   "relation": "uses",
+   "target": "DeepSWE 1.1",
+   "verdict": "supported",
+   "reason": "Quote says manual patching uses patches on DeepSWE 1.1."
+  },
+  {
+   "id": 9,
+   "source": "sandboxed judges",
+   "relation": "contrasts_with",
+   "target": "one-shot LLM judges",
+   "verdict": "supported",
+   "reason": "Quote contrasts sandboxed judges with one-shot LLM judges via \"instead of\"."
+  }
+ ]
+}
