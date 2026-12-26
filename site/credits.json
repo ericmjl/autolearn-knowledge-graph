@@ -1539,6 +1539,13 @@
   "publication": "Valency Hub",
   "date": "2026-11-14"
  },
+ "deterministic-replay-for-nondeterministic-ai-agents": {
+  "title": "Deterministic Replay for Nondeterministic AI Agents",
+  "url": "https://stanleycyang.com/writing/deterministic-replay-ai-agents",
+  "authors": "Stanley Yang",
+  "publication": "Stanley Yang",
+  "date": "2026-07-18"
+ },
  "detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action": {
   "title": "DetourBench: Trajectory-Level Evaluation of Interactive Agents with Exact Minimum-Action Bounds",
   "url": "https://arxiv.org/html/2611.20844",
