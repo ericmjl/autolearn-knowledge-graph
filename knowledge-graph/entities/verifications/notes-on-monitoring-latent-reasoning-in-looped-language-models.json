@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1171,
+ "completion_tokens": 783,
+ "reasoning_tokens": 428,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.6,
+ "completion_tokens_all": 783,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "inspection protocol",
+   "relation": "uses",
+   "target": "mechanistic interpretability",
+   "verdict": "supported",
+   "reason": "Protocol is explicitly \"rooted in\" mechanistic interpretability."
+  },
+  {
+   "id": 1,
+   "source": "Carry loops",
+   "relation": "contrasts_with",
+   "target": "re-read loops",
+   "verdict": "supported",
+   "reason": "Looped models split into two alternatives: carry loops and re-read loops."
+  },
+  {
+   "id": 2,
+   "source": "Carry loops",
+   "relation": "part_of",
+   "target": "Looped models",
+   "verdict": "supported",
+   "reason": "Carry loops are one of two categories Looped models split into."
+  },
+  {
+   "id": 3,
+   "source": "re-read loops",
+   "relation": "part_of",
+   "target": "Looped models",
+   "verdict": "supported",
+   "reason": "Re-read loops are one of two categories Looped models split into."
+  },
+  {
+   "id": 4,
+   "source": "Ouro",
+   "relation": "part_of",
+   "target": "Carry loops",
+   "verdict": "supported",
+   "reason": "Ouro is listed parenthetically as a carry loop."
+  },
+  {
+   "id": 5,
+   "source": "LoopUS",
+   "relation": "part_of",
+   "target": "Carry loops",
+   "verdict": "supported",
+   "reason": "LoopUS is listed parenthetically as a carry loop."
+  },
+  {
+   "id": 6,
+   "source": "Parcae",
+   "relation": "part_of",
+   "target": "re-read loops",
+   "verdict": "supported",
+   "reason": "Parcae is listed parenthetically as a re-read loop."
+  },
+  {
+   "id": 7,
+   "source": "Rec-OLMo",
+   "relation": "part_of",
+   "target": "re-read loops",
+   "verdict": "supported",
+   "reason": "Rec-OLMo is listed parenthetically as a re-read loop."
+  },
+  {
+   "id": 8,
+   "source": "Huginn",
+   "relation": "part_of",
+   "target": "re-read loops",
+   "verdict": "supported",
+   "reason": "Huginn is listed parenthetically as a re-read loop."
+  }
+ ]
+}

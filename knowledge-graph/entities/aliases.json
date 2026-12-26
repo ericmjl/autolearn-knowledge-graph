@@ -61283,6 +61283,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "looped-latent-reasoning": {
+   "name": "Looped latent reasoning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "readable-trace": {
+   "name": "Readable trace",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inspection-protocol": {
+   "name": "Inspection protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mechanistic-interpretability": {
+   "name": "Mechanistic interpretability",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "carry-loops": {
+   "name": "Carry loops",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-read-loops": {
+   "name": "Re-read loops",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ouro": {
+   "name": "Ouro",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "loopus": {
+   "name": "LoopUS",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parcae": {
+   "name": "Parcae",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rec-olmo": {
+   "name": "Rec-OLMo",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitoring-latent-reasoning-in-looped-language-models": {
+   "name": "Monitoring latent reasoning in looped language models",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "looped-models": {
+   "name": "Looped models",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -94348,6 +94420,86 @@
    "string": 0.7,
    "cosine": 0.862,
    "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Looped latent reasoning",
+   "b": "Latent reasoning",
+   "b_id": "latent-reasoning",
+   "string": 0.821,
+   "cosine": 0.887,
+   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Readable trace",
+   "b": "replayable traces",
+   "b_id": "replayable-traces",
+   "string": 0.867,
+   "cosine": 0.839,
+   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Inspection protocol",
+   "b": "extraction protocol",
+   "b_id": "extraction-protocol",
+   "string": 0.789,
+   "cosine": 0.781,
+   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Carry loops",
+   "b": "retry loops",
+   "b_id": "retry-loops",
+   "string": 0.8,
+   "cosine": 0.72,
+   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Re-read loops",
+   "b": "Retrieval loop",
+   "b_id": "retrieval-loop",
+   "string": 0.769,
+   "cosine": 0.72,
+   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LoopUS",
+   "b": "LOO",
+   "b_id": "loo",
+   "string": 0.75,
+   "cosine": 0.644,
+   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Parcae",
+   "b": "PACE",
+   "b_id": "pace",
+   "string": 0.8,
+   "cosine": 0.644,
+   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Looped models",
+   "b": "pinned model",
+   "b_id": "pinned-model",
+   "string": 0.75,
+   "cosine": 0.74,
+   "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

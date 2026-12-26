@@ -1,0 +1,78 @@
+{
+ "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1112,
+ "completion_tokens": 846,
+ "reasoning_tokens": 537,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.7,
+ "completion_tokens_all": 846,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Inspection protocol",
+   "relation": "uses",
+   "target": "Mechanistic interpretability",
+   "verdict": "supported",
+   "reason": "Protocol is built rooted in mechanistic interpretability."
+  },
+  {
+   "id": 1,
+   "source": "Inspection protocol",
+   "relation": "contrasts_with",
+   "target": "Readable trace",
+   "verdict": "supported",
+   "reason": "\"instead of a readable trace\" sets the two against each other."
+  },
+  {
+   "id": 2,
+   "source": "Carry loops",
+   "relation": "contrasts_with",
+   "target": "Re-read loops",
+   "verdict": "supported",
+   "reason": "Carry loops and re-read loops are contrasted as distinct categories."
+  },
+  {
+   "id": 3,
+   "source": "Ouro",
+   "relation": "part_of",
+   "target": "Carry loops",
+   "verdict": "supported",
+   "reason": "Ouro is given as an example of carry loops."
+  },
+  {
+   "id": 4,
+   "source": "LoopUS",
+   "relation": "part_of",
+   "target": "Carry loops",
+   "verdict": "supported",
+   "reason": "LoopUS is given as an example of carry loops."
+  },
+  {
+   "id": 5,
+   "source": "Parcae",
+   "relation": "part_of",
+   "target": "Re-read loops",
+   "verdict": "supported",
+   "reason": "Parcae is given as an example of re-read loops."
+  },
+  {
+   "id": 6,
+   "source": "Rec-OLMo",
+   "relation": "part_of",
+   "target": "Re-read loops",
+   "verdict": "supported",
+   "reason": "Rec-OLMo is given as an example of re-read loops."
+  },
+  {
+   "id": 7,
+   "source": "Huginn",
+   "relation": "part_of",
+   "target": "Re-read loops",
+   "verdict": "supported",
+   "reason": "Huginn is given as an example of re-read loops."
+  }
+ ]
+}

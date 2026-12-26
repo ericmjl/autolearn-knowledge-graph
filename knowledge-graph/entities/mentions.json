@@ -17574,7 +17574,7 @@
   "type": "Metric",
   "quote": "shows 5.3x prefill amplification",
   "id": "prefill-amplification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
@@ -39147,6 +39147,114 @@
   "type": "Metric",
   "quote": "improving Correct Minority Recovery and lowering Replication Sensitivity",
   "id": "replication-sensitivity",
+  "how": "alias"
+ },
+ {
+  "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+  "kind": "evergreen",
+  "surface": "Looped latent reasoning",
+  "type": "Concept",
+  "quote": "Looped latent reasoning removes the readable trace",
+  "id": "looped-latent-reasoning",
+  "how": "new"
+ },
+ {
+  "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+  "kind": "evergreen",
+  "surface": "Readable trace",
+  "type": "Concept",
+  "quote": "Looped latent reasoning removes the readable trace",
+  "id": "readable-trace",
+  "how": "new"
+ },
+ {
+  "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+  "kind": "evergreen",
+  "surface": "Pre-execution monitor",
+  "type": "Concept",
+  "quote": "a pre-execution monitor has to read the iterated state directly",
+  "id": "pre-execution-monitor",
+  "how": "alias"
+ },
+ {
+  "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+  "kind": "evergreen",
+  "surface": "Inspection protocol",
+  "type": "Method",
+  "quote": "the authors build an inspection protocol rooted in mechanistic interpretability",
+  "id": "inspection-protocol",
+  "how": "new"
+ },
+ {
+  "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+  "kind": "evergreen",
+  "surface": "Mechanistic interpretability",
+  "type": "Method",
+  "quote": "the authors build an inspection protocol rooted in mechanistic interpretability",
+  "id": "mechanistic-interpretability",
+  "how": "new"
+ },
+ {
+  "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+  "kind": "evergreen",
+  "surface": "Carry loops",
+  "type": "Concept",
+  "quote": "in carry loops like Ouro and LoopUS",
+  "id": "carry-loops",
+  "how": "new"
+ },
+ {
+  "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+  "kind": "evergreen",
+  "surface": "Re-read loops",
+  "type": "Concept",
+  "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn",
+  "id": "re-read-loops",
+  "how": "new"
+ },
+ {
+  "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+  "kind": "evergreen",
+  "surface": "Ouro",
+  "type": "Tool",
+  "quote": "in carry loops like Ouro and LoopUS",
+  "id": "ouro",
+  "how": "new"
+ },
+ {
+  "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+  "kind": "evergreen",
+  "surface": "LoopUS",
+  "type": "Tool",
+  "quote": "in carry loops like Ouro and LoopUS",
+  "id": "loopus",
+  "how": "new"
+ },
+ {
+  "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+  "kind": "evergreen",
+  "surface": "Parcae",
+  "type": "Tool",
+  "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn",
+  "id": "parcae",
+  "how": "new"
+ },
+ {
+  "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+  "kind": "evergreen",
+  "surface": "Rec-OLMo",
+  "type": "Tool",
+  "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn",
+  "id": "rec-olmo",
+  "how": "new"
+ },
+ {
+  "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+  "kind": "evergreen",
+  "surface": "Huginn",
+  "type": "Tool",
+  "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn",
+  "id": "huginn",
   "how": "alias"
  },
  {
@@ -93654,6 +93762,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+  "kind": "source-note",
+  "surface": "Monitoring latent reasoning in looped language models",
+  "type": "Paper",
+  "quote": "Notes on: Monitoring latent reasoning in looped language models",
+  "id": "monitoring-latent-reasoning-in-looped-language-models",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+  "kind": "source-note",
+  "surface": "Looped models",
+  "type": "Concept",
+  "quote": "Looped models split into carry loops and re-read loops.",
+  "id": "looped-models",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+  "kind": "source-note",
+  "surface": "inspection protocol",
+  "type": "Method",
+  "quote": "The authors construct an inspection protocol rooted in mechanistic interpretability.",
+  "id": "inspection-protocol",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+  "kind": "source-note",
+  "surface": "mechanistic interpretability",
+  "type": "Method",
+  "quote": "The authors construct an inspection protocol rooted in mechanistic interpretability.",
+  "id": "mechanistic-interpretability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+  "kind": "source-note",
+  "surface": "Carry loops",
+  "type": "Concept",
+  "quote": "Carry loops (Ouro, LoopUS) transmit the prompt only within the looped state",
+  "id": "carry-loops",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+  "kind": "source-note",
+  "surface": "re-read loops",
+  "type": "Concept",
+  "quote": "re-read loops (Parcae, and Rec-OLMo & Huginn from the Raven family) re-supply the prompt at every iteration.",
+  "id": "re-read-loops",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+  "kind": "source-note",
+  "surface": "Ouro",
+  "type": "Tool",
+  "quote": "Carry loops (Ouro, LoopUS) transmit the prompt only within the looped state",
+  "id": "ouro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+  "kind": "source-note",
+  "surface": "LoopUS",
+  "type": "Tool",
+  "quote": "Carry loops (Ouro, LoopUS) transmit the prompt only within the looped state",
+  "id": "loopus",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+  "kind": "source-note",
+  "surface": "Parcae",
+  "type": "Tool",
+  "quote": "re-read loops (Parcae, and Rec-OLMo & Huginn from the Raven family) re-supply the prompt at every iteration.",
+  "id": "parcae",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+  "kind": "source-note",
+  "surface": "Rec-OLMo",
+  "type": "Tool",
+  "quote": "re-read loops (Parcae, and Rec-OLMo & Huginn from the Raven family) re-supply the prompt at every iteration.",
+  "id": "rec-olmo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+  "kind": "source-note",
+  "surface": "Huginn",
+  "type": "Tool",
+  "quote": "re-read loops (Parcae, and Rec-OLMo & Huginn from the Raven family) re-supply the prompt at every iteration.",
+  "id": "huginn",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-monitoring-rag-quality-in-production-rag-eval",
   "kind": "source-note",
   "surface": "production monitoring",
@@ -116502,7 +116709,7 @@
   "type": "Concept",
   "quote": "coding agent workloads look nothing like chatbot traffic",
   "id": "coding-agent-workloads",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116511,7 +116718,7 @@
   "type": "Concept",
   "quote": "coding agent workloads look nothing like chatbot traffic",
   "id": "chatbot-traffic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116529,7 +116736,7 @@
   "type": "Concept",
   "quote": "each compaction event destroys the prefix cache and forces a full re-prefill",
   "id": "compaction-event",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116547,7 +116754,7 @@
   "type": "Concept",
   "quote": "set the compaction threshold high enough to avoid unnecessary compaction",
   "id": "compaction_threshold",
-  "how": "auto-merge string=0.95 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116574,7 +116781,7 @@
   "type": "Concept",
   "quote": "route by session profile",
   "id": "session-profile",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116601,7 +116808,7 @@
   "type": "Concept",
   "quote": "Human thinking time accounts for 92.3% of elapsed session time.",
   "id": "human-thinking-time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116610,7 +116817,7 @@
   "type": "Concept",
   "quote": "Human thinking time accounts for 92.3% of elapsed session time.",
   "id": "elapsed-session-time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116619,7 +116826,7 @@
   "type": "Metric",
   "quote": "Codex also shows an 18.6% overhead gap between end-to-end request time and internal execution time.",
   "id": "overhead-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116628,7 +116835,7 @@
   "type": "Metric",
   "quote": "Prefix cache hit rates are high overall but drop on user-initiated steps.",
   "id": "hit-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116637,7 +116844,7 @@
   "type": "Method",
   "quote": "body_after_prefix scope to avoid false triggers on the stable prefix",
   "id": "body_after_prefix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116646,7 +116853,7 @@
   "type": "Concept",
   "quote": "a 12000 tool output token cap",
   "id": "tool-output-token-cap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116655,7 +116862,7 @@
   "type": "Tool",
   "quote": "flex service tier",
   "id": "flex-service-tier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116664,7 +116871,7 @@
   "type": "Method",
   "quote": "per-profile routing: investigate profiles use cheaper models with an 80000 limit, build profiles use stronger models with a 160000 limit and a tighter 8000 output cap.",
   "id": "per-profile-routing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116673,7 +116880,7 @@
   "type": "Concept",
   "quote": "per-profile routing: investigate profiles use cheaper models with an 80000 limit, build profiles use stronger models with a 160000 limit and a tighter 8000 output cap.",
   "id": "investigate-profiles",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
@@ -116682,7 +116889,7 @@
   "type": "Concept",
   "quote": "per-profile routing: investigate profiles use cheaper models with an 80000 limit, build profiles use stronger models with a 160000 limit and a tighter 8000 output cap.",
   "id": "build-profiles",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",

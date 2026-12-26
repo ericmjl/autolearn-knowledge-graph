@@ -1,0 +1,154 @@
+{
+ "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8e05fc918fa34327",
+ "extracted_at": "2026-12-25T20:20:03-05:00",
+ "prompt_tokens": 1314,
+ "completion_tokens": 4258,
+ "reasoning_tokens": 3266,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 121.0,
+ "completion_tokens_all": 4258,
+ "entities": [
+  {
+   "name": "Looped latent reasoning",
+   "type": "Concept",
+   "quote": "Looped latent reasoning removes the readable trace"
+  },
+  {
+   "name": "Readable trace",
+   "type": "Concept",
+   "quote": "Looped latent reasoning removes the readable trace"
+  },
+  {
+   "name": "Pre-execution monitor",
+   "type": "Concept",
+   "quote": "a pre-execution monitor has to read the iterated state directly"
+  },
+  {
+   "name": "Inspection protocol",
+   "type": "Method",
+   "quote": "the authors build an inspection protocol rooted in mechanistic interpretability"
+  },
+  {
+   "name": "Mechanistic interpretability",
+   "type": "Method",
+   "quote": "the authors build an inspection protocol rooted in mechanistic interpretability"
+  },
+  {
+   "name": "Carry loops",
+   "type": "Concept",
+   "quote": "in carry loops like Ouro and LoopUS"
+  },
+  {
+   "name": "Re-read loops",
+   "type": "Concept",
+   "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn"
+  },
+  {
+   "name": "Ouro",
+   "type": "Tool",
+   "quote": "in carry loops like Ouro and LoopUS"
+  },
+  {
+   "name": "LoopUS",
+   "type": "Tool",
+   "quote": "in carry loops like Ouro and LoopUS"
+  },
+  {
+   "name": "Parcae",
+   "type": "Tool",
+   "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn"
+  },
+  {
+   "name": "Rec-OLMo",
+   "type": "Tool",
+   "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn"
+  },
+  {
+   "name": "Huginn",
+   "type": "Tool",
+   "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Inspection protocol",
+   "relation": "uses",
+   "target": "Mechanistic interpretability",
+   "quote": "the authors build an inspection protocol rooted in mechanistic interpretability",
+   "verifier": "supported",
+   "verifier_reason": "Protocol is built rooted in mechanistic interpretability.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Inspection protocol",
+   "relation": "contrasts_with",
+   "target": "Readable trace",
+   "quote": "the need for a named inspection protocol instead of a readable trace",
+   "verifier": "supported",
+   "verifier_reason": "\"instead of a readable trace\" sets the two against each other."
+  },
+  {
+   "source": "Carry loops",
+   "relation": "contrasts_with",
+   "target": "Re-read loops",
+   "quote": "in carry loops like Ouro and LoopUS, the prompt is transmitted only within the looped state, so the probe reads that state instead of any boundary token; in re-read loops like Parcae and Rec-OLMo and Huginn",
+   "verifier": "supported",
+   "verifier_reason": "Carry loops and re-read loops are contrasted as distinct categories."
+  },
+  {
+   "source": "Ouro",
+   "relation": "part_of",
+   "target": "Carry loops",
+   "quote": "in carry loops like Ouro and LoopUS",
+   "verifier": "supported",
+   "verifier_reason": "Ouro is given as an example of carry loops."
+  },
+  {
+   "source": "LoopUS",
+   "relation": "part_of",
+   "target": "Carry loops",
+   "quote": "in carry loops like Ouro and LoopUS",
+   "verifier": "supported",
+   "verifier_reason": "LoopUS is given as an example of carry loops."
+  },
+  {
+   "source": "Parcae",
+   "relation": "part_of",
+   "target": "Re-read loops",
+   "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn",
+   "verifier": "supported",
+   "verifier_reason": "Parcae is given as an example of re-read loops."
+  },
+  {
+   "source": "Rec-OLMo",
+   "relation": "part_of",
+   "target": "Re-read loops",
+   "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn",
+   "verifier": "supported",
+   "verifier_reason": "Rec-OLMo is given as an example of re-read loops."
+  },
+  {
+   "source": "Huginn",
+   "relation": "part_of",
+   "target": "Re-read loops",
+   "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn",
+   "verifier": "supported",
+   "verifier_reason": "Huginn is given as an example of re-read loops."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

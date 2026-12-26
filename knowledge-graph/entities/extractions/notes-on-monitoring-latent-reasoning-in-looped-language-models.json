@@ -1,0 +1,157 @@
+{
+ "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c24175fa7b3922ea",
+ "extracted_at": "2026-12-25T20:20:53-05:00",
+ "prompt_tokens": 1380,
+ "completion_tokens": 6144,
+ "reasoning_tokens": 5019,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 171.8,
+ "completion_tokens_all": 6144,
+ "entities": [
+  {
+   "name": "Monitoring latent reasoning in looped language models",
+   "type": "Paper",
+   "quote": "Notes on: Monitoring latent reasoning in looped language models"
+  },
+  {
+   "name": "Looped models",
+   "type": "Concept",
+   "quote": "Looped models split into carry loops and re-read loops."
+  },
+  {
+   "name": "inspection protocol",
+   "type": "Method",
+   "quote": "The authors construct an inspection protocol rooted in mechanistic interpretability."
+  },
+  {
+   "name": "mechanistic interpretability",
+   "type": "Method",
+   "quote": "The authors construct an inspection protocol rooted in mechanistic interpretability."
+  },
+  {
+   "name": "Carry loops",
+   "type": "Concept",
+   "quote": "Carry loops (Ouro, LoopUS) transmit the prompt only within the looped state"
+  },
+  {
+   "name": "re-read loops",
+   "type": "Concept",
+   "quote": "re-read loops (Parcae, and Rec-OLMo & Huginn from the Raven family) re-supply the prompt at every iteration."
+  },
+  {
+   "name": "Ouro",
+   "type": "Tool",
+   "quote": "Carry loops (Ouro, LoopUS) transmit the prompt only within the looped state"
+  },
+  {
+   "name": "LoopUS",
+   "type": "Tool",
+   "quote": "Carry loops (Ouro, LoopUS) transmit the prompt only within the looped state"
+  },
+  {
+   "name": "Parcae",
+   "type": "Tool",
+   "quote": "re-read loops (Parcae, and Rec-OLMo & Huginn from the Raven family) re-supply the prompt at every iteration."
+  },
+  {
+   "name": "Rec-OLMo",
+   "type": "Tool",
+   "quote": "re-read loops (Parcae, and Rec-OLMo & Huginn from the Raven family) re-supply the prompt at every iteration."
+  },
+  {
+   "name": "Huginn",
+   "type": "Tool",
+   "quote": "re-read loops (Parcae, and Rec-OLMo & Huginn from the Raven family) re-supply the prompt at every iteration."
+  }
+ ],
+ "relations": [
+  {
+   "source": "inspection protocol",
+   "relation": "uses",
+   "target": "mechanistic interpretability",
+   "quote": "The authors construct an inspection protocol rooted in mechanistic interpretability.",
+   "verifier": "supported",
+   "verifier_reason": "Protocol is explicitly \"rooted in\" mechanistic interpretability.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Carry loops",
+   "relation": "contrasts_with",
+   "target": "re-read loops",
+   "quote": "Looped models split into carry loops and re-read loops.",
+   "verifier": "supported",
+   "verifier_reason": "Looped models split into two alternatives: carry loops and re-read loops."
+  },
+  {
+   "source": "Carry loops",
+   "relation": "part_of",
+   "target": "Looped models",
+   "quote": "Looped models split into carry loops and re-read loops.",
+   "verifier": "supported",
+   "verifier_reason": "Carry loops are one of two categories Looped models split into."
+  },
+  {
+   "source": "re-read loops",
+   "relation": "part_of",
+   "target": "Looped models",
+   "quote": "Looped models split into carry loops and re-read loops.",
+   "verifier": "supported",
+   "verifier_reason": "Re-read loops are one of two categories Looped models split into."
+  },
+  {
+   "source": "Ouro",
+   "relation": "part_of",
+   "target": "Carry loops",
+   "quote": "Carry loops (Ouro, LoopUS) transmit the prompt only within the looped state",
+   "verifier": "supported",
+   "verifier_reason": "Ouro is listed parenthetically as a carry loop."
+  },
+  {
+   "source": "LoopUS",
+   "relation": "part_of",
+   "target": "Carry loops",
+   "quote": "Carry loops (Ouro, LoopUS) transmit the prompt only within the looped state",
+   "verifier": "supported",
+   "verifier_reason": "LoopUS is listed parenthetically as a carry loop."
+  },
+  {
+   "source": "Parcae",
+   "relation": "part_of",
+   "target": "re-read loops",
+   "quote": "re-read loops (Parcae, and Rec-OLMo & Huginn from the Raven family) re-supply the prompt at every iteration.",
+   "verifier": "supported",
+   "verifier_reason": "Parcae is listed parenthetically as a re-read loop."
+  },
+  {
+   "source": "Rec-OLMo",
+   "relation": "part_of",
+   "target": "re-read loops",
+   "quote": "re-read loops (Parcae, and Rec-OLMo & Huginn from the Raven family) re-supply the prompt at every iteration.",
+   "verifier": "supported",
+   "verifier_reason": "Rec-OLMo is listed parenthetically as a re-read loop."
+  },
+  {
+   "source": "Huginn",
+   "relation": "part_of",
+   "target": "re-read loops",
+   "quote": "re-read loops (Parcae, and Rec-OLMo & Huginn from the Raven family) re-supply the prompt at every iteration.",
+   "verifier": "supported",
+   "verifier_reason": "Huginn is listed parenthetically as a re-read loop."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}
