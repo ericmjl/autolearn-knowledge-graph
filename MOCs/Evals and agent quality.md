@@ -375,6 +375,7 @@
 - [[notes-on-trajectory-evaluation-for-tool-using-ai-agents|Trajectory Evaluation for Tool-Using AI Agents]]
 - [[notes-on-mlflow-open-source-ai-platform-for-agents-llms-models|MLflow — Open Source AI Platform for Agents, LLMs & Models]]
 - [[notes-on-eval-set-refresh-saturation-drift-leakage-sourcex|Eval Set Refresh: Saturation, Drift, Leakage | SourceX]]
+- [[notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co|Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes - TianPan.co]]
 
 ## Notes
 
@@ -778,6 +779,7 @@
 - [[the-necessity-success-gap-is-an-actionable-signal|The necessity-success gap is an actionable signal]]
 - [[production-trace-evaluation-catches-step-level-failures-behind-correct-answers|Production trace evaluation catches step-level failures behind correct answers]]
 - [[frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain|Frozen anchors plus rotating pools keep trend lines while slices refresh on the domain cadence]]
+- [[per-class-abstention-thresholds-make-restraint-a-product-decision|Per-class abstention thresholds make restraint a product decision]]
 
 ## Open questions
 

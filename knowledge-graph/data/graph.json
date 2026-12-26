@@ -44708,6 +44708,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop.md"
+    },
+    {
+      "id": "raw-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+      "type": "RawArticle",
+      "label": "Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes - TianPan.co",
+      "title": "Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes - TianPan.co",
+      "url": "https://tianpan.co/blog/2026-04-27-calibrated-abstention-i-dont-know",
+      "hash_sha256": "73a89e68bed83a0c",
+      "fetched_at": "2026-12-26T12:02:17Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co.md",
+      "created_at": "2026-12-26T12:17:12Z"
+    },
+    {
+      "id": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+      "type": "SourceNote",
+      "label": "Notes on: Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes - TianPan.co",
+      "title": "Notes on: Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes - TianPan.co",
+      "raw": "calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+      "url": "https://tianpan.co/blog/2026-04-27-calibrated-abstention-i-dont-know",
+      "created_at": "2026-12-26T12:03:05Z",
+      "updated_at": "2026-12-26T12:03:05Z",
+      "path": "source-notes/notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co.md"
+    },
+    {
+      "id": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+      "type": "EvergreenNote",
+      "label": "Per-class abstention thresholds make restraint a product decision",
+      "title": "Per-class abstention thresholds make restraint a product decision",
+      "slug": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+      "inputs": [
+        "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+        "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026-04-27-calibrated-abstention-i-dont-know",
+        "https://arxiv.org/html/2607.10491",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-26T12:13:22Z",
+      "updated_at": "2026-12-26T12:13:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-class-abstention-thresholds-make-restraint-a-product-decision.md"
     }
   ],
   "edges": [
@@ -68451,6 +68498,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -69149,6 +69203,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
       "target": "raw-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+      "target": "raw-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co"
     },
     {
       "type": "SUMMARIZES",
@@ -79147,6 +79206,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+      "target": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+      "target": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
       "target": "notes-on-context-compression-and-caching"
     },
@@ -82710,8 +82779,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
-      "target": "agent-writes",
+      "source": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
