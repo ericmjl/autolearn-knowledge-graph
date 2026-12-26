@@ -832,6 +832,13 @@
   "publication": "patronus.ai",
   "date": "2026-01-27"
  },
+ "benchmarking-the-benchmarks-fidian": {
+  "title": "Benchmarking the benchmarks | Fidian",
+  "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/",
+  "authors": "Fidian",
+  "publication": "fidian.ai",
+  "date": "2026-12-06"
+ },
  "benchmarks-are-surprisingly-compaction-friendly": {
   "title": "Benchmarks Are Surprisingly Compaction-Friendly",
   "url": "https://arxiv.org/html/2610.31778v1",
