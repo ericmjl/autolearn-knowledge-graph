@@ -44806,6 +44806,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green.md"
+    },
+    {
+      "id": "raw-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+      "type": "RawArticle",
+      "label": "Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling",
+      "title": "Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling",
+      "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+      "hash_sha256": "f9d6823dd4daffcb",
+      "fetched_at": "2026-12-26T14:02:10Z",
+      "fetch_status": "ok",
+      "domain": "bair.berkeley.edu",
+      "path": "raw/adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling.md",
+      "created_at": "2026-12-26T14:14:16Z"
+    },
+    {
+      "id": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+      "type": "SourceNote",
+      "label": "Notes on: Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling",
+      "title": "Notes on: Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling",
+      "raw": "adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+      "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+      "created_at": "2026-12-26T14:03:07Z",
+      "updated_at": "2026-12-26T14:03:07Z",
+      "path": "source-notes/notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling.md"
+    },
+    {
+      "id": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+      "type": "EvergreenNote",
+      "label": "Adaptive parallel reasoning hands the branch-and-join decision to the model",
+      "title": "Adaptive parallel reasoning hands the branch-and-join decision to the model",
+      "slug": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+      "inputs": [
+        "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+        "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree"
+      ],
+      "provenance_urls": [
+        "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+        "https://arxiv.org/html/2412.09078v5",
+        "https://arxiv.org/abs/2201.11903",
+        "https://arxiv.org/abs/2305.10601"
+      ],
+      "created_at": "2026-12-26T14:10:39Z",
+      "updated_at": "2026-12-26T14:10:39Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model.md"
     }
   ],
   "edges": [
@@ -68656,6 +68703,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+      "target": "raw-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
       "target": "raw-adaptive-stopping-for-multi-turn-llm-reasoning"
     },
@@ -73762,6 +73814,16 @@
       "target": "interleaved-reasoning-and-acting-ground-steps-in-external-sources",
       "why": "Note A explicitly builds on Note B's ReAct/external-grounding evidence and adds a new setting/scope: current strong models on a context-dependent task.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+      "target": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+      "target": "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree"
     },
     {
       "type": "SYNTHESIZES",
@@ -82856,6 +82918,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+      "target": "total-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+      "target": "parallelization",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+      "target": "total-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+      "target": "parallelization",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

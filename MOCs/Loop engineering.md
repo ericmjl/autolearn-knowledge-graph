@@ -430,6 +430,7 @@
 - [[the-necessity-success-gap-is-an-actionable-signal|The necessity-success gap is an actionable signal]]
 - [[frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain|Frozen anchors plus rotating pools keep trend lines while slices refresh on the domain cadence]]
 - [[budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop|Budget-aware stopping turns shared filesystem state into a bounded loop]]
+- [[adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model|Adaptive parallel reasoning hands the branch-and-join decision to the model]]
 
 ## Open questions
 

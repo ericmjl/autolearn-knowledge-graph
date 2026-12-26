@@ -113,6 +113,7 @@
 - [[notes-on-from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-agents|From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents]]
 - [[notes-on-agent-spend-guardrails-budgets-retries-and-loop-control|Agent spend guardrails: budgets, retries, and loop control]]
 - [[notes-on-subagent-delegation|Subagent Delegation]]
+- [[notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling|Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling]]
 
 ## Notes
 
@@ -186,6 +187,7 @@
 - [[debate-separates-ambiguity-from-misinformation-only-when-the-panel-is-independent|Debate separates ambiguity from misinformation only when the panel is independent]]
 - [[coordinated-memory-across-agents-not-sample-count-scales-test-time-compute|Coordinated memory across agents, not sample count, scales test-time compute]]
 - [[early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied|Early diversity monitoring trips before aggregates move, but restoration cannot be relied on]]
+- [[adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model|Adaptive parallel reasoning hands the branch-and-join decision to the model]]
 
 ## Open questions
 
