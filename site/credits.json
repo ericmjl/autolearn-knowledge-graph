@@ -1938,6 +1938,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape": {
+  "title": "From Holistic Evaluation to Structured Criteria: Rubrics Across the Evolving LLM Landscape",
+  "url": "https://arxiv.org/html/2606.08625",
+  "authors": "Hao Chen Affiliation Research Center, Interactive Robotics",
+  "publication": "arXiv",
+  "date": "2026-05-31"
+ },
  "from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps": {
   "title": "From Production Traces to Eval Datasets: A Weekly Failure-Mining Loop for LLM Apps",
   "url": "https://joinloop.co.in/blog/production-traces-to-eval-dataset-failure-mining",
