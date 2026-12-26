@@ -424,6 +424,7 @@
 - [[compaction-thresholds-should-chase-the-cache-not-the-token-count|Compaction thresholds should chase the cache, not the token count]]
 - [[looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace|Looped reasoning needs a named inspection protocol, not a readable trace]]
 - [[hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event|Hardcoded spend guardrails turn loop convergence into an observable terminal event]]
+- [[durable-completion-records-let-append-only-delegation-chains-survive-partial-failure|Durable completion records let append-only delegation chains survive partial failure]]
 
 ## Open questions
 

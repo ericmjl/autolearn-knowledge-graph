@@ -769,6 +769,7 @@
 - [[convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars|Convergence and real-scenario replay gate judge re-audits, not calendars]]
 - [[per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate|Per-repository calibration is the load-bearing assumption of a sufficiency gate]]
 - [[a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items|A release threshold cannot rescue an LLM judge that misses most unfaithful items]]
+- [[durable-completion-records-let-append-only-delegation-chains-survive-partial-failure|Durable completion records let append-only delegation chains survive partial failure]]
 
 ## Open questions
 
