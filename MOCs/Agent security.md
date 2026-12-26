@@ -134,6 +134,7 @@
 - [[notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi|Context Compaction in LLM Agents: Part 4 - Theory and Safety | Nazmi]]
 - [[notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse|When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse]]
 - [[notes-on-red-teaming-openai-s-internal-agent-monitoring-systems|Red-Teaming OpenAI's Internal Agent Monitoring Systems]]
+- [[notes-on-pin-governance-constraints-across-agent-compaction|Pin Governance Constraints Across Agent Compaction]]
 
 ## Notes
 
@@ -265,6 +266,7 @@
 - [[watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill|Watermarked epoch compaction re-enters hot after one cold prefill]]
 - [[quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green|Quarantined flakes return to the gate on triage evidence, not on retry-green]]
 - [[deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss|Deep-access red-teaming exposes blind spots that percentiles miss]]
+- [[pin-rotations-arrive-only-on-the-out-of-band-operator-channel|Pin rotations arrive only on the out-of-band operator channel]]
 
 ## Open questions
 

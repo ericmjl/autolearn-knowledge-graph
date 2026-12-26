@@ -79,6 +79,7 @@
 - [[notes-on-monitoring-a-bedrock-pilot-in-production|Monitoring a Bedrock Pilot in Production]]
 - [[notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory|CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving]]
 - [[notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao|Context Compaction Without Busting Your Prompt Cache — Mugesh Rao]]
+- [[notes-on-pin-governance-constraints-across-agent-compaction|Pin Governance Constraints Across Agent Compaction]]
 
 ## Notes
 
