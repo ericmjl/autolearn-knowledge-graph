@@ -1,0 +1,70 @@
+{
+ "note": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1144,
+ "completion_tokens": 1628,
+ "reasoning_tokens": 1355,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.1,
+ "completion_tokens_all": 1628,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Anthropic Claude",
+   "relation": "uses",
+   "target": "Prompt caches",
+   "verdict": "supported",
+   "reason": "Quote explicitly places prompt caches in Anthropic Claude."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "Prompt caches",
+   "verdict": "supported",
+   "reason": "Quote explicitly places prompt caches in OpenAI."
+  },
+  {
+   "id": 2,
+   "source": "vLLM",
+   "relation": "uses",
+   "target": "Prompt caches",
+   "verdict": "supported",
+   "reason": "Quote explicitly places prompt caches in vLLM."
+  },
+  {
+   "id": 3,
+   "source": "Context Compaction Without Busting Your Prompt Cache — Mugesh Rao",
+   "relation": "proposed_by",
+   "target": "Mugesh Rao",
+   "verdict": "supported",
+   "reason": "Title attributes the piece to Mugesh Rao."
+  },
+  {
+   "id": 4,
+   "source": "cache_read_input_tokens",
+   "relation": "contrasts_with",
+   "target": "input_tokens",
+   "verdict": "supported",
+   "reason": "\"Watch ... against ...\" sets the two tokens in contrast."
+  },
+  {
+   "id": 5,
+   "source": "epoch rule",
+   "relation": "measured_by",
+   "target": "KV-cache hit-rate",
+   "verdict": "co_mention",
+   "reason": "Hit-rate is mentioned as a metric affected by the epoch rule, not as its measurement."
+  },
+  {
+   "id": 6,
+   "source": "Watermarked epoch compaction",
+   "relation": "depends_on",
+   "target": "cache reads under 50%",
+   "verdict": "supported",
+   "reason": "Cache reads under 50% trigger adoption of watermarked epoch compaction."
+  }
+ ]
+}

@@ -29580,7 +29580,9 @@
   "input-tokens": {
    "name": "input tokens",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "input_tokens"
+   ],
    "status": "auto"
   },
   "meta": {
@@ -32142,7 +32144,9 @@
   "kv-cache-hit-rate": {
    "name": "KV-cache hit rate",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "KV-cache hit-rate"
+   ],
    "status": "auto"
   },
   "cache-misses": {
@@ -42751,7 +42755,9 @@
   "prompt-cache": {
    "name": "prompt cache",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Prompt caches"
+   ],
    "status": "auto"
   },
   "breakpoints": {
@@ -61988,6 +61994,74 @@
   },
   "frozen-anchor-plus-rotating-pool-with-a-reserve-pool": {
    "name": "Frozen anchor plus rotating pool with a reserve pool",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mugesh-rao": {
+   "name": "Mugesh Rao",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-compaction-without-busting-your-prompt-cache": {
+   "name": "Context Compaction Without Busting Your Prompt Cache",
+   "type": "Paper",
+   "aliases": [
+    "Context Compaction Without Busting Your Prompt Cache — Mugesh Rao"
+   ],
+   "status": "auto"
+  },
+  "epoch-based-append-only-compaction": {
+   "name": "epoch-based append-only compaction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anthropic-claude": {
+   "name": "Anthropic Claude",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-output-truncation": {
+   "name": "tool-output truncation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scratch-file-offload": {
+   "name": "scratch-file offload",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-token-watermark": {
+   "name": "hard token watermark",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "watermarked-epoch-compaction": {
+   "name": "Watermarked epoch compaction",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "epochstate": {
+   "name": "EpochState",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "epoch-rule": {
+   "name": "epoch rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cache-reads-under-50": {
+   "name": "cache reads under 50%",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -95526,6 +95600,16 @@
    "string": 0.839,
    "cosine": 0.783,
    "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool-output truncation",
+   "b": "tool-output injection",
+   "b_id": "tool-output-injection",
+   "string": 0.837,
+   "cosine": 0.811,
+   "note": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

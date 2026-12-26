@@ -1,0 +1,148 @@
+{
+ "note": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "41a3ff489ee60189",
+ "extracted_at": "2026-12-26T05:16:48-05:00",
+ "prompt_tokens": 1814,
+ "completion_tokens": 4852,
+ "reasoning_tokens": 3680,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 139.3,
+ "completion_tokens_all": 4852,
+ "entities": [
+  {
+   "name": "Mugesh Rao",
+   "type": "Person",
+   "quote": "Mugesh Rao argues that prompt caches in Anthropic Claude, OpenAI, and vLLM work strictly on exact prefix matches"
+  },
+  {
+   "name": "Context Compaction Without Busting Your Prompt Cache",
+   "type": "Paper",
+   "quote": "Notes on: Context Compaction Without Busting Your Prompt Cache — Mugesh Rao"
+  },
+  {
+   "name": "epoch-based append-only compaction",
+   "type": "Method",
+   "quote": "The fix is epoch-based append-only compaction: freeze the system prompt, tool definitions, and prior epoch summary, append each turn strictly at the tail, and compact only when the tail crosses a hard token watermark (e.g. 32,000 tokens), producing a single epoch_summary and resetting the tail."
+  },
+  {
+   "name": "Anthropic Claude",
+   "type": "Tool",
+   "quote": "Prompt caches in Anthropic Claude, OpenAI, and vLLM work strictly on exact prefix matches"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "Prompt caches in Anthropic Claude, OpenAI, and vLLM work strictly on exact prefix matches"
+  },
+  {
+   "name": "vLLM",
+   "type": "Tool",
+   "quote": "Prompt caches in Anthropic Claude, OpenAI, and vLLM work strictly on exact prefix matches"
+  },
+  {
+   "name": "prompt cache",
+   "type": "Concept",
+   "quote": "Prompt caches in Anthropic Claude, OpenAI, and vLLM work strictly on exact prefix matches"
+  },
+  {
+   "name": "KV cache",
+   "type": "Concept",
+   "quote": "one changed byte near the start of the messages array breaks the prefix hash and invalidates the entire KV cache downstream"
+  },
+  {
+   "name": "cache_read_input_tokens",
+   "type": "Concept",
+   "quote": "Audit cache_read_input_tokens vs input_tokens in production"
+  },
+  {
+   "name": "tool-output truncation",
+   "type": "Method",
+   "quote": "The article adds tool-output truncation (head + tail + error lines, or scratch-file offload) as the complement that keeps noisy payloads out of the tail"
+  },
+  {
+   "name": "scratch-file offload",
+   "type": "Method",
+   "quote": "The article adds tool-output truncation (head + tail + error lines, or scratch-file offload) as the complement that keeps noisy payloads out of the tail"
+  },
+  {
+   "name": "hard token watermark",
+   "type": "Concept",
+   "quote": "compact only when the tail crosses a hard token watermark (e.g. 32,000 tokens)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Anthropic Claude",
+   "relation": "uses",
+   "target": "prompt cache",
+   "quote": "Prompt caches in Anthropic Claude, OpenAI, and vLLM work strictly on exact prefix matches",
+   "verifier": "supported",
+   "verifier_reason": "Quote states prompt caches in Anthropic Claude.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "prompt cache",
+   "quote": "Prompt caches in Anthropic Claude, OpenAI, and vLLM work strictly on exact prefix matches",
+   "verifier": "supported",
+   "verifier_reason": "Quote states prompt caches in OpenAI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "vLLM",
+   "relation": "uses",
+   "target": "prompt cache",
+   "quote": "Prompt caches in Anthropic Claude, OpenAI, and vLLM work strictly on exact prefix matches",
+   "verifier": "supported",
+   "verifier_reason": "Quote states prompt caches in vLLM.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Context Compaction Without Busting Your Prompt Cache",
+   "relation": "proposed_by",
+   "target": "Mugesh Rao",
+   "quote": "Notes on: Context Compaction Without Busting Your Prompt Cache — Mugesh Rao",
+   "verifier": "supported",
+   "verifier_reason": "Byline attributes the note to Mugesh Rao."
+  },
+  {
+   "source": "scratch-file offload",
+   "relation": "part_of",
+   "target": "tool-output truncation",
+   "quote": "The article adds tool-output truncation (head + tail + error lines, or scratch-file offload) as the complement that keeps noisy payloads out of the tail",
+   "verifier": "supported",
+   "verifier_reason": "Scratch-file offload is listed as a tool-output truncation option."
+  },
+  {
+   "source": "epoch-based append-only compaction",
+   "relation": "depends_on",
+   "target": "hard token watermark",
+   "quote": "The fix is epoch-based append-only compaction: freeze the system prompt, tool definitions, and prior epoch summary, append each turn strictly at the tail, and compact only when the tail crosses a hard token watermark (e.g. 32,000 tokens), producing a single epoch_summary and resetting the tail.",
+   "verifier": "supported",
+   "verifier_reason": "Compaction occurs only when tail crosses hard token watermark."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "cache_read_input_tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

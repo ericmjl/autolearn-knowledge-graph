@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1130,
+ "completion_tokens": 674,
+ "reasoning_tokens": 447,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.0,
+ "completion_tokens_all": 674,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Anthropic Claude",
+   "relation": "uses",
+   "target": "prompt cache",
+   "verdict": "supported",
+   "reason": "Quote states prompt caches in Anthropic Claude."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "prompt cache",
+   "verdict": "supported",
+   "reason": "Quote states prompt caches in OpenAI."
+  },
+  {
+   "id": 2,
+   "source": "vLLM",
+   "relation": "uses",
+   "target": "prompt cache",
+   "verdict": "supported",
+   "reason": "Quote states prompt caches in vLLM."
+  },
+  {
+   "id": 3,
+   "source": "Context Compaction Without Busting Your Prompt Cache",
+   "relation": "proposed_by",
+   "target": "Mugesh Rao",
+   "verdict": "supported",
+   "reason": "Byline attributes the note to Mugesh Rao."
+  },
+  {
+   "id": 4,
+   "source": "scratch-file offload",
+   "relation": "part_of",
+   "target": "tool-output truncation",
+   "verdict": "supported",
+   "reason": "Scratch-file offload is listed as a tool-output truncation option."
+  },
+  {
+   "id": 5,
+   "source": "epoch-based append-only compaction",
+   "relation": "depends_on",
+   "target": "hard token watermark",
+   "verdict": "supported",
+   "reason": "Compaction occurs only when tail crosses hard token watermark."
+  }
+ ]
+}
