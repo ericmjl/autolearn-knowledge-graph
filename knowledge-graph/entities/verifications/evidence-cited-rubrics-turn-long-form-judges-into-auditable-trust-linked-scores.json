@@ -1,0 +1,62 @@
+{
+ "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1081,
+ "completion_tokens": 898,
+ "reasoning_tokens": 649,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.6,
+ "completion_tokens_all": 898,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Evidence-cited rubrics",
+   "relation": "improves_on",
+   "target": "long-form judge reliability",
+   "verdict": "supported",
+   "reason": "Quote says rubrics turn reliability into auditable, trust-linked practice."
+  },
+  {
+   "id": 1,
+   "source": "RULERS",
+   "relation": "uses",
+   "target": "human annotations",
+   "verdict": "supported",
+   "reason": "Quote says RULERS applies post-hoc calibration against human annotations."
+  },
+  {
+   "id": 2,
+   "source": "RubricEval",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Quote says RubricEval verifies judge accuracy; accuracy is not a benchmark."
+  },
+  {
+   "id": 3,
+   "source": "Verify",
+   "relation": "contrasts_with",
+   "target": "RealDR",
+   "verdict": "supported",
+   "reason": "Quote sets Verify (hold up) against RealDR (far below)."
+  },
+  {
+   "id": 4,
+   "source": "DR-Bench",
+   "relation": "contrasts_with",
+   "target": "WP-Bench",
+   "verdict": "supported",
+   "reason": "Quote sets DR-Bench (hold up) against WP-Bench (far below)."
+  },
+  {
+   "id": 5,
+   "source": "representative examples",
+   "relation": "contrasts_with",
+   "target": "excessive complexity",
+   "verdict": "supported",
+   "reason": "Quote contrasts improving representative examples with reducing excessive complexity."
+  }
+ ]
+}

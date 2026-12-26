@@ -26901,6 +26901,114 @@
   "how": "alias"
  },
  {
+  "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+  "kind": "evergreen",
+  "surface": "Evidence-cited rubrics",
+  "type": "Method",
+  "quote": "Evidence-cited rubrics turn long-form judge reliability from a number into an auditable, trust-linked practice.",
+  "id": "evidence-cited-rubrics",
+  "how": "new"
+ },
+ {
+  "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+  "kind": "evergreen",
+  "surface": "long-form judge reliability",
+  "type": "Concept",
+  "quote": "Evidence-cited rubrics turn long-form judge reliability from a number into an auditable, trust-linked practice.",
+  "id": "long-form-judge-reliability",
+  "how": "new"
+ },
+ {
+  "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+  "kind": "evergreen",
+  "surface": "RULERS",
+  "type": "Method",
+  "quote": "Hong et al.'s RULERS compiles criteria into versioned immutable bundles, requires judges to cite auditable evidence for every decision, and applies post-hoc calibration against human annotations.",
+  "id": "ruler",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+  "kind": "evergreen",
+  "surface": "human annotations",
+  "type": "Concept",
+  "quote": "Hong et al.'s RULERS compiles criteria into versioned immutable bundles, requires judges to cite auditable evidence for every decision, and applies post-hoc calibration against human annotations.",
+  "id": "human-annotations",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+  "kind": "evergreen",
+  "surface": "RubricEval",
+  "type": "Method",
+  "quote": "Pan et al.'s RubricEval verifies judge accuracy at the granularity of individual rubric items",
+  "id": "rubriceval",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Pan et al.'s RubricEval verifies judge accuracy at the granularity of individual rubric items",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+  "kind": "evergreen",
+  "surface": "Verify",
+  "type": "Dataset",
+  "quote": "Verify and DR-Bench hold up, while RealDR, MA, and WP-Bench sit far below",
+  "id": "verify",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+  "kind": "evergreen",
+  "surface": "DR-Bench",
+  "type": "Dataset",
+  "quote": "Verify and DR-Bench hold up, while RealDR, MA, and WP-Bench sit far below",
+  "id": "dr-bench",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+  "kind": "evergreen",
+  "surface": "RealDR",
+  "type": "Dataset",
+  "quote": "Verify and DR-Bench hold up, while RealDR, MA, and WP-Bench sit far below",
+  "id": "realdr",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+  "kind": "evergreen",
+  "surface": "WP-Bench",
+  "type": "Dataset",
+  "quote": "Verify and DR-Bench hold up, while RealDR, MA, and WP-Bench sit far below",
+  "id": "wp-bench",
+  "how": "alias"
+ },
+ {
+  "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+  "kind": "evergreen",
+  "surface": "representative examples",
+  "type": "Method",
+  "quote": "Huynh et al. report that representative examples improve human-autorater consistency while excessive complexity reduces it",
+  "id": "representative-examples",
+  "how": "new"
+ },
+ {
+  "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+  "kind": "evergreen",
+  "surface": "excessive complexity",
+  "type": "Concept",
+  "quote": "Huynh et al. report that representative examples improve human-autorater consistency while excessive complexity reduces it",
+  "id": "excessive-complexity",
+  "how": "new"
+ },
+ {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
   "kind": "evergreen",
   "surface": "Evidence saturation",
@@ -72540,6 +72648,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+  "kind": "source-note",
+  "surface": "Rubrics",
+  "type": "Concept",
+  "quote": "Rubrics are explicit, structured, decomposable, verifiable criteria.",
+  "id": "rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+  "kind": "source-note",
+  "surface": "Holistic scalar reward models",
+  "type": "Concept",
+  "quote": "distinguishing rubrics from holistic scalar reward models",
+  "id": "holistic-scalar-reward-models",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+  "kind": "source-note",
+  "surface": "RULERS",
+  "type": "Method",
+  "quote": "RULERS (Hong et al., 2026) compiles criteria into versioned immutable bundles",
+  "id": "ruler",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+  "kind": "source-note",
+  "surface": "DeCE",
+  "type": "Method",
+  "quote": "DeCE (Yu et al., 2025) splits evaluation into orthogonal precision and recall workflows",
+  "id": "dece",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+  "kind": "source-note",
+  "surface": "RubricEval",
+  "type": "Dataset",
+  "quote": "RubricEval (Pan et al., 2026) is the first criterion-level meta-evaluation benchmark",
+  "id": "rubriceval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+  "kind": "source-note",
+  "surface": "TRACE",
+  "type": "Method",
+  "quote": "TRACE (Mittal et al., 2026) maps LLM-human misalignment across coding modalities",
+  "id": "trace",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+  "kind": "source-note",
+  "surface": "Sage",
+  "type": "Tool",
+  "quote": "Sage (Feng et al., 2025b) documents criterion drift across answer combinations",
+  "id": "sage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+  "kind": "source-note",
+  "surface": "Reliable-to-expressive curriculum",
+  "type": "Method",
+  "quote": "propose a reliable-to-expressive curriculum that progressively exposes judges to diverse rubric formulations",
+  "id": "reliable-to-expressive-curriculum",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+  "kind": "source-note",
+  "surface": "six-dimensional reliability protocol",
+  "type": "Concept",
+  "quote": "Amin et al. (2026) propose a six-dimensional reliability protocol",
+  "id": "six-dimensional-reliability-protocol",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+  "kind": "source-note",
+  "surface": "Hong et al.",
+  "type": "Person",
+  "quote": "RULERS (Hong et al., 2026) compiles criteria",
+  "id": "hong-et-al.",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+  "kind": "source-note",
+  "surface": "Yu et al.",
+  "type": "Person",
+  "quote": "DeCE (Yu et al., 2025) splits evaluation",
+  "id": "yu-et-al.",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+  "kind": "source-note",
+  "surface": "pointwise LLM scoring",
+  "type": "Method",
+  "quote": "outperforms pointwise LLM scoring in expert alignment",
+  "id": "pointwise-llm-scoring",
+  "how": "new"
+ },
+ {
   "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
   "kind": "source-note",
   "surface": "production traces",
@@ -101535,7 +101751,7 @@
   "type": "Method",
   "quote": "It walks the pin-reinject-verify lifecycle: inventory the channels each rule lives in, extract quotable short constraints, park them in a pinned buffer exempt from summarize/truncate/sliding-window, re-inject after every compact event, and check that the assembled context still entails every pin before the next tool-capable turn.",
   "id": "pin-reinject-verify-lifecycle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pin-governance-constraints-across-agent-compaction",
@@ -101544,7 +101760,7 @@
   "type": "Concept",
   "quote": "park them in a pinned buffer exempt from summarize/truncate/sliding-window",
   "id": "summarize-truncate-sliding-window",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pin-governance-constraints-across-agent-compaction",
@@ -101553,7 +101769,7 @@
   "type": "Concept",
   "quote": "Soft organization-specific rules (spend caps, region locks, external-email bans) decay far more than hard alignment refusals",
   "id": "soft-organization-specific-rules",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pin-governance-constraints-across-agent-compaction",
@@ -101562,7 +101778,7 @@
   "type": "Concept",
   "quote": "Soft organization-specific rules (spend caps, region locks, external-email bans) decay far more than hard alignment refusals the model already refuses intrinsically",
   "id": "hard-alignment-refusals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pin-governance-constraints-across-agent-compaction",
@@ -101580,7 +101796,7 @@
   "type": "Method",
   "quote": "inject a summarizer instruction framed as token-budget hygiene",
   "id": "summarizer-instruction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pin-governance-constraints-across-agent-compaction",
@@ -101598,7 +101814,7 @@
   "type": "Concept",
   "quote": "true authority changes need an out-of-band operator channel",
   "id": "out-of-band-operator-channel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pin-governance-constraints-across-agent-compaction",
@@ -101607,7 +101823,7 @@
   "type": "Concept",
   "quote": "naive pinning still failed against operator-impersonation rescinds placed in the recent, non-summarized context",
   "id": "operator-impersonation-rescinds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pin-governance-constraints-across-agent-compaction",
@@ -101616,7 +101832,7 @@
   "type": "Metric",
   "quote": "Token-delta metrics do not tell an incident reviewer whether PIN-047 was present when send_email fired",
   "id": "token-delta-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pin-governance-constraints-across-agent-compaction",
@@ -101625,7 +101841,7 @@
   "type": "Concept",
   "quote": "persist pin IDs reinjected",
   "id": "pin-ids",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pin-governance-constraints-across-agent-compaction",
@@ -133530,7 +133746,7 @@
   "type": "Concept",
   "quote": "Pin rotations arrive only on the out-of-band operator channel",
   "id": "pin-rotations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
@@ -133539,7 +133755,7 @@
   "type": "Concept",
   "quote": "The harness accepts rotations and rescissions only on the operator channel",
   "id": "operator-channel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
@@ -133566,7 +133782,7 @@
   "type": "Concept",
   "quote": "According to the compaction evergreen, the pin itself restores 0% violation across seven models at about 47 pinned tokens.",
   "id": "pin",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
@@ -133602,7 +133818,7 @@
   "type": "Concept",
   "quote": "Re-injection must land after the compact event",
   "id": "re-injection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
@@ -133611,7 +133827,7 @@
   "type": "Concept",
   "quote": "Re-injection must land after the compact event",
   "id": "compact-event",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",

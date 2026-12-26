@@ -1,0 +1,139 @@
+{
+ "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4c7f9356b1b35868",
+ "extracted_at": "2026-12-26T15:26:32-05:00",
+ "prompt_tokens": 1439,
+ "completion_tokens": 5457,
+ "reasoning_tokens": 4385,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 337.1,
+ "completion_tokens_all": 17457,
+ "entities": [
+  {
+   "name": "Evidence-cited rubrics",
+   "type": "Method",
+   "quote": "Evidence-cited rubrics turn long-form judge reliability from a number into an auditable, trust-linked practice."
+  },
+  {
+   "name": "long-form judge reliability",
+   "type": "Concept",
+   "quote": "Evidence-cited rubrics turn long-form judge reliability from a number into an auditable, trust-linked practice."
+  },
+  {
+   "name": "RULERS",
+   "type": "Method",
+   "quote": "Hong et al.'s RULERS compiles criteria into versioned immutable bundles, requires judges to cite auditable evidence for every decision, and applies post-hoc calibration against human annotations."
+  },
+  {
+   "name": "human annotations",
+   "type": "Concept",
+   "quote": "Hong et al.'s RULERS compiles criteria into versioned immutable bundles, requires judges to cite auditable evidence for every decision, and applies post-hoc calibration against human annotations."
+  },
+  {
+   "name": "RubricEval",
+   "type": "Method",
+   "quote": "Pan et al.'s RubricEval verifies judge accuracy at the granularity of individual rubric items"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Pan et al.'s RubricEval verifies judge accuracy at the granularity of individual rubric items"
+  },
+  {
+   "name": "Verify",
+   "type": "Dataset",
+   "quote": "Verify and DR-Bench hold up, while RealDR, MA, and WP-Bench sit far below"
+  },
+  {
+   "name": "DR-Bench",
+   "type": "Dataset",
+   "quote": "Verify and DR-Bench hold up, while RealDR, MA, and WP-Bench sit far below"
+  },
+  {
+   "name": "RealDR",
+   "type": "Dataset",
+   "quote": "Verify and DR-Bench hold up, while RealDR, MA, and WP-Bench sit far below"
+  },
+  {
+   "name": "WP-Bench",
+   "type": "Dataset",
+   "quote": "Verify and DR-Bench hold up, while RealDR, MA, and WP-Bench sit far below"
+  },
+  {
+   "name": "representative examples",
+   "type": "Method",
+   "quote": "Huynh et al. report that representative examples improve human-autorater consistency while excessive complexity reduces it"
+  },
+  {
+   "name": "excessive complexity",
+   "type": "Concept",
+   "quote": "Huynh et al. report that representative examples improve human-autorater consistency while excessive complexity reduces it"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Evidence-cited rubrics",
+   "relation": "improves_on",
+   "target": "long-form judge reliability",
+   "quote": "Evidence-cited rubrics turn long-form judge reliability from a number into an auditable, trust-linked practice.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says rubrics turn reliability into auditable, trust-linked practice."
+  },
+  {
+   "source": "RULERS",
+   "relation": "uses",
+   "target": "human annotations",
+   "quote": "Hong et al.'s RULERS compiles criteria into versioned immutable bundles, requires judges to cite auditable evidence for every decision, and applies post-hoc calibration against human annotations.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says RULERS applies post-hoc calibration against human annotations.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Verify",
+   "relation": "contrasts_with",
+   "target": "RealDR",
+   "quote": "Verify and DR-Bench hold up, while RealDR, MA, and WP-Bench sit far below",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Verify (hold up) against RealDR (far below)."
+  },
+  {
+   "source": "DR-Bench",
+   "relation": "contrasts_with",
+   "target": "WP-Bench",
+   "quote": "Verify and DR-Bench hold up, while RealDR, MA, and WP-Bench sit far below",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets DR-Bench (hold up) against WP-Bench (far below)."
+  },
+  {
+   "source": "representative examples",
+   "relation": "contrasts_with",
+   "target": "excessive complexity",
+   "quote": "Huynh et al. report that representative examples improve human-autorater consistency while excessive complexity reduces it",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts improving representative examples with reducing excessive complexity."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "RubricEval",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Pan et al.'s RubricEval verifies judge accuracy at the granularity of individual rubric items",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says RubricEval verifies judge accuracy; accuracy is not a benchmark."
+  }
+ ]
+}

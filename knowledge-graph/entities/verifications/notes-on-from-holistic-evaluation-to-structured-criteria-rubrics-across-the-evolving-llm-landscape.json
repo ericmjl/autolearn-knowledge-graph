@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 992,
+ "completion_tokens": 391,
+ "reasoning_tokens": 229,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.2,
+ "completion_tokens_all": 391,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Rubrics",
+   "relation": "contrasts_with",
+   "target": "Holistic scalar reward models",
+   "verdict": "supported",
+   "reason": "Quote explicitly distinguishes rubrics from holistic scalar reward models."
+  },
+  {
+   "id": 1,
+   "source": "RULERS",
+   "relation": "proposed_by",
+   "target": "Hong et al.",
+   "verdict": "supported",
+   "reason": "Quote attributes RULERS to Hong et al. (2026)."
+  },
+  {
+   "id": 2,
+   "source": "DeCE",
+   "relation": "proposed_by",
+   "target": "Yu et al.",
+   "verdict": "supported",
+   "reason": "Quote attributes DeCE to Yu et al. (2025)."
+  },
+  {
+   "id": 3,
+   "source": "DeCE",
+   "relation": "improves_on",
+   "target": "pointwise LLM scoring",
+   "verdict": "supported",
+   "reason": "Quote states DeCE outperforms pointwise LLM scoring."
+  }
+ ]
+}

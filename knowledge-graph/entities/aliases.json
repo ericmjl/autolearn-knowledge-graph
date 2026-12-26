@@ -44648,7 +44648,9 @@
   "ruler": {
    "name": "RULER",
    "type": "Dataset",
-   "aliases": [],
+   "aliases": [
+    "RULERS"
+   ],
    "status": "auto"
   },
   "kv-distill": {
@@ -62915,6 +62917,78 @@
   "compact-event": {
    "name": "compact event",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-cited-rubrics": {
+   "name": "Evidence-cited rubrics",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "long-form-judge-reliability": {
+   "name": "long-form judge reliability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "representative-examples": {
+   "name": "representative examples",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "excessive-complexity": {
+   "name": "excessive complexity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "holistic-scalar-reward-models": {
+   "name": "Holistic scalar reward models",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dece": {
+   "name": "DeCE",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sage": {
+   "name": "Sage",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reliable-to-expressive-curriculum": {
+   "name": "Reliable-to-expressive curriculum",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "six-dimensional-reliability-protocol": {
+   "name": "six-dimensional reliability protocol",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hong-et-al.": {
+   "name": "Hong et al.",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "yu-et-al.": {
+   "name": "Yu et al.",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pointwise-llm-scoring": {
+   "name": "pointwise LLM scoring",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -97072,6 +97146,66 @@
    "string": 0.897,
    "cosine": 0.889,
    "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "long-form judge reliability",
+   "b": "inter-judge reliability",
+   "b_id": "inter-judge-reliability",
+   "string": 0.8,
+   "cosine": 0.813,
+   "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "representative examples",
+   "b": "representative tasks",
+   "b_id": "representative-tasks",
+   "string": 0.78,
+   "cosine": 0.795,
+   "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Sage",
+   "b": "SAIGE",
+   "b_id": "saige",
+   "string": 0.889,
+   "cosine": 0.711,
+   "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Hong et al.",
+   "b": "Yang et al.",
+   "b_id": "yang-et-al.",
+   "string": 0.818,
+   "cosine": 0.871,
+   "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Yu et al.",
+   "b": "Yang et al.",
+   "b_id": "yang-et-al.",
+   "string": 0.8,
+   "cosine": 0.869,
+   "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pointwise LLM scoring",
+   "b": "Point-wise scoring",
+   "b_id": "point-wise-scoring",
+   "string": 0.872,
+   "cosine": 0.824,
+   "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

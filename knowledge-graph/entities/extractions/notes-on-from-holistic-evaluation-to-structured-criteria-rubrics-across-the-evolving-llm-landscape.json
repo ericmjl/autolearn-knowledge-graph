@@ -1,0 +1,120 @@
+{
+ "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "94803d092d58b7bc",
+ "extracted_at": "2026-12-26T15:23:09-05:00",
+ "prompt_tokens": 1878,
+ "completion_tokens": 5858,
+ "reasoning_tokens": 5001,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 137.5,
+ "completion_tokens_all": 5858,
+ "entities": [
+  {
+   "name": "Rubrics",
+   "type": "Concept",
+   "quote": "Rubrics are explicit, structured, decomposable, verifiable criteria."
+  },
+  {
+   "name": "Holistic scalar reward models",
+   "type": "Concept",
+   "quote": "distinguishing rubrics from holistic scalar reward models"
+  },
+  {
+   "name": "RULERS",
+   "type": "Method",
+   "quote": "RULERS (Hong et al., 2026) compiles criteria into versioned immutable bundles"
+  },
+  {
+   "name": "DeCE",
+   "type": "Method",
+   "quote": "DeCE (Yu et al., 2025) splits evaluation into orthogonal precision and recall workflows"
+  },
+  {
+   "name": "RubricEval",
+   "type": "Dataset",
+   "quote": "RubricEval (Pan et al., 2026) is the first criterion-level meta-evaluation benchmark"
+  },
+  {
+   "name": "TRACE",
+   "type": "Method",
+   "quote": "TRACE (Mittal et al., 2026) maps LLM-human misalignment across coding modalities"
+  },
+  {
+   "name": "Sage",
+   "type": "Tool",
+   "quote": "Sage (Feng et al., 2025b) documents criterion drift across answer combinations"
+  },
+  {
+   "name": "Reliable-to-expressive curriculum",
+   "type": "Method",
+   "quote": "propose a reliable-to-expressive curriculum that progressively exposes judges to diverse rubric formulations"
+  },
+  {
+   "name": "six-dimensional reliability protocol",
+   "type": "Concept",
+   "quote": "Amin et al. (2026) propose a six-dimensional reliability protocol"
+  },
+  {
+   "name": "Hong et al.",
+   "type": "Person",
+   "quote": "RULERS (Hong et al., 2026) compiles criteria"
+  },
+  {
+   "name": "Yu et al.",
+   "type": "Person",
+   "quote": "DeCE (Yu et al., 2025) splits evaluation"
+  },
+  {
+   "name": "pointwise LLM scoring",
+   "type": "Method",
+   "quote": "outperforms pointwise LLM scoring in expert alignment"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Rubrics",
+   "relation": "contrasts_with",
+   "target": "Holistic scalar reward models",
+   "quote": "distinguishing rubrics from holistic scalar reward models",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly distinguishes rubrics from holistic scalar reward models."
+  },
+  {
+   "source": "RULERS",
+   "relation": "proposed_by",
+   "target": "Hong et al.",
+   "quote": "RULERS (Hong et al., 2026) compiles criteria into versioned immutable bundles",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes RULERS to Hong et al. (2026)."
+  },
+  {
+   "source": "DeCE",
+   "relation": "proposed_by",
+   "target": "Yu et al.",
+   "quote": "DeCE (Yu et al., 2025) splits evaluation into orthogonal precision and recall workflows",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes DeCE to Yu et al. (2025)."
+  },
+  {
+   "source": "DeCE",
+   "relation": "improves_on",
+   "target": "pointwise LLM scoring",
+   "quote": "DeCE (Yu et al., 2025) splits evaluation into orthogonal precision and recall workflows to prevent inter-criteria interference and outperforms pointwise LLM scoring in expert alignment.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states DeCE outperforms pointwise LLM scoring."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}
