@@ -3317,6 +3317,13 @@
   "publication": "Shipwithjev",
   "date": "2026-09-30"
  },
+ "monitoring-latent-reasoning-in-looped-language-models": {
+  "title": "Monitoring latent reasoning in looped language models",
+  "url": "https://arxiv.org/abs/2610.18127",
+  "authors": "Olszowiec, Pawel, Tomaszewska, Paulina, Żelaszczyk, Maciej, Byra, Michal, Chung, Neo Christopher",
+  "publication": "arXiv.org",
+  "date": "2026-10-13"
+ },
  "monitoring-rag-quality-in-production-rag-eval": {
   "title": "Monitoring RAG Quality in Production — RAG Eval",
   "url": "https://what-is-rag.net/blogs/monitoring-rag-quality-production/",
