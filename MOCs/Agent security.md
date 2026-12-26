@@ -135,6 +135,7 @@
 - [[notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse|When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse]]
 - [[notes-on-red-teaming-openai-s-internal-agent-monitoring-systems|Red-Teaming OpenAI's Internal Agent Monitoring Systems]]
 - [[notes-on-pin-governance-constraints-across-agent-compaction|Pin Governance Constraints Across Agent Compaction]]
+- [[notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks|Air-Gapping Rogue AI Agents Brings Safer Agentic Testing Frameworks]]
 
 ## Notes
 
@@ -267,6 +268,7 @@
 - [[quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green|Quarantined flakes return to the gate on triage evidence, not on retry-green]]
 - [[deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss|Deep-access red-teaming exposes blind spots that percentiles miss]]
 - [[pin-rotations-arrive-only-on-the-out-of-band-operator-channel|Pin rotations arrive only on the out-of-band operator channel]]
+- [[graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta|Graduated isolation gates test whether a staged MCP pipeline breaks the lethal trifecta]]
 
 ## Open questions
 

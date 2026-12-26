@@ -45222,6 +45222,89 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/prescriptive-claim-and-ownership-rules-fix-agent-double-completion.md"
+    },
+    {
+      "id": "tool-invocations",
+      "type": "Concept",
+      "label": "Tool Invocations",
+      "created_at": "2026-12-26T22:13:29.419174Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+        "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+        "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+        "notes-on-an-architecture-for-auditing-agent-delegation-and-interactions",
+        "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
+        "notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent",
+        "notes-on-sentinelagent-graph-based-anomaly-detection-in-llm-based-multi-agent-systems",
+        "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot"
+      ]
+    },
+    {
+      "id": "agent-output",
+      "type": "Concept",
+      "label": "Agent Output",
+      "created_at": "2026-12-26T22:13:29.419174Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "context-packing-and-tailored-interfaces-rival-model-choice",
+        "notes-on-agentic-coding-is-a-trap-lars-faye",
+        "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+        "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
+        "notes-on-proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-engineering-for-verifiable",
+        "notes-on-self-improving-harnesses-need-a-verifier-production-doesn-t-have-one",
+        "structured-gate-rejections-turn-production-failures-into-calibrated-eval-cases",
+        "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones"
+      ]
+    },
+    {
+      "id": "raw-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+      "type": "RawArticle",
+      "label": "Air-Gapping Rogue AI Agents Brings Safer Agentic Testing Frameworks",
+      "title": "Air-Gapping Rogue AI Agents Brings Safer Agentic Testing Frameworks",
+      "url": "https://gridthegrey.com/posts/air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks/",
+      "hash_sha256": "c7c31ef8bd4aaa37",
+      "fetched_at": "2026-12-26T22:01:48Z",
+      "fetch_status": "ok",
+      "domain": "gridthegrey.com",
+      "path": "raw/air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks.md",
+      "created_at": "2026-12-26T22:13:29Z"
+    },
+    {
+      "id": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+      "type": "SourceNote",
+      "label": "Notes on: Air-Gapping Rogue AI Agents Brings Safer Agentic Testing Frameworks",
+      "title": "Notes on: Air-Gapping Rogue AI Agents Brings Safer Agentic Testing Frameworks",
+      "raw": "air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+      "url": "https://gridthegrey.com/posts/air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks/",
+      "created_at": "2026-12-26T22:02:04Z",
+      "updated_at": "2026-12-26T22:02:04Z",
+      "path": "source-notes/notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks.md"
+    },
+    {
+      "id": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+      "type": "EvergreenNote",
+      "label": "Graduated isolation gates test whether a staged MCP pipeline breaks the lethal trifecta",
+      "title": "Graduated isolation gates test whether a staged MCP pipeline breaks the lethal trifecta",
+      "slug": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+      "inputs": [
+        "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+        "stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors"
+      ],
+      "provenance_urls": [
+        "https://gridthegrey.com/posts/air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks/",
+        "https://martinfowler.com/articles/agentic-ai-security.html",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-26T22:10:10Z",
+      "updated_at": "2026-12-26T22:10:10Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta.md"
     }
   ],
   "edges": [
@@ -69091,6 +69174,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-political-economy-of-multi-agent-governance",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-political-economy-of-multi-agent-governance",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+      "target": "agents-fail",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -69504,6 +69608,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
       "target": "raw-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+      "target": "raw-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks"
     },
     {
       "type": "SUMMARIZES",
@@ -77896,6 +78005,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+      "target": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+      "target": "stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
       "target": "notes-on-change-provenant-supervision-governing-learned-artifacts-under-policy-change"
     },
@@ -83505,22 +83624,120 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-political-economy-of-multi-agent-governance",
-      "target": "multi-agent-systems",
+      "source": "notes-on-agentic-coding-is-a-trap-lars-faye",
+      "target": "agent-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-political-economy-of-multi-agent-governance",
-      "target": "claude-code",
+      "source": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+      "target": "agent-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
-      "target": "agents-fail",
+      "source": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-an-architecture-for-auditing-agent-delegation-and-interactions",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
+      "target": "agent-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+      "target": "agent-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-engineering-for-verifiable",
+      "target": "agent-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-sentinelagent-graph-based-anomaly-detection-in-llm-based-multi-agent-systems",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+      "target": "lethal-trifecta",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+      "target": "agent-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

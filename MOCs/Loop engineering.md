@@ -214,6 +214,7 @@
 - [[notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale|Flaky Test Triage: Separating Infrastructure Noise from Real Code Signal at Scale]]
 - [[notes-on-deterministic-replay-for-nondeterministic-ai-agents|Deterministic Replay for Nondeterministic AI Agents]]
 - [[notes-on-snapshot-restore-vs-warm-pools-for-cold-starts|Snapshot-Restore vs Warm Pools for Cold Starts]]
+- [[notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks|Air-Gapping Rogue AI Agents Brings Safer Agentic Testing Frameworks]]
 
 ## Notes
 
