@@ -44137,6 +44137,63 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/compaction-thresholds-should-chase-the-cache-not-the-token-count.md"
+    },
+    {
+      "id": "raw-monitoring-latent-reasoning-in-looped-language-models",
+      "type": "RawArticle",
+      "label": "Monitoring latent reasoning in looped language models",
+      "title": "Monitoring latent reasoning in looped language models",
+      "url": "https://arxiv.org/abs/2610.18127",
+      "hash_sha256": "3661a146d80f8765",
+      "fetched_at": "2026-12-26T01:02:16Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/monitoring-latent-reasoning-in-looped-language-models.md",
+      "created_at": "2026-12-26T01:17:12Z"
+    },
+    {
+      "id": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+      "type": "SourceNote",
+      "label": "Notes on: Monitoring latent reasoning in looped language models",
+      "title": "Notes on: Monitoring latent reasoning in looped language models",
+      "raw": "monitoring-latent-reasoning-in-looped-language-models",
+      "url": "https://arxiv.org/abs/2610.18127",
+      "created_at": "2026-12-26T01:02:46Z",
+      "updated_at": "2026-12-26T01:02:46Z",
+      "path": "source-notes/notes-on-monitoring-latent-reasoning-in-looped-language-models.md"
+    },
+    {
+      "id": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+      "type": "EvergreenNote",
+      "label": "Looped reasoning needs a named inspection protocol, not a readable trace",
+      "title": "Looped reasoning needs a named inspection protocol, not a readable trace",
+      "slug": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+      "inputs": [
+        "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+        "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2610.18127",
+        "https://menuagentic.com/deep-dives/reasoning-and-test-time-compute/latent-reasoning/",
+        "https://www.goodfire.com/blog/probe-monitors-101",
+        "https://commandline.microsoft.com/misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak/",
+        "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors",
+        "https://arxiv.org/abs/2201.11903",
+        "https://arxiv.org/abs/2305.10601"
+      ],
+      "created_at": "2026-12-26T01:13:59Z",
+      "updated_at": "2026-12-26T01:13:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace.md"
     }
   ],
   "edges": [
@@ -67439,6 +67496,167 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+      "target": "compacted-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-at-a-token-threshold",
+      "target": "compacted-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-openai-api",
+      "target": "compacted-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+      "target": "compacted-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures",
+      "target": "token-limit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+      "target": "compacted-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "token-limit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
+      "target": "compacted-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "token-limit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "target": "compacted-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "target": "token-limit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
+      "target": "token-limit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+      "target": "token-limit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "provider-patches-close-the-path-the-application-owns-the-state-boundary",
+      "target": "compacted-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -69807,6 +70025,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-monitoring-judge-drift",
       "target": "raw-monitoring-judge-drift"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+      "target": "raw-monitoring-latent-reasoning-in-looped-language-models"
     },
     {
       "type": "SUMMARIZES",
@@ -77373,6 +77596,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+      "target": "notes-on-monitoring-latent-reasoning-in-looped-language-models"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
+      "target": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
       "target": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz"
     },
@@ -81525,167 +81758,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
-      "target": "compacted-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-compaction-at-a-token-threshold",
-      "target": "compacted-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-compaction-openai-api",
-      "target": "compacted-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
-      "target": "compacted-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures",
-      "target": "token-limit",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
-      "target": "compacted-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
-      "target": "token-limit",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
-      "target": "compacted-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
-      "target": "token-limit",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
-      "target": "input-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
-      "target": "output-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
-      "target": "compacted-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
-      "target": "token-limit",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
-      "target": "token-limit",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
-      "target": "token-limit",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "provider-patches-close-the-path-the-application-owns-the-state-boundary",
-      "target": "compacted-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
