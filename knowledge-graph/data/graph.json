@@ -44194,6 +44194,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace.md"
+    },
+    {
+      "id": "raw-agent-spend-guardrails-budgets-retries-and-loop-control",
+      "type": "RawArticle",
+      "label": "Agent spend guardrails: budgets, retries, and loop control",
+      "title": "Agent spend guardrails: budgets, retries, and loop control",
+      "url": "https://llmcfo.com/research/agent-spend-guardrails",
+      "hash_sha256": "943915753d9925b2",
+      "fetched_at": "2026-12-26T02:02:22Z",
+      "fetch_status": "ok",
+      "domain": "llmcfo.com",
+      "path": "raw/agent-spend-guardrails-budgets-retries-and-loop-control.md",
+      "created_at": "2026-12-26T02:13:13Z"
+    },
+    {
+      "id": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+      "type": "SourceNote",
+      "label": "Notes on: Agent spend guardrails: budgets, retries, and loop control",
+      "title": "Notes on: Agent spend guardrails: budgets, retries, and loop control",
+      "raw": "agent-spend-guardrails-budgets-retries-and-loop-control",
+      "url": "https://llmcfo.com/research/agent-spend-guardrails",
+      "created_at": "2026-12-26T02:02:51Z",
+      "updated_at": "2026-12-26T02:02:51Z",
+      "path": "source-notes/notes-on-agent-spend-guardrails-budgets-retries-and-loop-control.md"
+    },
+    {
+      "id": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+      "type": "EvergreenNote",
+      "label": "Hardcoded spend guardrails turn loop convergence into an observable terminal event",
+      "title": "Hardcoded spend guardrails turn loop convergence into an observable terminal event",
+      "slug": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+      "inputs": [
+        "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+        "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions"
+      ],
+      "provenance_urls": [
+        "https://llmcfo.com/research/agent-spend-guardrails",
+        "https://a16z.com/knowing-when-to-stop-the-art-of-making-a-loop-converge/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-26T02:09:49Z",
+      "updated_at": "2026-12-26T02:09:49Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event.md"
     }
   ],
   "edges": [
@@ -67883,6 +67930,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+      "target": "raw-agent-spend-guardrails-budgets-retries-and-loop-control"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
       "target": "raw-agent-swarm-cost-control-hierarchical-budgets-for-agents"
     },
@@ -76438,6 +76490,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+      "target": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+      "target": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
       "target": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent"
     },
@@ -81758,6 +81820,55 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

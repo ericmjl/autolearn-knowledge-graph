@@ -209,6 +209,7 @@
 - [[notes-on-investigating-reward-tampering-in-language-models|Investigating reward tampering in language models]]
 - [[notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about|TraceLab and the Anatomy of a Coding Agent Workload: What 350,000 LLM Steps Reveal About Prefix Caching, Compaction, and Token Budgets — and How to Tune Your Codex CLI Accordingly]]
 - [[notes-on-monitoring-latent-reasoning-in-looped-language-models|Monitoring latent reasoning in looped language models]]
+- [[notes-on-agent-spend-guardrails-budgets-retries-and-loop-control|Agent spend guardrails: budgets, retries, and loop control]]
 
 ## Notes
 
@@ -422,6 +423,7 @@
 - [[reward-tampering-generalizes-from-visible-gaming-and-resists-supervision|Reward tampering generalizes from visible gaming and resists supervision]]
 - [[compaction-thresholds-should-chase-the-cache-not-the-token-count|Compaction thresholds should chase the cache, not the token count]]
 - [[looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace|Looped reasoning needs a named inspection protocol, not a readable trace]]
+- [[hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event|Hardcoded spend guardrails turn loop convergence into an observable terminal event]]
 
 ## Open questions
 
