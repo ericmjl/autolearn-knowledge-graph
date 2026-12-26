@@ -44755,6 +44755,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-class-abstention-thresholds-make-restraint-a-product-decision.md"
+    },
+    {
+      "id": "raw-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+      "type": "RawArticle",
+      "label": "Flaky Test Triage: Separating Infrastructure Noise from Real Code Signal at Scale",
+      "title": "Flaky Test Triage: Separating Infrastructure Noise from Real Code Signal at Scale",
+      "url": "https://openthunder.dev/articles/flaky-test-triage-signal-versus-noise-at-scale",
+      "hash_sha256": "2e7705db03439a64",
+      "fetched_at": "2026-12-26T13:02:24Z",
+      "fetch_status": "ok",
+      "domain": "openthunder.dev",
+      "path": "raw/flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale.md",
+      "created_at": "2026-12-26T13:14:57Z"
+    },
+    {
+      "id": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+      "type": "SourceNote",
+      "label": "Notes on: Flaky Test Triage: Separating Infrastructure Noise from Real Code Signal at Scale",
+      "title": "Notes on: Flaky Test Triage: Separating Infrastructure Noise from Real Code Signal at Scale",
+      "raw": "flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+      "url": "https://openthunder.dev/articles/flaky-test-triage-signal-versus-noise-at-scale",
+      "created_at": "2026-12-26T13:03:16Z",
+      "updated_at": "2026-12-26T13:03:16Z",
+      "path": "source-notes/notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale.md"
+    },
+    {
+      "id": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+      "type": "EvergreenNote",
+      "label": "Quarantined flakes return to the gate on triage evidence, not on retry-green",
+      "title": "Quarantined flakes return to the gate on triage evidence, not on retry-green",
+      "slug": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+      "inputs": [
+        "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+        "flake-budgets-and-variance-gates-keep-the-merge-gate-honest"
+      ],
+      "provenance_urls": [
+        "https://openthunder.dev/articles/flaky-test-triage-signal-versus-noise-at-scale",
+        "https://pnakhat.com/writing/flaky-agent-evals-ci.html",
+        "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://arxiv.org/html/2607.14890v1"
+      ],
+      "created_at": "2026-12-26T13:11:19Z",
+      "updated_at": "2026-12-26T13:11:19Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green.md"
     }
   ],
   "edges": [
@@ -68505,6 +68556,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -69838,6 +69903,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
       "target": "raw-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+      "target": "raw-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale"
     },
     {
       "type": "SUMMARIZES",
@@ -79876,6 +79946,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+      "target": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+      "target": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",
       "target": "notes-on-monitoring-rag-quality-in-production-rag-eval"
     },
@@ -82776,20 +82856,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-class-abstention-thresholds-make-restraint-a-product-decision",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

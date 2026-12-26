@@ -211,6 +211,7 @@
 - [[notes-on-monitoring-latent-reasoning-in-looped-language-models|Monitoring latent reasoning in looped language models]]
 - [[notes-on-agent-spend-guardrails-budgets-retries-and-loop-control|Agent spend guardrails: budgets, retries, and loop control]]
 - [[notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko|Knowing when to stop: budget-aware termination for agent loops | Dennis Darko]]
+- [[notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale|Flaky Test Triage: Separating Infrastructure Noise from Real Code Signal at Scale]]
 
 ## Notes
 

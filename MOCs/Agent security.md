@@ -262,6 +262,7 @@
 - [[reward-tampering-generalizes-from-visible-gaming-and-resists-supervision|Reward tampering generalizes from visible gaming and resists supervision]]
 - [[attention-collapse-is-the-intrinsic-signature-of-rag-poisoning|Attention collapse is the intrinsic signature of RAG poisoning]]
 - [[watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill|Watermarked epoch compaction re-enters hot after one cold prefill]]
+- [[quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green|Quarantined flakes return to the gate on triage evidence, not on retry-green]]
 
 ## Open questions
 
