@@ -3996,6 +3996,13 @@
   "publication": "Athanor",
   "date": "2026-10-18"
  },
+ "red-teaming-openai-s-internal-agent-monitoring-systems": {
+  "title": "Red-Teaming OpenAI's Internal Agent Monitoring Systems",
+  "url": "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/",
+  "authors": "METR",
+  "publication": "METR Blog",
+  "date": "2026-10-22"
+ },
  "regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa": {
   "title": "Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA",
   "url": "https://arxiv.org/html/2604.09019",
