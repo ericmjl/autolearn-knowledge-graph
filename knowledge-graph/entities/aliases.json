@@ -25631,7 +25631,9 @@
   "agent-loop": {
    "name": "agent loop",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Agent loops"
+   ],
    "status": "auto"
   },
   "unit-scope-check": {
@@ -48418,7 +48420,9 @@
   "heuristic": {
    "name": "heuristic",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "heuristics"
+   ],
    "status": "auto"
   },
   "flan-t5-large": {
@@ -62062,6 +62066,152 @@
   },
   "cache-reads-under-50": {
    "name": "cache reads under 50%",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "budgeted-stopping-policy": {
+   "name": "budgeted stopping policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "discrete-time-survival-model": {
+   "name": "discrete-time survival model",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-filesystem": {
+   "name": "shared filesystem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "learned-stopping-rules": {
+   "name": "learned stopping rules",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "success-value-minus-cost": {
+   "name": "success value minus cost",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hand-off": {
+   "name": "hand off",
+   "type": "Concept",
+   "aliases": [
+    "hands off"
+   ],
+   "status": "auto"
+  },
+  "structured-summary": {
+   "name": "structured summary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dennis-darko": {
+   "name": "Dennis Darko",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "knowing-when-to-stop-budget-aware-termination-for-agent-loops": {
+   "name": "Knowing when to stop: budget-aware termination for agent loops",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "budget-aware-termination": {
+   "name": "budget-aware termination",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "budgeted-optimal-stopping-problem": {
+   "name": "budgeted optimal stopping problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "max_steps": {
+   "name": "max_steps",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "progress-features": {
+   "name": "progress features",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expected-success-value-minus-cost": {
+   "name": "expected success value minus cost",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "early-stop-regret": {
+   "name": "early-stop regret",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-handoff-summary": {
+   "name": "structured handoff summary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-step-limits": {
+   "name": "Fixed step limits",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "termination-actions": {
+   "name": "termination actions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expected-utility": {
+   "name": "expected utility",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stopping-policies": {
+   "name": "stopping policies",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompted-self-assessment": {
+   "name": "prompted self-assessment",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sequential-tests": {
+   "name": "sequential tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "simple-baselines-with-retries": {
+   "name": "simple baselines with retries",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "honest-comparison": {
+   "name": "honest comparison",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -95610,6 +95760,106 @@
    "string": 0.837,
    "cosine": 0.811,
    "note": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "learned stopping rules",
+   "b": "stopping rule",
+   "b_id": "stopping-rule",
+   "string": 0.765,
+   "cosine": 0.898,
+   "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hand off",
+   "b": "handoff patterns",
+   "b_id": "handoff-patterns",
+   "string": 0.933,
+   "cosine": 0.81,
+   "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structured summary",
+   "b": "Structured summarization",
+   "b_id": "structured-summarization",
+   "string": 0.81,
+   "cosine": 0.882,
+   "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structured handoff summary",
+   "b": "structured handoffs",
+   "b_id": "structured-handoffs",
+   "string": 0.818,
+   "cosine": 0.922,
+   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Fixed step limits",
+   "b": "Max-step limits",
+   "b_id": "max-step-limits",
+   "string": 0.8,
+   "cosine": 0.867,
+   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "termination actions",
+   "b": "termination condition",
+   "b_id": "termination-condition",
+   "string": 0.872,
+   "cosine": 0.842,
+   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stopping policies",
+   "b": "stopping rule",
+   "b_id": "stopping-rule",
+   "string": 0.759,
+   "cosine": 0.873,
+   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prompted self-assessment",
+   "b": "self-assessment",
+   "b_id": "self-assessment",
+   "string": 0.769,
+   "cosine": 0.881,
+   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sequential tests",
+   "b": "sequential tasks",
+   "b_id": "sequential-tasks",
+   "string": 0.867,
+   "cosine": 0.857,
+   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "honest comparison",
+   "b": "byte comparison",
+   "b_id": "byte-comparison",
+   "string": 0.75,
+   "cosine": 0.73,
+   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,62 @@
+{
+ "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1150,
+ "completion_tokens": 841,
+ "reasoning_tokens": 597,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.6,
+ "completion_tokens_all": 841,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "learned stopping rules",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Lite",
+   "verdict": "supported",
+   "reason": "Quote compares learned stopping rules across SWE-bench Lite."
+  },
+  {
+   "id": 1,
+   "source": "learned stopping rules",
+   "relation": "evaluated_on",
+   "target": "τ-bench",
+   "verdict": "supported",
+   "reason": "Quote compares learned stopping rules across τ-bench retail and airline."
+  },
+  {
+   "id": 2,
+   "source": "learned stopping rules",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote compares learned stopping rules across HotpotQA."
+  },
+  {
+   "id": 3,
+   "source": "learned stopping rules",
+   "relation": "measured_by",
+   "target": "success value minus cost",
+   "verdict": "supported",
+   "reason": "Quote says comparison is on success value minus cost."
+  },
+  {
+   "id": 4,
+   "source": "hand off",
+   "relation": "depends_on",
+   "target": "structured summary",
+   "verdict": "wrong_type",
+   "reason": "Quote says hand off with a structured summary, i.e. uses it, not depends_on."
+  },
+  {
+   "id": 5,
+   "source": "budgeted stopping policy",
+   "relation": "uses",
+   "target": "hand off",
+   "verdict": "supported",
+   "reason": "Quote says the policy chooses among continue, submit, and hand off."
+  }
+ ]
+}

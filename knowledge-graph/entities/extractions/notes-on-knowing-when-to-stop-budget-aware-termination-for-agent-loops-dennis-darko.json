@@ -1,0 +1,197 @@
+{
+ "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "1d1ede533d0aac61",
+ "extracted_at": "2026-12-26T06:29:22-05:00",
+ "seconds": 861.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 13218,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Dennis Darko",
+   "type": "Person",
+   "quote": "Knowing when to stop: budget-aware termination for agent loops | Dennis Darko"
+  },
+  {
+   "name": "Knowing when to stop: budget-aware termination for agent loops",
+   "type": "Paper",
+   "quote": "Knowing when to stop: budget-aware termination for agent loops | Dennis Darko"
+  },
+  {
+   "name": "budget-aware termination",
+   "type": "Concept",
+   "quote": "Knowing when to stop: budget-aware termination for agent loops | Dennis Darko"
+  },
+  {
+   "name": "budgeted optimal stopping problem",
+   "type": "Concept",
+   "quote": "reframes agent termination as a budgeted optimal stopping problem"
+  },
+  {
+   "name": "max_steps",
+   "type": "Concept",
+   "quote": "Instead of a fixed max_steps limit chosen by feel"
+  },
+  {
+   "name": "progress features",
+   "type": "Concept",
+   "quote": "the loop observes progress features at each step"
+  },
+  {
+   "name": "expected success value minus cost",
+   "type": "Concept",
+   "quote": "with the objective of expected success value minus cost"
+  },
+  {
+   "name": "early-stop regret",
+   "type": "Concept",
+   "quote": "so early-stop regret can be measured for any future policy"
+  },
+  {
+   "name": "structured handoff summary",
+   "type": "Concept",
+   "quote": "tests whether a structured handoff summary helps a human or stronger model finish the task"
+  },
+  {
+   "name": "Fixed step limits",
+   "type": "Concept",
+   "quote": "Fixed step limits are a blunt instrument."
+  },
+  {
+   "name": "termination actions",
+   "type": "Concept",
+   "quote": "Three termination actions with distinct values."
+  },
+  {
+   "name": "expected utility",
+   "type": "Concept",
+   "quote": "the objective is expected utility"
+  },
+  {
+   "name": "discrete-time survival model",
+   "type": "Method",
+   "quote": "A discrete-time survival model, with success as the event, estimates the probability that the trajectory will eventually succeed given the features so far"
+  },
+  {
+   "name": "structured summary",
+   "type": "Concept",
+   "quote": "the agent writes a structured summary with the goal, steps tried, evidence gathered, current hypothesis, and the blocking issue"
+  },
+  {
+   "name": "SWE-bench",
+   "type": "Dataset",
+   "quote": "whether tests ran and how many passed (for SWE-bench)"
+  },
+  {
+   "name": "hands off",
+   "type": "Concept",
+   "quote": "When a policy hands off, the agent writes a structured summary with the goal, steps tried, evidence gathered, current hypothesis, and the blocking issue."
+  },
+  {
+   "name": "Agent loops",
+   "type": "Concept",
+   "quote": "Agent loops are where most of the cost goes"
+  },
+  {
+   "name": "stopping policies",
+   "type": "Concept",
+   "quote": "stopping policies are part of any honest comparison"
+  },
+  {
+   "name": "heuristics",
+   "type": "Method",
+   "quote": "Policies compared include heuristics, prompted self-assessment, sequential tests, and learned stopping rules."
+  },
+  {
+   "name": "prompted self-assessment",
+   "type": "Method",
+   "quote": "Policies compared include heuristics, prompted self-assessment, sequential tests, and learned stopping rules."
+  },
+  {
+   "name": "sequential tests",
+   "type": "Method",
+   "quote": "Policies compared include heuristics, prompted self-assessment, sequential tests, and learned stopping rules."
+  },
+  {
+   "name": "learned stopping rules",
+   "type": "Method",
+   "quote": "Policies compared include heuristics, prompted self-assessment, sequential tests, and learned stopping rules."
+  },
+  {
+   "name": "simple baselines with retries",
+   "type": "Method",
+   "quote": "simple baselines with retries can be competitive when cost is ignored"
+  },
+  {
+   "name": "honest comparison",
+   "type": "Concept",
+   "quote": "stopping policies are part of any honest comparison"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Knowing when to stop: budget-aware termination for agent loops",
+   "relation": "proposed_by",
+   "target": "Dennis Darko",
+   "quote": "Knowing when to stop: budget-aware termination for agent loops | Dennis Darko",
+   "verifier": "supported",
+   "verifier_reason": "Title line pairs the work with Dennis Darko as author/proposer."
+  },
+  {
+   "source": "budgeted optimal stopping problem",
+   "relation": "contrasts_with",
+   "target": "max_steps",
+   "quote": "reframes agent termination as a budgeted optimal stopping problem. Instead of a fixed max_steps limit chosen by feel",
+   "verifier": "supported",
+   "verifier_reason": "Quote frames the problem as instead of a fixed max_steps limit."
+  },
+  {
+   "source": "budgeted optimal stopping problem",
+   "relation": "uses",
+   "target": "expected success value minus cost",
+   "quote": "reframes agent termination as a budgeted optimal stopping problem. Instead of a fixed max_steps limit chosen by feel, the loop observes progress features at each step and chooses among continue, submit, and hand off, with the objective of expected success value minus cost",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the problem's objective is expected success value minus cost.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "stopping policies",
+   "relation": "part_of",
+   "target": "honest comparison",
+   "quote": "stopping policies are part of any honest comparison",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says stopping policies are part of honest comparison."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 26,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "structured summary",
+   "relation": "part_of",
+   "target": "hands off",
+   "quote": "When a policy hands off, the agent writes a structured summary with the goal, steps tried, evidence gathered, current hypothesis, and the blocking issue.",
+   "verifier": "co_mention",
+   "verifier_reason": "Summary is written at handoff, but not explicitly part of it."
+  },
+  {
+   "source": "stopping policies",
+   "relation": "contrasts_with",
+   "target": "simple baselines with retries",
+   "quote": "stopping policies are part of any honest comparison, since simple baselines with retries can be competitive when cost is ignored",
+   "verifier": "co_mention",
+   "verifier_reason": "Both mentioned, but no direct contrast or alternative framing."
+  }
+ ]
+}

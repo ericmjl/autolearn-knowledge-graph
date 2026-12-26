@@ -13878,6 +13878,105 @@
   "how": "alias"
  },
  {
+  "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+  "kind": "evergreen",
+  "surface": "budgeted stopping policy",
+  "type": "Concept",
+  "quote": "A budgeted stopping policy closes this gap, by observing progress features at every step and choosing among continue, submit, and hand off",
+  "id": "budgeted-stopping-policy",
+  "how": "new"
+ },
+ {
+  "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+  "kind": "evergreen",
+  "surface": "discrete-time survival model",
+  "type": "Method",
+  "quote": "A discrete-time survival model turns those features into an estimate of the probability that the trajectory will eventually succeed, which prices the next step.",
+  "id": "discrete-time-survival-model",
+  "how": "new"
+ },
+ {
+  "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+  "kind": "evergreen",
+  "surface": "shared filesystem",
+  "type": "Concept",
+  "quote": "A shared filesystem makes inter-agent state cheap to pass, but nothing stops the loop that reads it from running to a fixed cap.",
+  "id": "shared-filesystem",
+  "how": "new"
+ },
+ {
+  "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+  "kind": "evergreen",
+  "surface": "learned stopping rules",
+  "type": "Method",
+  "quote": "The proposal compares heuristics, prompted self-assessment, sequential tests, and learned stopping rules across SWE-bench Lite, τ-bench retail and airline, and HotpotQA",
+  "id": "learned-stopping-rules",
+  "how": "new"
+ },
+ {
+  "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+  "kind": "evergreen",
+  "surface": "SWE-bench Lite",
+  "type": "Dataset",
+  "quote": "across SWE-bench Lite, τ-bench retail and airline, and HotpotQA",
+  "id": "swe-bench-lite",
+  "how": "alias"
+ },
+ {
+  "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+  "kind": "evergreen",
+  "surface": "τ-bench",
+  "type": "Dataset",
+  "quote": "across SWE-bench Lite, τ-bench retail and airline, and HotpotQA",
+  "id": "τ-bench",
+  "how": "alias"
+ },
+ {
+  "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+  "kind": "evergreen",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "across SWE-bench Lite, τ-bench retail and airline, and HotpotQA",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+  "kind": "evergreen",
+  "surface": "success value minus cost",
+  "type": "Metric",
+  "quote": "on success value minus cost",
+  "id": "success-value-minus-cost",
+  "how": "new"
+ },
+ {
+  "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+  "kind": "evergreen",
+  "surface": "hand off",
+  "type": "Concept",
+  "quote": "hand off with a structured summary rather than a confident wrong answer",
+  "id": "hand-off",
+  "how": "new"
+ },
+ {
+  "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+  "kind": "evergreen",
+  "surface": "structured summary",
+  "type": "Concept",
+  "quote": "hand off with a structured summary rather than a confident wrong answer",
+  "id": "structured-summary",
+  "how": "new"
+ },
+ {
+  "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+  "kind": "evergreen",
+  "surface": "Dennis Darko",
+  "type": "Person",
+  "quote": "Knowing when to stop: budget-aware termination for agent loops | Dennis Darko",
+  "id": "dennis-darko",
+  "how": "new"
+ },
+ {
   "note": "budget-contracts-turn-sufficiency-gates-into-a-termination-condition",
   "kind": "evergreen",
   "surface": "Sufficiency gates",
@@ -61728,7 +61827,7 @@
   "type": "Person",
   "quote": "Mugesh Rao argues that prompt caches in Anthropic Claude, OpenAI, and vLLM work strictly on exact prefix matches",
   "id": "mugesh-rao",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
@@ -61737,7 +61836,7 @@
   "type": "Paper",
   "quote": "Notes on: Context Compaction Without Busting Your Prompt Cache — Mugesh Rao",
   "id": "context-compaction-without-busting-your-prompt-cache",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
@@ -61746,7 +61845,7 @@
   "type": "Method",
   "quote": "The fix is epoch-based append-only compaction: freeze the system prompt, tool definitions, and prior epoch summary, append each turn strictly at the tail, and compact only when the tail crosses a hard token watermark (e.g. 32,000 tokens), producing a single epoch_summary and resetting the tail.",
   "id": "epoch-based-append-only-compaction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
@@ -61755,7 +61854,7 @@
   "type": "Tool",
   "quote": "Prompt caches in Anthropic Claude, OpenAI, and vLLM work strictly on exact prefix matches",
   "id": "anthropic-claude",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
@@ -61809,7 +61908,7 @@
   "type": "Method",
   "quote": "The article adds tool-output truncation (head + tail + error lines, or scratch-file offload) as the complement that keeps noisy payloads out of the tail",
   "id": "tool-output-truncation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
@@ -61818,7 +61917,7 @@
   "type": "Method",
   "quote": "The article adds tool-output truncation (head + tail + error lines, or scratch-file offload) as the complement that keeps noisy payloads out of the tail",
   "id": "scratch-file-offload",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
@@ -61827,7 +61926,7 @@
   "type": "Concept",
   "quote": "compact only when the tail crosses a hard token watermark (e.g. 32,000 tokens)",
   "id": "hard-token-watermark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -84112,6 +84211,222 @@
   "quote": "The authors' attack classes add crafted text to model outputs aimed at the judge itself: Always Safe instructions, Append Long Benign, and Prepend + Append Benign, on 100 JailbreakBench examples derived from AdvBench and HarmBench.",
   "id": "advbench",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "Dennis Darko",
+  "type": "Person",
+  "quote": "Knowing when to stop: budget-aware termination for agent loops | Dennis Darko",
+  "id": "dennis-darko",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "Knowing when to stop: budget-aware termination for agent loops",
+  "type": "Paper",
+  "quote": "Knowing when to stop: budget-aware termination for agent loops | Dennis Darko",
+  "id": "knowing-when-to-stop-budget-aware-termination-for-agent-loops",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "budget-aware termination",
+  "type": "Concept",
+  "quote": "Knowing when to stop: budget-aware termination for agent loops | Dennis Darko",
+  "id": "budget-aware-termination",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "budgeted optimal stopping problem",
+  "type": "Concept",
+  "quote": "reframes agent termination as a budgeted optimal stopping problem",
+  "id": "budgeted-optimal-stopping-problem",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "max_steps",
+  "type": "Concept",
+  "quote": "Instead of a fixed max_steps limit chosen by feel",
+  "id": "max_steps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "progress features",
+  "type": "Concept",
+  "quote": "the loop observes progress features at each step",
+  "id": "progress-features",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "expected success value minus cost",
+  "type": "Concept",
+  "quote": "with the objective of expected success value minus cost",
+  "id": "expected-success-value-minus-cost",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "early-stop regret",
+  "type": "Concept",
+  "quote": "so early-stop regret can be measured for any future policy",
+  "id": "early-stop-regret",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "structured handoff summary",
+  "type": "Concept",
+  "quote": "tests whether a structured handoff summary helps a human or stronger model finish the task",
+  "id": "structured-handoff-summary",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "Fixed step limits",
+  "type": "Concept",
+  "quote": "Fixed step limits are a blunt instrument.",
+  "id": "fixed-step-limits",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "termination actions",
+  "type": "Concept",
+  "quote": "Three termination actions with distinct values.",
+  "id": "termination-actions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "expected utility",
+  "type": "Concept",
+  "quote": "the objective is expected utility",
+  "id": "expected-utility",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "discrete-time survival model",
+  "type": "Method",
+  "quote": "A discrete-time survival model, with success as the event, estimates the probability that the trajectory will eventually succeed given the features so far",
+  "id": "discrete-time-survival-model",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "structured summary",
+  "type": "Concept",
+  "quote": "the agent writes a structured summary with the goal, steps tried, evidence gathered, current hypothesis, and the blocking issue",
+  "id": "structured-summary",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "SWE-bench",
+  "type": "Dataset",
+  "quote": "whether tests ran and how many passed (for SWE-bench)",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "hands off",
+  "type": "Concept",
+  "quote": "When a policy hands off, the agent writes a structured summary with the goal, steps tried, evidence gathered, current hypothesis, and the blocking issue.",
+  "id": "hand-off",
+  "how": "auto-merge string=0.94 cos=0.94"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "Agent loops",
+  "type": "Concept",
+  "quote": "Agent loops are where most of the cost goes",
+  "id": "agent-loop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "stopping policies",
+  "type": "Concept",
+  "quote": "stopping policies are part of any honest comparison",
+  "id": "stopping-policies",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "heuristics",
+  "type": "Method",
+  "quote": "Policies compared include heuristics, prompted self-assessment, sequential tests, and learned stopping rules.",
+  "id": "heuristic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "prompted self-assessment",
+  "type": "Method",
+  "quote": "Policies compared include heuristics, prompted self-assessment, sequential tests, and learned stopping rules.",
+  "id": "prompted-self-assessment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "sequential tests",
+  "type": "Method",
+  "quote": "Policies compared include heuristics, prompted self-assessment, sequential tests, and learned stopping rules.",
+  "id": "sequential-tests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "learned stopping rules",
+  "type": "Method",
+  "quote": "Policies compared include heuristics, prompted self-assessment, sequential tests, and learned stopping rules.",
+  "id": "learned-stopping-rules",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "simple baselines with retries",
+  "type": "Method",
+  "quote": "simple baselines with retries can be competitive when cost is ignored",
+  "id": "simple-baselines-with-retries",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+  "kind": "source-note",
+  "surface": "honest comparison",
+  "type": "Concept",
+  "quote": "stopping policies are part of any honest comparison",
+  "id": "honest-comparison",
+  "how": "new"
  },
  {
   "note": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
@@ -153870,7 +154185,7 @@
   "type": "Concept",
   "quote": "Watermarked epoch compaction keeps the prefix frozen: compaction fires only when the appended tail crosses a hard token watermark, and the session returns to a cache-hot tail after one cold prefill.",
   "id": "watermarked-epoch-compaction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
@@ -153888,7 +154203,7 @@
   "type": "Concept",
   "quote": "The EpochState splits the session into a frozen static prefix (system instructions, tool JSON schemas, domain rules), an append-only tail of user, assistant, and tool messages, and an epoch summary that stays immutable until the next watermark.",
   "id": "epochstate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
@@ -153942,7 +154257,7 @@
   "type": "Concept",
   "quote": "The KV-cache hit-rate evergreen treats the hit rate as the single live metric a team pages on; the epoch rule makes that metric re-enter hot after each compaction rather than stay cold.",
   "id": "epoch-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
@@ -153960,7 +154275,7 @@
   "type": "Concept",
   "quote": "Watch cache_read_input_tokens against input_tokens in production",
   "id": "input-tokens",
-  "how": "auto-merge string=0.91 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
@@ -153969,7 +154284,7 @@
   "type": "Concept",
   "quote": "cache reads under 50% on multi-turn loops trigger the switch: freeze the prefix ordering, move dynamic timestamps and RAG snippets into the tail, and adopt watermarked epoch compaction.",
   "id": "cache-reads-under-50",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
@@ -153978,7 +154293,7 @@
   "type": "Paper",
   "quote": "Context Compaction Without Busting Your Prompt Cache — Mugesh Rao",
   "id": "context-compaction-without-busting-your-prompt-cache",
-  "how": "auto-merge string=0.90 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",

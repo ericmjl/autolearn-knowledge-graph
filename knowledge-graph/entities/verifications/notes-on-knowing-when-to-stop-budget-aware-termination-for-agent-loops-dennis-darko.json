@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1108,
+ "completion_tokens": 1181,
+ "reasoning_tokens": 941,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.8,
+ "completion_tokens_all": 1181,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Knowing when to stop: budget-aware termination for agent loops",
+   "relation": "proposed_by",
+   "target": "Dennis Darko",
+   "verdict": "supported",
+   "reason": "Title line pairs the work with Dennis Darko as author/proposer."
+  },
+  {
+   "id": 1,
+   "source": "budgeted optimal stopping problem",
+   "relation": "contrasts_with",
+   "target": "max_steps",
+   "verdict": "supported",
+   "reason": "Quote frames the problem as instead of a fixed max_steps limit."
+  },
+  {
+   "id": 2,
+   "source": "budgeted optimal stopping problem",
+   "relation": "uses",
+   "target": "expected success value minus cost",
+   "verdict": "supported",
+   "reason": "Quote states the problem's objective is expected success value minus cost."
+  },
+  {
+   "id": 3,
+   "source": "structured summary",
+   "relation": "part_of",
+   "target": "hands off",
+   "verdict": "co_mention",
+   "reason": "Summary is written at handoff, but not explicitly part of it."
+  },
+  {
+   "id": 4,
+   "source": "stopping policies",
+   "relation": "part_of",
+   "target": "honest comparison",
+   "verdict": "supported",
+   "reason": "Quote explicitly says stopping policies are part of honest comparison."
+  },
+  {
+   "id": 5,
+   "source": "stopping policies",
+   "relation": "contrasts_with",
+   "target": "simple baselines with retries",
+   "verdict": "co_mention",
+   "reason": "Both mentioned, but no direct contrast or alternative framing."
+  }
+ ]
+}
