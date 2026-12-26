@@ -1,0 +1,119 @@
+{
+ "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bfed7f73eeafdb83",
+ "extracted_at": "2026-12-26T02:21:04-05:00",
+ "prompt_tokens": 1377,
+ "completion_tokens": 4455,
+ "reasoning_tokens": 3639,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 171.3,
+ "completion_tokens_all": 4455,
+ "entities": [
+  {
+   "name": "Attention collapse",
+   "type": "Concept",
+   "quote": "Attention collapse is the intrinsic signature of RAG poisoning"
+  },
+  {
+   "name": "RAG poisoning",
+   "type": "Concept",
+   "quote": "Attention collapse is the intrinsic signature of RAG poisoning"
+  },
+  {
+   "name": "D-SCAN",
+   "type": "Paper",
+   "quote": "In the D-SCAN source, benign generations spread dispersed attention across the retrieved documents"
+  },
+  {
+   "name": "linear classifier",
+   "type": "Method",
+   "quote": "A linear classifier over token- and document-level attention features (entropy, variance, density, per-document density) detects attacks above 0.8 AUC even at a single sampling pass"
+  },
+  {
+   "name": "activation-based detector",
+   "type": "Method",
+   "quote": "an activation-based detector holds when the attack fails or the model changes"
+  },
+  {
+   "name": "attention path",
+   "type": "Concept",
+   "quote": "because the signal lives in the generator's attention path rather than in the attacker's text"
+  },
+  {
+   "name": "entropy",
+   "type": "Metric",
+   "quote": "dropping document-level attention entropy while raising its standard deviation"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "detects attacks above 0.8 AUC even at a single sampling pass"
+  },
+  {
+   "name": "TPR",
+   "type": "Metric",
+   "quote": "it holds 98-98.8% TPR with FPRs below 8%"
+  },
+  {
+   "name": "Qwen2.5-7B",
+   "type": "Tool",
+   "quote": "Qwen2.5-7B outperforms its larger counterparts"
+  },
+  {
+   "name": "perplexity- and consistency-based checks",
+   "type": "Method",
+   "quote": "so perplexity- and consistency-based checks certify attacked output as normal"
+  }
+ ],
+ "relations": [
+  {
+   "source": "linear classifier",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "A linear classifier over token- and document-level attention features (entropy, variance, density, per-document density) detects attacks above 0.8 AUC even at a single sampling pass",
+   "verifier": "supported",
+   "verifier_reason": "Quote states classifier detects attacks above 0.8 AUC, i.e. scored by AUC."
+  },
+  {
+   "source": "activation-based detector",
+   "relation": "depends_on",
+   "target": "attention path",
+   "quote": "an activation-based detector holds when the attack fails or the model changes, because the signal lives in the generator's attention path rather than in the attacker's text",
+   "verifier": "supported",
+   "verifier_reason": "Detector holds because the signal lives in the generator's attention path."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "FPR",
+    "type": "Metric",
+    "quote": "it holds 98-98.8% TPR with FPRs below 8%"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "linear classifier",
+   "relation": "uses",
+   "target": "entropy",
+   "quote": "A linear classifier over token- and document-level attention features (entropy, variance, density, per-document density) detects attacks above 0.8 AUC even at a single sampling pass",
+   "verifier": "supported",
+   "verifier_reason": "Entropy is listed as an attention feature the classifier operates over.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

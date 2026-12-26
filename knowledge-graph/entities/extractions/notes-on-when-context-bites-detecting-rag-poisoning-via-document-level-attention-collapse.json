@@ -1,0 +1,87 @@
+{
+ "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "711dd5d38ee08499",
+ "extracted_at": "2026-12-26T02:21:00-05:00",
+ "prompt_tokens": 1570,
+ "completion_tokens": 3741,
+ "reasoning_tokens": 3182,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 167.0,
+ "completion_tokens_all": 3741,
+ "entities": [
+  {
+   "name": "When Context Bites",
+   "type": "Paper",
+   "quote": "Notes on: When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse"
+  },
+  {
+   "name": "D-SCAN",
+   "type": "Method",
+   "quote": "The authors propose D-SCAN, a lightweight detector that watches a RAG generator's internal attention dynamics rather than its output text."
+  },
+  {
+   "name": "blind confidence",
+   "type": "Concept",
+   "quote": "Poisoned generation shows blind confidence."
+  },
+  {
+   "name": "attention collapse",
+   "type": "Concept",
+   "quote": "Poisoning induces attention collapse."
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "detects attacks on HotpotQA, 2Wiki and Musique"
+  },
+  {
+   "name": "2Wiki",
+   "type": "Dataset",
+   "quote": "detects attacks on HotpotQA, 2Wiki and Musique"
+  },
+  {
+   "name": "Musique",
+   "type": "Dataset",
+   "quote": "detects attacks on HotpotQA, 2Wiki and Musique"
+  },
+  {
+   "name": "HaloScope",
+   "type": "Method",
+   "quote": "beats the generalized detectors (HaloScope, ReDeep, RevPRAG)"
+  },
+  {
+   "name": "ReDeep",
+   "type": "Method",
+   "quote": "beats the generalized detectors (HaloScope, ReDeep, RevPRAG)"
+  },
+  {
+   "name": "RevPRAG",
+   "type": "Method",
+   "quote": "beats the generalized detectors (HaloScope, ReDeep, RevPRAG)"
+  },
+  {
+   "name": "Qwen2.5-7B",
+   "type": "Tool",
+   "quote": "The smaller Qwen2.5-7B significantly outperforms its larger counterparts"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "keeps all AUC scores above 0.8 across benchmarks"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

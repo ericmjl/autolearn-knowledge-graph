@@ -1,0 +1,38 @@
+{
+ "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 982,
+ "completion_tokens": 414,
+ "reasoning_tokens": 279,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.7,
+ "completion_tokens_all": 414,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "linear classifier",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote states classifier detects attacks above 0.8 AUC, i.e. scored by AUC."
+  },
+  {
+   "id": 1,
+   "source": "linear classifier",
+   "relation": "uses",
+   "target": "entropy",
+   "verdict": "supported",
+   "reason": "Entropy is listed as an attention feature the classifier operates over."
+  },
+  {
+   "id": 2,
+   "source": "activation-based detector",
+   "relation": "depends_on",
+   "target": "attention path",
+   "verdict": "supported",
+   "reason": "Detector holds because the signal lives in the generator's attention path."
+  }
+ ]
+}

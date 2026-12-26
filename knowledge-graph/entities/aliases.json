@@ -61725,6 +61725,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "attention-collapse": {
+   "name": "Attention collapse",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "d-scan": {
+   "name": "D-SCAN",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "activation-based-detector": {
+   "name": "activation-based detector",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attention-path": {
+   "name": "attention path",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "perplexity--and-consistency-based-checks": {
+   "name": "perplexity- and consistency-based checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "when-context-bites": {
+   "name": "When Context Bites",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blind-confidence": {
+   "name": "blind confidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "haloscope": {
+   "name": "HaloScope",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "redeep": {
+   "name": "ReDeep",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -95060,6 +95114,36 @@
    "string": 0.765,
    "cosine": 0.827,
    "note": "the-necessity-success-gap-is-an-actionable-signal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "attention path",
+   "b": "Attention",
+   "b_id": "attention",
+   "string": 0.783,
+   "cosine": 0.856,
+   "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "blind confidence",
+   "b": "Verbalized confidence",
+   "b_id": "verbalized-confidence",
+   "string": 0.811,
+   "cosine": 0.762,
+   "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "HaloScope",
+   "b": "rhscope",
+   "b_id": "rhscope",
+   "string": 0.75,
+   "cosine": 0.657,
+   "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -12285,6 +12285,105 @@
   "how": "alias"
  },
  {
+  "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+  "kind": "evergreen",
+  "surface": "Attention collapse",
+  "type": "Concept",
+  "quote": "Attention collapse is the intrinsic signature of RAG poisoning",
+  "id": "attention-collapse",
+  "how": "new"
+ },
+ {
+  "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+  "kind": "evergreen",
+  "surface": "RAG poisoning",
+  "type": "Concept",
+  "quote": "Attention collapse is the intrinsic signature of RAG poisoning",
+  "id": "rag-poisoning",
+  "how": "alias"
+ },
+ {
+  "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+  "kind": "evergreen",
+  "surface": "D-SCAN",
+  "type": "Paper",
+  "quote": "In the D-SCAN source, benign generations spread dispersed attention across the retrieved documents",
+  "id": "d-scan",
+  "how": "new"
+ },
+ {
+  "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+  "kind": "evergreen",
+  "surface": "linear classifier",
+  "type": "Method",
+  "quote": "A linear classifier over token- and document-level attention features (entropy, variance, density, per-document density) detects attacks above 0.8 AUC even at a single sampling pass",
+  "id": "linear-classifier",
+  "how": "alias"
+ },
+ {
+  "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+  "kind": "evergreen",
+  "surface": "activation-based detector",
+  "type": "Method",
+  "quote": "an activation-based detector holds when the attack fails or the model changes",
+  "id": "activation-based-detector",
+  "how": "new"
+ },
+ {
+  "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+  "kind": "evergreen",
+  "surface": "attention path",
+  "type": "Concept",
+  "quote": "because the signal lives in the generator's attention path rather than in the attacker's text",
+  "id": "attention-path",
+  "how": "new"
+ },
+ {
+  "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+  "kind": "evergreen",
+  "surface": "entropy",
+  "type": "Metric",
+  "quote": "dropping document-level attention entropy while raising its standard deviation",
+  "id": "entropy",
+  "how": "alias"
+ },
+ {
+  "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+  "kind": "evergreen",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "detects attacks above 0.8 AUC even at a single sampling pass",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+  "kind": "evergreen",
+  "surface": "TPR",
+  "type": "Metric",
+  "quote": "it holds 98-98.8% TPR with FPRs below 8%",
+  "id": "tpr",
+  "how": "alias"
+ },
+ {
+  "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+  "kind": "evergreen",
+  "surface": "Qwen2.5-7B",
+  "type": "Tool",
+  "quote": "Qwen2.5-7B outperforms its larger counterparts",
+  "id": "qwen2.5-7b",
+  "how": "alias"
+ },
+ {
+  "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+  "kind": "evergreen",
+  "surface": "perplexity- and consistency-based checks",
+  "type": "Method",
+  "quote": "so perplexity- and consistency-based checks certify attacked output as normal",
+  "id": "perplexity--and-consistency-based-checks",
+  "how": "new"
+ },
+ {
   "note": "audit-benchmark-instructions-and-graders-before-trusting-scores",
   "kind": "evergreen",
   "surface": "benchmark score",
@@ -118194,7 +118293,7 @@
   "type": "Person",
   "quote": "Stanley Yang argues that trajectory evaluation must check how a tool-using agent reaches its result",
   "id": "stanley-yang",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
@@ -118212,7 +118311,7 @@
   "type": "Method",
   "quote": "records observable events in an append-only normalized log",
   "id": "append-only-normalized-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
@@ -118221,7 +118320,7 @@
   "type": "Concept",
   "quote": "Use an append-only normalized log of AgentEvents",
   "id": "agentevents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
@@ -118230,7 +118329,7 @@
   "type": "Concept",
   "quote": "enforces hard safety invariants at the point of effect",
   "id": "hard-safety-invariants",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
@@ -118239,7 +118338,7 @@
   "type": "Method",
   "quote": "calibrating semantic trajectory graders against expert labels",
   "id": "semantic-trajectory-graders",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
@@ -118248,7 +118347,7 @@
   "type": "Method",
   "quote": "diagnosing failures with state and event diffs",
   "id": "state-and-event-diffs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
@@ -118257,7 +118356,7 @@
   "type": "Dataset",
   "quote": "AgentRewardBench warns that no single evaluator works equally well across benchmarks",
   "id": "agentrewardbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
@@ -118266,7 +118365,7 @@
   "type": "Concept",
   "quote": "exact-match sequences punish valid alternatives and encourage overfitting",
   "id": "exact-match-sequences",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
@@ -118284,7 +118383,7 @@
   "type": "Concept",
   "quote": "calibrating semantic trajectory graders against expert labels",
   "id": "expert-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
@@ -121974,6 +122073,114 @@
   "type": "Dataset",
   "quote": "including ARC-AGI and BIG-Bench Hard",
   "id": "big-bench-hard",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+  "kind": "source-note",
+  "surface": "When Context Bites",
+  "type": "Paper",
+  "quote": "Notes on: When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse",
+  "id": "when-context-bites",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+  "kind": "source-note",
+  "surface": "D-SCAN",
+  "type": "Method",
+  "quote": "The authors propose D-SCAN, a lightweight detector that watches a RAG generator's internal attention dynamics rather than its output text.",
+  "id": "d-scan",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+  "kind": "source-note",
+  "surface": "blind confidence",
+  "type": "Concept",
+  "quote": "Poisoned generation shows blind confidence.",
+  "id": "blind-confidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+  "kind": "source-note",
+  "surface": "attention collapse",
+  "type": "Concept",
+  "quote": "Poisoning induces attention collapse.",
+  "id": "attention-collapse",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+  "kind": "source-note",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "detects attacks on HotpotQA, 2Wiki and Musique",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+  "kind": "source-note",
+  "surface": "2Wiki",
+  "type": "Dataset",
+  "quote": "detects attacks on HotpotQA, 2Wiki and Musique",
+  "id": "2wiki",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+  "kind": "source-note",
+  "surface": "Musique",
+  "type": "Dataset",
+  "quote": "detects attacks on HotpotQA, 2Wiki and Musique",
+  "id": "musique",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+  "kind": "source-note",
+  "surface": "HaloScope",
+  "type": "Method",
+  "quote": "beats the generalized detectors (HaloScope, ReDeep, RevPRAG)",
+  "id": "haloscope",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+  "kind": "source-note",
+  "surface": "ReDeep",
+  "type": "Method",
+  "quote": "beats the generalized detectors (HaloScope, ReDeep, RevPRAG)",
+  "id": "redeep",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+  "kind": "source-note",
+  "surface": "RevPRAG",
+  "type": "Method",
+  "quote": "beats the generalized detectors (HaloScope, ReDeep, RevPRAG)",
+  "id": "revprag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+  "kind": "source-note",
+  "surface": "Qwen2.5-7B",
+  "type": "Tool",
+  "quote": "The smaller Qwen2.5-7B significantly outperforms its larger counterparts",
+  "id": "qwen2.5-7b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+  "kind": "source-note",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "keeps all AUC scores above 0.8 across benchmarks",
+  "id": "auroc",
   "how": "alias"
  },
  {
@@ -148227,7 +148434,7 @@
   "type": "Concept",
   "quote": "The necessity-success gap is an actionable signal, not a metric to be shrugged off.",
   "id": "necessity-success-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-necessity-success-gap-is-an-actionable-signal",
@@ -148245,7 +148452,7 @@
   "type": "Concept",
   "quote": "high necessity with low success reads as decision failure rather than wasted effort",
   "id": "decision-failure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-necessity-success-gap-is-an-actionable-signal",
@@ -148254,7 +148461,7 @@
   "type": "Concept",
   "quote": "high necessity with low success reads as decision failure rather than wasted effort",
   "id": "wasted-effort",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",
