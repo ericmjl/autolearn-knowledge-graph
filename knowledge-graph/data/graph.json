@@ -44051,6 +44051,92 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate.md"
+    },
+    {
+      "id": "compacted-context",
+      "type": "Concept",
+      "label": "Compacted Context",
+      "created_at": "2026-12-26T00:17:01.813458Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+        "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+        "notes-on-compaction-at-a-token-threshold",
+        "notes-on-compaction-openai-api",
+        "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+        "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+        "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
+        "provider-patches-close-the-path-the-application-owns-the-state-boundary"
+      ]
+    },
+    {
+      "id": "token-limit",
+      "type": "Concept",
+      "label": "Token Limit",
+      "created_at": "2026-12-26T00:17:01.813458Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+        "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
+        "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+        "notes-on-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures",
+        "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+        "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+        "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
+        "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but"
+      ]
+    },
+    {
+      "id": "raw-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "type": "RawArticle",
+      "label": "TraceLab and the Anatomy of a Coding Agent Workload: What 350,000 LLM Steps Reveal About Prefix Caching, Compaction, and Token Budgets \u2014 and How to Tune Your Codex CLI Accordingly",
+      "title": "TraceLab and the Anatomy of a Coding Agent Workload: What 350,000 LLM Steps Reveal About Prefix Caching, Compaction, and Token Budgets \u2014 and How to Tune Your Codex CLI Accordingly",
+      "url": "https://codex.danielvaughan.com/2026/07/17/tracelab-coding-agent-workload-characterisation-codex-cli-prefix-cache-compaction-token-budget-serving/",
+      "hash_sha256": "cebf9a0b0bae4ceb",
+      "fetched_at": "2026-12-26T00:02:15Z",
+      "fetch_status": "ok",
+      "domain": "codex.danielvaughan.com",
+      "path": "raw/tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about.md",
+      "created_at": "2026-12-26T00:17:01Z"
+    },
+    {
+      "id": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "type": "SourceNote",
+      "label": "Notes on: TraceLab and the Anatomy of a Coding Agent Workload: What 350,000 LLM Steps Reveal About Prefix Caching, Compaction, and Token Budgets \u2014 and How to Tune Your Codex CLI Accordingly",
+      "title": "Notes on: TraceLab and the Anatomy of a Coding Agent Workload: What 350,000 LLM Steps Reveal About Prefix Caching, Compaction, and Token Budgets \u2014 and How to Tune Your Codex CLI Accordingly",
+      "raw": "tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "url": "https://codex.danielvaughan.com/2026/07/17/tracelab-coding-agent-workload-characterisation-codex-cli-prefix-cache-compaction-token-budget-serving/",
+      "created_at": "2026-12-26T00:03:14Z",
+      "updated_at": "2026-12-26T00:03:14Z",
+      "path": "source-notes/notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about.md"
+    },
+    {
+      "id": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "type": "EvergreenNote",
+      "label": "Compaction thresholds should chase the cache, not the token count",
+      "title": "Compaction thresholds should chase the cache, not the token count",
+      "slug": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "inputs": [
+        "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+        "compaction-pays-twice-inference-plus-cache-collapse"
+      ],
+      "provenance_urls": [
+        "https://codex.danielvaughan.com/2026/07/17/tracelab-coding-agent-workload-characterisation-codex-cli-prefix-cache-compaction-token-budget-serving/",
+        "https://codex.danielvaughan.com/2026/08/07/agentic-coding-in-the-wild-github-copilot-production-traces-codex-cli-session-strategy/",
+        "https://www.ahood.dev/blog/model-managed-context-compaction",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-26T00:13:26Z",
+      "updated_at": "2026-12-26T00:13:26Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/compaction-thresholds-should-chase-the-cache-not-the-token-count.md"
     }
   ],
   "edges": [
@@ -67283,6 +67369,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
+      "target": "insufficient-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -70749,6 +70905,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "raw-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
       "target": "raw-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent"
     },
@@ -73898,6 +74059,16 @@
       "target": "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication",
       "why": "Note A gives a concrete mechanism/example of untrusted content being consumed as trusted state, independently evidencing Note B's claim that prompt-based instructions cannot reliably separate trusted from untrusted content.",
       "relation": "supports"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "target": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "target": "compaction-pays-twice-inference-plus-cache-collapse"
     },
     {
       "type": "SYNTHESIZES",
@@ -81357,71 +81528,162 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
-      "target": "insufficient-context",
+      "source": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
+      "target": "compacted-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
-      "target": "insufficient-context",
+      "source": "notes-on-compaction-at-a-token-threshold",
+      "target": "compacted-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
-      "target": "full-context",
+      "source": "notes-on-compaction-openai-api",
+      "target": "compacted-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
-      "target": "retrieved-context",
+      "source": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
+      "target": "compacted-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
-      "target": "insufficient-context",
+      "source": "notes-on-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures",
+      "target": "token-limit",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
-      "target": "insufficient-context",
+      "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+      "target": "compacted-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-sufficiency-gated-retrieval-augmented-generation-reducing-hallucination-via-context-5cbdba",
-      "target": "insufficient-context",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "token-limit",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
-      "target": "insufficient-context",
+      "source": "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
+      "target": "compacted-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
-      "target": "insufficient-context",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "token-limit",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating",
-      "target": "insufficient-context",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "target": "compacted-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "target": "token-limit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
+      "target": "token-limit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+      "target": "token-limit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "provider-patches-close-the-path-the-application-owns-the-state-boundary",
+      "target": "compacted-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

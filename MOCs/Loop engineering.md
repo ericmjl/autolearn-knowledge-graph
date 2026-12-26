@@ -207,6 +207,7 @@
 - [[notes-on-multi-llm-systems-exhibit-robust-semantic-collapse|Multi-LLM Systems Exhibit Robust Semantic Collapse]]
 - [[notes-on-neo-autonomous-ml-engineer|Neo — Autonomous ML Engineer]]
 - [[notes-on-investigating-reward-tampering-in-language-models|Investigating reward tampering in language models]]
+- [[notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about|TraceLab and the Anatomy of a Coding Agent Workload: What 350,000 LLM Steps Reveal About Prefix Caching, Compaction, and Token Budgets — and How to Tune Your Codex CLI Accordingly]]
 
 ## Notes
 
@@ -418,6 +419,7 @@
 - [[deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge|DeepMind's probe cascade routes ~8% of traffic to the LLM judge]]
 - [[convergence-and-real-scenario-replay-gate-judge-re-audits-not-calendars|Convergence and real-scenario replay gate judge re-audits, not calendars]]
 - [[reward-tampering-generalizes-from-visible-gaming-and-resists-supervision|Reward tampering generalizes from visible gaming and resists supervision]]
+- [[compaction-thresholds-should-chase-the-cache-not-the-token-count|Compaction thresholds should chase the cache, not the token count]]
 
 ## Open questions
 
