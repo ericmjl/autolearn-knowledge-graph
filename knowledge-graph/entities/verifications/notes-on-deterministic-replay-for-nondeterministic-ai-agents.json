@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1006,
+ "completion_tokens": 373,
+ "reasoning_tokens": 178,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.1,
+ "completion_tokens_all": 373,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "inspection",
+   "relation": "part_of",
+   "target": "Three replay modes",
+   "verdict": "supported",
+   "reason": "Quote lists inspection as one of three replay modes."
+  },
+  {
+   "id": 1,
+   "source": "offline replay",
+   "relation": "part_of",
+   "target": "Three replay modes",
+   "verdict": "supported",
+   "reason": "Quote lists offline replay as one of three replay modes."
+  },
+  {
+   "id": 2,
+   "source": "live re-execution",
+   "relation": "part_of",
+   "target": "Three replay modes",
+   "verdict": "supported",
+   "reason": "Quote lists live re-execution as one of three replay modes."
+  },
+  {
+   "id": 3,
+   "source": "offline replay",
+   "relation": "contrasts_with",
+   "target": "live re-execution",
+   "verdict": "co_mention",
+   "reason": "Quote only lists modes together; no contrast asserted."
+  },
+  {
+   "id": 4,
+   "source": "Concurrency",
+   "relation": "depends_on",
+   "target": "causal ordering",
+   "verdict": "supported",
+   "reason": "Quote states concurrency needs causal ordering."
+  }
+ ]
+}

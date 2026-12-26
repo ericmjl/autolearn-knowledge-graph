@@ -1,0 +1,54 @@
+{
+ "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1013,
+ "completion_tokens": 790,
+ "reasoning_tokens": 586,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.7,
+ "completion_tokens_all": 790,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "replay",
+   "relation": "uses",
+   "target": "nondeterminism",
+   "verdict": "co_mention",
+   "reason": "Quote says replay records nondeterminism, not that it uses it."
+  },
+  {
+   "id": 1,
+   "source": "replay",
+   "relation": "uses",
+   "target": "causal order",
+   "verdict": "co_mention",
+   "reason": "Quote says replay records causal order, not that it uses it."
+  },
+  {
+   "id": 2,
+   "source": "replay",
+   "relation": "uses",
+   "target": "typed event bundle",
+   "verdict": "supported",
+   "reason": "Quote instruments replay with a typed event bundle."
+  },
+  {
+   "id": 3,
+   "source": "replay",
+   "relation": "depends_on",
+   "target": "immutable segmented logs",
+   "verdict": "supported",
+   "reason": "Immutable segmented logs keep replay verifiable, implying dependence."
+  },
+  {
+   "id": 4,
+   "source": "recorded path",
+   "relation": "contrasts_with",
+   "target": "fresh live trials",
+   "verdict": "supported",
+   "reason": "Recorded path and fresh live trials are explicitly kept separate."
+  }
+ ]
+}

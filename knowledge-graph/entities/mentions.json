@@ -6711,7 +6711,7 @@
   "type": "Method",
   "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration",
   "id": "deploy-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
@@ -6720,7 +6720,7 @@
   "type": "Method",
   "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration",
   "id": "auto-rollback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
@@ -6729,7 +6729,7 @@
   "type": "Method",
   "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration",
   "id": "weekly-golden-set-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
@@ -6738,7 +6738,7 @@
   "type": "Method",
   "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration",
   "id": "quarterly-judge-recalibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
@@ -6756,7 +6756,7 @@
   "type": "Method",
   "quote": "the weekly refresh re-anchors the golden set from live cases",
   "id": "weekly-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
@@ -66474,6 +66474,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+  "kind": "source-note",
+  "surface": "Deterministic Replay for Nondeterministic AI Agents",
+  "type": "Paper",
+  "quote": "Notes on: Deterministic Replay for Nondeterministic AI Agents",
+  "id": "deterministic-replay-for-nondeterministic-ai-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+  "kind": "source-note",
+  "surface": "Three replay modes",
+  "type": "Concept",
+  "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
+  "id": "three-replay-modes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+  "kind": "source-note",
+  "surface": "inspection",
+  "type": "Concept",
+  "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
+  "id": "inspection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+  "kind": "source-note",
+  "surface": "offline replay",
+  "type": "Concept",
+  "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
+  "id": "offline-replay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+  "kind": "source-note",
+  "surface": "live re-execution",
+  "type": "Concept",
+  "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
+  "id": "live-re-execution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+  "kind": "source-note",
+  "surface": "replay bundle",
+  "type": "Concept",
+  "quote": "A replay bundle needs more than the prompt.",
+  "id": "replay-bundle",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+  "kind": "source-note",
+  "surface": "Temperature zero",
+  "type": "Concept",
+  "quote": "Temperature zero is not a replay mechanism.",
+  "id": "zero-temperature",
+  "how": "auto-merge string=1.00 cos=0.97"
+ },
+ {
+  "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+  "kind": "source-note",
+  "surface": "divergence",
+  "type": "Concept",
+  "quote": "Divergence is detected at the first boundary.",
+  "id": "divergence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+  "kind": "source-note",
+  "surface": "causal ordering",
+  "type": "Concept",
+  "quote": "Concurrency needs causal ordering, not wall-clock order.",
+  "id": "causal-ordering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+  "kind": "source-note",
+  "surface": "Concurrency",
+  "type": "Concept",
+  "quote": "Concurrency needs causal ordering, not wall-clock order.",
+  "id": "concurrency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+  "kind": "source-note",
+  "surface": "recorded model responses",
+  "type": "Concept",
+  "quote": "replay should re-execute orchestration against recorded model responses, tool results, clock reads, random draws, approvals, and initial state",
+  "id": "recorded-model-responses",
+  "how": "new"
+ },
+ {
   "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
   "kind": "source-note",
   "surface": "DetourBench",
@@ -98610,7 +98709,7 @@
   "type": "Concept",
   "quote": "The CI stage runs the golden set on every pull request; if the candidate regresses beyond a threshold (threshold 0.05 in the worked example), the merge is blocked before deploy.",
   "id": "ci-stage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-eval-and-regression-llm-evaluation",
@@ -98628,7 +98727,7 @@
   "type": "Concept",
   "quote": "The online stage samples 1% of production traffic, scores the answers with a judge (e.g. judge_faithfulness on answer and context), and alerts on score drops.",
   "id": "online-stage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-eval-and-regression-llm-evaluation",
@@ -98637,7 +98736,7 @@
   "type": "Metric",
   "quote": "The online stage samples 1% of production traffic, scores the answers with a judge (e.g. judge_faithfulness on answer and context), and alerts on score drops.",
   "id": "judge_faithfulness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-eval-and-regression-llm-evaluation",
@@ -98646,7 +98745,7 @@
   "type": "Concept",
   "quote": "CI-only misses unknown regressions: production queries the golden set does not cover, model provider silent changes, and data drift. Online-only lets known regressions reach users.",
   "id": "ci-only",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-eval-and-regression-llm-evaluation",
@@ -98655,7 +98754,7 @@
   "type": "Concept",
   "quote": "CI-only misses unknown regressions: production queries the golden set does not cover, model provider silent changes, and data drift. Online-only lets known regressions reach users.",
   "id": "online-only",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-eval-and-regression-llm-evaluation",
@@ -98664,7 +98763,7 @@
   "type": "Concept",
   "quote": "The production eval loop combines CI and online stages.",
   "id": "production-eval-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-online-eval-and-regression-llm-evaluation",
@@ -139993,6 +140092,96 @@
   "quote": "The durable asset is the private, product-specific suite that grows with every production failure",
   "id": "private-product-specific-suite",
   "how": "alias"
+ },
+ {
+  "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+  "kind": "evergreen",
+  "surface": "replay",
+  "type": "Method",
+  "quote": "Offline replay scales by recording every source of observable nondeterminism and the causal order of concurrent branches",
+  "id": "replay",
+  "how": "alias"
+ },
+ {
+  "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+  "kind": "evergreen",
+  "surface": "nondeterminism",
+  "type": "Concept",
+  "quote": "Offline replay scales by recording every source of observable nondeterminism and the causal order of concurrent branches",
+  "id": "nondeterminism",
+  "how": "new"
+ },
+ {
+  "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+  "kind": "evergreen",
+  "surface": "causal order",
+  "type": "Concept",
+  "quote": "Offline replay scales by recording every source of observable nondeterminism and the causal order of concurrent branches",
+  "id": "causal-order",
+  "how": "new"
+ },
+ {
+  "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+  "kind": "evergreen",
+  "surface": "typed event bundle",
+  "type": "Concept",
+  "quote": "Instrument replay before a second agent arrives: a typed event bundle, divergence reports at the first boundary",
+  "id": "typed-event-bundle",
+  "how": "new"
+ },
+ {
+  "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+  "kind": "evergreen",
+  "surface": "immutable segmented logs",
+  "type": "Concept",
+  "quote": "immutable segmented logs with snapshots keep the replay verifiable only while enough history remains",
+  "id": "immutable-segmented-logs",
+  "how": "new"
+ },
+ {
+  "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+  "kind": "evergreen",
+  "surface": "recorded path",
+  "type": "Concept",
+  "quote": "A recorded path proves the harness and the orchestration logic, not that a changed model will behave the same",
+  "id": "recorded-path",
+  "how": "new"
+ },
+ {
+  "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+  "kind": "evergreen",
+  "surface": "fresh live trials",
+  "type": "Concept",
+  "quote": "so fresh live trials stay a separate evaluation",
+  "id": "fresh-live-trials",
+  "how": "new"
+ },
+ {
+  "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+  "kind": "evergreen",
+  "surface": "OpenTelemetry",
+  "type": "Tool",
+  "quote": "OpenTelemetry treats prompt and tool-result content as opt-in, and replay capture deserves the same caution",
+  "id": "opentelemetry",
+  "how": "alias"
+ },
+ {
+  "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+  "kind": "evergreen",
+  "surface": "replay capture",
+  "type": "Concept",
+  "quote": "OpenTelemetry treats prompt and tool-result content as opt-in, and replay capture deserves the same caution",
+  "id": "replay-capture",
+  "how": "new"
+ },
+ {
+  "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+  "kind": "evergreen",
+  "surface": "sensitive production data",
+  "type": "Concept",
+  "quote": "so it is treated as sensitive production data",
+  "id": "sensitive-production-data",
+  "how": "new"
  },
  {
   "note": "reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore",

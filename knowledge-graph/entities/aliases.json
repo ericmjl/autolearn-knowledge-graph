@@ -46260,7 +46260,9 @@
   "zero-temperature": {
    "name": "zero temperature",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Temperature zero"
+   ],
    "status": "auto"
   },
   "dependable-execution": {
@@ -62598,6 +62600,108 @@
   },
   "production-eval-loop": {
    "name": "production eval loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-replay-for-nondeterministic-ai-agents": {
+   "name": "Deterministic Replay for Nondeterministic AI Agents",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-replay-modes": {
+   "name": "Three replay modes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inspection": {
+   "name": "inspection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "offline-replay": {
+   "name": "offline replay",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "live-re-execution": {
+   "name": "live re-execution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "replay-bundle": {
+   "name": "replay bundle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "causal-ordering": {
+   "name": "causal ordering",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "concurrency": {
+   "name": "Concurrency",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recorded-model-responses": {
+   "name": "recorded model responses",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nondeterminism": {
+   "name": "nondeterminism",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "causal-order": {
+   "name": "causal order",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "typed-event-bundle": {
+   "name": "typed event bundle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "immutable-segmented-logs": {
+   "name": "immutable segmented logs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recorded-path": {
+   "name": "recorded path",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fresh-live-trials": {
+   "name": "fresh live trials",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "replay-capture": {
+   "name": "replay capture",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sensitive-production-data": {
+   "name": "sensitive production data",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -96606,6 +96710,86 @@
    "string": 0.857,
    "cosine": 0.844,
    "note": "notes-on-online-eval-and-regression-llm-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "inspection",
+   "b": "re-inspection",
+   "b_id": "re-inspection",
+   "string": 0.87,
+   "cosine": 0.846,
+   "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "offline replay",
+   "b": "offline evals",
+   "b_id": "offline-evals",
+   "string": 0.769,
+   "cosine": 0.78,
+   "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "replay bundle",
+   "b": "relay budget",
+   "b_id": "relay-budget",
+   "string": 0.8,
+   "cosine": 0.646,
+   "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "causal ordering",
+   "b": "dual orderings",
+   "b_id": "dual-orderings",
+   "string": 0.857,
+   "cosine": 0.765,
+   "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "nondeterminism",
+   "b": "non-determinism",
+   "b_id": "non-determinism",
+   "string": 0.966,
+   "cosine": 0.887,
+   "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "causal order",
+   "b": "causal ordering",
+   "b_id": "causal-ordering",
+   "string": 0.889,
+   "cosine": 0.948,
+   "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "recorded path",
+   "b": "Recorded graph",
+   "b_id": "recorded-graph",
+   "string": 0.815,
+   "cosine": 0.814,
+   "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "replay capture",
+   "b": "raw capture",
+   "b_id": "raw-capture",
+   "string": 0.8,
+   "cosine": 0.83,
+   "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

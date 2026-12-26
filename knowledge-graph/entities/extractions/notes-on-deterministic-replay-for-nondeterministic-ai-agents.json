@@ -1,0 +1,124 @@
+{
+ "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b6211218070a36a4",
+ "extracted_at": "2026-12-26T11:22:31-05:00",
+ "prompt_tokens": 1566,
+ "completion_tokens": 3351,
+ "reasoning_tokens": 2526,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 339.5,
+ "completion_tokens_all": 15351,
+ "entities": [
+  {
+   "name": "Deterministic Replay for Nondeterministic AI Agents",
+   "type": "Paper",
+   "quote": "Notes on: Deterministic Replay for Nondeterministic AI Agents"
+  },
+  {
+   "name": "Three replay modes",
+   "type": "Concept",
+   "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution"
+  },
+  {
+   "name": "inspection",
+   "type": "Concept",
+   "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution"
+  },
+  {
+   "name": "offline replay",
+   "type": "Concept",
+   "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution"
+  },
+  {
+   "name": "live re-execution",
+   "type": "Concept",
+   "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution"
+  },
+  {
+   "name": "replay bundle",
+   "type": "Concept",
+   "quote": "A replay bundle needs more than the prompt."
+  },
+  {
+   "name": "Temperature zero",
+   "type": "Concept",
+   "quote": "Temperature zero is not a replay mechanism."
+  },
+  {
+   "name": "divergence",
+   "type": "Concept",
+   "quote": "Divergence is detected at the first boundary."
+  },
+  {
+   "name": "causal ordering",
+   "type": "Concept",
+   "quote": "Concurrency needs causal ordering, not wall-clock order."
+  },
+  {
+   "name": "Concurrency",
+   "type": "Concept",
+   "quote": "Concurrency needs causal ordering, not wall-clock order."
+  },
+  {
+   "name": "recorded model responses",
+   "type": "Concept",
+   "quote": "replay should re-execute orchestration against recorded model responses, tool results, clock reads, random draws, approvals, and initial state"
+  }
+ ],
+ "relations": [
+  {
+   "source": "inspection",
+   "relation": "part_of",
+   "target": "Three replay modes",
+   "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists inspection as one of three replay modes."
+  },
+  {
+   "source": "offline replay",
+   "relation": "part_of",
+   "target": "Three replay modes",
+   "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists offline replay as one of three replay modes."
+  },
+  {
+   "source": "live re-execution",
+   "relation": "part_of",
+   "target": "Three replay modes",
+   "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists live re-execution as one of three replay modes."
+  },
+  {
+   "source": "Concurrency",
+   "relation": "depends_on",
+   "target": "causal ordering",
+   "quote": "Concurrency needs causal ordering, not wall-clock order.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states concurrency needs causal ordering."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "offline replay",
+   "relation": "contrasts_with",
+   "target": "live re-execution",
+   "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only lists modes together; no contrast asserted."
+  }
+ ]
+}
