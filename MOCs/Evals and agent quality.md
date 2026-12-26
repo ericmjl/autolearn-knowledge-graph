@@ -371,6 +371,7 @@
 - [[notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps|From Production Traces to Eval Datasets: A Weekly Failure-Mining Loop for LLM Apps]]
 - [[notes-on-interpretability-probes|Interpretability & Probes]]
 - [[notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert|GitHub - sean-mas/llm-judge-reliability: Three LLM judges measured against human expert labels on FaithBench. Chance correction removes about 34 points of the agreement the field reports, all three land below a rule that flags every summary unread, and across a 40.6-point band of release thresholds every judge ships what the human labels would block.]]
+- [[notes-on-benchmarking-the-benchmarks-fidian|Benchmarking the benchmarks | Fidian]]
 
 ## Notes
 
@@ -770,6 +771,7 @@
 - [[per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate|Per-repository calibration is the load-bearing assumption of a sufficiency gate]]
 - [[a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items|A release threshold cannot rescue an LLM judge that misses most unfaithful items]]
 - [[durable-completion-records-let-append-only-delegation-chains-survive-partial-failure|Durable completion records let append-only delegation chains survive partial failure]]
+- [[broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains|Broken verifiers inflate self-scored progress far beyond true gains]]
 
 ## Open questions
 

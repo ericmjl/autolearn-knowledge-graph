@@ -44342,6 +44342,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/durable-completion-records-let-append-only-delegation-chains-survive-partial-failure.md"
+    },
+    {
+      "id": "raw-benchmarking-the-benchmarks-fidian",
+      "type": "RawArticle",
+      "label": "Benchmarking the benchmarks | Fidian",
+      "title": "Benchmarking the benchmarks | Fidian",
+      "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/",
+      "hash_sha256": "f268ebcf81b8205e",
+      "fetched_at": "2026-12-26T05:02:12Z",
+      "fetch_status": "ok",
+      "domain": "fidian.ai",
+      "path": "raw/benchmarking-the-benchmarks-fidian.md",
+      "created_at": "2026-12-26T05:16:23Z"
+    },
+    {
+      "id": "notes-on-benchmarking-the-benchmarks-fidian",
+      "type": "SourceNote",
+      "label": "Notes on: Benchmarking the benchmarks | Fidian",
+      "title": "Notes on: Benchmarking the benchmarks | Fidian",
+      "raw": "benchmarking-the-benchmarks-fidian",
+      "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/",
+      "created_at": "2026-12-26T05:03:20Z",
+      "updated_at": "2026-12-26T05:03:20Z",
+      "path": "source-notes/notes-on-benchmarking-the-benchmarks-fidian.md"
+    },
+    {
+      "id": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+      "type": "EvergreenNote",
+      "label": "Broken verifiers inflate self-scored progress far beyond true gains",
+      "title": "Broken verifiers inflate self-scored progress far beyond true gains",
+      "slug": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+      "inputs": [
+        "notes-on-benchmarking-the-benchmarks-fidian",
+        "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits"
+      ],
+      "provenance_urls": [
+        "https://fidian.ai/blog/benchmarking-the-benchmarks/",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-26T05:12:44Z",
+      "updated_at": "2026-12-26T05:12:44Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains.md"
     }
   ],
   "edges": [
@@ -68471,6 +68518,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-benchmarking-the-benchmarks-fidian",
+      "target": "raw-benchmarking-the-benchmarks-fidian"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
       "target": "raw-benchmarks-are-surprisingly-compaction-friendly"
     },
@@ -73912,6 +73964,16 @@
       "type": "SYNTHESIZES",
       "source": "bounded-relays-turn-multi-agent-gains-into-an-information-bottleneck-trade-off",
       "target": "notes-on-single-vs-multi-agent-architecture-framework"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+      "target": "notes-on-benchmarking-the-benchmarks-fidian"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+      "target": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits"
     },
     {
       "type": "SYNTHESIZES",
@@ -82021,6 +82083,13 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+      "target": "public-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
