@@ -1868,6 +1868,13 @@
   "publication": "MLflow AI Platform",
   "date": "2026-09-28"
  },
+ "flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale": {
+  "title": "Flaky Test Triage: Separating Infrastructure Noise from Real Code Signal at Scale",
+  "url": "https://openthunder.dev/articles/flaky-test-triage-signal-versus-noise-at-scale",
+  "authors": "OpenThunder Editorial ·",
+  "publication": "OpenThunder",
+  "date": "2026-08-06"
+ },
  "flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co": {
   "title": "Flaky Tests Poison Agent Loops Faster Than They Ever Hurt Humans - TianPan.co",
   "url": "https://tianpan.co/blog/2026-07-02-flaky-tests-poison-agent-loops",
