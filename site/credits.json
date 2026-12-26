@@ -979,6 +979,13 @@
   "publication": "Amazon Web Services",
   "date": "2026-10-16"
  },
+ "calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co": {
+  "title": "Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes - TianPan.co",
+  "url": "https://tianpan.co/blog/2026-04-27-calibrated-abstention-i-dont-know",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-04-27"
+ },
  "calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy": {
   "title": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection · Groundy",
   "url": "https://groundy.com/articles/calibrated-llm-monitoring-conformal-prediction-with-drift-detection/",
