@@ -314,6 +314,13 @@
   "publication": "GitHub",
   "date": "2025-12-21"
  },
+ "agent-spend-guardrails-budgets-retries-and-loop-control": {
+  "title": "Agent spend guardrails: budgets, retries, and loop control",
+  "url": "https://llmcfo.com/research/agent-spend-guardrails",
+  "authors": "The Llm Cfo Team",
+  "publication": "LLM CFO",
+  "date": "2026-05-04"
+ },
  "agent-swarm-cost-control-hierarchical-budgets-for-agents": {
   "title": "Agent Swarm Cost Control: Hierarchical Budgets for Agents",
   "url": "https://satgate.io/blog/agent-swarms-cost-governance",
