@@ -1,0 +1,46 @@
+{
+ "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1027,
+ "completion_tokens": 498,
+ "reasoning_tokens": 329,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.5,
+ "completion_tokens_all": 498,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "staged MCP pipeline",
+   "relation": "uses",
+   "target": "graduated promotion system",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts staged pipeline with graduated promotion system; no use asserted."
+  },
+  {
+   "id": 1,
+   "source": "graduated model",
+   "relation": "uses",
+   "target": "outbound allow-lists",
+   "verdict": "supported",
+   "reason": "Graduated model runs controlled connectivity through outbound allow-lists."
+  },
+  {
+   "id": 2,
+   "source": "graduated model",
+   "relation": "uses",
+   "target": "monitored proxy",
+   "verdict": "supported",
+   "reason": "Graduated model runs sandboxed tool invocations inside a monitored proxy."
+  },
+  {
+   "id": 3,
+   "source": "strict isolation",
+   "relation": "contrasts_with",
+   "target": "graduated model",
+   "verdict": "supported",
+   "reason": "Strict isolation is set against the proposed graduated model as alternatives."
+  }
+ ]
+}

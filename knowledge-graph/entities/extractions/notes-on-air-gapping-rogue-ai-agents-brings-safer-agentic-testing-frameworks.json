@@ -1,0 +1,116 @@
+{
+ "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "25ae492f9eb295db",
+ "extracted_at": "2026-12-26T17:18:21-05:00",
+ "prompt_tokens": 1485,
+ "completion_tokens": 6962,
+ "reasoning_tokens": 6241,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 195.7,
+ "completion_tokens_all": 6962,
+ "entities": [
+  {
+   "name": "Air-gapping",
+   "type": "Concept",
+   "quote": "Air-gapping solves the containment problem only partially"
+  },
+  {
+   "name": "behavioural monitoring",
+   "type": "Method",
+   "quote": "organizations need behavioural monitoring at the agent output layer"
+  },
+  {
+   "name": "synthetic environment tooling",
+   "type": "Tool",
+   "quote": "synthetic environment tooling that replicates realistic external signals inside the boundary"
+  },
+  {
+   "name": "promotion gates",
+   "type": "Concept",
+   "quote": "Define clear promotion gates between isolation tiers"
+  },
+  {
+   "name": "staged evaluation pipeline",
+   "type": "Method",
+   "quote": "It frames containment as a staged evaluation pipeline with explicit promotion gates between isolation tiers"
+  },
+  {
+   "name": "isolation",
+   "type": "Concept",
+   "quote": "rather than retrofitting isolation into existing CI/CD pipelines"
+  },
+  {
+   "name": "CI/CD pipelines",
+   "type": "Tool",
+   "quote": "retrofitting isolation into existing CI/CD pipelines for agent deployment"
+  },
+  {
+   "name": "realism deficit",
+   "type": "Concept",
+   "quote": "researchers describe this as a realism deficit"
+  },
+  {
+   "name": "blast radius",
+   "type": "Concept",
+   "quote": "Partial isolation still reduces blast radius"
+  },
+  {
+   "name": "allow-list",
+   "type": "Concept",
+   "quote": "restrict outbound connections to a defined allow-list"
+  },
+  {
+   "name": "realism gap",
+   "type": "Concept",
+   "quote": "Behavioral monitoring closes the realism gap."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Air-gapping",
+   "relation": "depends_on",
+   "target": "behavioural monitoring",
+   "quote": "Air-gapping solves the containment problem only partially; organizations need behavioural monitoring at the agent output layer",
+   "verifier": "supported",
+   "verifier_reason": "Quote says air-gapping only partially solves containment and organizations need behavioural monitoring."
+  },
+  {
+   "source": "promotion gates",
+   "relation": "part_of",
+   "target": "staged evaluation pipeline",
+   "quote": "It frames containment as a staged evaluation pipeline with explicit promotion gates between isolation tiers",
+   "verifier": "supported",
+   "verifier_reason": "Promotion gates are explicitly part of the staged evaluation pipeline."
+  },
+  {
+   "source": "isolation",
+   "relation": "contrasts_with",
+   "target": "CI/CD pipelines",
+   "quote": "rather than retrofitting isolation into existing CI/CD pipelines for agent deployment",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts isolation with retrofitting into existing CI/CD pipelines."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "behavioural monitoring",
+   "relation": "depends_on",
+   "target": "synthetic environment tooling",
+   "quote": "organizations need behavioural monitoring at the agent output layer, not just network controls, and synthetic environment tooling that replicates realistic external signals inside the boundary",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are listed as needed, but no dependency between them is asserted."
+  }
+ ]
+}

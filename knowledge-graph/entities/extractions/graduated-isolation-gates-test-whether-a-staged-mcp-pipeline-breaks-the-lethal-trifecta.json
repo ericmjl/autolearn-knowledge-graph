@@ -1,0 +1,125 @@
+{
+ "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "523f496e68586573",
+ "extracted_at": "2026-12-26T17:18:02-05:00",
+ "prompt_tokens": 1396,
+ "completion_tokens": 6310,
+ "reasoning_tokens": 5381,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 176.5,
+ "completion_tokens_all": 6310,
+ "entities": [
+  {
+   "name": "staged MCP pipeline",
+   "type": "Method",
+   "quote": "A staged MCP pipeline proves safety in isolation, so the test that matters is a graduated promotion system"
+  },
+  {
+   "name": "graduated promotion system",
+   "type": "Method",
+   "quote": "the test that matters is a graduated promotion system: run the agent fully air-gapped, open connectivity incrementally, and gate each tier on observed behavior"
+  },
+  {
+   "name": "lethal trifecta",
+   "type": "Concept",
+   "quote": "Graduated isolation gates test whether a staged MCP pipeline breaks the lethal trifecta"
+  },
+  {
+   "name": "realism deficit",
+   "type": "Concept",
+   "quote": "strict isolation carries a realism deficit"
+  },
+  {
+   "name": "strict isolation",
+   "type": "Concept",
+   "quote": "strict isolation carries a realism deficit"
+  },
+  {
+   "name": "graduated model",
+   "type": "Method",
+   "quote": "The proposed graduated model runs fully isolated testing first, then controlled connectivity through outbound allow-lists and sandboxed tool invocations inside a monitored proxy"
+  },
+  {
+   "name": "outbound allow-lists",
+   "type": "Method",
+   "quote": "The proposed graduated model runs fully isolated testing first, then controlled connectivity through outbound allow-lists and sandboxed tool invocations inside a monitored proxy"
+  },
+  {
+   "name": "monitored proxy",
+   "type": "Tool",
+   "quote": "The proposed graduated model runs fully isolated testing first, then controlled connectivity through outbound allow-lists and sandboxed tool invocations inside a monitored proxy"
+  },
+  {
+   "name": "synthetic tooling",
+   "type": "Method",
+   "quote": "synthetic tooling replicates realistic external signals inside the boundary"
+  },
+  {
+   "name": "output-layer monitoring",
+   "type": "Concept",
+   "quote": "refuse promotion of any tier that passes the isolated test with no output-layer monitoring behind it"
+  },
+  {
+   "name": "risk register",
+   "type": "Tool",
+   "quote": "Document the realism trade-off for each isolation tier in the risk register"
+  },
+  {
+   "name": "tier boundary",
+   "type": "Concept",
+   "quote": "The evidence that a staged pipeline actually breaks the trifecta lives at the tier boundary, not in the isolated run"
+  }
+ ],
+ "relations": [
+  {
+   "source": "graduated model",
+   "relation": "uses",
+   "target": "outbound allow-lists",
+   "quote": "The proposed graduated model runs fully isolated testing first, then controlled connectivity through outbound allow-lists and sandboxed tool invocations inside a monitored proxy",
+   "verifier": "supported",
+   "verifier_reason": "Graduated model runs controlled connectivity through outbound allow-lists.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "graduated model",
+   "relation": "uses",
+   "target": "monitored proxy",
+   "quote": "The proposed graduated model runs fully isolated testing first, then controlled connectivity through outbound allow-lists and sandboxed tool invocations inside a monitored proxy",
+   "verifier": "supported",
+   "verifier_reason": "Graduated model runs sandboxed tool invocations inside a monitored proxy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "strict isolation",
+   "relation": "contrasts_with",
+   "target": "graduated model",
+   "quote": "strict isolation carries a realism deficit: a fully isolated agent cannot touch live APIs, real data feeds, or external services, so the behavior observed in testing may not transfer once constraints lift. The proposed graduated model runs fully isolated testing first",
+   "verifier": "supported",
+   "verifier_reason": "Strict isolation is set against the proposed graduated model as alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "staged MCP pipeline",
+   "relation": "uses",
+   "target": "graduated promotion system",
+   "quote": "A staged MCP pipeline proves safety in isolation, so the test that matters is a graduated promotion system",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts staged pipeline with graduated promotion system; no use asserted."
+  }
+ ]
+}

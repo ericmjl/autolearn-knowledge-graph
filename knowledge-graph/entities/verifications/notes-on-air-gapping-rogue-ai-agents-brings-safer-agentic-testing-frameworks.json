@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 983,
+ "completion_tokens": 727,
+ "reasoning_tokens": 554,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.2,
+ "completion_tokens_all": 727,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Air-gapping",
+   "relation": "depends_on",
+   "target": "behavioural monitoring",
+   "verdict": "supported",
+   "reason": "Quote says air-gapping only partially solves containment and organizations need behavioural monitoring."
+  },
+  {
+   "id": 1,
+   "source": "behavioural monitoring",
+   "relation": "depends_on",
+   "target": "synthetic environment tooling",
+   "verdict": "co_mention",
+   "reason": "Both are listed as needed, but no dependency between them is asserted."
+  },
+  {
+   "id": 2,
+   "source": "promotion gates",
+   "relation": "part_of",
+   "target": "staged evaluation pipeline",
+   "verdict": "supported",
+   "reason": "Promotion gates are explicitly part of the staged evaluation pipeline."
+  },
+  {
+   "id": 3,
+   "source": "isolation",
+   "relation": "contrasts_with",
+   "target": "CI/CD pipelines",
+   "verdict": "supported",
+   "reason": "Quote contrasts isolation with retrofitting into existing CI/CD pipelines."
+  }
+ ]
+}

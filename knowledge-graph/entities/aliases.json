@@ -63059,6 +63059,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "graduated-promotion-system": {
+   "name": "graduated promotion system",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "realism-deficit": {
+   "name": "realism deficit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "strict-isolation": {
+   "name": "strict isolation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "graduated-model": {
+   "name": "graduated model",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "outbound-allow-lists": {
+   "name": "outbound allow-lists",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitored-proxy": {
+   "name": "monitored proxy",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-tooling": {
+   "name": "synthetic tooling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-layer-monitoring": {
+   "name": "output-layer monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "risk-register": {
+   "name": "risk register",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tier-boundary": {
+   "name": "tier boundary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "air-gapping": {
+   "name": "Air-gapping",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavioural-monitoring": {
+   "name": "behavioural monitoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-environment-tooling": {
+   "name": "synthetic environment tooling",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "staged-evaluation-pipeline": {
+   "name": "staged evaluation pipeline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "isolation": {
+   "name": "isolation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "realism-gap": {
+   "name": "realism gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -97304,6 +97400,106 @@
    "string": 0.909,
    "cosine": 0.853,
    "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "realism deficit",
+   "b": "realism filter",
+   "b_id": "realism-filter",
+   "string": 0.759,
+   "cosine": 0.781,
+   "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "strict isolation",
+   "b": "strict harness isolation",
+   "b_id": "strict-harness-isolation",
+   "string": 0.8,
+   "cosine": 0.845,
+   "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "graduated model",
+   "b": "Fraud Model",
+   "b_id": "fraud-model",
+   "string": 0.769,
+   "cosine": 0.749,
+   "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "output-layer monitoring",
+   "b": "multi-layer monitoring system",
+   "b_id": "multi-layer-monitoring-system",
+   "string": 0.844,
+   "cosine": 0.811,
+   "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "risk register",
+   "b": "Risk reviews",
+   "b_id": "risk-reviews",
+   "string": 0.75,
+   "cosine": 0.825,
+   "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tier boundary",
+   "b": "trust boundary",
+   "b_id": "trust-boundary",
+   "string": 0.815,
+   "cosine": 0.768,
+   "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "behavioural monitoring",
+   "b": "behavioral footprint",
+   "b_id": "behavioral-footprint",
+   "string": 0.762,
+   "cosine": 0.775,
+   "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "synthetic environment tooling",
+   "b": "synthetic tooling",
+   "b_id": "synthetic-tooling",
+   "string": 0.739,
+   "cosine": 0.903,
+   "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "staged evaluation pipeline",
+   "b": "Sealed evaluation",
+   "b_id": "sealed-evaluation",
+   "string": 0.882,
+   "cosine": 0.721,
+   "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "isolation",
+   "b": "Isolation tier",
+   "b_id": "isolation-tier",
+   "string": 0.783,
+   "cosine": 0.815,
+   "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

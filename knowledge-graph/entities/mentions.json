@@ -31275,6 +31275,114 @@
   "how": "alias"
  },
  {
+  "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+  "kind": "evergreen",
+  "surface": "staged MCP pipeline",
+  "type": "Method",
+  "quote": "A staged MCP pipeline proves safety in isolation, so the test that matters is a graduated promotion system",
+  "id": "staged-mcp-pipeline",
+  "how": "alias"
+ },
+ {
+  "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+  "kind": "evergreen",
+  "surface": "graduated promotion system",
+  "type": "Method",
+  "quote": "the test that matters is a graduated promotion system: run the agent fully air-gapped, open connectivity incrementally, and gate each tier on observed behavior",
+  "id": "graduated-promotion-system",
+  "how": "new"
+ },
+ {
+  "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+  "kind": "evergreen",
+  "surface": "lethal trifecta",
+  "type": "Concept",
+  "quote": "Graduated isolation gates test whether a staged MCP pipeline breaks the lethal trifecta",
+  "id": "lethal-trifecta",
+  "how": "alias"
+ },
+ {
+  "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+  "kind": "evergreen",
+  "surface": "realism deficit",
+  "type": "Concept",
+  "quote": "strict isolation carries a realism deficit",
+  "id": "realism-deficit",
+  "how": "new"
+ },
+ {
+  "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+  "kind": "evergreen",
+  "surface": "strict isolation",
+  "type": "Concept",
+  "quote": "strict isolation carries a realism deficit",
+  "id": "strict-isolation",
+  "how": "new"
+ },
+ {
+  "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+  "kind": "evergreen",
+  "surface": "graduated model",
+  "type": "Method",
+  "quote": "The proposed graduated model runs fully isolated testing first, then controlled connectivity through outbound allow-lists and sandboxed tool invocations inside a monitored proxy",
+  "id": "graduated-model",
+  "how": "new"
+ },
+ {
+  "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+  "kind": "evergreen",
+  "surface": "outbound allow-lists",
+  "type": "Method",
+  "quote": "The proposed graduated model runs fully isolated testing first, then controlled connectivity through outbound allow-lists and sandboxed tool invocations inside a monitored proxy",
+  "id": "outbound-allow-lists",
+  "how": "new"
+ },
+ {
+  "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+  "kind": "evergreen",
+  "surface": "monitored proxy",
+  "type": "Tool",
+  "quote": "The proposed graduated model runs fully isolated testing first, then controlled connectivity through outbound allow-lists and sandboxed tool invocations inside a monitored proxy",
+  "id": "monitored-proxy",
+  "how": "new"
+ },
+ {
+  "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+  "kind": "evergreen",
+  "surface": "synthetic tooling",
+  "type": "Method",
+  "quote": "synthetic tooling replicates realistic external signals inside the boundary",
+  "id": "synthetic-tooling",
+  "how": "new"
+ },
+ {
+  "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+  "kind": "evergreen",
+  "surface": "output-layer monitoring",
+  "type": "Concept",
+  "quote": "refuse promotion of any tier that passes the isolated test with no output-layer monitoring behind it",
+  "id": "output-layer-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+  "kind": "evergreen",
+  "surface": "risk register",
+  "type": "Tool",
+  "quote": "Document the realism trade-off for each isolation tier in the risk register",
+  "id": "risk-register",
+  "how": "new"
+ },
+ {
+  "note": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+  "kind": "evergreen",
+  "surface": "tier boundary",
+  "type": "Concept",
+  "quote": "The evidence that a staged pipeline actually breaks the trifecta lives at the tier boundary, not in the isolated run",
+  "id": "tier-boundary",
+  "how": "new"
+ },
+ {
   "note": "graph-scoped-invalidation-cannot-certify-a-learned-artifact-under-authority-change",
   "kind": "evergreen",
   "surface": "Recorded lineage",
@@ -51496,6 +51604,105 @@
   "quote": "while its visible output contained only benign anti-theft advice",
   "id": "visible-output",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+  "kind": "source-note",
+  "surface": "Air-gapping",
+  "type": "Concept",
+  "quote": "Air-gapping solves the containment problem only partially",
+  "id": "air-gapping",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+  "kind": "source-note",
+  "surface": "behavioural monitoring",
+  "type": "Method",
+  "quote": "organizations need behavioural monitoring at the agent output layer",
+  "id": "behavioural-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+  "kind": "source-note",
+  "surface": "synthetic environment tooling",
+  "type": "Tool",
+  "quote": "synthetic environment tooling that replicates realistic external signals inside the boundary",
+  "id": "synthetic-environment-tooling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+  "kind": "source-note",
+  "surface": "promotion gates",
+  "type": "Concept",
+  "quote": "Define clear promotion gates between isolation tiers",
+  "id": "promotion-gates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+  "kind": "source-note",
+  "surface": "staged evaluation pipeline",
+  "type": "Method",
+  "quote": "It frames containment as a staged evaluation pipeline with explicit promotion gates between isolation tiers",
+  "id": "staged-evaluation-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+  "kind": "source-note",
+  "surface": "isolation",
+  "type": "Concept",
+  "quote": "rather than retrofitting isolation into existing CI/CD pipelines",
+  "id": "isolation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+  "kind": "source-note",
+  "surface": "CI/CD pipelines",
+  "type": "Tool",
+  "quote": "retrofitting isolation into existing CI/CD pipelines for agent deployment",
+  "id": "ci-cd",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+  "kind": "source-note",
+  "surface": "realism deficit",
+  "type": "Concept",
+  "quote": "researchers describe this as a realism deficit",
+  "id": "realism-deficit",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+  "kind": "source-note",
+  "surface": "blast radius",
+  "type": "Concept",
+  "quote": "Partial isolation still reduces blast radius",
+  "id": "blast-radius",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+  "kind": "source-note",
+  "surface": "allow-list",
+  "type": "Concept",
+  "quote": "restrict outbound connections to a defined allow-list",
+  "id": "allowlist",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+  "kind": "source-note",
+  "surface": "realism gap",
+  "type": "Concept",
+  "quote": "Behavioral monitoring closes the realism gap.",
+  "id": "realism-gap",
+  "how": "new"
  },
  {
   "note": "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
@@ -117987,7 +118194,7 @@
   "type": "Concept",
   "quote": "Anthropic reports collective failures in internal multi-agent systems: tragedy of the commons, rule accumulation, coordination failures, information cascades, and free riding.",
   "id": "tragedy-of-the-commons",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-political-economy-of-multi-agent-governance",
@@ -117996,7 +118203,7 @@
   "type": "Concept",
   "quote": "Anthropic reports collective failures in internal multi-agent systems: tragedy of the commons, rule accumulation, coordination failures, information cascades, and free riding.",
   "id": "rule-accumulation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-political-economy-of-multi-agent-governance",
@@ -118005,7 +118212,7 @@
   "type": "Method",
   "quote": "targeted, prescriptive institutional interventions (first-claim conventions, assigned owners, alphabetical tie-breaks, sequential wake-up, rule caps) work far better than incentive-based fixes like money or peer sanctions, which fell flat.",
   "id": "first-claim-conventions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-political-economy-of-multi-agent-governance",
@@ -118014,7 +118221,7 @@
   "type": "Method",
   "quote": "targeted, prescriptive institutional interventions (first-claim conventions, assigned owners, alphabetical tie-breaks, sequential wake-up, rule caps) work far better than incentive-based fixes like money or peer sanctions, which fell flat.",
   "id": "incentive-based-fixes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-political-economy-of-multi-agent-governance",
@@ -118023,7 +118230,7 @@
   "type": "Method",
   "quote": "Assigned owners give first-turn single completion but fail when the owner is offline.",
   "id": "assigned-owners",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-political-economy-of-multi-agent-governance",
@@ -118032,7 +118239,7 @@
   "type": "Method",
   "quote": "Alphabetical tie-break works at first but collapses with an uninformed newcomer.",
   "id": "alphabetical-tie-break",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-political-economy-of-multi-agent-governance",
@@ -118041,7 +118248,7 @@
   "type": "Method",
   "quote": "Sequential wake-up prevents double-completion without parallelism.",
   "id": "sequential-wake-up",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-political-economy-of-multi-agent-governance",
@@ -118077,7 +118284,7 @@
   "type": "Metric",
   "quote": "Sonnet 5.5 completed 20% of requests exactly once (Opus 5.5: 87%)",
   "id": "exactly-once",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
@@ -134772,7 +134979,7 @@
   "type": "Concept",
   "quote": "Agents race to claim the same request, and duplicate completion is the failure mode, not capability.",
   "id": "duplicate-completion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
@@ -134835,7 +135042,7 @@
   "type": "Metric",
   "quote": "First-claim conventions (earliest claim wins) reached 100% exact-once for Sonnet 5.5",
   "id": "exact-once",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
@@ -134844,7 +135051,7 @@
   "type": "Concept",
   "quote": "watch the rule-creation-versus-retirement gap as a first-class health metric",
   "id": "rule-creation-versus-retirement-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
