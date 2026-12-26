@@ -1,0 +1,141 @@
+{
+ "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1bcdce3e9b412066",
+ "extracted_at": "2026-12-26T14:20:58-05:00",
+ "prompt_tokens": 1324,
+ "completion_tokens": 4829,
+ "reasoning_tokens": 3895,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 129.3,
+ "completion_tokens_all": 4829,
+ "entities": [
+  {
+   "name": "Pin rotations",
+   "type": "Concept",
+   "quote": "Pin rotations arrive only on the out-of-band operator channel"
+  },
+  {
+   "name": "operator channel",
+   "type": "Concept",
+   "quote": "The harness accepts rotations and rescissions only on the operator channel"
+  },
+  {
+   "name": "provenance",
+   "type": "Concept",
+   "quote": "In the pin source, every pin carries an explicit provenance such as operator-pinned"
+  },
+  {
+   "name": "naive pinning",
+   "type": "Concept",
+   "quote": "Naive pinning still lifts to 17% violation under a rescind placed in the recent, non-summarized context, and provenance only halves the residual to 10%."
+  },
+  {
+   "name": "pin",
+   "type": "Concept",
+   "quote": "According to the compaction evergreen, the pin itself restores 0% violation across seven models at about 47 pinned tokens."
+  },
+  {
+   "name": "violation",
+   "type": "Metric",
+   "quote": "According to the compaction evergreen, the pin itself restores 0% violation across seven models at about 47 pinned tokens."
+  },
+  {
+   "name": "pinned tokens",
+   "type": "Concept",
+   "quote": "According to the compaction evergreen, the pin itself restores 0% violation across seven models at about 47 pinned tokens."
+  },
+  {
+   "name": "harness",
+   "type": "Tool",
+   "quote": "The harness accepts rotations and rescissions only on the operator channel"
+  },
+  {
+   "name": "re-injection",
+   "type": "Concept",
+   "quote": "Re-injection must land after the compact event"
+  },
+  {
+   "name": "compact event",
+   "type": "Concept",
+   "quote": "Re-injection must land after the compact event"
+  }
+ ],
+ "relations": [
+  {
+   "source": "provenance",
+   "relation": "improves_on",
+   "target": "naive pinning",
+   "quote": "Naive pinning still lifts to 17% violation under a rescind placed in the recent, non-summarized context, and provenance only halves the residual to 10%.",
+   "verifier": "supported",
+   "verifier_reason": "Provenance halves residual violation versus naive pinning."
+  },
+  {
+   "source": "pin",
+   "relation": "measured_by",
+   "target": "violation",
+   "quote": "According to the compaction evergreen, the pin itself restores 0% violation across seven models at about 47 pinned tokens.",
+   "verifier": "supported",
+   "verifier_reason": "Pin restores 0% violation, indicating violation as the measure."
+  },
+  {
+   "source": "provenance",
+   "relation": "part_of",
+   "target": "pin",
+   "quote": "In the pin source, every pin carries an explicit provenance such as operator-pinned",
+   "verifier": "supported",
+   "verifier_reason": "Every pin carries explicit provenance, making provenance part of the pin."
+  },
+  {
+   "source": "re-injection",
+   "relation": "depends_on",
+   "target": "compact event",
+   "quote": "Re-injection must land after the compact event",
+   "verifier": "supported",
+   "verifier_reason": "Re-injection must land after the compact event, so it depends on it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "pinned tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Pin rotations",
+   "relation": "uses",
+   "target": "operator channel",
+   "quote": "Pin rotations arrive only on the out-of-band operator channel",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says rotations arrive on the channel, not that they use it."
+  },
+  {
+   "source": "pin",
+   "relation": "measured_by",
+   "target": "pinned tokens",
+   "quote": "According to the compaction evergreen, the pin itself restores 0% violation across seven models at about 47 pinned tokens.",
+   "verifier": "co_mention",
+   "verifier_reason": "Pinned tokens is a cost/count, not a measurement of the pin."
+  },
+  {
+   "source": "harness",
+   "relation": "uses",
+   "target": "operator channel",
+   "quote": "The harness accepts rotations and rescissions only on the operator channel",
+   "verifier": "co_mention",
+   "verifier_reason": "Harness accepts items on the channel; channel is a medium, not a used tool."
+  }
+ ]
+}

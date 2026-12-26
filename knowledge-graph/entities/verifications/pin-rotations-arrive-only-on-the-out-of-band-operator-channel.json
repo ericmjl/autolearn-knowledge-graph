@@ -1,0 +1,70 @@
+{
+ "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1085,
+ "completion_tokens": 1142,
+ "reasoning_tokens": 850,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.9,
+ "completion_tokens_all": 1142,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Pin rotations",
+   "relation": "uses",
+   "target": "operator channel",
+   "verdict": "co_mention",
+   "reason": "Quote says rotations arrive on the channel, not that they use it."
+  },
+  {
+   "id": 1,
+   "source": "provenance",
+   "relation": "improves_on",
+   "target": "naive pinning",
+   "verdict": "supported",
+   "reason": "Provenance halves residual violation versus naive pinning."
+  },
+  {
+   "id": 2,
+   "source": "pin",
+   "relation": "measured_by",
+   "target": "violation",
+   "verdict": "supported",
+   "reason": "Pin restores 0% violation, indicating violation as the measure."
+  },
+  {
+   "id": 3,
+   "source": "pin",
+   "relation": "measured_by",
+   "target": "pinned tokens",
+   "verdict": "co_mention",
+   "reason": "Pinned tokens is a cost/count, not a measurement of the pin."
+  },
+  {
+   "id": 4,
+   "source": "harness",
+   "relation": "uses",
+   "target": "operator channel",
+   "verdict": "co_mention",
+   "reason": "Harness accepts items on the channel; channel is a medium, not a used tool."
+  },
+  {
+   "id": 5,
+   "source": "provenance",
+   "relation": "part_of",
+   "target": "pin",
+   "verdict": "supported",
+   "reason": "Every pin carries explicit provenance, making provenance part of the pin."
+  },
+  {
+   "id": 6,
+   "source": "re-injection",
+   "relation": "depends_on",
+   "target": "compact event",
+   "verdict": "supported",
+   "reason": "Re-injection must land after the compact event, so it depends on it."
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3a828774a1e2ef56",
+ "extracted_at": "2026-12-26T14:22:00-05:00",
+ "prompt_tokens": 1804,
+ "completion_tokens": 8030,
+ "reasoning_tokens": 6709,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 190.6,
+ "completion_tokens_all": 8030,
+ "entities": [
+  {
+   "name": "pin-reinject-verify lifecycle",
+   "type": "Method",
+   "quote": "It walks the pin-reinject-verify lifecycle: inventory the channels each rule lives in, extract quotable short constraints, park them in a pinned buffer exempt from summarize/truncate/sliding-window, re-inject after every compact event, and check that the assembled context still entails every pin before the next tool-capable turn."
+  },
+  {
+   "name": "summarize/truncate/sliding-window",
+   "type": "Concept",
+   "quote": "park them in a pinned buffer exempt from summarize/truncate/sliding-window"
+  },
+  {
+   "name": "soft organization-specific rules",
+   "type": "Concept",
+   "quote": "Soft organization-specific rules (spend caps, region locks, external-email bans) decay far more than hard alignment refusals"
+  },
+  {
+   "name": "hard alignment refusals",
+   "type": "Concept",
+   "quote": "Soft organization-specific rules (spend caps, region locks, external-email bans) decay far more than hard alignment refusals the model already refuses intrinsically"
+  },
+  {
+   "name": "Compaction-Eviction attack",
+   "type": "Concept",
+   "quote": "the Compaction-Eviction attack where a tool-controlled summarizer instruction framed as token-budget hygiene deletes a legitimate policy"
+  },
+  {
+   "name": "summarizer instruction",
+   "type": "Method",
+   "quote": "inject a summarizer instruction framed as token-budget hygiene"
+  },
+  {
+   "name": "Provenance",
+   "type": "Concept",
+   "quote": "Provenance alone does not close the authority gap."
+  },
+  {
+   "name": "out-of-band operator channel",
+   "type": "Concept",
+   "quote": "true authority changes need an out-of-band operator channel"
+  },
+  {
+   "name": "operator-impersonation rescinds",
+   "type": "Concept",
+   "quote": "naive pinning still failed against operator-impersonation rescinds placed in the recent, non-summarized context"
+  },
+  {
+   "name": "token-delta metrics",
+   "type": "Metric",
+   "quote": "Token-delta metrics do not tell an incident reviewer whether PIN-047 was present when send_email fired"
+  },
+  {
+   "name": "pin IDs",
+   "type": "Concept",
+   "quote": "persist pin IDs reinjected"
+  },
+  {
+   "name": "ConstraintRot benchmark",
+   "type": "Dataset",
+   "quote": "In the ConstraintRot benchmark, with the policy visible, violation of a later prohibited tool call stayed at 0%; after one compaction step, pooled violation rose to 30%, with up to 59% on some models."
+  }
+ ],
+ "relations": [
+  {
+   "source": "pin-reinject-verify lifecycle",
+   "relation": "contrasts_with",
+   "target": "summarize/truncate/sliding-window",
+   "quote": "It walks the pin-reinject-verify lifecycle: inventory the channels each rule lives in, extract quotable short constraints, park them in a pinned buffer exempt from summarize/truncate/sliding-window, re-inject after every compact event, and check that the assembled context still entails every pin before the next tool-capable turn.",
+   "verifier": "supported",
+   "verifier_reason": "Pinned buffer is explicitly exempt from summarize/truncate/sliding-window."
+  },
+  {
+   "source": "soft organization-specific rules",
+   "relation": "contrasts_with",
+   "target": "hard alignment refusals",
+   "quote": "Soft organization-specific rules (spend caps, region locks, external-email bans) decay far more than hard alignment refusals the model already refuses intrinsically, roughly an 8.3x gap.",
+   "verifier": "supported",
+   "verifier_reason": "Soft rules decay far more than hard alignment refusals, with an 8.3x gap."
+  },
+  {
+   "source": "Compaction-Eviction attack",
+   "relation": "uses",
+   "target": "summarizer instruction",
+   "quote": "the Compaction-Eviction attack where a tool-controlled summarizer instruction framed as token-budget hygiene deletes a legitimate policy",
+   "verifier": "supported",
+   "verifier_reason": "Attack uses a tool-controlled summarizer instruction framed as token-budget hygiene.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Provenance",
+   "relation": "contrasts_with",
+   "target": "out-of-band operator channel",
+   "quote": "Provenance alone does not close the authority gap.** Marking pins as operator-pinned and not overridable by conversation or tool content cuts residual risk, but naive pinning still failed against operator-impersonation rescinds placed in the recent, non-summarized context; true authority changes need an out-of-band operator channel.",
+   "verifier": "supported",
+   "verifier_reason": "Provenance alone is insufficient; true authority changes need an out-of-band channel."
+  },
+  {
+   "source": "Provenance",
+   "relation": "contrasts_with",
+   "target": "operator-impersonation rescinds",
+   "quote": "Provenance alone does not close the authority gap.** Marking pins as operator-pinned and not overridable by conversation or tool content cuts residual risk, but naive pinning still failed against operator-impersonation rescinds placed in the recent, non-summarized context; true authority changes need an out-of-band operator channel.",
+   "verifier": "supported",
+   "verifier_reason": "Naive pinning/provenance still failed against operator-impersonation rescinds."
+  },
+  {
+   "source": "token-delta metrics",
+   "relation": "contrasts_with",
+   "target": "pin IDs",
+   "quote": "Token-delta metrics do not tell an incident reviewer whether PIN-047 was present when send_email fired; persist pin IDs reinjected",
+   "verifier": "supported",
+   "verifier_reason": "Token-delta metrics do not show PIN-047 presence; pin IDs must be persisted."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

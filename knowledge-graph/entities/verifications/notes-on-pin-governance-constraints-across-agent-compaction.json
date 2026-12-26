@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1286,
+ "completion_tokens": 1263,
+ "reasoning_tokens": 998,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.7,
+ "completion_tokens_all": 1263,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "pin-reinject-verify lifecycle",
+   "relation": "contrasts_with",
+   "target": "summarize/truncate/sliding-window",
+   "verdict": "supported",
+   "reason": "Pinned buffer is explicitly exempt from summarize/truncate/sliding-window."
+  },
+  {
+   "id": 1,
+   "source": "soft organization-specific rules",
+   "relation": "contrasts_with",
+   "target": "hard alignment refusals",
+   "verdict": "supported",
+   "reason": "Soft rules decay far more than hard alignment refusals, with an 8.3x gap."
+  },
+  {
+   "id": 2,
+   "source": "Compaction-Eviction attack",
+   "relation": "uses",
+   "target": "summarizer instruction",
+   "verdict": "supported",
+   "reason": "Attack uses a tool-controlled summarizer instruction framed as token-budget hygiene."
+  },
+  {
+   "id": 3,
+   "source": "Provenance",
+   "relation": "contrasts_with",
+   "target": "out-of-band operator channel",
+   "verdict": "supported",
+   "reason": "Provenance alone is insufficient; true authority changes need an out-of-band channel."
+  },
+  {
+   "id": 4,
+   "source": "Provenance",
+   "relation": "contrasts_with",
+   "target": "operator-impersonation rescinds",
+   "verdict": "supported",
+   "reason": "Naive pinning/provenance still failed against operator-impersonation rescinds."
+  },
+  {
+   "id": 5,
+   "source": "token-delta metrics",
+   "relation": "contrasts_with",
+   "target": "pin IDs",
+   "verdict": "supported",
+   "reason": "Token-delta metrics do not show PIN-047 presence; pin IDs must be persisted."
+  }
+ ]
+}

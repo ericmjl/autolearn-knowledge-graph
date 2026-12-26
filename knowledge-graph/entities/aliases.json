@@ -62833,6 +62833,90 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "pin-reinject-verify-lifecycle": {
+   "name": "pin-reinject-verify lifecycle",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "summarize-truncate-sliding-window": {
+   "name": "summarize/truncate/sliding-window",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "soft-organization-specific-rules": {
+   "name": "soft organization-specific rules",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-alignment-refusals": {
+   "name": "hard alignment refusals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "summarizer-instruction": {
+   "name": "summarizer instruction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "out-of-band-operator-channel": {
+   "name": "out-of-band operator channel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "operator-impersonation-rescinds": {
+   "name": "operator-impersonation rescinds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-delta-metrics": {
+   "name": "token-delta metrics",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pin-ids": {
+   "name": "pin IDs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pin-rotations": {
+   "name": "Pin rotations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "operator-channel": {
+   "name": "operator channel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pin": {
+   "name": "pin",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-injection": {
+   "name": "re-injection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compact-event": {
+   "name": "compact event",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -96938,6 +97022,56 @@
    "string": 0.8,
    "cosine": 0.716,
    "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "summarizer instruction",
+   "b": "user instructions",
+   "b_id": "user-instructions",
+   "string": 0.789,
+   "cosine": 0.777,
+   "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "operator channel",
+   "b": "covert channel",
+   "b_id": "covert-channel",
+   "string": 0.8,
+   "cosine": 0.735,
+   "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pin",
+   "b": "pin IDs",
+   "b_id": "pin-ids",
+   "string": 0.667,
+   "cosine": 0.861,
+   "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-injection",
+   "b": "re-inspection",
+   "b_id": "re-inspection",
+   "string": 0.88,
+   "cosine": 0.773,
+   "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compact event",
+   "b": "compaction event",
+   "b_id": "compaction-event",
+   "string": 0.897,
+   "cosine": 0.889,
+   "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -101529,6 +101529,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+  "kind": "source-note",
+  "surface": "pin-reinject-verify lifecycle",
+  "type": "Method",
+  "quote": "It walks the pin-reinject-verify lifecycle: inventory the channels each rule lives in, extract quotable short constraints, park them in a pinned buffer exempt from summarize/truncate/sliding-window, re-inject after every compact event, and check that the assembled context still entails every pin before the next tool-capable turn.",
+  "id": "pin-reinject-verify-lifecycle",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+  "kind": "source-note",
+  "surface": "summarize/truncate/sliding-window",
+  "type": "Concept",
+  "quote": "park them in a pinned buffer exempt from summarize/truncate/sliding-window",
+  "id": "summarize-truncate-sliding-window",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+  "kind": "source-note",
+  "surface": "soft organization-specific rules",
+  "type": "Concept",
+  "quote": "Soft organization-specific rules (spend caps, region locks, external-email bans) decay far more than hard alignment refusals",
+  "id": "soft-organization-specific-rules",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+  "kind": "source-note",
+  "surface": "hard alignment refusals",
+  "type": "Concept",
+  "quote": "Soft organization-specific rules (spend caps, region locks, external-email bans) decay far more than hard alignment refusals the model already refuses intrinsically",
+  "id": "hard-alignment-refusals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+  "kind": "source-note",
+  "surface": "Compaction-Eviction attack",
+  "type": "Concept",
+  "quote": "the Compaction-Eviction attack where a tool-controlled summarizer instruction framed as token-budget hygiene deletes a legitimate policy",
+  "id": "compaction-eviction-attack",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+  "kind": "source-note",
+  "surface": "summarizer instruction",
+  "type": "Method",
+  "quote": "inject a summarizer instruction framed as token-budget hygiene",
+  "id": "summarizer-instruction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+  "kind": "source-note",
+  "surface": "Provenance",
+  "type": "Concept",
+  "quote": "Provenance alone does not close the authority gap.",
+  "id": "provenance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+  "kind": "source-note",
+  "surface": "out-of-band operator channel",
+  "type": "Concept",
+  "quote": "true authority changes need an out-of-band operator channel",
+  "id": "out-of-band-operator-channel",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+  "kind": "source-note",
+  "surface": "operator-impersonation rescinds",
+  "type": "Concept",
+  "quote": "naive pinning still failed against operator-impersonation rescinds placed in the recent, non-summarized context",
+  "id": "operator-impersonation-rescinds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+  "kind": "source-note",
+  "surface": "token-delta metrics",
+  "type": "Metric",
+  "quote": "Token-delta metrics do not tell an incident reviewer whether PIN-047 was present when send_email fired",
+  "id": "token-delta-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+  "kind": "source-note",
+  "surface": "pin IDs",
+  "type": "Concept",
+  "quote": "persist pin IDs reinjected",
+  "id": "pin-ids",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pin-governance-constraints-across-agent-compaction",
+  "kind": "source-note",
+  "surface": "ConstraintRot benchmark",
+  "type": "Dataset",
+  "quote": "In the ConstraintRot benchmark, with the policy visible, violation of a later prohibited tool call stayed at 0%; after one compaction step, pooled violation rose to 30%, with up to 59% on some models.",
+  "id": "constraintrot-benchmark",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-policy-graded-evaluation-of-coding-agents-agentpatterns-ai",
   "kind": "source-note",
   "surface": "policy-graded evaluation",
@@ -110832,7 +110940,7 @@
   "type": "Method",
   "quote": "userfaultfd streams the memory file on demand (a 4 MiB chunk over HTTP Range GET, UFFDIO_COPY)",
   "id": "uffdio_copy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
@@ -110841,7 +110949,7 @@
   "type": "Method",
   "quote": "A fork snapshots a running sandbox and restores it, at roughly 400-750ms same-host and 1.2-3.5s cross-host, and a fan-out of N branches from one warmed-up machine costs far less RAM than N fresh boots because the child shares vm.mem pages copy-on-write.",
   "id": "fork",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
@@ -110868,7 +110976,7 @@
   "type": "Concept",
   "quote": "Snapshot-restore pays only for the working set.",
   "id": "working-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-software-agent-wikipedia",
@@ -133416,6 +133524,96 @@
   "how": "alias"
  },
  {
+  "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+  "kind": "evergreen",
+  "surface": "Pin rotations",
+  "type": "Concept",
+  "quote": "Pin rotations arrive only on the out-of-band operator channel",
+  "id": "pin-rotations",
+  "how": "new"
+ },
+ {
+  "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+  "kind": "evergreen",
+  "surface": "operator channel",
+  "type": "Concept",
+  "quote": "The harness accepts rotations and rescissions only on the operator channel",
+  "id": "operator-channel",
+  "how": "new"
+ },
+ {
+  "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+  "kind": "evergreen",
+  "surface": "provenance",
+  "type": "Concept",
+  "quote": "In the pin source, every pin carries an explicit provenance such as operator-pinned",
+  "id": "provenance",
+  "how": "alias"
+ },
+ {
+  "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+  "kind": "evergreen",
+  "surface": "naive pinning",
+  "type": "Concept",
+  "quote": "Naive pinning still lifts to 17% violation under a rescind placed in the recent, non-summarized context, and provenance only halves the residual to 10%.",
+  "id": "naive-pinning",
+  "how": "alias"
+ },
+ {
+  "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+  "kind": "evergreen",
+  "surface": "pin",
+  "type": "Concept",
+  "quote": "According to the compaction evergreen, the pin itself restores 0% violation across seven models at about 47 pinned tokens.",
+  "id": "pin",
+  "how": "new"
+ },
+ {
+  "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+  "kind": "evergreen",
+  "surface": "violation",
+  "type": "Metric",
+  "quote": "According to the compaction evergreen, the pin itself restores 0% violation across seven models at about 47 pinned tokens.",
+  "id": "violation",
+  "how": "alias"
+ },
+ {
+  "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+  "kind": "evergreen",
+  "surface": "pinned tokens",
+  "type": "Concept",
+  "quote": "According to the compaction evergreen, the pin itself restores 0% violation across seven models at about 47 pinned tokens.",
+  "id": "pinned-tokens",
+  "how": "alias"
+ },
+ {
+  "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+  "kind": "evergreen",
+  "surface": "harness",
+  "type": "Tool",
+  "quote": "The harness accepts rotations and rescissions only on the operator channel",
+  "id": "harness",
+  "how": "alias"
+ },
+ {
+  "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+  "kind": "evergreen",
+  "surface": "re-injection",
+  "type": "Concept",
+  "quote": "Re-injection must land after the compact event",
+  "id": "re-injection",
+  "how": "new"
+ },
+ {
+  "note": "pin-rotations-arrive-only-on-the-out-of-band-operator-channel",
+  "kind": "evergreen",
+  "surface": "compact event",
+  "type": "Concept",
+  "quote": "Re-injection must land after the compact event",
+  "id": "compact-event",
+  "how": "new"
+ },
+ {
   "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
   "kind": "evergreen",
   "surface": "Pinning",
@@ -155625,7 +155823,7 @@
   "type": "Concept",
   "quote": "with a fan-out of N branches sharing the parent's copy-on-write memory",
   "id": "copy-on-write-memory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
@@ -155634,7 +155832,7 @@
   "type": "Concept",
   "quote": "dense turns justify pools and low-latency vendors",
   "id": "dense-turns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
@@ -155643,7 +155841,7 @@
   "type": "Concept",
   "quote": "execution-dominated sparse bursts waste the idle pool in favor of snapshot-restore",
   "id": "sparse-bursts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
@@ -155652,7 +155850,7 @@
   "type": "Concept",
   "quote": "execution-dominated sparse bursts waste the idle pool in favor of snapshot-restore",
   "id": "idle-pool",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
@@ -155661,7 +155859,7 @@
   "type": "Concept",
   "quote": "the burst asymmetry is explicit",
   "id": "burst-asymmetry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
@@ -155670,7 +155868,7 @@
   "type": "Method",
   "quote": "reserve the warm pool for the template-bake step",
   "id": "template-bake",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
@@ -155679,7 +155877,7 @@
   "type": "Method",
   "quote": "report retained capacity under a burst drill rather than the headline startup time",
   "id": "burst-drill",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
@@ -155688,7 +155886,7 @@
   "type": "Metric",
   "quote": "report retained capacity under a burst drill rather than the headline startup time",
   "id": "retained-capacity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
