@@ -4920,6 +4920,13 @@
   "publication": "arXiv",
   "date": "2025-03-19"
  },
+ "trajectory-evaluation-for-tool-using-ai-agents": {
+  "title": "Trajectory Evaluation for Tool-Using AI Agents",
+  "url": "https://stanleycyang.com/writing/trajectory-evaluation-tool-using-agents",
+  "authors": "Stanley Yang",
+  "publication": "Stanley Yang",
+  "date": "2026-07-18"
+ },
  "trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in": {
   "title": "Trajectory Guard -- A Lightweight, Sequence-Aware Model for Real-Time Anomaly Detection in Agentic AI",
   "url": "https://arxiv.org/abs/2601.00516",
