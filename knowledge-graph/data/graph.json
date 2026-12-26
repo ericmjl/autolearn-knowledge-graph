@@ -44241,6 +44241,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event.md"
+    },
+    {
+      "id": "raw-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+      "type": "RawArticle",
+      "label": "GitHub - sean-mas/llm-judge-reliability: Three LLM judges measured against human expert labels on FaithBench. Chance correction removes about 34 points of the agreement the field reports, all three land below a rule that flags every summary unread, and across a 40.6-point band of release thresholds every judge ships what the human labels would block.",
+      "title": "GitHub - sean-mas/llm-judge-reliability: Three LLM judges measured against human expert labels on FaithBench. Chance correction removes about 34 points of the agreement the field reports, all three land below a rule that flags every summary unread, and across a 40.6-point band of release thresholds every judge ships what the human labels would block.",
+      "url": "https://github.com/sean-mas/llm-judge-reliability",
+      "hash_sha256": "80fcafe50e841660",
+      "fetched_at": "2026-12-26T03:01:54Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert.md",
+      "created_at": "2026-12-26T03:12:56Z"
+    },
+    {
+      "id": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - sean-mas/llm-judge-reliability: Three LLM judges measured against human expert labels on FaithBench. Chance correction removes about 34 points of the agreement the field reports, all three land below a rule that flags every summary unread, and across a 40.6-point band of release thresholds every judge ships what the human labels would block.",
+      "title": "Notes on: GitHub - sean-mas/llm-judge-reliability: Three LLM judges measured against human expert labels on FaithBench. Chance correction removes about 34 points of the agreement the field reports, all three land below a rule that flags every summary unread, and across a 40.6-point band of release thresholds every judge ships what the human labels would block.",
+      "raw": "github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+      "url": "https://github.com/sean-mas/llm-judge-reliability",
+      "created_at": "2026-12-26T03:02:39Z",
+      "updated_at": "2026-12-26T03:02:39Z",
+      "path": "source-notes/notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert.md"
+    },
+    {
+      "id": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+      "type": "EvergreenNote",
+      "label": "A release threshold cannot rescue an LLM judge that misses most unfaithful items",
+      "title": "A release threshold cannot rescue an LLM judge that misses most unfaithful items",
+      "slug": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+      "inputs": [
+        "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+        "judge-reliability-not-raw-agreement-sets-the-release-bar"
+      ],
+      "provenance_urls": [
+        "https://github.com/sean-mas/llm-judge-reliability",
+        "https://genalphai.com/llm-as-judge-reliability-the-cohens-kappa-every-production-eval-needs/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-26T03:08:53Z",
+      "updated_at": "2026-12-26T03:08:53Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items.md"
     }
   ],
   "edges": [
@@ -67704,6 +67753,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -69137,6 +69235,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-salehsquared-autocontext",
       "target": "raw-github-salehsquared-autocontext"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+      "target": "raw-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert"
     },
     {
       "type": "SUMMARIZES",
@@ -72367,6 +72470,16 @@
       "type": "SYNTHESIZES",
       "source": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
       "target": "capability-evals-climb-regression-suites-hold-the-line"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+      "target": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+      "target": "judge-reliability-not-raw-agreement-sets-the-release-bar"
     },
     {
       "type": "SYNTHESIZES",
@@ -81823,50 +81936,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
-      "target": "tool-calls",
+      "source": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+      "target": "output-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
-      "target": "guardrails",
+      "source": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+      "target": "judge-reliability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
-      "target": "loop-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
-      "target": "tool-selection",
+      "source": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+      "target": "judge-reliability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
