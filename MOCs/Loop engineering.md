@@ -425,6 +425,7 @@
 - [[looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace|Looped reasoning needs a named inspection protocol, not a readable trace]]
 - [[hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event|Hardcoded spend guardrails turn loop convergence into an observable terminal event]]
 - [[durable-completion-records-let-append-only-delegation-chains-survive-partial-failure|Durable completion records let append-only delegation chains survive partial failure]]
+- [[the-necessity-success-gap-is-an-actionable-signal|The necessity-success gap is an actionable signal]]
 
 ## Open questions
 

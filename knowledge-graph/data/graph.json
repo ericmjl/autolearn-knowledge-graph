@@ -44389,6 +44389,75 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains.md"
+    },
+    {
+      "id": "trajectory-evaluation",
+      "type": "Concept",
+      "label": "Trajectory Evaluation",
+      "created_at": "2026-12-26T06:12:54.690657Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+        "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+        "notes-on-how-cresta-grades-its-ai-agent-evaluators",
+        "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+        "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+        "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+        "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
+        "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs"
+      ]
+    },
+    {
+      "id": "raw-trajectory-evaluation-for-tool-using-ai-agents",
+      "type": "RawArticle",
+      "label": "Trajectory Evaluation for Tool-Using AI Agents",
+      "title": "Trajectory Evaluation for Tool-Using AI Agents",
+      "url": "https://stanleycyang.com/writing/trajectory-evaluation-tool-using-agents",
+      "hash_sha256": "241800c1c510521e",
+      "fetched_at": "2026-12-26T06:02:11Z",
+      "fetch_status": "ok",
+      "domain": "stanleycyang.com",
+      "path": "raw/trajectory-evaluation-for-tool-using-ai-agents.md",
+      "created_at": "2026-12-26T06:12:54Z"
+    },
+    {
+      "id": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "type": "SourceNote",
+      "label": "Notes on: Trajectory Evaluation for Tool-Using AI Agents",
+      "title": "Notes on: Trajectory Evaluation for Tool-Using AI Agents",
+      "raw": "trajectory-evaluation-for-tool-using-ai-agents",
+      "url": "https://stanleycyang.com/writing/trajectory-evaluation-tool-using-agents",
+      "created_at": "2026-12-26T06:02:42Z",
+      "updated_at": "2026-12-26T06:02:42Z",
+      "path": "source-notes/notes-on-trajectory-evaluation-for-tool-using-ai-agents.md"
+    },
+    {
+      "id": "the-necessity-success-gap-is-an-actionable-signal",
+      "type": "EvergreenNote",
+      "label": "The necessity-success gap is an actionable signal",
+      "title": "The necessity-success gap is an actionable signal",
+      "slug": "the-necessity-success-gap-is-an-actionable-signal",
+      "inputs": [
+        "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+        "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+        "production-trajectory-evaluation-stacks-deterministic-and-llm-judges"
+      ],
+      "provenance_urls": [
+        "https://stanleycyang.com/writing/trajectory-evaluation-tool-using-agents",
+        "https://arxiv.org/html/2510.19205",
+        "https://cresta.com/blog/how-cresta-grades-its-agents-evaluators-in-an-llm-world",
+        "https://arxiv.org/html/2512.20798v1",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-26T06:09:19Z",
+      "updated_at": "2026-12-26T06:09:19Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/the-necessity-success-gap-is-an-actionable-signal.md"
     }
   ],
   "edges": [
@@ -67922,6 +67991,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+      "target": "public-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -71435,6 +71511,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-training-agents-to-self-report-misbehavior",
       "target": "raw-training-agents-to-self-report-misbehavior"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "target": "raw-trajectory-evaluation-for-tool-using-ai-agents"
     },
     {
       "type": "SUMMARIZES",
@@ -81176,6 +81257,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "the-necessity-success-gap-is-an-actionable-signal",
+      "target": "notes-on-trajectory-evaluation-for-tool-using-ai-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "the-necessity-success-gap-is-an-actionable-signal",
+      "target": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "the-necessity-success-gap-is-an-actionable-signal",
+      "target": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "the-shape-of-the-run-detects-regressions-before-any-judge-can",
       "target": "notes-on-detecting-quality-regressions"
     },
@@ -82086,8 +82182,92 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
-      "target": "public-eval",
+      "source": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-cresta-grades-its-ai-agent-evaluators",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+      "target": "trajectory-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
