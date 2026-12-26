@@ -3758,6 +3758,13 @@
   "publication": "Metix AI",
   "date": "2026-06-02"
  },
+ "pin-governance-constraints-across-agent-compaction": {
+  "title": "Pin Governance Constraints Across Agent Compaction",
+  "url": "https://makeyouragent.ai/blog/pin-product-agent-governance-constraints-compaction",
+  "authors": "",
+  "publication": "Make Your Agent",
+  "date": "2026-11-19"
+ },
  "policy-graded-evaluation-of-coding-agents-agentpatterns-ai": {
   "title": "Policy-Graded Evaluation of Coding Agents — AgentPatterns.ai",
   "url": "https://agentpatterns.ai/verification/policy-graded-agent-evaluation/",
