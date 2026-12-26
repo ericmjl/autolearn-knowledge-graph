@@ -436,6 +436,7 @@
 - [[adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model|Adaptive parallel reasoning hands the branch-and-join decision to the model]]
 - [[replay-scales-by-recording-nondeterminism-and-causal-order|Replay scales by recording nondeterminism and causal order]]
 - [[warm-pools-hand-cold-starts-back-at-the-burst-peak|Warm pools hand cold starts back at the burst peak]]
+- [[windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying|Windowed drift monitoring is the fence that catches a frozen eval set lying]]
 
 ## Open questions
 

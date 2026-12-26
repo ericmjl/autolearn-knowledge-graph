@@ -45305,6 +45305,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta.md"
+    },
+    {
+      "id": "raw-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+      "type": "RawArticle",
+      "label": "GitHub - sonal0212/model-governance-gate: Model/prompt registry with evaluation gates, four-eyes approval, drift monitoring (PSI/KS), rollback and a tamper-evident audit trail.",
+      "title": "GitHub - sonal0212/model-governance-gate: Model/prompt registry with evaluation gates, four-eyes approval, drift monitoring (PSI/KS), rollback and a tamper-evident audit trail.",
+      "url": "https://github.com/sonal0212/model-governance-gate",
+      "hash_sha256": "32b0febeea794b22",
+      "fetched_at": "2026-12-26T23:01:39Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four.md",
+      "created_at": "2026-12-26T23:13:19Z"
+    },
+    {
+      "id": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - sonal0212/model-governance-gate: Model/prompt registry with evaluation gates, four-eyes approval, drift monitoring (PSI/KS), rollback and a tamper-evident audit trail.",
+      "title": "Notes on: GitHub - sonal0212/model-governance-gate: Model/prompt registry with evaluation gates, four-eyes approval, drift monitoring (PSI/KS), rollback and a tamper-evident audit trail.",
+      "raw": "github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+      "url": "https://github.com/sonal0212/model-governance-gate",
+      "created_at": "2026-12-26T23:02:00Z",
+      "updated_at": "2026-12-26T23:02:00Z",
+      "path": "source-notes/notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four.md"
+    },
+    {
+      "id": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+      "type": "EvergreenNote",
+      "label": "Windowed drift monitoring is the fence that catches a frozen eval set lying",
+      "title": "Windowed drift monitoring is the fence that catches a frozen eval set lying",
+      "slug": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+      "inputs": [
+        "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+        "a-golden-set-detached-from-live-traffic-becomes-a-green-lie"
+      ],
+      "provenance_urls": [
+        "https://github.com/sonal0212/model-governance-gate",
+        "https://tianpan.co/blog/2026/04/19/eval-set-decay-benchmark-drift",
+        "https://openrouter.ai/blog/tutorials/building-a-golden-eval-dataset-from-production-traffic/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-26T23:09:56Z",
+      "updated_at": "2026-12-26T23:09:56Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying.md"
     }
   ],
   "edges": [
@@ -69195,6 +69243,125 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-coding-is-a-trap-lars-faye",
+      "target": "agent-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+      "target": "agent-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-an-architecture-for-auditing-agent-delegation-and-interactions",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
+      "target": "agent-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
+      "target": "agent-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-engineering-for-verifiable",
+      "target": "agent-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-sentinelagent-graph-based-anomaly-detection-in-llm-based-multi-agent-systems",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+      "target": "lethal-trifecta",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+      "target": "tool-invocations",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+      "target": "agent-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -70678,6 +70845,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
       "target": "raw-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+      "target": "raw-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four"
     },
     {
       "type": "SUMMARIZES",
@@ -83535,6 +83707,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+      "target": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+      "target": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
       "target": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold"
     },
@@ -83624,120 +83806,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agentic-coding-is-a-trap-lars-faye",
-      "target": "agent-output",
+      "source": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+      "target": "p95-latency",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
-      "target": "agent-output",
+      "source": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
-      "target": "tool-invocations",
+      "source": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+      "target": "p95-latency",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
-      "target": "agent-cannot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-an-architecture-for-auditing-agent-delegation-and-interactions",
-      "target": "tool-invocations",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
-      "target": "agent-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
-      "target": "tool-invocations",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-don-t-accept-an-agent-s-numbers-and-citations-as-is-a-verification-gate-built-on-a",
-      "target": "agent-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-engineering-for-verifiable",
-      "target": "agent-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent",
-      "target": "tool-invocations",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-sentinelagent-graph-based-anomaly-detection-in-llm-based-multi-agent-systems",
-      "target": "tool-invocations",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message",
-      "target": "tool-invocations",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
-      "target": "tool-invocations",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
-      "target": "lethal-trifecta",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta",
-      "target": "agent-cannot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
-      "target": "tool-invocations",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
-      "target": "agent-output",
+      "source": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+      "target": "frozen-eval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
