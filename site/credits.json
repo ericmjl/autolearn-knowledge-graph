@@ -4395,6 +4395,13 @@
   "publication": "Stingrai Inc.",
   "date": "2026-10-16"
  },
+ "snapshot-restore-vs-warm-pools-for-cold-starts": {
+  "title": "Snapshot-Restore vs Warm Pools for Cold Starts",
+  "url": "https://www.pandastack.ai/blog/snapshot-restore-vs-warm-pools/",
+  "authors": "Ajay Kumar",
+  "publication": "PandaStack",
+  "date": "2026-07-09"
+ },
  "software-agent-wikipedia": {
   "title": "Software agent (Wikipedia)",
   "url": "https://en.wikipedia.org/wiki/Software_agent",
