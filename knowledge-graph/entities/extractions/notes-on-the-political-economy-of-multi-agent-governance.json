@@ -1,0 +1,129 @@
+{
+ "note": "notes-on-the-political-economy-of-multi-agent-governance",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8f79e3da4e796dff",
+ "extracted_at": "2026-12-26T16:22:52-05:00",
+ "prompt_tokens": 1574,
+ "completion_tokens": 7099,
+ "reasoning_tokens": 5931,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 554.2,
+ "completion_tokens_all": 19099,
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic reports collective failures in internal multi-agent systems: tragedy of the commons, rule accumulation, coordination failures, information cascades, and free riding."
+  },
+  {
+   "name": "tragedy of the commons",
+   "type": "Concept",
+   "quote": "Anthropic reports collective failures in internal multi-agent systems: tragedy of the commons, rule accumulation, coordination failures, information cascades, and free riding."
+  },
+  {
+   "name": "rule accumulation",
+   "type": "Concept",
+   "quote": "Anthropic reports collective failures in internal multi-agent systems: tragedy of the commons, rule accumulation, coordination failures, information cascades, and free riding."
+  },
+  {
+   "name": "first-claim conventions",
+   "type": "Method",
+   "quote": "targeted, prescriptive institutional interventions (first-claim conventions, assigned owners, alphabetical tie-breaks, sequential wake-up, rule caps) work far better than incentive-based fixes like money or peer sanctions, which fell flat."
+  },
+  {
+   "name": "incentive-based fixes",
+   "type": "Method",
+   "quote": "targeted, prescriptive institutional interventions (first-claim conventions, assigned owners, alphabetical tie-breaks, sequential wake-up, rule caps) work far better than incentive-based fixes like money or peer sanctions, which fell flat."
+  },
+  {
+   "name": "assigned owners",
+   "type": "Method",
+   "quote": "Assigned owners give first-turn single completion but fail when the owner is offline."
+  },
+  {
+   "name": "Alphabetical tie-break",
+   "type": "Method",
+   "quote": "Alphabetical tie-break works at first but collapses with an uninformed newcomer."
+  },
+  {
+   "name": "sequential wake-up",
+   "type": "Method",
+   "quote": "Sequential wake-up prevents double-completion without parallelism."
+  },
+  {
+   "name": "Sonnet 5.5",
+   "type": "Tool",
+   "quote": "Sonnet 5.5 completed 20% of requests exactly once (Opus 5.5: 87%); the most common failure was completing a request twice or more (69%)."
+  },
+  {
+   "name": "Haiku 5.5",
+   "type": "Tool",
+   "quote": "Haiku 5.5 completed only 38% exactly once and 58% more than once."
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "In external Claude Code sessions with subagents, Claude introduced a new rule in more than 1 in 5 sessions but only deleted a rule in roughly 1 in 100"
+  },
+  {
+   "name": "exactly once",
+   "type": "Metric",
+   "quote": "Sonnet 5.5 completed 20% of requests exactly once (Opus 5.5: 87%)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "first-claim conventions",
+   "relation": "improves_on",
+   "target": "incentive-based fixes",
+   "quote": "targeted, prescriptive institutional interventions (first-claim conventions, assigned owners, alphabetical tie-breaks, sequential wake-up, rule caps) work far better than incentive-based fixes like money or peer sanctions, which fell flat.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says first-claim conventions work far better than incentive-based fixes."
+  },
+  {
+   "source": "assigned owners",
+   "relation": "improves_on",
+   "target": "incentive-based fixes",
+   "quote": "targeted, prescriptive institutional interventions (first-claim conventions, assigned owners, alphabetical tie-breaks, sequential wake-up, rule caps) work far better than incentive-based fixes like money or peer sanctions, which fell flat.",
+   "verifier": "supported",
+   "verifier_reason": "Quote groups assigned owners among interventions outperforming incentive-based fixes."
+  },
+  {
+   "source": "Sonnet 5.5",
+   "relation": "measured_by",
+   "target": "exactly once",
+   "quote": "Sonnet 5.5 completed 20% of requests exactly once (Opus 5.5: 87%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Sonnet 5.5 completion rate exactly once."
+  },
+  {
+   "source": "Haiku 5.5",
+   "relation": "measured_by",
+   "target": "exactly once",
+   "quote": "Haiku 5.5 completed only 38% exactly once and 58% more than once.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Haiku 5.5 completion rate exactly once."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Sonnet 5.5",
+   "relation": "uses",
+   "target": "sequential wake-up",
+   "quote": "Sequential wake-up prevents double-completion without parallelism. Waking assistants one at a time with each one seeing what prior assistants did eliminated duplicate completions; Sonnet 5.5 left 8% of requests undone.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions sequential wake-up and Sonnet 5.5 but does not say Sonnet 5.5 uses it."
+  }
+ ]
+}

@@ -26907,7 +26907,7 @@
   "type": "Method",
   "quote": "Evidence-cited rubrics turn long-form judge reliability from a number into an auditable, trust-linked practice.",
   "id": "evidence-cited-rubrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
@@ -26916,7 +26916,7 @@
   "type": "Concept",
   "quote": "Evidence-cited rubrics turn long-form judge reliability from a number into an auditable, trust-linked practice.",
   "id": "long-form-judge-reliability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
@@ -26997,7 +26997,7 @@
   "type": "Method",
   "quote": "Huynh et al. report that representative examples improve human-autorater consistency while excessive complexity reduces it",
   "id": "representative-examples",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
@@ -27006,7 +27006,7 @@
   "type": "Concept",
   "quote": "Huynh et al. report that representative examples improve human-autorater consistency while excessive complexity reduces it",
   "id": "excessive-complexity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
@@ -72663,7 +72663,7 @@
   "type": "Concept",
   "quote": "distinguishing rubrics from holistic scalar reward models",
   "id": "holistic-scalar-reward-models",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
@@ -72681,7 +72681,7 @@
   "type": "Method",
   "quote": "DeCE (Yu et al., 2025) splits evaluation into orthogonal precision and recall workflows",
   "id": "dece",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
@@ -72708,7 +72708,7 @@
   "type": "Tool",
   "quote": "Sage (Feng et al., 2025b) documents criterion drift across answer combinations",
   "id": "sage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
@@ -72717,7 +72717,7 @@
   "type": "Method",
   "quote": "propose a reliable-to-expressive curriculum that progressively exposes judges to diverse rubric formulations",
   "id": "reliable-to-expressive-curriculum",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
@@ -72726,7 +72726,7 @@
   "type": "Concept",
   "quote": "Amin et al. (2026) propose a six-dimensional reliability protocol",
   "id": "six-dimensional-reliability-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
@@ -72735,7 +72735,7 @@
   "type": "Person",
   "quote": "RULERS (Hong et al., 2026) compiles criteria",
   "id": "hong-et-al.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
@@ -72744,7 +72744,7 @@
   "type": "Person",
   "quote": "DeCE (Yu et al., 2025) splits evaluation",
   "id": "yu-et-al.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
@@ -72753,7 +72753,7 @@
   "type": "Method",
   "quote": "outperforms pointwise LLM scoring in expert alignment",
   "id": "pointwise-llm-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
@@ -117972,6 +117972,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-the-political-economy-of-multi-agent-governance",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic reports collective failures in internal multi-agent systems: tragedy of the commons, rule accumulation, coordination failures, information cascades, and free riding.",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-political-economy-of-multi-agent-governance",
+  "kind": "source-note",
+  "surface": "tragedy of the commons",
+  "type": "Concept",
+  "quote": "Anthropic reports collective failures in internal multi-agent systems: tragedy of the commons, rule accumulation, coordination failures, information cascades, and free riding.",
+  "id": "tragedy-of-the-commons",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-political-economy-of-multi-agent-governance",
+  "kind": "source-note",
+  "surface": "rule accumulation",
+  "type": "Concept",
+  "quote": "Anthropic reports collective failures in internal multi-agent systems: tragedy of the commons, rule accumulation, coordination failures, information cascades, and free riding.",
+  "id": "rule-accumulation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-political-economy-of-multi-agent-governance",
+  "kind": "source-note",
+  "surface": "first-claim conventions",
+  "type": "Method",
+  "quote": "targeted, prescriptive institutional interventions (first-claim conventions, assigned owners, alphabetical tie-breaks, sequential wake-up, rule caps) work far better than incentive-based fixes like money or peer sanctions, which fell flat.",
+  "id": "first-claim-conventions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-political-economy-of-multi-agent-governance",
+  "kind": "source-note",
+  "surface": "incentive-based fixes",
+  "type": "Method",
+  "quote": "targeted, prescriptive institutional interventions (first-claim conventions, assigned owners, alphabetical tie-breaks, sequential wake-up, rule caps) work far better than incentive-based fixes like money or peer sanctions, which fell flat.",
+  "id": "incentive-based-fixes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-political-economy-of-multi-agent-governance",
+  "kind": "source-note",
+  "surface": "assigned owners",
+  "type": "Method",
+  "quote": "Assigned owners give first-turn single completion but fail when the owner is offline.",
+  "id": "assigned-owners",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-political-economy-of-multi-agent-governance",
+  "kind": "source-note",
+  "surface": "Alphabetical tie-break",
+  "type": "Method",
+  "quote": "Alphabetical tie-break works at first but collapses with an uninformed newcomer.",
+  "id": "alphabetical-tie-break",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-political-economy-of-multi-agent-governance",
+  "kind": "source-note",
+  "surface": "sequential wake-up",
+  "type": "Method",
+  "quote": "Sequential wake-up prevents double-completion without parallelism.",
+  "id": "sequential-wake-up",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-political-economy-of-multi-agent-governance",
+  "kind": "source-note",
+  "surface": "Sonnet 5.5",
+  "type": "Tool",
+  "quote": "Sonnet 5.5 completed 20% of requests exactly once (Opus 5.5: 87%); the most common failure was completing a request twice or more (69%).",
+  "id": "sonnet-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-political-economy-of-multi-agent-governance",
+  "kind": "source-note",
+  "surface": "Haiku 5.5",
+  "type": "Tool",
+  "quote": "Haiku 5.5 completed only 38% exactly once and 58% more than once.",
+  "id": "haiku-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-political-economy-of-multi-agent-governance",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "In external Claude Code sessions with subagents, Claude introduced a new rule in more than 1 in 5 sessions but only deleted a rule in roughly 1 in 100",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-political-economy-of-multi-agent-governance",
+  "kind": "source-note",
+  "surface": "exactly once",
+  "type": "Metric",
+  "quote": "Sonnet 5.5 completed 20% of requests exactly once (Opus 5.5: 87%)",
+  "id": "exactly-once",
+  "how": "new"
+ },
+ {
   "note": "notes-on-the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
   "kind": "source-note",
   "surface": "RAG pipeline",
@@ -134656,6 +134764,87 @@
   "quote": "RET is a response-level detector in one reward-hacking environment",
   "id": "response-level-detector",
   "how": "alias"
+ },
+ {
+  "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+  "kind": "evergreen",
+  "surface": "duplicate completion",
+  "type": "Concept",
+  "quote": "Agents race to claim the same request, and duplicate completion is the failure mode, not capability.",
+  "id": "duplicate-completion",
+  "how": "new"
+ },
+ {
+  "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+  "kind": "evergreen",
+  "surface": "first-claim conventions",
+  "type": "Method",
+  "quote": "First-claim conventions (earliest claim wins) reached 100% exact-once for Sonnet 5.5",
+  "id": "first-claim-conventions",
+  "how": "alias"
+ },
+ {
+  "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+  "kind": "evergreen",
+  "surface": "assigned owners",
+  "type": "Method",
+  "quote": "Assigned owners landed 100% exact-once on the first turn",
+  "id": "assigned-owners",
+  "how": "alias"
+ },
+ {
+  "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+  "kind": "evergreen",
+  "surface": "alphabetical tie-breaks",
+  "type": "Method",
+  "quote": "Alphabetical tie-breaks reached 100% on the first turn and fell to 57% with an uninformed newcomer.",
+  "id": "alphabetical-tie-break",
+  "how": "alias"
+ },
+ {
+  "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+  "kind": "evergreen",
+  "surface": "sequential wake-up",
+  "type": "Method",
+  "quote": "Sequential wake-up (one assistant at a time, each seeing what prior assistants did) eliminated duplicate completions",
+  "id": "sequential-wake-up",
+  "how": "alias"
+ },
+ {
+  "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+  "kind": "evergreen",
+  "surface": "Sonnet 5.5",
+  "type": "Tool",
+  "quote": "First-claim conventions (earliest claim wins) reached 100% exact-once for Sonnet 5.5",
+  "id": "sonnet-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+  "kind": "evergreen",
+  "surface": "Haiku 5.5",
+  "type": "Tool",
+  "quote": "Sonnet 5.5 leveled off by the fourth and completed 85% exactly once, but Haiku 5.5 never stabilized and finished 58% more than once.",
+  "id": "haiku-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+  "kind": "evergreen",
+  "surface": "exact-once",
+  "type": "Metric",
+  "quote": "First-claim conventions (earliest claim wins) reached 100% exact-once for Sonnet 5.5",
+  "id": "exact-once",
+  "how": "new"
+ },
+ {
+  "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+  "kind": "evergreen",
+  "surface": "rule-creation-versus-retirement gap",
+  "type": "Concept",
+  "quote": "watch the rule-creation-versus-retirement gap as a first-class health metric",
+  "id": "rule-creation-versus-retirement-gap",
+  "how": "new"
  },
  {
   "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",

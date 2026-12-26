@@ -1,0 +1,124 @@
+{
+ "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dc626d86882af4f2",
+ "extracted_at": "2026-12-26T16:15:56-05:00",
+ "prompt_tokens": 1503,
+ "completion_tokens": 2818,
+ "reasoning_tokens": 1892,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 140.9,
+ "completion_tokens_all": 2818,
+ "entities": [
+  {
+   "name": "duplicate completion",
+   "type": "Concept",
+   "quote": "Agents race to claim the same request, and duplicate completion is the failure mode, not capability."
+  },
+  {
+   "name": "first-claim conventions",
+   "type": "Method",
+   "quote": "First-claim conventions (earliest claim wins) reached 100% exact-once for Sonnet 5.5"
+  },
+  {
+   "name": "assigned owners",
+   "type": "Method",
+   "quote": "Assigned owners landed 100% exact-once on the first turn"
+  },
+  {
+   "name": "alphabetical tie-breaks",
+   "type": "Method",
+   "quote": "Alphabetical tie-breaks reached 100% on the first turn and fell to 57% with an uninformed newcomer."
+  },
+  {
+   "name": "sequential wake-up",
+   "type": "Method",
+   "quote": "Sequential wake-up (one assistant at a time, each seeing what prior assistants did) eliminated duplicate completions"
+  },
+  {
+   "name": "Sonnet 5.5",
+   "type": "Tool",
+   "quote": "First-claim conventions (earliest claim wins) reached 100% exact-once for Sonnet 5.5"
+  },
+  {
+   "name": "Haiku 5.5",
+   "type": "Tool",
+   "quote": "Sonnet 5.5 leveled off by the fourth and completed 85% exactly once, but Haiku 5.5 never stabilized and finished 58% more than once."
+  },
+  {
+   "name": "exact-once",
+   "type": "Metric",
+   "quote": "First-claim conventions (earliest claim wins) reached 100% exact-once for Sonnet 5.5"
+  },
+  {
+   "name": "rule-creation-versus-retirement gap",
+   "type": "Concept",
+   "quote": "watch the rule-creation-versus-retirement gap as a first-class health metric"
+  }
+ ],
+ "relations": [
+  {
+   "source": "first-claim conventions",
+   "relation": "measured_by",
+   "target": "exact-once",
+   "quote": "First-claim conventions (earliest claim wins) reached 100% exact-once for Sonnet 5.5",
+   "verifier": "supported",
+   "verifier_reason": "Quote says first-claim conventions reached 100% exact-once."
+  },
+  {
+   "source": "assigned owners",
+   "relation": "measured_by",
+   "target": "exact-once",
+   "quote": "Assigned owners landed 100% exact-once on the first turn",
+   "verifier": "supported",
+   "verifier_reason": "Quote says assigned owners landed 100% exact-once."
+  },
+  {
+   "source": "sequential wake-up",
+   "relation": "improves_on",
+   "target": "duplicate completion",
+   "quote": "Sequential wake-up (one assistant at a time, each seeing what prior assistants did) eliminated duplicate completions",
+   "verifier": "supported",
+   "verifier_reason": "Quote says sequential wake-up eliminated duplicate completions."
+  },
+  {
+   "source": "Sonnet 5.5",
+   "relation": "contrasts_with",
+   "target": "Haiku 5.5",
+   "quote": "Sonnet 5.5 leveled off by the fourth and completed 85% exactly once, but Haiku 5.5 never stabilized and finished 58% more than once.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Sonnet 5.5 stabilization with Haiku 5.5."
+  },
+  {
+   "source": "Sonnet 5.5",
+   "relation": "measured_by",
+   "target": "exact-once",
+   "quote": "First-claim conventions (earliest claim wins) reached 100% exact-once for Sonnet 5.5",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes 100% exact-once to Sonnet 5.5."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "alphabetical tie-breaks",
+    "relation": "measured_by",
+    "target": "exact-once",
+    "quote": "Alphabetical tie-breaks reached 100% on the first turn and fell to 57% with an uninformed newcomer."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,54 @@
+{
+ "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1046,
+ "completion_tokens": 897,
+ "reasoning_tokens": 692,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 47.0,
+ "completion_tokens_all": 897,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "first-claim conventions",
+   "relation": "measured_by",
+   "target": "exact-once",
+   "verdict": "supported",
+   "reason": "Quote says first-claim conventions reached 100% exact-once."
+  },
+  {
+   "id": 1,
+   "source": "assigned owners",
+   "relation": "measured_by",
+   "target": "exact-once",
+   "verdict": "supported",
+   "reason": "Quote says assigned owners landed 100% exact-once."
+  },
+  {
+   "id": 2,
+   "source": "sequential wake-up",
+   "relation": "improves_on",
+   "target": "duplicate completion",
+   "verdict": "supported",
+   "reason": "Quote says sequential wake-up eliminated duplicate completions."
+  },
+  {
+   "id": 3,
+   "source": "Sonnet 5.5",
+   "relation": "contrasts_with",
+   "target": "Haiku 5.5",
+   "verdict": "supported",
+   "reason": "Quote contrasts Sonnet 5.5 stabilization with Haiku 5.5."
+  },
+  {
+   "id": 4,
+   "source": "Sonnet 5.5",
+   "relation": "measured_by",
+   "target": "exact-once",
+   "verdict": "supported",
+   "reason": "Quote attributes 100% exact-once to Sonnet 5.5."
+  }
+ ]
+}

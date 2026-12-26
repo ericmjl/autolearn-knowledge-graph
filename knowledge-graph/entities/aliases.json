@@ -62991,6 +62991,74 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "tragedy-of-the-commons": {
+   "name": "tragedy of the commons",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rule-accumulation": {
+   "name": "rule accumulation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "first-claim-conventions": {
+   "name": "first-claim conventions",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "incentive-based-fixes": {
+   "name": "incentive-based fixes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "assigned-owners": {
+   "name": "assigned owners",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alphabetical-tie-break": {
+   "name": "Alphabetical tie-break",
+   "type": "Method",
+   "aliases": [
+    "alphabetical tie-breaks"
+   ],
+   "status": "auto"
+  },
+  "sequential-wake-up": {
+   "name": "sequential wake-up",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exactly-once": {
+   "name": "exactly once",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "duplicate-completion": {
+   "name": "duplicate completion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-once": {
+   "name": "exact-once",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rule-creation-versus-retirement-gap": {
+   "name": "rule-creation-versus-retirement gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -97206,6 +97274,36 @@
    "string": 0.872,
    "cosine": 0.824,
    "note": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rule accumulation",
+   "b": "prompt accumulation",
+   "b_id": "prompt-accumulation",
+   "string": 0.778,
+   "cosine": 0.811,
+   "note": "notes-on-the-political-economy-of-multi-agent-governance",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sequential wake-up",
+   "b": "sequential tasks",
+   "b_id": "sequential-tasks",
+   "string": 0.788,
+   "cosine": 0.775,
+   "note": "notes-on-the-political-economy-of-multi-agent-governance",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "exact-once",
+   "b": "exactly once",
+   "b_id": "exactly-once",
+   "string": 0.909,
+   "cosine": 0.853,
+   "note": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

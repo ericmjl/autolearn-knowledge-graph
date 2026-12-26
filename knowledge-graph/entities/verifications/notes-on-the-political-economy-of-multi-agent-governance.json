@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-the-political-economy-of-multi-agent-governance",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1117,
+ "completion_tokens": 875,
+ "reasoning_tokens": 660,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.9,
+ "completion_tokens_all": 875,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "first-claim conventions",
+   "relation": "improves_on",
+   "target": "incentive-based fixes",
+   "verdict": "supported",
+   "reason": "Quote says first-claim conventions work far better than incentive-based fixes."
+  },
+  {
+   "id": 1,
+   "source": "assigned owners",
+   "relation": "improves_on",
+   "target": "incentive-based fixes",
+   "verdict": "supported",
+   "reason": "Quote groups assigned owners among interventions outperforming incentive-based fixes."
+  },
+  {
+   "id": 2,
+   "source": "Sonnet 5.5",
+   "relation": "measured_by",
+   "target": "exactly once",
+   "verdict": "supported",
+   "reason": "Quote reports Sonnet 5.5 completion rate exactly once."
+  },
+  {
+   "id": 3,
+   "source": "Haiku 5.5",
+   "relation": "measured_by",
+   "target": "exactly once",
+   "verdict": "supported",
+   "reason": "Quote reports Haiku 5.5 completion rate exactly once."
+  },
+  {
+   "id": 4,
+   "source": "Sonnet 5.5",
+   "relation": "uses",
+   "target": "sequential wake-up",
+   "verdict": "co_mention",
+   "reason": "Quote mentions sequential wake-up and Sonnet 5.5 but does not say Sonnet 5.5 uses it."
+  }
+ ]
+}
