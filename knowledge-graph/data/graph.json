@@ -44506,6 +44506,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/attention-collapse-is-the-intrinsic-signature-of-rag-poisoning.md"
+    },
+    {
+      "id": "raw-mlflow-open-source-ai-platform-for-agents-llms-models",
+      "type": "RawArticle",
+      "label": "MLflow \u2014 Open Source AI Platform for Agents, LLMs & Models",
+      "title": "MLflow \u2014 Open Source AI Platform for Agents, LLMs & Models",
+      "url": "https://mlflow.org/docs/latest/genai/eval-monitor/running-evaluation/traces/",
+      "hash_sha256": "80171a2a19626c35",
+      "fetched_at": "2026-12-26T08:01:53Z",
+      "fetch_status": "ok",
+      "domain": "mlflow.org",
+      "path": "raw/mlflow-open-source-ai-platform-for-agents-llms-models.md",
+      "created_at": "2026-12-26T08:13:12Z"
+    },
+    {
+      "id": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+      "type": "SourceNote",
+      "label": "Notes on: MLflow \u2014 Open Source AI Platform for Agents, LLMs & Models",
+      "title": "Notes on: MLflow \u2014 Open Source AI Platform for Agents, LLMs & Models",
+      "raw": "mlflow-open-source-ai-platform-for-agents-llms-models",
+      "url": "https://mlflow.org/docs/latest/genai/eval-monitor/running-evaluation/traces/",
+      "created_at": "2026-12-26T08:02:26Z",
+      "updated_at": "2026-12-26T08:02:26Z",
+      "path": "source-notes/notes-on-mlflow-open-source-ai-platform-for-agents-llms-models.md"
+    },
+    {
+      "id": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "type": "EvergreenNote",
+      "label": "Production trace evaluation catches step-level failures behind correct answers",
+      "title": "Production trace evaluation catches step-level failures behind correct answers",
+      "slug": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "inputs": [
+        "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+        "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs"
+      ],
+      "provenance_urls": [
+        "https://mlflow.org/docs/latest/genai/eval-monitor/running-evaluation/traces/",
+        "https://www.langchain.com/articles/llm-evaluation-framework",
+        "https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/faithfulness_evaluator/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-26T08:09:49Z",
+      "updated_at": "2026-12-26T08:09:49Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/production-trace-evaluation-catches-step-level-failures-behind-correct-answers.md"
     }
   ],
   "edges": [
@@ -68137,6 +68186,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+      "target": "rag-poisoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+      "target": "rag-poisoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -70460,6 +70530,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
       "target": "raw-mitigating-conversational-inertia-in-multi-turn-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+      "target": "raw-mlflow-open-source-ai-platform-for-agents-llms-models"
     },
     {
       "type": "SUMMARIZES",
@@ -79207,6 +79282,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "target": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "target": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
       "target": "notes-on-how-cresta-grades-its-ai-agent-evaluators"
     },
@@ -82336,22 +82421,50 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
-      "target": "rag-poisoning",
+      "source": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
-      "target": "retrieved-context",
+      "source": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+      "target": "offline-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
-      "target": "rag-poisoning",
+      "source": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "target": "evaluation-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

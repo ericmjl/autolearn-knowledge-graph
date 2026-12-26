@@ -373,6 +373,7 @@
 - [[notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert|GitHub - sean-mas/llm-judge-reliability: Three LLM judges measured against human expert labels on FaithBench. Chance correction removes about 34 points of the agreement the field reports, all three land below a rule that flags every summary unread, and across a 40.6-point band of release thresholds every judge ships what the human labels would block.]]
 - [[notes-on-benchmarking-the-benchmarks-fidian|Benchmarking the benchmarks | Fidian]]
 - [[notes-on-trajectory-evaluation-for-tool-using-ai-agents|Trajectory Evaluation for Tool-Using AI Agents]]
+- [[notes-on-mlflow-open-source-ai-platform-for-agents-llms-models|MLflow — Open Source AI Platform for Agents, LLMs & Models]]
 
 ## Notes
 
@@ -774,6 +775,7 @@
 - [[durable-completion-records-let-append-only-delegation-chains-survive-partial-failure|Durable completion records let append-only delegation chains survive partial failure]]
 - [[broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains|Broken verifiers inflate self-scored progress far beyond true gains]]
 - [[the-necessity-success-gap-is-an-actionable-signal|The necessity-success gap is an actionable signal]]
+- [[production-trace-evaluation-catches-step-level-failures-behind-correct-answers|Production trace evaluation catches step-level failures behind correct answers]]
 
 ## Open questions
 
