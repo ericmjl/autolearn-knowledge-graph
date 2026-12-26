@@ -44608,6 +44608,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain.md"
+    },
+    {
+      "id": "raw-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+      "type": "RawArticle",
+      "label": "Context Compaction Without Busting Your Prompt Cache \u2014 Mugesh Rao",
+      "title": "Context Compaction Without Busting Your Prompt Cache \u2014 Mugesh Rao",
+      "url": "https://mugeshrao.com/blogs/context-compaction-cache-busting-ai-agents",
+      "hash_sha256": "cadced0a498f06a4",
+      "fetched_at": "2026-12-26T10:02:06Z",
+      "fetch_status": "ok",
+      "domain": "mugeshrao.com",
+      "path": "raw/context-compaction-without-busting-your-prompt-cache-mugesh-rao.md",
+      "created_at": "2026-12-26T10:13:12Z"
+    },
+    {
+      "id": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+      "type": "SourceNote",
+      "label": "Notes on: Context Compaction Without Busting Your Prompt Cache \u2014 Mugesh Rao",
+      "title": "Notes on: Context Compaction Without Busting Your Prompt Cache \u2014 Mugesh Rao",
+      "raw": "context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+      "url": "https://mugeshrao.com/blogs/context-compaction-cache-busting-ai-agents",
+      "created_at": "2026-12-26T10:02:44Z",
+      "updated_at": "2026-12-26T10:02:44Z",
+      "path": "source-notes/notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao.md"
+    },
+    {
+      "id": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
+      "type": "EvergreenNote",
+      "label": "Watermarked epoch compaction re-enters hot after one cold prefill",
+      "title": "Watermarked epoch compaction re-enters hot after one cold prefill",
+      "slug": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
+      "inputs": [
+        "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+        "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding"
+      ],
+      "provenance_urls": [
+        "https://mugeshrao.com/blogs/context-compaction-cache-busting-ai-agents",
+        "https://madkangyu.github.io/prompt-caching-slides/",
+        "https://www.implicator.ai/anthropic-says-cache-misses-are-production-incidents-reveals-caching-shaped-claude-code/",
+        "https://dev.meta.ai/docs/tool-search",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "https://www.anthropic.com/research/advanced-tool-use",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2401.07339",
+        "https://developers.openai.com/api/docs/guides/tools-tool-search"
+      ],
+      "created_at": "2026-12-26T10:09:48Z",
+      "updated_at": "2026-12-26T10:09:48Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill.md"
     }
   ],
   "edges": [
@@ -68309,6 +68361,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -69217,6 +69290,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-context-compaction-the-agent-channel-nobody-guards",
       "target": "raw-context-compaction-the-agent-channel-nobody-guards"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+      "target": "raw-context-compaction-without-busting-your-prompt-cache-mugesh-rao"
     },
     {
       "type": "SUMMARIZES",
@@ -82370,6 +82448,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
+      "target": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
+      "target": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
       "target": "notes-on-ai-engineering-evals-regression-gates-in-ci"
     },
@@ -82538,22 +82626,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
-      "target": "long-context",
+      "source": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+      "target": "context-compaction",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
-      "target": "coding-agents",
+      "source": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+      "target": "tool-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
-      "target": "eval-set",
+      "source": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+      "target": "tool-definitions",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

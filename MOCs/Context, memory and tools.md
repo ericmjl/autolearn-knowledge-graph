@@ -78,6 +78,7 @@
 - [[notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape|Quantifying Frontier LLM Capabilities for Container Sandbox Escape]]
 - [[notes-on-monitoring-a-bedrock-pilot-in-production|Monitoring a Bedrock Pilot in Production]]
 - [[notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory|CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving]]
+- [[notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao|Context Compaction Without Busting Your Prompt Cache — Mugesh Rao]]
 
 ## Notes
 
@@ -140,6 +141,7 @@
 - [[agent-boundaries-break-w3c-tracing-unless-context-travels-inside-the-message|Agent boundaries break W3C tracing unless context travels inside the message]]
 - [[a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend|A shared ceiling leaks unless each sub-agent thread tracks its own spend]]
 - [[learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation|Learned compaction shifts the failure mode from the trigger to the continuation]]
+- [[watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill|Watermarked epoch compaction re-enters hot after one cold prefill]]
 
 ## Open questions
 

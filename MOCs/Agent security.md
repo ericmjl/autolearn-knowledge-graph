@@ -261,6 +261,7 @@
 - [[protect-governance-rules-as-state-the-compactor-cannot-read|Protect governance rules as state the compactor cannot read]]
 - [[reward-tampering-generalizes-from-visible-gaming-and-resists-supervision|Reward tampering generalizes from visible gaming and resists supervision]]
 - [[attention-collapse-is-the-intrinsic-signature-of-rag-poisoning|Attention collapse is the intrinsic signature of RAG poisoning]]
+- [[watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill|Watermarked epoch compaction re-enters hot after one cold prefill]]
 
 ## Open questions
 
