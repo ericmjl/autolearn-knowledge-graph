@@ -426,6 +426,7 @@
 - [[hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event|Hardcoded spend guardrails turn loop convergence into an observable terminal event]]
 - [[durable-completion-records-let-append-only-delegation-chains-survive-partial-failure|Durable completion records let append-only delegation chains survive partial failure]]
 - [[the-necessity-success-gap-is-an-actionable-signal|The necessity-success gap is an actionable signal]]
+- [[frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain|Frozen anchors plus rotating pools keep trend lines while slices refresh on the domain cadence]]
 
 ## Open questions
 

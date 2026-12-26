@@ -44555,6 +44555,59 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/production-trace-evaluation-catches-step-level-failures-behind-correct-answers.md"
+    },
+    {
+      "id": "raw-eval-set-refresh-saturation-drift-leakage-sourcex",
+      "type": "RawArticle",
+      "label": "Eval Set Refresh: Saturation, Drift, Leakage | SourceX",
+      "title": "Eval Set Refresh: Saturation, Drift, Leakage | SourceX",
+      "url": "https://sourcex.si/ai-data/evaluation/eval-set-refresh-cadence-saturation",
+      "hash_sha256": "9608a5fb2b6c24dc",
+      "fetched_at": "2026-12-26T09:02:24Z",
+      "fetch_status": "ok",
+      "domain": "sourcex.si",
+      "path": "raw/eval-set-refresh-saturation-drift-leakage-sourcex.md",
+      "created_at": "2026-12-26T09:14:07Z"
+    },
+    {
+      "id": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+      "type": "SourceNote",
+      "label": "Notes on: Eval Set Refresh: Saturation, Drift, Leakage | SourceX",
+      "title": "Notes on: Eval Set Refresh: Saturation, Drift, Leakage | SourceX",
+      "raw": "eval-set-refresh-saturation-drift-leakage-sourcex",
+      "url": "https://sourcex.si/ai-data/evaluation/eval-set-refresh-cadence-saturation",
+      "created_at": "2026-12-26T09:03:15Z",
+      "updated_at": "2026-12-26T09:03:15Z",
+      "path": "source-notes/notes-on-eval-set-refresh-saturation-drift-leakage-sourcex.md"
+    },
+    {
+      "id": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+      "type": "EvergreenNote",
+      "label": "Frozen anchors plus rotating pools keep trend lines while slices refresh on the domain cadence",
+      "title": "Frozen anchors plus rotating pools keep trend lines while slices refresh on the domain cadence",
+      "slug": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+      "inputs": [
+        "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+        "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh"
+      ],
+      "provenance_urls": [
+        "https://sourcex.si/ai-data/evaluation/eval-set-refresh-cadence-saturation",
+        "https://dev.to/gabrielanhaia/eval-set-drift-how-to-know-when-your-golden-set-went-stale-p8m",
+        "https://what-is-rag.net/blogs/monitoring-rag-quality-production/",
+        "https://www.shipwithjev.com/blog/judge-drift-monitoring",
+        "https://futureagi.com/blog/llm-as-judge-best-practices-2026/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression"
+      ],
+      "created_at": "2026-12-26T09:10:37Z",
+      "updated_at": "2026-12-26T09:10:37Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain.md"
     }
   ],
   "edges": [
@@ -68207,6 +68260,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "target": "offline-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -69435,6 +69537,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
       "target": "raw-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+      "target": "raw-eval-set-refresh-saturation-drift-leakage-sourcex"
     },
     {
       "type": "SUMMARIZES",
@@ -76651,6 +76758,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+      "target": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+      "target": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
       "target": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap"
     },
@@ -82421,50 +82538,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
-      "target": "routing",
+      "source": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+      "target": "long-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
-      "target": "offline-evaluation",
+      "source": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+      "target": "coding-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
-      "target": "evaluation-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
-      "target": "trajectory-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
-      "target": "offline-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
-      "target": "evaluation-runs",
+      "source": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

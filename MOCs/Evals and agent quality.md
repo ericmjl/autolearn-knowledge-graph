@@ -374,6 +374,7 @@
 - [[notes-on-benchmarking-the-benchmarks-fidian|Benchmarking the benchmarks | Fidian]]
 - [[notes-on-trajectory-evaluation-for-tool-using-ai-agents|Trajectory Evaluation for Tool-Using AI Agents]]
 - [[notes-on-mlflow-open-source-ai-platform-for-agents-llms-models|MLflow — Open Source AI Platform for Agents, LLMs & Models]]
+- [[notes-on-eval-set-refresh-saturation-drift-leakage-sourcex|Eval Set Refresh: Saturation, Drift, Leakage | SourceX]]
 
 ## Notes
 
@@ -776,6 +777,7 @@
 - [[broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains|Broken verifiers inflate self-scored progress far beyond true gains]]
 - [[the-necessity-success-gap-is-an-actionable-signal|The necessity-success gap is an actionable signal]]
 - [[production-trace-evaluation-catches-step-level-failures-behind-correct-answers|Production trace evaluation catches step-level failures behind correct answers]]
+- [[frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain|Frozen anchors plus rotating pools keep trend lines while slices refresh on the domain cadence]]
 
 ## Open questions
 
