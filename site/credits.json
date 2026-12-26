@@ -118,6 +118,13 @@
   "publication": "arXiv",
   "date": "2025-06-11"
  },
+ "adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling": {
+  "title": "Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling",
+  "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+  "authors": "C K Wolfe",
+  "publication": "The Berkeley Artificial Intelligence Research Blog",
+  "date": "2026-05-08"
+ },
  "adaptive-stopping-for-multi-turn-llm-reasoning": {
   "title": "Adaptive Stopping for Multi-Turn LLM Reasoning",
   "url": "https://arxiv.org/html/2604.01413",
