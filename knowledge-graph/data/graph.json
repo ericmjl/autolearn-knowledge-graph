@@ -45175,6 +45175,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores.md"
+    },
+    {
+      "id": "raw-the-political-economy-of-multi-agent-governance",
+      "type": "RawArticle",
+      "label": "The political economy of multi-agent governance",
+      "title": "The political economy of multi-agent governance",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "hash_sha256": "158b1c0c89666651",
+      "fetched_at": "2026-12-26T21:01:38Z",
+      "fetch_status": "ok",
+      "domain": "www.anthropic.com",
+      "path": "raw/the-political-economy-of-multi-agent-governance.md",
+      "created_at": "2026-12-26T21:11:44Z"
+    },
+    {
+      "id": "notes-on-the-political-economy-of-multi-agent-governance",
+      "type": "SourceNote",
+      "label": "Notes on: The political economy of multi-agent governance",
+      "title": "Notes on: The political economy of multi-agent governance",
+      "raw": "the-political-economy-of-multi-agent-governance",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "created_at": "2026-12-26T21:02:13Z",
+      "updated_at": "2026-12-26T21:02:13Z",
+      "path": "source-notes/notes-on-the-political-economy-of-multi-agent-governance.md"
+    },
+    {
+      "id": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+      "type": "EvergreenNote",
+      "label": "Prescriptive claim and ownership rules fix agent double-completion",
+      "title": "Prescriptive claim and ownership rules fix agent double-completion",
+      "slug": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+      "inputs": [
+        "notes-on-the-political-economy-of-multi-agent-governance",
+        "specialized-agents-fail-through-coordination-not-capability"
+      ],
+      "provenance_urls": [
+        "https://www.anthropic.com/research/multi-agent-governance",
+        "https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-system-failures.html",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-26T21:08:00Z",
+      "updated_at": "2026-12-26T21:08:00Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/prescriptive-claim-and-ownership-rules-fix-agent-double-completion.md"
     }
   ],
   "edges": [
@@ -69037,6 +69084,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -72495,6 +72549,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-plunging-price-of-thought",
       "target": "raw-the-plunging-price-of-thought"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-political-economy-of-multi-agent-governance",
+      "target": "raw-the-political-economy-of-multi-agent-governance"
     },
     {
       "type": "SUMMARIZES",
@@ -80081,6 +80140,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+      "target": "notes-on-the-political-economy-of-multi-agent-governance"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+      "target": "specialized-agents-fail-through-coordination-not-capability"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
       "target": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration"
     },
@@ -83436,8 +83505,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
-      "target": "judge-reliability",
+      "source": "notes-on-the-political-economy-of-multi-agent-governance",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-political-economy-of-multi-agent-governance",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "prescriptive-claim-and-ownership-rules-fix-agent-double-completion",
+      "target": "agents-fail",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -34,6 +34,7 @@
 - [[notes-on-the-warm-sandbox-pool-infrastructure-economics-when-every-agent-task-gets-its-own-machine|The Warm Sandbox Pool: Infrastructure Economics When Every Agent Task Gets Its Own Machine - TianPan.co]]
 - [[notes-on-the-plunging-price-of-thought|The plunging price of thought]]
 - [[notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads|Sandbox Warm Pool Sizing for Bursty Agent Workloads]]
+- [[notes-on-the-political-economy-of-multi-agent-governance|The political economy of multi-agent governance]]
 
 ## Notes
 
