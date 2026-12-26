@@ -13288,7 +13288,8 @@
    "name": "token budget",
    "type": "Concept",
    "aliases": [
-    "token budgets"
+    "token budgets",
+    "Token Budgets"
    ],
    "status": "auto"
   },
@@ -15851,7 +15852,9 @@
   "raw-token-counts": {
    "name": "raw token counts",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "raw token count"
+   ],
    "status": "auto"
   },
   "gh-cli": {
@@ -29355,7 +29358,9 @@
   "compaction_threshold": {
    "name": "compaction_threshold",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "compaction threshold"
+   ],
    "status": "auto"
   },
   "compaction_model": {
@@ -61186,6 +61191,96 @@
   "evidence--and-retrieval-state-checks": {
    "name": "evidence- and retrieval-state checks",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prefill-amplification": {
+   "name": "prefill amplification",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coding-agent-workloads": {
+   "name": "coding agent workloads",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chatbot-traffic": {
+   "name": "chatbot traffic",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-event": {
+   "name": "compaction event",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "session-profile": {
+   "name": "session profile",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-thinking-time": {
+   "name": "human thinking time",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "elapsed-session-time": {
+   "name": "elapsed session time",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "overhead-gap": {
+   "name": "overhead gap",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hit-rate": {
+   "name": "hit rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "body_after_prefix": {
+   "name": "body_after_prefix",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-output-token-cap": {
+   "name": "tool output token cap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flex-service-tier": {
+   "name": "flex service tier",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-profile-routing": {
+   "name": "per-profile routing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "investigate-profiles": {
+   "name": "investigate profiles",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "build-profiles": {
+   "name": "build profiles",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -94193,6 +94288,66 @@
    "string": 0.762,
    "cosine": 0.703,
    "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "chatbot traffic",
+   "b": "shadow traffic",
+   "b_id": "shadow-traffic",
+   "string": 0.759,
+   "cosine": 0.725,
+   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compaction event",
+   "b": "compaction budget",
+   "b_id": "compaction-budget",
+   "string": 0.788,
+   "cosine": 0.764,
+   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "overhead gap",
+   "b": "overhead",
+   "b_id": "overhead",
+   "string": 0.8,
+   "cosine": 0.86,
+   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hit rate",
+   "b": "drift rate",
+   "b_id": "drift-rate",
+   "string": 0.778,
+   "cosine": 0.73,
+   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flex service tier",
+   "b": "flex tier",
+   "b_id": "flex-tier",
+   "string": 0.692,
+   "cosine": 0.908,
+   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "build profiles",
+   "b": "profiles",
+   "b_id": "profiles",
+   "string": 0.7,
+   "cosine": 0.862,
+   "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -17541,6 +17541,60 @@
   "how": "alias"
  },
  {
+  "note": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+  "kind": "evergreen",
+  "surface": "compaction trigger",
+  "type": "Concept",
+  "quote": "Cache survival, not token count, should set the compaction trigger.",
+  "id": "compaction_trigger",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+  "kind": "evergreen",
+  "surface": "prefix cache",
+  "type": "Concept",
+  "quote": "destroying the prefix cache: the next step re-prefills from scratch",
+  "id": "prefix-cache",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+  "kind": "evergreen",
+  "surface": "raw token count",
+  "type": "Concept",
+  "quote": "not the raw token count",
+  "id": "raw-token-counts",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+  "kind": "evergreen",
+  "surface": "prefill amplification",
+  "type": "Metric",
+  "quote": "shows 5.3x prefill amplification",
+  "id": "prefill-amplification",
+  "how": "new"
+ },
+ {
+  "note": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+  "kind": "evergreen",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "compaction fires in 9.7% of sessions (18.4% for Codex, 4.5% for Claude Code)",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "compaction fires in 9.7% of sessions (18.4% for Codex, 4.5% for Claude Code)",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
   "note": "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
   "kind": "evergreen",
   "surface": "AutoCompact",
@@ -70530,7 +70584,7 @@
   "type": "Concept",
   "quote": "Gate Generation on Retrieval Sufficiency, Not Model Confidence",
   "id": "retrieval-sufficiency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70539,7 +70593,7 @@
   "type": "Concept",
   "quote": "Gate Generation on Retrieval Sufficiency, Not Model Confidence",
   "id": "model-confidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70548,7 +70602,7 @@
   "type": "Organization",
   "quote": "Notes on: Gate Generation on Retrieval Sufficiency, Not Model Confidence — AgentPatterns.ai",
   "id": "agentpatterns.ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70557,7 +70611,7 @@
   "type": "Concept",
   "quote": "a retrieval sufficiency gate should gate generation on whether the retrieved context structurally covers the query",
   "id": "retrieval-sufficiency-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70566,7 +70620,7 @@
   "type": "Concept",
   "quote": "not on model-internal confidence",
   "id": "model-internal-confidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70575,7 +70629,7 @@
   "type": "Method",
   "quote": "The named proposal RCL pairs a call-graph-derived coverage score with a novelty score",
   "id": "rcl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70584,7 +70638,7 @@
   "type": "Metric",
   "quote": "RCL pairs a call-graph-derived coverage score with a novelty score",
   "id": "call-graph-derived-coverage-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70593,7 +70647,7 @@
   "type": "Metric",
   "quote": "RCL pairs a call-graph-derived coverage score with a novelty score",
   "id": "novelty-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70611,7 +70665,7 @@
   "type": "Concept",
   "quote": "structural coverage (which symbols the query touches and how much of that surface has a public analogue)",
   "id": "structural-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70638,7 +70692,7 @@
   "type": "Tool",
   "quote": "found Gemini 1.5 Pro, GPT-4o, and Claude 3.5 excel at sufficient context",
   "id": "claude-3.7",
-  "how": "auto-merge string=0.90 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70665,7 +70719,7 @@
   "type": "Dataset",
   "quote": "In ReCUBE's full-context setting",
   "id": "recube",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70683,7 +70737,7 @@
   "type": "Metric",
   "quote": "GPT-5 reached only 37.57% strict pass rate",
   "id": "strict-pass-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70701,7 +70755,7 @@
   "type": "Concept",
   "quote": "A compiler is a sufficiency oracle that needs no calibration.",
   "id": "sufficiency-oracle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70710,7 +70764,7 @@
   "type": "Tool",
   "quote": "A fast type-checker answers 'did you call an API that does not exist' exactly after generation",
   "id": "type-checker",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
@@ -70728,7 +70782,7 @@
   "type": "Concept",
   "quote": "not when a type error would have caught it",
   "id": "type-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
@@ -116397,6 +116451,240 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "TraceLab",
+  "type": "Tool",
+  "quote": "TraceLab and the Anatomy of a Coding Agent Workload",
+  "id": "tracelab",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "Codex CLI",
+  "type": "Tool",
+  "quote": "How to Tune Your Codex CLI Accordingly",
+  "id": "codex-cli",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "Prefix Caching",
+  "type": "Concept",
+  "quote": "Prefix Caching, Compaction, and Token Budgets",
+  "id": "prefix-caching",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "Compaction",
+  "type": "Concept",
+  "quote": "Prefix Caching, Compaction, and Token Budgets",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "Token Budgets",
+  "type": "Concept",
+  "quote": "Prefix Caching, Compaction, and Token Budgets",
+  "id": "token-budget",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "coding agent workloads",
+  "type": "Concept",
+  "quote": "coding agent workloads look nothing like chatbot traffic",
+  "id": "coding-agent-workloads",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "chatbot traffic",
+  "type": "Concept",
+  "quote": "coding agent workloads look nothing like chatbot traffic",
+  "id": "chatbot-traffic",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "prefix cache",
+  "type": "Concept",
+  "quote": "high but imperfect prefix cache hit rates, and each compaction event destroys the prefix cache",
+  "id": "prefix-cache",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "compaction event",
+  "type": "Concept",
+  "quote": "each compaction event destroys the prefix cache and forces a full re-prefill",
+  "id": "compaction-event",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "prefill amplification",
+  "type": "Metric",
+  "quote": "forces a full re-prefill (prefill amplification 5.3x)",
+  "id": "prefill-amplification",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "compaction threshold",
+  "type": "Concept",
+  "quote": "set the compaction threshold high enough to avoid unnecessary compaction",
+  "id": "compaction_threshold",
+  "how": "auto-merge string=0.95 cos=0.97"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "stable prefix",
+  "type": "Concept",
+  "quote": "count only growth after the stable prefix",
+  "id": "stable-prefixes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "tool output",
+  "type": "Concept",
+  "quote": "cap tool output",
+  "id": "tool-output",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "session profile",
+  "type": "Concept",
+  "quote": "route by session profile",
+  "id": "session-profile",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "using Claude Code and Codex across 23 model versions",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "using Claude Code and Codex across 23 model versions",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "human thinking time",
+  "type": "Concept",
+  "quote": "Human thinking time accounts for 92.3% of elapsed session time.",
+  "id": "human-thinking-time",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "elapsed session time",
+  "type": "Concept",
+  "quote": "Human thinking time accounts for 92.3% of elapsed session time.",
+  "id": "elapsed-session-time",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "overhead gap",
+  "type": "Metric",
+  "quote": "Codex also shows an 18.6% overhead gap between end-to-end request time and internal execution time.",
+  "id": "overhead-gap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "hit rate",
+  "type": "Metric",
+  "quote": "Prefix cache hit rates are high overall but drop on user-initiated steps.",
+  "id": "hit-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "body_after_prefix",
+  "type": "Method",
+  "quote": "body_after_prefix scope to avoid false triggers on the stable prefix",
+  "id": "body_after_prefix",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "tool output token cap",
+  "type": "Concept",
+  "quote": "a 12000 tool output token cap",
+  "id": "tool-output-token-cap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "flex service tier",
+  "type": "Tool",
+  "quote": "flex service tier",
+  "id": "flex-service-tier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "per-profile routing",
+  "type": "Method",
+  "quote": "per-profile routing: investigate profiles use cheaper models with an 80000 limit, build profiles use stronger models with a 160000 limit and a tighter 8000 output cap.",
+  "id": "per-profile-routing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "investigate profiles",
+  "type": "Concept",
+  "quote": "per-profile routing: investigate profiles use cheaper models with an 80000 limit, build profiles use stronger models with a 160000 limit and a tighter 8000 output cap.",
+  "id": "investigate-profiles",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+  "kind": "source-note",
+  "surface": "build profiles",
+  "type": "Concept",
+  "quote": "per-profile routing: investigate profiles use cheaper models with an 80000 limit, build profiles use stronger models with a 160000 limit and a tighter 8000 output cap.",
+  "id": "build-profiles",
+  "how": "new"
+ },
+ {
   "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
   "kind": "source-note",
   "surface": "Schema",
@@ -128976,7 +129264,7 @@
   "type": "Method",
   "quote": "a structural coverage score reads the repository instead",
   "id": "structural-coverage-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
@@ -128985,7 +129273,7 @@
   "type": "Method",
   "quote": "logit margins as in TARG",
   "id": "targ",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
@@ -129012,7 +129300,7 @@
   "type": "Method",
   "quote": "Sampling agreement cannot catch the failures that matter",
   "id": "sampling-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
@@ -129021,7 +129309,7 @@
   "type": "Method",
   "quote": "while evidence- and retrieval-state checks flag most of them",
   "id": "evidence--and-retrieval-state-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",

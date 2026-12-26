@@ -1,0 +1,30 @@
+{
+ "note": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 911,
+ "completion_tokens": 455,
+ "reasoning_tokens": 360,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.4,
+ "completion_tokens_all": 455,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "prefix cache",
+   "relation": "measured_by",
+   "target": "prefill amplification",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but does not say prefix cache is measured by prefill amplification."
+  },
+  {
+   "id": 1,
+   "source": "Codex",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote contrasts Codex and Claude Code compaction rates side by side."
+  }
+ ]
+}

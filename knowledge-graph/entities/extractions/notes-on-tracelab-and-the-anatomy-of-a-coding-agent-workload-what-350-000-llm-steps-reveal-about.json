@@ -1,0 +1,285 @@
+{
+ "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "eec2c96fd04e2956",
+ "extracted_at": "2026-12-25T19:30:42-05:00",
+ "seconds": 721.0,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 9989,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "TraceLab",
+   "type": "Tool",
+   "quote": "TraceLab and the Anatomy of a Coding Agent Workload"
+  },
+  {
+   "name": "Codex CLI",
+   "type": "Tool",
+   "quote": "How to Tune Your Codex CLI Accordingly"
+  },
+  {
+   "name": "Prefix Caching",
+   "type": "Concept",
+   "quote": "Prefix Caching, Compaction, and Token Budgets"
+  },
+  {
+   "name": "Compaction",
+   "type": "Concept",
+   "quote": "Prefix Caching, Compaction, and Token Budgets"
+  },
+  {
+   "name": "Token Budgets",
+   "type": "Concept",
+   "quote": "Prefix Caching, Compaction, and Token Budgets"
+  },
+  {
+   "name": "coding agent workloads",
+   "type": "Concept",
+   "quote": "coding agent workloads look nothing like chatbot traffic"
+  },
+  {
+   "name": "chatbot traffic",
+   "type": "Concept",
+   "quote": "coding agent workloads look nothing like chatbot traffic"
+  },
+  {
+   "name": "prefix cache",
+   "type": "Concept",
+   "quote": "high but imperfect prefix cache hit rates, and each compaction event destroys the prefix cache"
+  },
+  {
+   "name": "compaction event",
+   "type": "Concept",
+   "quote": "each compaction event destroys the prefix cache and forces a full re-prefill"
+  },
+  {
+   "name": "prefill amplification",
+   "type": "Metric",
+   "quote": "forces a full re-prefill (prefill amplification 5.3x)"
+  },
+  {
+   "name": "compaction threshold",
+   "type": "Concept",
+   "quote": "set the compaction threshold high enough to avoid unnecessary compaction"
+  },
+  {
+   "name": "stable prefix",
+   "type": "Concept",
+   "quote": "count only growth after the stable prefix"
+  },
+  {
+   "name": "tool output",
+   "type": "Concept",
+   "quote": "cap tool output"
+  },
+  {
+   "name": "session profile",
+   "type": "Concept",
+   "quote": "route by session profile"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "using Claude Code and Codex across 23 model versions"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "using Claude Code and Codex across 23 model versions"
+  },
+  {
+   "name": "human thinking time",
+   "type": "Concept",
+   "quote": "Human thinking time accounts for 92.3% of elapsed session time."
+  },
+  {
+   "name": "elapsed session time",
+   "type": "Concept",
+   "quote": "Human thinking time accounts for 92.3% of elapsed session time."
+  },
+  {
+   "name": "overhead gap",
+   "type": "Metric",
+   "quote": "Codex also shows an 18.6% overhead gap between end-to-end request time and internal execution time."
+  },
+  {
+   "name": "hit rate",
+   "type": "Metric",
+   "quote": "Prefix cache hit rates are high overall but drop on user-initiated steps."
+  },
+  {
+   "name": "body_after_prefix",
+   "type": "Method",
+   "quote": "body_after_prefix scope to avoid false triggers on the stable prefix"
+  },
+  {
+   "name": "tool output token cap",
+   "type": "Concept",
+   "quote": "a 12000 tool output token cap"
+  },
+  {
+   "name": "flex service tier",
+   "type": "Tool",
+   "quote": "flex service tier"
+  },
+  {
+   "name": "per-profile routing",
+   "type": "Method",
+   "quote": "per-profile routing: investigate profiles use cheaper models with an 80000 limit, build profiles use stronger models with a 160000 limit and a tighter 8000 output cap."
+  },
+  {
+   "name": "investigate profiles",
+   "type": "Concept",
+   "quote": "per-profile routing: investigate profiles use cheaper models with an 80000 limit, build profiles use stronger models with a 160000 limit and a tighter 8000 output cap."
+  },
+  {
+   "name": "build profiles",
+   "type": "Concept",
+   "quote": "per-profile routing: investigate profiles use cheaper models with an 80000 limit, build profiles use stronger models with a 160000 limit and a tighter 8000 output cap."
+  }
+ ],
+ "relations": [
+  {
+   "source": "coding agent workloads",
+   "relation": "contrasts_with",
+   "target": "chatbot traffic",
+   "quote": "coding agent workloads look nothing like chatbot traffic",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts coding agent workloads with chatbot traffic."
+  },
+  {
+   "source": "compaction event",
+   "relation": "measured_by",
+   "target": "prefill amplification",
+   "quote": "each compaction event destroys the prefix cache and forces a full re-prefill (prefill amplification 5.3x)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports prefill amplification 5.3x for each compaction event."
+  },
+  {
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "compaction threshold",
+   "quote": "The same source translates the findings into Codex CLI tuning: set the compaction threshold high enough to avoid unnecessary compaction",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Codex CLI tuning sets the compaction threshold.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "stable prefix",
+   "quote": "The same source translates the findings into Codex CLI tuning: set the compaction threshold high enough to avoid unnecessary compaction, count only growth after the stable prefix",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Codex CLI tuning counts growth after the stable prefix.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "tool output",
+   "quote": "The same source translates the findings into Codex CLI tuning: set the compaction threshold high enough to avoid unnecessary compaction, count only growth after the stable prefix, cap tool output",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Codex CLI tuning caps tool output.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "session profile",
+   "quote": "The same source translates the findings into Codex CLI tuning: set the compaction threshold high enough to avoid unnecessary compaction, count only growth after the stable prefix, cap tool output, and route by session profile",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Codex CLI tuning routes by session profile.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Compaction",
+   "relation": "measured_by",
+   "target": "prefill amplification",
+   "quote": "Each compaction event causes the summarised content to differ from the original token sequence, forcing the next step to re-prefill from scratch; measured prefill amplification is 5.3x",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states measured prefill amplification is 5.3x."
+  },
+  {
+   "source": "Codex",
+   "relation": "measured_by",
+   "target": "overhead gap",
+   "quote": "Codex also shows an 18.6% overhead gap between end-to-end request time and internal execution time.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Codex's 18.6% overhead gap."
+  },
+  {
+   "source": "human thinking time",
+   "relation": "part_of",
+   "target": "elapsed session time",
+   "quote": "Human thinking time accounts for 92.3% of elapsed session time.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says human thinking time accounts for 92.3% of elapsed session time."
+  },
+  {
+   "source": "prefix cache",
+   "relation": "measured_by",
+   "target": "hit rate",
+   "quote": "Prefix cache hit rates are high overall but drop on user-initiated steps.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports prefix cache hit rates."
+  },
+  {
+   "source": "Codex",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "quote": "Compaction occurs in 9.7% of sessions overall, 18.4% of Codex sessions and 4.5% of Claude Code sessions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares Codex and Claude Code compaction rates."
+  },
+  {
+   "source": "investigate profiles",
+   "relation": "part_of",
+   "target": "per-profile routing",
+   "quote": "per-profile routing: investigate profiles use cheaper models with an 80000 limit, build profiles use stronger models with a 160000 limit and a tighter 8000 output cap.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places investigate profiles under per-profile routing."
+  },
+  {
+   "source": "build profiles",
+   "relation": "part_of",
+   "target": "per-profile routing",
+   "quote": "per-profile routing: investigate profiles use cheaper models with an 80000 limit, build profiles use stronger models with a 160000 limit and a tighter 8000 output cap.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places build profiles under per-profile routing."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 32,
+  "relations": 15
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "TraceLab",
+   "relation": "uses",
+   "target": "Claude Code",
+   "quote": "TraceLab traced about 4,265 sessions from 43 developers using Claude Code and Codex across 23 model versions over nine months",
+   "verifier": "co_mention",
+   "verifier_reason": "Claude Code is used by developers whose sessions TraceLab traced, not by TraceLab."
+  },
+  {
+   "source": "TraceLab",
+   "relation": "uses",
+   "target": "Codex",
+   "quote": "TraceLab traced about 4,265 sessions from 43 developers using Claude Code and Codex across 23 model versions over nine months",
+   "verifier": "co_mention",
+   "verifier_reason": "Codex is used by developers whose sessions TraceLab traced, not by TraceLab."
+  }
+ ]
+}

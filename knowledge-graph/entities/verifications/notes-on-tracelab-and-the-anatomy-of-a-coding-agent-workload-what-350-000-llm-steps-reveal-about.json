@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about",
+ "verifier_version": "v2",
+ "candidates": 15,
+ "prompt_tokens": 1521,
+ "completion_tokens": 1918,
+ "reasoning_tokens": 1344,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 43.7,
+ "completion_tokens_all": 1918,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "coding agent workloads",
+   "relation": "contrasts_with",
+   "target": "chatbot traffic",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts coding agent workloads with chatbot traffic."
+  },
+  {
+   "id": 1,
+   "source": "compaction event",
+   "relation": "measured_by",
+   "target": "prefill amplification",
+   "verdict": "supported",
+   "reason": "Quote reports prefill amplification 5.3x for each compaction event."
+  },
+  {
+   "id": 2,
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "compaction threshold",
+   "verdict": "supported",
+   "reason": "Quote says Codex CLI tuning sets the compaction threshold."
+  },
+  {
+   "id": 3,
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "stable prefix",
+   "verdict": "supported",
+   "reason": "Quote says Codex CLI tuning counts growth after the stable prefix."
+  },
+  {
+   "id": 4,
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "tool output",
+   "verdict": "supported",
+   "reason": "Quote says Codex CLI tuning caps tool output."
+  },
+  {
+   "id": 5,
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "session profile",
+   "verdict": "supported",
+   "reason": "Quote says Codex CLI tuning routes by session profile."
+  },
+  {
+   "id": 6,
+   "source": "TraceLab",
+   "relation": "uses",
+   "target": "Claude Code",
+   "verdict": "co_mention",
+   "reason": "Claude Code is used by developers whose sessions TraceLab traced, not by TraceLab."
+  },
+  {
+   "id": 7,
+   "source": "TraceLab",
+   "relation": "uses",
+   "target": "Codex",
+   "verdict": "co_mention",
+   "reason": "Codex is used by developers whose sessions TraceLab traced, not by TraceLab."
+  },
+  {
+   "id": 8,
+   "source": "Compaction",
+   "relation": "measured_by",
+   "target": "prefill amplification",
+   "verdict": "supported",
+   "reason": "Quote explicitly states measured prefill amplification is 5.3x."
+  },
+  {
+   "id": 9,
+   "source": "Codex",
+   "relation": "measured_by",
+   "target": "overhead gap",
+   "verdict": "supported",
+   "reason": "Quote reports Codex's 18.6% overhead gap."
+  },
+  {
+   "id": 10,
+   "source": "human thinking time",
+   "relation": "part_of",
+   "target": "elapsed session time",
+   "verdict": "supported",
+   "reason": "Quote says human thinking time accounts for 92.3% of elapsed session time."
+  },
+  {
+   "id": 11,
+   "source": "prefix cache",
+   "relation": "measured_by",
+   "target": "hit rate",
+   "verdict": "supported",
+   "reason": "Quote reports prefix cache hit rates."
+  },
+  {
+   "id": 12,
+   "source": "Codex",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote compares Codex and Claude Code compaction rates."
+  },
+  {
+   "id": 13,
+   "source": "investigate profiles",
+   "relation": "part_of",
+   "target": "per-profile routing",
+   "verdict": "supported",
+   "reason": "Quote places investigate profiles under per-profile routing."
+  },
+  {
+   "id": 14,
+   "source": "build profiles",
+   "relation": "part_of",
+   "target": "per-profile routing",
+   "verdict": "supported",
+   "reason": "Quote places build profiles under per-profile routing."
+  }
+ ]
+}

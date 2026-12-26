@@ -1,0 +1,105 @@
+{
+ "note": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5e143b4a9ffea214",
+ "extracted_at": "2026-12-25T19:21:12-05:00",
+ "prompt_tokens": 1576,
+ "completion_tokens": 3548,
+ "reasoning_tokens": 2922,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 157.0,
+ "completion_tokens_all": 3548,
+ "entities": [
+  {
+   "name": "compaction trigger",
+   "type": "Concept",
+   "quote": "Cache survival, not token count, should set the compaction trigger."
+  },
+  {
+   "name": "prefix cache",
+   "type": "Concept",
+   "quote": "destroying the prefix cache: the next step re-prefills from scratch"
+  },
+  {
+   "name": "raw token count",
+   "type": "Concept",
+   "quote": "not the raw token count"
+  },
+  {
+   "name": "prefill amplification",
+   "type": "Metric",
+   "quote": "shows 5.3x prefill amplification"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "compaction fires in 9.7% of sessions (18.4% for Codex, 4.5% for Claude Code)"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "compaction fires in 9.7% of sessions (18.4% for Codex, 4.5% for Claude Code)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Codex",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "quote": "compaction fires in 9.7% of sessions (18.4% for Codex, 4.5% for Claude Code)",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Codex and Claude Code compaction rates side by side."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "post-compaction cache hit rate",
+    "type": "Metric",
+    "quote": "gate compaction on the post-compaction hit rate and the remaining horizon"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "compaction trigger",
+    "relation": "depends_on",
+    "target": "post-compaction cache hit rate",
+    "quote": "The rule is to gate compaction on the post-compaction hit rate and the remaining horizon, not the raw token count."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "compaction trigger",
+    "relation": "contrasts_with",
+    "target": "raw token count",
+    "quote": "The rule is to gate compaction on the post-compaction hit rate and the remaining horizon, not the raw token count."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "prefix cache",
+   "relation": "measured_by",
+   "target": "prefill amplification",
+   "quote": "destroying the prefix cache: the next step re-prefills from scratch and shows 5.3x prefill amplification",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but does not say prefix cache is measured by prefill amplification."
+  }
+ ]
+}
