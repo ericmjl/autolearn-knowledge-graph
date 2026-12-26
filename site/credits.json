@@ -3254,6 +3254,13 @@
   "publication": "arXiv",
   "date": "2025-04-10"
  },
+ "mlflow-open-source-ai-platform-for-agents-llms-models": {
+  "title": "MLflow — Open Source AI Platform for Agents, LLMs & Models",
+  "url": "https://mlflow.org/docs/latest/genai/eval-monitor/running-evaluation/traces/",
+  "authors": "",
+  "publication": "MLflow",
+  "date": "2025-01-01"
+ },
  "model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your": {
   "title": "Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co",
   "url": "https://tianpan.co/blog/2026/04/10/model-fingerprinting-detecting-silent-llm-swaps",
