@@ -61413,6 +61413,36 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "deployment-tier-judges": {
+   "name": "deployment-tier judges",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "faithbench": {
+   "name": "FaithBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "release-threshold": {
+   "name": "release threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chance-correction": {
+   "name": "chance correction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bao-et-al.": {
+   "name": "Bao et al.",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -94588,6 +94618,46 @@
    "string": 0.759,
    "cosine": 0.725,
    "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "FaithBench",
+   "b": "ITBench",
+   "b_id": "itbench",
+   "string": 0.824,
+   "cosine": 0.755,
+   "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "release threshold",
+   "b": "fresh threshold",
+   "b_id": "fresh-threshold",
+   "string": 0.812,
+   "cosine": 0.781,
+   "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "chance correction",
+   "b": "human corrections",
+   "b_id": "human-corrections",
+   "string": 0.848,
+   "cosine": 0.755,
+   "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Bao et al.",
+   "b": "Yang et al.",
+   "b_id": "yang-et-al.",
+   "string": 0.762,
+   "cosine": 0.855,
+   "note": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,113 @@
+{
+ "note": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dfeff722ec7ffe57",
+ "extracted_at": "2026-12-25T22:17:21-05:00",
+ "prompt_tokens": 2075,
+ "completion_tokens": 4673,
+ "reasoning_tokens": 3981,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 140.4,
+ "completion_tokens_all": 4673,
+ "entities": [
+  {
+   "name": "LLM judges",
+   "type": "Concept",
+   "quote": "The study pre-registered the measurement of three LLM judges"
+  },
+  {
+   "name": "FaithBench",
+   "type": "Dataset",
+   "quote": "against human expert annotations in FaithBench (Bao et al., NAACL 2025)"
+  },
+  {
+   "name": "Bao et al.",
+   "type": "Person",
+   "quote": "FaithBench (Bao et al., NAACL 2025)"
+  },
+  {
+   "name": "chance correction",
+   "type": "Method",
+   "quote": "Chance correction removes 33.7 to 35.2 points."
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "Raw agreement near 47% becomes a kappa near 0.13"
+  },
+  {
+   "name": "sensitivity",
+   "type": "Metric",
+   "quote": "sensitivity from 0.253 to 0.349"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM judges",
+   "relation": "evaluated_on",
+   "target": "FaithBench",
+   "quote": "The study pre-registered the measurement of three LLM judges (a paid frontier API, a hosted open-weight model, and the same model class on local hardware, roughly 6x apart in scale) against human expert annotations in FaithBench",
+   "verifier": "supported",
+   "verifier_reason": "Quote says three LLM judges were measured in FaithBench."
+  },
+  {
+   "source": "FaithBench",
+   "relation": "proposed_by",
+   "target": "Bao et al.",
+   "quote": "FaithBench (Bao et al., NAACL 2025)",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes FaithBench to Bao et al."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "human expert labels",
+    "type": "Concept",
+    "quote": "all three judges ship releases that the human labels would have blocked"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM judges",
+    "relation": "contrasts_with",
+    "target": "human expert labels",
+    "quote": "For any release-gate threshold between 28.0% and 68.6%, all three judges ship a release the human labels would have blocked."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM judges",
+    "relation": "measured_by",
+    "target": "sensitivity",
+    "quote": "Specificity runs from 0.868 to 0.930 and sensitivity from 0.253 to 0.349. The judges rarely raise a false alarm"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "chance correction",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "Chance correction removes 33.7 to 35.2 points. Raw agreement near 47% becomes a kappa near 0.13",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions chance correction and kappa but does not assert measurement by kappa."
+  }
+ ]
+}

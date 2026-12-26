@@ -1,0 +1,54 @@
+{
+ "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1093,
+ "completion_tokens": 1004,
+ "reasoning_tokens": 808,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.0,
+ "completion_tokens_all": 1004,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "deployment-tier judges",
+   "relation": "evaluated_on",
+   "target": "FaithBench",
+   "verdict": "supported",
+   "reason": "Quote measures the judges in FaithBench against human expert annotations."
+  },
+  {
+   "id": 1,
+   "source": "raw agreement",
+   "relation": "contrasts_with",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Raw agreement is contrasted with kappa after chance correction."
+  },
+  {
+   "id": 2,
+   "source": "specificity",
+   "relation": "contrasts_with",
+   "target": "sensitivity",
+   "verdict": "supported",
+   "reason": "Specificity and sensitivity are explicitly set against each other."
+  },
+  {
+   "id": 3,
+   "source": "release threshold",
+   "relation": "contrasts_with",
+   "target": "human labels",
+   "verdict": "supported",
+   "reason": "Release-gate thresholds are contrasted with human labels."
+  },
+  {
+   "id": 4,
+   "source": "chance correction",
+   "relation": "improves_on",
+   "target": "raw agreement",
+   "verdict": "wrong_type",
+   "reason": "Quote contrasts raw agreement and chance correction, not improvement."
+  }
+ ]
+}

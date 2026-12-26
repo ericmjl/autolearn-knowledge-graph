@@ -4563,6 +4563,87 @@
   "how": "alias"
  },
  {
+  "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+  "kind": "evergreen",
+  "surface": "deployment-tier judges",
+  "type": "Concept",
+  "quote": "measure three deployment-tier judges, a paid frontier API, a hosted open-weight model, and the same open-weight model on local hardware",
+  "id": "deployment-tier-judges",
+  "how": "new"
+ },
+ {
+  "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+  "kind": "evergreen",
+  "surface": "FaithBench",
+  "type": "Dataset",
+  "quote": "against human expert annotations in FaithBench",
+  "id": "faithbench",
+  "how": "new"
+ },
+ {
+  "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "leaving kappa near 0.13 on every tier",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+  "kind": "evergreen",
+  "surface": "raw agreement",
+  "type": "Metric",
+  "quote": "The reported raw agreement of near 47% flatters the result.",
+  "id": "raw-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+  "kind": "evergreen",
+  "surface": "specificity",
+  "type": "Metric",
+  "quote": "specificity runs 0.868 to 0.930 while sensitivity sits at 0.253 to 0.349",
+  "id": "specificity",
+  "how": "alias"
+ },
+ {
+  "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+  "kind": "evergreen",
+  "surface": "sensitivity",
+  "type": "Metric",
+  "quote": "sensitivity sits at 0.253 to 0.349",
+  "id": "sensitivity",
+  "how": "alias"
+ },
+ {
+  "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+  "kind": "evergreen",
+  "surface": "release threshold",
+  "type": "Concept",
+  "quote": "For any release-gate threshold between 28.0% and 68.6%, every judge ships a release the human labels would have blocked.",
+  "id": "release-threshold",
+  "how": "new"
+ },
+ {
+  "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+  "kind": "evergreen",
+  "surface": "human labels",
+  "type": "Concept",
+  "quote": "every judge ships a release the human labels would have blocked",
+  "id": "human-labels",
+  "how": "alias"
+ },
+ {
+  "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+  "kind": "evergreen",
+  "surface": "chance correction",
+  "type": "Method",
+  "quote": "Chance correction removes 33.7 to 35.2 points",
+  "id": "chance-correction",
+  "how": "new"
+ },
+ {
   "note": "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie",
   "kind": "evergreen",
   "surface": "routing audit trail",
@@ -31434,7 +31515,7 @@
   "type": "Metric",
   "quote": "The convergence note watches progress-per-dollar over a run, where one tested run spent $1.40 to take a score from 26 to 89 and then burned $2.84 for zero points.",
   "id": "progress-per-dollar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
@@ -31443,7 +31524,7 @@
   "type": "Metric",
   "quote": "the tasks-terminated-by-budget-or-loop-limit metric is zero only when guardrails are too loose",
   "id": "tasks-terminated-by-budget-or-loop-limit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
@@ -31461,7 +31542,7 @@
   "type": "Metric",
   "quote": "the escalation rate and actual-cost-vs-budgeted-cost tell the operator whether the cap is doing work",
   "id": "actual-cost-vs-budgeted-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
@@ -31506,7 +31587,7 @@
   "type": "Concept",
   "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all.",
   "id": "tool-loops",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
@@ -31515,7 +31596,7 @@
   "type": "Concept",
   "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all.",
   "id": "escalation-chains",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
@@ -31524,7 +31605,7 @@
   "type": "Concept",
   "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all.",
   "id": "session-sprawl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
@@ -46284,7 +46365,7 @@
   "type": "Concept",
   "quote": "The minimum guardrails checklist is a per-request absolute budget, a step or iteration limit, a distinct retry limit, an escalation policy, and a per-workflow tool allowlist.",
   "id": "per-request-absolute-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
@@ -46293,7 +46374,7 @@
   "type": "Metric",
   "quote": "Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
   "id": "average-cost-per-completed-task",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
@@ -46320,7 +46401,7 @@
   "type": "Metric",
   "quote": "Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
   "id": "actual-cost-vs-budgeted-cost",
-  "how": "auto-merge string=1.00 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
@@ -46329,7 +46410,7 @@
   "type": "Method",
   "quote": "actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
   "id": "estimated-cost-formula",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
@@ -72915,6 +72996,60 @@
   "type": "Concept",
   "quote": "Lean mode omits file listings, interfaces, and dependency graphs by default",
   "id": "lean-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+  "kind": "source-note",
+  "surface": "LLM judges",
+  "type": "Concept",
+  "quote": "The study pre-registered the measurement of three LLM judges",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+  "kind": "source-note",
+  "surface": "FaithBench",
+  "type": "Dataset",
+  "quote": "against human expert annotations in FaithBench (Bao et al., NAACL 2025)",
+  "id": "faithbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+  "kind": "source-note",
+  "surface": "Bao et al.",
+  "type": "Person",
+  "quote": "FaithBench (Bao et al., NAACL 2025)",
+  "id": "bao-et-al.",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+  "kind": "source-note",
+  "surface": "chance correction",
+  "type": "Method",
+  "quote": "Chance correction removes 33.7 to 35.2 points.",
+  "id": "chance-correction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+  "kind": "source-note",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "Raw agreement near 47% becomes a kappa near 0.13",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+  "kind": "source-note",
+  "surface": "sensitivity",
+  "type": "Metric",
+  "quote": "sensitivity from 0.253 to 0.349",
+  "id": "sensitivity",
   "how": "alias"
  },
  {

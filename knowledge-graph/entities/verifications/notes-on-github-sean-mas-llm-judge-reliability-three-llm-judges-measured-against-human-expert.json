@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 972,
+ "completion_tokens": 501,
+ "reasoning_tokens": 374,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.2,
+ "completion_tokens_all": 501,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM judges",
+   "relation": "evaluated_on",
+   "target": "FaithBench",
+   "verdict": "supported",
+   "reason": "Quote says three LLM judges were measured in FaithBench."
+  },
+  {
+   "id": 1,
+   "source": "FaithBench",
+   "relation": "proposed_by",
+   "target": "Bao et al.",
+   "verdict": "supported",
+   "reason": "Quote attributes FaithBench to Bao et al."
+  },
+  {
+   "id": 2,
+   "source": "chance correction",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "co_mention",
+   "reason": "Quote mentions chance correction and kappa but does not assert measurement by kappa."
+  }
+ ]
+}

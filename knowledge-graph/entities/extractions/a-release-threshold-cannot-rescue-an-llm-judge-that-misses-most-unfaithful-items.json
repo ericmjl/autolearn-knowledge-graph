@@ -1,0 +1,114 @@
+{
+ "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "44f48ec7ade70007",
+ "extracted_at": "2026-12-25T22:21:29-05:00",
+ "prompt_tokens": 1734,
+ "completion_tokens": 4899,
+ "reasoning_tokens": 4073,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 385.0,
+ "completion_tokens_all": 16899,
+ "entities": [
+  {
+   "name": "deployment-tier judges",
+   "type": "Concept",
+   "quote": "measure three deployment-tier judges, a paid frontier API, a hosted open-weight model, and the same open-weight model on local hardware"
+  },
+  {
+   "name": "FaithBench",
+   "type": "Dataset",
+   "quote": "against human expert annotations in FaithBench"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "leaving kappa near 0.13 on every tier"
+  },
+  {
+   "name": "raw agreement",
+   "type": "Metric",
+   "quote": "The reported raw agreement of near 47% flatters the result."
+  },
+  {
+   "name": "specificity",
+   "type": "Metric",
+   "quote": "specificity runs 0.868 to 0.930 while sensitivity sits at 0.253 to 0.349"
+  },
+  {
+   "name": "sensitivity",
+   "type": "Metric",
+   "quote": "sensitivity sits at 0.253 to 0.349"
+  },
+  {
+   "name": "release threshold",
+   "type": "Concept",
+   "quote": "For any release-gate threshold between 28.0% and 68.6%, every judge ships a release the human labels would have blocked."
+  },
+  {
+   "name": "human labels",
+   "type": "Concept",
+   "quote": "every judge ships a release the human labels would have blocked"
+  },
+  {
+   "name": "chance correction",
+   "type": "Method",
+   "quote": "Chance correction removes 33.7 to 35.2 points"
+  }
+ ],
+ "relations": [
+  {
+   "source": "deployment-tier judges",
+   "relation": "evaluated_on",
+   "target": "FaithBench",
+   "quote": "measure three deployment-tier judges, a paid frontier API, a hosted open-weight model, and the same open-weight model on local hardware, against human expert annotations in FaithBench",
+   "verifier": "supported",
+   "verifier_reason": "Quote measures the judges in FaithBench against human expert annotations."
+  },
+  {
+   "source": "raw agreement",
+   "relation": "contrasts_with",
+   "target": "kappa",
+   "quote": "The reported raw agreement of near 47% flatters the result. Chance correction removes 33.7 to 35.2 points, leaving kappa near 0.13 on every tier",
+   "verifier": "supported",
+   "verifier_reason": "Raw agreement is contrasted with kappa after chance correction."
+  },
+  {
+   "source": "specificity",
+   "relation": "contrasts_with",
+   "target": "sensitivity",
+   "quote": "The errors are asymmetric: specificity runs 0.868 to 0.930 while sensitivity sits at 0.253 to 0.349",
+   "verifier": "supported",
+   "verifier_reason": "Specificity and sensitivity are explicitly set against each other."
+  },
+  {
+   "source": "release threshold",
+   "relation": "contrasts_with",
+   "target": "human labels",
+   "quote": "For any release-gate threshold between 28.0% and 68.6%, every judge ships a release the human labels would have blocked.",
+   "verifier": "supported",
+   "verifier_reason": "Release-gate thresholds are contrasted with human labels."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "chance correction",
+   "relation": "improves_on",
+   "target": "raw agreement",
+   "quote": "The reported raw agreement of near 47% flatters the result. Chance correction removes 33.7 to 35.2 points, leaving kappa near 0.13 on every tier",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote contrasts raw agreement and chance correction, not improvement."
+  }
+ ]
+}
