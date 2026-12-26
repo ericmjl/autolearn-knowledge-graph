@@ -44928,6 +44928,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert.md"
+    },
+    {
+      "id": "raw-deterministic-replay-for-nondeterministic-ai-agents",
+      "type": "RawArticle",
+      "label": "Deterministic Replay for Nondeterministic AI Agents",
+      "title": "Deterministic Replay for Nondeterministic AI Agents",
+      "url": "https://stanleycyang.com/writing/deterministic-replay-ai-agents",
+      "hash_sha256": "ca3d75a31ef056ac",
+      "fetched_at": "2026-12-26T16:02:33Z",
+      "fetch_status": "ok",
+      "domain": "stanleycyang.com",
+      "path": "raw/deterministic-replay-for-nondeterministic-ai-agents.md",
+      "created_at": "2026-12-26T16:15:29Z"
+    },
+    {
+      "id": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+      "type": "SourceNote",
+      "label": "Notes on: Deterministic Replay for Nondeterministic AI Agents",
+      "title": "Notes on: Deterministic Replay for Nondeterministic AI Agents",
+      "raw": "deterministic-replay-for-nondeterministic-ai-agents",
+      "url": "https://stanleycyang.com/writing/deterministic-replay-ai-agents",
+      "created_at": "2026-12-26T16:03:34Z",
+      "updated_at": "2026-12-26T16:03:34Z",
+      "path": "source-notes/notes-on-deterministic-replay-for-nondeterministic-ai-agents.md"
+    },
+    {
+      "id": "replay-scales-by-recording-nondeterminism-and-causal-order",
+      "type": "EvergreenNote",
+      "label": "Replay scales by recording nondeterminism and causal order",
+      "title": "Replay scales by recording nondeterminism and causal order",
+      "slug": "replay-scales-by-recording-nondeterminism-and-causal-order",
+      "inputs": [
+        "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+        "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable"
+      ],
+      "provenance_urls": [
+        "https://stanleycyang.com/writing/deterministic-replay-ai-agents",
+        "https://www.freecodecamp.org/news/ai-agent-engineers-guide-60-patterns-for-building-autonomous-systems-book/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-26T16:11:46Z",
+      "updated_at": "2026-12-26T16:11:46Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/replay-scales-by-recording-nondeterminism-and-causal-order.md"
     }
   ],
   "edges": [
@@ -68720,6 +68767,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-online-eval-and-regression-llm-evaluation",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -69818,6 +69893,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures",
       "target": "raw-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+      "target": "raw-deterministic-replay-for-nondeterministic-ai-agents"
     },
     {
       "type": "SUMMARIZES",
@@ -80546,6 +80626,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "replay-scales-by-recording-nondeterminism-and-causal-order",
+      "target": "notes-on-deterministic-replay-for-nondeterministic-ai-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "replay-scales-by-recording-nondeterminism-and-causal-order",
+      "target": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore",
       "target": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents"
     },
@@ -83039,29 +83129,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-online-eval-and-regression-llm-evaluation",
-      "target": "loop-runs",
+      "source": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
+      "target": "tool-results",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
-      "target": "eval-set",
+      "source": "replay-scales-by-recording-nondeterminism-and-causal-order",
+      "target": "tool-results",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
-      "target": "loop-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
-      "target": "guardrails",
+      "source": "replay-scales-by-recording-nondeterminism-and-causal-order",
+      "target": "tool-schemas",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

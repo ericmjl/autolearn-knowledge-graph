@@ -212,6 +212,7 @@
 - [[notes-on-agent-spend-guardrails-budgets-retries-and-loop-control|Agent spend guardrails: budgets, retries, and loop control]]
 - [[notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko|Knowing when to stop: budget-aware termination for agent loops | Dennis Darko]]
 - [[notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale|Flaky Test Triage: Separating Infrastructure Noise from Real Code Signal at Scale]]
+- [[notes-on-deterministic-replay-for-nondeterministic-ai-agents|Deterministic Replay for Nondeterministic AI Agents]]
 
 ## Notes
 
@@ -431,6 +432,7 @@
 - [[frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain|Frozen anchors plus rotating pools keep trend lines while slices refresh on the domain cadence]]
 - [[budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop|Budget-aware stopping turns shared filesystem state into a bounded loop]]
 - [[adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model|Adaptive parallel reasoning hands the branch-and-join decision to the model]]
+- [[replay-scales-by-recording-nondeterminism-and-causal-order|Replay scales by recording nondeterminism and causal order]]
 
 ## Open questions
 
