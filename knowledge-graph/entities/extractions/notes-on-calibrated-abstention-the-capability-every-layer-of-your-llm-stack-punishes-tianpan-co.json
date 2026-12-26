@@ -1,0 +1,296 @@
+{
+ "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "613b5aad29fee90f",
+ "extracted_at": "2026-12-26T07:30:42-05:00",
+ "seconds": 710.0,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 11348,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Calibrated Abstention",
+   "type": "Concept",
+   "quote": "Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes"
+  },
+  {
+   "name": "TianPan.co",
+   "type": "Organization",
+   "quote": "Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes - TianPan.co"
+  },
+  {
+   "name": "Tian Pan",
+   "type": "Person",
+   "quote": "Tian Pan argues that calibrated abstention is a product feature the team must build"
+  },
+  {
+   "name": "overconfidence",
+   "type": "Concept",
+   "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence"
+  },
+  {
+   "name": "pre-training",
+   "type": "Concept",
+   "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence"
+  },
+  {
+   "name": "RLHF reward models",
+   "type": "Tool",
+   "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Tool",
+   "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence"
+  },
+  {
+   "name": "user feedback",
+   "type": "Concept",
+   "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence"
+  },
+  {
+   "name": "eval suite",
+   "type": "Concept",
+   "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading"
+  },
+  {
+   "name": "risk-coverage",
+   "type": "Metric",
+   "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading"
+  },
+  {
+   "name": "per-stratum calibration",
+   "type": "Metric",
+   "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading"
+  },
+  {
+   "name": "abstention quality",
+   "type": "Metric",
+   "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading"
+  },
+  {
+   "name": "asymmetric grading",
+   "type": "Concept",
+   "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading"
+  },
+  {
+   "name": "Calibration",
+   "type": "Concept",
+   "quote": "Calibration asks whether a stated 80% confidence is right 80% of the time (ECE, reliability diagrams)"
+  },
+  {
+   "name": "Selective classification",
+   "type": "Concept",
+   "quote": "selective classification asks whether confidence separates right from wrong (AUROC, risk-coverage)"
+  },
+  {
+   "name": "ECE",
+   "type": "Metric",
+   "quote": "Calibration asks whether a stated 80% confidence is right 80% of the time (ECE, reliability diagrams)"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "selective classification asks whether confidence separates right from wrong (AUROC, risk-coverage)"
+  },
+  {
+   "name": "Multi-sample agreement",
+   "type": "Method",
+   "quote": "multi-sample agreement is most reliable but costs N times tokens; verbalized confidence is cheap but collapses to 90-100"
+  },
+  {
+   "name": "Verbalized confidence",
+   "type": "Method",
+   "quote": "multi-sample agreement is most reliable but costs N times tokens; verbalized confidence is cheap but collapses to 90-100"
+  },
+  {
+   "name": "RefusalBench",
+   "type": "Dataset",
+   "quote": "RefusalBench tests whether the model abstains appropriately on flawed retrieval"
+  },
+  {
+   "name": "held-out grid",
+   "type": "Dataset",
+   "quote": "Calibration on a held-out grid stratified by difficulty"
+  },
+  {
+   "name": "abstention rate",
+   "type": "Concept",
+   "quote": "abstention quality scored separately from abstention rate"
+  },
+  {
+   "name": "asymmetric scoring",
+   "type": "Concept",
+   "quote": "asymmetric scoring on a reformed rubric"
+  },
+  {
+   "name": "reformed rubric",
+   "type": "Concept",
+   "quote": "asymmetric scoring on a reformed rubric"
+  },
+  {
+   "name": "Abstention",
+   "type": "Concept",
+   "quote": "Abstention is a product feature, not a model property."
+  },
+  {
+   "name": "user trust",
+   "type": "Concept",
+   "quote": "one confident wrong answer costs more user trust than ten honest I-don't-knows"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Calibrated Abstention",
+   "relation": "proposed_by",
+   "target": "Tian Pan",
+   "quote": "Tian Pan argues that calibrated abstention is a product feature the team must build",
+   "verifier": "supported",
+   "verifier_reason": "Tian Pan argues calibrated abstention is a feature the team must build; he advocates/proposes it."
+  },
+  {
+   "source": "Calibrated Abstention",
+   "relation": "contrasts_with",
+   "target": "overconfidence",
+   "quote": "Tian Pan argues that calibrated abstention is a product feature the team must build, not a model property they wait for: every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence",
+   "verifier": "supported",
+   "verifier_reason": "Calibrated abstention is set against overconfidence (stack pushes toward overconfidence)."
+  },
+  {
+   "source": "eval suite",
+   "relation": "uses",
+   "target": "asymmetric grading",
+   "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading",
+   "verifier": "supported",
+   "verifier_reason": "Eval suite is rebuilt around asymmetric grading.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Calibration",
+   "relation": "contrasts_with",
+   "target": "Selective classification",
+   "quote": "Calibration and selective classification are different measurements.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states calibration and selective classification are different measurements."
+  },
+  {
+   "source": "Calibration",
+   "relation": "measured_by",
+   "target": "ECE",
+   "quote": "Calibration asks whether a stated 80% confidence is right 80% of the time (ECE, reliability diagrams)",
+   "verifier": "supported",
+   "verifier_reason": "Calibration is assessed via ECE/reliability diagrams."
+  },
+  {
+   "source": "Selective classification",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "selective classification asks whether confidence separates right from wrong (AUROC, risk-coverage)",
+   "verifier": "supported",
+   "verifier_reason": "Selective classification is assessed via AUROC/risk-coverage."
+  },
+  {
+   "source": "risk-coverage",
+   "relation": "contrasts_with",
+   "target": "ECE",
+   "quote": "Evals must score risk-coverage curves, not aggregate ECE.",
+   "verifier": "supported",
+   "verifier_reason": "Risk-coverage curves are set against aggregate ECE ('not aggregate ECE')."
+  },
+  {
+   "source": "Multi-sample agreement",
+   "relation": "contrasts_with",
+   "target": "Verbalized confidence",
+   "quote": "multi-sample agreement is most reliable but costs N times tokens; verbalized confidence is cheap but collapses to 90-100",
+   "verifier": "supported",
+   "verifier_reason": "Multi-sample agreement and verbalized confidence are contrasted with tradeoffs."
+  },
+  {
+   "source": "Calibration",
+   "relation": "evaluated_on",
+   "target": "held-out grid",
+   "quote": "Calibration on a held-out grid stratified by difficulty",
+   "verifier": "supported",
+   "verifier_reason": "Calibration is on a held-out grid stratified by difficulty."
+  },
+  {
+   "source": "asymmetric scoring",
+   "relation": "uses",
+   "target": "reformed rubric",
+   "quote": "asymmetric scoring on a reformed rubric",
+   "verifier": "supported",
+   "verifier_reason": "Asymmetric scoring is on a reformed rubric.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "abstention quality",
+   "relation": "contrasts_with",
+   "target": "abstention rate",
+   "quote": "abstention quality scored separately from abstention rate",
+   "verifier": "supported",
+   "verifier_reason": "Abstention quality is scored separately from abstention rate."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Calibrated Abstention blog post",
+    "type": "Paper",
+    "quote": "Notes on: Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes - TianPan.co"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Calibrated Abstention blog post",
+    "relation": "proposed_by",
+    "target": "TianPan.co",
+    "quote": "Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes - TianPan.co"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 33,
+  "relations": 15
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "eval suite",
+   "relation": "uses",
+   "target": "risk-coverage",
+   "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading",
+   "verifier": "supported",
+   "verifier_reason": "Eval suite is rebuilt around risk-coverage.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "eval suite",
+   "relation": "uses",
+   "target": "per-stratum calibration",
+   "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading",
+   "verifier": "supported",
+   "verifier_reason": "Eval suite is rebuilt around per-stratum calibration.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "eval suite",
+   "relation": "uses",
+   "target": "abstention quality",
+   "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading",
+   "verifier": "supported",
+   "verifier_reason": "Eval suite is rebuilt around abstention quality.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

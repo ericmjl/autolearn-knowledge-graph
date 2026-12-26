@@ -13884,7 +13884,7 @@
   "type": "Concept",
   "quote": "A budgeted stopping policy closes this gap, by observing progress features at every step and choosing among continue, submit, and hand off",
   "id": "budgeted-stopping-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
@@ -13893,7 +13893,7 @@
   "type": "Method",
   "quote": "A discrete-time survival model turns those features into an estimate of the probability that the trajectory will eventually succeed, which prices the next step.",
   "id": "discrete-time-survival-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
@@ -13902,7 +13902,7 @@
   "type": "Concept",
   "quote": "A shared filesystem makes inter-agent state cheap to pass, but nothing stops the loop that reads it from running to a fixed cap.",
   "id": "shared-filesystem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
@@ -13911,7 +13911,7 @@
   "type": "Method",
   "quote": "The proposal compares heuristics, prompted self-assessment, sequential tests, and learned stopping rules across SWE-bench Lite, τ-bench retail and airline, and HotpotQA",
   "id": "learned-stopping-rules",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
@@ -13947,7 +13947,7 @@
   "type": "Metric",
   "quote": "on success value minus cost",
   "id": "success-value-minus-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
@@ -13956,7 +13956,7 @@
   "type": "Concept",
   "quote": "hand off with a structured summary rather than a confident wrong answer",
   "id": "hand-off",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
@@ -13965,7 +13965,7 @@
   "type": "Concept",
   "quote": "hand off with a structured summary rather than a confident wrong answer",
   "id": "structured-summary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
@@ -13974,7 +13974,7 @@
   "type": "Person",
   "quote": "Knowing when to stop: budget-aware termination for agent loops | Dennis Darko",
   "id": "dennis-darko",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "budget-contracts-turn-sufficiency-gates-into-a-termination-condition",
@@ -57663,6 +57663,240 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "Calibrated Abstention",
+  "type": "Concept",
+  "quote": "Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes",
+  "id": "calibrated-abstention",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "TianPan.co",
+  "type": "Organization",
+  "quote": "Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes - TianPan.co",
+  "id": "tianpan.co",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "Tian Pan",
+  "type": "Person",
+  "quote": "Tian Pan argues that calibrated abstention is a product feature the team must build",
+  "id": "tian-pan",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "overconfidence",
+  "type": "Concept",
+  "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence",
+  "id": "overconfidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "pre-training",
+  "type": "Concept",
+  "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence",
+  "id": "pre-training",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "RLHF reward models",
+  "type": "Tool",
+  "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence",
+  "id": "rlhf-reward-models",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "LLM judges",
+  "type": "Tool",
+  "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "user feedback",
+  "type": "Concept",
+  "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence",
+  "id": "user-feedback",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "eval suite",
+  "type": "Concept",
+  "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading",
+  "id": "eval-suite",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "risk-coverage",
+  "type": "Metric",
+  "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading",
+  "id": "risk-coverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "per-stratum calibration",
+  "type": "Metric",
+  "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading",
+  "id": "per-stratum-calibration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "abstention quality",
+  "type": "Metric",
+  "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading",
+  "id": "abstention-quality",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "asymmetric grading",
+  "type": "Concept",
+  "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading",
+  "id": "asymmetric-grading",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "Calibration",
+  "type": "Concept",
+  "quote": "Calibration asks whether a stated 80% confidence is right 80% of the time (ECE, reliability diagrams)",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "Selective classification",
+  "type": "Concept",
+  "quote": "selective classification asks whether confidence separates right from wrong (AUROC, risk-coverage)",
+  "id": "selective-classification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "ECE",
+  "type": "Metric",
+  "quote": "Calibration asks whether a stated 80% confidence is right 80% of the time (ECE, reliability diagrams)",
+  "id": "ece",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "selective classification asks whether confidence separates right from wrong (AUROC, risk-coverage)",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "Multi-sample agreement",
+  "type": "Method",
+  "quote": "multi-sample agreement is most reliable but costs N times tokens; verbalized confidence is cheap but collapses to 90-100",
+  "id": "multi-sample-agreement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "Verbalized confidence",
+  "type": "Method",
+  "quote": "multi-sample agreement is most reliable but costs N times tokens; verbalized confidence is cheap but collapses to 90-100",
+  "id": "verbalized-confidence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "RefusalBench",
+  "type": "Dataset",
+  "quote": "RefusalBench tests whether the model abstains appropriately on flawed retrieval",
+  "id": "refusalbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "held-out grid",
+  "type": "Dataset",
+  "quote": "Calibration on a held-out grid stratified by difficulty",
+  "id": "held-out-grid",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "abstention rate",
+  "type": "Concept",
+  "quote": "abstention quality scored separately from abstention rate",
+  "id": "abstention-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "asymmetric scoring",
+  "type": "Concept",
+  "quote": "asymmetric scoring on a reformed rubric",
+  "id": "asymmetric-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "reformed rubric",
+  "type": "Concept",
+  "quote": "asymmetric scoring on a reformed rubric",
+  "id": "reformed-rubric",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "Abstention",
+  "type": "Concept",
+  "quote": "Abstention is a product feature, not a model property.",
+  "id": "abstention",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+  "kind": "source-note",
+  "surface": "user trust",
+  "type": "Concept",
+  "quote": "one confident wrong answer costs more user trust than ten honest I-don't-knows",
+  "id": "user-trust",
+  "how": "new"
+ },
+ {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
   "kind": "source-note",
   "surface": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection",
@@ -84228,7 +84462,7 @@
   "type": "Paper",
   "quote": "Knowing when to stop: budget-aware termination for agent loops | Dennis Darko",
   "id": "knowing-when-to-stop-budget-aware-termination-for-agent-loops",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84237,7 +84471,7 @@
   "type": "Concept",
   "quote": "Knowing when to stop: budget-aware termination for agent loops | Dennis Darko",
   "id": "budget-aware-termination",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84246,7 +84480,7 @@
   "type": "Concept",
   "quote": "reframes agent termination as a budgeted optimal stopping problem",
   "id": "budgeted-optimal-stopping-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84255,7 +84489,7 @@
   "type": "Concept",
   "quote": "Instead of a fixed max_steps limit chosen by feel",
   "id": "max_steps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84264,7 +84498,7 @@
   "type": "Concept",
   "quote": "the loop observes progress features at each step",
   "id": "progress-features",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84273,7 +84507,7 @@
   "type": "Concept",
   "quote": "with the objective of expected success value minus cost",
   "id": "expected-success-value-minus-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84282,7 +84516,7 @@
   "type": "Concept",
   "quote": "so early-stop regret can be measured for any future policy",
   "id": "early-stop-regret",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84291,7 +84525,7 @@
   "type": "Concept",
   "quote": "tests whether a structured handoff summary helps a human or stronger model finish the task",
   "id": "structured-handoff-summary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84300,7 +84534,7 @@
   "type": "Concept",
   "quote": "Fixed step limits are a blunt instrument.",
   "id": "fixed-step-limits",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84309,7 +84543,7 @@
   "type": "Concept",
   "quote": "Three termination actions with distinct values.",
   "id": "termination-actions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84318,7 +84552,7 @@
   "type": "Concept",
   "quote": "the objective is expected utility",
   "id": "expected-utility",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84354,7 +84588,7 @@
   "type": "Concept",
   "quote": "When a policy hands off, the agent writes a structured summary with the goal, steps tried, evidence gathered, current hypothesis, and the blocking issue.",
   "id": "hand-off",
-  "how": "auto-merge string=0.94 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84372,7 +84606,7 @@
   "type": "Concept",
   "quote": "stopping policies are part of any honest comparison",
   "id": "stopping-policies",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84390,7 +84624,7 @@
   "type": "Method",
   "quote": "Policies compared include heuristics, prompted self-assessment, sequential tests, and learned stopping rules.",
   "id": "prompted-self-assessment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84399,7 +84633,7 @@
   "type": "Method",
   "quote": "Policies compared include heuristics, prompted self-assessment, sequential tests, and learned stopping rules.",
   "id": "sequential-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84417,7 +84651,7 @@
   "type": "Method",
   "quote": "simple baselines with retries can be competitive when cost is ignored",
   "id": "simple-baselines-with-retries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
@@ -84426,7 +84660,7 @@
   "type": "Concept",
   "quote": "stopping policies are part of any honest comparison",
   "id": "honest-comparison",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
@@ -131155,6 +131389,114 @@
   "quote": "even 100%-of-traffic evaluation misses the 5-10% factual inconsistency",
   "id": "100--of-traffic-evaluation",
   "how": "alias"
+ },
+ {
+  "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+  "kind": "evergreen",
+  "surface": "abstention layer",
+  "type": "Concept",
+  "quote": "Build the abstention layer with per-class thresholds, log the abstention rate per class next to accuracy",
+  "id": "abstention-layer",
+  "how": "new"
+ },
+ {
+  "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+  "kind": "evergreen",
+  "surface": "per-class thresholds",
+  "type": "Concept",
+  "quote": "Build the abstention layer with per-class thresholds, log the abstention rate per class next to accuracy",
+  "id": "per-class-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+  "kind": "evergreen",
+  "surface": "logging surface",
+  "type": "Concept",
+  "quote": "a logging surface that slices abstention rates by query class with drift monitoring",
+  "id": "logging-surface",
+  "how": "new"
+ },
+ {
+  "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+  "kind": "evergreen",
+  "surface": "drift monitoring",
+  "type": "Concept",
+  "quote": "a logging surface that slices abstention rates by query class with drift monitoring",
+  "id": "drift-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+  "kind": "evergreen",
+  "surface": "risk-coverage curve",
+  "type": "Concept",
+  "quote": "The eval upgrade is a risk-coverage curve: at each candidate threshold, the fraction of traffic answered and the accuracy on the answered portion",
+  "id": "risk-coverage-curves",
+  "how": "alias"
+ },
+ {
+  "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "The eval upgrade is a risk-coverage curve: at each candidate threshold, the fraction of traffic answered and the accuracy on the answered portion",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+  "kind": "evergreen",
+  "surface": "fusion gate",
+  "type": "Concept",
+  "quote": "the fusion gate tells the generator when to answer, abstain, or state disagreement",
+  "id": "fusion-gate",
+  "how": "new"
+ },
+ {
+  "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+  "kind": "evergreen",
+  "surface": "disagreement",
+  "type": "Concept",
+  "quote": "the fusion gate tells the generator when to answer, abstain, or state disagreement",
+  "id": "disagreement",
+  "how": "alias"
+ },
+ {
+  "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+  "kind": "evergreen",
+  "surface": "global epistemic uncertainty",
+  "type": "Concept",
+  "quote": "disagreement routes into global epistemic uncertainty with tau_1 and tau_2 validation-selected operating points",
+  "id": "global-epistemic-uncertainty",
+  "how": "alias"
+ },
+ {
+  "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+  "kind": "evergreen",
+  "surface": "abstention drift canary",
+  "type": "Concept",
+  "quote": "the logging surface tells the operator when that same decision is stale (see: abstention drift canary)",
+  "id": "abstention-drift-canary",
+  "how": "new"
+ },
+ {
+  "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+  "kind": "evergreen",
+  "surface": "calibrated-abstention source",
+  "type": "Paper",
+  "quote": "In the calibrated-abstention source, the abstention layer carries a cheap uncertainty signal",
+  "id": "calibrated-abstention-source",
+  "how": "new"
+ },
+ {
+  "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+  "kind": "evergreen",
+  "surface": "static gate",
+  "type": "Concept",
+  "quote": "when production traffic shifts, the abstention rate on each class moves underneath a static gate",
+  "id": "static-gate",
+  "how": "new"
  },
  {
   "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",

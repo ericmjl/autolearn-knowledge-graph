@@ -1,0 +1,46 @@
+{
+ "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 966,
+ "completion_tokens": 682,
+ "reasoning_tokens": 515,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.7,
+ "completion_tokens_all": 682,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "abstention layer",
+   "relation": "uses",
+   "target": "per-class thresholds",
+   "verdict": "supported",
+   "reason": "Quote says build the abstention layer with per-class thresholds."
+  },
+  {
+   "id": 1,
+   "source": "logging surface",
+   "relation": "uses",
+   "target": "drift monitoring",
+   "verdict": "supported",
+   "reason": "Quote describes the logging surface using drift monitoring."
+  },
+  {
+   "id": 2,
+   "source": "risk-coverage curve",
+   "relation": "uses",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is a reported component/metric, not an active tool used."
+  },
+  {
+   "id": 3,
+   "source": "fusion gate",
+   "relation": "uses",
+   "target": "disagreement",
+   "verdict": "co_mention",
+   "reason": "Disagreement is an output option, not a tool/input used by the gate."
+  }
+ ]
+}

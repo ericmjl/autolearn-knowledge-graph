@@ -62215,6 +62215,138 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "overconfidence": {
+   "name": "overconfidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-training": {
+   "name": "pre-training",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rlhf-reward-models": {
+   "name": "RLHF reward models",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "user-feedback": {
+   "name": "user feedback",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "risk-coverage": {
+   "name": "risk-coverage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-stratum-calibration": {
+   "name": "per-stratum calibration",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstention-quality": {
+   "name": "abstention quality",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "asymmetric-grading": {
+   "name": "asymmetric grading",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selective-classification": {
+   "name": "Selective classification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-sample-agreement": {
+   "name": "Multi-sample agreement",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refusalbench": {
+   "name": "RefusalBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-grid": {
+   "name": "held-out grid",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "asymmetric-scoring": {
+   "name": "asymmetric scoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reformed-rubric": {
+   "name": "reformed rubric",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "user-trust": {
+   "name": "user trust",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstention-layer": {
+   "name": "abstention layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-class-thresholds": {
+   "name": "per-class thresholds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "logging-surface": {
+   "name": "logging surface",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fusion-gate": {
+   "name": "fusion gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstention-drift-canary": {
+   "name": "abstention drift canary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibrated-abstention-source": {
+   "name": "calibrated-abstention source",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-gate": {
+   "name": "static gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -95860,6 +95992,156 @@
    "string": 0.75,
    "cosine": 0.73,
    "note": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "overconfidence",
+   "b": "over-confidence",
+   "b_id": "over-confidence",
+   "string": 0.966,
+   "cosine": 0.865,
+   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pre-training",
+   "b": "retraining",
+   "b_id": "retraining",
+   "string": 0.909,
+   "cosine": 0.8,
+   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "user feedback",
+   "b": "feedback",
+   "b_id": "feedback",
+   "string": 0.762,
+   "cosine": 0.907,
+   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "risk-coverage",
+   "b": "task coverage",
+   "b_id": "task-coverage",
+   "string": 0.846,
+   "cosine": 0.788,
+   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "abstention quality",
+   "b": "action quality",
+   "b_id": "action-quality",
+   "string": 0.812,
+   "cosine": 0.752,
+   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "asymmetric grading",
+   "b": "answer grading",
+   "b_id": "answer-grading",
+   "string": 0.75,
+   "cosine": 0.81,
+   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Selective classification",
+   "b": "Selective verification",
+   "b_id": "selective-verification",
+   "string": 0.826,
+   "cosine": 0.838,
+   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Multi-sample agreement",
+   "b": "sampling agreement",
+   "b_id": "sampling-agreement",
+   "string": 0.75,
+   "cosine": 0.87,
+   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "asymmetric scoring",
+   "b": "asymmetric grading",
+   "b_id": "asymmetric-grading",
+   "string": 0.833,
+   "cosine": 0.877,
+   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "user trust",
+   "b": "self-trust",
+   "b_id": "self-trust",
+   "string": 0.8,
+   "cosine": 0.839,
+   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "abstention layer",
+   "b": "Abstraction layers",
+   "b_id": "abstraction-layers",
+   "string": 0.848,
+   "cosine": 0.791,
+   "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-class thresholds",
+   "b": "per-task threshold",
+   "b_id": "per-task-threshold",
+   "string": 0.865,
+   "cosine": 0.856,
+   "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fusion gate",
+   "b": "union gate",
+   "b_id": "union-gate",
+   "string": 0.857,
+   "cosine": 0.778,
+   "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "abstention drift canary",
+   "b": "Abstention drift",
+   "b_id": "abstention-drift",
+   "string": 0.821,
+   "cosine": 0.876,
+   "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "static gate",
+   "b": "Semantic gates",
+   "b_id": "semantic-gates",
+   "string": 0.833,
+   "cosine": 0.725,
+   "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

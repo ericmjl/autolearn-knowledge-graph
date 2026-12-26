@@ -1,0 +1,126 @@
+{
+ "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1e3123e5cc91f73d",
+ "extracted_at": "2026-12-26T07:21:47-05:00",
+ "prompt_tokens": 1380,
+ "completion_tokens": 5081,
+ "reasoning_tokens": 4217,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 181.1,
+ "completion_tokens_all": 5081,
+ "entities": [
+  {
+   "name": "abstention layer",
+   "type": "Concept",
+   "quote": "Build the abstention layer with per-class thresholds, log the abstention rate per class next to accuracy"
+  },
+  {
+   "name": "per-class thresholds",
+   "type": "Concept",
+   "quote": "Build the abstention layer with per-class thresholds, log the abstention rate per class next to accuracy"
+  },
+  {
+   "name": "logging surface",
+   "type": "Concept",
+   "quote": "a logging surface that slices abstention rates by query class with drift monitoring"
+  },
+  {
+   "name": "drift monitoring",
+   "type": "Concept",
+   "quote": "a logging surface that slices abstention rates by query class with drift monitoring"
+  },
+  {
+   "name": "risk-coverage curve",
+   "type": "Concept",
+   "quote": "The eval upgrade is a risk-coverage curve: at each candidate threshold, the fraction of traffic answered and the accuracy on the answered portion"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "The eval upgrade is a risk-coverage curve: at each candidate threshold, the fraction of traffic answered and the accuracy on the answered portion"
+  },
+  {
+   "name": "fusion gate",
+   "type": "Concept",
+   "quote": "the fusion gate tells the generator when to answer, abstain, or state disagreement"
+  },
+  {
+   "name": "disagreement",
+   "type": "Concept",
+   "quote": "the fusion gate tells the generator when to answer, abstain, or state disagreement"
+  },
+  {
+   "name": "global epistemic uncertainty",
+   "type": "Concept",
+   "quote": "disagreement routes into global epistemic uncertainty with tau_1 and tau_2 validation-selected operating points"
+  },
+  {
+   "name": "abstention drift canary",
+   "type": "Concept",
+   "quote": "the logging surface tells the operator when that same decision is stale (see: abstention drift canary)"
+  },
+  {
+   "name": "calibrated-abstention source",
+   "type": "Paper",
+   "quote": "In the calibrated-abstention source, the abstention layer carries a cheap uncertainty signal"
+  },
+  {
+   "name": "static gate",
+   "type": "Concept",
+   "quote": "when production traffic shifts, the abstention rate on each class moves underneath a static gate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "abstention layer",
+   "relation": "uses",
+   "target": "per-class thresholds",
+   "quote": "Build the abstention layer with per-class thresholds, log the abstention rate per class next to accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote says build the abstention layer with per-class thresholds.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "logging surface",
+   "relation": "uses",
+   "target": "drift monitoring",
+   "quote": "a logging surface that slices abstention rates by query class with drift monitoring",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes the logging surface using drift monitoring.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "risk-coverage curve",
+   "relation": "uses",
+   "target": "accuracy",
+   "quote": "The eval upgrade is a risk-coverage curve: at each candidate threshold, the fraction of traffic answered and the accuracy on the answered portion",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is a reported component/metric, not an active tool used.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "fusion gate",
+   "relation": "uses",
+   "target": "disagreement",
+   "quote": "the fusion gate tells the generator when to answer, abstain, or state disagreement",
+   "verifier": "co_mention",
+   "verifier_reason": "Disagreement is an output option, not a tool/input used by the gate."
+  }
+ ]
+}

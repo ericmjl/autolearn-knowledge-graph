@@ -1,0 +1,126 @@
+{
+ "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 14,
+ "prompt_tokens": 1400,
+ "completion_tokens": 1567,
+ "reasoning_tokens": 981,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.2,
+ "completion_tokens_all": 1567,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Calibrated Abstention",
+   "relation": "proposed_by",
+   "target": "Tian Pan",
+   "verdict": "supported",
+   "reason": "Tian Pan argues calibrated abstention is a feature the team must build; he advocates/proposes it."
+  },
+  {
+   "id": 1,
+   "source": "Calibrated Abstention",
+   "relation": "contrasts_with",
+   "target": "overconfidence",
+   "verdict": "supported",
+   "reason": "Calibrated abstention is set against overconfidence (stack pushes toward overconfidence)."
+  },
+  {
+   "id": 2,
+   "source": "eval suite",
+   "relation": "uses",
+   "target": "risk-coverage",
+   "verdict": "supported",
+   "reason": "Eval suite is rebuilt around risk-coverage."
+  },
+  {
+   "id": 3,
+   "source": "eval suite",
+   "relation": "uses",
+   "target": "per-stratum calibration",
+   "verdict": "supported",
+   "reason": "Eval suite is rebuilt around per-stratum calibration."
+  },
+  {
+   "id": 4,
+   "source": "eval suite",
+   "relation": "uses",
+   "target": "abstention quality",
+   "verdict": "supported",
+   "reason": "Eval suite is rebuilt around abstention quality."
+  },
+  {
+   "id": 5,
+   "source": "eval suite",
+   "relation": "uses",
+   "target": "asymmetric grading",
+   "verdict": "supported",
+   "reason": "Eval suite is rebuilt around asymmetric grading."
+  },
+  {
+   "id": 6,
+   "source": "Calibration",
+   "relation": "contrasts_with",
+   "target": "Selective classification",
+   "verdict": "supported",
+   "reason": "Quote states calibration and selective classification are different measurements."
+  },
+  {
+   "id": 7,
+   "source": "Calibration",
+   "relation": "measured_by",
+   "target": "ECE",
+   "verdict": "supported",
+   "reason": "Calibration is assessed via ECE/reliability diagrams."
+  },
+  {
+   "id": 8,
+   "source": "Selective classification",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Selective classification is assessed via AUROC/risk-coverage."
+  },
+  {
+   "id": 9,
+   "source": "risk-coverage",
+   "relation": "contrasts_with",
+   "target": "ECE",
+   "verdict": "supported",
+   "reason": "Risk-coverage curves are set against aggregate ECE ('not aggregate ECE')."
+  },
+  {
+   "id": 10,
+   "source": "Multi-sample agreement",
+   "relation": "contrasts_with",
+   "target": "Verbalized confidence",
+   "verdict": "supported",
+   "reason": "Multi-sample agreement and verbalized confidence are contrasted with tradeoffs."
+  },
+  {
+   "id": 11,
+   "source": "Calibration",
+   "relation": "evaluated_on",
+   "target": "held-out grid",
+   "verdict": "supported",
+   "reason": "Calibration is on a held-out grid stratified by difficulty."
+  },
+  {
+   "id": 12,
+   "source": "asymmetric scoring",
+   "relation": "uses",
+   "target": "reformed rubric",
+   "verdict": "supported",
+   "reason": "Asymmetric scoring is on a reformed rubric."
+  },
+  {
+   "id": 13,
+   "source": "abstention quality",
+   "relation": "contrasts_with",
+   "target": "abstention rate",
+   "verdict": "supported",
+   "reason": "Abstention quality is scored separately from abstention rate."
+  }
+ ]
+}
