@@ -2078,6 +2078,13 @@
   "publication": "GitHub",
   "date": "2026-09-07"
  },
+ "github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four": {
+  "title": "GitHub - sonal0212/model-governance-gate: Model/prompt registry with evaluation gates, four-eyes approval, drift monitoring (PSI/KS), rollback and a tamper-evident audit trail.",
+  "url": "https://github.com/sonal0212/model-governance-gate",
+  "authors": "",
+  "publication": "GitHub",
+  "date": "2026-12-10"
+ },
  "github-verifyrun-verify-run-deterministic-runtime-gating-and-replayable-decision-receipts": {
   "title": "GitHub - verifyrun/verify-run: Deterministic runtime gating and replayable decision receipts for consequential software.",
   "url": "https://github.com/verifyrun/verify-run",
