@@ -4843,6 +4843,13 @@
   "publication": "Epoch AI",
   "date": "2026-09-22"
  },
+ "the-political-economy-of-multi-agent-governance": {
+  "title": "The political economy of multi-agent governance",
+  "url": "https://www.anthropic.com/research/multi-agent-governance",
+  "authors": "Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, Deep Ganguli",
+  "publication": "Anthropic",
+  "date": "2026-12-09"
+ },
  "the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates": {
   "title": "The RAG Dedup Step That Broke Silently and Flooded Your Top-K With Near-Duplicates - TianPan.co",
   "url": "https://tianpan.co/blog/2026/06/03/the-rag-dedup-step-that-broke-silently-and-flooded-your-top-k-with-near-duplicates",
