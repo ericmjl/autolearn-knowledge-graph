@@ -29313,6 +29313,114 @@
   "how": "alias"
  },
  {
+  "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+  "kind": "evergreen",
+  "surface": "Frozen anchors",
+  "type": "Concept",
+  "quote": "Frozen anchors plus rotating pools keep eval trendable while slices refresh.",
+  "id": "frozen-anchors",
+  "how": "new"
+ },
+ {
+  "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+  "kind": "evergreen",
+  "surface": "rotating pool",
+  "type": "Concept",
+  "quote": "A rotating pool drawn from a recent window adds fresh slices on a fixed cadence",
+  "id": "rotating-pool",
+  "how": "new"
+ },
+ {
+  "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+  "kind": "evergreen",
+  "surface": "power analysis",
+  "type": "Method",
+  "quote": "A fixed anchor sized by power analysis carries the trend line across model generations",
+  "id": "power-analysis",
+  "how": "new"
+ },
+ {
+  "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+  "kind": "evergreen",
+  "surface": "CLT-based intervals",
+  "type": "Method",
+  "quote": "CLT-based intervals run too narrow below a few hundred items",
+  "id": "clt-based-intervals",
+  "how": "new"
+ },
+ {
+  "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+  "kind": "evergreen",
+  "surface": "bootstrap or Bayesian intervals",
+  "type": "Method",
+  "quote": "which argues for bootstrap or Bayesian intervals on per-slice results",
+  "id": "bootstrap-or-bayesian-intervals",
+  "how": "new"
+ },
+ {
+  "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+  "kind": "evergreen",
+  "surface": "per-slice MMD trigger",
+  "type": "Method",
+  "quote": "The per-slice MMD trigger from the per-slice MMD note then sizes the refresh",
+  "id": "per-slice-mmd-trigger",
+  "how": "new"
+ },
+ {
+  "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+  "kind": "evergreen",
+  "surface": "noise floor",
+  "type": "Concept",
+  "quote": "slices past three to five times the noise floor get thirty to fifty new items appended",
+  "id": "noise-floor",
+  "how": "alias"
+ },
+ {
+  "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+  "kind": "evergreen",
+  "surface": "contamination probe",
+  "type": "Method",
+  "quote": "a contamination probe compares scores on items created before and after each model's training cutoff",
+  "id": "contamination-probe",
+  "how": "new"
+ },
+ {
+  "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+  "kind": "evergreen",
+  "surface": "training cutoff",
+  "type": "Concept",
+  "quote": "a contamination probe compares scores on items created before and after each model's training cutoff",
+  "id": "training-cutoff",
+  "how": "new"
+ },
+ {
+  "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+  "kind": "evergreen",
+  "surface": "SourceX",
+  "type": "Organization",
+  "quote": "According to the SourceX refresh guidance",
+  "id": "sourcex",
+  "how": "new"
+ },
+ {
+  "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+  "kind": "evergreen",
+  "surface": "label error rate",
+  "type": "Metric",
+  "quote": "the average label error rate across ten widely used test sets is at least 3.3%",
+  "id": "label-error-rate",
+  "how": "new"
+ },
+ {
+  "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+  "kind": "evergreen",
+  "surface": "fixed cadence",
+  "type": "Concept",
+  "quote": "adds fresh slices on a fixed cadence",
+  "id": "fixed-cadence",
+  "how": "new"
+ },
+ {
   "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
   "kind": "evergreen",
   "surface": "ALFWorld",
@@ -68787,6 +68895,213 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "Eval Set Refresh",
+  "type": "Concept",
+  "quote": "Notes on: Eval Set Refresh: Saturation, Drift, Leakage | SourceX",
+  "id": "eval-set-refresh",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "Saturation",
+  "type": "Concept",
+  "quote": "Eval Set Refresh: Saturation, Drift, Leakage | SourceX",
+  "id": "saturation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "Drift",
+  "type": "Concept",
+  "quote": "Eval Set Refresh: Saturation, Drift, Leakage | SourceX",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "Leakage",
+  "type": "Concept",
+  "quote": "Eval Set Refresh: Saturation, Drift, Leakage | SourceX",
+  "id": "leakage",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "SourceX",
+  "type": "Organization",
+  "quote": "Notes on: Eval Set Refresh: Saturation, Drift, Leakage | SourceX",
+  "id": "sourcex",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "refresh cadence",
+  "type": "Concept",
+  "quote": "a refresh cadence for eval sets",
+  "id": "refresh-cadence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "contamination probe",
+  "type": "Method",
+  "quote": "running a contamination probe comparing scores before and after each model's training cutoff",
+  "id": "contamination-probe",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "training cutoff",
+  "type": "Concept",
+  "quote": "each model's training cutoff",
+  "id": "training-cutoff",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "standard error",
+  "type": "Metric",
+  "quote": "a 95% score has a standard error near one point",
+  "id": "standard-errors",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "bootstrap intervals",
+  "type": "Method",
+  "quote": "bootstrap or Bayesian intervals apply below a few hundred items",
+  "id": "bootstrap-interval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "Bayesian intervals",
+  "type": "Method",
+  "quote": "bootstrap or Bayesian intervals apply below a few hundred items",
+  "id": "bayesian-intervals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "label noise",
+  "type": "Concept",
+  "quote": "Label noise lowers the ceiling below 100%, so on a noisy set the last points of improvement can be models agreeing with wrong gold labels.",
+  "id": "label-noise",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "bootstrap",
+  "type": "Method",
+  "quote": "Use bootstrap or Bayesian intervals below a few hundred items.",
+  "id": "bootstrap",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "CLT-based intervals",
+  "type": "Method",
+  "quote": "ICML 2025 argues CLT-based intervals become too narrow below a few hundred datapoints, so per-slice results need bootstrap or Bayesian intervals.",
+  "id": "clt-based-intervals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "ICML 2025",
+  "type": "Paper",
+  "quote": "ICML 2025 argues CLT-based intervals become too narrow below a few hundred datapoints, so per-slice results need bootstrap or Bayesian intervals.",
+  "id": "icml-2025",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "eval set",
+  "type": "Concept",
+  "quote": "An eval set needs attention when it saturates, drifts or leaks, and each failure shows up in different telemetry, so the fix differs per trigger.",
+  "id": "eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "95% score",
+  "type": "Metric",
+  "quote": "A 95% score on a 500-item binary set has a standard error near one point.",
+  "id": "95-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "fixed anchor",
+  "type": "Concept",
+  "quote": "Keep a fixed anchor sized by power analysis for trend continuity",
+  "id": "fixed-anchor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "reserve pool",
+  "type": "Concept",
+  "quote": "keep a reserve pool so a leakage event does not force an emergency sourcing cycle",
+  "id": "reserve-pool",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "power analysis",
+  "type": "Method",
+  "quote": "Keep a fixed anchor sized by power analysis for trend continuity",
+  "id": "power-analysis",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "leakage event",
+  "type": "Concept",
+  "quote": "so a leakage event does not force an emergency sourcing cycle",
+  "id": "leakage-event",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "emergency sourcing cycle",
+  "type": "Concept",
+  "quote": "so a leakage event does not force an emergency sourcing cycle",
+  "id": "emergency-sourcing-cycle",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+  "kind": "source-note",
+  "surface": "Frozen anchor plus rotating pool with a reserve pool",
+  "type": "Concept",
+  "quote": "Frozen anchor plus rotating pool with a reserve pool.",
+  "id": "frozen-anchor-plus-rotating-pool-with-a-reserve-pool",
+  "how": "new"
+ },
+ {
   "note": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
   "kind": "source-note",
   "surface": "Eval set",
@@ -93300,7 +93615,7 @@
   "type": "Tool",
   "quote": "runs mlflow.genai.evaluate on the trace collection",
   "id": "mlflow.genai.evaluate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
@@ -93309,7 +93624,7 @@
   "type": "Method",
   "quote": "defines built-in or custom scorers",
   "id": "scorers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
@@ -93318,7 +93633,7 @@
   "type": "Method",
   "quote": "The docs show RetrievalGroundedness (output grounded in retrieved data)",
   "id": "retrievalgroundedness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
@@ -93327,7 +93642,7 @@
   "type": "Method",
   "quote": "RelevanceToQuery (output relevant to the request)",
   "id": "relevancetoquery",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
@@ -93336,7 +93651,7 @@
   "type": "Method",
   "quote": "Guidelines (custom LLM-judged criteria)",
   "id": "guidelines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
@@ -93345,7 +93660,7 @@
   "type": "Tool",
   "quote": "with the default judge model openai:/gpt-4.1-mini and a model parameter to override it",
   "id": "openai-gpt-4.1-mini",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
@@ -93354,7 +93669,7 @@
   "type": "Tool",
   "quote": "Annotate a trace in the MLflow UI via the Assessments button",
   "id": "assessments",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
@@ -93363,7 +93678,7 @@
   "type": "Tool",
   "quote": "record end-user feedback from production with mlflow.log_feedback()",
   "id": "mlflow.log_feedback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
@@ -93372,7 +93687,7 @@
   "type": "Tool",
   "quote": "run evaluation and analyze results in the MLflow UI",
   "id": "mlflow-ui",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
@@ -93381,7 +93696,7 @@
   "type": "Concept",
   "quote": "The MLflow UI creates a new Run and logs evaluation results",
   "id": "run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
@@ -133692,7 +134007,7 @@
   "type": "Concept",
   "quote": "Production trace evaluation catches step-level failures behind correct answers and doubles as cheap offline evaluation.",
   "id": "production-trace-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
@@ -133737,7 +134052,7 @@
   "type": "Metric",
   "quote": "results log as a new run with per-trace scores and rationales",
   "id": "per-trace-scores",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
@@ -133755,7 +134070,7 @@
   "type": "Method",
   "quote": "The production workflow, per the MLflow source, annotates traces with ground truth",
   "id": "production-workflow",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",

@@ -53753,7 +53753,9 @@
   "bootstrap-interval": {
    "name": "bootstrap interval",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "bootstrap intervals"
+   ],
    "status": "auto"
   },
   "order-swap": {
@@ -61855,6 +61857,138 @@
   "production-workflow": {
    "name": "production workflow",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-anchors": {
+   "name": "Frozen anchors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rotating-pool": {
+   "name": "rotating pool",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "power-analysis": {
+   "name": "power analysis",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clt-based-intervals": {
+   "name": "CLT-based intervals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bootstrap-or-bayesian-intervals": {
+   "name": "bootstrap or Bayesian intervals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-slice-mmd-trigger": {
+   "name": "per-slice MMD trigger",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contamination-probe": {
+   "name": "contamination probe",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "training-cutoff": {
+   "name": "training cutoff",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sourcex": {
+   "name": "SourceX",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "label-error-rate": {
+   "name": "label error rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-cadence": {
+   "name": "fixed cadence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-set-refresh": {
+   "name": "Eval Set Refresh",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refresh-cadence": {
+   "name": "refresh cadence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bayesian-intervals": {
+   "name": "Bayesian intervals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "label-noise": {
+   "name": "label noise",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "icml-2025": {
+   "name": "ICML 2025",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "95-score": {
+   "name": "95% score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-anchor": {
+   "name": "fixed anchor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reserve-pool": {
+   "name": "reserve pool",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leakage-event": {
+   "name": "leakage event",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "emergency-sourcing-cycle": {
+   "name": "emergency sourcing cycle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-anchor-plus-rotating-pool-with-a-reserve-pool": {
+   "name": "Frozen anchor plus rotating pool with a reserve pool",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -95282,6 +95416,116 @@
    "string": 0.895,
    "cosine": 0.888,
    "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Frozen anchors",
+   "b": "frozen anchor set",
+   "b_id": "frozen-anchor-set",
+   "string": 0.867,
+   "cosine": 0.895,
+   "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "power analysis",
+   "b": "error analysis",
+   "b_id": "error-analysis",
+   "string": 0.769,
+   "cosine": 0.787,
+   "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bootstrap or Bayesian intervals",
+   "b": "bootstrap confidence intervals",
+   "b_id": "bootstrap-confidence-intervals",
+   "string": 0.746,
+   "cosine": 0.884,
+   "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "contamination probe",
+   "b": "activation probes",
+   "b_id": "activation-probes",
+   "string": 0.8,
+   "cosine": 0.759,
+   "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "label error rate",
+   "b": "tool-error rate",
+   "b_id": "tool-error-rate",
+   "string": 0.774,
+   "cosine": 0.812,
+   "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Eval Set Refresh",
+   "b": "gold set refresh",
+   "b_id": "gold-set-refresh",
+   "string": 0.812,
+   "cosine": 0.748,
+   "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "refresh cadence",
+   "b": "review cadence",
+   "b_id": "review-cadence",
+   "string": 0.759,
+   "cosine": 0.825,
+   "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "label noise",
+   "b": "eval noise",
+   "b_id": "eval-noise",
+   "string": 0.762,
+   "cosine": 0.787,
+   "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ICML 2025",
+   "b": "ICML 2023 paper",
+   "b_id": "icml-2023-paper",
+   "string": 0.667,
+   "cosine": 0.867,
+   "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "95% score",
+   "b": "z-score",
+   "b_id": "z-score",
+   "string": 0.8,
+   "cosine": 0.698,
+   "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "leakage event",
+   "b": "Leakage prevention",
+   "b_id": "leakage-prevention",
+   "string": 0.839,
+   "cosine": 0.783,
+   "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,142 @@
+{
+ "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+ "verifier_version": "v2",
+ "candidates": 16,
+ "prompt_tokens": 1565,
+ "completion_tokens": 2106,
+ "reasoning_tokens": 1483,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 53.0,
+ "completion_tokens_all": 2106,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Drift",
+   "relation": "part_of",
+   "target": "refresh cadence",
+   "verdict": "supported",
+   "reason": "Drift is listed as one of three triggers driving the refresh cadence."
+  },
+  {
+   "id": 1,
+   "source": "Leakage",
+   "relation": "part_of",
+   "target": "refresh cadence",
+   "verdict": "supported",
+   "reason": "Leakage is listed as one of three triggers driving the refresh cadence."
+  },
+  {
+   "id": 2,
+   "source": "Saturation",
+   "relation": "uses",
+   "target": "contamination probe",
+   "verdict": "supported",
+   "reason": "Saturation is diagnosed by running a contamination probe."
+  },
+  {
+   "id": 3,
+   "source": "contamination probe",
+   "relation": "depends_on",
+   "target": "training cutoff",
+   "verdict": "supported",
+   "reason": "The probe compares scores before and after each model's training cutoff."
+  },
+  {
+   "id": 4,
+   "source": "bootstrap intervals",
+   "relation": "depends_on",
+   "target": "standard error",
+   "verdict": "co_mention",
+   "reason": "Standard error motivates bootstrap intervals but is not required by them."
+  },
+  {
+   "id": 5,
+   "source": "Bayesian intervals",
+   "relation": "depends_on",
+   "target": "standard error",
+   "verdict": "co_mention",
+   "reason": "Standard error motivates Bayesian intervals but is not required by them."
+  },
+  {
+   "id": 6,
+   "source": "Saturation",
+   "relation": "contrasts_with",
+   "target": "Drift",
+   "verdict": "supported",
+   "reason": "Saturation and drift are described as separate triggers with separate thresholds."
+  },
+  {
+   "id": 7,
+   "source": "Leakage",
+   "relation": "contrasts_with",
+   "target": "Saturation",
+   "verdict": "supported",
+   "reason": "The contamination probe explicitly separates leakage from saturation."
+  },
+  {
+   "id": 8,
+   "source": "bootstrap",
+   "relation": "improves_on",
+   "target": "CLT-based intervals",
+   "verdict": "supported",
+   "reason": "CLT intervals are too narrow, so bootstrap intervals are needed instead."
+  },
+  {
+   "id": 9,
+   "source": "Bayesian intervals",
+   "relation": "improves_on",
+   "target": "CLT-based intervals",
+   "verdict": "supported",
+   "reason": "CLT intervals are too narrow, so Bayesian intervals are needed instead."
+  },
+  {
+   "id": 10,
+   "source": "ICML 2025",
+   "relation": "contrasts_with",
+   "target": "CLT-based intervals",
+   "verdict": "co_mention",
+   "reason": "ICML 2025 argues about CLT intervals; no contrast between them is asserted."
+  },
+  {
+   "id": 11,
+   "source": "95% score",
+   "relation": "measured_by",
+   "target": "standard error",
+   "verdict": "supported",
+   "reason": "The 95% score is described as having a standard error near one point."
+  },
+  {
+   "id": 12,
+   "source": "fixed anchor",
+   "relation": "uses",
+   "target": "power analysis",
+   "verdict": "supported",
+   "reason": "The fixed anchor is explicitly sized by power analysis."
+  },
+  {
+   "id": 13,
+   "source": "fixed anchor",
+   "relation": "part_of",
+   "target": "Frozen anchor plus rotating pool with a reserve pool",
+   "verdict": "supported",
+   "reason": "Fixed anchor is part of the frozen anchor plus rotating pool design."
+  },
+  {
+   "id": 14,
+   "source": "reserve pool",
+   "relation": "part_of",
+   "target": "Frozen anchor plus rotating pool with a reserve pool",
+   "verdict": "supported",
+   "reason": "Reserve pool is explicitly included in the named pool design."
+  },
+  {
+   "id": 15,
+   "source": "reserve pool",
+   "relation": "contrasts_with",
+   "target": "emergency sourcing cycle",
+   "verdict": "supported",
+   "reason": "Reserve pool is kept to avoid an emergency sourcing cycle."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1084,
+ "completion_tokens": 1152,
+ "reasoning_tokens": 923,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 41.0,
+ "completion_tokens_all": 1152,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Frozen anchors",
+   "relation": "uses",
+   "target": "power analysis",
+   "verdict": "supported",
+   "reason": "Quote says fixed anchor is sized by power analysis."
+  },
+  {
+   "id": 1,
+   "source": "bootstrap or Bayesian intervals",
+   "relation": "improves_on",
+   "target": "CLT-based intervals",
+   "verdict": "supported",
+   "reason": "CLT intervals too narrow; argues for bootstrap/Bayesian intervals."
+  },
+  {
+   "id": 2,
+   "source": "per-slice MMD trigger",
+   "relation": "depends_on",
+   "target": "noise floor",
+   "verdict": "supported",
+   "reason": "Trigger sizes refresh relative to noise floor."
+  },
+  {
+   "id": 3,
+   "source": "SourceX",
+   "relation": "uses",
+   "target": "label error rate",
+   "verdict": "co_mention",
+   "reason": "Label error rate is mentioned as context, not clearly used by SourceX."
+  },
+  {
+   "id": 4,
+   "source": "contamination probe",
+   "relation": "uses",
+   "target": "training cutoff",
+   "verdict": "supported",
+   "reason": "Probe compares scores before and after training cutoff."
+  },
+  {
+   "id": 5,
+   "source": "rotating pool",
+   "relation": "uses",
+   "target": "fixed cadence",
+   "verdict": "supported",
+   "reason": "Rotating pool adds fresh slices on a fixed cadence."
+  }
+ ]
+}

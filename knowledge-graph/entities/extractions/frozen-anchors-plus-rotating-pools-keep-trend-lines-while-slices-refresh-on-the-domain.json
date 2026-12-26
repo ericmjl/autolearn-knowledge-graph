@@ -1,0 +1,144 @@
+{
+ "note": "frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8d63c980fbddf1c5",
+ "extracted_at": "2026-12-26T04:17:20-05:00",
+ "prompt_tokens": 1491,
+ "completion_tokens": 4559,
+ "reasoning_tokens": 3602,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 131.7,
+ "completion_tokens_all": 4559,
+ "entities": [
+  {
+   "name": "Frozen anchors",
+   "type": "Concept",
+   "quote": "Frozen anchors plus rotating pools keep eval trendable while slices refresh."
+  },
+  {
+   "name": "rotating pool",
+   "type": "Concept",
+   "quote": "A rotating pool drawn from a recent window adds fresh slices on a fixed cadence"
+  },
+  {
+   "name": "power analysis",
+   "type": "Method",
+   "quote": "A fixed anchor sized by power analysis carries the trend line across model generations"
+  },
+  {
+   "name": "CLT-based intervals",
+   "type": "Method",
+   "quote": "CLT-based intervals run too narrow below a few hundred items"
+  },
+  {
+   "name": "bootstrap or Bayesian intervals",
+   "type": "Method",
+   "quote": "which argues for bootstrap or Bayesian intervals on per-slice results"
+  },
+  {
+   "name": "per-slice MMD trigger",
+   "type": "Method",
+   "quote": "The per-slice MMD trigger from the per-slice MMD note then sizes the refresh"
+  },
+  {
+   "name": "noise floor",
+   "type": "Concept",
+   "quote": "slices past three to five times the noise floor get thirty to fifty new items appended"
+  },
+  {
+   "name": "contamination probe",
+   "type": "Method",
+   "quote": "a contamination probe compares scores on items created before and after each model's training cutoff"
+  },
+  {
+   "name": "training cutoff",
+   "type": "Concept",
+   "quote": "a contamination probe compares scores on items created before and after each model's training cutoff"
+  },
+  {
+   "name": "SourceX",
+   "type": "Organization",
+   "quote": "According to the SourceX refresh guidance"
+  },
+  {
+   "name": "label error rate",
+   "type": "Metric",
+   "quote": "the average label error rate across ten widely used test sets is at least 3.3%"
+  },
+  {
+   "name": "fixed cadence",
+   "type": "Concept",
+   "quote": "adds fresh slices on a fixed cadence"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Frozen anchors",
+   "relation": "uses",
+   "target": "power analysis",
+   "quote": "Frozen anchors plus rotating pools keep eval trendable while slices refresh. A fixed anchor sized by power analysis carries the trend line across model generations",
+   "verifier": "supported",
+   "verifier_reason": "Quote says fixed anchor is sized by power analysis.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "bootstrap or Bayesian intervals",
+   "relation": "improves_on",
+   "target": "CLT-based intervals",
+   "quote": "CLT-based intervals run too narrow below a few hundred items, which argues for bootstrap or Bayesian intervals on per-slice results.",
+   "verifier": "supported",
+   "verifier_reason": "CLT intervals too narrow; argues for bootstrap/Bayesian intervals."
+  },
+  {
+   "source": "per-slice MMD trigger",
+   "relation": "depends_on",
+   "target": "noise floor",
+   "quote": "The per-slice MMD trigger from the per-slice MMD note then sizes the refresh: slices past three to five times the noise floor get thirty to fifty new items appended",
+   "verifier": "supported",
+   "verifier_reason": "Trigger sizes refresh relative to noise floor."
+  },
+  {
+   "source": "contamination probe",
+   "relation": "uses",
+   "target": "training cutoff",
+   "quote": "a contamination probe compares scores on items created before and after each model's training cutoff",
+   "verifier": "supported",
+   "verifier_reason": "Probe compares scores before and after training cutoff.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "rotating pool",
+   "relation": "uses",
+   "target": "fixed cadence",
+   "quote": "A rotating pool drawn from a recent window adds fresh slices on a fixed cadence",
+   "verifier": "supported",
+   "verifier_reason": "Rotating pool adds fresh slices on a fixed cadence.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "SourceX",
+   "relation": "uses",
+   "target": "label error rate",
+   "quote": "The SourceX guidance sets the label bar too: the average label error rate across ten widely used test sets is at least 3.3%.",
+   "verifier": "co_mention",
+   "verifier_reason": "Label error rate is mentioned as context, not clearly used by SourceX.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "note": "notes-on-eval-set-refresh-saturation-drift-leakage-sourcex",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "3efc940a266c15e7",
+ "extracted_at": "2026-12-26T04:29:08-05:00",
+ "seconds": 833.5,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 13296,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Eval Set Refresh",
+   "type": "Concept",
+   "quote": "Notes on: Eval Set Refresh: Saturation, Drift, Leakage | SourceX"
+  },
+  {
+   "name": "Saturation",
+   "type": "Concept",
+   "quote": "Eval Set Refresh: Saturation, Drift, Leakage | SourceX"
+  },
+  {
+   "name": "Drift",
+   "type": "Concept",
+   "quote": "Eval Set Refresh: Saturation, Drift, Leakage | SourceX"
+  },
+  {
+   "name": "Leakage",
+   "type": "Concept",
+   "quote": "Eval Set Refresh: Saturation, Drift, Leakage | SourceX"
+  },
+  {
+   "name": "SourceX",
+   "type": "Organization",
+   "quote": "Notes on: Eval Set Refresh: Saturation, Drift, Leakage | SourceX"
+  },
+  {
+   "name": "refresh cadence",
+   "type": "Concept",
+   "quote": "a refresh cadence for eval sets"
+  },
+  {
+   "name": "contamination probe",
+   "type": "Method",
+   "quote": "running a contamination probe comparing scores before and after each model's training cutoff"
+  },
+  {
+   "name": "training cutoff",
+   "type": "Concept",
+   "quote": "each model's training cutoff"
+  },
+  {
+   "name": "standard error",
+   "type": "Metric",
+   "quote": "a 95% score has a standard error near one point"
+  },
+  {
+   "name": "bootstrap intervals",
+   "type": "Method",
+   "quote": "bootstrap or Bayesian intervals apply below a few hundred items"
+  },
+  {
+   "name": "Bayesian intervals",
+   "type": "Method",
+   "quote": "bootstrap or Bayesian intervals apply below a few hundred items"
+  },
+  {
+   "name": "label noise",
+   "type": "Concept",
+   "quote": "Label noise lowers the ceiling below 100%, so on a noisy set the last points of improvement can be models agreeing with wrong gold labels."
+  },
+  {
+   "name": "bootstrap",
+   "type": "Method",
+   "quote": "Use bootstrap or Bayesian intervals below a few hundred items."
+  },
+  {
+   "name": "CLT-based intervals",
+   "type": "Method",
+   "quote": "ICML 2025 argues CLT-based intervals become too narrow below a few hundred datapoints, so per-slice results need bootstrap or Bayesian intervals."
+  },
+  {
+   "name": "ICML 2025",
+   "type": "Paper",
+   "quote": "ICML 2025 argues CLT-based intervals become too narrow below a few hundred datapoints, so per-slice results need bootstrap or Bayesian intervals."
+  },
+  {
+   "name": "eval set",
+   "type": "Concept",
+   "quote": "An eval set needs attention when it saturates, drifts or leaks, and each failure shows up in different telemetry, so the fix differs per trigger."
+  },
+  {
+   "name": "95% score",
+   "type": "Metric",
+   "quote": "A 95% score on a 500-item binary set has a standard error near one point."
+  },
+  {
+   "name": "fixed anchor",
+   "type": "Concept",
+   "quote": "Keep a fixed anchor sized by power analysis for trend continuity"
+  },
+  {
+   "name": "reserve pool",
+   "type": "Concept",
+   "quote": "keep a reserve pool so a leakage event does not force an emergency sourcing cycle"
+  },
+  {
+   "name": "power analysis",
+   "type": "Method",
+   "quote": "Keep a fixed anchor sized by power analysis for trend continuity"
+  },
+  {
+   "name": "leakage event",
+   "type": "Concept",
+   "quote": "so a leakage event does not force an emergency sourcing cycle"
+  },
+  {
+   "name": "emergency sourcing cycle",
+   "type": "Concept",
+   "quote": "so a leakage event does not force an emergency sourcing cycle"
+  },
+  {
+   "name": "Frozen anchor plus rotating pool with a reserve pool",
+   "type": "Concept",
+   "quote": "Frozen anchor plus rotating pool with a reserve pool."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Drift",
+   "relation": "part_of",
+   "target": "refresh cadence",
+   "quote": "SourceX lays out a refresh cadence for eval sets driven by three separate triggers: saturation (frontier models cluster near the ceiling), drift (production traffic moves), and leakage (items escape into training data).",
+   "verifier": "supported",
+   "verifier_reason": "Drift is listed as one of three triggers driving the refresh cadence."
+  },
+  {
+   "source": "Leakage",
+   "relation": "part_of",
+   "target": "refresh cadence",
+   "quote": "SourceX lays out a refresh cadence for eval sets driven by three separate triggers: saturation (frontier models cluster near the ceiling), drift (production traffic moves), and leakage (items escape into training data).",
+   "verifier": "supported",
+   "verifier_reason": "Leakage is listed as one of three triggers driving the refresh cadence."
+  },
+  {
+   "source": "Saturation",
+   "relation": "uses",
+   "target": "contamination probe",
+   "quote": "Saturation is diagnosed before any retirement by error-auditing residual failures, checking per-stratum ceilings, and running a contamination probe",
+   "verifier": "supported",
+   "verifier_reason": "Saturation is diagnosed by running a contamination probe.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "contamination probe",
+   "relation": "depends_on",
+   "target": "training cutoff",
+   "quote": "running a contamination probe comparing scores before and after each model's training cutoff",
+   "verifier": "supported",
+   "verifier_reason": "The probe compares scores before and after each model's training cutoff."
+  },
+  {
+   "source": "Saturation",
+   "relation": "contrasts_with",
+   "target": "Drift",
+   "quote": "Saturation, drift and leakage are separate triggers with separate thresholds.",
+   "verifier": "supported",
+   "verifier_reason": "Saturation and drift are described as separate triggers with separate thresholds."
+  },
+  {
+   "source": "Leakage",
+   "relation": "contrasts_with",
+   "target": "Saturation",
+   "quote": "A contamination probe separates leakage from saturation.",
+   "verifier": "supported",
+   "verifier_reason": "The contamination probe explicitly separates leakage from saturation."
+  },
+  {
+   "source": "bootstrap",
+   "relation": "improves_on",
+   "target": "CLT-based intervals",
+   "quote": "ICML 2025 argues CLT-based intervals become too narrow below a few hundred datapoints, so per-slice results need bootstrap or Bayesian intervals.",
+   "verifier": "supported",
+   "verifier_reason": "CLT intervals are too narrow, so bootstrap intervals are needed instead."
+  },
+  {
+   "source": "Bayesian intervals",
+   "relation": "improves_on",
+   "target": "CLT-based intervals",
+   "quote": "ICML 2025 argues CLT-based intervals become too narrow below a few hundred datapoints, so per-slice results need bootstrap or Bayesian intervals.",
+   "verifier": "supported",
+   "verifier_reason": "CLT intervals are too narrow, so Bayesian intervals are needed instead."
+  },
+  {
+   "source": "95% score",
+   "relation": "measured_by",
+   "target": "standard error",
+   "quote": "A 95% score on a 500-item binary set has a standard error near one point.",
+   "verifier": "supported",
+   "verifier_reason": "The 95% score is described as having a standard error near one point."
+  },
+  {
+   "source": "fixed anchor",
+   "relation": "uses",
+   "target": "power analysis",
+   "quote": "Keep a fixed anchor sized by power analysis for trend continuity",
+   "verifier": "supported",
+   "verifier_reason": "The fixed anchor is explicitly sized by power analysis.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "fixed anchor",
+   "relation": "part_of",
+   "target": "Frozen anchor plus rotating pool with a reserve pool",
+   "quote": "Frozen anchor plus rotating pool with a reserve pool. Keep a fixed anchor sized by power analysis",
+   "verifier": "supported",
+   "verifier_reason": "Fixed anchor is part of the frozen anchor plus rotating pool design."
+  },
+  {
+   "source": "reserve pool",
+   "relation": "part_of",
+   "target": "Frozen anchor plus rotating pool with a reserve pool",
+   "quote": "Frozen anchor plus rotating pool with a reserve pool. Keep a fixed anchor sized by power analysis for trend continuity, roll items on a fixed cadence, document the version with sources and annotation method, and keep a reserve pool",
+   "verifier": "supported",
+   "verifier_reason": "Reserve pool is explicitly included in the named pool design."
+  },
+  {
+   "source": "reserve pool",
+   "relation": "contrasts_with",
+   "target": "emergency sourcing cycle",
+   "quote": "keep a reserve pool so a leakage event does not force an emergency sourcing cycle",
+   "verifier": "supported",
+   "verifier_reason": "Reserve pool is kept to avoid an emergency sourcing cycle."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 33,
+  "relations": 16
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "bootstrap intervals",
+   "relation": "depends_on",
+   "target": "standard error",
+   "quote": "on 500-item binary sets, a 95% score has a standard error near one point, so bootstrap or Bayesian intervals apply below a few hundred items",
+   "verifier": "co_mention",
+   "verifier_reason": "Standard error motivates bootstrap intervals but is not required by them."
+  },
+  {
+   "source": "Bayesian intervals",
+   "relation": "depends_on",
+   "target": "standard error",
+   "quote": "on 500-item binary sets, a 95% score has a standard error near one point, so bootstrap or Bayesian intervals apply below a few hundred items",
+   "verifier": "co_mention",
+   "verifier_reason": "Standard error motivates Bayesian intervals but is not required by them."
+  },
+  {
+   "source": "ICML 2025",
+   "relation": "contrasts_with",
+   "target": "CLT-based intervals",
+   "quote": "ICML 2025 argues CLT-based intervals become too narrow below a few hundred datapoints, so per-slice results need bootstrap or Bayesian intervals.",
+   "verifier": "co_mention",
+   "verifier_reason": "ICML 2025 argues about CLT intervals; no contrast between them is asserted."
+  }
+ ]
+}
