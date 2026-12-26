@@ -8022,7 +8022,9 @@
   "drift-alert": {
    "name": "drift alert",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "drift alerts"
+   ],
    "status": "auto"
   },
   "layered-stack": {
@@ -28045,7 +28047,9 @@
   "ci-evals": {
    "name": "CI evals",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "CI eval"
+   ],
    "status": "auto"
   },
   "stratified-sample": {
@@ -62531,6 +62535,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "deploy-loop": {
+   "name": "deploy loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auto-rollback": {
+   "name": "auto-rollback",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-golden-set-refresh": {
+   "name": "weekly golden-set refresh",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarterly-judge-recalibration": {
+   "name": "quarterly judge recalibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-refresh": {
+   "name": "weekly refresh",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-stage": {
+   "name": "CI stage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-stage": {
+   "name": "online stage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge_faithfulness": {
+   "name": "judge_faithfulness",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-only": {
+   "name": "CI-only",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-only": {
+   "name": "online-only",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-eval-loop": {
+   "name": "production eval loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -96466,6 +96536,76 @@
    "string": 0.789,
    "cosine": 0.856,
    "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "auto-rollback",
+   "b": "Automated rollback",
+   "b_id": "automated-rollback",
+   "string": 0.839,
+   "cosine": 0.951,
+   "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "weekly golden-set refresh",
+   "b": "quarterly gold-set refresh",
+   "b_id": "quarterly-gold-set-refresh",
+   "string": 0.784,
+   "cosine": 0.861,
+   "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "quarterly judge recalibration",
+   "b": "quarterly judge rotation",
+   "b_id": "quarterly-judge-rotation",
+   "string": 0.83,
+   "cosine": 0.857,
+   "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CI stage",
+   "b": "stages",
+   "b_id": "stages",
+   "string": 0.769,
+   "cosine": 0.82,
+   "note": "notes-on-online-eval-and-regression-llm-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "online stage",
+   "b": "online stack",
+   "b_id": "online-stack",
+   "string": 0.833,
+   "cosine": 0.746,
+   "note": "notes-on-online-eval-and-regression-llm-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge_faithfulness",
+   "b": "mean faithfulness",
+   "b_id": "mean-faithfulness",
+   "string": 0.743,
+   "cosine": 0.863,
+   "note": "notes-on-online-eval-and-regression-llm-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "production eval loop",
+   "b": "production loop",
+   "b_id": "production-loop",
+   "string": 0.857,
+   "cosine": 0.844,
+   "note": "notes-on-online-eval-and-regression-llm-evaluation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

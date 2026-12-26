@@ -1,0 +1,54 @@
+{
+ "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1100,
+ "completion_tokens": 630,
+ "reasoning_tokens": 434,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.5,
+ "completion_tokens_all": 630,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "auto-rollback",
+   "relation": "part_of",
+   "target": "deploy loop",
+   "verdict": "supported",
+   "reason": "Auto-rollback is listed as a stage in the deploy loop."
+  },
+  {
+   "id": 1,
+   "source": "weekly golden-set refresh",
+   "relation": "part_of",
+   "target": "deploy loop",
+   "verdict": "supported",
+   "reason": "Weekly golden-set refresh is included with the deploy loop."
+  },
+  {
+   "id": 2,
+   "source": "quarterly judge recalibration",
+   "relation": "part_of",
+   "target": "deploy loop",
+   "verdict": "supported",
+   "reason": "Quarterly judge recalibration is included with the deploy loop."
+  },
+  {
+   "id": 3,
+   "source": "CI eval",
+   "relation": "part_of",
+   "target": "deploy loop",
+   "verdict": "supported",
+   "reason": "CI eval is listed as a stage in the deploy loop."
+  },
+  {
+   "id": 4,
+   "source": "weekly refresh",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Weekly refresh re-anchors the golden set from live cases."
+  }
+ ]
+}

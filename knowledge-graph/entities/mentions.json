@@ -6705,6 +6705,105 @@
   "how": "alias"
  },
  {
+  "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+  "kind": "evergreen",
+  "surface": "deploy loop",
+  "type": "Method",
+  "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration",
+  "id": "deploy-loop",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+  "kind": "evergreen",
+  "surface": "auto-rollback",
+  "type": "Method",
+  "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration",
+  "id": "auto-rollback",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+  "kind": "evergreen",
+  "surface": "weekly golden-set refresh",
+  "type": "Method",
+  "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration",
+  "id": "weekly-golden-set-refresh",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+  "kind": "evergreen",
+  "surface": "quarterly judge recalibration",
+  "type": "Method",
+  "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration",
+  "id": "quarterly-judge-recalibration",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+  "kind": "evergreen",
+  "surface": "CI eval",
+  "type": "Method",
+  "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration",
+  "id": "ci-evals",
+  "how": "alias"
+ },
+ {
+  "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+  "kind": "evergreen",
+  "surface": "weekly refresh",
+  "type": "Method",
+  "quote": "the weekly refresh re-anchors the golden set from live cases",
+  "id": "weekly-refresh",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "the weekly refresh re-anchors the golden set from live cases",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+  "kind": "evergreen",
+  "surface": "user drift",
+  "type": "Concept",
+  "quote": "user drift surfaces as a measured score drop rather than a silent sag",
+  "id": "user-drift",
+  "how": "alias"
+ },
+ {
+  "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+  "kind": "evergreen",
+  "surface": "pass-rate",
+  "type": "Metric",
+  "quote": "a five-point pass-rate drop",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+  "kind": "evergreen",
+  "surface": "baseline",
+  "type": "Metric",
+  "quote": "an 8% drop below a baseline of 0.82 fires the alert",
+  "id": "baselines",
+  "how": "alias"
+ },
+ {
+  "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+  "kind": "evergreen",
+  "surface": "CI gate",
+  "type": "Method",
+  "quote": "the CI gate blocks known regressions at merge time",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
   "kind": "evergreen",
   "surface": "written signal hierarchy",
@@ -7557,7 +7656,7 @@
   "type": "Concept",
   "quote": "Adaptive parallel reasoning hands the branch-and-join decision to the model, so the parallel structure becomes a generated control-flow choice instead of a fixed search recipe.",
   "id": "adaptive-parallel-reasoning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
@@ -7566,7 +7665,7 @@
   "type": "Method",
   "quote": "Special tokens let the model decide when to branch, how many threads to spawn, and when to skip parallelization entirely",
   "id": "special-tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
@@ -7575,7 +7674,7 @@
   "type": "Concept",
   "quote": "Adaptive parallel reasoning hands the branch-and-join decision to the model, so the parallel structure becomes a generated control-flow choice instead of a fixed search recipe.",
   "id": "fixed-search-recipe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
@@ -7584,7 +7683,7 @@
   "type": "Tool",
   "quote": "Multiverse rewrites the inference engine to stitch per-thread KV cache into one causal sequence",
   "id": "multiverse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
@@ -7593,7 +7692,7 @@
   "type": "Tool",
   "quote": "ThreadWeaver keeps the engine untouched, concatenates text outputs client-side, and re-prefills with causal attention",
   "id": "threadweaver",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
@@ -7602,7 +7701,7 @@
   "type": "Concept",
   "quote": "Score parallelization the way ThreadWeaver does, by the critical path over total tokens",
   "id": "critical-path-over-total-tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
@@ -7611,7 +7710,7 @@
   "type": "Concept",
   "quote": "ThreadWeaver's 1 minus critical-path-over-total-tokens bonus rewards the longest causally dependent path",
   "id": "1-minus-critical-path-over-total-tokens-bonus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
@@ -7629,7 +7728,7 @@
   "type": "Concept",
   "quote": "the APR line in the Berkeley APR article buys it by making the model choose the parallelization level from generated control flow",
   "id": "apr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
@@ -7638,7 +7737,7 @@
   "type": "Tool",
   "quote": "Parallel-R1's alternating schedule lifts parallel use from 13.6% to 63% with little accuracy gain",
   "id": "parallel-r1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
@@ -7647,7 +7746,7 @@
   "type": "Method",
   "quote": "Parallel-R1's alternating schedule lifts parallel use from 13.6% to 63% with little accuracy gain",
   "id": "alternating-schedule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-width-and-depth-hold-in-multi-turn-agentic-loops",
@@ -44070,7 +44169,7 @@
   "type": "Method",
   "quote": "is the direction that replaces fixed fork-join and structured-search strategies",
   "id": "fixed-fork-join",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
@@ -44115,7 +44214,7 @@
   "type": "Concept",
   "quote": "ThreadWeaver keeps the engine unchanged, concatenates text outputs client-side, and re-prefills with causal attention.",
   "id": "causal-attention",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
@@ -44124,7 +44223,7 @@
   "type": "Metric",
   "quote": "ThreadWeaver rewards 1 minus critical-path length over total tokens",
   "id": "critical-path-length",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
@@ -44133,7 +44232,7 @@
   "type": "Metric",
   "quote": "raised parallel use from 13.6% to 63% but barely moved accuracy",
   "id": "parallel-use",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
@@ -44142,7 +44241,7 @@
   "type": "Concept",
   "quote": "Structure-only rewards are gameable, so ThreadWeaver rewards a shorter critical path over total tokens.",
   "id": "structure-only-rewards",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
@@ -98502,6 +98601,105 @@
   "type": "Tool",
   "quote": "AuthChain evades InstructRAG and AstuteRAG defenses.",
   "id": "astuterag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-online-eval-and-regression-llm-evaluation",
+  "kind": "source-note",
+  "surface": "CI stage",
+  "type": "Concept",
+  "quote": "The CI stage runs the golden set on every pull request; if the candidate regresses beyond a threshold (threshold 0.05 in the worked example), the merge is blocked before deploy.",
+  "id": "ci-stage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-eval-and-regression-llm-evaluation",
+  "kind": "source-note",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "The CI stage runs the golden set on every pull request; if the candidate regresses beyond a threshold (threshold 0.05 in the worked example), the merge is blocked before deploy.",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-online-eval-and-regression-llm-evaluation",
+  "kind": "source-note",
+  "surface": "online stage",
+  "type": "Concept",
+  "quote": "The online stage samples 1% of production traffic, scores the answers with a judge (e.g. judge_faithfulness on answer and context), and alerts on score drops.",
+  "id": "online-stage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-eval-and-regression-llm-evaluation",
+  "kind": "source-note",
+  "surface": "judge_faithfulness",
+  "type": "Metric",
+  "quote": "The online stage samples 1% of production traffic, scores the answers with a judge (e.g. judge_faithfulness on answer and context), and alerts on score drops.",
+  "id": "judge_faithfulness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-eval-and-regression-llm-evaluation",
+  "kind": "source-note",
+  "surface": "CI-only",
+  "type": "Concept",
+  "quote": "CI-only misses unknown regressions: production queries the golden set does not cover, model provider silent changes, and data drift. Online-only lets known regressions reach users.",
+  "id": "ci-only",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-eval-and-regression-llm-evaluation",
+  "kind": "source-note",
+  "surface": "online-only",
+  "type": "Concept",
+  "quote": "CI-only misses unknown regressions: production queries the golden set does not cover, model provider silent changes, and data drift. Online-only lets known regressions reach users.",
+  "id": "online-only",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-eval-and-regression-llm-evaluation",
+  "kind": "source-note",
+  "surface": "production eval loop",
+  "type": "Concept",
+  "quote": "The production eval loop combines CI and online stages.",
+  "id": "production-eval-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-online-eval-and-regression-llm-evaluation",
+  "kind": "source-note",
+  "surface": "online eval",
+  "type": "Concept",
+  "quote": "Online eval catches unknown regressions in production.",
+  "id": "online-evals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-online-eval-and-regression-llm-evaluation",
+  "kind": "source-note",
+  "surface": "CI gate",
+  "type": "Concept",
+  "quote": "The production eval loop pairs the CI gate with online eval on 1% of traffic, drift alerts with auto-rollback, a weekly golden-set refresh from real traffic, and quarterly judge recalibration.",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-online-eval-and-regression-llm-evaluation",
+  "kind": "source-note",
+  "surface": "drift alerts",
+  "type": "Concept",
+  "quote": "Drift alerts trigger auto-rollback.",
+  "id": "drift-alert",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-online-eval-and-regression-llm-evaluation",
+  "kind": "source-note",
+  "surface": "auto-rollback",
+  "type": "Concept",
+  "quote": "Drift alerts trigger auto-rollback.",
+  "id": "auto-rollback",
   "how": "alias"
  },
  {

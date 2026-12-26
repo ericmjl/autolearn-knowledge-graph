@@ -1,0 +1,125 @@
+{
+ "note": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fd00918fed6dc567",
+ "extracted_at": "2026-12-26T10:22:31-05:00",
+ "prompt_tokens": 1382,
+ "completion_tokens": 5746,
+ "reasoning_tokens": 4713,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 531.6,
+ "completion_tokens_all": 17746,
+ "entities": [
+  {
+   "name": "deploy loop",
+   "type": "Method",
+   "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration"
+  },
+  {
+   "name": "auto-rollback",
+   "type": "Method",
+   "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration"
+  },
+  {
+   "name": "weekly golden-set refresh",
+   "type": "Method",
+   "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration"
+  },
+  {
+   "name": "quarterly judge recalibration",
+   "type": "Method",
+   "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration"
+  },
+  {
+   "name": "CI eval",
+   "type": "Method",
+   "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration"
+  },
+  {
+   "name": "weekly refresh",
+   "type": "Method",
+   "quote": "the weekly refresh re-anchors the golden set from live cases"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "the weekly refresh re-anchors the golden set from live cases"
+  },
+  {
+   "name": "user drift",
+   "type": "Concept",
+   "quote": "user drift surfaces as a measured score drop rather than a silent sag"
+  },
+  {
+   "name": "pass-rate",
+   "type": "Metric",
+   "quote": "a five-point pass-rate drop"
+  },
+  {
+   "name": "baseline",
+   "type": "Metric",
+   "quote": "an 8% drop below a baseline of 0.82 fires the alert"
+  },
+  {
+   "name": "CI gate",
+   "type": "Method",
+   "quote": "the CI gate blocks known regressions at merge time"
+  }
+ ],
+ "relations": [
+  {
+   "source": "auto-rollback",
+   "relation": "part_of",
+   "target": "deploy loop",
+   "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration",
+   "verifier": "supported",
+   "verifier_reason": "Auto-rollback is listed as a stage in the deploy loop."
+  },
+  {
+   "source": "weekly golden-set refresh",
+   "relation": "part_of",
+   "target": "deploy loop",
+   "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration",
+   "verifier": "supported",
+   "verifier_reason": "Weekly golden-set refresh is included with the deploy loop."
+  },
+  {
+   "source": "quarterly judge recalibration",
+   "relation": "part_of",
+   "target": "deploy loop",
+   "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration",
+   "verifier": "supported",
+   "verifier_reason": "Quarterly judge recalibration is included with the deploy loop."
+  },
+  {
+   "source": "CI eval",
+   "relation": "part_of",
+   "target": "deploy loop",
+   "quote": "the deploy loop runs PR to CI eval to gate to deploy to a 1% online sample to score to alert to auto-rollback, with a weekly golden-set refresh from real traffic and a quarterly judge recalibration",
+   "verifier": "supported",
+   "verifier_reason": "CI eval is listed as a stage in the deploy loop."
+  },
+  {
+   "source": "weekly refresh",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "the weekly refresh re-anchors the golden set from live cases",
+   "verifier": "supported",
+   "verifier_reason": "Weekly refresh re-anchors the golden set from live cases.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

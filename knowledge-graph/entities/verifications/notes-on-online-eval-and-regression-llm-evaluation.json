@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-online-eval-and-regression-llm-evaluation",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1106,
+ "completion_tokens": 648,
+ "reasoning_tokens": 432,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.2,
+ "completion_tokens_all": 648,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CI stage",
+   "relation": "evaluated_on",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "CI stage runs the golden set on every PR, i.e., is checked against it."
+  },
+  {
+   "id": 1,
+   "source": "online stage",
+   "relation": "measured_by",
+   "target": "judge_faithfulness",
+   "verdict": "supported",
+   "reason": "Online stage scores answers with judge_faithfulness, i.e., measured by it."
+  },
+  {
+   "id": 2,
+   "source": "CI-only",
+   "relation": "contrasts_with",
+   "target": "online-only",
+   "verdict": "supported",
+   "reason": "CI-only and online-only are set against each other with opposing failure modes."
+  },
+  {
+   "id": 3,
+   "source": "production eval loop",
+   "relation": "uses",
+   "target": "online eval",
+   "verdict": "supported",
+   "reason": "Production eval loop pairs the CI gate with online eval."
+  },
+  {
+   "id": 4,
+   "source": "production eval loop",
+   "relation": "uses",
+   "target": "CI gate",
+   "verdict": "supported",
+   "reason": "Production eval loop pairs the CI gate with online eval."
+  }
+ ]
+}

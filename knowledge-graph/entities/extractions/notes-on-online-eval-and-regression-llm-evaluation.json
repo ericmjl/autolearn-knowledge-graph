@@ -1,0 +1,127 @@
+{
+ "note": "notes-on-online-eval-and-regression-llm-evaluation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4d9ea78fa14c15f2",
+ "extracted_at": "2026-12-26T10:21:42-05:00",
+ "prompt_tokens": 1432,
+ "completion_tokens": 3727,
+ "reasoning_tokens": 2678,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 482.6,
+ "completion_tokens_all": 15727,
+ "entities": [
+  {
+   "name": "CI stage",
+   "type": "Concept",
+   "quote": "The CI stage runs the golden set on every pull request; if the candidate regresses beyond a threshold (threshold 0.05 in the worked example), the merge is blocked before deploy."
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "The CI stage runs the golden set on every pull request; if the candidate regresses beyond a threshold (threshold 0.05 in the worked example), the merge is blocked before deploy."
+  },
+  {
+   "name": "online stage",
+   "type": "Concept",
+   "quote": "The online stage samples 1% of production traffic, scores the answers with a judge (e.g. judge_faithfulness on answer and context), and alerts on score drops."
+  },
+  {
+   "name": "judge_faithfulness",
+   "type": "Metric",
+   "quote": "The online stage samples 1% of production traffic, scores the answers with a judge (e.g. judge_faithfulness on answer and context), and alerts on score drops."
+  },
+  {
+   "name": "CI-only",
+   "type": "Concept",
+   "quote": "CI-only misses unknown regressions: production queries the golden set does not cover, model provider silent changes, and data drift. Online-only lets known regressions reach users."
+  },
+  {
+   "name": "online-only",
+   "type": "Concept",
+   "quote": "CI-only misses unknown regressions: production queries the golden set does not cover, model provider silent changes, and data drift. Online-only lets known regressions reach users."
+  },
+  {
+   "name": "production eval loop",
+   "type": "Concept",
+   "quote": "The production eval loop combines CI and online stages."
+  },
+  {
+   "name": "online eval",
+   "type": "Concept",
+   "quote": "Online eval catches unknown regressions in production."
+  },
+  {
+   "name": "CI gate",
+   "type": "Concept",
+   "quote": "The production eval loop pairs the CI gate with online eval on 1% of traffic, drift alerts with auto-rollback, a weekly golden-set refresh from real traffic, and quarterly judge recalibration."
+  },
+  {
+   "name": "drift alerts",
+   "type": "Concept",
+   "quote": "Drift alerts trigger auto-rollback."
+  },
+  {
+   "name": "auto-rollback",
+   "type": "Concept",
+   "quote": "Drift alerts trigger auto-rollback."
+  }
+ ],
+ "relations": [
+  {
+   "source": "CI stage",
+   "relation": "evaluated_on",
+   "target": "golden set",
+   "quote": "The CI stage runs the golden set on every pull request; if the candidate regresses beyond a threshold (threshold 0.05 in the worked example), the merge is blocked before deploy.",
+   "verifier": "supported",
+   "verifier_reason": "CI stage runs the golden set on every PR, i.e., is checked against it."
+  },
+  {
+   "source": "online stage",
+   "relation": "measured_by",
+   "target": "judge_faithfulness",
+   "quote": "The online stage samples 1% of production traffic, scores the answers with a judge (e.g. judge_faithfulness on answer and context), and alerts on score drops.",
+   "verifier": "supported",
+   "verifier_reason": "Online stage scores answers with judge_faithfulness, i.e., measured by it."
+  },
+  {
+   "source": "CI-only",
+   "relation": "contrasts_with",
+   "target": "online-only",
+   "quote": "CI-only misses unknown regressions: production queries the golden set does not cover, model provider silent changes, and data drift. Online-only lets known regressions reach users.",
+   "verifier": "supported",
+   "verifier_reason": "CI-only and online-only are set against each other with opposing failure modes."
+  },
+  {
+   "source": "production eval loop",
+   "relation": "uses",
+   "target": "online eval",
+   "quote": "The production eval loop pairs the CI gate with online eval on 1% of traffic, drift alerts with auto-rollback, a weekly golden-set refresh from real traffic, and quarterly judge recalibration.",
+   "verifier": "supported",
+   "verifier_reason": "Production eval loop pairs the CI gate with online eval.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "production eval loop",
+   "relation": "uses",
+   "target": "CI gate",
+   "quote": "The production eval loop pairs the CI gate with online eval on 1% of traffic, drift alerts with auto-rollback, a weekly golden-set refresh from real traffic, and quarterly judge recalibration.",
+   "verifier": "supported",
+   "verifier_reason": "Production eval loop pairs the CI gate with online eval.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}
