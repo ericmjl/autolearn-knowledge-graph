@@ -44458,6 +44458,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/the-necessity-success-gap-is-an-actionable-signal.md"
+    },
+    {
+      "id": "raw-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+      "type": "RawArticle",
+      "label": "When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse",
+      "title": "When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse",
+      "url": "https://arxiv.org/html/2608.06947",
+      "hash_sha256": "6c6c9f7c72bcc0a7",
+      "fetched_at": "2026-12-26T07:02:06Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse.md",
+      "created_at": "2026-12-26T07:16:39Z"
+    },
+    {
+      "id": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+      "type": "SourceNote",
+      "label": "Notes on: When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse",
+      "title": "Notes on: When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse",
+      "raw": "when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+      "url": "https://arxiv.org/html/2608.06947",
+      "created_at": "2026-12-26T07:03:03Z",
+      "updated_at": "2026-12-26T07:03:03Z",
+      "path": "source-notes/notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse.md"
+    },
+    {
+      "id": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+      "type": "EvergreenNote",
+      "label": "Attention collapse is the intrinsic signature of RAG poisoning",
+      "title": "Attention collapse is the intrinsic signature of RAG poisoning",
+      "slug": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+      "inputs": [
+        "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+        "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2608.06947",
+        "https://arxiv.org/html/2411.18948v1",
+        "https://aithinkerlab.com/rag-poisoning-attacks-risks-defenses/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-26T07:13:09Z",
+      "updated_at": "2026-12-26T07:13:09Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/attention-collapse-is-the-intrinsic-signature-of-rag-poisoning.md"
     }
   ],
   "edges": [
@@ -67998,6 +68046,97 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-cresta-grades-its-ai-agent-evaluators",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "target": "tool-errors",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
+      "target": "trajectory-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -71699,6 +71838,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+      "target": "raw-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
       "target": "raw-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks"
     },
@@ -73797,6 +73941,16 @@
       "type": "SYNTHESIZES",
       "source": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
       "target": "token-level-detection-with-nli-explanation-beats-sentence-level-judging-at-production"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+      "target": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+      "target": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss"
     },
     {
       "type": "SYNTHESIZES",
@@ -82182,92 +82336,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
-      "target": "trajectory-evaluation",
+      "source": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+      "target": "rag-poisoning",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-cresta-grades-its-ai-agent-evaluators",
-      "target": "trajectory-evaluation",
+      "source": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
-      "target": "trajectory-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
-      "target": "trajectory-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
-      "target": "tool-errors",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
-      "target": "chain-of-thought",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
-      "target": "token-counts",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
-      "target": "overfitting",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
-      "target": "wrong-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
-      "target": "trajectory-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
-      "target": "trajectory-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
-      "target": "trajectory-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs",
-      "target": "trajectory-evaluation",
+      "source": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
+      "target": "rag-poisoning",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

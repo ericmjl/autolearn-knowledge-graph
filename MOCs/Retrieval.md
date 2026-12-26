@@ -92,6 +92,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag|Karpathy's LLM Wiki Pattern: When Compiled Knowledge Beats RAG]]
 - [[notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented|RAGVue: A Diagnostic View for Explainable and Automated Evaluation of Retrieval-Augmented Generation]]
 - [[notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai|Gate Generation on Retrieval Sufficiency, Not Model Confidence — AgentPatterns.ai]]
+- [[notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse|When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse]]
 
 ## Notes
 

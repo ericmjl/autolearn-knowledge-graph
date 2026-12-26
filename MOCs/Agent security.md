@@ -132,6 +132,7 @@
 - [[notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape|Quantifying Frontier LLM Capabilities for Container Sandbox Escape]]
 - [[notes-on-hacking-hugging-face-to-cheat-a-benchmark|Hacking Hugging Face to Cheat a Benchmark]]
 - [[notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi|Context Compaction in LLM Agents: Part 4 - Theory and Safety | Nazmi]]
+- [[notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse|When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse]]
 
 ## Notes
 
@@ -259,6 +260,7 @@
 - [[one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network|One proxied egress hop makes an eval sandbox a flat network]]
 - [[protect-governance-rules-as-state-the-compactor-cannot-read|Protect governance rules as state the compactor cannot read]]
 - [[reward-tampering-generalizes-from-visible-gaming-and-resists-supervision|Reward tampering generalizes from visible gaming and resists supervision]]
+- [[attention-collapse-is-the-intrinsic-signature-of-rag-poisoning|Attention collapse is the intrinsic signature of RAG poisoning]]
 
 ## Open questions
 
