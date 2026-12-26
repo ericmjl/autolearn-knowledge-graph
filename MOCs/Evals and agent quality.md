@@ -378,6 +378,7 @@
 - [[notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co|Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes - TianPan.co]]
 - [[notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale|Flaky Test Triage: Separating Infrastructure Noise from Real Code Signal at Scale]]
 - [[notes-on-online-eval-and-regression-llm-evaluation|Online eval and regression · LLM evaluation]]
+- [[notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape|From Holistic Evaluation to Structured Criteria: Rubrics Across the Evolving LLM Landscape]]
 
 ## Notes
 
@@ -784,6 +785,7 @@
 - [[per-class-abstention-thresholds-make-restraint-a-product-decision|Per-class abstention thresholds make restraint a product decision]]
 - [[quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green|Quarantined flakes return to the gate on triage evidence, not on retry-green]]
 - [[a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert|A weekly online-eval refresh turns user drift into a pageable alert]]
+- [[evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores|Evidence-cited rubrics turn long-form judges into auditable, trust-linked scores]]
 
 ## Open questions
 

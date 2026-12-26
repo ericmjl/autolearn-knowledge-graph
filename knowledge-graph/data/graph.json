@@ -45124,6 +45124,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/pin-rotations-arrive-only-on-the-out-of-band-operator-channel.md"
+    },
+    {
+      "id": "raw-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+      "type": "RawArticle",
+      "label": "From Holistic Evaluation to Structured Criteria: Rubrics Across the Evolving LLM Landscape",
+      "title": "From Holistic Evaluation to Structured Criteria: Rubrics Across the Evolving LLM Landscape",
+      "url": "https://arxiv.org/html/2606.08625",
+      "hash_sha256": "66ca384623cbbf80",
+      "fetched_at": "2026-12-26T20:01:57Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape.md",
+      "created_at": "2026-12-26T20:19:38Z"
+    },
+    {
+      "id": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+      "type": "SourceNote",
+      "label": "Notes on: From Holistic Evaluation to Structured Criteria: Rubrics Across the Evolving LLM Landscape",
+      "title": "Notes on: From Holistic Evaluation to Structured Criteria: Rubrics Across the Evolving LLM Landscape",
+      "raw": "from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+      "url": "https://arxiv.org/html/2606.08625",
+      "created_at": "2026-12-26T20:02:52Z",
+      "updated_at": "2026-12-26T20:02:52Z",
+      "path": "source-notes/notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape.md"
+    },
+    {
+      "id": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+      "type": "EvergreenNote",
+      "label": "Evidence-cited rubrics turn long-form judges into auditable, trust-linked scores",
+      "title": "Evidence-cited rubrics turn long-form judges into auditable, trust-linked scores",
+      "slug": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+      "inputs": [
+        "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+        "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.08625",
+        "https://arxiv.org/html/2606.01629",
+        "https://arxiv.org/html/2604.16790",
+        "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-26T20:16:09Z",
+      "updated_at": "2026-12-26T20:16:09Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores.md"
     }
   ],
   "edges": [
@@ -68965,6 +69016,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-pin-governance-constraints-across-agent-compaction",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-pin-governance-constraints-across-agent-compaction",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-pin-governance-constraints-across-agent-compaction",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -70348,6 +70420,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
       "target": "raw-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape",
+      "target": "raw-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape"
     },
     {
       "type": "SUMMARIZES",
@@ -77049,6 +77126,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+      "target": "notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+      "target": "long-form-judge-reliability-hinges-on-explicit-evaluation-anchors-not-raw-accuracy"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
       "target": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive"
     },
@@ -83349,22 +83436,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-pin-governance-constraints-across-agent-compaction",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-pin-governance-constraints-across-agent-compaction",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-pin-governance-constraints-across-agent-compaction",
-      "target": "context-compaction",
+      "source": "evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores",
+      "target": "judge-reliability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
