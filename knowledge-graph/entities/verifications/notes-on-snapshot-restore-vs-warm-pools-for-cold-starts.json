@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1074,
+ "completion_tokens": 817,
+ "reasoning_tokens": 602,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.2,
+ "completion_tokens_all": 817,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Snapshot-restore",
+   "relation": "uses",
+   "target": "vm.mem",
+   "verdict": "supported",
+   "reason": "Quote says snapshot-restore bakes guest RAM as vm.mem into artifacts."
+  },
+  {
+   "id": 1,
+   "source": "Firecracker",
+   "relation": "uses",
+   "target": "MAP_PRIVATE",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Firecracker memory-maps vm.mem with MAP_PRIVATE."
+  },
+  {
+   "id": 2,
+   "source": "Firecracker",
+   "relation": "uses",
+   "target": "vm.mem",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Firecracker memory-maps vm.mem."
+  },
+  {
+   "id": 3,
+   "source": "userfaultfd",
+   "relation": "uses",
+   "target": "UFFDIO_COPY",
+   "verdict": "supported",
+   "reason": "Quote lists UFFDIO_COPY as part of userfaultfd's on-demand streaming."
+  },
+  {
+   "id": 4,
+   "source": "fork",
+   "relation": "uses",
+   "target": "vm.mem",
+   "verdict": "supported",
+   "reason": "Quote says fork child shares vm.mem pages copy-on-write."
+  }
+ ]
+}

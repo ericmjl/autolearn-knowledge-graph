@@ -1,0 +1,133 @@
+{
+ "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1b7284ee4c36c926",
+ "extracted_at": "2026-12-26T13:18:16-05:00",
+ "prompt_tokens": 1791,
+ "completion_tokens": 6492,
+ "reasoning_tokens": 5493,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 145.7,
+ "completion_tokens_all": 6492,
+ "entities": [
+  {
+   "name": "Snapshot-restore",
+   "type": "Method",
+   "quote": "Snapshot-restore keeps no idle VMs, bakes a fully initialized VM into artifacts (guest RAM as vm.mem, VMM device state, a copy-on-write rootfs) once"
+  },
+  {
+   "name": "warm pool",
+   "type": "Method",
+   "quote": "The author of PandaStack argues that a warm pool and a snapshot-restore path solve the same problem in opposite ways."
+  },
+  {
+   "name": "Firecracker",
+   "type": "Tool",
+   "quote": "Firecracker memory-maps vm.mem with MAP_PRIVATE"
+  },
+  {
+   "name": "vm.mem",
+   "type": "Concept",
+   "quote": "Firecracker memory-maps vm.mem with MAP_PRIVATE"
+  },
+  {
+   "name": "MAP_PRIVATE",
+   "type": "Method",
+   "quote": "Firecracker memory-maps vm.mem with MAP_PRIVATE"
+  },
+  {
+   "name": "userfaultfd",
+   "type": "Tool",
+   "quote": "userfaultfd streams the memory file on demand (a 4 MiB chunk over HTTP Range GET, UFFDIO_COPY)"
+  },
+  {
+   "name": "UFFDIO_COPY",
+   "type": "Method",
+   "quote": "userfaultfd streams the memory file on demand (a 4 MiB chunk over HTTP Range GET, UFFDIO_COPY)"
+  },
+  {
+   "name": "fork",
+   "type": "Method",
+   "quote": "A fork snapshots a running sandbox and restores it, at roughly 400-750ms same-host and 1.2-3.5s cross-host, and a fan-out of N branches from one warmed-up machine costs far less RAM than N fresh boots because the child shares vm.mem pages copy-on-write."
+  },
+  {
+   "name": "cold boot",
+   "type": "Concept",
+   "quote": "The very first spawn of a brand-new template does a real ~3s cold boot"
+  },
+  {
+   "name": "PandaStack",
+   "type": "Organization",
+   "quote": "The author of PandaStack argues that a warm pool and a snapshot-restore path solve the same problem in opposite ways."
+  },
+  {
+   "name": "working set",
+   "type": "Concept",
+   "quote": "Snapshot-restore pays only for the working set."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Snapshot-restore",
+   "relation": "uses",
+   "target": "vm.mem",
+   "quote": "Snapshot-restore keeps no idle VMs, bakes a fully initialized VM into artifacts (guest RAM as vm.mem, VMM device state, a copy-on-write rootfs) once",
+   "verifier": "supported",
+   "verifier_reason": "Quote says snapshot-restore bakes guest RAM as vm.mem into artifacts.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Firecracker",
+   "relation": "uses",
+   "target": "MAP_PRIVATE",
+   "quote": "Firecracker memory-maps vm.mem with MAP_PRIVATE",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Firecracker memory-maps vm.mem with MAP_PRIVATE.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Firecracker",
+   "relation": "uses",
+   "target": "vm.mem",
+   "quote": "Firecracker memory-maps vm.mem with MAP_PRIVATE",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Firecracker memory-maps vm.mem.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "userfaultfd",
+   "relation": "uses",
+   "target": "UFFDIO_COPY",
+   "quote": "userfaultfd streams the memory file on demand (a 4 MiB chunk over HTTP Range GET, UFFDIO_COPY)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists UFFDIO_COPY as part of userfaultfd's on-demand streaming.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "fork",
+   "relation": "uses",
+   "target": "vm.mem",
+   "quote": "A fork snapshots a running sandbox and restores it, at roughly 400-750ms same-host and 1.2-3.5s cross-host, and a fan-out of N branches from one warmed-up machine costs far less RAM than N fresh boots because the child shares vm.mem pages copy-on-write.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says fork child shares vm.mem pages copy-on-write.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

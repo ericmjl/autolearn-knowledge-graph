@@ -62767,6 +62767,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "uffdio_copy": {
+   "name": "UFFDIO_COPY",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fork": {
+   "name": "fork",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "working-set": {
+   "name": "working set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "copy-on-write-memory": {
+   "name": "copy-on-write memory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dense-turns": {
+   "name": "dense turns",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sparse-bursts": {
+   "name": "sparse bursts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "idle-pool": {
+   "name": "idle pool",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "burst-asymmetry": {
+   "name": "burst asymmetry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "template-bake": {
+   "name": "template-bake",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "burst-drill": {
+   "name": "burst drill",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retained-capacity": {
+   "name": "retained capacity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -96852,6 +96918,26 @@
    "string": 0.8,
    "cosine": 0.83,
    "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "copy-on-write memory",
+   "b": "copy-on-write",
+   "b_id": "copy-on-write",
+   "string": 0.788,
+   "cosine": 0.905,
+   "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "template-bake",
+   "b": "template lens",
+   "b_id": "template-lens",
+   "string": 0.8,
+   "cosine": 0.716,
+   "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

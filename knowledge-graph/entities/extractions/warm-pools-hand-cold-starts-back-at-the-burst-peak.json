@@ -1,0 +1,125 @@
+{
+ "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fc3d4e5fdb8a9592",
+ "extracted_at": "2026-12-26T13:17:32-05:00",
+ "prompt_tokens": 1518,
+ "completion_tokens": 4324,
+ "reasoning_tokens": 3362,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.0,
+ "completion_tokens_all": 4324,
+ "entities": [
+  {
+   "name": "warm pool",
+   "type": "Method",
+   "quote": "A warm pool hands out a near-instant VM only up to its provisioned size"
+  },
+  {
+   "name": "Snapshot-restore",
+   "type": "Method",
+   "quote": "Snapshot-restore keeps no idle VMs at all: a guest is baked once, and every create restores a fresh copy"
+  },
+  {
+   "name": "Fork",
+   "type": "Tool",
+   "quote": "Fork descends from the same restore primitive: snapshot a specific running sandbox and restore it"
+  },
+  {
+   "name": "copy-on-write memory",
+   "type": "Concept",
+   "quote": "with a fan-out of N branches sharing the parent's copy-on-write memory"
+  },
+  {
+   "name": "dense turns",
+   "type": "Concept",
+   "quote": "dense turns justify pools and low-latency vendors"
+  },
+  {
+   "name": "sparse bursts",
+   "type": "Concept",
+   "quote": "execution-dominated sparse bursts waste the idle pool in favor of snapshot-restore"
+  },
+  {
+   "name": "idle pool",
+   "type": "Concept",
+   "quote": "execution-dominated sparse bursts waste the idle pool in favor of snapshot-restore"
+  },
+  {
+   "name": "burst asymmetry",
+   "type": "Concept",
+   "quote": "the burst asymmetry is explicit"
+  },
+  {
+   "name": "template-bake",
+   "type": "Method",
+   "quote": "reserve the warm pool for the template-bake step"
+  },
+  {
+   "name": "burst drill",
+   "type": "Method",
+   "quote": "report retained capacity under a burst drill rather than the headline startup time"
+  },
+  {
+   "name": "retained capacity",
+   "type": "Metric",
+   "quote": "report retained capacity under a burst drill rather than the headline startup time"
+  }
+ ],
+ "relations": [
+  {
+   "source": "warm pool",
+   "relation": "contrasts_with",
+   "target": "Snapshot-restore",
+   "quote": "A warm pool hands out a near-instant VM only up to its provisioned size; the request that finds the pool empty falls through to a full cold boot exactly when load is highest, while the idle pool bills peak-sized capacity for the rest of the day. Snapshot-restore keeps no idle VMs at all",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets warm pool and Snapshot-restore against each other."
+  },
+  {
+   "source": "Fork",
+   "relation": "uses",
+   "target": "copy-on-write memory",
+   "quote": "Fork descends from the same restore primitive: snapshot a specific running sandbox and restore it, roughly 400-750ms same-host and 1.2-3.5s cross-host, with a fan-out of N branches sharing the parent's copy-on-write memory",
+   "verifier": "supported",
+   "verifier_reason": "Fork shares parent's copy-on-write memory across branches.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "dense turns",
+   "relation": "contrasts_with",
+   "target": "sparse bursts",
+   "quote": "dense turns justify pools and low-latency vendors, while execution-dominated sparse bursts waste the idle pool in favor of snapshot-restore",
+   "verifier": "supported",
+   "verifier_reason": "Dense turns and sparse bursts are contrasted with while."
+  },
+  {
+   "source": "Snapshot-restore",
+   "relation": "improves_on",
+   "target": "idle pool",
+   "quote": "execution-dominated sparse bursts waste the idle pool in favor of snapshot-restore",
+   "verifier": "supported",
+   "verifier_reason": "Idle pool is wasted in favor of snapshot-restore."
+  },
+  {
+   "source": "Fork",
+   "relation": "contrasts_with",
+   "target": "warm pool",
+   "quote": "Fork descends from the same restore primitive: snapshot a specific running sandbox and restore it, roughly 400-750ms same-host and 1.2-3.5s cross-host, with a fan-out of N branches sharing the parent's copy-on-write memory, a capability a warm pool cannot offer at all",
+   "verifier": "supported",
+   "verifier_reason": "Fork offers a capability warm pool cannot offer."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

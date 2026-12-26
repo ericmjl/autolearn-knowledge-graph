@@ -1,0 +1,54 @@
+{
+ "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1158,
+ "completion_tokens": 669,
+ "reasoning_tokens": 478,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.4,
+ "completion_tokens_all": 669,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "warm pool",
+   "relation": "contrasts_with",
+   "target": "Snapshot-restore",
+   "verdict": "supported",
+   "reason": "Quote sets warm pool and Snapshot-restore against each other."
+  },
+  {
+   "id": 1,
+   "source": "Fork",
+   "relation": "uses",
+   "target": "copy-on-write memory",
+   "verdict": "supported",
+   "reason": "Fork shares parent's copy-on-write memory across branches."
+  },
+  {
+   "id": 2,
+   "source": "dense turns",
+   "relation": "contrasts_with",
+   "target": "sparse bursts",
+   "verdict": "supported",
+   "reason": "Dense turns and sparse bursts are contrasted with while."
+  },
+  {
+   "id": 3,
+   "source": "Snapshot-restore",
+   "relation": "improves_on",
+   "target": "idle pool",
+   "verdict": "supported",
+   "reason": "Idle pool is wasted in favor of snapshot-restore."
+  },
+  {
+   "id": 4,
+   "source": "Fork",
+   "relation": "contrasts_with",
+   "target": "warm pool",
+   "verdict": "supported",
+   "reason": "Fork offers a capability warm pool cannot offer."
+  }
+ ]
+}

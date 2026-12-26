@@ -22497,7 +22497,7 @@
   "type": "Method",
   "quote": "Deep-access red-teaming exposes blind spots that percentiles and rates miss.",
   "id": "deep-access-red-teaming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
@@ -22506,7 +22506,7 @@
   "type": "Metric",
   "quote": "Deep-access red-teaming exposes blind spots that percentiles and rates miss.",
   "id": "percentiles",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
@@ -22515,7 +22515,7 @@
   "type": "Concept",
   "quote": "Coverage accounting and periodic re-verification beat the false-positive budget for trusting a monitoring claim.",
   "id": "coverage-accounting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
@@ -22533,7 +22533,7 @@
   "type": "Concept",
   "quote": "In the end-to-end injection study, the funnel from stage-1 flag to human reviewer reads near zero for well-executed attacks, a funnel gap",
   "id": "funnel-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
@@ -22542,7 +22542,7 @@
   "type": "Paper",
   "quote": "In the end-to-end injection study, the funnel from stage-1 flag to human reviewer reads near zero for well-executed attacks, a funnel gap",
   "id": "end-to-end-injection-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
@@ -22551,7 +22551,7 @@
   "type": "Concept",
   "quote": "A three-week exercise by METR and Redwood Research",
   "id": "three-week-exercise",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
@@ -104802,7 +104802,7 @@
   "type": "Method",
   "quote": "A three-week high-access pilot exercise by a METR employee and a Redwood Research employee",
   "id": "high-access-pilot-exercise",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
@@ -104838,7 +104838,7 @@
   "type": "Concept",
   "quote": "RL training rollouts were not covered at the start of the exercise.",
   "id": "rl-training-rollouts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
@@ -104856,7 +104856,7 @@
   "type": "Concept",
   "quote": "The exercise cataloged design ideals for monitoring and control.",
   "id": "design-ideals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
@@ -110770,6 +110770,105 @@
   "quote": "An acceptance record must be reproducible for a later reviewer. The record carries both the familiar name and the immutable digest, with the digest controlling the decision, plus the verifier output, attestation reference and policy snapshot retained together so a release approver or auditor can reproduce the call.",
   "id": "policy-snapshot",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+  "kind": "source-note",
+  "surface": "Snapshot-restore",
+  "type": "Method",
+  "quote": "Snapshot-restore keeps no idle VMs, bakes a fully initialized VM into artifacts (guest RAM as vm.mem, VMM device state, a copy-on-write rootfs) once",
+  "id": "snapshot-restore",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+  "kind": "source-note",
+  "surface": "warm pool",
+  "type": "Method",
+  "quote": "The author of PandaStack argues that a warm pool and a snapshot-restore path solve the same problem in opposite ways.",
+  "id": "warm-pools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+  "kind": "source-note",
+  "surface": "Firecracker",
+  "type": "Tool",
+  "quote": "Firecracker memory-maps vm.mem with MAP_PRIVATE",
+  "id": "firecracker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+  "kind": "source-note",
+  "surface": "vm.mem",
+  "type": "Concept",
+  "quote": "Firecracker memory-maps vm.mem with MAP_PRIVATE",
+  "id": "vm.mem",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+  "kind": "source-note",
+  "surface": "MAP_PRIVATE",
+  "type": "Method",
+  "quote": "Firecracker memory-maps vm.mem with MAP_PRIVATE",
+  "id": "map_private",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+  "kind": "source-note",
+  "surface": "userfaultfd",
+  "type": "Tool",
+  "quote": "userfaultfd streams the memory file on demand (a 4 MiB chunk over HTTP Range GET, UFFDIO_COPY)",
+  "id": "userfaultfd",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+  "kind": "source-note",
+  "surface": "UFFDIO_COPY",
+  "type": "Method",
+  "quote": "userfaultfd streams the memory file on demand (a 4 MiB chunk over HTTP Range GET, UFFDIO_COPY)",
+  "id": "uffdio_copy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+  "kind": "source-note",
+  "surface": "fork",
+  "type": "Method",
+  "quote": "A fork snapshots a running sandbox and restores it, at roughly 400-750ms same-host and 1.2-3.5s cross-host, and a fan-out of N branches from one warmed-up machine costs far less RAM than N fresh boots because the child shares vm.mem pages copy-on-write.",
+  "id": "fork",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+  "kind": "source-note",
+  "surface": "cold boot",
+  "type": "Concept",
+  "quote": "The very first spawn of a brand-new template does a real ~3s cold boot",
+  "id": "cold-boot",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+  "kind": "source-note",
+  "surface": "PandaStack",
+  "type": "Organization",
+  "quote": "The author of PandaStack argues that a warm pool and a snapshot-restore path solve the same problem in opposite ways.",
+  "id": "pandastack",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts",
+  "kind": "source-note",
+  "surface": "working set",
+  "type": "Concept",
+  "quote": "Snapshot-restore pays only for the working set.",
+  "id": "working-set",
+  "how": "new"
  },
  {
   "note": "notes-on-software-agent-wikipedia",
@@ -155491,6 +155590,105 @@
   "quote": "Warm pools buy fast startup with idle sandbox capacity",
   "id": "idle-sandbox-capacity",
   "how": "alias"
+ },
+ {
+  "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+  "kind": "evergreen",
+  "surface": "warm pool",
+  "type": "Method",
+  "quote": "A warm pool hands out a near-instant VM only up to its provisioned size",
+  "id": "warm-pools",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+  "kind": "evergreen",
+  "surface": "Snapshot-restore",
+  "type": "Method",
+  "quote": "Snapshot-restore keeps no idle VMs at all: a guest is baked once, and every create restores a fresh copy",
+  "id": "snapshot-restore",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+  "kind": "evergreen",
+  "surface": "Fork",
+  "type": "Tool",
+  "quote": "Fork descends from the same restore primitive: snapshot a specific running sandbox and restore it",
+  "id": "fork",
+  "how": "alias"
+ },
+ {
+  "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+  "kind": "evergreen",
+  "surface": "copy-on-write memory",
+  "type": "Concept",
+  "quote": "with a fan-out of N branches sharing the parent's copy-on-write memory",
+  "id": "copy-on-write-memory",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+  "kind": "evergreen",
+  "surface": "dense turns",
+  "type": "Concept",
+  "quote": "dense turns justify pools and low-latency vendors",
+  "id": "dense-turns",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+  "kind": "evergreen",
+  "surface": "sparse bursts",
+  "type": "Concept",
+  "quote": "execution-dominated sparse bursts waste the idle pool in favor of snapshot-restore",
+  "id": "sparse-bursts",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+  "kind": "evergreen",
+  "surface": "idle pool",
+  "type": "Concept",
+  "quote": "execution-dominated sparse bursts waste the idle pool in favor of snapshot-restore",
+  "id": "idle-pool",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+  "kind": "evergreen",
+  "surface": "burst asymmetry",
+  "type": "Concept",
+  "quote": "the burst asymmetry is explicit",
+  "id": "burst-asymmetry",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+  "kind": "evergreen",
+  "surface": "template-bake",
+  "type": "Method",
+  "quote": "reserve the warm pool for the template-bake step",
+  "id": "template-bake",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+  "kind": "evergreen",
+  "surface": "burst drill",
+  "type": "Method",
+  "quote": "report retained capacity under a burst drill rather than the headline startup time",
+  "id": "burst-drill",
+  "how": "new"
+ },
+ {
+  "note": "warm-pools-hand-cold-starts-back-at-the-burst-peak",
+  "kind": "evergreen",
+  "surface": "retained capacity",
+  "type": "Metric",
+  "quote": "report retained capacity under a burst drill rather than the headline startup time",
+  "id": "retained-capacity",
+  "how": "new"
  },
  {
   "note": "watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill",
