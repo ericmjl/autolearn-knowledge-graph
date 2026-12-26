@@ -61653,6 +61653,78 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "stanley-yang": {
+   "name": "Stanley Yang",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "append-only-normalized-log": {
+   "name": "append-only normalized log",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentevents": {
+   "name": "AgentEvents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-safety-invariants": {
+   "name": "hard safety invariants",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-trajectory-graders": {
+   "name": "semantic trajectory graders",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "state-and-event-diffs": {
+   "name": "state and event diffs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentrewardbench": {
+   "name": "AgentRewardBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-match-sequences": {
+   "name": "exact-match sequences",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expert-labels": {
+   "name": "expert labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "necessity-success-gap": {
+   "name": "necessity-success gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decision-failure": {
+   "name": "decision failure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wasted-effort": {
+   "name": "wasted effort",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -94948,6 +95020,46 @@
    "string": 0.889,
    "cosine": 0.902,
    "note": "notes-on-benchmarking-the-benchmarks-fidian",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AgentEvents",
+   "b": "alert event",
+   "b_id": "alert-event",
+   "string": 0.762,
+   "cosine": 0.704,
+   "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic trajectory graders",
+   "b": "semantic graders",
+   "b_id": "semantic-graders",
+   "string": 0.732,
+   "cosine": 0.864,
+   "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AgentRewardBench",
+   "b": "RewardBench",
+   "b_id": "rewardbench",
+   "string": 0.815,
+   "cosine": 0.74,
+   "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "decision failure",
+   "b": "prediction failure",
+   "b_id": "prediction-failure",
+   "string": 0.765,
+   "cosine": 0.827,
+   "note": "the-necessity-success-gap-is-an-actionable-signal",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

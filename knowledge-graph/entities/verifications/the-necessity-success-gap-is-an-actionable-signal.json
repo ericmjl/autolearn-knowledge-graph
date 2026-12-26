@@ -1,0 +1,22 @@
+{
+ "note": "the-necessity-success-gap-is-an-actionable-signal",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 850,
+ "completion_tokens": 187,
+ "reasoning_tokens": 131,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.3,
+ "completion_tokens_all": 187,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "decision failure",
+   "relation": "contrasts_with",
+   "target": "wasted effort",
+   "verdict": "supported",
+   "reason": "Quote sets decision failure against wasted effort as alternatives (\"rather than\")."
+  }
+ ]
+}

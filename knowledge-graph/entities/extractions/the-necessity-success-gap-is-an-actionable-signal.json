@@ -1,0 +1,56 @@
+{
+ "note": "the-necessity-success-gap-is-an-actionable-signal",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cf0d5d0457a50ee4",
+ "extracted_at": "2026-12-26T01:18:15-05:00",
+ "prompt_tokens": 1280,
+ "completion_tokens": 1735,
+ "reasoning_tokens": 1409,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 268.0,
+ "completion_tokens_all": 13735,
+ "entities": [
+  {
+   "name": "necessity-success gap",
+   "type": "Concept",
+   "quote": "The necessity-success gap is an actionable signal, not a metric to be shrugged off."
+  },
+  {
+   "name": "LLM-judge",
+   "type": "Method",
+   "quote": "The per-trajectory deterministic and LLM-judge layers in the production trajectory note grade what happened on this run"
+  },
+  {
+   "name": "decision failure",
+   "type": "Concept",
+   "quote": "high necessity with low success reads as decision failure rather than wasted effort"
+  },
+  {
+   "name": "wasted effort",
+   "type": "Concept",
+   "quote": "high necessity with low success reads as decision failure rather than wasted effort"
+  }
+ ],
+ "relations": [
+  {
+   "source": "decision failure",
+   "relation": "contrasts_with",
+   "target": "wasted effort",
+   "quote": "high necessity with low success reads as decision failure rather than wasted effort",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets decision failure against wasted effort as alternatives (\"rather than\")."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 4,
+  "relations": 1
+ },
+ "rejected_by_verifier": []
+}

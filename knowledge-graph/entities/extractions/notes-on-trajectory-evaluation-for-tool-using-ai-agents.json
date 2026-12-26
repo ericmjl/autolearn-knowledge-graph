@@ -1,0 +1,129 @@
+{
+ "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1a6807536eefaa95",
+ "extracted_at": "2026-12-26T01:16:11-05:00",
+ "prompt_tokens": 1678,
+ "completion_tokens": 4794,
+ "reasoning_tokens": 3950,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 147.2,
+ "completion_tokens_all": 4794,
+ "entities": [
+  {
+   "name": "Stanley Yang",
+   "type": "Person",
+   "quote": "Stanley Yang argues that trajectory evaluation must check how a tool-using agent reaches its result"
+  },
+  {
+   "name": "trajectory evaluation",
+   "type": "Concept",
+   "quote": "trajectory evaluation must check how a tool-using agent reaches its result"
+  },
+  {
+   "name": "append-only normalized log",
+   "type": "Method",
+   "quote": "records observable events in an append-only normalized log"
+  },
+  {
+   "name": "AgentEvents",
+   "type": "Concept",
+   "quote": "Use an append-only normalized log of AgentEvents"
+  },
+  {
+   "name": "hard safety invariants",
+   "type": "Concept",
+   "quote": "enforces hard safety invariants at the point of effect"
+  },
+  {
+   "name": "semantic trajectory graders",
+   "type": "Method",
+   "quote": "calibrating semantic trajectory graders against expert labels"
+  },
+  {
+   "name": "state and event diffs",
+   "type": "Method",
+   "quote": "diagnosing failures with state and event diffs"
+  },
+  {
+   "name": "AgentRewardBench",
+   "type": "Dataset",
+   "quote": "AgentRewardBench warns that no single evaluator works equally well across benchmarks"
+  },
+  {
+   "name": "exact-match sequences",
+   "type": "Concept",
+   "quote": "exact-match sequences punish valid alternatives and encourage overfitting"
+  },
+  {
+   "name": "chain-of-thought",
+   "type": "Concept",
+   "quote": "do not log private chain-of-thought"
+  },
+  {
+   "name": "expert labels",
+   "type": "Concept",
+   "quote": "calibrating semantic trajectory graders against expert labels"
+  }
+ ],
+ "relations": [
+  {
+   "source": "trajectory evaluation",
+   "relation": "uses",
+   "target": "append-only normalized log",
+   "quote": "trajectory evaluation must check how a tool-using agent reaches its result, not just whether the final prose looks correct. The method records observable events in an append-only normalized log",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the method records events in an append-only normalized log.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "append-only normalized log",
+   "relation": "uses",
+   "target": "AgentEvents",
+   "quote": "Use an append-only normalized log of AgentEvents",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says to use an append-only normalized log of AgentEvents.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "trajectory evaluation",
+   "relation": "uses",
+   "target": "hard safety invariants",
+   "quote": "trajectory evaluation must check how a tool-using agent reaches its result, not just whether the final prose looks correct. The method records observable events in an append-only normalized log, enforces hard safety invariants",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the method enforces hard safety invariants.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AgentEvents",
+   "relation": "contrasts_with",
+   "target": "chain-of-thought",
+   "quote": "Use an append-only normalized log of AgentEvents (model.response, tool.request, policy.decision, tool.result, approval, state.snapshot) with timestamps, trace IDs, model/config fingerprints, duration, token counts, and redaction metadata; do not log private chain-of-thought",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts logging AgentEvents with not logging private chain-of-thought."
+  },
+  {
+   "source": "semantic trajectory graders",
+   "relation": "depends_on",
+   "target": "expert labels",
+   "quote": "calibrating semantic trajectory graders against expert labels",
+   "verifier": "supported",
+   "verifier_reason": "Quote says graders are calibrated against expert labels."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

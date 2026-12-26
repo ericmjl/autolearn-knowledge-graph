@@ -13686,7 +13686,7 @@
   "type": "Concept",
   "quote": "official graders across 20 frontier benchmarks reject 31% of valid solutions (69% Recall)",
   "id": "official-graders",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
@@ -13695,7 +13695,7 @@
   "type": "Dataset",
   "quote": "73% on Terminal-Bench 4.1 and 29% on Harvey LAB",
   "id": "terminal-bench-4.0",
-  "how": "auto-merge string=0.94 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
@@ -13722,7 +13722,7 @@
   "type": "Dataset",
   "quote": "With 83 targeted test patches on Terminal-Bench 4.1 and DeepSWE 1.1",
   "id": "deepswe-v1.1",
-  "how": "auto-merge string=0.96 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
@@ -13758,7 +13758,7 @@
   "type": "Method",
   "quote": "Manual patching does not close the gap.",
   "id": "manual-patching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
@@ -13767,7 +13767,7 @@
   "type": "Method",
   "quote": "sandboxed judges running in the task environment",
   "id": "sandboxed-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
@@ -13776,7 +13776,7 @@
   "type": "Method",
   "quote": "instead of static tests and one-shot LLM judges",
   "id": "one-shot-llm-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "budget-contracts-turn-sufficiency-gates-into-a-termination-condition",
@@ -55014,7 +55014,7 @@
   "type": "Organization",
   "quote": "Fidian audited ~50k agent rollouts across 20 frontier benchmarks from 17 frontier models with a tabular ground-truth Oracle to measure official verifiers.",
   "id": "fidian",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarking-the-benchmarks-fidian",
@@ -55086,7 +55086,7 @@
   "type": "Tool",
   "quote": "Harvey LAB (29% Recall; GPT-6.3 Astra solves 92.0% under Oracle vs 15.0% official)",
   "id": "gpt-6-astra",
-  "how": "auto-merge string=0.92 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarking-the-benchmarks-fidian",
@@ -55113,7 +55113,7 @@
   "type": "Method",
   "quote": "On DeepSWE 1.1, Harvey LAB, and Terminal-Bench 4.1, Best-of-5 selection climbs 14-16 pp on official self-scores",
   "id": "best-of-5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
@@ -118188,6 +118188,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+  "kind": "source-note",
+  "surface": "Stanley Yang",
+  "type": "Person",
+  "quote": "Stanley Yang argues that trajectory evaluation must check how a tool-using agent reaches its result",
+  "id": "stanley-yang",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+  "kind": "source-note",
+  "surface": "trajectory evaluation",
+  "type": "Concept",
+  "quote": "trajectory evaluation must check how a tool-using agent reaches its result",
+  "id": "trajectory-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+  "kind": "source-note",
+  "surface": "append-only normalized log",
+  "type": "Method",
+  "quote": "records observable events in an append-only normalized log",
+  "id": "append-only-normalized-log",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+  "kind": "source-note",
+  "surface": "AgentEvents",
+  "type": "Concept",
+  "quote": "Use an append-only normalized log of AgentEvents",
+  "id": "agentevents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+  "kind": "source-note",
+  "surface": "hard safety invariants",
+  "type": "Concept",
+  "quote": "enforces hard safety invariants at the point of effect",
+  "id": "hard-safety-invariants",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+  "kind": "source-note",
+  "surface": "semantic trajectory graders",
+  "type": "Method",
+  "quote": "calibrating semantic trajectory graders against expert labels",
+  "id": "semantic-trajectory-graders",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+  "kind": "source-note",
+  "surface": "state and event diffs",
+  "type": "Method",
+  "quote": "diagnosing failures with state and event diffs",
+  "id": "state-and-event-diffs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+  "kind": "source-note",
+  "surface": "AgentRewardBench",
+  "type": "Dataset",
+  "quote": "AgentRewardBench warns that no single evaluator works equally well across benchmarks",
+  "id": "agentrewardbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+  "kind": "source-note",
+  "surface": "exact-match sequences",
+  "type": "Concept",
+  "quote": "exact-match sequences punish valid alternatives and encourage overfitting",
+  "id": "exact-match-sequences",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+  "kind": "source-note",
+  "surface": "chain-of-thought",
+  "type": "Concept",
+  "quote": "do not log private chain-of-thought",
+  "id": "chain-of-thought-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+  "kind": "source-note",
+  "surface": "expert labels",
+  "type": "Concept",
+  "quote": "calibrating semantic trajectory graders against expert labels",
+  "id": "expert-labels",
+  "how": "new"
+ },
+ {
   "note": "notes-on-trajectory-guard-a-lightweight-sequence-aware-model-for-real-time-anomaly-detection-in",
   "kind": "source-note",
   "surface": "Trajectory Guard",
@@ -148120,6 +148219,42 @@
   "quote": "one fixed average already mis-weights different queries",
   "id": "fixed-average",
   "how": "alias"
+ },
+ {
+  "note": "the-necessity-success-gap-is-an-actionable-signal",
+  "kind": "evergreen",
+  "surface": "necessity-success gap",
+  "type": "Concept",
+  "quote": "The necessity-success gap is an actionable signal, not a metric to be shrugged off.",
+  "id": "necessity-success-gap",
+  "how": "new"
+ },
+ {
+  "note": "the-necessity-success-gap-is-an-actionable-signal",
+  "kind": "evergreen",
+  "surface": "LLM-judge",
+  "type": "Method",
+  "quote": "The per-trajectory deterministic and LLM-judge layers in the production trajectory note grade what happened on this run",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "the-necessity-success-gap-is-an-actionable-signal",
+  "kind": "evergreen",
+  "surface": "decision failure",
+  "type": "Concept",
+  "quote": "high necessity with low success reads as decision failure rather than wasted effort",
+  "id": "decision-failure",
+  "how": "new"
+ },
+ {
+  "note": "the-necessity-success-gap-is-an-actionable-signal",
+  "kind": "evergreen",
+  "surface": "wasted effort",
+  "type": "Concept",
+  "quote": "high necessity with low success reads as decision failure rather than wasted effort",
+  "id": "wasted-effort",
+  "how": "new"
  },
  {
   "note": "the-solution-variant-is-a-harness-check-not-just-a-task-check",

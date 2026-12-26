@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-trajectory-evaluation-for-tool-using-ai-agents",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1073,
+ "completion_tokens": 709,
+ "reasoning_tokens": 510,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.2,
+ "completion_tokens_all": 709,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "trajectory evaluation",
+   "relation": "uses",
+   "target": "append-only normalized log",
+   "verdict": "supported",
+   "reason": "Quote says the method records events in an append-only normalized log."
+  },
+  {
+   "id": 1,
+   "source": "append-only normalized log",
+   "relation": "uses",
+   "target": "AgentEvents",
+   "verdict": "supported",
+   "reason": "Quote explicitly says to use an append-only normalized log of AgentEvents."
+  },
+  {
+   "id": 2,
+   "source": "trajectory evaluation",
+   "relation": "uses",
+   "target": "hard safety invariants",
+   "verdict": "supported",
+   "reason": "Quote says the method enforces hard safety invariants."
+  },
+  {
+   "id": 3,
+   "source": "AgentEvents",
+   "relation": "contrasts_with",
+   "target": "chain-of-thought",
+   "verdict": "supported",
+   "reason": "Quote contrasts logging AgentEvents with not logging private chain-of-thought."
+  },
+  {
+   "id": 4,
+   "source": "semantic trajectory graders",
+   "relation": "depends_on",
+   "target": "expert labels",
+   "verdict": "supported",
+   "reason": "Quote says graders are calibrated against expert labels."
+  }
+ ]
+}
