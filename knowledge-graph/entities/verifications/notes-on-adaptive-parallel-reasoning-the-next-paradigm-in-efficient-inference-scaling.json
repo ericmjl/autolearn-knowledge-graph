@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1235,
+ "completion_tokens": 1289,
+ "reasoning_tokens": 935,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.5,
+ "completion_tokens_all": 1289,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "APR",
+   "relation": "uses",
+   "target": "special tokens",
+   "verdict": "supported",
+   "reason": "APR teaches the model to output special tokens controlling generation."
+  },
+  {
+   "id": 1,
+   "source": "APR",
+   "relation": "contrasts_with",
+   "target": "self-consistency",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts APR with self-consistency."
+  },
+  {
+   "id": 2,
+   "source": "APR",
+   "relation": "improves_on",
+   "target": "fixed fork-join",
+   "verdict": "supported",
+   "reason": "APR is described as replacing fixed fork-join strategies."
+  },
+  {
+   "id": 3,
+   "source": "Multiverse",
+   "relation": "contrasts_with",
+   "target": "ThreadWeaver",
+   "verdict": "supported",
+   "reason": "Quote sets Multiverse and ThreadWeaver against each other."
+  },
+  {
+   "id": 4,
+   "source": "Multiverse",
+   "relation": "uses",
+   "target": "KV cache",
+   "verdict": "supported",
+   "reason": "Multiverse stitches per-thread KV cache into one sequence."
+  },
+  {
+   "id": 5,
+   "source": "ThreadWeaver",
+   "relation": "uses",
+   "target": "causal attention",
+   "verdict": "supported",
+   "reason": "ThreadWeaver re-prefills with causal attention."
+  },
+  {
+   "id": 6,
+   "source": "ThreadWeaver",
+   "relation": "measured_by",
+   "target": "critical-path length",
+   "verdict": "supported",
+   "reason": "ThreadWeaver rewards 1 minus critical-path length over total tokens."
+  },
+  {
+   "id": 7,
+   "source": "Parallel-R1",
+   "relation": "measured_by",
+   "target": "parallel use",
+   "verdict": "supported",
+   "reason": "Parallel-R1 is reported by parallel use rising from 13.6% to 63%."
+  },
+  {
+   "id": 8,
+   "source": "ThreadWeaver",
+   "relation": "improves_on",
+   "target": "structure-only rewards",
+   "verdict": "supported",
+   "reason": "Structure-only rewards are gameable; ThreadWeaver rewards shorter critical path."
+  }
+ ]
+}

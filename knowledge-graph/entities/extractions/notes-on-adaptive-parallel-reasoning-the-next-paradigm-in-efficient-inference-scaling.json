@@ -1,0 +1,166 @@
+{
+ "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7347a020ecc9731b",
+ "extracted_at": "2026-12-26T09:18:04-05:00",
+ "prompt_tokens": 1692,
+ "completion_tokens": 4299,
+ "reasoning_tokens": 3048,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 132.5,
+ "completion_tokens_all": 4299,
+ "entities": [
+  {
+   "name": "APR",
+   "type": "Concept",
+   "quote": "adaptive parallel reasoning (APR), where the model itself decides when to parallelize"
+  },
+  {
+   "name": "special tokens",
+   "type": "Concept",
+   "quote": "APR (Pan et al., 2025) teaches the model to output special tokens that control sequential vs parallel generation"
+  },
+  {
+   "name": "self-consistency",
+   "type": "Method",
+   "quote": "Unlike self-consistency or best-of-N, APR controls what each thread does before branching"
+  },
+  {
+   "name": "fixed fork-join",
+   "type": "Method",
+   "quote": "is the direction that replaces fixed fork-join and structured-search strategies"
+  },
+  {
+   "name": "Multiverse",
+   "type": "Tool",
+   "quote": "Multiverse edits the inference engine to stitch per-thread KV cache into one causal sequence"
+  },
+  {
+   "name": "ThreadWeaver",
+   "type": "Tool",
+   "quote": "ThreadWeaver keeps the engine unchanged, concatenates text outputs client-side, and re-prefills with causal attention."
+  },
+  {
+   "name": "Parallel-R1",
+   "type": "Tool",
+   "quote": "Parallel-R1's alternating schedule (reward parallel structure 20% of the time) raised parallel use from 13.6% to 63% but barely moved accuracy."
+  },
+  {
+   "name": "KV cache",
+   "type": "Concept",
+   "quote": "Multiverse edits the inference engine to stitch per-thread KV cache into one causal sequence"
+  },
+  {
+   "name": "causal attention",
+   "type": "Concept",
+   "quote": "ThreadWeaver keeps the engine unchanged, concatenates text outputs client-side, and re-prefills with causal attention."
+  },
+  {
+   "name": "critical-path length",
+   "type": "Metric",
+   "quote": "ThreadWeaver rewards 1 minus critical-path length over total tokens"
+  },
+  {
+   "name": "parallel use",
+   "type": "Metric",
+   "quote": "raised parallel use from 13.6% to 63% but barely moved accuracy"
+  },
+  {
+   "name": "structure-only rewards",
+   "type": "Concept",
+   "quote": "Structure-only rewards are gameable, so ThreadWeaver rewards a shorter critical path over total tokens."
+  }
+ ],
+ "relations": [
+  {
+   "source": "APR",
+   "relation": "uses",
+   "target": "special tokens",
+   "quote": "APR (Pan et al., 2025) teaches the model to output special tokens that control sequential vs parallel generation",
+   "verifier": "supported",
+   "verifier_reason": "APR teaches the model to output special tokens controlling generation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "APR",
+   "relation": "contrasts_with",
+   "target": "self-consistency",
+   "quote": "Unlike self-consistency or best-of-N, APR controls what each thread does before branching",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts APR with self-consistency."
+  },
+  {
+   "source": "APR",
+   "relation": "improves_on",
+   "target": "fixed fork-join",
+   "quote": "adaptive parallel reasoning (APR), where the model itself decides when to parallelize, how many threads to spawn, and how to coordinate them, is the direction that replaces fixed fork-join and structured-search strategies",
+   "verifier": "supported",
+   "verifier_reason": "APR is described as replacing fixed fork-join strategies."
+  },
+  {
+   "source": "Multiverse",
+   "relation": "contrasts_with",
+   "target": "ThreadWeaver",
+   "quote": "Multiverse edits the inference engine to stitch per-thread KV cache into one causal sequence (with non-standard position encoding and a training-time attention mask), while ThreadWeaver keeps the engine unchanged",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Multiverse and ThreadWeaver against each other."
+  },
+  {
+   "source": "Multiverse",
+   "relation": "uses",
+   "target": "KV cache",
+   "quote": "Multiverse edits the inference engine to stitch per-thread KV cache into one causal sequence",
+   "verifier": "supported",
+   "verifier_reason": "Multiverse stitches per-thread KV cache into one sequence.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ThreadWeaver",
+   "relation": "uses",
+   "target": "causal attention",
+   "quote": "ThreadWeaver keeps the engine unchanged, concatenates text outputs client-side, and re-prefills with causal attention.",
+   "verifier": "supported",
+   "verifier_reason": "ThreadWeaver re-prefills with causal attention.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ThreadWeaver",
+   "relation": "measured_by",
+   "target": "critical-path length",
+   "quote": "ThreadWeaver rewards 1 minus critical-path length over total tokens",
+   "verifier": "supported",
+   "verifier_reason": "ThreadWeaver rewards 1 minus critical-path length over total tokens."
+  },
+  {
+   "source": "Parallel-R1",
+   "relation": "measured_by",
+   "target": "parallel use",
+   "quote": "Parallel-R1's alternating schedule (reward parallel structure 20% of the time) raised parallel use from 13.6% to 63% but barely moved accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Parallel-R1 is reported by parallel use rising from 13.6% to 63%."
+  },
+  {
+   "source": "ThreadWeaver",
+   "relation": "improves_on",
+   "target": "structure-only rewards",
+   "quote": "Structure-only rewards are gameable, so ThreadWeaver rewards a shorter critical path over total tokens.",
+   "verifier": "supported",
+   "verifier_reason": "Structure-only rewards are gameable; ThreadWeaver rewards shorter critical path."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

@@ -62441,6 +62441,96 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "adaptive-parallel-reasoning": {
+   "name": "Adaptive parallel reasoning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "special-tokens": {
+   "name": "special tokens",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-search-recipe": {
+   "name": "fixed search recipe",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multiverse": {
+   "name": "Multiverse",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "threadweaver": {
+   "name": "ThreadWeaver",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "critical-path-over-total-tokens": {
+   "name": "critical path over total tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "1-minus-critical-path-over-total-tokens-bonus": {
+   "name": "1 minus critical-path-over-total-tokens bonus",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "apr": {
+   "name": "APR",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parallel-r1": {
+   "name": "Parallel-R1",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alternating-schedule": {
+   "name": "alternating schedule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-fork-join": {
+   "name": "fixed fork-join",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "causal-attention": {
+   "name": "causal attention",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "critical-path-length": {
+   "name": "critical-path length",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parallel-use": {
+   "name": "parallel use",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structure-only-rewards": {
+   "name": "structure-only rewards",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -96346,6 +96436,36 @@
    "string": 0.828,
    "cosine": 0.759,
    "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "1 minus critical-path-over-total-tokens bonus",
+   "b": "critical path over total tokens",
+   "b_id": "critical-path-over-total-tokens",
+   "string": 0.811,
+   "cosine": 0.89,
+   "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "alternating schedule",
+   "b": "retention schedule",
+   "b_id": "retention-schedule",
+   "string": 0.789,
+   "cosine": 0.741,
+   "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "critical-path length",
+   "b": "critical-path cost",
+   "b_id": "critical-path-cost",
+   "string": 0.789,
+   "cosine": 0.856,
+   "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -7551,6 +7551,105 @@
   "how": "alias"
  },
  {
+  "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+  "kind": "evergreen",
+  "surface": "Adaptive parallel reasoning",
+  "type": "Concept",
+  "quote": "Adaptive parallel reasoning hands the branch-and-join decision to the model, so the parallel structure becomes a generated control-flow choice instead of a fixed search recipe.",
+  "id": "adaptive-parallel-reasoning",
+  "how": "new"
+ },
+ {
+  "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+  "kind": "evergreen",
+  "surface": "special tokens",
+  "type": "Method",
+  "quote": "Special tokens let the model decide when to branch, how many threads to spawn, and when to skip parallelization entirely",
+  "id": "special-tokens",
+  "how": "new"
+ },
+ {
+  "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+  "kind": "evergreen",
+  "surface": "fixed search recipe",
+  "type": "Concept",
+  "quote": "Adaptive parallel reasoning hands the branch-and-join decision to the model, so the parallel structure becomes a generated control-flow choice instead of a fixed search recipe.",
+  "id": "fixed-search-recipe",
+  "how": "new"
+ },
+ {
+  "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+  "kind": "evergreen",
+  "surface": "Multiverse",
+  "type": "Tool",
+  "quote": "Multiverse rewrites the inference engine to stitch per-thread KV cache into one causal sequence",
+  "id": "multiverse",
+  "how": "new"
+ },
+ {
+  "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+  "kind": "evergreen",
+  "surface": "ThreadWeaver",
+  "type": "Tool",
+  "quote": "ThreadWeaver keeps the engine untouched, concatenates text outputs client-side, and re-prefills with causal attention",
+  "id": "threadweaver",
+  "how": "new"
+ },
+ {
+  "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+  "kind": "evergreen",
+  "surface": "critical path over total tokens",
+  "type": "Concept",
+  "quote": "Score parallelization the way ThreadWeaver does, by the critical path over total tokens",
+  "id": "critical-path-over-total-tokens",
+  "how": "new"
+ },
+ {
+  "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+  "kind": "evergreen",
+  "surface": "1 minus critical-path-over-total-tokens bonus",
+  "type": "Concept",
+  "quote": "ThreadWeaver's 1 minus critical-path-over-total-tokens bonus rewards the longest causally dependent path",
+  "id": "1-minus-critical-path-over-total-tokens-bonus",
+  "how": "new"
+ },
+ {
+  "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+  "kind": "evergreen",
+  "surface": "FoT",
+  "type": "Method",
+  "quote": "The FoT line in the diversity note buys diversity by activating subtrees that produce valid outputs",
+  "id": "fot",
+  "how": "alias"
+ },
+ {
+  "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+  "kind": "evergreen",
+  "surface": "APR",
+  "type": "Concept",
+  "quote": "the APR line in the Berkeley APR article buys it by making the model choose the parallelization level from generated control flow",
+  "id": "apr",
+  "how": "new"
+ },
+ {
+  "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+  "kind": "evergreen",
+  "surface": "Parallel-R1",
+  "type": "Tool",
+  "quote": "Parallel-R1's alternating schedule lifts parallel use from 13.6% to 63% with little accuracy gain",
+  "id": "parallel-r1",
+  "how": "new"
+ },
+ {
+  "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+  "kind": "evergreen",
+  "surface": "alternating schedule",
+  "type": "Method",
+  "quote": "Parallel-R1's alternating schedule lifts parallel use from 13.6% to 63% with little accuracy gain",
+  "id": "alternating-schedule",
+  "how": "new"
+ },
+ {
   "note": "adaptive-width-and-depth-hold-in-multi-turn-agentic-loops",
   "kind": "evergreen",
   "surface": "Adaptive width/depth split",
@@ -43938,6 +44037,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+  "kind": "source-note",
+  "surface": "APR",
+  "type": "Concept",
+  "quote": "adaptive parallel reasoning (APR), where the model itself decides when to parallelize",
+  "id": "apr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+  "kind": "source-note",
+  "surface": "special tokens",
+  "type": "Concept",
+  "quote": "APR (Pan et al., 2025) teaches the model to output special tokens that control sequential vs parallel generation",
+  "id": "special-tokens",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+  "kind": "source-note",
+  "surface": "self-consistency",
+  "type": "Method",
+  "quote": "Unlike self-consistency or best-of-N, APR controls what each thread does before branching",
+  "id": "self-consistency",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+  "kind": "source-note",
+  "surface": "fixed fork-join",
+  "type": "Method",
+  "quote": "is the direction that replaces fixed fork-join and structured-search strategies",
+  "id": "fixed-fork-join",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+  "kind": "source-note",
+  "surface": "Multiverse",
+  "type": "Tool",
+  "quote": "Multiverse edits the inference engine to stitch per-thread KV cache into one causal sequence",
+  "id": "multiverse",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+  "kind": "source-note",
+  "surface": "ThreadWeaver",
+  "type": "Tool",
+  "quote": "ThreadWeaver keeps the engine unchanged, concatenates text outputs client-side, and re-prefills with causal attention.",
+  "id": "threadweaver",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+  "kind": "source-note",
+  "surface": "Parallel-R1",
+  "type": "Tool",
+  "quote": "Parallel-R1's alternating schedule (reward parallel structure 20% of the time) raised parallel use from 13.6% to 63% but barely moved accuracy.",
+  "id": "parallel-r1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+  "kind": "source-note",
+  "surface": "KV cache",
+  "type": "Concept",
+  "quote": "Multiverse edits the inference engine to stitch per-thread KV cache into one causal sequence",
+  "id": "kv-cache",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+  "kind": "source-note",
+  "surface": "causal attention",
+  "type": "Concept",
+  "quote": "ThreadWeaver keeps the engine unchanged, concatenates text outputs client-side, and re-prefills with causal attention.",
+  "id": "causal-attention",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+  "kind": "source-note",
+  "surface": "critical-path length",
+  "type": "Metric",
+  "quote": "ThreadWeaver rewards 1 minus critical-path length over total tokens",
+  "id": "critical-path-length",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+  "kind": "source-note",
+  "surface": "parallel use",
+  "type": "Metric",
+  "quote": "raised parallel use from 13.6% to 63% but barely moved accuracy",
+  "id": "parallel-use",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+  "kind": "source-note",
+  "surface": "structure-only rewards",
+  "type": "Concept",
+  "quote": "Structure-only rewards are gameable, so ThreadWeaver rewards a shorter critical path over total tokens.",
+  "id": "structure-only-rewards",
+  "how": "new"
+ },
+ {
   "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
   "kind": "source-note",
   "surface": "MiCP",
@@ -71124,7 +71331,7 @@
   "type": "Concept",
   "quote": "CI flakiness is two different phenomena wearing one label: infrastructure-origin failures that are noise, and application-origin failures that are signal",
   "id": "ci-flakiness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
@@ -71133,7 +71340,7 @@
   "type": "Concept",
   "quote": "Infrastructure-origin failures get one capped retry and an alert.",
   "id": "infrastructure-origin-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
@@ -71142,7 +71349,7 @@
   "type": "Concept",
   "quote": "Application-origin failures are quarantined, never retried.",
   "id": "application-origin-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
@@ -71151,7 +71358,7 @@
   "type": "Method",
   "quote": "It lays out a three-stage classification pipeline (timing histograms, run-level environment fingerprinting, cross-branch flake correlation)",
   "id": "three-stage-classification-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
@@ -71160,7 +71367,7 @@
   "type": "Method",
   "quote": "Stage 1: timing histograms per test separate infra from code flakes.",
   "id": "timing-histograms",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
@@ -71169,7 +71376,7 @@
   "type": "Method",
   "quote": "Stage 2: environment fingerprinting at the run level.",
   "id": "environment-fingerprint",
-  "how": "auto-merge string=0.94 cos=0.95"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
@@ -71178,7 +71385,7 @@
   "type": "Method",
   "quote": "cross-branch flake correlation",
   "id": "cross-branch-flake-correlation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
@@ -71187,7 +71394,7 @@
   "type": "Method",
   "quote": "Weekly triage rotation runs as a query, not a meeting.",
   "id": "weekly-triage-rotation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
@@ -71214,7 +71421,7 @@
   "type": "Concept",
   "quote": "set a two-week SLA for investigation",
   "id": "two-week-sla",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co",
@@ -136608,7 +136815,7 @@
   "type": "Concept",
   "quote": "Quarantined flakes return to the merge gate on triage evidence, not on a retry-green re-run.",
   "id": "quarantined-flakes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
@@ -136617,7 +136824,7 @@
   "type": "Concept",
   "quote": "Quarantined flakes return to the merge gate on triage evidence, not on a retry-green re-run.",
   "id": "triage-evidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
@@ -136626,7 +136833,7 @@
   "type": "Concept",
   "quote": "Quarantined flakes return to the merge gate on triage evidence, not on a retry-green re-run.",
   "id": "retry-green",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
@@ -136635,7 +136842,7 @@
   "type": "Concept",
   "quote": "split failure into infrastructure-origin noise and application-origin signal",
   "id": "infrastructure-origin-noise",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
@@ -136644,7 +136851,7 @@
   "type": "Concept",
   "quote": "split failure into infrastructure-origin noise and application-origin signal",
   "id": "application-origin-signal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
@@ -136671,7 +136878,7 @@
   "type": "Metric",
   "quote": "A test whose p95 runtime tops 3x its p50 across the last 500 runs leans infrastructure",
   "id": "p95-runtime",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
@@ -136689,7 +136896,7 @@
   "type": "Method",
   "quote": "feeds a weekly rotation that surfaces application-origin flakes quarantined more than fourteen days ago, ordered by flake rate",
   "id": "weekly-rotation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",

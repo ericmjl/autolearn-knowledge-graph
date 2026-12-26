@@ -1,0 +1,150 @@
+{
+ "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "75e82794d36ea439",
+ "extracted_at": "2026-12-26T09:17:55-05:00",
+ "prompt_tokens": 1397,
+ "completion_tokens": 4052,
+ "reasoning_tokens": 2875,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 123.5,
+ "completion_tokens_all": 4052,
+ "entities": [
+  {
+   "name": "Adaptive parallel reasoning",
+   "type": "Concept",
+   "quote": "Adaptive parallel reasoning hands the branch-and-join decision to the model, so the parallel structure becomes a generated control-flow choice instead of a fixed search recipe."
+  },
+  {
+   "name": "special tokens",
+   "type": "Method",
+   "quote": "Special tokens let the model decide when to branch, how many threads to spawn, and when to skip parallelization entirely"
+  },
+  {
+   "name": "fixed search recipe",
+   "type": "Concept",
+   "quote": "Adaptive parallel reasoning hands the branch-and-join decision to the model, so the parallel structure becomes a generated control-flow choice instead of a fixed search recipe."
+  },
+  {
+   "name": "Multiverse",
+   "type": "Tool",
+   "quote": "Multiverse rewrites the inference engine to stitch per-thread KV cache into one causal sequence"
+  },
+  {
+   "name": "ThreadWeaver",
+   "type": "Tool",
+   "quote": "ThreadWeaver keeps the engine untouched, concatenates text outputs client-side, and re-prefills with causal attention"
+  },
+  {
+   "name": "critical path over total tokens",
+   "type": "Concept",
+   "quote": "Score parallelization the way ThreadWeaver does, by the critical path over total tokens"
+  },
+  {
+   "name": "1 minus critical-path-over-total-tokens bonus",
+   "type": "Concept",
+   "quote": "ThreadWeaver's 1 minus critical-path-over-total-tokens bonus rewards the longest causally dependent path"
+  },
+  {
+   "name": "FoT",
+   "type": "Method",
+   "quote": "The FoT line in the diversity note buys diversity by activating subtrees that produce valid outputs"
+  },
+  {
+   "name": "APR",
+   "type": "Concept",
+   "quote": "the APR line in the Berkeley APR article buys it by making the model choose the parallelization level from generated control flow"
+  },
+  {
+   "name": "Parallel-R1",
+   "type": "Tool",
+   "quote": "Parallel-R1's alternating schedule lifts parallel use from 13.6% to 63% with little accuracy gain"
+  },
+  {
+   "name": "alternating schedule",
+   "type": "Method",
+   "quote": "Parallel-R1's alternating schedule lifts parallel use from 13.6% to 63% with little accuracy gain"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Adaptive parallel reasoning",
+   "relation": "uses",
+   "target": "special tokens",
+   "quote": "Adaptive parallel reasoning hands the branch-and-join decision to the model, so the parallel structure becomes a generated control-flow choice instead of a fixed search recipe. Special tokens let the model decide when to branch",
+   "verifier": "supported",
+   "verifier_reason": "Quote says special tokens let the model decide when to branch in adaptive parallel reasoning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Adaptive parallel reasoning",
+   "relation": "contrasts_with",
+   "target": "fixed search recipe",
+   "quote": "Adaptive parallel reasoning hands the branch-and-join decision to the model, so the parallel structure becomes a generated control-flow choice instead of a fixed search recipe.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts generated control-flow choice with a fixed search recipe."
+  },
+  {
+   "source": "Multiverse",
+   "relation": "contrasts_with",
+   "target": "ThreadWeaver",
+   "quote": "Multiverse rewrites the inference engine to stitch per-thread KV cache into one causal sequence, but the non-standard position encoding demands extensive training and a new request can evict referenced memory, capping batch size. ThreadWeaver keeps the engine untouched",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Multiverse (rewrites engine) against ThreadWeaver (keeps engine untouched)."
+  },
+  {
+   "source": "FoT",
+   "relation": "contrasts_with",
+   "target": "APR",
+   "quote": "The FoT line in the diversity note buys diversity by activating subtrees that produce valid outputs; the APR line in the Berkeley APR article buys it by making the model choose the parallelization level from generated control flow",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets FoT and APR lines against each other as two different diversity-buying approaches."
+  },
+  {
+   "source": "Parallel-R1",
+   "relation": "uses",
+   "target": "alternating schedule",
+   "quote": "Parallel-R1's alternating schedule lifts parallel use from 13.6% to 63% with little accuracy gain",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the alternating schedule to Parallel-R1 and states its effect.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "critical path over total tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ThreadWeaver",
+   "relation": "measured_by",
+   "target": "critical path over total tokens",
+   "quote": "Score parallelization the way ThreadWeaver does, by the critical path over total tokens",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says ThreadWeaver scores parallelization by critical path; that is a scoring method, not ThreadWeaver being measured by it."
+  },
+  {
+   "source": "ThreadWeaver",
+   "relation": "uses",
+   "target": "1 minus critical-path-over-total-tokens bonus",
+   "quote": "ThreadWeaver's 1 minus critical-path-over-total-tokens bonus rewards the longest causally dependent path",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote defines ThreadWeaver's bonus and what it rewards; does not assert active use of the bonus."
+  }
+ ]
+}

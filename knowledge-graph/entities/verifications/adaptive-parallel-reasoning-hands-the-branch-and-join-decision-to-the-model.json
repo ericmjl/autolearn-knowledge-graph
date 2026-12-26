@@ -1,0 +1,70 @@
+{
+ "note": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1206,
+ "completion_tokens": 1840,
+ "reasoning_tokens": 1517,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 61.3,
+ "completion_tokens_all": 1840,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Adaptive parallel reasoning",
+   "relation": "uses",
+   "target": "special tokens",
+   "verdict": "supported",
+   "reason": "Quote says special tokens let the model decide when to branch in adaptive parallel reasoning."
+  },
+  {
+   "id": 1,
+   "source": "Adaptive parallel reasoning",
+   "relation": "contrasts_with",
+   "target": "fixed search recipe",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts generated control-flow choice with a fixed search recipe."
+  },
+  {
+   "id": 2,
+   "source": "Multiverse",
+   "relation": "contrasts_with",
+   "target": "ThreadWeaver",
+   "verdict": "supported",
+   "reason": "Quote sets Multiverse (rewrites engine) against ThreadWeaver (keeps engine untouched)."
+  },
+  {
+   "id": 3,
+   "source": "ThreadWeaver",
+   "relation": "measured_by",
+   "target": "critical path over total tokens",
+   "verdict": "wrong_type",
+   "reason": "Quote says ThreadWeaver scores parallelization by critical path; that is a scoring method, not ThreadWeaver being measured by it."
+  },
+  {
+   "id": 4,
+   "source": "ThreadWeaver",
+   "relation": "uses",
+   "target": "1 minus critical-path-over-total-tokens bonus",
+   "verdict": "co_mention",
+   "reason": "Quote defines ThreadWeaver's bonus and what it rewards; does not assert active use of the bonus."
+  },
+  {
+   "id": 5,
+   "source": "FoT",
+   "relation": "contrasts_with",
+   "target": "APR",
+   "verdict": "supported",
+   "reason": "Quote sets FoT and APR lines against each other as two different diversity-buying approaches."
+  },
+  {
+   "id": 6,
+   "source": "Parallel-R1",
+   "relation": "uses",
+   "target": "alternating schedule",
+   "verdict": "supported",
+   "reason": "Quote attributes the alternating schedule to Parallel-R1 and states its effect."
+  }
+ ]
+}
