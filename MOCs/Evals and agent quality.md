@@ -377,6 +377,7 @@
 - [[notes-on-eval-set-refresh-saturation-drift-leakage-sourcex|Eval Set Refresh: Saturation, Drift, Leakage | SourceX]]
 - [[notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co|Calibrated Abstention: The Capability Every Layer of Your LLM Stack Punishes - TianPan.co]]
 - [[notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale|Flaky Test Triage: Separating Infrastructure Noise from Real Code Signal at Scale]]
+- [[notes-on-online-eval-and-regression-llm-evaluation|Online eval and regression · LLM evaluation]]
 
 ## Notes
 
@@ -782,6 +783,7 @@
 - [[frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain|Frozen anchors plus rotating pools keep trend lines while slices refresh on the domain cadence]]
 - [[per-class-abstention-thresholds-make-restraint-a-product-decision|Per-class abstention thresholds make restraint a product decision]]
 - [[quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green|Quarantined flakes return to the gate on triage evidence, not on retry-green]]
+- [[a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert|A weekly online-eval refresh turns user drift into a pageable alert]]
 
 ## Open questions
 

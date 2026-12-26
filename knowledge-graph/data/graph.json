@@ -44853,6 +44853,81 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model.md"
+    },
+    {
+      "id": "evaluation-notes",
+      "type": "Concept",
+      "label": "Evaluation Notes",
+      "created_at": "2026-12-26T15:12:01.598654Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+        "notes-on-ai-quality-drift-fairness-continuous-evaluation",
+        "notes-on-benchmarking-llm-as-a-judge-for-long-form-output-evaluation",
+        "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+        "notes-on-online-eval-and-regression-llm-evaluation",
+        "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+        "notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation",
+        "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation"
+      ]
+    },
+    {
+      "id": "raw-online-eval-and-regression-llm-evaluation",
+      "type": "RawArticle",
+      "label": "Online eval and regression \u00b7 LLM evaluation",
+      "title": "Online eval and regression \u00b7 LLM evaluation",
+      "url": "https://learnaiengineering.dev/series/llm-evaluation/chapter/online-eval-and-regression",
+      "hash_sha256": "65062fd1b83682ab",
+      "fetched_at": "2026-12-26T15:02:03Z",
+      "fetch_status": "ok",
+      "domain": "learnaiengineering.dev",
+      "path": "raw/online-eval-and-regression-llm-evaluation.md",
+      "created_at": "2026-12-26T15:12:01Z"
+    },
+    {
+      "id": "notes-on-online-eval-and-regression-llm-evaluation",
+      "type": "SourceNote",
+      "label": "Notes on: Online eval and regression \u00b7 LLM evaluation",
+      "title": "Notes on: Online eval and regression \u00b7 LLM evaluation",
+      "raw": "online-eval-and-regression-llm-evaluation",
+      "url": "https://learnaiengineering.dev/series/llm-evaluation/chapter/online-eval-and-regression",
+      "created_at": "2026-12-26T15:02:26Z",
+      "updated_at": "2026-12-26T15:02:26Z",
+      "path": "source-notes/notes-on-online-eval-and-regression-llm-evaluation.md"
+    },
+    {
+      "id": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+      "type": "EvergreenNote",
+      "label": "A weekly online-eval refresh turns user drift into a pageable alert",
+      "title": "A weekly online-eval refresh turns user drift into a pageable alert",
+      "slug": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+      "inputs": [
+        "notes-on-online-eval-and-regression-llm-evaluation",
+        "user-drift-not-system-drift-ages-the-eval-set"
+      ],
+      "provenance_urls": [
+        "https://learnaiengineering.dev/series/llm-evaluation/chapter/online-eval-and-regression",
+        "https://tianpan.co/blog/2026-07-02-your-users-drift-while-your-model-stands-still",
+        "https://oneuptime.com/blog/post/2026-08-31-maintain-stale-llm-golden-dataset/view",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://www.shiftquality.com/post/tutorial-6-monitor-for-prompt-drift"
+      ],
+      "created_at": "2026-12-26T15:08:45Z",
+      "updated_at": "2026-12-26T15:08:45Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert.md"
     }
   ],
   "edges": [
@@ -68617,6 +68692,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+      "target": "total-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+      "target": "parallelization",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+      "target": "total-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
+      "target": "parallelization",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -71168,6 +71271,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-online-eval-and-regression-llm-evaluation",
+      "target": "raw-online-eval-and-regression-llm-evaluation"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-online-platt-scaling-with-calibeating",
       "target": "raw-online-platt-scaling-with-calibeating"
     },
@@ -73653,6 +73761,16 @@
       "type": "SYNTHESIZES",
       "source": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
       "target": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+      "target": "notes-on-online-eval-and-regression-llm-evaluation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+      "target": "user-drift-not-system-drift-ages-the-eval-set"
     },
     {
       "type": "SYNTHESIZES",
@@ -82921,29 +83039,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
-      "target": "total-tokens",
+      "source": "notes-on-online-eval-and-regression-llm-evaluation",
+      "target": "loop-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
-      "target": "parallelization",
+      "source": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
-      "target": "total-tokens",
+      "source": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+      "target": "loop-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model",
-      "target": "parallelization",
+      "source": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+      "target": "guardrails",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
