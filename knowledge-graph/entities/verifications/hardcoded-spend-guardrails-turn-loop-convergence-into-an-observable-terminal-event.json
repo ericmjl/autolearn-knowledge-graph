@@ -1,0 +1,70 @@
+{
+ "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1212,
+ "completion_tokens": 851,
+ "reasoning_tokens": 583,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.5,
+ "completion_tokens_all": 851,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "guardrails",
+   "relation": "measured_by",
+   "target": "tasks-terminated-by-budget-or-loop-limit",
+   "verdict": "co_mention",
+   "reason": "Metric and guardrails are mentioned together, but no measurement relation is asserted."
+  },
+  {
+   "id": 1,
+   "source": "progress-per-dollar",
+   "relation": "depends_on",
+   "target": "guardrails",
+   "verdict": "supported",
+   "reason": "Guardrails anchor progress-per-dollar metering to a hard ceiling."
+  },
+  {
+   "id": 2,
+   "source": "OpenAI",
+   "relation": "contrasts_with",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "OpenAI and Anthropic are set against each other via different discounts."
+  },
+  {
+   "id": 3,
+   "source": "retry storms",
+   "relation": "part_of",
+   "target": "Failure modes",
+   "verdict": "supported",
+   "reason": "Retry storms are listed among five failure modes."
+  },
+  {
+   "id": 4,
+   "source": "tool loops",
+   "relation": "part_of",
+   "target": "Failure modes",
+   "verdict": "supported",
+   "reason": "Tool loops are listed among five failure modes."
+  },
+  {
+   "id": 5,
+   "source": "escalation chains",
+   "relation": "part_of",
+   "target": "Failure modes",
+   "verdict": "supported",
+   "reason": "Escalation chains are listed among five failure modes."
+  },
+  {
+   "id": 6,
+   "source": "session sprawl",
+   "relation": "part_of",
+   "target": "Failure modes",
+   "verdict": "supported",
+   "reason": "Session sprawl is listed among five failure modes."
+  }
+ ]
+}

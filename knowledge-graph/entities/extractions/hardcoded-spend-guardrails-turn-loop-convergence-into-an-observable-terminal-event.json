@@ -1,0 +1,143 @@
+{
+ "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "f6170c972c11acf5",
+ "extracted_at": "2026-12-25T21:28:35-05:00",
+ "seconds": 859.5,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 19272,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "guardrails",
+   "type": "Concept",
+   "quote": "Hardcoded spend guardrails turn the loop's stop rule from a guess into an observable terminal event."
+  },
+  {
+   "name": "progress-per-dollar",
+   "type": "Metric",
+   "quote": "The convergence note watches progress-per-dollar over a run, where one tested run spent $1.40 to take a score from 26 to 89 and then burned $2.84 for zero points."
+  },
+  {
+   "name": "tasks-terminated-by-budget-or-loop-limit",
+   "type": "Metric",
+   "quote": "the tasks-terminated-by-budget-or-loop-limit metric is zero only when guardrails are too loose"
+  },
+  {
+   "name": "escalation rate",
+   "type": "Metric",
+   "quote": "the escalation rate and actual-cost-vs-budgeted-cost tell the operator whether the cap is doing work"
+  },
+  {
+   "name": "actual-cost-vs-budgeted-cost",
+   "type": "Metric",
+   "quote": "the escalation rate and actual-cost-vs-budgeted-cost tell the operator whether the cap is doing work"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI cache-read tokens discount about 50% and Anthropic about 90%, so the cost formula must match reality."
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "OpenAI cache-read tokens discount about 50% and Anthropic about 90%, so the cost formula must match reality."
+  },
+  {
+   "name": "Failure modes",
+   "type": "Concept",
+   "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all."
+  },
+  {
+   "name": "retry storms",
+   "type": "Concept",
+   "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all."
+  },
+  {
+   "name": "tool loops",
+   "type": "Concept",
+   "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all."
+  },
+  {
+   "name": "escalation chains",
+   "type": "Concept",
+   "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all."
+  },
+  {
+   "name": "session sprawl",
+   "type": "Concept",
+   "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all."
+  }
+ ],
+ "relations": [
+  {
+   "source": "progress-per-dollar",
+   "relation": "depends_on",
+   "target": "guardrails",
+   "quote": "Guardrails do not replace progress-per-dollar metering; they anchor it to a hard ceiling.",
+   "verifier": "supported",
+   "verifier_reason": "Guardrails anchor progress-per-dollar metering to a hard ceiling."
+  },
+  {
+   "source": "OpenAI",
+   "relation": "contrasts_with",
+   "target": "Anthropic",
+   "quote": "OpenAI cache-read tokens discount about 50% and Anthropic about 90%, so the cost formula must match reality.",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI and Anthropic are set against each other via different discounts."
+  },
+  {
+   "source": "retry storms",
+   "relation": "part_of",
+   "target": "Failure modes",
+   "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all.",
+   "verifier": "supported",
+   "verifier_reason": "Retry storms are listed among five failure modes."
+  },
+  {
+   "source": "tool loops",
+   "relation": "part_of",
+   "target": "Failure modes",
+   "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all.",
+   "verifier": "supported",
+   "verifier_reason": "Tool loops are listed among five failure modes."
+  },
+  {
+   "source": "escalation chains",
+   "relation": "part_of",
+   "target": "Failure modes",
+   "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all.",
+   "verifier": "supported",
+   "verifier_reason": "Escalation chains are listed among five failure modes."
+  },
+  {
+   "source": "session sprawl",
+   "relation": "part_of",
+   "target": "Failure modes",
+   "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all.",
+   "verifier": "supported",
+   "verifier_reason": "Session sprawl is listed among five failure modes."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "guardrails",
+   "relation": "measured_by",
+   "target": "tasks-terminated-by-budget-or-loop-limit",
+   "quote": "the tasks-terminated-by-budget-or-loop-limit metric is zero only when guardrails are too loose",
+   "verifier": "co_mention",
+   "verifier_reason": "Metric and guardrails are mentioned together, but no measurement relation is asserted."
+  }
+ ]
+}

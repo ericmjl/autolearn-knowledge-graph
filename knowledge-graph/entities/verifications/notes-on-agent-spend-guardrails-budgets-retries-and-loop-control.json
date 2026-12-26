@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1388,
+ "completion_tokens": 916,
+ "reasoning_tokens": 649,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.1,
+ "completion_tokens_all": 916,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "per-request absolute budget",
+   "relation": "part_of",
+   "target": "guardrails",
+   "verdict": "supported",
+   "reason": "Checklist is defined as including per-request absolute budget."
+  },
+  {
+   "id": 1,
+   "source": "guardrails",
+   "relation": "measured_by",
+   "target": "average cost per completed task",
+   "verdict": "supported",
+   "reason": "Quote lists average cost per completed task as a validation measure."
+  },
+  {
+   "id": 2,
+   "source": "guardrails",
+   "relation": "measured_by",
+   "target": "escalation rate",
+   "verdict": "supported",
+   "reason": "Quote lists escalation rate among validation measures."
+  },
+  {
+   "id": 3,
+   "source": "guardrails",
+   "relation": "measured_by",
+   "target": "tasks terminated by budget or loop limits",
+   "verdict": "supported",
+   "reason": "Quote lists tasks terminated by budget/loop limits as a measure."
+  },
+  {
+   "id": 4,
+   "source": "guardrails",
+   "relation": "measured_by",
+   "target": "actual vs budgeted cost",
+   "verdict": "supported",
+   "reason": "Quote lists actual vs budgeted cost as a validation measure."
+  },
+  {
+   "id": 5,
+   "source": "estimated-cost formula",
+   "relation": "uses",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Formula parenthetical includes OpenAI cache-read ~50% discount."
+  },
+  {
+   "id": 6,
+   "source": "estimated-cost formula",
+   "relation": "uses",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Formula parenthetical includes Anthropic ~90% discount."
+  }
+ ]
+}

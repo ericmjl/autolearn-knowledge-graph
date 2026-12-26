@@ -1,0 +1,148 @@
+{
+ "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5da0940641eff9bd",
+ "extracted_at": "2026-12-25T21:16:45-05:00",
+ "prompt_tokens": 1665,
+ "completion_tokens": 5860,
+ "reasoning_tokens": 4248,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 159.1,
+ "completion_tokens_all": 5860,
+ "entities": [
+  {
+   "name": "guardrails",
+   "type": "Concept",
+   "quote": "Guardrails are validated by measuring terminal outcomes, not cost alone."
+  },
+  {
+   "name": "per-request absolute budget",
+   "type": "Concept",
+   "quote": "The minimum guardrails checklist is a per-request absolute budget, a step or iteration limit, a distinct retry limit, an escalation policy, and a per-workflow tool allowlist."
+  },
+  {
+   "name": "average cost per completed task",
+   "type": "Metric",
+   "quote": "Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%)."
+  },
+  {
+   "name": "escalation rate",
+   "type": "Metric",
+   "quote": "Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%)."
+  },
+  {
+   "name": "tasks terminated by budget or loop limits",
+   "type": "Metric",
+   "quote": "Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%)."
+  },
+  {
+   "name": "actual vs budgeted cost",
+   "type": "Metric",
+   "quote": "Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%)."
+  },
+  {
+   "name": "estimated-cost formula",
+   "type": "Method",
+   "quote": "actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%)."
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%)."
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%)."
+  },
+  {
+   "name": "retry storms",
+   "type": "Concept",
+   "quote": "The five common failure modes are retry storms, tool loops, escalation chains, session sprawl, and no budget ceiling."
+  },
+  {
+   "name": "tool loops",
+   "type": "Concept",
+   "quote": "The five common failure modes are retry storms, tool loops, escalation chains, session sprawl, and no budget ceiling."
+  },
+  {
+   "name": "session sprawl",
+   "type": "Concept",
+   "quote": "The five common failure modes are retry storms, tool loops, escalation chains, session sprawl, and no budget ceiling."
+  }
+ ],
+ "relations": [
+  {
+   "source": "per-request absolute budget",
+   "relation": "part_of",
+   "target": "guardrails",
+   "quote": "The minimum guardrails checklist is a per-request absolute budget, a step or iteration limit, a distinct retry limit, an escalation policy, and a per-workflow tool allowlist.",
+   "verifier": "supported",
+   "verifier_reason": "Checklist is defined as including per-request absolute budget."
+  },
+  {
+   "source": "guardrails",
+   "relation": "measured_by",
+   "target": "average cost per completed task",
+   "quote": "Guardrails are validated by measuring terminal outcomes, not cost alone. Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists average cost per completed task as a validation measure."
+  },
+  {
+   "source": "guardrails",
+   "relation": "measured_by",
+   "target": "escalation rate",
+   "quote": "Guardrails are validated by measuring terminal outcomes, not cost alone. Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists escalation rate among validation measures."
+  },
+  {
+   "source": "guardrails",
+   "relation": "measured_by",
+   "target": "tasks terminated by budget or loop limits",
+   "quote": "Guardrails are validated by measuring terminal outcomes, not cost alone. Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists tasks terminated by budget/loop limits as a measure."
+  },
+  {
+   "source": "guardrails",
+   "relation": "measured_by",
+   "target": "actual vs budgeted cost",
+   "quote": "Guardrails are validated by measuring terminal outcomes, not cost alone. Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists actual vs budgeted cost as a validation measure."
+  },
+  {
+   "source": "estimated-cost formula",
+   "relation": "uses",
+   "target": "OpenAI",
+   "quote": "actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
+   "verifier": "supported",
+   "verifier_reason": "Formula parenthetical includes OpenAI cache-read ~50% discount.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "estimated-cost formula",
+   "relation": "uses",
+   "target": "Anthropic",
+   "quote": "actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
+   "verifier": "supported",
+   "verifier_reason": "Formula parenthetical includes Anthropic ~90% discount.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

@@ -61355,6 +61355,64 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "progress-per-dollar": {
+   "name": "progress-per-dollar",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tasks-terminated-by-budget-or-loop-limit": {
+   "name": "tasks-terminated-by-budget-or-loop-limit",
+   "type": "Metric",
+   "aliases": [
+    "tasks terminated by budget or loop limits"
+   ],
+   "status": "auto"
+  },
+  "actual-cost-vs-budgeted-cost": {
+   "name": "actual-cost-vs-budgeted-cost",
+   "type": "Metric",
+   "aliases": [
+    "actual vs budgeted cost"
+   ],
+   "status": "auto"
+  },
+  "tool-loops": {
+   "name": "tool loops",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "escalation-chains": {
+   "name": "escalation chains",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "session-sprawl": {
+   "name": "session sprawl",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-request-absolute-budget": {
+   "name": "per-request absolute budget",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "average-cost-per-completed-task": {
+   "name": "average cost per completed task",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "estimated-cost-formula": {
+   "name": "estimated-cost formula",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -94500,6 +94558,36 @@
    "string": 0.75,
    "cosine": 0.74,
    "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool loops",
+   "b": "two loops",
+   "b_id": "two-loops",
+   "string": 0.824,
+   "cosine": 0.781,
+   "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "escalation chains",
+   "b": "escalation channel",
+   "b_id": "escalation-channel",
+   "string": 0.882,
+   "cosine": 0.841,
+   "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "session sprawl",
+   "b": "session profile",
+   "b_id": "session-profile",
+   "string": 0.759,
+   "cosine": 0.725,
+   "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

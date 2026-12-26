@@ -31419,6 +31419,114 @@
   "how": "alias"
  },
  {
+  "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+  "kind": "evergreen",
+  "surface": "guardrails",
+  "type": "Concept",
+  "quote": "Hardcoded spend guardrails turn the loop's stop rule from a guess into an observable terminal event.",
+  "id": "guardrails",
+  "how": "alias"
+ },
+ {
+  "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+  "kind": "evergreen",
+  "surface": "progress-per-dollar",
+  "type": "Metric",
+  "quote": "The convergence note watches progress-per-dollar over a run, where one tested run spent $1.40 to take a score from 26 to 89 and then burned $2.84 for zero points.",
+  "id": "progress-per-dollar",
+  "how": "new"
+ },
+ {
+  "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+  "kind": "evergreen",
+  "surface": "tasks-terminated-by-budget-or-loop-limit",
+  "type": "Metric",
+  "quote": "the tasks-terminated-by-budget-or-loop-limit metric is zero only when guardrails are too loose",
+  "id": "tasks-terminated-by-budget-or-loop-limit",
+  "how": "new"
+ },
+ {
+  "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+  "kind": "evergreen",
+  "surface": "escalation rate",
+  "type": "Metric",
+  "quote": "the escalation rate and actual-cost-vs-budgeted-cost tell the operator whether the cap is doing work",
+  "id": "escalation-rate",
+  "how": "alias"
+ },
+ {
+  "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+  "kind": "evergreen",
+  "surface": "actual-cost-vs-budgeted-cost",
+  "type": "Metric",
+  "quote": "the escalation rate and actual-cost-vs-budgeted-cost tell the operator whether the cap is doing work",
+  "id": "actual-cost-vs-budgeted-cost",
+  "how": "new"
+ },
+ {
+  "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+  "kind": "evergreen",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI cache-read tokens discount about 50% and Anthropic about 90%, so the cost formula must match reality.",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "OpenAI cache-read tokens discount about 50% and Anthropic about 90%, so the cost formula must match reality.",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+  "kind": "evergreen",
+  "surface": "Failure modes",
+  "type": "Concept",
+  "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all.",
+  "id": "failure-modes",
+  "how": "alias"
+ },
+ {
+  "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+  "kind": "evergreen",
+  "surface": "retry storms",
+  "type": "Concept",
+  "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all.",
+  "id": "retry-storms",
+  "how": "alias"
+ },
+ {
+  "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+  "kind": "evergreen",
+  "surface": "tool loops",
+  "type": "Concept",
+  "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all.",
+  "id": "tool-loops",
+  "how": "new"
+ },
+ {
+  "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+  "kind": "evergreen",
+  "surface": "escalation chains",
+  "type": "Concept",
+  "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all.",
+  "id": "escalation-chains",
+  "how": "new"
+ },
+ {
+  "note": "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
+  "kind": "evergreen",
+  "surface": "session sprawl",
+  "type": "Concept",
+  "quote": "Failure modes cluster into five: retry storms, tool loops that re-call the same tool with tweaked parameters, escalation chains, session sprawl as context grows into every decision, and no budget ceiling at all.",
+  "id": "session-sprawl",
+  "how": "new"
+ },
+ {
   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
   "kind": "evergreen",
   "surface": "Goose",
@@ -39156,7 +39264,7 @@
   "type": "Concept",
   "quote": "Looped latent reasoning removes the readable trace",
   "id": "looped-latent-reasoning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
@@ -39165,7 +39273,7 @@
   "type": "Concept",
   "quote": "Looped latent reasoning removes the readable trace",
   "id": "readable-trace",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
@@ -39183,7 +39291,7 @@
   "type": "Method",
   "quote": "the authors build an inspection protocol rooted in mechanistic interpretability",
   "id": "inspection-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
@@ -39192,7 +39300,7 @@
   "type": "Method",
   "quote": "the authors build an inspection protocol rooted in mechanistic interpretability",
   "id": "mechanistic-interpretability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
@@ -39201,7 +39309,7 @@
   "type": "Concept",
   "quote": "in carry loops like Ouro and LoopUS",
   "id": "carry-loops",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
@@ -39210,7 +39318,7 @@
   "type": "Concept",
   "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn",
   "id": "re-read-loops",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
@@ -39219,7 +39327,7 @@
   "type": "Tool",
   "quote": "in carry loops like Ouro and LoopUS",
   "id": "ouro",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
@@ -39228,7 +39336,7 @@
   "type": "Tool",
   "quote": "in carry loops like Ouro and LoopUS",
   "id": "loopus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
@@ -39237,7 +39345,7 @@
   "type": "Tool",
   "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn",
   "id": "parcae",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
@@ -39246,7 +39354,7 @@
   "type": "Tool",
   "quote": "in re-read loops like Parcae and Rec-OLMo and Huginn",
   "id": "rec-olmo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "looped-reasoning-needs-a-named-inspection-protocol-not-a-readable-trace",
@@ -46158,6 +46266,114 @@
   "type": "Metric",
   "quote": "A behavior profile is the measurement instrument for compaction control. Log interface uptake, compression factor per call, reopen rate of archived content, context fill at first compaction, and response to pressure warnings.",
   "id": "compression-factor-per-call",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+  "kind": "source-note",
+  "surface": "guardrails",
+  "type": "Concept",
+  "quote": "Guardrails are validated by measuring terminal outcomes, not cost alone.",
+  "id": "guardrails",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+  "kind": "source-note",
+  "surface": "per-request absolute budget",
+  "type": "Concept",
+  "quote": "The minimum guardrails checklist is a per-request absolute budget, a step or iteration limit, a distinct retry limit, an escalation policy, and a per-workflow tool allowlist.",
+  "id": "per-request-absolute-budget",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+  "kind": "source-note",
+  "surface": "average cost per completed task",
+  "type": "Metric",
+  "quote": "Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
+  "id": "average-cost-per-completed-task",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+  "kind": "source-note",
+  "surface": "escalation rate",
+  "type": "Metric",
+  "quote": "Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
+  "id": "escalation-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+  "kind": "source-note",
+  "surface": "tasks terminated by budget or loop limits",
+  "type": "Metric",
+  "quote": "Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
+  "id": "tasks-terminated-by-budget-or-loop-limit",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+  "kind": "source-note",
+  "surface": "actual vs budgeted cost",
+  "type": "Metric",
+  "quote": "Average cost per completed task, average model calls per task, average tool calls per task, escalation rate, tasks terminated by budget or loop limits (zero suggests guardrails are too loose), and actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
+  "id": "actual-cost-vs-budgeted-cost",
+  "how": "auto-merge string=1.00 cos=0.94"
+ },
+ {
+  "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+  "kind": "source-note",
+  "surface": "estimated-cost formula",
+  "type": "Method",
+  "quote": "actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
+  "id": "estimated-cost-formula",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "actual vs budgeted cost against the estimated-cost formula (OpenAI cache-read ~50% discount, Anthropic ~90%).",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+  "kind": "source-note",
+  "surface": "retry storms",
+  "type": "Concept",
+  "quote": "The five common failure modes are retry storms, tool loops, escalation chains, session sprawl, and no budget ceiling.",
+  "id": "retry-storms",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+  "kind": "source-note",
+  "surface": "tool loops",
+  "type": "Concept",
+  "quote": "The five common failure modes are retry storms, tool loops, escalation chains, session sprawl, and no budget ceiling.",
+  "id": "tool-loops",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-spend-guardrails-budgets-retries-and-loop-control",
+  "kind": "source-note",
+  "surface": "session sprawl",
+  "type": "Concept",
+  "quote": "The five common failure modes are retry storms, tool loops, escalation chains, session sprawl, and no budget ceiling.",
+  "id": "session-sprawl",
   "how": "alias"
  },
  {
@@ -93768,7 +93984,7 @@
   "type": "Paper",
   "quote": "Notes on: Monitoring latent reasoning in looped language models",
   "id": "monitoring-latent-reasoning-in-looped-language-models",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
@@ -93777,7 +93993,7 @@
   "type": "Concept",
   "quote": "Looped models split into carry loops and re-read loops.",
   "id": "looped-models",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoring-latent-reasoning-in-looped-language-models",
