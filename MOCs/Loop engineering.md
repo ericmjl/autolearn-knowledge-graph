@@ -210,6 +210,7 @@
 - [[notes-on-tracelab-and-the-anatomy-of-a-coding-agent-workload-what-350-000-llm-steps-reveal-about|TraceLab and the Anatomy of a Coding Agent Workload: What 350,000 LLM Steps Reveal About Prefix Caching, Compaction, and Token Budgets — and How to Tune Your Codex CLI Accordingly]]
 - [[notes-on-monitoring-latent-reasoning-in-looped-language-models|Monitoring latent reasoning in looped language models]]
 - [[notes-on-agent-spend-guardrails-budgets-retries-and-loop-control|Agent spend guardrails: budgets, retries, and loop control]]
+- [[notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko|Knowing when to stop: budget-aware termination for agent loops | Dennis Darko]]
 
 ## Notes
 
@@ -427,6 +428,7 @@
 - [[durable-completion-records-let-append-only-delegation-chains-survive-partial-failure|Durable completion records let append-only delegation chains survive partial failure]]
 - [[the-necessity-success-gap-is-an-actionable-signal|The necessity-success gap is an actionable signal]]
 - [[frozen-anchors-plus-rotating-pools-keep-trend-lines-while-slices-refresh-on-the-domain|Frozen anchors plus rotating pools keep trend lines while slices refresh on the domain cadence]]
+- [[budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop|Budget-aware stopping turns shared filesystem state into a bounded loop]]
 
 ## Open questions
 

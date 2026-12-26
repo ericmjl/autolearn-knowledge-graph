@@ -44660,6 +44660,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill.md"
+    },
+    {
+      "id": "raw-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+      "type": "RawArticle",
+      "label": "Knowing when to stop: budget-aware termination for agent loops | Dennis Darko",
+      "title": "Knowing when to stop: budget-aware termination for agent loops | Dennis Darko",
+      "url": "https://dennisdarko.org/research/budget-aware-termination-agent-loops/",
+      "hash_sha256": "759e59ac9f2a0047",
+      "fetched_at": "2026-12-26T11:02:13Z",
+      "fetch_status": "ok",
+      "domain": "dennisdarko.org",
+      "path": "raw/knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko.md",
+      "created_at": "2026-12-26T11:13:20Z"
+    },
+    {
+      "id": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+      "type": "SourceNote",
+      "label": "Notes on: Knowing when to stop: budget-aware termination for agent loops | Dennis Darko",
+      "title": "Notes on: Knowing when to stop: budget-aware termination for agent loops | Dennis Darko",
+      "raw": "knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+      "url": "https://dennisdarko.org/research/budget-aware-termination-agent-loops/",
+      "created_at": "2026-12-26T11:03:03Z",
+      "updated_at": "2026-12-26T11:03:03Z",
+      "path": "source-notes/notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko.md"
+    },
+    {
+      "id": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+      "type": "EvergreenNote",
+      "label": "Budget-aware stopping turns shared filesystem state into a bounded loop",
+      "title": "Budget-aware stopping turns shared filesystem state into a bounded loop",
+      "slug": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+      "inputs": [
+        "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+        "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck"
+      ],
+      "provenance_urls": [
+        "https://dennisdarko.org/research/budget-aware-termination-agent-loops/",
+        "https://brycewatson.com/blog/15-multi-agent-guidelines/",
+        "https://claude.com/resources/articles/multi-agent-coordination-patterns",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-26T11:09:43Z",
+      "updated_at": "2026-12-26T11:09:43Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop.md"
     }
   ],
   "edges": [
@@ -68382,6 +68430,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -70295,6 +70364,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
       "target": "raw-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+      "target": "raw-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko"
     },
     {
       "type": "SUMMARIZES",
@@ -74469,6 +74543,16 @@
       "type": "SYNTHESIZES",
       "source": "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
       "target": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+      "target": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "budget-aware-stopping-turns-shared-filesystem-state-into-a-bounded-loop",
+      "target": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck"
     },
     {
       "type": "SYNTHESIZES",
@@ -82626,22 +82710,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
-      "target": "context-compaction",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao",
-      "target": "tool-definitions",
+      "source": "notes-on-knowing-when-to-stop-budget-aware-termination-for-agent-loops-dennis-darko",
+      "target": "agent-writes",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
