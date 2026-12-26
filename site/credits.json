@@ -1273,6 +1273,13 @@
   "publication": "Jahanzaib Ahmed",
   "date": "2026-09-18"
  },
+ "context-compaction-without-busting-your-prompt-cache-mugesh-rao": {
+  "title": "Context Compaction Without Busting Your Prompt Cache — Mugesh Rao",
+  "url": "https://mugeshrao.com/blogs/context-compaction-cache-busting-ai-agents",
+  "authors": "Mugesh Rao",
+  "publication": "Mugesh Rao",
+  "date": "2026-12-04"
+ },
  "context-compression-and-caching": {
   "title": "Context Compression and Caching",
   "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/context-compression-and-caching",
