@@ -1,0 +1,182 @@
+{
+ "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "221b5bbd27af12bc",
+ "extracted_at": "2026-12-26T03:25:30-05:00",
+ "seconds": 668.4,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 7551,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "MLflow",
+   "type": "Tool",
+   "quote": "Notes on: MLflow — Open Source AI Platform for Agents, LLMs & Models"
+  },
+  {
+   "name": "traces",
+   "type": "Concept",
+   "quote": "traces capture the complete execution flow of an LLM application"
+  },
+  {
+   "name": "ground truth",
+   "type": "Concept",
+   "quote": "annotates traces with ground truth"
+  },
+  {
+   "name": "mlflow.genai.evaluate",
+   "type": "Tool",
+   "quote": "runs mlflow.genai.evaluate on the trace collection"
+  },
+  {
+   "name": "scorers",
+   "type": "Method",
+   "quote": "defines built-in or custom scorers"
+  },
+  {
+   "name": "RetrievalGroundedness",
+   "type": "Method",
+   "quote": "The docs show RetrievalGroundedness (output grounded in retrieved data)"
+  },
+  {
+   "name": "RelevanceToQuery",
+   "type": "Method",
+   "quote": "RelevanceToQuery (output relevant to the request)"
+  },
+  {
+   "name": "Guidelines",
+   "type": "Method",
+   "quote": "Guidelines (custom LLM-judged criteria)"
+  },
+  {
+   "name": "openai:/gpt-4.1-mini",
+   "type": "Tool",
+   "quote": "with the default judge model openai:/gpt-4.1-mini and a model parameter to override it"
+  },
+  {
+   "name": "Assessments",
+   "type": "Tool",
+   "quote": "Annotate a trace in the MLflow UI via the Assessments button"
+  },
+  {
+   "name": "mlflow.log_feedback()",
+   "type": "Tool",
+   "quote": "record end-user feedback from production with mlflow.log_feedback()"
+  },
+  {
+   "name": "MLflow UI",
+   "type": "Tool",
+   "quote": "run evaluation and analyze results in the MLflow UI"
+  },
+  {
+   "name": "Run",
+   "type": "Concept",
+   "quote": "The MLflow UI creates a new Run and logs evaluation results"
+  }
+ ],
+ "relations": [
+  {
+   "source": "mlflow.genai.evaluate",
+   "relation": "uses",
+   "target": "traces",
+   "quote": "runs mlflow.genai.evaluate on the trace collection",
+   "verifier": "supported",
+   "verifier_reason": "mlflow.genai.evaluate is run on the trace collection.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "scorers",
+   "relation": "uses",
+   "target": "traces",
+   "quote": "Scorers have access to the complete MLflow traces, including spans, attributes, and outputs",
+   "verifier": "supported",
+   "verifier_reason": "Scorers have access to complete MLflow traces.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "scorers",
+   "relation": "uses",
+   "target": "openai:/gpt-4.1-mini",
+   "quote": "built-in scorers cover common criteria. The docs show RetrievalGroundedness (output grounded in retrieved data), RelevanceToQuery (output relevant to the request), and Guidelines (custom LLM-judged criteria), with the default judge model openai:/gpt-4.1-mini",
+   "verifier": "supported",
+   "verifier_reason": "Default judge model openai:/gpt-4.1-mini for built-in scorers.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MLflow UI",
+   "relation": "uses",
+   "target": "Assessments",
+   "quote": "Annotate a trace in the MLflow UI via the Assessments button",
+   "verifier": "supported",
+   "verifier_reason": "Annotate a trace in MLflow UI via the Assessments button.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MLflow UI",
+   "relation": "uses",
+   "target": "Run",
+   "quote": "The MLflow UI creates a new Run and logs evaluation results",
+   "verifier": "supported",
+   "verifier_reason": "MLflow UI creates a new Run and logs results.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RetrievalGroundedness",
+   "relation": "part_of",
+   "target": "scorers",
+   "quote": "built-in scorers cover common criteria. The docs show RetrievalGroundedness (output grounded in retrieved data)",
+   "verifier": "supported",
+   "verifier_reason": "RetrievalGroundedness is a built-in scorer."
+  },
+  {
+   "source": "RelevanceToQuery",
+   "relation": "part_of",
+   "target": "scorers",
+   "quote": "built-in scorers cover common criteria. The docs show RetrievalGroundedness (output grounded in retrieved data), RelevanceToQuery (output relevant to the request)",
+   "verifier": "supported",
+   "verifier_reason": "RelevanceToQuery is a built-in scorer."
+  },
+  {
+   "source": "Guidelines",
+   "relation": "part_of",
+   "target": "scorers",
+   "quote": "built-in scorers cover common criteria. The docs show RetrievalGroundedness (output grounded in retrieved data), RelevanceToQuery (output relevant to the request), and Guidelines (custom LLM-judged criteria)",
+   "verifier": "supported",
+   "verifier_reason": "Guidelines is a built-in scorer."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 18,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MLflow",
+   "relation": "uses",
+   "target": "traces",
+   "quote": "MLflow documents how to evaluate production traces",
+   "verifier": "co_mention",
+   "verifier_reason": "MLflow documents evaluating traces; no active use asserted."
+  },
+  {
+   "source": "traces",
+   "relation": "uses",
+   "target": "ground truth",
+   "quote": "The workflow annotates traces with ground truth",
+   "verifier": "co_mention",
+   "verifier_reason": "Workflow annotates traces with ground truth; traces do not use it."
+  }
+ ]
+}

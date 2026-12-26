@@ -12291,7 +12291,7 @@
   "type": "Concept",
   "quote": "Attention collapse is the intrinsic signature of RAG poisoning",
   "id": "attention-collapse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
@@ -12309,7 +12309,7 @@
   "type": "Paper",
   "quote": "In the D-SCAN source, benign generations spread dispersed attention across the retrieved documents",
   "id": "d-scan",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
@@ -12327,7 +12327,7 @@
   "type": "Method",
   "quote": "an activation-based detector holds when the attack fails or the model changes",
   "id": "activation-based-detector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
@@ -12336,7 +12336,7 @@
   "type": "Concept",
   "quote": "because the signal lives in the generator's attention path rather than in the attacker's text",
   "id": "attention-path",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "attention-collapse-is-the-intrinsic-signature-of-rag-poisoning",
@@ -12381,7 +12381,7 @@
   "type": "Method",
   "quote": "so perplexity- and consistency-based checks certify attacked output as normal",
   "id": "perplexity--and-consistency-based-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "audit-benchmark-instructions-and-graders-before-trusting-scores",
@@ -93267,6 +93267,123 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+  "kind": "source-note",
+  "surface": "MLflow",
+  "type": "Tool",
+  "quote": "Notes on: MLflow — Open Source AI Platform for Agents, LLMs & Models",
+  "id": "mlflow",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+  "kind": "source-note",
+  "surface": "traces",
+  "type": "Concept",
+  "quote": "traces capture the complete execution flow of an LLM application",
+  "id": "trace",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+  "kind": "source-note",
+  "surface": "ground truth",
+  "type": "Concept",
+  "quote": "annotates traces with ground truth",
+  "id": "ground-truth",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+  "kind": "source-note",
+  "surface": "mlflow.genai.evaluate",
+  "type": "Tool",
+  "quote": "runs mlflow.genai.evaluate on the trace collection",
+  "id": "mlflow.genai.evaluate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+  "kind": "source-note",
+  "surface": "scorers",
+  "type": "Method",
+  "quote": "defines built-in or custom scorers",
+  "id": "scorers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+  "kind": "source-note",
+  "surface": "RetrievalGroundedness",
+  "type": "Method",
+  "quote": "The docs show RetrievalGroundedness (output grounded in retrieved data)",
+  "id": "retrievalgroundedness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+  "kind": "source-note",
+  "surface": "RelevanceToQuery",
+  "type": "Method",
+  "quote": "RelevanceToQuery (output relevant to the request)",
+  "id": "relevancetoquery",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+  "kind": "source-note",
+  "surface": "Guidelines",
+  "type": "Method",
+  "quote": "Guidelines (custom LLM-judged criteria)",
+  "id": "guidelines",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+  "kind": "source-note",
+  "surface": "openai:/gpt-4.1-mini",
+  "type": "Tool",
+  "quote": "with the default judge model openai:/gpt-4.1-mini and a model parameter to override it",
+  "id": "openai-gpt-4.1-mini",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+  "kind": "source-note",
+  "surface": "Assessments",
+  "type": "Tool",
+  "quote": "Annotate a trace in the MLflow UI via the Assessments button",
+  "id": "assessments",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+  "kind": "source-note",
+  "surface": "mlflow.log_feedback()",
+  "type": "Tool",
+  "quote": "record end-user feedback from production with mlflow.log_feedback()",
+  "id": "mlflow.log_feedback",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+  "kind": "source-note",
+  "surface": "MLflow UI",
+  "type": "Tool",
+  "quote": "run evaluation and analyze results in the MLflow UI",
+  "id": "mlflow-ui",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+  "kind": "source-note",
+  "surface": "Run",
+  "type": "Concept",
+  "quote": "The MLflow UI creates a new Run and logs evaluation results",
+  "id": "run",
+  "how": "new"
+ },
+ {
   "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
   "kind": "source-note",
   "surface": "behavioral fingerprinting",
@@ -122082,7 +122199,7 @@
   "type": "Paper",
   "quote": "Notes on: When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse",
   "id": "when-context-bites",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
@@ -122100,7 +122217,7 @@
   "type": "Concept",
   "quote": "Poisoned generation shows blind confidence.",
   "id": "blind-confidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
@@ -122145,7 +122262,7 @@
   "type": "Method",
   "quote": "beats the generalized detectors (HaloScope, ReDeep, RevPRAG)",
   "id": "haloscope",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
@@ -122154,7 +122271,7 @@
   "type": "Method",
   "quote": "beats the generalized detectors (HaloScope, ReDeep, RevPRAG)",
   "id": "redeep",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
@@ -133567,6 +133684,78 @@
   "quote": "Guardrails (file allow-lists, secret scans, a second review agent) run before a human sees the diff.",
   "id": "guardrails",
   "how": "alias"
+ },
+ {
+  "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+  "kind": "evergreen",
+  "surface": "Production trace evaluation",
+  "type": "Concept",
+  "quote": "Production trace evaluation catches step-level failures behind correct answers and doubles as cheap offline evaluation.",
+  "id": "production-trace-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+  "kind": "evergreen",
+  "surface": "MLflow",
+  "type": "Tool",
+  "quote": "According to the MLflow source, a scorer reads the complete trace",
+  "id": "mlflow",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+  "kind": "evergreen",
+  "surface": "mlflow.genai.evaluate",
+  "type": "Tool",
+  "quote": "runs mlflow.genai.evaluate so results log as a new run with per-trace scores and rationales",
+  "id": "mlflow.genai.evaluate",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+  "kind": "evergreen",
+  "surface": "trace-level evaluation",
+  "type": "Concept",
+  "quote": "In the trace-level evaluation note, the last turn is judged against the whole history",
+  "id": "trace-level-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+  "kind": "evergreen",
+  "surface": "trajectory evaluation",
+  "type": "Concept",
+  "quote": "In the same note, trajectory evaluation asks whether the right tools were selected and whether the conversation achieved the goal",
+  "id": "trajectory-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+  "kind": "evergreen",
+  "surface": "per-trace scores",
+  "type": "Metric",
+  "quote": "results log as a new run with per-trace scores and rationales",
+  "id": "per-trace-scores",
+  "how": "new"
+ },
+ {
+  "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+  "kind": "evergreen",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "so a judge can score the tool-call trajectory, sub-agent routing, and retrieved-document recall rather than the final answer alone",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+  "kind": "evergreen",
+  "surface": "production workflow",
+  "type": "Method",
+  "quote": "The production workflow, per the MLflow source, annotates traces with ground truth",
+  "id": "production-workflow",
+  "how": "new"
  },
  {
   "note": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",

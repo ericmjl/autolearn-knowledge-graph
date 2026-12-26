@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1241,
+ "completion_tokens": 1291,
+ "reasoning_tokens": 904,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.0,
+ "completion_tokens_all": 1291,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MLflow",
+   "relation": "uses",
+   "target": "traces",
+   "verdict": "co_mention",
+   "reason": "MLflow documents evaluating traces; no active use asserted."
+  },
+  {
+   "id": 1,
+   "source": "mlflow.genai.evaluate",
+   "relation": "uses",
+   "target": "traces",
+   "verdict": "supported",
+   "reason": "mlflow.genai.evaluate is run on the trace collection."
+  },
+  {
+   "id": 2,
+   "source": "traces",
+   "relation": "uses",
+   "target": "ground truth",
+   "verdict": "co_mention",
+   "reason": "Workflow annotates traces with ground truth; traces do not use it."
+  },
+  {
+   "id": 3,
+   "source": "scorers",
+   "relation": "uses",
+   "target": "traces",
+   "verdict": "supported",
+   "reason": "Scorers have access to complete MLflow traces."
+  },
+  {
+   "id": 4,
+   "source": "scorers",
+   "relation": "uses",
+   "target": "openai:/gpt-4.1-mini",
+   "verdict": "supported",
+   "reason": "Default judge model openai:/gpt-4.1-mini for built-in scorers."
+  },
+  {
+   "id": 5,
+   "source": "MLflow UI",
+   "relation": "uses",
+   "target": "Assessments",
+   "verdict": "supported",
+   "reason": "Annotate a trace in MLflow UI via the Assessments button."
+  },
+  {
+   "id": 6,
+   "source": "MLflow UI",
+   "relation": "uses",
+   "target": "Run",
+   "verdict": "supported",
+   "reason": "MLflow UI creates a new Run and logs results."
+  },
+  {
+   "id": 7,
+   "source": "RetrievalGroundedness",
+   "relation": "part_of",
+   "target": "scorers",
+   "verdict": "supported",
+   "reason": "RetrievalGroundedness is a built-in scorer."
+  },
+  {
+   "id": 8,
+   "source": "RelevanceToQuery",
+   "relation": "part_of",
+   "target": "scorers",
+   "verdict": "supported",
+   "reason": "RelevanceToQuery is a built-in scorer."
+  },
+  {
+   "id": 9,
+   "source": "Guidelines",
+   "relation": "part_of",
+   "target": "scorers",
+   "verdict": "supported",
+   "reason": "Guidelines is a built-in scorer."
+  }
+ ]
+}

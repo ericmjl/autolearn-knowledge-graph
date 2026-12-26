@@ -61779,6 +61779,84 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "mlflow.genai.evaluate": {
+   "name": "mlflow.genai.evaluate",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scorers": {
+   "name": "scorers",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrievalgroundedness": {
+   "name": "RetrievalGroundedness",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "relevancetoquery": {
+   "name": "RelevanceToQuery",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "guidelines": {
+   "name": "Guidelines",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "openai-gpt-4.1-mini": {
+   "name": "openai:/gpt-4.1-mini",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "assessments": {
+   "name": "Assessments",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mlflow.log_feedback": {
+   "name": "mlflow.log_feedback()",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mlflow-ui": {
+   "name": "MLflow UI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "run": {
+   "name": "Run",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-trace-evaluation": {
+   "name": "Production trace evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-trace-scores": {
+   "name": "per-trace scores",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-workflow": {
+   "name": "production workflow",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -95144,6 +95222,66 @@
    "string": 0.75,
    "cosine": 0.657,
    "note": "notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "scorers",
+   "b": "score",
+   "b_id": "score",
+   "string": 0.909,
+   "cosine": 0.829,
+   "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Guidelines",
+   "b": "guideline bank",
+   "b_id": "guideline-bank",
+   "string": 0.783,
+   "cosine": 0.747,
+   "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "openai:/gpt-4.1-mini",
+   "b": "GPT-4.1-mini",
+   "b_id": "gpt-4.1-mini",
+   "string": 0.774,
+   "cosine": 0.877,
+   "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MLflow UI",
+   "b": "MLflow",
+   "b_id": "mlflow",
+   "string": 0.8,
+   "cosine": 0.905,
+   "note": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Production trace evaluation",
+   "b": "production evaluation",
+   "b_id": "production-evaluation",
+   "string": 0.875,
+   "cosine": 0.886,
+   "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "production workflow",
+   "b": "production workload",
+   "b_id": "production-workload",
+   "string": 0.895,
+   "cosine": 0.888,
+   "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

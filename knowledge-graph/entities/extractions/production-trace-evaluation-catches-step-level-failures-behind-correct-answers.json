@@ -1,0 +1,103 @@
+{
+ "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f9353fe3a0e54d93",
+ "extracted_at": "2026-12-26T03:16:34-05:00",
+ "prompt_tokens": 1287,
+ "completion_tokens": 4509,
+ "reasoning_tokens": 3739,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 137.9,
+ "completion_tokens_all": 4509,
+ "entities": [
+  {
+   "name": "Production trace evaluation",
+   "type": "Concept",
+   "quote": "Production trace evaluation catches step-level failures behind correct answers and doubles as cheap offline evaluation."
+  },
+  {
+   "name": "MLflow",
+   "type": "Tool",
+   "quote": "According to the MLflow source, a scorer reads the complete trace"
+  },
+  {
+   "name": "mlflow.genai.evaluate",
+   "type": "Tool",
+   "quote": "runs mlflow.genai.evaluate so results log as a new run with per-trace scores and rationales"
+  },
+  {
+   "name": "trace-level evaluation",
+   "type": "Concept",
+   "quote": "In the trace-level evaluation note, the last turn is judged against the whole history"
+  },
+  {
+   "name": "trajectory evaluation",
+   "type": "Concept",
+   "quote": "In the same note, trajectory evaluation asks whether the right tools were selected and whether the conversation achieved the goal"
+  },
+  {
+   "name": "per-trace scores",
+   "type": "Metric",
+   "quote": "results log as a new run with per-trace scores and rationales"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "so a judge can score the tool-call trajectory, sub-agent routing, and retrieved-document recall rather than the final answer alone"
+  },
+  {
+   "name": "production workflow",
+   "type": "Method",
+   "quote": "The production workflow, per the MLflow source, annotates traces with ground truth"
+  }
+ ],
+ "relations": [
+  {
+   "source": "production workflow",
+   "relation": "uses",
+   "target": "mlflow.genai.evaluate",
+   "quote": "The production workflow, per the MLflow source, annotates traces with ground truth, searches and retrieves them with time-range and experiment filters, defines built-in or custom scorers, and runs mlflow.genai.evaluate",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the workflow runs mlflow.genai.evaluate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "production workflow",
+   "relation": "measured_by",
+   "target": "per-trace scores",
+   "quote": "production workflow, per the MLflow source, annotates traces with ground truth, searches and retrieves them with time-range and experiment filters, defines built-in or custom scorers, and runs mlflow.genai.evaluate so results log as a new run with per-trace scores and rationales.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says results log with per-trace scores and rationales."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Production trace evaluation",
+   "relation": "uses",
+   "target": "MLflow",
+   "quote": "Production trace evaluation catches step-level failures behind correct answers and doubles as cheap offline evaluation. According to the MLflow source, a scorer reads the complete trace",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions MLflow source but does not say production trace evaluation uses it."
+  },
+  {
+   "source": "mlflow.genai.evaluate",
+   "relation": "part_of",
+   "target": "MLflow",
+   "quote": "The production workflow, per the MLflow source, annotates traces with ground truth, searches and retrieves them with time-range and experiment filters, defines built-in or custom scorers, and runs mlflow.genai.evaluate",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions MLflow source and mlflow.genai.evaluate, but not part_of."
+  }
+ ]
+}

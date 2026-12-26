@@ -1,0 +1,46 @@
+{
+ "note": "production-trace-evaluation-catches-step-level-failures-behind-correct-answers",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1090,
+ "completion_tokens": 1053,
+ "reasoning_tokens": 877,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.3,
+ "completion_tokens_all": 1053,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Production trace evaluation",
+   "relation": "uses",
+   "target": "MLflow",
+   "verdict": "co_mention",
+   "reason": "Quote mentions MLflow source but does not say production trace evaluation uses it."
+  },
+  {
+   "id": 1,
+   "source": "production workflow",
+   "relation": "uses",
+   "target": "mlflow.genai.evaluate",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the workflow runs mlflow.genai.evaluate."
+  },
+  {
+   "id": 2,
+   "source": "mlflow.genai.evaluate",
+   "relation": "part_of",
+   "target": "MLflow",
+   "verdict": "co_mention",
+   "reason": "Quote mentions MLflow source and mlflow.genai.evaluate, but not part_of."
+  },
+  {
+   "id": 3,
+   "source": "production workflow",
+   "relation": "measured_by",
+   "target": "per-trace scores",
+   "verdict": "supported",
+   "reason": "Quote says results log with per-trace scores and rationales."
+  }
+ ]
+}
