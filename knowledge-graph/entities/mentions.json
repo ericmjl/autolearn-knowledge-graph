@@ -22491,6 +22491,105 @@
   "how": "alias"
  },
  {
+  "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+  "kind": "evergreen",
+  "surface": "Deep-access red-teaming",
+  "type": "Method",
+  "quote": "Deep-access red-teaming exposes blind spots that percentiles and rates miss.",
+  "id": "deep-access-red-teaming",
+  "how": "new"
+ },
+ {
+  "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+  "kind": "evergreen",
+  "surface": "percentiles",
+  "type": "Metric",
+  "quote": "Deep-access red-teaming exposes blind spots that percentiles and rates miss.",
+  "id": "percentiles",
+  "how": "new"
+ },
+ {
+  "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+  "kind": "evergreen",
+  "surface": "Coverage accounting",
+  "type": "Concept",
+  "quote": "Coverage accounting and periodic re-verification beat the false-positive budget for trusting a monitoring claim.",
+  "id": "coverage-accounting",
+  "how": "new"
+ },
+ {
+  "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+  "kind": "evergreen",
+  "surface": "false-positive budget",
+  "type": "Metric",
+  "quote": "Coverage accounting and periodic re-verification beat the false-positive budget for trusting a monitoring claim.",
+  "id": "false-positive-budgets",
+  "how": "alias"
+ },
+ {
+  "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+  "kind": "evergreen",
+  "surface": "funnel gap",
+  "type": "Concept",
+  "quote": "In the end-to-end injection study, the funnel from stage-1 flag to human reviewer reads near zero for well-executed attacks, a funnel gap",
+  "id": "funnel-gap",
+  "how": "new"
+ },
+ {
+  "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+  "kind": "evergreen",
+  "surface": "end-to-end injection study",
+  "type": "Paper",
+  "quote": "In the end-to-end injection study, the funnel from stage-1 flag to human reviewer reads near zero for well-executed attacks, a funnel gap",
+  "id": "end-to-end-injection-study",
+  "how": "new"
+ },
+ {
+  "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+  "kind": "evergreen",
+  "surface": "three-week exercise",
+  "type": "Concept",
+  "quote": "A three-week exercise by METR and Redwood Research",
+  "id": "three-week-exercise",
+  "how": "new"
+ },
+ {
+  "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+  "kind": "evergreen",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "A three-week exercise by METR and Redwood Research",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+  "kind": "evergreen",
+  "surface": "Redwood Research",
+  "type": "Organization",
+  "quote": "A three-week exercise by METR and Redwood Research",
+  "id": "redwood-research",
+  "how": "alias"
+ },
+ {
+  "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+  "kind": "evergreen",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "eligible agentic internal Responses API traffic was monitor-eligible, with 99.2% of the internal Codex subset eligible",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+  "kind": "evergreen",
+  "surface": "Responses API",
+  "type": "Tool",
+  "quote": "eligible agentic internal Responses API traffic was monitor-eligible, with 99.2% of the internal Codex subset eligible",
+  "id": "responses-api",
+  "how": "alias"
+ },
+ {
   "note": "deepmind-s-probe-cascade-routes-8-of-traffic-to-the-llm-judge",
   "kind": "evergreen",
   "surface": "probe cascade",
@@ -66480,7 +66579,7 @@
   "type": "Paper",
   "quote": "Notes on: Deterministic Replay for Nondeterministic AI Agents",
   "id": "deterministic-replay-for-nondeterministic-ai-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
@@ -66489,7 +66588,7 @@
   "type": "Concept",
   "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
   "id": "three-replay-modes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
@@ -66498,7 +66597,7 @@
   "type": "Concept",
   "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
   "id": "inspection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
@@ -66507,7 +66606,7 @@
   "type": "Concept",
   "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
   "id": "offline-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
@@ -66516,7 +66615,7 @@
   "type": "Concept",
   "quote": "The article separates three replay modes: inspection, offline replay, and live re-execution",
   "id": "live-re-execution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
@@ -66525,7 +66624,7 @@
   "type": "Concept",
   "quote": "A replay bundle needs more than the prompt.",
   "id": "replay-bundle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
@@ -66534,7 +66633,7 @@
   "type": "Concept",
   "quote": "Temperature zero is not a replay mechanism.",
   "id": "zero-temperature",
-  "how": "auto-merge string=1.00 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
@@ -66552,7 +66651,7 @@
   "type": "Concept",
   "quote": "Concurrency needs causal ordering, not wall-clock order.",
   "id": "causal-ordering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
@@ -66561,7 +66660,7 @@
   "type": "Concept",
   "quote": "Concurrency needs causal ordering, not wall-clock order.",
   "id": "concurrency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-deterministic-replay-for-nondeterministic-ai-agents",
@@ -66570,7 +66669,7 @@
   "type": "Concept",
   "quote": "replay should re-execute orchestration against recorded model responses, tool results, clock reads, random draws, approvals, and initial state",
   "id": "recorded-model-responses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detourbench-trajectory-level-evaluation-of-interactive-agents-with-exact-minimum-action",
@@ -104670,6 +104769,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "stress-tested OpenAI's internal misalignment monitoring system",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+  "kind": "source-note",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "A three-week high-access pilot exercise by a METR employee and a Redwood Research employee",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+  "kind": "source-note",
+  "surface": "Redwood Research",
+  "type": "Organization",
+  "quote": "A three-week high-access pilot exercise by a METR employee and a Redwood Research employee",
+  "id": "redwood-research",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+  "kind": "source-note",
+  "surface": "high-access pilot exercise",
+  "type": "Method",
+  "quote": "A three-week high-access pilot exercise by a METR employee and a Redwood Research employee",
+  "id": "high-access-pilot-exercise",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+  "kind": "source-note",
+  "surface": "Codex agents",
+  "type": "Tool",
+  "quote": "Of the subset of Responses API traffic used for internal Codex agents, 99.2% was eligible for monitoring",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+  "kind": "source-note",
+  "surface": "Responses API",
+  "type": "Tool",
+  "quote": "Of the subset of Responses API traffic used for internal Codex agents, 99.2% was eligible for monitoring",
+  "id": "responses-api",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+  "kind": "source-note",
+  "surface": "monitoring system",
+  "type": "Tool",
+  "quote": "at the start of the exercise RL training runs were not covered by the monitoring system",
+  "id": "monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+  "kind": "source-note",
+  "surface": "RL training rollouts",
+  "type": "Concept",
+  "quote": "RL training rollouts were not covered at the start of the exercise.",
+  "id": "rl-training-rollouts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+  "kind": "source-note",
+  "surface": "compaction events",
+  "type": "Concept",
+  "quote": "Not monitoring compaction events left roughly 10% of eligible Codex traffic unmonitored.",
+  "id": "compaction-event",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+  "kind": "source-note",
+  "surface": "design ideals",
+  "type": "Concept",
+  "quote": "The exercise cataloged design ideals for monitoring and control.",
+  "id": "design-ideals",
+  "how": "new"
+ },
+ {
   "note": "notes-on-regime-conditional-retrieval-theory-and-a-transferable-router-for-two-hop-qa",
   "kind": "source-note",
   "surface": "Regime-Conditional Retrieval: Theory and a Transferable Router for Two-Hop QA",
@@ -140109,7 +140298,7 @@
   "type": "Concept",
   "quote": "Offline replay scales by recording every source of observable nondeterminism and the causal order of concurrent branches",
   "id": "nondeterminism",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
@@ -140118,7 +140307,7 @@
   "type": "Concept",
   "quote": "Offline replay scales by recording every source of observable nondeterminism and the causal order of concurrent branches",
   "id": "causal-order",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
@@ -140127,7 +140316,7 @@
   "type": "Concept",
   "quote": "Instrument replay before a second agent arrives: a typed event bundle, divergence reports at the first boundary",
   "id": "typed-event-bundle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
@@ -140136,7 +140325,7 @@
   "type": "Concept",
   "quote": "immutable segmented logs with snapshots keep the replay verifiable only while enough history remains",
   "id": "immutable-segmented-logs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
@@ -140145,7 +140334,7 @@
   "type": "Concept",
   "quote": "A recorded path proves the harness and the orchestration logic, not that a changed model will behave the same",
   "id": "recorded-path",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
@@ -140154,7 +140343,7 @@
   "type": "Concept",
   "quote": "so fresh live trials stay a separate evaluation",
   "id": "fresh-live-trials",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
@@ -140172,7 +140361,7 @@
   "type": "Concept",
   "quote": "OpenTelemetry treats prompt and tool-result content as opt-in, and replay capture deserves the same caution",
   "id": "replay-capture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "replay-scales-by-recording-nondeterminism-and-causal-order",
@@ -140181,7 +140370,7 @@
   "type": "Concept",
   "quote": "so it is treated as sensitive production data",
   "id": "sensitive-production-data",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore",

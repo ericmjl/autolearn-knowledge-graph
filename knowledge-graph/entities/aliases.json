@@ -2955,7 +2955,9 @@
   "codex": {
    "name": "Codex",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Codex agents"
+   ],
    "status": "auto"
   },
   "claude-code": {
@@ -15167,7 +15169,9 @@
   "monitoring": {
    "name": "monitoring",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "monitoring system"
+   ],
    "status": "auto"
   },
   "catch-rates": {
@@ -41202,7 +41206,9 @@
   "false-positive-budgets": {
    "name": "false-positive budgets",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "false-positive budget"
+   ],
    "status": "auto"
   },
   "simple-sandboxing": {
@@ -61243,7 +61249,9 @@
   "compaction-event": {
    "name": "compaction event",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "compaction events"
+   ],
    "status": "auto"
   },
   "session-profile": {
@@ -62702,6 +62710,60 @@
   },
   "sensitive-production-data": {
    "name": "sensitive production data",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deep-access-red-teaming": {
+   "name": "Deep-access red-teaming",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "percentiles": {
+   "name": "percentiles",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coverage-accounting": {
+   "name": "Coverage accounting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "funnel-gap": {
+   "name": "funnel gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "end-to-end-injection-study": {
+   "name": "end-to-end injection study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-week-exercise": {
+   "name": "three-week exercise",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "high-access-pilot-exercise": {
+   "name": "high-access pilot exercise",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rl-training-rollouts": {
+   "name": "RL training rollouts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "design-ideals": {
+   "name": "design ideals",
    "type": "Concept",
    "aliases": [],
    "status": "auto"

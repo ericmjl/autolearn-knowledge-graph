@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1023,
+ "completion_tokens": 963,
+ "reasoning_tokens": 757,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.3,
+ "completion_tokens_all": 963,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "high-access pilot exercise",
+   "relation": "proposed_by",
+   "target": "METR",
+   "verdict": "supported",
+   "reason": "Quote says the exercise was by a METR employee."
+  },
+  {
+   "id": 1,
+   "source": "high-access pilot exercise",
+   "relation": "proposed_by",
+   "target": "Redwood Research",
+   "verdict": "supported",
+   "reason": "Quote says the exercise was by a Redwood Research employee."
+  },
+  {
+   "id": 2,
+   "source": "Codex agents",
+   "relation": "uses",
+   "target": "Responses API",
+   "verdict": "supported",
+   "reason": "Quote says Responses API traffic was used for internal Codex agents."
+  },
+  {
+   "id": 3,
+   "source": "RL training rollouts",
+   "relation": "contrasts_with",
+   "target": "monitoring system",
+   "verdict": "co_mention",
+   "reason": "Quote mentions rollouts and monitoring system but does not contrast them."
+  },
+  {
+   "id": 4,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "monitoring system",
+   "verdict": "co_mention",
+   "reason": "Quote mentions OpenAI's monitoring system but does not say OpenAI uses it."
+  }
+ ]
+}

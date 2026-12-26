@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-red-teaming-openai-s-internal-agent-monitoring-systems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "be5d7b3064ec6e8c",
+ "extracted_at": "2026-12-26T12:22:21-05:00",
+ "prompt_tokens": 1664,
+ "completion_tokens": 4533,
+ "reasoning_tokens": 3669,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 340.5,
+ "completion_tokens_all": 16533,
+ "entities": [
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "stress-tested OpenAI's internal misalignment monitoring system"
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "A three-week high-access pilot exercise by a METR employee and a Redwood Research employee"
+  },
+  {
+   "name": "Redwood Research",
+   "type": "Organization",
+   "quote": "A three-week high-access pilot exercise by a METR employee and a Redwood Research employee"
+  },
+  {
+   "name": "high-access pilot exercise",
+   "type": "Method",
+   "quote": "A three-week high-access pilot exercise by a METR employee and a Redwood Research employee"
+  },
+  {
+   "name": "Codex agents",
+   "type": "Tool",
+   "quote": "Of the subset of Responses API traffic used for internal Codex agents, 99.2% was eligible for monitoring"
+  },
+  {
+   "name": "Responses API",
+   "type": "Tool",
+   "quote": "Of the subset of Responses API traffic used for internal Codex agents, 99.2% was eligible for monitoring"
+  },
+  {
+   "name": "monitoring system",
+   "type": "Tool",
+   "quote": "at the start of the exercise RL training runs were not covered by the monitoring system"
+  },
+  {
+   "name": "RL training rollouts",
+   "type": "Concept",
+   "quote": "RL training rollouts were not covered at the start of the exercise."
+  },
+  {
+   "name": "compaction events",
+   "type": "Concept",
+   "quote": "Not monitoring compaction events left roughly 10% of eligible Codex traffic unmonitored."
+  },
+  {
+   "name": "design ideals",
+   "type": "Concept",
+   "quote": "The exercise cataloged design ideals for monitoring and control."
+  }
+ ],
+ "relations": [
+  {
+   "source": "high-access pilot exercise",
+   "relation": "proposed_by",
+   "target": "METR",
+   "quote": "A three-week high-access pilot exercise by a METR employee and a Redwood Research employee",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the exercise was by a METR employee."
+  },
+  {
+   "source": "high-access pilot exercise",
+   "relation": "proposed_by",
+   "target": "Redwood Research",
+   "quote": "A three-week high-access pilot exercise by a METR employee and a Redwood Research employee",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the exercise was by a Redwood Research employee."
+  },
+  {
+   "source": "Codex agents",
+   "relation": "uses",
+   "target": "Responses API",
+   "quote": "Of the subset of Responses API traffic used for internal Codex agents, 99.2% was eligible for monitoring",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Responses API traffic was used for internal Codex agents.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "design ideals",
+    "relation": "proposed_by",
+    "target": "high-access pilot exercise",
+    "quote": "The exercise cataloged design ideals for monitoring and control."
+   },
+   "reason": "proposed_by target is Method"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "RL training rollouts",
+   "relation": "contrasts_with",
+   "target": "monitoring system",
+   "quote": "A subset of RL training rollouts was monitored for misalignment between March and June, but at the start of the exercise RL training runs were not covered by the monitoring system.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions rollouts and monitoring system but does not contrast them."
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "monitoring system",
+   "quote": "stress-tested OpenAI's internal misalignment monitoring system",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions OpenAI's monitoring system but does not say OpenAI uses it."
+  }
+ ]
+}

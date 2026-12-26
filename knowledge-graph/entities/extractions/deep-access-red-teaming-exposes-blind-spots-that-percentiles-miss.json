@@ -1,0 +1,131 @@
+{
+ "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dfd6bfd9b2ebf421",
+ "extracted_at": "2026-12-26T12:20:08-05:00",
+ "prompt_tokens": 1417,
+ "completion_tokens": 6414,
+ "reasoning_tokens": 5453,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 210.7,
+ "completion_tokens_all": 6414,
+ "entities": [
+  {
+   "name": "Deep-access red-teaming",
+   "type": "Method",
+   "quote": "Deep-access red-teaming exposes blind spots that percentiles and rates miss."
+  },
+  {
+   "name": "percentiles",
+   "type": "Metric",
+   "quote": "Deep-access red-teaming exposes blind spots that percentiles and rates miss."
+  },
+  {
+   "name": "Coverage accounting",
+   "type": "Concept",
+   "quote": "Coverage accounting and periodic re-verification beat the false-positive budget for trusting a monitoring claim."
+  },
+  {
+   "name": "false-positive budget",
+   "type": "Metric",
+   "quote": "Coverage accounting and periodic re-verification beat the false-positive budget for trusting a monitoring claim."
+  },
+  {
+   "name": "funnel gap",
+   "type": "Concept",
+   "quote": "In the end-to-end injection study, the funnel from stage-1 flag to human reviewer reads near zero for well-executed attacks, a funnel gap"
+  },
+  {
+   "name": "end-to-end injection study",
+   "type": "Paper",
+   "quote": "In the end-to-end injection study, the funnel from stage-1 flag to human reviewer reads near zero for well-executed attacks, a funnel gap"
+  },
+  {
+   "name": "three-week exercise",
+   "type": "Concept",
+   "quote": "A three-week exercise by METR and Redwood Research"
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "A three-week exercise by METR and Redwood Research"
+  },
+  {
+   "name": "Redwood Research",
+   "type": "Organization",
+   "quote": "A three-week exercise by METR and Redwood Research"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "eligible agentic internal Responses API traffic was monitor-eligible, with 99.2% of the internal Codex subset eligible"
+  },
+  {
+   "name": "Responses API",
+   "type": "Tool",
+   "quote": "eligible agentic internal Responses API traffic was monitor-eligible, with 99.2% of the internal Codex subset eligible"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Deep-access red-teaming",
+   "relation": "contrasts_with",
+   "target": "percentiles",
+   "quote": "Deep-access red-teaming exposes blind spots that percentiles and rates miss.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets deep-access red-teaming against percentiles/rates that miss blind spots."
+  },
+  {
+   "source": "Coverage accounting",
+   "relation": "improves_on",
+   "target": "false-positive budget",
+   "quote": "Coverage accounting and periodic re-verification beat the false-positive budget for trusting a monitoring claim.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says coverage accounting beats the false-positive budget."
+  },
+  {
+   "source": "funnel gap",
+   "relation": "part_of",
+   "target": "end-to-end injection study",
+   "quote": "In the end-to-end injection study, the funnel from stage-1 flag to human reviewer reads near zero for well-executed attacks, a funnel gap",
+   "verifier": "supported",
+   "verifier_reason": "Funnel gap is described as occurring within the end-to-end injection study."
+  },
+  {
+   "source": "three-week exercise",
+   "relation": "proposed_by",
+   "target": "METR",
+   "quote": "A three-week exercise by METR and Redwood Research",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the exercise was by METR and Redwood Research."
+  },
+  {
+   "source": "three-week exercise",
+   "relation": "proposed_by",
+   "target": "Redwood Research",
+   "quote": "A three-week exercise by METR and Redwood Research",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the exercise was by METR and Redwood Research."
+  },
+  {
+   "source": "Codex",
+   "relation": "part_of",
+   "target": "Responses API",
+   "quote": "eligible agentic internal Responses API traffic was monitor-eligible, with 99.2% of the internal Codex subset eligible",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies internal Codex as a subset of Responses API traffic."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

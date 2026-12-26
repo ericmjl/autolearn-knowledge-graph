@@ -1,0 +1,62 @@
+{
+ "note": "deep-access-red-teaming-exposes-blind-spots-that-percentiles-miss",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1063,
+ "completion_tokens": 863,
+ "reasoning_tokens": 620,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.3,
+ "completion_tokens_all": 863,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Deep-access red-teaming",
+   "relation": "contrasts_with",
+   "target": "percentiles",
+   "verdict": "supported",
+   "reason": "Quote sets deep-access red-teaming against percentiles/rates that miss blind spots."
+  },
+  {
+   "id": 1,
+   "source": "Coverage accounting",
+   "relation": "improves_on",
+   "target": "false-positive budget",
+   "verdict": "supported",
+   "reason": "Quote says coverage accounting beats the false-positive budget."
+  },
+  {
+   "id": 2,
+   "source": "funnel gap",
+   "relation": "part_of",
+   "target": "end-to-end injection study",
+   "verdict": "supported",
+   "reason": "Funnel gap is described as occurring within the end-to-end injection study."
+  },
+  {
+   "id": 3,
+   "source": "three-week exercise",
+   "relation": "proposed_by",
+   "target": "METR",
+   "verdict": "supported",
+   "reason": "Quote says the exercise was by METR and Redwood Research."
+  },
+  {
+   "id": 4,
+   "source": "three-week exercise",
+   "relation": "proposed_by",
+   "target": "Redwood Research",
+   "verdict": "supported",
+   "reason": "Quote says the exercise was by METR and Redwood Research."
+  },
+  {
+   "id": 5,
+   "source": "Codex",
+   "relation": "part_of",
+   "target": "Responses API",
+   "verdict": "supported",
+   "reason": "Quote identifies internal Codex as a subset of Responses API traffic."
+  }
+ ]
+}
