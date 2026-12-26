@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1224,
+ "completion_tokens": 1070,
+ "reasoning_tokens": 749,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.3,
+ "completion_tokens_all": 1070,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "infrastructure-origin failures",
+   "relation": "contrasts_with",
+   "target": "application-origin failures",
+   "verdict": "supported",
+   "reason": "Quote contrasts infrastructure-origin failures as noise with application-origin failures as signal."
+  },
+  {
+   "id": 1,
+   "source": "three-stage classification pipeline",
+   "relation": "uses",
+   "target": "timing histograms",
+   "verdict": "supported",
+   "reason": "Quote lists timing histograms as a component of the three-stage pipeline."
+  },
+  {
+   "id": 2,
+   "source": "three-stage classification pipeline",
+   "relation": "uses",
+   "target": "environment fingerprinting",
+   "verdict": "supported",
+   "reason": "Quote lists run-level environment fingerprinting as a pipeline component."
+  },
+  {
+   "id": 3,
+   "source": "three-stage classification pipeline",
+   "relation": "uses",
+   "target": "cross-branch flake correlation",
+   "verdict": "supported",
+   "reason": "Quote lists cross-branch flake correlation as a pipeline component."
+  },
+  {
+   "id": 4,
+   "source": "infrastructure-origin failures",
+   "relation": "part_of",
+   "target": "CI flakiness",
+   "verdict": "supported",
+   "reason": "Quote says CI flakiness comprises infrastructure-origin failures."
+  },
+  {
+   "id": 5,
+   "source": "application-origin failures",
+   "relation": "part_of",
+   "target": "CI flakiness",
+   "verdict": "supported",
+   "reason": "Quote says CI flakiness comprises application-origin failures."
+  },
+  {
+   "id": 6,
+   "source": "infrastructure-origin failures",
+   "relation": "measured_by",
+   "target": "retry rate",
+   "verdict": "co_mention",
+   "reason": "Retry rate is an alert threshold, not a measurement of the failures."
+  },
+  {
+   "id": 7,
+   "source": "weekly triage rotation",
+   "relation": "uses",
+   "target": "flake rate",
+   "verdict": "supported",
+   "reason": "Rotation is fed by flake_rate_30d and ordered by flake rate."
+  }
+ ]
+}

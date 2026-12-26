@@ -56205,7 +56205,9 @@
   "environment-fingerprint": {
    "name": "environment fingerprint",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "environment fingerprinting"
+   ],
    "status": "auto"
   },
   "drain-rate": {
@@ -57877,7 +57879,9 @@
   "flake-budget": {
    "name": "flake budget",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "flake-budget"
+   ],
    "status": "auto"
   },
   "flake-rate": {
@@ -62345,6 +62349,96 @@
   "static-gate": {
    "name": "static gate",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-flakiness": {
+   "name": "CI flakiness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "infrastructure-origin-failures": {
+   "name": "infrastructure-origin failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "application-origin-failures": {
+   "name": "application-origin failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-stage-classification-pipeline": {
+   "name": "three-stage classification pipeline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "timing-histograms": {
+   "name": "timing histograms",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-branch-flake-correlation": {
+   "name": "cross-branch flake correlation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-triage-rotation": {
+   "name": "weekly triage rotation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-week-sla": {
+   "name": "two-week SLA",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarantined-flakes": {
+   "name": "Quarantined flakes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "triage-evidence": {
+   "name": "triage evidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retry-green": {
+   "name": "retry-green",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "infrastructure-origin-noise": {
+   "name": "infrastructure-origin noise",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "application-origin-signal": {
+   "name": "application-origin signal",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "p95-runtime": {
+   "name": "p95 runtime",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-rotation": {
+   "name": "weekly rotation",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -96142,6 +96236,116 @@
    "string": 0.833,
    "cosine": 0.725,
    "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CI flakiness",
+   "b": "CI readiness",
+   "b_id": "ci-readiness",
+   "string": 0.75,
+   "cosine": 0.743,
+   "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "infrastructure-origin failures",
+   "b": "infrastructure failures",
+   "b_id": "infrastructure-failures",
+   "string": 0.863,
+   "cosine": 0.886,
+   "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "three-stage classification pipeline",
+   "b": "data classification",
+   "b_id": "data-classification",
+   "string": 0.756,
+   "cosine": 0.666,
+   "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "weekly triage rotation",
+   "b": "Weekly triage",
+   "b_id": "weekly-triage",
+   "string": 0.743,
+   "cosine": 0.888,
+   "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "two-week SLA",
+   "b": "two-week pilot",
+   "b_id": "two-week-pilot",
+   "string": 0.769,
+   "cosine": 0.749,
+   "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Quarantined flakes",
+   "b": "quarantine rule",
+   "b_id": "quarantine-rule",
+   "string": 0.812,
+   "cosine": 0.796,
+   "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "triage evidence",
+   "b": "drift evidence",
+   "b_id": "drift-evidence",
+   "string": 0.759,
+   "cosine": 0.732,
+   "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "retry-green",
+   "b": "retry rules",
+   "b_id": "retry-rules",
+   "string": 0.762,
+   "cosine": 0.822,
+   "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "infrastructure-origin noise",
+   "b": "infrastructure-origin failures",
+   "b_id": "infrastructure-origin-failures",
+   "string": 0.857,
+   "cosine": 0.791,
+   "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "application-origin signal",
+   "b": "application-origin failures",
+   "b_id": "application-origin-failures",
+   "string": 0.824,
+   "cosine": 0.818,
+   "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "weekly rotation",
+   "b": "Weekly retraining",
+   "b_id": "weekly-retraining",
+   "string": 0.828,
+   "cosine": 0.759,
+   "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

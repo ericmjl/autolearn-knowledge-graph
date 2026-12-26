@@ -1,0 +1,163 @@
+{
+ "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e2fb09c5aea5f0da",
+ "extracted_at": "2026-12-26T08:22:45-05:00",
+ "prompt_tokens": 1432,
+ "completion_tokens": 5572,
+ "reasoning_tokens": 4362,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 370.8,
+ "completion_tokens_all": 17572,
+ "entities": [
+  {
+   "name": "Quarantined flakes",
+   "type": "Concept",
+   "quote": "Quarantined flakes return to the merge gate on triage evidence, not on a retry-green re-run."
+  },
+  {
+   "name": "triage evidence",
+   "type": "Concept",
+   "quote": "Quarantined flakes return to the merge gate on triage evidence, not on a retry-green re-run."
+  },
+  {
+   "name": "retry-green",
+   "type": "Concept",
+   "quote": "Quarantined flakes return to the merge gate on triage evidence, not on a retry-green re-run."
+  },
+  {
+   "name": "infrastructure-origin noise",
+   "type": "Concept",
+   "quote": "split failure into infrastructure-origin noise and application-origin signal"
+  },
+  {
+   "name": "application-origin signal",
+   "type": "Concept",
+   "quote": "split failure into infrastructure-origin noise and application-origin signal"
+  },
+  {
+   "name": "flake-budget",
+   "type": "Concept",
+   "quote": "The flake-budget evergreen covers the gate side."
+  },
+  {
+   "name": "quarantine",
+   "type": "Concept",
+   "quote": "It holds pass rates with margin, per-case agreement across repeats, and quarantine for unstable cases"
+  },
+  {
+   "name": "p95 runtime",
+   "type": "Metric",
+   "quote": "A test whose p95 runtime tops 3x its p50 across the last 500 runs leans infrastructure"
+  },
+  {
+   "name": "flake rate",
+   "type": "Metric",
+   "quote": "surfaces application-origin flakes quarantined more than fourteen days ago, ordered by flake rate"
+  },
+  {
+   "name": "weekly rotation",
+   "type": "Method",
+   "quote": "feeds a weekly rotation that surfaces application-origin flakes quarantined more than fourteen days ago, ordered by flake rate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "triage evidence",
+   "relation": "contrasts_with",
+   "target": "retry-green",
+   "quote": "Quarantined flakes return to the merge gate on triage evidence, not on a retry-green re-run.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts triage evidence with retry-green re-run."
+  },
+  {
+   "source": "infrastructure-origin noise",
+   "relation": "contrasts_with",
+   "target": "application-origin signal",
+   "quote": "split failure into infrastructure-origin noise and application-origin signal",
+   "verifier": "supported",
+   "verifier_reason": "Quote splits failure into two opposing origins."
+  },
+  {
+   "source": "quarantine",
+   "relation": "part_of",
+   "target": "flake-budget",
+   "quote": "The flake-budget evergreen covers the gate side. It holds pass rates with margin, per-case agreement across repeats, and quarantine for unstable cases",
+   "verifier": "supported",
+   "verifier_reason": "Quarantine is listed as a component held by flake-budget."
+  },
+  {
+   "source": "infrastructure-origin noise",
+   "relation": "measured_by",
+   "target": "p95 runtime",
+   "quote": "split failure into infrastructure-origin noise and application-origin signal. A test whose p95 runtime tops 3x its p50 across the last 500 runs leans infrastructure",
+   "verifier": "supported",
+   "verifier_reason": "p95 runtime is the criterion used to lean infrastructure."
+  },
+  {
+   "source": "Quarantined flakes",
+   "relation": "depends_on",
+   "target": "triage evidence",
+   "quote": "Quarantined flakes return to the merge gate on triage evidence, not on a retry-green re-run.",
+   "verifier": "supported",
+   "verifier_reason": "Quarantined flakes return only on triage evidence."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "quarantine",
+    "relation": "measured_by",
+    "target": "flake rate",
+    "quote": "surfaces application-origin flakes quarantined more than fourteen days ago, ordered by flake rate"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Quarantined flakes",
+   "relation": "uses",
+   "target": "triage evidence",
+   "quote": "Quarantined flakes return to the merge gate on triage evidence, not on a retry-green re-run.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote conditions return on triage evidence, not active use."
+  },
+  {
+   "source": "Quarantined flakes",
+   "relation": "contrasts_with",
+   "target": "retry-green",
+   "quote": "Quarantined flakes return to the merge gate on triage evidence, not on a retry-green re-run.",
+   "verifier": "co_mention",
+   "verifier_reason": "Contrast is between triage evidence and retry-green, not flakes and retry-green."
+  },
+  {
+   "source": "flake-budget",
+   "relation": "uses",
+   "target": "quarantine",
+   "quote": "The flake-budget evergreen covers the gate side. It holds pass rates with margin, per-case agreement across repeats, and quarantine for unstable cases",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote presents quarantine as held/included, not actively used."
+  },
+  {
+   "source": "weekly rotation",
+   "relation": "uses",
+   "target": "flake rate",
+   "quote": "feeds a weekly rotation that surfaces application-origin flakes quarantined more than fourteen days ago, ordered by flake rate",
+   "verifier": "supported",
+   "verifier_reason": "Weekly rotation orders surfaced flakes by flake rate.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

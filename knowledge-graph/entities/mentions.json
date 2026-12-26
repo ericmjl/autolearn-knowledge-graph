@@ -57696,7 +57696,7 @@
   "type": "Concept",
   "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence",
   "id": "overconfidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57705,7 +57705,7 @@
   "type": "Concept",
   "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence",
   "id": "pre-training",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57714,7 +57714,7 @@
   "type": "Tool",
   "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence",
   "id": "rlhf-reward-models",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57732,7 +57732,7 @@
   "type": "Concept",
   "quote": "every layer of the stack (pre-training, RLHF reward models, LLM judges, user feedback) pushes toward overconfidence",
   "id": "user-feedback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57750,7 +57750,7 @@
   "type": "Metric",
   "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading",
   "id": "risk-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57759,7 +57759,7 @@
   "type": "Metric",
   "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading",
   "id": "per-stratum-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57768,7 +57768,7 @@
   "type": "Metric",
   "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading",
   "id": "abstention-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57777,7 +57777,7 @@
   "type": "Concept",
   "quote": "the eval suite has to be rebuilt around risk-coverage, per-stratum calibration, abstention quality, and asymmetric grading",
   "id": "asymmetric-grading",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57795,7 +57795,7 @@
   "type": "Concept",
   "quote": "selective classification asks whether confidence separates right from wrong (AUROC, risk-coverage)",
   "id": "selective-classification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57822,7 +57822,7 @@
   "type": "Method",
   "quote": "multi-sample agreement is most reliable but costs N times tokens; verbalized confidence is cheap but collapses to 90-100",
   "id": "multi-sample-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57840,7 +57840,7 @@
   "type": "Dataset",
   "quote": "RefusalBench tests whether the model abstains appropriately on flawed retrieval",
   "id": "refusalbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57849,7 +57849,7 @@
   "type": "Dataset",
   "quote": "Calibration on a held-out grid stratified by difficulty",
   "id": "held-out-grid",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57867,7 +57867,7 @@
   "type": "Concept",
   "quote": "asymmetric scoring on a reformed rubric",
   "id": "asymmetric-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57876,7 +57876,7 @@
   "type": "Concept",
   "quote": "asymmetric scoring on a reformed rubric",
   "id": "reformed-rubric",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
@@ -57894,7 +57894,7 @@
   "type": "Concept",
   "quote": "one confident wrong answer costs more user trust than ten honest I-don't-knows",
   "id": "user-trust",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -71116,6 +71116,105 @@
   "quote": "Test-retest reliability above 0.95 can coexist with severe position bias.",
   "id": "position-bias",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+  "kind": "source-note",
+  "surface": "CI flakiness",
+  "type": "Concept",
+  "quote": "CI flakiness is two different phenomena wearing one label: infrastructure-origin failures that are noise, and application-origin failures that are signal",
+  "id": "ci-flakiness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+  "kind": "source-note",
+  "surface": "infrastructure-origin failures",
+  "type": "Concept",
+  "quote": "Infrastructure-origin failures get one capped retry and an alert.",
+  "id": "infrastructure-origin-failures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+  "kind": "source-note",
+  "surface": "application-origin failures",
+  "type": "Concept",
+  "quote": "Application-origin failures are quarantined, never retried.",
+  "id": "application-origin-failures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+  "kind": "source-note",
+  "surface": "three-stage classification pipeline",
+  "type": "Method",
+  "quote": "It lays out a three-stage classification pipeline (timing histograms, run-level environment fingerprinting, cross-branch flake correlation)",
+  "id": "three-stage-classification-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+  "kind": "source-note",
+  "surface": "timing histograms",
+  "type": "Method",
+  "quote": "Stage 1: timing histograms per test separate infra from code flakes.",
+  "id": "timing-histograms",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+  "kind": "source-note",
+  "surface": "environment fingerprinting",
+  "type": "Method",
+  "quote": "Stage 2: environment fingerprinting at the run level.",
+  "id": "environment-fingerprint",
+  "how": "auto-merge string=0.94 cos=0.95"
+ },
+ {
+  "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+  "kind": "source-note",
+  "surface": "cross-branch flake correlation",
+  "type": "Method",
+  "quote": "cross-branch flake correlation",
+  "id": "cross-branch-flake-correlation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+  "kind": "source-note",
+  "surface": "weekly triage rotation",
+  "type": "Method",
+  "quote": "Weekly triage rotation runs as a query, not a meeting.",
+  "id": "weekly-triage-rotation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+  "kind": "source-note",
+  "surface": "retry rate",
+  "type": "Metric",
+  "quote": "Track retry rate as a first-class pipeline metric",
+  "id": "retry-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+  "kind": "source-note",
+  "surface": "flake rate",
+  "type": "Metric",
+  "quote": "ordered by flake rate",
+  "id": "flake-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+  "kind": "source-note",
+  "surface": "two-week SLA",
+  "type": "Concept",
+  "quote": "set a two-week SLA for investigation",
+  "id": "two-week-sla",
+  "how": "new"
  },
  {
   "note": "notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co",
@@ -131397,7 +131496,7 @@
   "type": "Concept",
   "quote": "Build the abstention layer with per-class thresholds, log the abstention rate per class next to accuracy",
   "id": "abstention-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
@@ -131406,7 +131505,7 @@
   "type": "Concept",
   "quote": "Build the abstention layer with per-class thresholds, log the abstention rate per class next to accuracy",
   "id": "per-class-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
@@ -131415,7 +131514,7 @@
   "type": "Concept",
   "quote": "a logging surface that slices abstention rates by query class with drift monitoring",
   "id": "logging-surface",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
@@ -131451,7 +131550,7 @@
   "type": "Concept",
   "quote": "the fusion gate tells the generator when to answer, abstain, or state disagreement",
   "id": "fusion-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
@@ -131478,7 +131577,7 @@
   "type": "Concept",
   "quote": "the logging surface tells the operator when that same decision is stale (see: abstention drift canary)",
   "id": "abstention-drift-canary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
@@ -131487,7 +131586,7 @@
   "type": "Paper",
   "quote": "In the calibrated-abstention source, the abstention layer carries a cheap uncertainty signal",
   "id": "calibrated-abstention-source",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-class-abstention-thresholds-make-restraint-a-product-decision",
@@ -131496,7 +131595,7 @@
   "type": "Concept",
   "quote": "when production traffic shifts, the abstention rate on each class moves underneath a static gate",
   "id": "static-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
@@ -136501,6 +136600,96 @@
   "quote": "The grader call is the test",
   "id": "grader-call",
   "how": "alias"
+ },
+ {
+  "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+  "kind": "evergreen",
+  "surface": "Quarantined flakes",
+  "type": "Concept",
+  "quote": "Quarantined flakes return to the merge gate on triage evidence, not on a retry-green re-run.",
+  "id": "quarantined-flakes",
+  "how": "new"
+ },
+ {
+  "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+  "kind": "evergreen",
+  "surface": "triage evidence",
+  "type": "Concept",
+  "quote": "Quarantined flakes return to the merge gate on triage evidence, not on a retry-green re-run.",
+  "id": "triage-evidence",
+  "how": "new"
+ },
+ {
+  "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+  "kind": "evergreen",
+  "surface": "retry-green",
+  "type": "Concept",
+  "quote": "Quarantined flakes return to the merge gate on triage evidence, not on a retry-green re-run.",
+  "id": "retry-green",
+  "how": "new"
+ },
+ {
+  "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+  "kind": "evergreen",
+  "surface": "infrastructure-origin noise",
+  "type": "Concept",
+  "quote": "split failure into infrastructure-origin noise and application-origin signal",
+  "id": "infrastructure-origin-noise",
+  "how": "new"
+ },
+ {
+  "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+  "kind": "evergreen",
+  "surface": "application-origin signal",
+  "type": "Concept",
+  "quote": "split failure into infrastructure-origin noise and application-origin signal",
+  "id": "application-origin-signal",
+  "how": "new"
+ },
+ {
+  "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+  "kind": "evergreen",
+  "surface": "flake-budget",
+  "type": "Concept",
+  "quote": "The flake-budget evergreen covers the gate side.",
+  "id": "flake-budget",
+  "how": "alias"
+ },
+ {
+  "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+  "kind": "evergreen",
+  "surface": "quarantine",
+  "type": "Concept",
+  "quote": "It holds pass rates with margin, per-case agreement across repeats, and quarantine for unstable cases",
+  "id": "quarantine",
+  "how": "alias"
+ },
+ {
+  "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+  "kind": "evergreen",
+  "surface": "p95 runtime",
+  "type": "Metric",
+  "quote": "A test whose p95 runtime tops 3x its p50 across the last 500 runs leans infrastructure",
+  "id": "p95-runtime",
+  "how": "new"
+ },
+ {
+  "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+  "kind": "evergreen",
+  "surface": "flake rate",
+  "type": "Metric",
+  "quote": "surfaces application-origin flakes quarantined more than fourteen days ago, ordered by flake rate",
+  "id": "flake-rate",
+  "how": "alias"
+ },
+ {
+  "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+  "kind": "evergreen",
+  "surface": "weekly rotation",
+  "type": "Method",
+  "quote": "feeds a weekly rotation that surfaces application-origin flakes quarantined more than fourteen days ago, ordered by flake rate",
+  "id": "weekly-rotation",
+  "how": "new"
  },
  {
   "note": "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set",

@@ -1,0 +1,86 @@
+{
+ "note": "quarantined-flakes-return-to-the-gate-on-triage-evidence-not-on-retry-green",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1250,
+ "completion_tokens": 1743,
+ "reasoning_tokens": 1386,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 46.7,
+ "completion_tokens_all": 1743,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Quarantined flakes",
+   "relation": "uses",
+   "target": "triage evidence",
+   "verdict": "co_mention",
+   "reason": "Quote conditions return on triage evidence, not active use."
+  },
+  {
+   "id": 1,
+   "source": "Quarantined flakes",
+   "relation": "contrasts_with",
+   "target": "retry-green",
+   "verdict": "co_mention",
+   "reason": "Contrast is between triage evidence and retry-green, not flakes and retry-green."
+  },
+  {
+   "id": 2,
+   "source": "triage evidence",
+   "relation": "contrasts_with",
+   "target": "retry-green",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts triage evidence with retry-green re-run."
+  },
+  {
+   "id": 3,
+   "source": "infrastructure-origin noise",
+   "relation": "contrasts_with",
+   "target": "application-origin signal",
+   "verdict": "supported",
+   "reason": "Quote splits failure into two opposing origins."
+  },
+  {
+   "id": 4,
+   "source": "quarantine",
+   "relation": "part_of",
+   "target": "flake-budget",
+   "verdict": "supported",
+   "reason": "Quarantine is listed as a component held by flake-budget."
+  },
+  {
+   "id": 5,
+   "source": "flake-budget",
+   "relation": "uses",
+   "target": "quarantine",
+   "verdict": "wrong_type",
+   "reason": "Quote presents quarantine as held/included, not actively used."
+  },
+  {
+   "id": 6,
+   "source": "infrastructure-origin noise",
+   "relation": "measured_by",
+   "target": "p95 runtime",
+   "verdict": "supported",
+   "reason": "p95 runtime is the criterion used to lean infrastructure."
+  },
+  {
+   "id": 7,
+   "source": "weekly rotation",
+   "relation": "uses",
+   "target": "flake rate",
+   "verdict": "supported",
+   "reason": "Weekly rotation orders surfaced flakes by flake rate."
+  },
+  {
+   "id": 8,
+   "source": "Quarantined flakes",
+   "relation": "depends_on",
+   "target": "triage evidence",
+   "verdict": "supported",
+   "reason": "Quarantined flakes return only on triage evidence."
+  }
+ ]
+}

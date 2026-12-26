@@ -1,0 +1,195 @@
+{
+ "note": "notes-on-flaky-test-triage-separating-infrastructure-noise-from-real-code-signal-at-scale",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8c79429d866b52fb",
+ "extracted_at": "2026-12-26T08:19:15-05:00",
+ "prompt_tokens": 1897,
+ "completion_tokens": 5301,
+ "reasoning_tokens": 3905,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 163.7,
+ "completion_tokens_all": 5301,
+ "entities": [
+  {
+   "name": "CI flakiness",
+   "type": "Concept",
+   "quote": "CI flakiness is two different phenomena wearing one label: infrastructure-origin failures that are noise, and application-origin failures that are signal"
+  },
+  {
+   "name": "infrastructure-origin failures",
+   "type": "Concept",
+   "quote": "Infrastructure-origin failures get one capped retry and an alert."
+  },
+  {
+   "name": "application-origin failures",
+   "type": "Concept",
+   "quote": "Application-origin failures are quarantined, never retried."
+  },
+  {
+   "name": "three-stage classification pipeline",
+   "type": "Method",
+   "quote": "It lays out a three-stage classification pipeline (timing histograms, run-level environment fingerprinting, cross-branch flake correlation)"
+  },
+  {
+   "name": "timing histograms",
+   "type": "Method",
+   "quote": "Stage 1: timing histograms per test separate infra from code flakes."
+  },
+  {
+   "name": "environment fingerprinting",
+   "type": "Method",
+   "quote": "Stage 2: environment fingerprinting at the run level."
+  },
+  {
+   "name": "cross-branch flake correlation",
+   "type": "Method",
+   "quote": "cross-branch flake correlation"
+  },
+  {
+   "name": "weekly triage rotation",
+   "type": "Method",
+   "quote": "Weekly triage rotation runs as a query, not a meeting."
+  },
+  {
+   "name": "retry rate",
+   "type": "Metric",
+   "quote": "Track retry rate as a first-class pipeline metric"
+  },
+  {
+   "name": "flake rate",
+   "type": "Metric",
+   "quote": "ordered by flake rate"
+  },
+  {
+   "name": "two-week SLA",
+   "type": "Concept",
+   "quote": "set a two-week SLA for investigation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "infrastructure-origin failures",
+   "relation": "contrasts_with",
+   "target": "application-origin failures",
+   "quote": "infrastructure-origin failures that are noise, and application-origin failures that are signal",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts infrastructure-origin failures as noise with application-origin failures as signal."
+  },
+  {
+   "source": "three-stage classification pipeline",
+   "relation": "uses",
+   "target": "timing histograms",
+   "quote": "three-stage classification pipeline (timing histograms, run-level environment fingerprinting, cross-branch flake correlation)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists timing histograms as a component of the three-stage pipeline.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "three-stage classification pipeline",
+   "relation": "uses",
+   "target": "environment fingerprinting",
+   "quote": "three-stage classification pipeline (timing histograms, run-level environment fingerprinting, cross-branch flake correlation)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists run-level environment fingerprinting as a pipeline component.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "three-stage classification pipeline",
+   "relation": "uses",
+   "target": "cross-branch flake correlation",
+   "quote": "three-stage classification pipeline (timing histograms, run-level environment fingerprinting, cross-branch flake correlation)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists cross-branch flake correlation as a pipeline component.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "infrastructure-origin failures",
+   "relation": "part_of",
+   "target": "CI flakiness",
+   "quote": "CI flakiness is two different phenomena wearing one label: infrastructure-origin failures that are noise",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CI flakiness comprises infrastructure-origin failures."
+  },
+  {
+   "source": "application-origin failures",
+   "relation": "part_of",
+   "target": "CI flakiness",
+   "quote": "CI flakiness is two different phenomena wearing one label: infrastructure-origin failures that are noise, and application-origin failures that are signal",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CI flakiness comprises application-origin failures."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "quarantine",
+    "type": "Concept",
+    "quote": "Application-origin failures are quarantined, never retried."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "application-origin failures",
+    "relation": "part_of",
+    "target": "quarantine",
+    "quote": "Application-origin failures are quarantined, never retried."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "weekly triage rotation",
+    "relation": "uses",
+    "target": "quarantine",
+    "quote": "Weekly triage rotation runs as a query, not a meeting. A classification table with test_id, failure_class, first_seen_commit, last_seen_commit, flake_rate_30d, and current_status feeds a weekly rotation: show application-origin flakes quarantined more than fourteen days ago, ordered by flake rate."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "quarantine",
+    "relation": "depends_on",
+    "target": "two-week SLA",
+    "quote": "Application-origin failures are quarantined, never retried. Move the test to a non-blocking suite, file a defect with the full failure trace, and set a two-week SLA for investigation."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "infrastructure-origin failures",
+   "relation": "measured_by",
+   "target": "retry rate",
+   "quote": "Infrastructure-origin failures get one capped retry and an alert. Retry once at most, and alert when sustained retry rates exceed roughly 5%",
+   "verifier": "co_mention",
+   "verifier_reason": "Retry rate is an alert threshold, not a measurement of the failures."
+  },
+  {
+   "source": "weekly triage rotation",
+   "relation": "uses",
+   "target": "flake rate",
+   "quote": "Weekly triage rotation runs as a query, not a meeting. A classification table with test_id, failure_class, first_seen_commit, last_seen_commit, flake_rate_30d, and current_status feeds a weekly rotation: show application-origin flakes quarantined more than fourteen days ago, ordered by flake rate.",
+   "verifier": "supported",
+   "verifier_reason": "Rotation is fed by flake_rate_30d and ordered by flake rate.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}
