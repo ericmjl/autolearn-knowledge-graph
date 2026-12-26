@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-subagent-delegation",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1045,
+ "completion_tokens": 1138,
+ "reasoning_tokens": 867,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.7,
+ "completion_tokens_all": 1138,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Hermes Agent",
+   "relation": "uses",
+   "target": "background subagents",
+   "verdict": "co_mention",
+   "reason": "Docs specify parent agents spawning subagents; Hermes Agent not said to use them."
+  },
+  {
+   "id": 1,
+   "source": "background completions",
+   "relation": "uses",
+   "target": "state.db",
+   "verdict": "supported",
+   "reason": "Quote states background completions are stored in state.db."
+  },
+  {
+   "id": 2,
+   "source": "auto-resume",
+   "relation": "uses",
+   "target": "background children",
+   "verdict": "supported",
+   "reason": "Auto-resume continues stopped background children."
+  },
+  {
+   "id": 3,
+   "source": "Stall detection",
+   "relation": "uses",
+   "target": "progress-based monitor",
+   "verdict": "supported",
+   "reason": "Quote explicitly says stall detection uses a progress-based monitor."
+  },
+  {
+   "id": 4,
+   "source": "progress-based monitor",
+   "relation": "contrasts_with",
+   "target": "wall-clock stopwatch",
+   "verdict": "supported",
+   "reason": "Quote contrasts progress-based monitor with wall-clock stopwatch."
+  },
+  {
+   "id": 5,
+   "source": "structured output",
+   "relation": "uses",
+   "target": "bounded correction turn",
+   "verdict": "supported",
+   "reason": "Quote explicitly says structured output uses one bounded correction turn."
+  },
+  {
+   "id": 6,
+   "source": "gateway",
+   "relation": "depends_on",
+   "target": "delegation.auto_resume",
+   "verdict": "supported",
+   "reason": "Gateway continues children when delegation.auto_resume is enabled."
+  }
+ ]
+}

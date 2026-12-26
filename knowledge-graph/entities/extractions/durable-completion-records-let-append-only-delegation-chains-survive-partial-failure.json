@@ -1,0 +1,133 @@
+{
+ "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c348719e6d24e790",
+ "extracted_at": "2026-12-25T23:19:59-05:00",
+ "prompt_tokens": 1509,
+ "completion_tokens": 8321,
+ "reasoning_tokens": 7359,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 280.0,
+ "completion_tokens_all": 8321,
+ "entities": [
+  {
+   "name": "append-only delegation chain",
+   "type": "Concept",
+   "quote": "The append-only delegation chain is only as auditable as its failure-recovery machinery"
+  },
+  {
+   "name": "failure-recovery machinery",
+   "type": "Concept",
+   "quote": "The append-only delegation chain is only as auditable as its failure-recovery machinery"
+  },
+  {
+   "name": "Hermes delegation source",
+   "type": "Paper",
+   "quote": "In the Hermes delegation source, background completions are stored in a durable state.db before publishing to the fresh-turn queue"
+  },
+  {
+   "name": "state.db",
+   "type": "Tool",
+   "quote": "In the Hermes delegation source, background completions are stored in a durable state.db before publishing to the fresh-turn queue"
+  },
+  {
+   "name": "fresh-turn queue",
+   "type": "Tool",
+   "quote": "In the Hermes delegation source, background completions are stored in a durable state.db before publishing to the fresh-turn queue"
+  },
+  {
+   "name": "stale threshold",
+   "type": "Concept",
+   "quote": "A child that stalls past the stale threshold (450s idle, 1200s inside a tool) is interrupted with a 120s grace window"
+  },
+  {
+   "name": "task index",
+   "type": "Concept",
+   "quote": "Within a batch, results are sorted by task index regardless of completion order"
+  },
+  {
+   "name": "completion order",
+   "type": "Concept",
+   "quote": "Within a batch, results are sorted by task index regardless of completion order"
+  },
+  {
+   "name": "at least once",
+   "type": "Concept",
+   "quote": "The delivery side is deliberately at least once"
+  },
+  {
+   "name": "durable completion store",
+   "type": "Tool",
+   "quote": "the durable completion store plus task-index ordering are what let a chain be reconstructed even when one hop fails, stalls, or arrives last."
+  },
+  {
+   "name": "task-index ordering",
+   "type": "Method",
+   "quote": "the durable completion store plus task-index ordering are what let a chain be reconstructed even when one hop fails, stalls, or arrives last."
+  },
+  {
+   "name": "durable completion records",
+   "type": "Concept",
+   "quote": "Durable completion records let append-only delegation chains survive partial failure"
+  }
+ ],
+ "relations": [
+  {
+   "source": "append-only delegation chain",
+   "relation": "depends_on",
+   "target": "failure-recovery machinery",
+   "quote": "The append-only delegation chain is only as auditable as its failure-recovery machinery",
+   "verifier": "supported",
+   "verifier_reason": "Auditability is explicitly tied to failure-recovery machinery."
+  },
+  {
+   "source": "Hermes delegation source",
+   "relation": "uses",
+   "target": "state.db",
+   "quote": "In the Hermes delegation source, background completions are stored in a durable state.db before publishing to the fresh-turn queue",
+   "verifier": "supported",
+   "verifier_reason": "Completions are stored in durable state.db.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Hermes delegation source",
+   "relation": "uses",
+   "target": "fresh-turn queue",
+   "quote": "In the Hermes delegation source, background completions are stored in a durable state.db before publishing to the fresh-turn queue",
+   "verifier": "supported",
+   "verifier_reason": "Completions are published to the fresh-turn queue.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "durable completion store",
+   "relation": "depends_on",
+   "target": "task-index ordering",
+   "quote": "the durable completion store plus task-index ordering are what let a chain be reconstructed even when one hop fails, stalls, or arrives last.",
+   "verifier": "supported",
+   "verifier_reason": "Store plus task-index ordering jointly enable reconstruction."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "task index",
+   "relation": "improves_on",
+   "target": "completion order",
+   "quote": "Within a batch, results are sorted by task index regardless of completion order",
+   "verifier": "wrong_type",
+   "verifier_reason": "Task index is used regardless of completion order, not shown as better."
+  }
+ ]
+}

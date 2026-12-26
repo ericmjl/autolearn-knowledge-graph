@@ -4569,7 +4569,7 @@
   "type": "Concept",
   "quote": "measure three deployment-tier judges, a paid frontier API, a hosted open-weight model, and the same open-weight model on local hardware",
   "id": "deployment-tier-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
@@ -4578,7 +4578,7 @@
   "type": "Dataset",
   "quote": "against human expert annotations in FaithBench",
   "id": "faithbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
@@ -4623,7 +4623,7 @@
   "type": "Concept",
   "quote": "For any release-gate threshold between 28.0% and 68.6%, every judge ships a release the human labels would have blocked.",
   "id": "release-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-release-threshold-cannot-rescue-an-llm-judge-that-misses-most-unfaithful-items",
@@ -4641,7 +4641,7 @@
   "type": "Method",
   "quote": "Chance correction removes 33.7 to 35.2 points",
   "id": "chance-correction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie",
@@ -23614,6 +23614,114 @@
   "quote": "Tune thresholds quarterly against alert-to-incident ratios",
   "id": "alert-to-incident-ratios",
   "how": "alias"
+ },
+ {
+  "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+  "kind": "evergreen",
+  "surface": "append-only delegation chain",
+  "type": "Concept",
+  "quote": "The append-only delegation chain is only as auditable as its failure-recovery machinery",
+  "id": "append-only-delegation-chain",
+  "how": "new"
+ },
+ {
+  "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+  "kind": "evergreen",
+  "surface": "failure-recovery machinery",
+  "type": "Concept",
+  "quote": "The append-only delegation chain is only as auditable as its failure-recovery machinery",
+  "id": "failure-recovery-machinery",
+  "how": "new"
+ },
+ {
+  "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+  "kind": "evergreen",
+  "surface": "Hermes delegation source",
+  "type": "Paper",
+  "quote": "In the Hermes delegation source, background completions are stored in a durable state.db before publishing to the fresh-turn queue",
+  "id": "hermes-delegation-source",
+  "how": "new"
+ },
+ {
+  "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+  "kind": "evergreen",
+  "surface": "state.db",
+  "type": "Tool",
+  "quote": "In the Hermes delegation source, background completions are stored in a durable state.db before publishing to the fresh-turn queue",
+  "id": "state.db",
+  "how": "new"
+ },
+ {
+  "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+  "kind": "evergreen",
+  "surface": "fresh-turn queue",
+  "type": "Tool",
+  "quote": "In the Hermes delegation source, background completions are stored in a durable state.db before publishing to the fresh-turn queue",
+  "id": "fresh-turn-queue",
+  "how": "new"
+ },
+ {
+  "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+  "kind": "evergreen",
+  "surface": "stale threshold",
+  "type": "Concept",
+  "quote": "A child that stalls past the stale threshold (450s idle, 1200s inside a tool) is interrupted with a 120s grace window",
+  "id": "stale-threshold",
+  "how": "new"
+ },
+ {
+  "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+  "kind": "evergreen",
+  "surface": "task index",
+  "type": "Concept",
+  "quote": "Within a batch, results are sorted by task index regardless of completion order",
+  "id": "task-index",
+  "how": "new"
+ },
+ {
+  "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+  "kind": "evergreen",
+  "surface": "completion order",
+  "type": "Concept",
+  "quote": "Within a batch, results are sorted by task index regardless of completion order",
+  "id": "completion-order",
+  "how": "new"
+ },
+ {
+  "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+  "kind": "evergreen",
+  "surface": "at least once",
+  "type": "Concept",
+  "quote": "The delivery side is deliberately at least once",
+  "id": "at-least-once",
+  "how": "new"
+ },
+ {
+  "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+  "kind": "evergreen",
+  "surface": "durable completion store",
+  "type": "Tool",
+  "quote": "the durable completion store plus task-index ordering are what let a chain be reconstructed even when one hop fails, stalls, or arrives last.",
+  "id": "durable-completion-store",
+  "how": "new"
+ },
+ {
+  "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+  "kind": "evergreen",
+  "surface": "task-index ordering",
+  "type": "Method",
+  "quote": "the durable completion store plus task-index ordering are what let a chain be reconstructed even when one hop fails, stalls, or arrives last.",
+  "id": "task-index-ordering",
+  "how": "new"
+ },
+ {
+  "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+  "kind": "evergreen",
+  "surface": "durable completion records",
+  "type": "Concept",
+  "quote": "Durable completion records let append-only delegation chains survive partial failure",
+  "id": "durable-completion-records",
+  "how": "new"
  },
  {
   "note": "dynamic-per-query-alpha-beats-fixed-hybrid-weighting",
@@ -73023,7 +73131,7 @@
   "type": "Person",
   "quote": "FaithBench (Bao et al., NAACL 2025)",
   "id": "bao-et-al.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
@@ -110509,6 +110617,240 @@
   "quote": "it shifts the main failure point from premature compression to retrieval quality",
   "id": "retrieval-quality",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "Subagent Delegation",
+  "type": "Concept",
+  "quote": "Notes on: Subagent Delegation",
+  "id": "subagent-delegation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "Hermes Agent",
+  "type": "Tool",
+  "quote": "The Hermes Agent delegation docs specify how parent agents spawn background subagents with isolated context",
+  "id": "hermes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "background subagents",
+  "type": "Concept",
+  "quote": "parent agents spawn background subagents with isolated context",
+  "id": "background-subagents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "background completions",
+  "type": "Concept",
+  "quote": "background completions are stored in state.db before publishing",
+  "id": "background-completions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "state.db",
+  "type": "Tool",
+  "quote": "background completions are stored in state.db before publishing",
+  "id": "state.db",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "progress-based heartbeat monitor",
+  "type": "Method",
+  "quote": "timeouts and stalls are detected by a progress-based heartbeat monitor (450s idle, 1200s while inside a tool)",
+  "id": "progress-based-heartbeat-monitor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "auto-resume",
+  "type": "Method",
+  "quote": "Opt-in auto-resume continues stopped background children with at most two attempts",
+  "id": "auto-resume",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "background children",
+  "type": "Concept",
+  "quote": "Opt-in auto-resume continues stopped background children with at most two attempts",
+  "id": "background-children",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "structured output",
+  "type": "Method",
+  "quote": "Optional structured output rejects invalid answers with one bounded correction turn",
+  "id": "structured-outputs",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "Subagents",
+  "type": "Concept",
+  "quote": "Subagents start with isolated context.",
+  "id": "subagents",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "prompt cache",
+  "type": "Concept",
+  "quote": "identical prompt prefixes can be shared via prompt cache",
+  "id": "prompt-cache",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "Stall detection",
+  "type": "Concept",
+  "quote": "Stall detection uses a progress-based monitor, not a wall-clock stopwatch.",
+  "id": "stall-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "progress-based monitor",
+  "type": "Method",
+  "quote": "Stall detection uses a progress-based monitor, not a wall-clock stopwatch.",
+  "id": "progress-based-monitor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "wall-clock stopwatch",
+  "type": "Concept",
+  "quote": "Stall detection uses a progress-based monitor, not a wall-clock stopwatch.",
+  "id": "wall-clock-stopwatch",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "stale threshold",
+  "type": "Metric",
+  "quote": "a child frozen past the stale threshold (450s idle, 1200s while inside a tool)",
+  "id": "stale-threshold",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "task index",
+  "type": "Concept",
+  "quote": "results are sorted by task index to match input order regardless of completion order",
+  "id": "task-index",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "CLI",
+  "type": "Tool",
+  "quote": "CLI prints a one-line reason",
+  "id": "cli",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "gateway platforms",
+  "type": "Tool",
+  "quote": "gateway platforms deliver the same line as a chat notice",
+  "id": "gateway-platforms",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "terminal stalled event",
+  "type": "Concept",
+  "quote": "force-finalized with a terminal stalled event whose metadata mirrors the sync timeout fields",
+  "id": "terminal-stalled-event",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "bounded correction turn",
+  "type": "Method",
+  "quote": "on validation failure the parent sends exactly one bounded correction turn carrying the validation errors verbatim",
+  "id": "bounded-correction-turn",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "output_schema",
+  "type": "Concept",
+  "quote": "Each task can carry an optional output_schema",
+  "id": "output_schema",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "delegation.auto_resume",
+  "type": "Tool",
+  "quote": "With delegation.auto_resume enabled the gateway continues stopped background children",
+  "id": "delegation.auto_resume",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "gateway",
+  "type": "Tool",
+  "quote": "the gateway continues stopped background children through the same claim and continue path",
+  "id": "gateway",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "delegate_task",
+  "type": "Tool",
+  "quote": "delegate_task writes a structured diagnostic",
+  "id": "delegate_task",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "structured diagnostic",
+  "type": "Concept",
+  "quote": "delegate_task writes a structured diagnostic to ~/.hermes/logs/subagent-timeout-<subagent_id>-<timestamp>.log",
+  "id": "structured-diagnostic",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent-delegation",
+  "kind": "source-note",
+  "surface": "zero-call timeout",
+  "type": "Concept",
+  "quote": "A zero-call timeout writes a structured diagnostic.",
+  "id": "zero-call-timeout",
+  "how": "new"
  },
  {
   "note": "notes-on-subagent",

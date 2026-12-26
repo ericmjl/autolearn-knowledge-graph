@@ -1,0 +1,241 @@
+{
+ "note": "notes-on-subagent-delegation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "7a43898db6f41916",
+ "extracted_at": "2026-12-25T23:32:45-05:00",
+ "seconds": 1037.3,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 24669,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Subagent Delegation",
+   "type": "Concept",
+   "quote": "Notes on: Subagent Delegation"
+  },
+  {
+   "name": "Hermes Agent",
+   "type": "Tool",
+   "quote": "The Hermes Agent delegation docs specify how parent agents spawn background subagents with isolated context"
+  },
+  {
+   "name": "background subagents",
+   "type": "Concept",
+   "quote": "parent agents spawn background subagents with isolated context"
+  },
+  {
+   "name": "background completions",
+   "type": "Concept",
+   "quote": "background completions are stored in state.db before publishing"
+  },
+  {
+   "name": "state.db",
+   "type": "Tool",
+   "quote": "background completions are stored in state.db before publishing"
+  },
+  {
+   "name": "progress-based heartbeat monitor",
+   "type": "Method",
+   "quote": "timeouts and stalls are detected by a progress-based heartbeat monitor (450s idle, 1200s while inside a tool)"
+  },
+  {
+   "name": "auto-resume",
+   "type": "Method",
+   "quote": "Opt-in auto-resume continues stopped background children with at most two attempts"
+  },
+  {
+   "name": "background children",
+   "type": "Concept",
+   "quote": "Opt-in auto-resume continues stopped background children with at most two attempts"
+  },
+  {
+   "name": "structured output",
+   "type": "Method",
+   "quote": "Optional structured output rejects invalid answers with one bounded correction turn"
+  },
+  {
+   "name": "Subagents",
+   "type": "Concept",
+   "quote": "Subagents start with isolated context."
+  },
+  {
+   "name": "prompt cache",
+   "type": "Concept",
+   "quote": "identical prompt prefixes can be shared via prompt cache"
+  },
+  {
+   "name": "Stall detection",
+   "type": "Concept",
+   "quote": "Stall detection uses a progress-based monitor, not a wall-clock stopwatch."
+  },
+  {
+   "name": "progress-based monitor",
+   "type": "Method",
+   "quote": "Stall detection uses a progress-based monitor, not a wall-clock stopwatch."
+  },
+  {
+   "name": "wall-clock stopwatch",
+   "type": "Concept",
+   "quote": "Stall detection uses a progress-based monitor, not a wall-clock stopwatch."
+  },
+  {
+   "name": "stale threshold",
+   "type": "Metric",
+   "quote": "a child frozen past the stale threshold (450s idle, 1200s while inside a tool)"
+  },
+  {
+   "name": "task index",
+   "type": "Concept",
+   "quote": "results are sorted by task index to match input order regardless of completion order"
+  },
+  {
+   "name": "CLI",
+   "type": "Tool",
+   "quote": "CLI prints a one-line reason"
+  },
+  {
+   "name": "gateway platforms",
+   "type": "Tool",
+   "quote": "gateway platforms deliver the same line as a chat notice"
+  },
+  {
+   "name": "terminal stalled event",
+   "type": "Concept",
+   "quote": "force-finalized with a terminal stalled event whose metadata mirrors the sync timeout fields"
+  },
+  {
+   "name": "bounded correction turn",
+   "type": "Method",
+   "quote": "on validation failure the parent sends exactly one bounded correction turn carrying the validation errors verbatim"
+  },
+  {
+   "name": "output_schema",
+   "type": "Concept",
+   "quote": "Each task can carry an optional output_schema"
+  },
+  {
+   "name": "delegation.auto_resume",
+   "type": "Tool",
+   "quote": "With delegation.auto_resume enabled the gateway continues stopped background children"
+  },
+  {
+   "name": "gateway",
+   "type": "Tool",
+   "quote": "the gateway continues stopped background children through the same claim and continue path"
+  },
+  {
+   "name": "delegate_task",
+   "type": "Tool",
+   "quote": "delegate_task writes a structured diagnostic"
+  },
+  {
+   "name": "structured diagnostic",
+   "type": "Concept",
+   "quote": "delegate_task writes a structured diagnostic to ~/.hermes/logs/subagent-timeout-<subagent_id>-<timestamp>.log"
+  },
+  {
+   "name": "zero-call timeout",
+   "type": "Concept",
+   "quote": "A zero-call timeout writes a structured diagnostic."
+  }
+ ],
+ "relations": [
+  {
+   "source": "background completions",
+   "relation": "uses",
+   "target": "state.db",
+   "quote": "background completions are stored in state.db before publishing",
+   "verifier": "supported",
+   "verifier_reason": "Quote states background completions are stored in state.db.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "auto-resume",
+   "relation": "uses",
+   "target": "background children",
+   "quote": "Opt-in auto-resume continues stopped background children with at most two attempts",
+   "verifier": "supported",
+   "verifier_reason": "Auto-resume continues stopped background children.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Stall detection",
+   "relation": "uses",
+   "target": "progress-based monitor",
+   "quote": "Stall detection uses a progress-based monitor, not a wall-clock stopwatch.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says stall detection uses a progress-based monitor.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "progress-based monitor",
+   "relation": "contrasts_with",
+   "target": "wall-clock stopwatch",
+   "quote": "Stall detection uses a progress-based monitor, not a wall-clock stopwatch.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts progress-based monitor with wall-clock stopwatch."
+  },
+  {
+   "source": "structured output",
+   "relation": "uses",
+   "target": "bounded correction turn",
+   "quote": "Structured output uses one bounded correction turn.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says structured output uses one bounded correction turn.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "gateway",
+   "relation": "depends_on",
+   "target": "delegation.auto_resume",
+   "quote": "With delegation.auto_resume enabled the gateway continues stopped background children",
+   "verifier": "supported",
+   "verifier_reason": "Gateway continues children when delegation.auto_resume is enabled."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "hermes-agent",
+    "type": "Tool",
+    "quote": "Link: <https://hermes-agent.nousresearch.com/docs/user-guide/features/delegation>"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Hermes",
+    "relation": "depends_on",
+    "target": "state.db",
+    "quote": "Background completion events are stored in state.db before publishing to the fresh-turn queue; competing consumers use a durable claim, and a Hermes restart after completion but before delivery restores the pending event and routes it through the same ownership checks."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 30,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Hermes Agent",
+   "relation": "uses",
+   "target": "background subagents",
+   "quote": "The Hermes Agent delegation docs specify how parent agents spawn background subagents with isolated context",
+   "verifier": "co_mention",
+   "verifier_reason": "Docs specify parent agents spawning subagents; Hermes Agent not said to use them."
+  }
+ ]
+}

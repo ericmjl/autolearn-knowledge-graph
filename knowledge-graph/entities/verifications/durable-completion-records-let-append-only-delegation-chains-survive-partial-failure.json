@@ -1,0 +1,54 @@
+{
+ "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1032,
+ "completion_tokens": 819,
+ "reasoning_tokens": 628,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.4,
+ "completion_tokens_all": 819,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "append-only delegation chain",
+   "relation": "depends_on",
+   "target": "failure-recovery machinery",
+   "verdict": "supported",
+   "reason": "Auditability is explicitly tied to failure-recovery machinery."
+  },
+  {
+   "id": 1,
+   "source": "Hermes delegation source",
+   "relation": "uses",
+   "target": "state.db",
+   "verdict": "supported",
+   "reason": "Completions are stored in durable state.db."
+  },
+  {
+   "id": 2,
+   "source": "Hermes delegation source",
+   "relation": "uses",
+   "target": "fresh-turn queue",
+   "verdict": "supported",
+   "reason": "Completions are published to the fresh-turn queue."
+  },
+  {
+   "id": 3,
+   "source": "task index",
+   "relation": "improves_on",
+   "target": "completion order",
+   "verdict": "wrong_type",
+   "reason": "Task index is used regardless of completion order, not shown as better."
+  },
+  {
+   "id": 4,
+   "source": "durable completion store",
+   "relation": "depends_on",
+   "target": "task-index ordering",
+   "verdict": "supported",
+   "reason": "Store plus task-index ordering jointly enable reconstruction."
+  }
+ ]
+}

@@ -12486,7 +12486,9 @@
   "structured-outputs": {
    "name": "structured outputs",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "structured output"
+   ],
    "status": "auto"
   },
   "free-text": {
@@ -61443,6 +61445,174 @@
    "type": "Person",
    "aliases": [],
    "status": "auto"
+  },
+  "append-only-delegation-chain": {
+   "name": "append-only delegation chain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-recovery-machinery": {
+   "name": "failure-recovery machinery",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hermes-delegation-source": {
+   "name": "Hermes delegation source",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "state.db": {
+   "name": "state.db",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fresh-turn-queue": {
+   "name": "fresh-turn queue",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-threshold": {
+   "name": "stale threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-index": {
+   "name": "task index",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "completion-order": {
+   "name": "completion order",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "at-least-once": {
+   "name": "at least once",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "durable-completion-store": {
+   "name": "durable completion store",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-index-ordering": {
+   "name": "task-index ordering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "durable-completion-records": {
+   "name": "durable completion records",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "background-subagents": {
+   "name": "background subagents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "background-completions": {
+   "name": "background completions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "progress-based-heartbeat-monitor": {
+   "name": "progress-based heartbeat monitor",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auto-resume": {
+   "name": "auto-resume",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "background-children": {
+   "name": "background children",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stall-detection": {
+   "name": "Stall detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "progress-based-monitor": {
+   "name": "progress-based monitor",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wall-clock-stopwatch": {
+   "name": "wall-clock stopwatch",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gateway-platforms": {
+   "name": "gateway platforms",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "terminal-stalled-event": {
+   "name": "terminal stalled event",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bounded-correction-turn": {
+   "name": "bounded correction turn",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output_schema": {
+   "name": "output_schema",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delegation.auto_resume": {
+   "name": "delegation.auto_resume",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delegate_task": {
+   "name": "delegate_task",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-diagnostic": {
+   "name": "structured diagnostic",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zero-call-timeout": {
+   "name": "zero-call timeout",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -94658,6 +94828,76 @@
    "string": 0.762,
    "cosine": 0.855,
    "note": "notes-on-github-sean-mas-llm-judge-reliability-three-llm-judges-measured-against-human-expert",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stale threshold",
+   "b": "alert thresholds",
+   "b_id": "alert-thresholds",
+   "string": 0.867,
+   "cosine": 0.733,
+   "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task-index ordering",
+   "b": "task index",
+   "b_id": "task-index",
+   "string": 0.69,
+   "cosine": 0.883,
+   "note": "durable-completion-records-let-append-only-delegation-chains-survive-partial-failure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "background subagents",
+   "b": "Background summarizer",
+   "b_id": "background-summarizer",
+   "string": 0.75,
+   "cosine": 0.767,
+   "note": "notes-on-subagent-delegation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Stall detection",
+   "b": "4-signal detection framework",
+   "b_id": "4-signal-detection-framework",
+   "string": 0.788,
+   "cosine": 0.685,
+   "note": "notes-on-subagent-delegation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "progress-based monitor",
+   "b": "Probe-based monitors",
+   "b_id": "probe-based-monitors",
+   "string": 0.878,
+   "cosine": 0.809,
+   "note": "notes-on-subagent-delegation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "wall-clock stopwatch",
+   "b": "wall-clock time",
+   "b_id": "wall-clock-time",
+   "string": 0.686,
+   "cosine": 0.873,
+   "note": "notes-on-subagent-delegation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structured diagnostic",
+   "b": "structured disagreement",
+   "b_id": "structured-disagreement",
+   "string": 0.773,
+   "cosine": 0.767,
+   "note": "notes-on-subagent-delegation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
