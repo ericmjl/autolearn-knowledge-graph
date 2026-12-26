@@ -1,0 +1,113 @@
+{
+ "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dfd0f0f391e246df",
+ "extracted_at": "2026-12-25T18:17:41-05:00",
+ "prompt_tokens": 1546,
+ "completion_tokens": 4851,
+ "reasoning_tokens": 4051,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 135.6,
+ "completion_tokens_all": 4851,
+ "entities": [
+  {
+   "name": "sufficiency gate",
+   "type": "Concept",
+   "quote": "A sufficiency gate's threshold is the load-bearing assumption, and it drifts silently"
+  },
+  {
+   "name": "RCL",
+   "type": "Method",
+   "quote": "the named proposal RCL pairs a call-graph-derived coverage score with a novelty score"
+  },
+  {
+   "name": "set-level cross-encoder",
+   "type": "Method",
+   "quote": "the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage"
+  },
+  {
+   "name": "generator-as-judge",
+   "type": "Method",
+   "quote": "the generator-as-judge reaches 27.0% at 71.0% coverage"
+  },
+  {
+   "name": "vanilla RAG",
+   "type": "Method",
+   "quote": "vanilla RAG is unsupported on 26.2% and 30.8% of answers"
+  },
+  {
+   "name": "model-internal confidence",
+   "type": "Concept",
+   "quote": "rather than model-internal confidence"
+  },
+  {
+   "name": "structural coverage score",
+   "type": "Method",
+   "quote": "a structural coverage score reads the repository instead"
+  },
+  {
+   "name": "TARG",
+   "type": "Method",
+   "quote": "logit margins as in TARG"
+  },
+  {
+   "name": "KG-RAG",
+   "type": "Method",
+   "quote": "42% of KG-RAG errors"
+  },
+  {
+   "name": "dense-retrieval",
+   "type": "Method",
+   "quote": "59% of dense-retrieval errors"
+  },
+  {
+   "name": "sampling agreement",
+   "type": "Method",
+   "quote": "Sampling agreement cannot catch the failures that matter"
+  },
+  {
+   "name": "evidence- and retrieval-state checks",
+   "type": "Method",
+   "quote": "while evidence- and retrieval-state checks flag most of them"
+  }
+ ],
+ "relations": [
+  {
+   "source": "set-level cross-encoder",
+   "relation": "improves_on",
+   "target": "vanilla RAG",
+   "quote": "vanilla RAG is unsupported on 26.2% and 30.8% of answers, the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage",
+   "verifier": "supported",
+   "verifier_reason": "Quote shows set-level cross-encoder lower unsupported rate than vanilla RAG."
+  },
+  {
+   "source": "sampling agreement",
+   "relation": "contrasts_with",
+   "target": "evidence- and retrieval-state checks",
+   "quote": "sampling agreement ranked none of them while evidence- and retrieval-state checks flag most of them",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts sampling agreement (none) with evidence/retrieval-state checks (most)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "generator-as-judge",
+   "relation": "improves_on",
+   "target": "vanilla RAG",
+   "quote": "vanilla RAG is unsupported on 26.2% and 30.8% of answers, the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage, and the generator-as-judge reaches 27.0% at 71.0% coverage",
+   "verifier": "co_mention",
+   "verifier_reason": "Generator-as-judge is mentioned with vanilla RAG but not clearly better."
+  }
+ ]
+}

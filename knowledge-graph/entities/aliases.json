@@ -12666,7 +12666,9 @@
   "dense-retrieval": {
    "name": "dense retrieval",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "dense-retrieval"
+   ],
    "status": "auto"
   },
   "effectiveness-score": {
@@ -16365,7 +16367,9 @@
   "claude-3.7": {
    "name": "Claude 3.7",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Claude 3.5"
+   ],
    "status": "auto"
   },
   "pass-fail-tests": {
@@ -61076,6 +61080,114 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "retrieval-sufficiency": {
+   "name": "Retrieval Sufficiency",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-confidence": {
+   "name": "Model Confidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentpatterns.ai": {
+   "name": "AgentPatterns.ai",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrieval-sufficiency-gate": {
+   "name": "retrieval sufficiency gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-internal-confidence": {
+   "name": "model-internal confidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rcl": {
+   "name": "RCL",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "call-graph-derived-coverage-score": {
+   "name": "call-graph-derived coverage score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "novelty-score": {
+   "name": "novelty score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structural-coverage": {
+   "name": "structural coverage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recube": {
+   "name": "ReCUBE",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "strict-pass-rate": {
+   "name": "strict pass rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sufficiency-oracle": {
+   "name": "sufficiency oracle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "type-checker": {
+   "name": "type-checker",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "type-error": {
+   "name": "type error",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structural-coverage-score": {
+   "name": "structural coverage score",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "targ": {
+   "name": "TARG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sampling-agreement": {
+   "name": "sampling agreement",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence--and-retrieval-state-checks": {
+   "name": "evidence- and retrieval-state checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -93981,6 +94093,106 @@
    "string": 0.667,
    "cosine": 0.874,
    "note": "reward-tampering-generalizes-from-visible-gaming-and-resists-supervision",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Model Confidence",
+   "b": "self-confidence",
+   "b_id": "self-confidence",
+   "string": 0.839,
+   "cosine": 0.808,
+   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "retrieval sufficiency gate",
+   "b": "Retrieval Sufficiency",
+   "b_id": "retrieval-sufficiency",
+   "string": 0.894,
+   "cosine": 0.874,
+   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model-internal confidence",
+   "b": "Model Confidence",
+   "b_id": "model-confidence",
+   "string": 0.78,
+   "cosine": 0.887,
+   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RCL",
+   "b": "RL",
+   "b_id": "rl",
+   "string": 0.8,
+   "cosine": 0.847,
+   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structural coverage",
+   "b": "structural overhead",
+   "b_id": "structural-overhead",
+   "string": 0.842,
+   "cosine": 0.796,
+   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "strict pass rate",
+   "b": "true-pass rate",
+   "b_id": "true-pass-rate",
+   "string": 0.8,
+   "cosine": 0.86,
+   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sufficiency oracle",
+   "b": "Sufficiency gates",
+   "b_id": "sufficiency-gates",
+   "string": 0.824,
+   "cosine": 0.816,
+   "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structural coverage score",
+   "b": "structural coverage",
+   "b_id": "structural-coverage",
+   "string": 0.864,
+   "cosine": 0.912,
+   "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "TARG",
+   "b": "TDAG",
+   "b_id": "tdag",
+   "string": 0.75,
+   "cosine": 0.671,
+   "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sampling agreement",
+   "b": "stalling on disagreement",
+   "b_id": "stalling-on-disagreement",
+   "string": 0.762,
+   "cosine": 0.703,
+   "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

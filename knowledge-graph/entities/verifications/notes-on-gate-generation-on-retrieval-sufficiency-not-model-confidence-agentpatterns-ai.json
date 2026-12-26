@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1123,
+ "completion_tokens": 1194,
+ "reasoning_tokens": 847,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.9,
+ "completion_tokens_all": 1194,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "retrieval sufficiency gate",
+   "relation": "contrasts_with",
+   "target": "model-internal confidence",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts gating on structural coverage vs model-internal confidence."
+  },
+  {
+   "id": 1,
+   "source": "RCL",
+   "relation": "uses",
+   "target": "call-graph-derived coverage score",
+   "verdict": "supported",
+   "reason": "RCL is said to pair a call-graph-derived coverage score with a novelty score."
+  },
+  {
+   "id": 2,
+   "source": "RCL",
+   "relation": "uses",
+   "target": "novelty score",
+   "verdict": "supported",
+   "reason": "RCL is said to pair a call-graph-derived coverage score with a novelty score."
+  },
+  {
+   "id": 3,
+   "source": "Model Confidence",
+   "relation": "contrasts_with",
+   "target": "structural coverage",
+   "verdict": "supported",
+   "reason": "Quote states the two answer different questions, setting them apart."
+  },
+  {
+   "id": 4,
+   "source": "GPT-5",
+   "relation": "evaluated_on",
+   "target": "ReCUBE",
+   "verdict": "supported",
+   "reason": "GPT-5 reached a strict pass rate in ReCUBE's full-context setting."
+  },
+  {
+   "id": 5,
+   "source": "GPT-5",
+   "relation": "measured_by",
+   "target": "strict pass rate",
+   "verdict": "supported",
+   "reason": "GPT-5 reached 37.57% strict pass rate, scored by that metric."
+  },
+  {
+   "id": 6,
+   "source": "KG-RAG",
+   "relation": "contrasts_with",
+   "target": "dense-retrieval",
+   "verdict": "supported",
+   "reason": "Quote compares KG-RAG errors (42%) against dense-retrieval errors (59%)."
+  },
+  {
+   "id": 7,
+   "source": "gate",
+   "relation": "contrasts_with",
+   "target": "type error",
+   "verdict": "supported",
+   "reason": "Quote contrasts using the gate for silent failure vs type error catching it."
+  }
+ ]
+}

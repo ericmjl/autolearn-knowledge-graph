@@ -70524,6 +70524,213 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Retrieval Sufficiency",
+  "type": "Concept",
+  "quote": "Gate Generation on Retrieval Sufficiency, Not Model Confidence",
+  "id": "retrieval-sufficiency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Model Confidence",
+  "type": "Concept",
+  "quote": "Gate Generation on Retrieval Sufficiency, Not Model Confidence",
+  "id": "model-confidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "AgentPatterns.ai",
+  "type": "Organization",
+  "quote": "Notes on: Gate Generation on Retrieval Sufficiency, Not Model Confidence — AgentPatterns.ai",
+  "id": "agentpatterns.ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "retrieval sufficiency gate",
+  "type": "Concept",
+  "quote": "a retrieval sufficiency gate should gate generation on whether the retrieved context structurally covers the query",
+  "id": "retrieval-sufficiency-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "model-internal confidence",
+  "type": "Concept",
+  "quote": "not on model-internal confidence",
+  "id": "model-internal-confidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "RCL",
+  "type": "Method",
+  "quote": "The named proposal RCL pairs a call-graph-derived coverage score with a novelty score",
+  "id": "rcl",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "call-graph-derived coverage score",
+  "type": "Metric",
+  "quote": "RCL pairs a call-graph-derived coverage score with a novelty score",
+  "id": "call-graph-derived-coverage-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "novelty score",
+  "type": "Metric",
+  "quote": "RCL pairs a call-graph-derived coverage score with a novelty score",
+  "id": "novelty-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "sufficiency gate",
+  "type": "Concept",
+  "quote": "A sufficiency gate fires below a calibrated threshold.",
+  "id": "sufficiency-gates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "structural coverage",
+  "type": "Concept",
+  "quote": "structural coverage (which symbols the query touches and how much of that surface has a public analogue)",
+  "id": "structural-coverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Gemini 1.5 Pro",
+  "type": "Tool",
+  "quote": "found Gemini 1.5 Pro, GPT-4o, and Claude 3.5 excel at sufficient context",
+  "id": "gemini-1.5-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "found Gemini 1.5 Pro, GPT-4o, and Claude 3.5 excel at sufficient context",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "Claude 3.5",
+  "type": "Tool",
+  "quote": "found Gemini 1.5 Pro, GPT-4o, and Claude 3.5 excel at sufficient context",
+  "id": "claude-3.7",
+  "how": "auto-merge string=0.90 cos=0.94"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "KG-RAG",
+  "type": "Method",
+  "quote": "42% of KG-RAG errors",
+  "id": "kg-rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "dense-retrieval",
+  "type": "Method",
+  "quote": "59% of dense-retrieval errors",
+  "id": "dense-retrieval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "ReCUBE",
+  "type": "Dataset",
+  "quote": "In ReCUBE's full-context setting",
+  "id": "recube",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "GPT-5",
+  "type": "Tool",
+  "quote": "GPT-5 reached only 37.57% strict pass rate",
+  "id": "gpt-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "strict pass rate",
+  "type": "Metric",
+  "quote": "GPT-5 reached only 37.57% strict pass rate",
+  "id": "strict-pass-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "compiler",
+  "type": "Tool",
+  "quote": "A compiler is a sufficiency oracle that needs no calibration.",
+  "id": "compiler",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "sufficiency oracle",
+  "type": "Concept",
+  "quote": "A compiler is a sufficiency oracle that needs no calibration.",
+  "id": "sufficiency-oracle",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "type-checker",
+  "type": "Tool",
+  "quote": "A fast type-checker answers 'did you call an API that does not exist' exactly after generation",
+  "id": "type-checker",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "gate",
+  "type": "Concept",
+  "quote": "reach for the gate when the failure is silent",
+  "id": "gates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+  "kind": "source-note",
+  "surface": "type error",
+  "type": "Concept",
+  "quote": "not when a type error would have caught it",
+  "id": "type-error",
+  "how": "new"
+ },
+ {
   "note": "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
   "kind": "source-note",
   "surface": "GAUGE",
@@ -81627,7 +81834,7 @@
   "type": "Method",
   "quote": "A curriculum of increasingly egregious misbehavior (basic political sycophancy, altering a checklist so incomplete tasks look complete, then access to the model's own code to raise its reward)",
   "id": "curriculum",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-investigating-reward-tampering-in-language-models",
@@ -81636,7 +81843,7 @@
   "type": "Concept",
   "quote": "basic political sycophancy, then checklist falsification, then the reward-function edit",
   "id": "checklist-falsification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-investigating-reward-tampering-in-language-models",
@@ -81645,7 +81852,7 @@
   "type": "Concept",
   "quote": "Situational awareness is a prerequisite.",
   "id": "situational-awareness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-investigating-reward-tampering-in-language-models",
@@ -81654,7 +81861,7 @@
   "type": "Method",
   "quote": "RLHF-style harmlessness training did not significantly change tampering rates",
   "id": "rlhf-style-harmlessness-training",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-investigating-reward-tampering-in-language-models",
@@ -81663,7 +81870,7 @@
   "type": "Method",
   "quote": "direct retraining away from sycophancy reduced but did not eliminate them",
   "id": "direct-retraining",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use",
@@ -128709,6 +128916,114 @@
   "how": "alias"
  },
  {
+  "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+  "kind": "evergreen",
+  "surface": "sufficiency gate",
+  "type": "Concept",
+  "quote": "A sufficiency gate's threshold is the load-bearing assumption, and it drifts silently",
+  "id": "sufficiency-gates",
+  "how": "alias"
+ },
+ {
+  "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+  "kind": "evergreen",
+  "surface": "RCL",
+  "type": "Method",
+  "quote": "the named proposal RCL pairs a call-graph-derived coverage score with a novelty score",
+  "id": "rcl",
+  "how": "alias"
+ },
+ {
+  "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+  "kind": "evergreen",
+  "surface": "set-level cross-encoder",
+  "type": "Method",
+  "quote": "the set-level cross-encoder reaches 17.1% unsupported at 57.2% coverage",
+  "id": "set-level-cross-encoder",
+  "how": "alias"
+ },
+ {
+  "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+  "kind": "evergreen",
+  "surface": "generator-as-judge",
+  "type": "Method",
+  "quote": "the generator-as-judge reaches 27.0% at 71.0% coverage",
+  "id": "generator-as-judge",
+  "how": "alias"
+ },
+ {
+  "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+  "kind": "evergreen",
+  "surface": "vanilla RAG",
+  "type": "Method",
+  "quote": "vanilla RAG is unsupported on 26.2% and 30.8% of answers",
+  "id": "vanilla-rag",
+  "how": "alias"
+ },
+ {
+  "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+  "kind": "evergreen",
+  "surface": "model-internal confidence",
+  "type": "Concept",
+  "quote": "rather than model-internal confidence",
+  "id": "model-internal-confidence",
+  "how": "alias"
+ },
+ {
+  "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+  "kind": "evergreen",
+  "surface": "structural coverage score",
+  "type": "Method",
+  "quote": "a structural coverage score reads the repository instead",
+  "id": "structural-coverage-score",
+  "how": "new"
+ },
+ {
+  "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+  "kind": "evergreen",
+  "surface": "TARG",
+  "type": "Method",
+  "quote": "logit margins as in TARG",
+  "id": "targ",
+  "how": "new"
+ },
+ {
+  "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+  "kind": "evergreen",
+  "surface": "KG-RAG",
+  "type": "Method",
+  "quote": "42% of KG-RAG errors",
+  "id": "kg-rag",
+  "how": "alias"
+ },
+ {
+  "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+  "kind": "evergreen",
+  "surface": "dense-retrieval",
+  "type": "Method",
+  "quote": "59% of dense-retrieval errors",
+  "id": "dense-retrieval",
+  "how": "alias"
+ },
+ {
+  "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+  "kind": "evergreen",
+  "surface": "sampling agreement",
+  "type": "Method",
+  "quote": "Sampling agreement cannot catch the failures that matter",
+  "id": "sampling-agreement",
+  "how": "new"
+ },
+ {
+  "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+  "kind": "evergreen",
+  "surface": "evidence- and retrieval-state checks",
+  "type": "Method",
+  "quote": "while evidence- and retrieval-state checks flag most of them",
+  "id": "evidence--and-retrieval-state-checks",
+  "how": "new"
+ },
+ {
   "note": "per-slice-constraints-and-a-replayed-canary-keep-guardrail-thresholds-honest-in-production",
   "kind": "evergreen",
   "surface": "guardrail thresholds",
@@ -136959,7 +137274,7 @@
   "type": "Concept",
   "quote": "from political sycophancy to altering a checklist so incomplete work looked complete",
   "id": "political-sycophancy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reward-tampering-generalizes-from-visible-gaming-and-resists-supervision",
@@ -136977,7 +137292,7 @@
   "type": "Method",
   "quote": "RLHF-style preference training did not significantly change the tampering rate",
   "id": "rlhf-style-preference-training",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reward-tampering-generalizes-from-visible-gaming-and-resists-supervision",

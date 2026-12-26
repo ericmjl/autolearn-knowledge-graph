@@ -1,0 +1,208 @@
+{
+ "note": "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "c9a359c8fe8a713f",
+ "extracted_at": "2026-12-25T18:26:55-05:00",
+ "seconds": 683.2,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 9133,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Retrieval Sufficiency",
+   "type": "Concept",
+   "quote": "Gate Generation on Retrieval Sufficiency, Not Model Confidence"
+  },
+  {
+   "name": "Model Confidence",
+   "type": "Concept",
+   "quote": "Gate Generation on Retrieval Sufficiency, Not Model Confidence"
+  },
+  {
+   "name": "AgentPatterns.ai",
+   "type": "Organization",
+   "quote": "Notes on: Gate Generation on Retrieval Sufficiency, Not Model Confidence — AgentPatterns.ai"
+  },
+  {
+   "name": "retrieval sufficiency gate",
+   "type": "Concept",
+   "quote": "a retrieval sufficiency gate should gate generation on whether the retrieved context structurally covers the query"
+  },
+  {
+   "name": "model-internal confidence",
+   "type": "Concept",
+   "quote": "not on model-internal confidence"
+  },
+  {
+   "name": "RCL",
+   "type": "Method",
+   "quote": "The named proposal RCL pairs a call-graph-derived coverage score with a novelty score"
+  },
+  {
+   "name": "call-graph-derived coverage score",
+   "type": "Metric",
+   "quote": "RCL pairs a call-graph-derived coverage score with a novelty score"
+  },
+  {
+   "name": "novelty score",
+   "type": "Metric",
+   "quote": "RCL pairs a call-graph-derived coverage score with a novelty score"
+  },
+  {
+   "name": "sufficiency gate",
+   "type": "Concept",
+   "quote": "A sufficiency gate fires below a calibrated threshold."
+  },
+  {
+   "name": "structural coverage",
+   "type": "Concept",
+   "quote": "structural coverage (which symbols the query touches and how much of that surface has a public analogue)"
+  },
+  {
+   "name": "Gemini 1.5 Pro",
+   "type": "Tool",
+   "quote": "found Gemini 1.5 Pro, GPT-4o, and Claude 3.5 excel at sufficient context"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "found Gemini 1.5 Pro, GPT-4o, and Claude 3.5 excel at sufficient context"
+  },
+  {
+   "name": "Claude 3.5",
+   "type": "Tool",
+   "quote": "found Gemini 1.5 Pro, GPT-4o, and Claude 3.5 excel at sufficient context"
+  },
+  {
+   "name": "KG-RAG",
+   "type": "Method",
+   "quote": "42% of KG-RAG errors"
+  },
+  {
+   "name": "dense-retrieval",
+   "type": "Method",
+   "quote": "59% of dense-retrieval errors"
+  },
+  {
+   "name": "ReCUBE",
+   "type": "Dataset",
+   "quote": "In ReCUBE's full-context setting"
+  },
+  {
+   "name": "GPT-5",
+   "type": "Tool",
+   "quote": "GPT-5 reached only 37.57% strict pass rate"
+  },
+  {
+   "name": "strict pass rate",
+   "type": "Metric",
+   "quote": "GPT-5 reached only 37.57% strict pass rate"
+  },
+  {
+   "name": "compiler",
+   "type": "Tool",
+   "quote": "A compiler is a sufficiency oracle that needs no calibration."
+  },
+  {
+   "name": "sufficiency oracle",
+   "type": "Concept",
+   "quote": "A compiler is a sufficiency oracle that needs no calibration."
+  },
+  {
+   "name": "type-checker",
+   "type": "Tool",
+   "quote": "A fast type-checker answers 'did you call an API that does not exist' exactly after generation"
+  },
+  {
+   "name": "gate",
+   "type": "Concept",
+   "quote": "reach for the gate when the failure is silent"
+  },
+  {
+   "name": "type error",
+   "type": "Concept",
+   "quote": "not when a type error would have caught it"
+  }
+ ],
+ "relations": [
+  {
+   "source": "retrieval sufficiency gate",
+   "relation": "contrasts_with",
+   "target": "model-internal confidence",
+   "quote": "a retrieval sufficiency gate should gate generation on whether the retrieved context structurally covers the query, not on model-internal confidence",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts gating on structural coverage vs model-internal confidence."
+  },
+  {
+   "source": "Model Confidence",
+   "relation": "contrasts_with",
+   "target": "structural coverage",
+   "quote": "Model confidence and structural coverage answer different questions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the two answer different questions, setting them apart."
+  },
+  {
+   "source": "GPT-5",
+   "relation": "evaluated_on",
+   "target": "ReCUBE",
+   "quote": "In ReCUBE's full-context setting, GPT-5 reached only 37.57% strict pass rate",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5 reached a strict pass rate in ReCUBE's full-context setting."
+  },
+  {
+   "source": "GPT-5",
+   "relation": "measured_by",
+   "target": "strict pass rate",
+   "quote": "GPT-5 reached only 37.57% strict pass rate",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5 reached 37.57% strict pass rate, scored by that metric."
+  },
+  {
+   "source": "KG-RAG",
+   "relation": "contrasts_with",
+   "target": "dense-retrieval",
+   "quote": "42% of KG-RAG errors and 59% of dense-retrieval errors carried zero answer dispersion",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares KG-RAG errors (42%) against dense-retrieval errors (59%)."
+  },
+  {
+   "source": "gate",
+   "relation": "contrasts_with",
+   "target": "type error",
+   "quote": "reach for the gate when the failure is silent, not when a type error would have caught it",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts using the gate for silent failure vs type error catching it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 24,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "RCL",
+   "relation": "uses",
+   "target": "call-graph-derived coverage score",
+   "quote": "The named proposal RCL pairs a call-graph-derived coverage score with a novelty score",
+   "verifier": "supported",
+   "verifier_reason": "RCL is said to pair a call-graph-derived coverage score with a novelty score.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "RCL",
+   "relation": "uses",
+   "target": "novelty score",
+   "quote": "The named proposal RCL pairs a call-graph-derived coverage score with a novelty score",
+   "verifier": "supported",
+   "verifier_reason": "RCL is said to pair a call-graph-derived coverage score with a novelty score.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

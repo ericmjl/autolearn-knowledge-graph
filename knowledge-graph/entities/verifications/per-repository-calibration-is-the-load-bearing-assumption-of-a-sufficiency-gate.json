@@ -1,0 +1,38 @@
+{
+ "note": "per-repository-calibration-is-the-load-bearing-assumption-of-a-sufficiency-gate",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1011,
+ "completion_tokens": 527,
+ "reasoning_tokens": 386,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.8,
+ "completion_tokens_all": 527,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "set-level cross-encoder",
+   "relation": "improves_on",
+   "target": "vanilla RAG",
+   "verdict": "supported",
+   "reason": "Quote shows set-level cross-encoder lower unsupported rate than vanilla RAG."
+  },
+  {
+   "id": 1,
+   "source": "generator-as-judge",
+   "relation": "improves_on",
+   "target": "vanilla RAG",
+   "verdict": "co_mention",
+   "reason": "Generator-as-judge is mentioned with vanilla RAG but not clearly better."
+  },
+  {
+   "id": 2,
+   "source": "sampling agreement",
+   "relation": "contrasts_with",
+   "target": "evidence- and retrieval-state checks",
+   "verdict": "supported",
+   "reason": "Quote contrasts sampling agreement (none) with evidence/retrieval-state checks (most)."
+  }
+ ]
+}
