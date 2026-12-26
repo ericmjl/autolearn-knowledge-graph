@@ -3569,6 +3569,13 @@
   "publication": "arXiv",
   "date": "2024-05-31"
  },
+ "online-eval-and-regression-llm-evaluation": {
+  "title": "Online eval and regression · LLM evaluation",
+  "url": "https://learnaiengineering.dev/series/llm-evaluation/chapter/online-eval-and-regression",
+  "authors": "Learn AI Engineering Faculty",
+  "publication": "Learn AI Engineering",
+  "date": "2026-08-30"
+ },
  "online-platt-scaling-with-calibeating": {
   "title": "Online Platt Scaling with Calibeating",
   "url": "https://proceedings.mlr.press/v202/gupta23c.html",
