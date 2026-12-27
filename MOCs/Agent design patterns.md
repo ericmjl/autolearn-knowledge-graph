@@ -114,6 +114,7 @@
 - [[notes-on-agent-spend-guardrails-budgets-retries-and-loop-control|Agent spend guardrails: budgets, retries, and loop control]]
 - [[notes-on-subagent-delegation|Subagent Delegation]]
 - [[notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling|Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling]]
+- [[notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas|Reproducibility Challenges in Multi-Agent LLM Experiments: The Key Ideas]]
 
 ## Notes
 

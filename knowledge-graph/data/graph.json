@@ -45773,6 +45773,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/false-approvals-and-abstention-coverage-gate-a-judge-s-release.md"
+    },
+    {
+      "id": "raw-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+      "type": "RawArticle",
+      "label": "Reproducibility Challenges in Multi-Agent LLM Experiments: The Key Ideas",
+      "title": "Reproducibility Challenges in Multi-Agent LLM Experiments: The Key Ideas",
+      "url": "https://scixa.com/en/article/reproducibility-challenges-in-multi-agent-llm-experiments",
+      "hash_sha256": "7f3610d65caa7b37",
+      "fetched_at": "2026-12-27T08:01:59Z",
+      "fetch_status": "ok",
+      "domain": "scixa.com",
+      "path": "raw/reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas.md",
+      "created_at": "2026-12-27T08:17:35Z"
+    },
+    {
+      "id": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+      "type": "SourceNote",
+      "label": "Notes on: Reproducibility Challenges in Multi-Agent LLM Experiments: The Key Ideas",
+      "title": "Notes on: Reproducibility Challenges in Multi-Agent LLM Experiments: The Key Ideas",
+      "raw": "reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+      "url": "https://scixa.com/en/article/reproducibility-challenges-in-multi-agent-llm-experiments",
+      "created_at": "2026-12-27T08:02:44Z",
+      "updated_at": "2026-12-27T08:02:44Z",
+      "path": "source-notes/notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas.md"
+    },
+    {
+      "id": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+      "type": "EvergreenNote",
+      "label": "A variance pilot sizes the seed budget for multi-agent simulation",
+      "title": "A variance pilot sizes the seed budget for multi-agent simulation",
+      "slug": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+      "inputs": [
+        "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+        "simulation-turns-multi-agent-testing-from-unit-tests-to-measured-pass-rates",
+        "pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause"
+      ],
+      "provenance_urls": [
+        "https://scixa.com/en/article/reproducibility-challenges-in-multi-agent-llm-experiments",
+        "https://agentswarms.fyi/blog/multi-agent-simulation-testing-agentic-workflows-sandbox",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://huggingface.co/blog/ibm-research/itbenchandmast"
+      ],
+      "created_at": "2026-12-27T08:13:58Z",
+      "updated_at": "2026-12-27T08:13:58Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation.md"
     }
   ],
   "edges": [
@@ -69936,6 +69985,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -72872,6 +72935,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+      "target": "raw-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning",
       "target": "raw-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning"
     },
@@ -74994,6 +75062,21 @@
       "type": "SYNTHESIZES",
       "source": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
       "target": "eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+      "target": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+      "target": "simulation-turns-multi-agent-testing-from-unit-tests-to-measured-pass-rates"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+      "target": "pass-rate-over-seeds-is-noise-until-failures-are-grouped-by-cause"
     },
     {
       "type": "SYNTHESIZES",
@@ -84497,20 +84580,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
-      "target": "judge-reliability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

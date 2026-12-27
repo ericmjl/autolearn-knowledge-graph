@@ -215,6 +215,7 @@
 - [[notes-on-deterministic-replay-for-nondeterministic-ai-agents|Deterministic Replay for Nondeterministic AI Agents]]
 - [[notes-on-snapshot-restore-vs-warm-pools-for-cold-starts|Snapshot-Restore vs Warm Pools for Cold Starts]]
 - [[notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks|Air-Gapping Rogue AI Agents Brings Safer Agentic Testing Frameworks]]
+- [[notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas|Reproducibility Challenges in Multi-Agent LLM Experiments: The Key Ideas]]
 
 ## Notes
 
@@ -438,6 +439,7 @@
 - [[warm-pools-hand-cold-starts-back-at-the-burst-peak|Warm pools hand cold starts back at the burst peak]]
 - [[windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying|Windowed drift monitoring is the fence that catches a frozen eval set lying]]
 - [[production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen|Production faithfulness gates stay valid only while the instrument stays frozen]]
+- [[a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation|A variance pilot sizes the seed budget for multi-agent simulation]]
 
 ## Open questions
 

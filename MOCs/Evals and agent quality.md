@@ -801,6 +801,7 @@
 - [[signing-protects-transit-not-the-extraction-upstream|Signing protects transit, not the extraction upstream]]
 - [[weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges|Weekly calibration, change-triggered surges, and pre-agreed rollback thresholds keep judges honest]]
 - [[false-approvals-and-abstention-coverage-gate-a-judge-s-release|False approvals and abstention coverage gate a judge's release]]
+- [[a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation|A variance pilot sizes the seed budget for multi-agent simulation]]
 
 ## Open questions
 
