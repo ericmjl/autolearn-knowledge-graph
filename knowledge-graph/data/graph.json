@@ -45353,6 +45353,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying.md"
+    },
+    {
+      "id": "raw-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+      "type": "RawArticle",
+      "label": "Workers Fear Skill Erosion as CHROs Ask for More Judgment",
+      "title": "Workers Fear Skill Erosion as CHROs Ask for More Judgment",
+      "url": "https://digidai.github.io/2026/09/23/ai-skill-erosion-critical-thinking-work-redesign/",
+      "hash_sha256": "0a520577625f9a19",
+      "fetched_at": "2026-12-27T00:02:10Z",
+      "fetch_status": "ok",
+      "domain": "digidai.github.io",
+      "path": "raw/workers-fear-skill-erosion-as-chros-ask-for-more-judgment.md",
+      "created_at": "2026-12-27T00:15:05Z"
+    },
+    {
+      "id": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+      "type": "SourceNote",
+      "label": "Notes on: Workers Fear Skill Erosion as CHROs Ask for More Judgment",
+      "title": "Notes on: Workers Fear Skill Erosion as CHROs Ask for More Judgment",
+      "raw": "workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+      "url": "https://digidai.github.io/2026/09/23/ai-skill-erosion-critical-thinking-work-redesign/",
+      "created_at": "2026-12-27T00:02:53Z",
+      "updated_at": "2026-12-27T00:02:53Z",
+      "path": "source-notes/notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment.md"
+    },
+    {
+      "id": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+      "type": "EvergreenNote",
+      "label": "Skill-retention ledgers keep learning visible where output rises",
+      "title": "Skill-retention ledgers keep learning visible where output rises",
+      "slug": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+      "inputs": [
+        "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+        "agent-overuse-erodes-debugging-skills-and-compounds-organizational-risks"
+      ],
+      "provenance_urls": [
+        "https://digidai.github.io/2026/09/23/ai-skill-erosion-critical-thinking-work-redesign/",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-27T00:11:32Z",
+      "updated_at": "2026-12-27T00:11:32Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/skill-retention-ledgers-keep-learning-visible-where-output-rises.md"
     }
   ],
   "edges": [
@@ -69362,6 +69408,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+      "target": "p95-latency",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -73275,6 +73349,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
       "target": "raw-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+      "target": "raw-workers-fear-skill-erosion-as-chros-ask-for-more-judgment"
     },
     {
       "type": "SUMMARIZES",
@@ -82173,6 +82252,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+      "target": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+      "target": "agent-overuse-erodes-debugging-skills-and-compounds-organizational-risks"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
       "target": "notes-on-what-is-slice-based-evaluation-why-aggregate-accuracy-numbers-lie-alpesh-nakrani"
     },
@@ -83806,29 +83895,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
-      "target": "p95-latency",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
-      "target": "p95-latency",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
-      "target": "frozen-eval",
+      "source": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+      "target": "feedback-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

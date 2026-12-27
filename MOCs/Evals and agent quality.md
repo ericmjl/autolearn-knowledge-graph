@@ -380,6 +380,7 @@
 - [[notes-on-online-eval-and-regression-llm-evaluation|Online eval and regression · LLM evaluation]]
 - [[notes-on-from-holistic-evaluation-to-structured-criteria-rubrics-across-the-evolving-llm-landscape|From Holistic Evaluation to Structured Criteria: Rubrics Across the Evolving LLM Landscape]]
 - [[notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four|GitHub - sonal0212/model-governance-gate: Model/prompt registry with evaluation gates, four-eyes approval, drift monitoring (PSI/KS), rollback and a tamper-evident audit trail.]]
+- [[notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment|Workers Fear Skill Erosion as CHROs Ask for More Judgment]]
 
 ## Notes
 
@@ -788,6 +789,7 @@
 - [[a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert|A weekly online-eval refresh turns user drift into a pageable alert]]
 - [[evidence-cited-rubrics-turn-long-form-judges-into-auditable-trust-linked-scores|Evidence-cited rubrics turn long-form judges into auditable, trust-linked scores]]
 - [[windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying|Windowed drift monitoring is the fence that catches a frozen eval set lying]]
+- [[skill-retention-ledgers-keep-learning-visible-where-output-rises|Skill-retention ledgers keep learning visible where output rises]]
 
 ## Open questions
 
