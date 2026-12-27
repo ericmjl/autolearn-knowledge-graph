@@ -46197,6 +46197,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts.md"
+    },
+    {
+      "id": "raw-documentation-freshness-signals-for-ai-retrieval-systems",
+      "type": "RawArticle",
+      "label": "Documentation Freshness Signals for AI Retrieval Systems",
+      "title": "Documentation Freshness Signals for AI Retrieval Systems",
+      "url": "https://docsascode.co/posts/documentation-freshness-signals-for-ai-retrieval-systems",
+      "hash_sha256": "71c1b7c459abf609",
+      "fetched_at": "2026-12-27T16:02:04Z",
+      "fetch_status": "ok",
+      "domain": "docsascode.co",
+      "path": "raw/documentation-freshness-signals-for-ai-retrieval-systems.md",
+      "created_at": "2026-12-27T16:17:24Z"
+    },
+    {
+      "id": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+      "type": "SourceNote",
+      "label": "Notes on: Documentation Freshness Signals for AI Retrieval Systems",
+      "title": "Notes on: Documentation Freshness Signals for AI Retrieval Systems",
+      "raw": "documentation-freshness-signals-for-ai-retrieval-systems",
+      "url": "https://docsascode.co/posts/documentation-freshness-signals-for-ai-retrieval-systems",
+      "created_at": "2026-12-27T16:03:12Z",
+      "updated_at": "2026-12-27T16:03:12Z",
+      "path": "source-notes/notes-on-documentation-freshness-signals-for-ai-retrieval-systems.md"
+    },
+    {
+      "id": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+      "type": "EvergreenNote",
+      "label": "Exponential, linear, and step decay each fit a different content velocity",
+      "title": "Exponential, linear, and step decay each fit a different content velocity",
+      "slug": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+      "inputs": [
+        "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+        "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests"
+      ],
+      "provenance_urls": [
+        "https://docsascode.co/posts/documentation-freshness-signals-for-ai-retrieval-systems",
+        "https://tianpan.co/blog/2026/04/15/stale-retrieval-rag-data-quality",
+        "https://atlan.com/know/llm-knowledge-base-freshness-scoring/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
+      ],
+      "created_at": "2026-12-27T16:13:26Z",
+      "updated_at": "2026-12-27T16:13:26Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/exponential-linear-and-step-decay-each-fit-a-different-content-velocity.md"
     }
   ],
   "edges": [
@@ -70472,6 +70522,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -71650,6 +71714,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
       "target": "raw-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+      "target": "raw-documentation-freshness-signals-for-ai-retrieval-systems"
     },
     {
       "type": "SUMMARIZES",
@@ -78793,6 +78862,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+      "target": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+      "target": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
       "target": "notes-on-paper-page-ventor-qtest-threat-model-driven-verification-of-vendor-hosted-llm-apis"
     },
@@ -85158,20 +85237,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

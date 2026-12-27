@@ -93,6 +93,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-ragvue-a-diagnostic-view-for-explainable-and-automated-evaluation-of-retrieval-augmented|RAGVue: A Diagnostic View for Explainable and Automated Evaluation of Retrieval-Augmented Generation]]
 - [[notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai|Gate Generation on Retrieval Sufficiency, Not Model Confidence — AgentPatterns.ai]]
 - [[notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse|When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse]]
+- [[notes-on-documentation-freshness-signals-for-ai-retrieval-systems|Documentation Freshness Signals for AI Retrieval Systems]]
 
 ## Notes
 
@@ -158,6 +159,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling|Distribution shift forces recalibration of the evidence gates, not re-labeling]]
 - [[surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route|Surface-text routing sends each two-hop query down its own retrieval route]]
 - [[a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the|A compiled wiki absorbs source changes by ingesting the new version and editing only the affected pages]]
+- [[exponential-linear-and-step-decay-each-fit-a-different-content-velocity|Exponential, linear, and step decay each fit a different content velocity]]
 
 ## See also
 
