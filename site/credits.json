@@ -4010,6 +4010,13 @@
   "publication": "arXiv",
   "date": "2025-08-13"
  },
+ "quarantine-queues-let-flaky-tests-sneak-back-in-agents-too": {
+  "title": "Quarantine Queues Let Flaky Tests Sneak Back In, Agents Too",
+  "url": "https://itestbdd.dev/cicd/how-quarantine-queues-let-flaky-tests-re-enter-suites-unreviewed/",
+  "authors": "",
+  "publication": "Itestbdd",
+  "date": "2026-08-21"
+ },
  "query-adaptive-hybrid-search": {
   "title": "Query-Adaptive Hybrid Search",
   "url": "https://journalclub.io/episodes/query-adaptive-hybrid-search",
