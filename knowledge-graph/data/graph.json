@@ -45572,6 +45572,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list.md"
+    },
+    {
+      "id": "raw-how-to-calibrate-an-llm-judge-learnetto",
+      "type": "RawArticle",
+      "label": "How to Calibrate an LLM Judge | Learnetto",
+      "title": "How to Calibrate an LLM Judge | Learnetto",
+      "url": "https://learnetto.com/calibrate-llm-judge",
+      "hash_sha256": "2b7d76355aead0d2",
+      "fetched_at": "2026-12-27T04:02:03Z",
+      "fetch_status": "ok",
+      "domain": "learnetto.com",
+      "path": "raw/how-to-calibrate-an-llm-judge-learnetto.md",
+      "created_at": "2026-12-27T04:12:49Z"
+    },
+    {
+      "id": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+      "type": "SourceNote",
+      "label": "Notes on: How to Calibrate an LLM Judge | Learnetto",
+      "title": "Notes on: How to Calibrate an LLM Judge | Learnetto",
+      "raw": "how-to-calibrate-an-llm-judge-learnetto",
+      "url": "https://learnetto.com/calibrate-llm-judge",
+      "created_at": "2026-12-27T04:02:26Z",
+      "updated_at": "2026-12-27T04:02:26Z",
+      "path": "source-notes/notes-on-how-to-calibrate-an-llm-judge-learnetto.md"
+    },
+    {
+      "id": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+      "type": "EvergreenNote",
+      "label": "Calibrated judges still need scheduled replay before scores gate release",
+      "title": "Calibrated judges still need scheduled replay before scores gate release",
+      "slug": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+      "inputs": [
+        "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+        "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see"
+      ],
+      "provenance_urls": [
+        "https://learnetto.com/calibrate-llm-judge",
+        "https://arize.com/glossary/evaluation-drift/",
+        "https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-27T04:09:22Z",
+      "updated_at": "2026-12-27T04:09:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/calibrated-judges-still-need-scheduled-replay-before-scores-gate-release.md"
     }
   ],
   "edges": [
@@ -69707,6 +69758,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+      "target": "every-token",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -71420,6 +71492,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
       "target": "raw-how-to-build-multi-agent-systems-with-claude-code"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+      "target": "raw-how-to-calibrate-an-llm-judge-learnetto"
     },
     {
       "type": "SUMMARIZES",
@@ -76000,6 +76077,16 @@
       "target": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation",
       "why": "Note A builds on Note B's discriminability/self-preference screening and adds human-label calibration, re-calibration after upgrades, and a production gate.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+      "target": "notes-on-how-to-calibrate-an-llm-judge-learnetto"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+      "target": "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see"
     },
     {
       "type": "SYNTHESIZES",
@@ -84208,27 +84295,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
-      "target": "mcp-server",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
-      "target": "mcp-server",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
-      "target": "every-token",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

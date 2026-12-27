@@ -383,6 +383,7 @@
 - [[notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment|Workers Fear Skill Erosion as CHROs Ask for More Judgment]]
 - [[notes-on-ragas-in-production-five-failure-patterns|RAGAS in production: five failure patterns]]
 - [[notes-on-judge-calibration-tracely-docs|Judge calibration — Tracely docs]]
+- [[notes-on-how-to-calibrate-an-llm-judge-learnetto|How to Calibrate an LLM Judge | Learnetto]]
 
 ## Notes
 
@@ -794,6 +795,7 @@
 - [[skill-retention-ledgers-keep-learning-visible-where-output-rises|Skill-retention ledgers keep learning visible where output rises]]
 - [[production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen|Production faithfulness gates stay valid only while the instrument stays frozen]]
 - [[hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes|Hidden-verdict labeling keeps a refreshed judge advisory until the error split closes]]
+- [[calibrated-judges-still-need-scheduled-replay-before-scores-gate-release|Calibrated judges still need scheduled replay before scores gate release]]
 
 ## Open questions
 
