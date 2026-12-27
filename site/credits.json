@@ -944,6 +944,13 @@
   "publication": "Elevate",
   "date": "2026-09-14"
  },
+ "building-a-ci-gate-for-prompt-injection-regression": {
+  "title": "Building a CI Gate for Prompt Injection Regression",
+  "url": "https://aiattacks.dev/posts/ci-gate-prompt-injection-regression/",
+  "authors": "AI Attacks Editorial",
+  "publication": "AI Attacks",
+  "date": "2026-05-07"
+ },
  "building-a-golden-eval-dataset-from-production-traffic": {
   "title": "Building a Golden Eval Dataset from Production Traffic",
   "url": "https://openrouter.ai/blog/tutorials/building-a-golden-eval-dataset-from-production-traffic/",
