@@ -812,6 +812,7 @@
 - [[monitorability-is-a-scarce-window-with-a-shelf-life|Monitorability is a scarce window with a shelf life]]
 - [[self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled|Self-preference disappears once selection quality and judge severity are controlled]]
 - [[one-sentence-personas-capture-the-gain-architectures-decide-coverage|One-sentence personas capture the gain; architectures decide coverage]]
+- [[named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate|Named human approval gates the promotion of flaky tests back into the merge gate]]
 
 ## Open questions
 
