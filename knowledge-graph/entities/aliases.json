@@ -19181,7 +19181,9 @@
   "chunking": {
    "name": "chunking",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "chunking strategy"
+   ],
    "status": "auto"
   },
   "retraining": {
@@ -63279,6 +63281,54 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "perun-engineering": {
+   "name": "Perun Engineering",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-model-version": {
+   "name": "judge model version",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-precision-and-recall": {
+   "name": "context precision and recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "answer-relevancy": {
+   "name": "Answer relevancy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-model-swaps": {
+   "name": "Judge model swaps",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "run_config": {
+   "name": "run_config",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "faithfulness-gates": {
+   "name": "faithfulness gates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chunk-size": {
+   "name": "chunk size",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -97714,6 +97764,66 @@
    "string": 0.759,
    "cosine": 0.667,
    "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge model version",
+   "b": "judge-model regressions",
+   "b_id": "judge-model-regressions",
+   "string": 0.878,
+   "cosine": 0.815,
+   "note": "notes-on-ragas-in-production-five-failure-patterns",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context precision and recall",
+   "b": "context precision",
+   "b_id": "context-precision",
+   "string": 0.756,
+   "cosine": 0.901,
+   "note": "notes-on-ragas-in-production-five-failure-patterns",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Answer relevancy",
+   "b": "Answer relevance",
+   "b_id": "answer-relevance",
+   "string": 0.938,
+   "cosine": 0.706,
+   "note": "notes-on-ragas-in-production-five-failure-patterns",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Judge model swaps",
+   "b": "single model swap",
+   "b_id": "single-model-swap",
+   "string": 0.788,
+   "cosine": 0.796,
+   "note": "notes-on-ragas-in-production-five-failure-patterns",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "faithfulness gates",
+   "b": "Faithfulness judge",
+   "b_id": "faithfulness-judge",
+   "string": 0.857,
+   "cosine": 0.784,
+   "note": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "chunk size",
+   "b": "chunking",
+   "b_id": "chunking",
+   "string": 0.667,
+   "cosine": 0.888,
+   "note": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

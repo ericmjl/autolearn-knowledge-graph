@@ -1,0 +1,46 @@
+{
+ "note": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 980,
+ "completion_tokens": 432,
+ "reasoning_tokens": 273,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.6,
+ "completion_tokens_all": 432,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "faithfulness gates",
+   "relation": "depends_on",
+   "target": "judge",
+   "verdict": "supported",
+   "reason": "Gates stay valid only while the judge stays frozen."
+  },
+  {
+   "id": 1,
+   "source": "context precision",
+   "relation": "depends_on",
+   "target": "chunk size",
+   "verdict": "supported",
+   "reason": "Context precision drifts mechanically with chunk size."
+  },
+  {
+   "id": 2,
+   "source": "answer relevancy",
+   "relation": "depends_on",
+   "target": "faithfulness",
+   "verdict": "co_mention",
+   "reason": "Relevancy and faithfulness are mentioned together, but no dependency is asserted."
+  },
+  {
+   "id": 3,
+   "source": "faithfulness",
+   "relation": "uses",
+   "target": "judge",
+   "verdict": "supported",
+   "reason": "Faithfulness is configured with an llm judge version."
+  }
+ ]
+}

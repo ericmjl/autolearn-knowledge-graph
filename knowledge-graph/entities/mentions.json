@@ -104472,6 +104472,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-ragas-in-production-five-failure-patterns",
+  "kind": "source-note",
+  "surface": "RAGAS",
+  "type": "Tool",
+  "quote": "This Perun Engineering article walks through five production failure patterns that make RAGAS evaluation misleading.",
+  "id": "ragas",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragas-in-production-five-failure-patterns",
+  "kind": "source-note",
+  "surface": "Perun Engineering",
+  "type": "Organization",
+  "quote": "This Perun Engineering article walks through five production failure patterns that make RAGAS evaluation misleading.",
+  "id": "perun-engineering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragas-in-production-five-failure-patterns",
+  "kind": "source-note",
+  "surface": "Faithfulness",
+  "type": "Metric",
+  "quote": "Pin the exact judge model version in the Faithfulness(llm=...) configuration, not an alias",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragas-in-production-five-failure-patterns",
+  "kind": "source-note",
+  "surface": "judge model version",
+  "type": "Concept",
+  "quote": "Pin the exact judge model version in the Faithfulness(llm=...) configuration, not an alias",
+  "id": "judge-model-version",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragas-in-production-five-failure-patterns",
+  "kind": "source-note",
+  "surface": "context precision and recall",
+  "type": "Metric",
+  "quote": "context precision and recall silently shift when the chunking strategy changes",
+  "id": "context-precision-and-recall",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragas-in-production-five-failure-patterns",
+  "kind": "source-note",
+  "surface": "chunking strategy",
+  "type": "Concept",
+  "quote": "context precision and recall silently shift when the chunking strategy changes",
+  "id": "chunking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragas-in-production-five-failure-patterns",
+  "kind": "source-note",
+  "surface": "Answer relevancy",
+  "type": "Metric",
+  "quote": "Answer relevancy penalizes well-calibrated scoped answers.",
+  "id": "answer-relevancy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragas-in-production-five-failure-patterns",
+  "kind": "source-note",
+  "surface": "LLM-judge",
+  "type": "Concept",
+  "quote": "LLM-judge sampling variance produces self-disagreeing runs on unchanged inputs",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ragas-in-production-five-failure-patterns",
+  "kind": "source-note",
+  "surface": "Judge model swaps",
+  "type": "Concept",
+  "quote": "Judge model swaps invalidate faithfulness comparisons.",
+  "id": "judge-model-swaps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragas-in-production-five-failure-patterns",
+  "kind": "source-note",
+  "surface": "run_config",
+  "type": "Tool",
+  "quote": "concurrency via run_config",
+  "id": "run_config",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ragas-in-production-five-failure-patterns",
+  "kind": "source-note",
+  "surface": "CI gate",
+  "type": "Concept",
+  "quote": "turning a fast CI gate into an overnight batch job",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in",
   "kind": "source-note",
   "surface": "RAGShield",
@@ -127608,7 +127707,7 @@
   "type": "Concept",
   "quote": "An editorial framework for measuring AI-assisted skill erosion, built on IBM and other research.",
   "id": "skills-erosion",
-  "how": "auto-merge string=0.96 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
@@ -127626,7 +127725,7 @@
   "type": "Method",
   "quote": "A skill-retention ledger separates output, learning, control and employee cost.",
   "id": "skill-retention-ledger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
@@ -127635,7 +127734,7 @@
   "type": "Method",
   "quote": "A 30-minute weekly review keeps judgment visible.",
   "id": "30-minute-weekly-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
@@ -127644,7 +127743,7 @@
   "type": "Method",
   "quote": "Measurement requires a baseline and transfer testing, not surveys.",
   "id": "baseline-and-transfer-testing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
@@ -127653,7 +127752,7 @@
   "type": "Method",
   "quote": "Delegation harms learning; explanation-seeking protects it.",
   "id": "explanation-seeking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
@@ -127671,7 +127770,7 @@
   "type": "Metric",
   "quote": "Compare output gains with a new-case transfer score.",
   "id": "new-case-transfer-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
@@ -127680,7 +127779,7 @@
   "type": "Concept",
   "quote": "IBM measured perceptions, priorities and reported conditions rather than cognitive decline over time.",
   "id": "cognitive-decline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
@@ -127689,7 +127788,7 @@
   "type": "Concept",
   "quote": "The author argues that self-reported erosion is a warning, not a diagnosis",
   "id": "self-reported-erosion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
@@ -136482,6 +136581,69 @@
   "type": "Concept",
   "quote": "The grounding note scores hallucination per failure mode",
   "id": "grounding",
+  "how": "alias"
+ },
+ {
+  "note": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+  "kind": "evergreen",
+  "surface": "faithfulness gates",
+  "type": "Concept",
+  "quote": "Production CI faithfulness gates stay valid only while the judge, chunking, and sampler stay frozen.",
+  "id": "faithfulness-gates",
+  "how": "new"
+ },
+ {
+  "note": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+  "kind": "evergreen",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "Production CI faithfulness gates stay valid only while the judge, chunking, and sampler stay frozen.",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+  "kind": "evergreen",
+  "surface": "chunk size",
+  "type": "Concept",
+  "quote": "moving from 512-token to 256-token chunks redefines the retrieved-context unit, so context precision and recall drift mechanically with chunk size",
+  "id": "chunk-size",
+  "how": "new"
+ },
+ {
+  "note": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+  "kind": "evergreen",
+  "surface": "context precision",
+  "type": "Metric",
+  "quote": "so context precision and recall drift mechanically with chunk size rather than retrieval quality",
+  "id": "context-precision",
+  "how": "alias"
+ },
+ {
+  "note": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+  "kind": "evergreen",
+  "surface": "answer relevancy",
+  "type": "Metric",
+  "quote": "Answer relevancy must not gate alone: it penalizes correct narrowly-scoped answers that decline unanswerable sub-questions",
+  "id": "answer-relevancy",
+  "how": "alias"
+ },
+ {
+  "note": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+  "kind": "evergreen",
+  "surface": "faithfulness",
+  "type": "Metric",
+  "quote": "a low relevancy score paired with high faithfulness is often the desired behavior",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+  "kind": "evergreen",
+  "surface": "variance",
+  "type": "Concept",
+  "quote": "Temperature 0 reduces but does not eliminate variance, so the repetitions stay.",
+  "id": "variance",
   "how": "alias"
  },
  {
@@ -147291,7 +147453,7 @@
   "type": "Concept",
   "quote": "Debugging-skill erosion from agent overuse is measurable at the workflow level",
   "id": "debugging-skill-erosion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
@@ -147327,7 +147489,7 @@
   "type": "Metric",
   "quote": "A productivity gain with a falling transfer score calls for a workflow change",
   "id": "transfer-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
@@ -147354,7 +147516,7 @@
   "type": "Method",
   "quote": "Then one transfer case: the completed answer is removed and a rotating team member frames the problem",
   "id": "transfer-case",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",

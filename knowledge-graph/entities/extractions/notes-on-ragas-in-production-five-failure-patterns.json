@@ -1,0 +1,99 @@
+{
+ "note": "notes-on-ragas-in-production-five-failure-patterns",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c3b2d58efd3f383b",
+ "extracted_at": "2026-12-26T20:19:26-05:00",
+ "prompt_tokens": 1652,
+ "completion_tokens": 6169,
+ "reasoning_tokens": 5548,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 143.2,
+ "completion_tokens_all": 6169,
+ "entities": [
+  {
+   "name": "RAGAS",
+   "type": "Tool",
+   "quote": "This Perun Engineering article walks through five production failure patterns that make RAGAS evaluation misleading."
+  },
+  {
+   "name": "Perun Engineering",
+   "type": "Organization",
+   "quote": "This Perun Engineering article walks through five production failure patterns that make RAGAS evaluation misleading."
+  },
+  {
+   "name": "Faithfulness",
+   "type": "Metric",
+   "quote": "Pin the exact judge model version in the Faithfulness(llm=...) configuration, not an alias"
+  },
+  {
+   "name": "judge model version",
+   "type": "Concept",
+   "quote": "Pin the exact judge model version in the Faithfulness(llm=...) configuration, not an alias"
+  },
+  {
+   "name": "context precision and recall",
+   "type": "Metric",
+   "quote": "context precision and recall silently shift when the chunking strategy changes"
+  },
+  {
+   "name": "chunking strategy",
+   "type": "Concept",
+   "quote": "context precision and recall silently shift when the chunking strategy changes"
+  },
+  {
+   "name": "Answer relevancy",
+   "type": "Metric",
+   "quote": "Answer relevancy penalizes well-calibrated scoped answers."
+  },
+  {
+   "name": "LLM-judge",
+   "type": "Concept",
+   "quote": "LLM-judge sampling variance produces self-disagreeing runs on unchanged inputs"
+  },
+  {
+   "name": "Judge model swaps",
+   "type": "Concept",
+   "quote": "Judge model swaps invalidate faithfulness comparisons."
+  },
+  {
+   "name": "run_config",
+   "type": "Tool",
+   "quote": "concurrency via run_config"
+  },
+  {
+   "name": "CI gate",
+   "type": "Concept",
+   "quote": "turning a fast CI gate into an overnight batch job"
+  }
+ ],
+ "relations": [
+  {
+   "source": "context precision and recall",
+   "relation": "depends_on",
+   "target": "chunking strategy",
+   "quote": "context precision and recall silently shift when the chunking strategy changes",
+   "verifier": "supported",
+   "verifier_reason": "Quote says precision/recall shift when chunking strategy changes, implying dependence."
+  },
+  {
+   "source": "Faithfulness",
+   "relation": "depends_on",
+   "target": "judge model version",
+   "quote": "Pin the exact judge model version in the Faithfulness(llm=...) configuration, not an alias",
+   "verifier": "supported",
+   "verifier_reason": "Quote directs pinning exact judge model version in Faithfulness config, implying dependence."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

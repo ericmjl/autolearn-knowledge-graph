@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-ragas-in-production-five-failure-patterns",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 890,
+ "completion_tokens": 351,
+ "reasoning_tokens": 254,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 7.0,
+ "completion_tokens_all": 351,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "context precision and recall",
+   "relation": "depends_on",
+   "target": "chunking strategy",
+   "verdict": "supported",
+   "reason": "Quote says precision/recall shift when chunking strategy changes, implying dependence."
+  },
+  {
+   "id": 1,
+   "source": "Faithfulness",
+   "relation": "depends_on",
+   "target": "judge model version",
+   "verdict": "supported",
+   "reason": "Quote directs pinning exact judge model version in Faithfulness config, implying dependence."
+  }
+ ]
+}
