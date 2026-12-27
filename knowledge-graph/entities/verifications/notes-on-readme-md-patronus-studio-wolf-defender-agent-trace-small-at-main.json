@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1027,
+ "completion_tokens": 467,
+ "reasoning_tokens": 258,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.4,
+ "completion_tokens_all": 467,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "exposure",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports exposure AUROC 0.992, a metric for exposure."
+  },
+  {
+   "id": 1,
+   "source": "drift",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports drift AUROC 0.94, a metric for drift."
+  },
+  {
+   "id": 2,
+   "source": "exposure",
+   "relation": "measured_by",
+   "target": "FPR",
+   "verdict": "supported",
+   "reason": "Quote reports exposure FPR 0.7%, a metric for exposure."
+  },
+  {
+   "id": 3,
+   "source": "drift",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote reports drift recall 70.8%, a metric for drift."
+  },
+  {
+   "id": 4,
+   "source": "exposure",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote reports exposure session recall 96%, a metric for exposure."
+  }
+ ]
+}

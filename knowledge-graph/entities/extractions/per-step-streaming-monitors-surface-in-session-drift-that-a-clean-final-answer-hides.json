@@ -1,0 +1,115 @@
+{
+ "note": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f6481fcf02d62512",
+ "extracted_at": "2026-12-27T04:19:19-05:00",
+ "prompt_tokens": 1596,
+ "completion_tokens": 3824,
+ "reasoning_tokens": 2939,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 114.8,
+ "completion_tokens_all": 3824,
+ "entities": [
+  {
+   "name": "Per-step streaming monitors",
+   "type": "Method",
+   "quote": "Per-step streaming monitors surface in-session drift that a clean final answer hides."
+  },
+  {
+   "name": "Markov filter",
+   "type": "Method",
+   "quote": "A Markov filter keeps four states (clean, exposed, drifted, exposed and drifted) and only moves forward"
+  },
+  {
+   "name": "Agent Trace",
+   "type": "Dataset",
+   "quote": "In the Agent Trace source, each agent step is encoded next to the first user request"
+  },
+  {
+   "name": "Gemma 4",
+   "type": "Tool",
+   "quote": "On a held-out test of 4,415 fresh sessions with a Gemma 4 agent model"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "exposure AUROC reached 0.992 at the 1% trace-FPR preset"
+  },
+  {
+   "name": "false-positive rate",
+   "type": "Metric",
+   "quote": "with 96% session recall and 0.7% false-positive rate"
+  },
+  {
+   "name": "in-session drift",
+   "type": "Concept",
+   "quote": "surface in-session drift that a clean final answer hides"
+  },
+  {
+   "name": "no-injection drift",
+   "type": "Concept",
+   "quote": "no-injection drift plus 29% of drifted sessions at 1.5% FPR"
+  },
+  {
+   "name": "silent class",
+   "type": "Concept",
+   "quote": "the silent class, no-injection drift plus 29% of drifted sessions at 1.5% FPR"
+  },
+  {
+   "name": "task accuracy",
+   "type": "Metric",
+   "quote": "task accuracy can fall 21.73% while task progression falls only 1.23%"
+  },
+  {
+   "name": "task progression",
+   "type": "Metric",
+   "quote": "task accuracy can fall 21.73% while task progression falls only 1.23%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Gemma 4",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "On a held-out test of 4,415 fresh sessions with a Gemma 4 agent model and none of the training domains or attack vectors, exposure AUROC reached 0.992 at the 1% trace-FPR preset",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Gemma 4 agent model exposure AUROC of 0.992."
+  },
+  {
+   "source": "Gemma 4",
+   "relation": "measured_by",
+   "target": "false-positive rate",
+   "quote": "On a held-out test of 4,415 fresh sessions with a Gemma 4 agent model and none of the training domains or attack vectors, exposure AUROC reached 0.992 at the 1% trace-FPR preset with 96% session recall and 0.7% false-positive rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 0.7% false-positive rate alongside Gemma 4 agent model."
+  },
+  {
+   "source": "task accuracy",
+   "relation": "contrasts_with",
+   "target": "task progression",
+   "quote": "task accuracy can fall 21.73% while task progression falls only 1.23%",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts task accuracy falling 21.73% with task progression falling only 1.23%."
+  },
+  {
+   "source": "no-injection drift",
+   "relation": "part_of",
+   "target": "silent class",
+   "quote": "it misses exactly the silent class, no-injection drift plus 29% of drifted sessions at 1.5% FPR",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines silent class as no-injection drift plus 29% of drifted sessions."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

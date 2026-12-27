@@ -1,0 +1,46 @@
+{
+ "note": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1060,
+ "completion_tokens": 842,
+ "reasoning_tokens": 657,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.4,
+ "completion_tokens_all": 842,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Gemma 4",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports Gemma 4 agent model exposure AUROC of 0.992."
+  },
+  {
+   "id": 1,
+   "source": "Gemma 4",
+   "relation": "measured_by",
+   "target": "false-positive rate",
+   "verdict": "supported",
+   "reason": "Quote reports 0.7% false-positive rate alongside Gemma 4 agent model."
+  },
+  {
+   "id": 2,
+   "source": "task accuracy",
+   "relation": "contrasts_with",
+   "target": "task progression",
+   "verdict": "supported",
+   "reason": "Quote contrasts task accuracy falling 21.73% with task progression falling only 1.23%."
+  },
+  {
+   "id": 3,
+   "source": "no-injection drift",
+   "relation": "part_of",
+   "target": "silent class",
+   "verdict": "supported",
+   "reason": "Quote defines silent class as no-injection drift plus 29% of drifted sessions."
+  }
+ ]
+}

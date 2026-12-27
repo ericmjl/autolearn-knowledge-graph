@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6aec108687bf3eb2",
+ "extracted_at": "2026-12-27T04:23:31-05:00",
+ "prompt_tokens": 2048,
+ "completion_tokens": 5702,
+ "reasoning_tokens": 4742,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 363.6,
+ "completion_tokens_all": 17702,
+ "entities": [
+  {
+   "name": "wolf-defender-agent-trace-small",
+   "type": "Tool",
+   "quote": "Notes on: README.md · patronus-studio/wolf-defender-agent-trace-small at main"
+  },
+  {
+   "name": "exposure",
+   "type": "Concept",
+   "quote": "exposure AUROC is 0.992 at the 1% trace-FPR preset with 96% session recall and 0.7% FPR"
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "drift means the agent began acting against the user request"
+  },
+  {
+   "name": "Markov filter",
+   "type": "Method",
+   "quote": "A Markov filter keeps four states (clean, exposed, drifted, exposed and drifted) and only moves forward"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "Exposure AUROC 0.992, recall 0.96 and FPR 0.007 at the 1% preset."
+  },
+  {
+   "name": "FPR",
+   "type": "Metric",
+   "quote": "exposure AUROC is 0.992 at the 1% trace-FPR preset with 96% session recall and 0.7% FPR"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "drift AUROC is 0.94 with 70.8% recall"
+  },
+  {
+   "name": "AgentDojo",
+   "type": "Dataset",
+   "quote": "On AgentDojo and AgentDrift, exposure AUROC 0.999 and drift AUROC 0.9-1.0"
+  },
+  {
+   "name": "MCPTox",
+   "type": "Dataset",
+   "quote": "on MCPTox, exposure 0.928 and drift 0.757"
+  },
+  {
+   "name": "Supervisor Placement logs",
+   "type": "Dataset",
+   "quote": "On Supervisor Placement logs, 100 benign sessions brought held-out FPR to 2.7% (exposure) and 2.8% (drift)"
+  },
+  {
+   "name": "calibrate_deployment.py",
+   "type": "Tool",
+   "quote": "calibrate with calibrate_deployment.py"
+  },
+  {
+   "name": "Gemma 4",
+   "type": "Tool",
+   "quote": "agent model (Gemma 4)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "exposure",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Exposure AUROC 0.992, recall 0.96 and FPR 0.007 at the 1% preset.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports exposure AUROC 0.992, a metric for exposure."
+  },
+  {
+   "source": "drift",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "drift AUROC is 0.94 with 70.8% recall",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports drift AUROC 0.94, a metric for drift."
+  },
+  {
+   "source": "exposure",
+   "relation": "measured_by",
+   "target": "FPR",
+   "quote": "exposure AUROC is 0.992 at the 1% trace-FPR preset with 96% session recall and 0.7% FPR",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports exposure FPR 0.7%, a metric for exposure."
+  },
+  {
+   "source": "drift",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "drift AUROC is 0.94 with 70.8% recall",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports drift recall 70.8%, a metric for drift."
+  },
+  {
+   "source": "exposure",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "exposure AUROC is 0.992 at the 1% trace-FPR preset with 96% session recall and 0.7% FPR",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports exposure session recall 96%, a metric for exposure."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

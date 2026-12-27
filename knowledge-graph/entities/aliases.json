@@ -63846,6 +63846,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "wolf-defender-agent-trace-small": {
+   "name": "wolf-defender-agent-trace-small",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "markov-filter": {
+   "name": "Markov filter",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcptox": {
+   "name": "MCPTox",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "supervisor-placement-logs": {
+   "name": "Supervisor Placement logs",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibrate_deployment.py": {
+   "name": "calibrate_deployment.py",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gemma-4": {
+   "name": "Gemma 4",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-step-streaming-monitors": {
+   "name": "Per-step streaming monitors",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-trace": {
+   "name": "Agent Trace",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "in-session-drift": {
+   "name": "in-session drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "no-injection-drift": {
+   "name": "no-injection drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-class": {
+   "name": "silent class",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -98671,6 +98737,56 @@
    "string": 0.833,
    "cosine": 0.923,
    "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Gemma 4",
+   "b": "Gemma-3",
+   "b_id": "gemma-3",
+   "string": 0.857,
+   "cosine": 0.877,
+   "note": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Agent Trace",
+   "b": "MET traces",
+   "b_id": "met-traces",
+   "string": 0.8,
+   "cosine": 0.719,
+   "note": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "in-session drift",
+   "b": "within-session drift",
+   "b_id": "within-session-drift",
+   "string": 0.889,
+   "cosine": 0.916,
+   "note": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "no-injection drift",
+   "b": "correction drift",
+   "b_id": "correction-drift",
+   "string": 0.765,
+   "cosine": 0.712,
+   "note": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "silent class",
+   "b": "transient classes",
+   "b_id": "transient-classes",
+   "string": 0.786,
+   "cosine": 0.741,
+   "note": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
