@@ -65162,6 +65162,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "confidential": {
+   "name": "confidential",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-bound": {
+   "name": "context-bound",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authorized": {
+   "name": "authorized",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confused-deputy-problem": {
+   "name": "confused-deputy problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hidden-model-state": {
+   "name": "hidden model state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bearer-capability": {
+   "name": "bearer capability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rejected-handle": {
+   "name": "rejected handle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-model-substitution": {
+   "name": "cross-model substitution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -100877,6 +100925,56 @@
    "string": 0.839,
    "cosine": 0.797,
    "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "confidential",
+   "b": "confidence signal",
+   "b_id": "confidence-signal",
+   "string": 0.759,
+   "cosine": 0.64,
+   "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context-bound",
+   "b": "Context ribbons",
+   "b_id": "context-ribbons",
+   "string": 0.815,
+   "cosine": 0.724,
+   "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "confused-deputy problem",
+   "b": "confused deputy",
+   "b_id": "confused-deputy",
+   "string": 0.789,
+   "cosine": 0.899,
+   "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bearer capability",
+   "b": "true capability",
+   "b_id": "true-capability",
+   "string": 0.75,
+   "cosine": 0.733,
+   "note": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cross-model substitution",
+   "b": "cross-model isolation",
+   "b_id": "cross-model-isolation",
+   "string": 0.756,
+   "cosine": 0.776,
+   "note": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,22 @@
+{
+ "note": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 856,
+ "completion_tokens": 243,
+ "reasoning_tokens": 191,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.6,
+ "completion_tokens_all": 243,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "bearer capability",
+   "relation": "contrasts_with",
+   "target": "rejected handle",
+   "verdict": "co_mention",
+   "reason": "Quote describes turning one into the other, not contrasting them."
+  }
+ ]
+}

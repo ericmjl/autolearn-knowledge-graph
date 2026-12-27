@@ -1,0 +1,89 @@
+{
+ "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "93af203363a77049",
+ "extracted_at": "2026-12-27T17:19:45-05:00",
+ "prompt_tokens": 1593,
+ "completion_tokens": 3477,
+ "reasoning_tokens": 2975,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.7,
+ "completion_tokens_all": 3477,
+ "entities": [
+  {
+   "name": "encrypted reasoning blocks",
+   "type": "Concept",
+   "quote": "encrypted reasoning blocks returned by proprietary LLM APIs could be replayed outside the session"
+  },
+  {
+   "name": "confidential",
+   "type": "Concept",
+   "quote": "confidential is not the same as context-bound"
+  },
+  {
+   "name": "context-bound",
+   "type": "Concept",
+   "quote": "confidential is not the same as context-bound, and context-bound is not the same as authorized"
+  },
+  {
+   "name": "authorized",
+   "type": "Concept",
+   "quote": "context-bound is not the same as authorized"
+  },
+  {
+   "name": "confused-deputy problem",
+   "type": "Concept",
+   "quote": "Client-carried state is a confused-deputy problem."
+  },
+  {
+   "name": "prompt injection",
+   "type": "Concept",
+   "quote": "Opaque blocks can carry invisible prompt injection."
+  },
+  {
+   "name": "hidden model state",
+   "type": "Concept",
+   "quote": "Hidden model state is untrusted input."
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "The article draws on the preprint, OpenAI documentation, and Anthropic documentation"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "The article draws on the preprint, OpenAI documentation, and Anthropic documentation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "confidential",
+   "relation": "contrasts_with",
+   "target": "context-bound",
+   "quote": "confidential is not the same as context-bound",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets confidential against context-bound as not the same."
+  },
+  {
+   "source": "context-bound",
+   "relation": "contrasts_with",
+   "target": "authorized",
+   "quote": "context-bound is not the same as authorized",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets context-bound against authorized as not the same."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

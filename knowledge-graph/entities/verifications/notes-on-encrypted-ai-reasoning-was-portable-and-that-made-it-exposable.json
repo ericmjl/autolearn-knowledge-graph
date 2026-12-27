@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 872,
+ "completion_tokens": 210,
+ "reasoning_tokens": 122,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.0,
+ "completion_tokens_all": 210,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "confidential",
+   "relation": "contrasts_with",
+   "target": "context-bound",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets confidential against context-bound as not the same."
+  },
+  {
+   "id": 1,
+   "source": "context-bound",
+   "relation": "contrasts_with",
+   "target": "authorized",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets context-bound against authorized as not the same."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "note": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f4c3485b819afcc3",
+ "extracted_at": "2026-12-27T17:19:21-05:00",
+ "prompt_tokens": 1409,
+ "completion_tokens": 2771,
+ "reasoning_tokens": 2320,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.9,
+ "completion_tokens_all": 2771,
+ "entities": [
+  {
+   "name": "confused deputy",
+   "type": "Concept",
+   "quote": "The source names the failure mode as a confused deputy: a legitimate component uses its authority on an object whose provenance and permitted destination were never bound tightly enough"
+  },
+  {
+   "name": "bearer capability",
+   "type": "Concept",
+   "quote": "A provider can turn a replayed encrypted reasoning block from a bearer capability into a rejected handle"
+  },
+  {
+   "name": "rejected handle",
+   "type": "Concept",
+   "quote": "A provider can turn a replayed encrypted reasoning block from a bearer capability into a rejected handle"
+  },
+  {
+   "name": "cross-model substitution",
+   "type": "Concept",
+   "quote": "with separate keys, short lifetimes, and default refusal of cross-model substitution"
+  },
+  {
+   "name": "trusted state",
+   "type": "Concept",
+   "quote": "That attack works because a replayable block gets treated as trusted state"
+  }
+ ],
+ "relations": [],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "replayable reasoning block",
+    "type": "Concept",
+    "quote": "A provider can turn a replayed encrypted reasoning block from a bearer capability into a rejected handle by binding the envelope to the specific tenant"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "replayable reasoning block",
+    "relation": "uses",
+    "target": "trusted state",
+    "quote": "That attack works because a replayable block gets treated as trusted state"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "bearer capability",
+   "relation": "contrasts_with",
+   "target": "rejected handle",
+   "quote": "A provider can turn a replayed encrypted reasoning block from a bearer capability into a rejected handle",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote describes turning one into the other, not contrasting them."
+  }
+ ]
+}

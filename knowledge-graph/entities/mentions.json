@@ -43098,7 +43098,7 @@
   "type": "Concept",
   "quote": "The mechanism is the quarantine registry: without a recorded reason, owner, and approval, the queue is a list with no memory.",
   "id": "quarantine-registry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
@@ -43116,7 +43116,7 @@
   "type": "Concept",
   "quote": "A flaky test re-enters the blocking suite through named human approval and a boring stability check, not through green reruns.",
   "id": "green-reruns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
@@ -43134,7 +43134,7 @@
   "type": "Metric",
   "quote": "Track mean time in quarantine by team, since it surfaces services with real instability",
   "id": "mean-time-in-quarantine",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
@@ -43143,7 +43143,7 @@
   "type": "Method",
   "quote": "The fix is at least one full-suite non-blocking dry run before the test earns blocking status again",
   "id": "full-suite-non-blocking-dry-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
@@ -43152,7 +43152,7 @@
   "type": "Concept",
   "quote": "A test passing ten times in the quarantine job is not evidence",
   "id": "quarantine-job",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
@@ -43161,7 +43161,7 @@
   "type": "Concept",
   "quote": "the minimum viable gate requires three parts",
   "id": "minimum-viable-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
@@ -43170,7 +43170,7 @@
   "type": "Concept",
   "quote": "the same principle behind canary deployments",
   "id": "canary-deployments",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
@@ -43179,7 +43179,7 @@
   "type": "Concept",
   "quote": "a stability window of N consecutive passes over M days",
   "id": "stability-window",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
@@ -43188,7 +43188,7 @@
   "type": "Concept",
   "quote": "a CI enforcement check that blocks promotion while the approval stays missing",
   "id": "ci-enforcement-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
@@ -71142,6 +71142,87 @@
   "type": "Dataset",
   "quote": "Terminal-Bench uses hidden tests on the resulting environment",
   "id": "terminal-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+  "kind": "source-note",
+  "surface": "encrypted reasoning blocks",
+  "type": "Concept",
+  "quote": "encrypted reasoning blocks returned by proprietary LLM APIs could be replayed outside the session",
+  "id": "encrypted-reasoning-blocks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+  "kind": "source-note",
+  "surface": "confidential",
+  "type": "Concept",
+  "quote": "confidential is not the same as context-bound",
+  "id": "confidential",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+  "kind": "source-note",
+  "surface": "context-bound",
+  "type": "Concept",
+  "quote": "confidential is not the same as context-bound, and context-bound is not the same as authorized",
+  "id": "context-bound",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+  "kind": "source-note",
+  "surface": "authorized",
+  "type": "Concept",
+  "quote": "context-bound is not the same as authorized",
+  "id": "authorized",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+  "kind": "source-note",
+  "surface": "confused-deputy problem",
+  "type": "Concept",
+  "quote": "Client-carried state is a confused-deputy problem.",
+  "id": "confused-deputy-problem",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+  "kind": "source-note",
+  "surface": "prompt injection",
+  "type": "Concept",
+  "quote": "Opaque blocks can carry invisible prompt injection.",
+  "id": "prompt-injection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+  "kind": "source-note",
+  "surface": "hidden model state",
+  "type": "Concept",
+  "quote": "Hidden model state is untrusted input.",
+  "id": "hidden-model-state",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "The article draws on the preprint, OpenAI documentation, and Anthropic documentation",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "The article draws on the preprint, OpenAI documentation, and Anthropic documentation",
+  "id": "anthropic",
   "how": "alias"
  },
  {
@@ -106845,7 +106926,7 @@
   "type": "Concept",
   "quote": "The article argues that quarantine queues without promotion rules leak",
   "id": "quarantine-queues",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
@@ -106854,7 +106935,7 @@
   "type": "Concept",
   "quote": "quarantine queues without promotion rules leak",
   "id": "promotion-rules",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
@@ -106872,7 +106953,7 @@
   "type": "Tool",
   "quote": "a promotion gate with a YAML registry",
   "id": "yaml-registry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
@@ -106899,7 +106980,7 @@
   "type": "Concept",
   "quote": "a human approval step tied to a named owner",
   "id": "human-approval-step",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
@@ -106944,7 +107025,7 @@
   "type": "Concept",
   "quote": "A significant fraction of quarantined tests are stable tests exposing real intermittent infrastructure issues",
   "id": "quarantined-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-query-adaptive-hybrid-search",
@@ -142035,6 +142116,51 @@
   "type": "Organization",
   "quote": "all three providers (Anthropic, OpenAI, Google) shipped mitigations before publication",
   "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+  "kind": "evergreen",
+  "surface": "confused deputy",
+  "type": "Concept",
+  "quote": "The source names the failure mode as a confused deputy: a legitimate component uses its authority on an object whose provenance and permitted destination were never bound tightly enough",
+  "id": "confused-deputy",
+  "how": "alias"
+ },
+ {
+  "note": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+  "kind": "evergreen",
+  "surface": "bearer capability",
+  "type": "Concept",
+  "quote": "A provider can turn a replayed encrypted reasoning block from a bearer capability into a rejected handle",
+  "id": "bearer-capability",
+  "how": "new"
+ },
+ {
+  "note": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+  "kind": "evergreen",
+  "surface": "rejected handle",
+  "type": "Concept",
+  "quote": "A provider can turn a replayed encrypted reasoning block from a bearer capability into a rejected handle",
+  "id": "rejected-handle",
+  "how": "new"
+ },
+ {
+  "note": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+  "kind": "evergreen",
+  "surface": "cross-model substitution",
+  "type": "Concept",
+  "quote": "with separate keys, short lifetimes, and default refusal of cross-model substitution",
+  "id": "cross-model-substitution",
+  "how": "new"
+ },
+ {
+  "note": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+  "kind": "evergreen",
+  "surface": "trusted state",
+  "type": "Concept",
+  "quote": "That attack works because a replayable block gets treated as trusted state",
+  "id": "trusted-state",
   "how": "alias"
  },
  {
