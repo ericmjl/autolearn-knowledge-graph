@@ -63756,6 +63756,96 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "multi-agent-simulation": {
+   "name": "multi-agent simulation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "variance-pilot": {
+   "name": "variance pilot",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "within-run-turns": {
+   "name": "within-run turns",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-runs": {
+   "name": "independent runs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seed-policy": {
+   "name": "seed policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-run-outcome-summary": {
+   "name": "per-run outcome summary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sample-standard-deviation": {
+   "name": "sample standard deviation",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bimodality": {
+   "name": "bimodality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-agent-llm-experiments": {
+   "name": "Multi-Agent LLM Experiments",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "replication-budget": {
+   "name": "Replication budget",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sem": {
+   "name": "SEM",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "run-count": {
+   "name": "Run count",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "turn-count": {
+   "name": "turn count",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "replicability": {
+   "name": "replicability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reproducibility-levels": {
+   "name": "Reproducibility levels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -98511,6 +98601,76 @@
    "string": 0.774,
    "cosine": 0.805,
    "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-agent simulation",
+   "b": "multi-agent coordination",
+   "b_id": "multi-agent-coordination",
+   "string": 0.783,
+   "cosine": 0.838,
+   "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "independent runs",
+   "b": "independent agents",
+   "b_id": "independent-agents",
+   "string": 0.846,
+   "cosine": 0.764,
+   "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "seed policy",
+   "b": "learned policy",
+   "b_id": "learned-policy",
+   "string": 0.8,
+   "cosine": 0.698,
+   "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sample standard deviation",
+   "b": "Standard deviation",
+   "b_id": "standard-deviation",
+   "string": 0.837,
+   "cosine": 0.933,
+   "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SEM",
+   "b": "EM",
+   "b_id": "em",
+   "string": 0.8,
+   "cosine": 0.729,
+   "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "replicability",
+   "b": "reliability tail",
+   "b_id": "reliability-tail",
+   "string": 0.759,
+   "cosine": 0.707,
+   "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Reproducibility levels",
+   "b": "reproducibility",
+   "b_id": "reproducibility",
+   "string": 0.833,
+   "cosine": 0.923,
+   "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

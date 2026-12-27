@@ -1,0 +1,38 @@
+{
+ "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 935,
+ "completion_tokens": 438,
+ "reasoning_tokens": 309,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.9,
+ "completion_tokens_all": 438,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "multi-agent simulation",
+   "relation": "uses",
+   "target": "variance pilot",
+   "verdict": "supported",
+   "reason": "Run count is sized from a variance pilot, so the simulation uses it."
+  },
+  {
+   "id": 1,
+   "source": "independent runs",
+   "relation": "contrasts_with",
+   "target": "within-run turns",
+   "verdict": "supported",
+   "reason": "Independent runs are set against within-run turns as the stabilizing alternative."
+  },
+  {
+   "id": 2,
+   "source": "swarm",
+   "relation": "measured_by",
+   "target": "pass-rate",
+   "verdict": "supported",
+   "reason": "Pass-rate is named as the honest metric for the swarm."
+  }
+ ]
+}

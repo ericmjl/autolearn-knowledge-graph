@@ -6435,6 +6435,96 @@
   "how": "alias"
  },
  {
+  "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+  "kind": "evergreen",
+  "surface": "multi-agent simulation",
+  "type": "Concept",
+  "quote": "A multi-agent simulation publishes a distribution, and the run count is sized from a variance pilot, not chosen by gut.",
+  "id": "multi-agent-simulation",
+  "how": "new"
+ },
+ {
+  "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+  "kind": "evergreen",
+  "surface": "variance pilot",
+  "type": "Method",
+  "quote": "A multi-agent simulation publishes a distribution, and the run count is sized from a variance pilot, not chosen by gut.",
+  "id": "variance-pilot",
+  "how": "new"
+ },
+ {
+  "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+  "kind": "evergreen",
+  "surface": "within-run turns",
+  "type": "Concept",
+  "quote": "within-run turns cannot average out variance and only independent runs stabilize the outcome",
+  "id": "within-run-turns",
+  "how": "new"
+ },
+ {
+  "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+  "kind": "evergreen",
+  "surface": "independent runs",
+  "type": "Concept",
+  "quote": "within-run turns cannot average out variance and only independent runs stabilize the outcome",
+  "id": "independent-runs",
+  "how": "new"
+ },
+ {
+  "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+  "kind": "evergreen",
+  "surface": "swarm",
+  "type": "Concept",
+  "quote": "Pass-rate over many seeded runs is the honest metric for a swarm in the simulation note",
+  "id": "swarm",
+  "how": "alias"
+ },
+ {
+  "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+  "kind": "evergreen",
+  "surface": "pass-rate",
+  "type": "Metric",
+  "quote": "Pass-rate over many seeded runs is the honest metric for a swarm in the simulation note",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+  "kind": "evergreen",
+  "surface": "seed policy",
+  "type": "Concept",
+  "quote": "The seed policy is part of the result",
+  "id": "seed-policy",
+  "how": "new"
+ },
+ {
+  "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+  "kind": "evergreen",
+  "surface": "per-run outcome summary",
+  "type": "Concept",
+  "quote": "alongside the per-run outcome summary (mean, standard deviation, minimum, maximum)",
+  "id": "per-run-outcome-summary",
+  "how": "new"
+ },
+ {
+  "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+  "kind": "evergreen",
+  "surface": "sample standard deviation",
+  "type": "Metric",
+  "quote": "compute the sample standard deviation, and price the confirmatory experiment with R = (1.96 * sigma / w)^2",
+  "id": "sample-standard-deviation",
+  "how": "new"
+ },
+ {
+  "note": "a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation",
+  "kind": "evergreen",
+  "surface": "bimodality",
+  "type": "Concept",
+  "quote": "Bimodality and heavy tails need stating",
+  "id": "bimodality",
+  "how": "new"
+ },
+ {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
   "kind": "evergreen",
   "surface": "vendor refresh",
@@ -28023,7 +28113,7 @@
   "type": "Concept",
   "quote": "Judge qualification fails when it measures agreement alone",
   "id": "qualification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
@@ -28032,7 +28122,7 @@
   "type": "Concept",
   "quote": "With zero false approvals observed in 20 unacceptable cases",
   "id": "false-approvals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
@@ -28041,7 +28131,7 @@
   "type": "Metric",
   "quote": "qualification measures conditional false approvals",
   "id": "conditional-false-approvals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
@@ -28050,7 +28140,7 @@
   "type": "Metric",
   "quote": "abstention coverage, each against a frozen",
   "id": "abstention-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
@@ -28068,7 +28158,7 @@
   "type": "Concept",
   "quote": "The zero-error bound shows what counts as evidence.",
   "id": "zero-error-bound",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
@@ -28077,7 +28167,7 @@
   "type": "Dataset",
   "quote": "a synthetic 1,000-draft set makes the error visible",
   "id": "synthetic-1-000-draft-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
@@ -28086,7 +28176,7 @@
   "type": "Concept",
   "quote": "the human-review capacity model belongs in the qualification record rather than in the dashboard",
   "id": "human-review-capacity-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
@@ -28095,7 +28185,7 @@
   "type": "Concept",
   "quote": "the human-review capacity model belongs in the qualification record rather than in the dashboard",
   "id": "qualification-record",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
@@ -28104,7 +28194,7 @@
   "type": "Concept",
   "quote": "the denominator is unacceptable cases, never total drafts",
   "id": "unacceptable-cases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-success-needs-a-witness-the-agent-cannot-author",
@@ -92076,7 +92166,7 @@
   "type": "Metric",
   "quote": "The source argues that an LLM judge's headline agreement rate answers the wrong operational question",
   "id": "agreement-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
@@ -92103,7 +92193,7 @@
   "type": "Metric",
   "quote": "The conditional rate (false approvals given unacceptable), the contamination rate (unacceptable given pass, 20/950 = 2.11%) are different questions",
   "id": "contamination-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
@@ -92130,7 +92220,7 @@
   "type": "Metric",
   "quote": "With zero observed false approvals in 20 unacceptable cases, the exact one-sided 95% upper confidence limit is ~13.91%",
   "id": "confidence-limit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
@@ -92139,7 +92229,7 @@
   "type": "Method",
   "quote": "The author walks through a synthetic example (950 of 1000 drafts acceptable, 20/50 unacceptable false approvals, 2.11% unacceptable share of passes, 98% decision coverage), shows that a high agreement score coexists with 40% false approvals, and lays out coverage, sampling, and confidence-bound requirements before a release decision.",
   "id": "synthetic-example",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-judge-groundedness-evaluation-calibration-protocol",
@@ -107080,6 +107170,105 @@
   "quote": "beats Adaptive-k by +8.0 points in accuracy",
   "id": "accuracy",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+  "kind": "source-note",
+  "surface": "Reproducibility",
+  "type": "Concept",
+  "quote": "reproducibility in multi-agent LLM experiments must be engineered as a property of the experimental system",
+  "id": "reproducibility",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+  "kind": "source-note",
+  "surface": "Multi-Agent LLM Experiments",
+  "type": "Concept",
+  "quote": "Notes on: Reproducibility Challenges in Multi-Agent LLM Experiments: The Key Ideas",
+  "id": "multi-agent-llm-experiments",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+  "kind": "source-note",
+  "surface": "Variance pilot",
+  "type": "Method",
+  "quote": "Variance pilot before confirmatory runs.",
+  "id": "variance-pilot",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+  "kind": "source-note",
+  "surface": "Replication budget",
+  "type": "Concept",
+  "quote": "Run count, not turn count, is the replication budget.",
+  "id": "replication-budget",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+  "kind": "source-note",
+  "surface": "Standard deviation",
+  "type": "Metric",
+  "quote": "compute the sample standard deviation",
+  "id": "standard-deviation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+  "kind": "source-note",
+  "surface": "SEM",
+  "type": "Metric",
+  "quote": "SEM = sigma/sqrt(R), and R = (1.96*sigma/w)^2 for target half-width w",
+  "id": "sem",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+  "kind": "source-note",
+  "surface": "Run count",
+  "type": "Metric",
+  "quote": "Run count, not turn count, is the replication budget.",
+  "id": "run-count",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+  "kind": "source-note",
+  "surface": "turn count",
+  "type": "Concept",
+  "quote": "Run count, not turn count, is the replication budget.",
+  "id": "turn-count",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+  "kind": "source-note",
+  "surface": "repeatability",
+  "type": "Concept",
+  "quote": "Repeatability, reproducibility, and replicability are three bars on one ladder",
+  "id": "repeatability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+  "kind": "source-note",
+  "surface": "replicability",
+  "type": "Concept",
+  "quote": "Repeatability, reproducibility, and replicability are three bars on one ladder",
+  "id": "replicability",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+  "kind": "source-note",
+  "surface": "Reproducibility levels",
+  "type": "Concept",
+  "quote": "Reproducibility levels form a ladder with different evidentiary claims.",
+  "id": "reproducibility-levels",
+  "how": "new"
  },
  {
   "note": "notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning",

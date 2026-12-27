@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 996,
+ "completion_tokens": 854,
+ "reasoning_tokens": 643,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.7,
+ "completion_tokens_all": 854,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Reproducibility",
+   "relation": "part_of",
+   "target": "Multi-Agent LLM Experiments",
+   "verdict": "co_mention",
+   "reason": "Mentions reproducibility in multi-agent LLM experiments; no part_of assertion."
+  },
+  {
+   "id": 1,
+   "source": "Replication budget",
+   "relation": "depends_on",
+   "target": "Variance pilot",
+   "verdict": "supported",
+   "reason": "Replication budget is sized from a variance pilot."
+  },
+  {
+   "id": 2,
+   "source": "Run count",
+   "relation": "contrasts_with",
+   "target": "turn count",
+   "verdict": "supported",
+   "reason": "Run count is set against turn count as the replication budget."
+  },
+  {
+   "id": 3,
+   "source": "repeatability",
+   "relation": "contrasts_with",
+   "target": "replicability",
+   "verdict": "co_mention",
+   "reason": "Repeatability and replicability are listed together on one ladder, not contrasted."
+  },
+  {
+   "id": 4,
+   "source": "Reproducibility levels",
+   "relation": "part_of",
+   "target": "Reproducibility",
+   "verdict": "supported",
+   "reason": "Reproducibility levels form a ladder, indicating levels of reproducibility."
+  }
+ ]
+}

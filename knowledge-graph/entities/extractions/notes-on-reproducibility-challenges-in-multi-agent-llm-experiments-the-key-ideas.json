@@ -1,0 +1,124 @@
+{
+ "note": "notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5a39a1efdacf82a6",
+ "extracted_at": "2026-12-27T03:20:53-05:00",
+ "prompt_tokens": 1829,
+ "completion_tokens": 6414,
+ "reasoning_tokens": 5614,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 127.4,
+ "completion_tokens_all": 6414,
+ "entities": [
+  {
+   "name": "Reproducibility",
+   "type": "Concept",
+   "quote": "reproducibility in multi-agent LLM experiments must be engineered as a property of the experimental system"
+  },
+  {
+   "name": "Multi-Agent LLM Experiments",
+   "type": "Concept",
+   "quote": "Notes on: Reproducibility Challenges in Multi-Agent LLM Experiments: The Key Ideas"
+  },
+  {
+   "name": "Variance pilot",
+   "type": "Method",
+   "quote": "Variance pilot before confirmatory runs."
+  },
+  {
+   "name": "Replication budget",
+   "type": "Concept",
+   "quote": "Run count, not turn count, is the replication budget."
+  },
+  {
+   "name": "Standard deviation",
+   "type": "Metric",
+   "quote": "compute the sample standard deviation"
+  },
+  {
+   "name": "SEM",
+   "type": "Metric",
+   "quote": "SEM = sigma/sqrt(R), and R = (1.96*sigma/w)^2 for target half-width w"
+  },
+  {
+   "name": "Run count",
+   "type": "Metric",
+   "quote": "Run count, not turn count, is the replication budget."
+  },
+  {
+   "name": "turn count",
+   "type": "Concept",
+   "quote": "Run count, not turn count, is the replication budget."
+  },
+  {
+   "name": "repeatability",
+   "type": "Concept",
+   "quote": "Repeatability, reproducibility, and replicability are three bars on one ladder"
+  },
+  {
+   "name": "replicability",
+   "type": "Concept",
+   "quote": "Repeatability, reproducibility, and replicability are three bars on one ladder"
+  },
+  {
+   "name": "Reproducibility levels",
+   "type": "Concept",
+   "quote": "Reproducibility levels form a ladder with different evidentiary claims."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Replication budget",
+   "relation": "depends_on",
+   "target": "Variance pilot",
+   "quote": "The replication budget is sized from a variance pilot of about five cheap runs",
+   "verifier": "supported",
+   "verifier_reason": "Replication budget is sized from a variance pilot."
+  },
+  {
+   "source": "Run count",
+   "relation": "contrasts_with",
+   "target": "turn count",
+   "quote": "Run count, not turn count, is the replication budget.",
+   "verifier": "supported",
+   "verifier_reason": "Run count is set against turn count as the replication budget."
+  },
+  {
+   "source": "Reproducibility levels",
+   "relation": "part_of",
+   "target": "Reproducibility",
+   "quote": "Reproducibility levels form a ladder with different evidentiary claims.",
+   "verifier": "supported",
+   "verifier_reason": "Reproducibility levels form a ladder, indicating levels of reproducibility."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Reproducibility",
+   "relation": "part_of",
+   "target": "Multi-Agent LLM Experiments",
+   "quote": "reproducibility in multi-agent LLM experiments must be engineered as a property of the experimental system",
+   "verifier": "co_mention",
+   "verifier_reason": "Mentions reproducibility in multi-agent LLM experiments; no part_of assertion."
+  },
+  {
+   "source": "repeatability",
+   "relation": "contrasts_with",
+   "target": "replicability",
+   "quote": "Repeatability, reproducibility, and replicability are three bars on one ladder",
+   "verifier": "co_mention",
+   "verifier_reason": "Repeatability and replicability are listed together on one ladder, not contrasted."
+  }
+ ]
+}
