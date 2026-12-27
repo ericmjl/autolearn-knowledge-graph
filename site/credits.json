@@ -1980,6 +1980,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "gemini-mid-conversation-instructions-cache-intact-no-fee": {
+  "title": "Gemini mid-conversation instructions: cache intact, no fee",
+  "url": "https://www.samcodeman.com/writing/gemini-mid-conversation-instructions-keep-prompt-cache",
+  "authors": "Samir Sengupta",
+  "publication": "Samir Sengupta",
+  "date": "2026-12-08"
+ },
  "genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it": {
   "title": "GenAI Drift Monitoring: Why Your Model's Behavior Changes Even When You Don't Touch It",
   "url": "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
