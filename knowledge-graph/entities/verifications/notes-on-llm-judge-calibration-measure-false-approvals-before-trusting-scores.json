@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1313,
+ "completion_tokens": 1831,
+ "reasoning_tokens": 1482,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.0,
+ "completion_tokens_all": 1831,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "agreement rate",
+   "verdict": "co_mention",
+   "reason": "Mentions judge and agreement rate, but argues it is the wrong question, not that it measures the judge."
+  },
+  {
+   "id": 1,
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "false approvals",
+   "verdict": "supported",
+   "reason": "Says qualification must measure what the judge does with unacceptable outputs, including false approvals."
+  },
+  {
+   "id": 2,
+   "source": "false approvals",
+   "relation": "contrasts_with",
+   "target": "contamination rate",
+   "verdict": "supported",
+   "reason": "Explicitly contrasts false approvals and contamination rate as different questions."
+  },
+  {
+   "id": 3,
+   "source": "false approvals",
+   "relation": "measured_by",
+   "target": "confidence limit",
+   "verdict": "co_mention",
+   "reason": "Gives a confidence limit for false approvals, but does not say false approvals are measured by it."
+  },
+  {
+   "id": 4,
+   "source": "abstention",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "supported",
+   "reason": "Says qualification must measure abstention coverage."
+  },
+  {
+   "id": 5,
+   "source": "agreement score",
+   "relation": "contrasts_with",
+   "target": "false approvals",
+   "verdict": "co_mention",
+   "reason": "Says high agreement coexists with false approvals, not that they contrast."
+  },
+  {
+   "id": 6,
+   "source": "synthetic example",
+   "relation": "measured_by",
+   "target": "coverage",
+   "verdict": "supported",
+   "reason": "Synthetic example includes 98% decision coverage and coverage requirements."
+  },
+  {
+   "id": 7,
+   "source": "synthetic example",
+   "relation": "measured_by",
+   "target": "false approvals",
+   "verdict": "supported",
+   "reason": "Synthetic example explicitly includes 20/50 unacceptable false approvals and 40% false approvals."
+  }
+ ]
+}

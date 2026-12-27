@@ -63678,6 +63678,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "qualification": {
+   "name": "qualification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-approvals": {
+   "name": "false approvals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conditional-false-approvals": {
+   "name": "conditional false approvals",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstention-coverage": {
+   "name": "abstention coverage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zero-error-bound": {
+   "name": "zero-error bound",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-1-000-draft-set": {
+   "name": "synthetic 1,000-draft set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-review-capacity-model": {
+   "name": "human-review capacity model",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qualification-record": {
+   "name": "qualification record",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unacceptable-cases": {
+   "name": "unacceptable cases",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agreement-rate": {
+   "name": "agreement rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contamination-rate": {
+   "name": "contamination rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confidence-limit": {
+   "name": "confidence limit",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-example": {
+   "name": "synthetic example",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -98383,6 +98461,56 @@
    "string": 0.824,
    "cosine": 0.785,
    "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "synthetic 1,000-draft set",
+   "b": "synthetic dataset",
+   "b_id": "synthetic-dataset",
+   "string": 0.762,
+   "cosine": 0.728,
+   "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "qualification record",
+   "b": "qualification",
+   "b_id": "qualification",
+   "string": 0.788,
+   "cosine": 0.92,
+   "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "unacceptable cases",
+   "b": "unstable cases",
+   "b_id": "unstable-cases",
+   "string": 0.8,
+   "cosine": 0.816,
+   "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agreement rate",
+   "b": "disagreement rate",
+   "b_id": "disagreement-rate",
+   "string": 0.903,
+   "cosine": 0.833,
+   "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "synthetic example",
+   "b": "synthetic items",
+   "b_id": "synthetic-items",
+   "string": 0.774,
+   "cosine": 0.805,
+   "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

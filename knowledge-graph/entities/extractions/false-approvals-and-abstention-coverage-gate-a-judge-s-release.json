@@ -1,0 +1,119 @@
+{
+ "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "131c6f0e646ab482",
+ "extracted_at": "2026-12-27T02:16:57-05:00",
+ "prompt_tokens": 1596,
+ "completion_tokens": 3913,
+ "reasoning_tokens": 3153,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 93.1,
+ "completion_tokens_all": 3913,
+ "entities": [
+  {
+   "name": "qualification",
+   "type": "Concept",
+   "quote": "Judge qualification fails when it measures agreement alone"
+  },
+  {
+   "name": "false approvals",
+   "type": "Concept",
+   "quote": "With zero false approvals observed in 20 unacceptable cases"
+  },
+  {
+   "name": "conditional false approvals",
+   "type": "Metric",
+   "quote": "qualification measures conditional false approvals"
+  },
+  {
+   "name": "abstention coverage",
+   "type": "Metric",
+   "quote": "abstention coverage, each against a frozen"
+  },
+  {
+   "name": "contamination",
+   "type": "Metric",
+   "quote": "The same table gives the contamination rate"
+  },
+  {
+   "name": "zero-error bound",
+   "type": "Concept",
+   "quote": "The zero-error bound shows what counts as evidence."
+  },
+  {
+   "name": "synthetic 1,000-draft set",
+   "type": "Dataset",
+   "quote": "a synthetic 1,000-draft set makes the error visible"
+  },
+  {
+   "name": "human-review capacity model",
+   "type": "Concept",
+   "quote": "the human-review capacity model belongs in the qualification record rather than in the dashboard"
+  },
+  {
+   "name": "qualification record",
+   "type": "Concept",
+   "quote": "the human-review capacity model belongs in the qualification record rather than in the dashboard"
+  },
+  {
+   "name": "unacceptable cases",
+   "type": "Concept",
+   "quote": "the denominator is unacceptable cases, never total drafts"
+  }
+ ],
+ "relations": [
+  {
+   "source": "qualification",
+   "relation": "measured_by",
+   "target": "conditional false approvals",
+   "quote": "Start qualification with the criterion fixed and the evidence frozen, report conditional false approvals, contamination, and abstention coverage as separate numbers",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to report conditional false approvals as separate numbers."
+  },
+  {
+   "source": "qualification",
+   "relation": "measured_by",
+   "target": "abstention coverage",
+   "quote": "Start qualification with the criterion fixed and the evidence frozen, report conditional false approvals, contamination, and abstention coverage as separate numbers",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to report abstention coverage as a separate number."
+  },
+  {
+   "source": "qualification",
+   "relation": "measured_by",
+   "target": "contamination",
+   "quote": "Start qualification with the criterion fixed and the evidence frozen, report conditional false approvals, contamination, and abstention coverage as separate numbers",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to report contamination as a separate number."
+  },
+  {
+   "source": "human-review capacity model",
+   "relation": "part_of",
+   "target": "qualification record",
+   "quote": "the human-review capacity model belongs in the qualification record rather than in the dashboard",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the model belongs in the qualification record."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "zero-error bound",
+   "relation": "depends_on",
+   "target": "unacceptable cases",
+   "quote": "The zero-error bound shows what counts as evidence. With zero false approvals observed in 20 unacceptable cases",
+   "verifier": "co_mention",
+   "verifier_reason": "Unacceptable cases are mentioned as context, not as a dependency."
+  }
+ ]
+}

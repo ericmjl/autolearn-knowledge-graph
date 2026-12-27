@@ -1,0 +1,54 @@
+{
+ "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1028,
+ "completion_tokens": 774,
+ "reasoning_tokens": 582,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.1,
+ "completion_tokens_all": 774,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "qualification",
+   "relation": "measured_by",
+   "target": "conditional false approvals",
+   "verdict": "supported",
+   "reason": "Quote says to report conditional false approvals as separate numbers."
+  },
+  {
+   "id": 1,
+   "source": "qualification",
+   "relation": "measured_by",
+   "target": "abstention coverage",
+   "verdict": "supported",
+   "reason": "Quote says to report abstention coverage as a separate number."
+  },
+  {
+   "id": 2,
+   "source": "qualification",
+   "relation": "measured_by",
+   "target": "contamination",
+   "verdict": "supported",
+   "reason": "Quote says to report contamination as a separate number."
+  },
+  {
+   "id": 3,
+   "source": "zero-error bound",
+   "relation": "depends_on",
+   "target": "unacceptable cases",
+   "verdict": "co_mention",
+   "reason": "Unacceptable cases are mentioned as context, not as a dependency."
+  },
+  {
+   "id": 4,
+   "source": "human-review capacity model",
+   "relation": "part_of",
+   "target": "qualification record",
+   "verdict": "supported",
+   "reason": "Quote says the model belongs in the qualification record."
+  }
+ ]
+}

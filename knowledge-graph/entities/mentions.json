@@ -28017,6 +28017,96 @@
   "how": "alias"
  },
  {
+  "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+  "kind": "evergreen",
+  "surface": "qualification",
+  "type": "Concept",
+  "quote": "Judge qualification fails when it measures agreement alone",
+  "id": "qualification",
+  "how": "new"
+ },
+ {
+  "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+  "kind": "evergreen",
+  "surface": "false approvals",
+  "type": "Concept",
+  "quote": "With zero false approvals observed in 20 unacceptable cases",
+  "id": "false-approvals",
+  "how": "new"
+ },
+ {
+  "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+  "kind": "evergreen",
+  "surface": "conditional false approvals",
+  "type": "Metric",
+  "quote": "qualification measures conditional false approvals",
+  "id": "conditional-false-approvals",
+  "how": "new"
+ },
+ {
+  "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+  "kind": "evergreen",
+  "surface": "abstention coverage",
+  "type": "Metric",
+  "quote": "abstention coverage, each against a frozen",
+  "id": "abstention-coverage",
+  "how": "new"
+ },
+ {
+  "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+  "kind": "evergreen",
+  "surface": "contamination",
+  "type": "Metric",
+  "quote": "The same table gives the contamination rate",
+  "id": "contamination",
+  "how": "alias"
+ },
+ {
+  "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+  "kind": "evergreen",
+  "surface": "zero-error bound",
+  "type": "Concept",
+  "quote": "The zero-error bound shows what counts as evidence.",
+  "id": "zero-error-bound",
+  "how": "new"
+ },
+ {
+  "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+  "kind": "evergreen",
+  "surface": "synthetic 1,000-draft set",
+  "type": "Dataset",
+  "quote": "a synthetic 1,000-draft set makes the error visible",
+  "id": "synthetic-1-000-draft-set",
+  "how": "new"
+ },
+ {
+  "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+  "kind": "evergreen",
+  "surface": "human-review capacity model",
+  "type": "Concept",
+  "quote": "the human-review capacity model belongs in the qualification record rather than in the dashboard",
+  "id": "human-review-capacity-model",
+  "how": "new"
+ },
+ {
+  "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+  "kind": "evergreen",
+  "surface": "qualification record",
+  "type": "Concept",
+  "quote": "the human-review capacity model belongs in the qualification record rather than in the dashboard",
+  "id": "qualification-record",
+  "how": "new"
+ },
+ {
+  "note": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+  "kind": "evergreen",
+  "surface": "unacceptable cases",
+  "type": "Concept",
+  "quote": "the denominator is unacceptable cases, never total drafts",
+  "id": "unacceptable-cases",
+  "how": "new"
+ },
+ {
   "note": "false-success-needs-a-witness-the-agent-cannot-author",
   "kind": "evergreen",
   "surface": "False success",
@@ -51099,7 +51189,7 @@
   "type": "Person",
   "quote": "Notes on: AI evaluation in production: evals as regression tests | Pavel Glukhikh",
   "id": "pavel-glukhikh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
@@ -51135,7 +51225,7 @@
   "type": "Method",
   "quote": "Pairwise regression is the one check worth keeping.",
   "id": "pairwise-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
@@ -51153,7 +51243,7 @@
   "type": "Concept",
   "quote": "Incident thresholds get decided before they are needed.",
   "id": "incident-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
@@ -51180,7 +51270,7 @@
   "type": "Metric",
   "quote": "the pairwise no_regression check (pairwise loss rate <= 0.05 versus main)",
   "id": "pairwise-loss-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
@@ -51189,7 +51279,7 @@
   "type": "Method",
   "quote": "LLM-as-judge stays honest through anchored-rubric grading (not 1-to-10)",
   "id": "anchored-rubric-grading",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
@@ -91969,6 +92059,87 @@
   "quote": "Chrome's guidance recommends expert-labeled data, a fresh holdout, and measuring human-human agreement first.",
   "id": "chrome-s-guidance",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Concept",
+  "quote": "The source argues that an LLM judge's headline agreement rate answers the wrong operational question",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+  "kind": "source-note",
+  "surface": "agreement rate",
+  "type": "Metric",
+  "quote": "The source argues that an LLM judge's headline agreement rate answers the wrong operational question",
+  "id": "agreement-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+  "kind": "source-note",
+  "surface": "agreement score",
+  "type": "Metric",
+  "quote": "shows that a high agreement score coexists with 40% false approvals",
+  "id": "agreement-score",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+  "kind": "source-note",
+  "surface": "false approvals",
+  "type": "Metric",
+  "quote": "shows that a high agreement score coexists with 40% false approvals",
+  "id": "false-approvals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+  "kind": "source-note",
+  "surface": "contamination rate",
+  "type": "Metric",
+  "quote": "The conditional rate (false approvals given unacceptable), the contamination rate (unacceptable given pass, 20/950 = 2.11%) are different questions",
+  "id": "contamination-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+  "kind": "source-note",
+  "surface": "abstention",
+  "type": "Concept",
+  "quote": "The source argues that an LLM judge's headline agreement rate answers the wrong operational question, and that qualification must measure what the judge does with unacceptable outputs: false approvals, contamination of the accepted set, and abstention coverage.",
+  "id": "abstention",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+  "kind": "source-note",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "The author walks through a synthetic example (950 of 1000 drafts acceptable, 20/50 unacceptable false approvals, 2.11% unacceptable share of passes, 98% decision coverage), shows that a high agreement score coexists with 40% false approvals, and lays out coverage, sampling, and confidence-bound requirements before a release decision.",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+  "kind": "source-note",
+  "surface": "confidence limit",
+  "type": "Metric",
+  "quote": "With zero observed false approvals in 20 unacceptable cases, the exact one-sided 95% upper confidence limit is ~13.91%",
+  "id": "confidence-limit",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+  "kind": "source-note",
+  "surface": "synthetic example",
+  "type": "Method",
+  "quote": "The author walks through a synthetic example (950 of 1000 drafts acceptable, 20/50 unacceptable false approvals, 2.11% unacceptable share of passes, 98% decision coverage), shows that a high agreement score coexists with 40% false approvals, and lays out coverage, sampling, and confidence-bound requirements before a release decision.",
+  "id": "synthetic-example",
+  "how": "new"
  },
  {
   "note": "notes-on-llm-judge-groundedness-evaluation-calibration-protocol",
@@ -158001,7 +158172,7 @@
   "type": "Concept",
   "quote": "Weekly calibration, change-triggered surges, and pre-agreed rollback thresholds keep judges honest where a single calendar cadence cannot.",
   "id": "weekly-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
@@ -158010,7 +158181,7 @@
   "type": "Concept",
   "quote": "Weekly calibration, change-triggered surges, and pre-agreed rollback thresholds keep judges honest where a single calendar cadence cannot.",
   "id": "single-calendar-cadence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
@@ -158037,7 +158208,7 @@
   "type": "Concept",
   "quote": "the calibration log showing judge-human agreement over time",
   "id": "calibration-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
@@ -158055,7 +158226,7 @@
   "type": "Metric",
   "quote": "stop trusting a judge whose binary-criterion agreement has fallen below 80%",
   "id": "binary-criterion-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
@@ -158073,7 +158244,7 @@
   "type": "Concept",
   "quote": "followed by a postmortem whose action items always include new golden-set cases",
   "id": "postmortem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
@@ -158082,7 +158253,7 @@
   "type": "Concept",
   "quote": "followed by a postmortem whose action items always include new golden-set cases",
   "id": "golden-set-cases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
