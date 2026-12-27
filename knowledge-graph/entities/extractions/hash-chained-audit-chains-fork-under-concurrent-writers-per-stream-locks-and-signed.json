@@ -1,0 +1,84 @@
+{
+ "note": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ab97346b0b6f9237",
+ "extracted_at": "2026-12-27T05:16:26-05:00",
+ "prompt_tokens": 1440,
+ "completion_tokens": 4050,
+ "reasoning_tokens": 3520,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 114.4,
+ "completion_tokens_all": 4050,
+ "entities": [
+  {
+   "name": "hash-chained audit chain",
+   "type": "Concept",
+   "quote": "Concurrent writers fork a hash-chained audit chain whenever both read the same previous hash"
+  },
+  {
+   "name": "per-stream row lock",
+   "type": "Method",
+   "quote": "A per-stream row lock or a single-writer partition guarantees ordering"
+  },
+  {
+   "name": "global lock",
+   "type": "Method",
+   "quote": "since one global lock serializes all writes"
+  },
+  {
+   "name": "signed hourly checkpoints",
+   "type": "Method",
+   "quote": "signed hourly checkpoints (stream ID, last sequence number, entry count, chain head hash) signed with a key the application cannot export"
+  },
+  {
+   "name": "transparency service",
+   "type": "Tool",
+   "quote": "anchored to an external timestamp or transparency service"
+  },
+  {
+   "name": "canonicalization",
+   "type": "Concept",
+   "quote": "Canonicalization is the other trap"
+  },
+  {
+   "name": "SysLabs",
+   "type": "Organization",
+   "quote": "In the SysLabs source, chain per tenant or per stream rather than globally"
+  },
+  {
+   "name": "chain fork",
+   "type": "Concept",
+   "quote": "the chain fork is the most common implementation bug"
+  }
+ ],
+ "relations": [
+  {
+   "source": "per-stream row lock",
+   "relation": "improves_on",
+   "target": "global lock",
+   "quote": "chain per tenant or per stream rather than globally, since one global lock serializes all writes. A per-stream row lock or a single-writer partition guarantees ordering",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts per-stream lock with global lock that serializes writes; per-stream guarantees ordering."
+  },
+  {
+   "source": "signed hourly checkpoints",
+   "relation": "depends_on",
+   "target": "transparency service",
+   "quote": "signed hourly checkpoints (stream ID, last sequence number, entry count, chain head hash) signed with a key the application cannot export, anchored to an external timestamp or transparency service",
+   "verifier": "supported",
+   "verifier_reason": "Checkpoints are described as anchored to an external timestamp or transparency service, implying reliance."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

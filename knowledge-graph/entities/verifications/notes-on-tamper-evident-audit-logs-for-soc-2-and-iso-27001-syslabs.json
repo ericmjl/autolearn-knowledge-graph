@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 899,
+ "completion_tokens": 323,
+ "reasoning_tokens": 226,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.7,
+ "completion_tokens_all": 323,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Hash chains",
+   "relation": "depends_on",
+   "target": "WORM storage",
+   "verdict": "supported",
+   "reason": "Quote says hash chains do not prevent deletion and WORM storage is required, implying dependence."
+  },
+  {
+   "id": 1,
+   "source": "Fail closed",
+   "relation": "contrasts_with",
+   "target": "Buffer and reconcile",
+   "verdict": "supported",
+   "reason": "Quote sets fail closed and buffer/reconcile as alternatives for different action types."
+  }
+ ]
+}

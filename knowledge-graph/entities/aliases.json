@@ -19835,7 +19835,9 @@
   "merkle-tree": {
    "name": "Merkle tree",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Merkle trees"
+   ],
    "status": "auto"
   },
   "decryption-oracle": {
@@ -63912,6 +63914,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "hash-chained-audit-chain": {
+   "name": "hash-chained audit chain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-stream-row-lock": {
+   "name": "per-stream row lock",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "global-lock": {
+   "name": "global lock",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signed-hourly-checkpoints": {
+   "name": "signed hourly checkpoints",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transparency-service": {
+   "name": "transparency service",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canonicalization": {
+   "name": "canonicalization",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "syslabs": {
+   "name": "SysLabs",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chain-fork": {
+   "name": "chain fork",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tamper-evident-audit-logs": {
+   "name": "Tamper-evident audit logs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hash-chains": {
+   "name": "Hash chains",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "worm-storage": {
+   "name": "WORM storage",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signed-checkpoints": {
+   "name": "Signed checkpoints",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kms": {
+   "name": "KMS",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "buffer-and-reconcile": {
+   "name": "Buffer and reconcile",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aws-cloudtrail": {
+   "name": "AWS CloudTrail",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "soc-2": {
+   "name": "SOC 2",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -98787,6 +98885,56 @@
    "string": 0.786,
    "cosine": 0.741,
    "note": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hash-chained audit chain",
+   "b": "hash-chained audit log",
+   "b_id": "hash-chained-audit-log",
+   "string": 0.826,
+   "cosine": 0.934,
+   "note": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "global lock",
+   "b": "global key",
+   "b_id": "global-key",
+   "string": 0.762,
+   "cosine": 0.837,
+   "note": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "canonicalization",
+   "b": "AST canonicalization",
+   "b_id": "ast-canonicalization",
+   "string": 0.889,
+   "cosine": 0.852,
+   "note": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Signed checkpoints",
+   "b": "signed hourly checkpoints",
+   "b_id": "signed-hourly-checkpoints",
+   "string": 0.829,
+   "cosine": 0.902,
+   "note": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "KMS",
+   "b": "KS",
+   "b_id": "ks",
+   "string": 0.8,
+   "cosine": 0.793,
+   "note": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

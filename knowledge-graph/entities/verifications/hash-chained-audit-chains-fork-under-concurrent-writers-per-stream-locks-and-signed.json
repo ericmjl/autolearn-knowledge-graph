@@ -1,0 +1,30 @@
+{
+ "note": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 929,
+ "completion_tokens": 592,
+ "reasoning_tokens": 488,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.0,
+ "completion_tokens_all": 592,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "per-stream row lock",
+   "relation": "improves_on",
+   "target": "global lock",
+   "verdict": "supported",
+   "reason": "Quote contrasts per-stream lock with global lock that serializes writes; per-stream guarantees ordering."
+  },
+  {
+   "id": 1,
+   "source": "signed hourly checkpoints",
+   "relation": "depends_on",
+   "target": "transparency service",
+   "verdict": "supported",
+   "reason": "Checkpoints are described as anchored to an external timestamp or transparency service, implying reliance."
+  }
+ ]
+}
