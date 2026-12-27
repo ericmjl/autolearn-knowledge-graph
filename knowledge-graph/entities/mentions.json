@@ -27837,6 +27837,114 @@
   "how": "alias"
  },
  {
+  "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+  "kind": "evergreen",
+  "surface": "Freshness",
+  "type": "Concept",
+  "quote": "Freshness is a scored retrieval signal, not a calendar label",
+  "id": "freshness",
+  "how": "alias"
+ },
+ {
+  "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+  "kind": "evergreen",
+  "surface": "Exponential decay",
+  "type": "Method",
+  "quote": "Exponential decay halves the freshness credit every N days",
+  "id": "exponential-decay",
+  "how": "new"
+ },
+ {
+  "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+  "kind": "evergreen",
+  "surface": "Linear decay",
+  "type": "Method",
+  "quote": "Linear decay degrades the score at a constant rate across a fixed boosting window",
+  "id": "linear-decay",
+  "how": "new"
+ },
+ {
+  "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+  "kind": "evergreen",
+  "surface": "Step decay",
+  "type": "Method",
+  "quote": "Step decay holds full credit inside an explicit validity window, then drops hard",
+  "id": "step-decay",
+  "how": "new"
+ },
+ {
+  "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+  "kind": "evergreen",
+  "surface": "Azure AI Search",
+  "type": "Tool",
+  "quote": "Azure AI Search's freshness-aware preview",
+  "id": "azure-ai-search",
+  "how": "new"
+ },
+ {
+  "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+  "kind": "evergreen",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "Embedding geometry scores a contradicted fact nearly as similar to the original as a paraphrase (AUROC 0.59, arXiv:2606.26511)",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+  "kind": "evergreen",
+  "surface": "CRAG",
+  "type": "Dataset",
+  "quote": "In CRAG's 4,409-question suite",
+  "id": "crag",
+  "how": "alias"
+ },
+ {
+  "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+  "kind": "evergreen",
+  "surface": "simple RAG",
+  "type": "Method",
+  "quote": "simple RAG lifts that to 44%",
+  "id": "simple-rag",
+  "how": "new"
+ },
+ {
+  "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+  "kind": "evergreen",
+  "surface": "Perplexity",
+  "type": "Tool",
+  "quote": "Perplexity drops visibility in 2-3 days",
+  "id": "perplexity",
+  "how": "alias"
+ },
+ {
+  "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+  "kind": "evergreen",
+  "surface": "LangChain",
+  "type": "Tool",
+  "quote": "LangChain's documentation shrank 67% in a year",
+  "id": "langchain",
+  "how": "alias"
+ },
+ {
+  "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+  "kind": "evergreen",
+  "surface": "relevance",
+  "type": "Concept",
+  "quote": "Freshness biases ranking; it never overrides relevance.",
+  "id": "relevance",
+  "how": "alias"
+ },
+ {
+  "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+  "kind": "evergreen",
+  "surface": "embedding geometry",
+  "type": "Concept",
+  "quote": "Embedding geometry scores a contradicted fact nearly as similar to the original as a paraphrase (AUROC 0.59, arXiv:2606.26511)",
+  "id": "embedding-geometry",
+  "how": "new"
+ },
+ {
   "note": "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
   "kind": "evergreen",
   "surface": "Ventor-QTest",
@@ -69129,6 +69237,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+  "kind": "source-note",
+  "surface": "Freshness",
+  "type": "Concept",
+  "quote": "Freshness is a retrieval property that embeddings cannot see, so it has to be injected as an explicit scoring input rather than hoped for.",
+  "id": "freshness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+  "kind": "source-note",
+  "surface": "Recency",
+  "type": "Concept",
+  "quote": "Recency and structural markers are captured at ingestion",
+  "id": "recency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "measured AUROC of 0.59 in distinguishing a contradicted fact from a duplicated one",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Benchmarks show temporal volatility as a sharp driver of accuracy drops",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+  "kind": "source-note",
+  "surface": "CRAG",
+  "type": "Dataset",
+  "quote": "In CRAG (4,409 question-answer pairs), the most advanced models answer no better than 34%",
+  "id": "crag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+  "kind": "source-note",
+  "surface": "arXiv:2606.26511",
+  "type": "Paper",
+  "quote": "A study on this failure mode (arXiv:2606.26511) measured AUROC of 0.59",
+  "id": "arxiv-2606.26511",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+  "kind": "source-note",
+  "surface": "Change Data Capture",
+  "type": "Method",
+  "quote": "Change Data Capture routes creation/update events into a stream processor within milliseconds",
+  "id": "change-data-capture",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+  "kind": "source-note",
+  "surface": "Streaming RAG",
+  "type": "Method",
+  "quote": "Streaming RAG with CDC keeps embeddings current and cost scales with change rate",
+  "id": "streaming-rag",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+  "kind": "source-note",
+  "surface": "Azure AI Search",
+  "type": "Tool",
+  "quote": "Azure AI Search's freshness-aware preview describes freshness as a boostingDuration window",
+  "id": "azure-ai-search",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+  "kind": "source-note",
+  "surface": "LiveVectorLake",
+  "type": "Paper",
+  "quote": "LiveVectorLake (arXiv:2601.05270) reports 10-15% reprocessing versus 100% full re-index",
+  "id": "livevectorlake",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+  "kind": "source-note",
+  "surface": "LangChain",
+  "type": "Tool",
+  "quote": "found LangChain's documentation shrank 67%",
+  "id": "langchain",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+  "kind": "source-note",
+  "surface": "Chroma",
+  "type": "Tool",
+  "quote": "while Chroma's grew several times over",
+  "id": "chroma",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge",
   "kind": "source-note",
   "surface": "Context-Driven Decomposition",
@@ -83769,7 +83985,7 @@
   "type": "Paper",
   "quote": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
   "id": "how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83778,7 +83994,7 @@
   "type": "Tool",
   "quote": "with an ApowerB workflow that replaced LLM generation loops",
   "id": "apowerb-workflow",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83796,7 +84012,7 @@
   "type": "Organization",
   "quote": "closed-set decision model (Jev, TypeSafe AI)",
   "id": "typesafe-ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83805,7 +84021,7 @@
   "type": "Concept",
   "quote": "replaced LLM generation loops with a closed-set decision model",
   "id": "llm-generation-loops",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83814,7 +84030,7 @@
   "type": "Concept",
   "quote": "for the two decisions in the flow: email qualification and line-by-line conformity",
   "id": "email-qualification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83823,7 +84039,7 @@
   "type": "Concept",
   "quote": "for the two decisions in the flow: email qualification and line-by-line conformity",
   "id": "line-by-line-conformity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83841,7 +84057,7 @@
   "type": "Metric",
   "quote": "Monitoring is built around three signals: cost per decision, the share of documents going uncertain, and cost per completed document.",
   "id": "cost-per-decision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83850,7 +84066,7 @@
   "type": "Metric",
   "quote": "the share of uncertain documents is the first one to move when something drifts",
   "id": "share-of-uncertain-documents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83859,7 +84075,7 @@
   "type": "Metric",
   "quote": "Monitoring is built around three signals: cost per decision, the share of documents going uncertain, and cost per completed document.",
   "id": "cost-per-completed-document",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83877,7 +84093,7 @@
   "type": "Concept",
   "quote": "A three-way verdict replaces a boolean.",
   "id": "three-way-verdict",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83886,7 +84102,7 @@
   "type": "Concept",
   "quote": "Below min_confidence (0.7 default) the node takes an uncertain route instead of choosing a best guess.",
   "id": "uncertain-route",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83895,7 +84111,7 @@
   "type": "Metric",
   "quote": "Below min_confidence (0.7 default) the node takes an uncertain route instead of choosing a best guess.",
   "id": "min_confidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83904,7 +84120,7 @@
   "type": "Concept",
   "quote": "If a workflow has no uncertain route, the run fails with classifier_uncertain and names the best guess and confidence; the run never silently routes a doubtful document to the closest label.",
   "id": "classifier_uncertain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83913,7 +84129,7 @@
   "type": "Concept",
   "quote": "The classifier node writes the route, label, confidence, best guess when it hesitated, and usage into the run's trace; the best guess is kept for the reviewer and never presented as a decision.",
   "id": "best-guess",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83922,7 +84138,7 @@
   "type": "Metric",
   "quote": "Calibration error is real: 0.107 out-of-distribution.",
   "id": "calibration-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83931,7 +84147,7 @@
   "type": "Dataset",
   "quote": "An independent study found Jev's calibration error at 0.107 on out-of-distribution support tickets; the 0.7 threshold is a starting point, not a truth.",
   "id": "out-of-distribution-support-tickets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83940,7 +84156,7 @@
   "type": "Metric",
   "quote": "Monitoring tracks cost per decision, uncertain share, and cost per completed document.",
   "id": "uncertain-share",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83949,7 +84165,7 @@
   "type": "Concept",
   "quote": "Jev decides from route descriptions, not names",
   "id": "route-descriptions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83958,7 +84174,7 @@
   "type": "Method",
   "quote": "the Decision Agent template never classifies or scores items with an LLM when a Jev tool can do it",
   "id": "decision-agent-template",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83976,7 +84192,7 @@
   "type": "Concept",
   "quote": "it only works on closed questions",
   "id": "closed-questions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
@@ -83985,7 +84201,7 @@
   "type": "Concept",
   "quote": "(uncertain is a reserved route name)",
   "id": "uncertainty",
-  "how": "auto-merge string=0.90 cos=0.93"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-monitor-internal-coding-agents-for-misalignment",

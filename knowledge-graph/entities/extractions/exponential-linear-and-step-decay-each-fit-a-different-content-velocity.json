@@ -1,0 +1,112 @@
+{
+ "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "21c886e72e30058e",
+ "extracted_at": "2026-12-27T11:21:14-05:00",
+ "prompt_tokens": 1593,
+ "completion_tokens": 3857,
+ "reasoning_tokens": 3094,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 132.0,
+ "completion_tokens_all": 3857,
+ "entities": [
+  {
+   "name": "Freshness",
+   "type": "Concept",
+   "quote": "Freshness is a scored retrieval signal, not a calendar label"
+  },
+  {
+   "name": "Exponential decay",
+   "type": "Method",
+   "quote": "Exponential decay halves the freshness credit every N days"
+  },
+  {
+   "name": "Linear decay",
+   "type": "Method",
+   "quote": "Linear decay degrades the score at a constant rate across a fixed boosting window"
+  },
+  {
+   "name": "Step decay",
+   "type": "Method",
+   "quote": "Step decay holds full credit inside an explicit validity window, then drops hard"
+  },
+  {
+   "name": "Azure AI Search",
+   "type": "Tool",
+   "quote": "Azure AI Search's freshness-aware preview"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "Embedding geometry scores a contradicted fact nearly as similar to the original as a paraphrase (AUROC 0.59, arXiv:2606.26511)"
+  },
+  {
+   "name": "CRAG",
+   "type": "Dataset",
+   "quote": "In CRAG's 4,409-question suite"
+  },
+  {
+   "name": "simple RAG",
+   "type": "Method",
+   "quote": "simple RAG lifts that to 44%"
+  },
+  {
+   "name": "Perplexity",
+   "type": "Tool",
+   "quote": "Perplexity drops visibility in 2-3 days"
+  },
+  {
+   "name": "LangChain",
+   "type": "Tool",
+   "quote": "LangChain's documentation shrank 67% in a year"
+  },
+  {
+   "name": "relevance",
+   "type": "Concept",
+   "quote": "Freshness biases ranking; it never overrides relevance."
+  },
+  {
+   "name": "embedding geometry",
+   "type": "Concept",
+   "quote": "Embedding geometry scores a contradicted fact nearly as similar to the original as a paraphrase (AUROC 0.59, arXiv:2606.26511)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "embedding geometry",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "Embedding geometry scores a contradicted fact nearly as similar to the original as a paraphrase (AUROC 0.59, arXiv:2606.26511)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports embedding geometry's AUROC score (0.59), i.e. measured by AUROC."
+  },
+  {
+   "source": "simple RAG",
+   "relation": "evaluated_on",
+   "target": "CRAG",
+   "quote": "In CRAG's 4,409-question suite, the strongest models answer no better than 34% on their own, simple RAG lifts that to 44%",
+   "verifier": "supported",
+   "verifier_reason": "Quote places simple RAG's 44% result within CRAG's 4,409-question suite."
+  },
+  {
+   "source": "Freshness",
+   "relation": "contrasts_with",
+   "target": "relevance",
+   "quote": "Freshness biases ranking; it never overrides relevance.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets freshness against relevance, saying it never overrides relevance."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

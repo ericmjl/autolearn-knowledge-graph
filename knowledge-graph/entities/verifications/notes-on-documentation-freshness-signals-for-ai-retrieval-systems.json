@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1178,
+ "completion_tokens": 1110,
+ "reasoning_tokens": 836,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.3,
+ "completion_tokens_all": 1110,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Recency",
+   "relation": "part_of",
+   "target": "Freshness",
+   "verdict": "supported",
+   "reason": "Freshness is four signals; Recency is one of them."
+  },
+  {
+   "id": 1,
+   "source": "arXiv:2606.26511",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "The study measured AUROC of 0.59."
+  },
+  {
+   "id": 2,
+   "source": "CRAG",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "CRAG is cited with accuracy-style answer performance (34%)."
+  },
+  {
+   "id": 3,
+   "source": "Azure AI Search",
+   "relation": "uses",
+   "target": "Freshness",
+   "verdict": "supported",
+   "reason": "Azure AI Search's freshness-aware preview describes freshness."
+  },
+  {
+   "id": 4,
+   "source": "Change Data Capture",
+   "relation": "part_of",
+   "target": "Streaming RAG",
+   "verdict": "supported",
+   "reason": "Streaming RAG uses CDC; CDC routes events into stream processor."
+  },
+  {
+   "id": 5,
+   "source": "LiveVectorLake",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "LiveVectorLake reports 100% accuracy on change detection."
+  },
+  {
+   "id": 6,
+   "source": "LangChain",
+   "relation": "contrasts_with",
+   "target": "Chroma",
+   "verdict": "supported",
+   "reason": "LangChain shrank while Chroma grew, set against each other."
+  }
+ ]
+}

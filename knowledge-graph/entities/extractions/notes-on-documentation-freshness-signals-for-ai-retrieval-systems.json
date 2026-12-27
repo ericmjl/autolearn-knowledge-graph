@@ -1,0 +1,146 @@
+{
+ "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "42ec6244d2b00746",
+ "extracted_at": "2026-12-27T11:25:57-05:00",
+ "prompt_tokens": 1872,
+ "completion_tokens": 5761,
+ "reasoning_tokens": 4656,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 412.1,
+ "completion_tokens_all": 17761,
+ "entities": [
+  {
+   "name": "Freshness",
+   "type": "Concept",
+   "quote": "Freshness is a retrieval property that embeddings cannot see, so it has to be injected as an explicit scoring input rather than hoped for."
+  },
+  {
+   "name": "Recency",
+   "type": "Concept",
+   "quote": "Recency and structural markers are captured at ingestion"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "measured AUROC of 0.59 in distinguishing a contradicted fact from a duplicated one"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Benchmarks show temporal volatility as a sharp driver of accuracy drops"
+  },
+  {
+   "name": "CRAG",
+   "type": "Dataset",
+   "quote": "In CRAG (4,409 question-answer pairs), the most advanced models answer no better than 34%"
+  },
+  {
+   "name": "arXiv:2606.26511",
+   "type": "Paper",
+   "quote": "A study on this failure mode (arXiv:2606.26511) measured AUROC of 0.59"
+  },
+  {
+   "name": "Change Data Capture",
+   "type": "Method",
+   "quote": "Change Data Capture routes creation/update events into a stream processor within milliseconds"
+  },
+  {
+   "name": "Streaming RAG",
+   "type": "Method",
+   "quote": "Streaming RAG with CDC keeps embeddings current and cost scales with change rate"
+  },
+  {
+   "name": "Azure AI Search",
+   "type": "Tool",
+   "quote": "Azure AI Search's freshness-aware preview describes freshness as a boostingDuration window"
+  },
+  {
+   "name": "LiveVectorLake",
+   "type": "Paper",
+   "quote": "LiveVectorLake (arXiv:2601.05270) reports 10-15% reprocessing versus 100% full re-index"
+  },
+  {
+   "name": "LangChain",
+   "type": "Tool",
+   "quote": "found LangChain's documentation shrank 67%"
+  },
+  {
+   "name": "Chroma",
+   "type": "Tool",
+   "quote": "while Chroma's grew several times over"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Recency",
+   "relation": "part_of",
+   "target": "Freshness",
+   "quote": "Freshness is four separate signals, each injected at a different pipeline point. Recency and structural markers are captured at ingestion",
+   "verifier": "supported",
+   "verifier_reason": "Freshness is four signals; Recency is one of them."
+  },
+  {
+   "source": "arXiv:2606.26511",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "A study on this failure mode (arXiv:2606.26511) measured AUROC of 0.59 in distinguishing a contradicted fact from a duplicated one",
+   "verifier": "supported",
+   "verifier_reason": "The study measured AUROC of 0.59."
+  },
+  {
+   "source": "CRAG",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Benchmarks show temporal volatility as a sharp driver of accuracy drops. In CRAG (4,409 question-answer pairs), the most advanced models answer no better than 34%",
+   "verifier": "supported",
+   "verifier_reason": "CRAG is cited with accuracy-style answer performance (34%)."
+  },
+  {
+   "source": "Azure AI Search",
+   "relation": "uses",
+   "target": "Freshness",
+   "quote": "Azure AI Search's freshness-aware preview describes freshness as a boostingDuration window (ISO 8601, e.g. P90D)",
+   "verifier": "supported",
+   "verifier_reason": "Azure AI Search's freshness-aware preview describes freshness.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Change Data Capture",
+   "relation": "part_of",
+   "target": "Streaming RAG",
+   "quote": "Streaming RAG with CDC keeps embeddings current and cost scales with change rate. Change Data Capture routes creation/update events into a stream processor within milliseconds",
+   "verifier": "supported",
+   "verifier_reason": "Streaming RAG uses CDC; CDC routes events into stream processor."
+  },
+  {
+   "source": "LiveVectorLake",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "LiveVectorLake (arXiv:2601.05270) reports 10-15% reprocessing versus 100% full re-index, 65 ms median query latency, and 100% accuracy on change detection",
+   "verifier": "supported",
+   "verifier_reason": "LiveVectorLake reports 100% accuracy on change detection."
+  },
+  {
+   "source": "LangChain",
+   "relation": "contrasts_with",
+   "target": "Chroma",
+   "quote": "found LangChain's documentation shrank 67% while Chroma's grew several times over",
+   "verifier": "supported",
+   "verifier_reason": "LangChain shrank while Chroma grew, set against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,38 @@
+{
+ "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 956,
+ "completion_tokens": 558,
+ "reasoning_tokens": 410,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.9,
+ "completion_tokens_all": 558,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "embedding geometry",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote reports embedding geometry's AUROC score (0.59), i.e. measured by AUROC."
+  },
+  {
+   "id": 1,
+   "source": "simple RAG",
+   "relation": "evaluated_on",
+   "target": "CRAG",
+   "verdict": "supported",
+   "reason": "Quote places simple RAG's 44% result within CRAG's 4,409-question suite."
+  },
+  {
+   "id": 2,
+   "source": "Freshness",
+   "relation": "contrasts_with",
+   "target": "relevance",
+   "verdict": "supported",
+   "reason": "Quote sets freshness against relevance, saying it never overrides relevance."
+  }
+ ]
+}

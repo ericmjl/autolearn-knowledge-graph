@@ -64552,6 +64552,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "exponential-decay": {
+   "name": "Exponential decay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "linear-decay": {
+   "name": "Linear decay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-decay": {
+   "name": "Step decay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "azure-ai-search": {
+   "name": "Azure AI Search",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "simple-rag": {
+   "name": "simple RAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-geometry": {
+   "name": "embedding geometry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recency": {
+   "name": "Recency",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arxiv-2606.26511": {
+   "name": "arXiv:2606.26511",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "change-data-capture": {
+   "name": "Change Data Capture",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "streaming-rag": {
+   "name": "Streaming RAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "livevectorlake": {
+   "name": "LiveVectorLake",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -99867,6 +99933,16 @@
    "string": 0.789,
    "cosine": 0.704,
    "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "arXiv:2606.26511",
+   "b": "arXiv 2604.23460",
+   "b_id": "arxiv-2604.23460",
+   "string": 0.75,
+   "cosine": 0.965,
+   "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
