@@ -441,6 +441,7 @@
 - [[production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen|Production faithfulness gates stay valid only while the instrument stays frozen]]
 - [[a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation|A variance pilot sizes the seed budget for multi-agent simulation]]
 - [[hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed|Hash-chained audit chains fork under concurrent writers; per-stream locks and signed checkpoints restore integrity]]
+- [[a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline|A guardrail gate Fisher-tests each row against a pooled green-build baseline]]
 
 ## Open questions
 

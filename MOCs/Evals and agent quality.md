@@ -802,6 +802,7 @@
 - [[weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges|Weekly calibration, change-triggered surges, and pre-agreed rollback thresholds keep judges honest]]
 - [[false-approvals-and-abstention-coverage-gate-a-judge-s-release|False approvals and abstention coverage gate a judge's release]]
 - [[a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation|A variance pilot sizes the seed budget for multi-agent simulation]]
+- [[a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline|A guardrail gate Fisher-tests each row against a pooled green-build baseline]]
 
 ## Open questions
 

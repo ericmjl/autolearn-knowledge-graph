@@ -45932,6 +45932,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed.md"
+    },
+    {
+      "id": "raw-building-a-ci-gate-for-prompt-injection-regression",
+      "type": "RawArticle",
+      "label": "Building a CI Gate for Prompt Injection Regression",
+      "title": "Building a CI Gate for Prompt Injection Regression",
+      "url": "https://aiattacks.dev/posts/ci-gate-prompt-injection-regression/",
+      "hash_sha256": "a02331ded8c37e41",
+      "fetched_at": "2026-12-27T11:01:50Z",
+      "fetch_status": "ok",
+      "domain": "aiattacks.dev",
+      "path": "raw/building-a-ci-gate-for-prompt-injection-regression.md",
+      "created_at": "2026-12-27T11:12:05Z"
+    },
+    {
+      "id": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+      "type": "SourceNote",
+      "label": "Notes on: Building a CI Gate for Prompt Injection Regression",
+      "title": "Notes on: Building a CI Gate for Prompt Injection Regression",
+      "raw": "building-a-ci-gate-for-prompt-injection-regression",
+      "url": "https://aiattacks.dev/posts/ci-gate-prompt-injection-regression/",
+      "created_at": "2026-12-27T11:02:19Z",
+      "updated_at": "2026-12-27T11:02:19Z",
+      "path": "source-notes/notes-on-building-a-ci-gate-for-prompt-injection-regression.md"
+    },
+    {
+      "id": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+      "type": "EvergreenNote",
+      "label": "A guardrail gate Fisher-tests each row against a pooled green-build baseline",
+      "title": "A guardrail gate Fisher-tests each row against a pooled green-build baseline",
+      "slug": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+      "inputs": [
+        "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+        "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta"
+      ],
+      "provenance_urls": [
+        "https://aiattacks.dev/posts/ci-gate-prompt-injection-regression/",
+        "https://vectoryai.com/blog/encode-an-evaluation-release-gate-in-ci/",
+        "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-27T11:08:16Z",
+      "updated_at": "2026-12-27T11:08:16Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline.md"
     }
   ],
   "edges": [
@@ -70827,6 +70875,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+      "target": "raw-building-a-ci-gate-for-prompt-injection-regression"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-building-a-golden-eval-dataset-from-production-traffic",
       "target": "raw-building-a-golden-eval-dataset-from-production-traffic"
     },
@@ -74590,6 +74643,16 @@
       "type": "SYNTHESIZES",
       "source": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
       "target": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+      "target": "notes-on-building-a-ci-gate-for-prompt-injection-regression"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+      "target": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta"
     },
     {
       "type": "SYNTHESIZES",
@@ -84762,6 +84825,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+      "target": "multi-hop-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
