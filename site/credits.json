@@ -4108,6 +4108,13 @@
   "publication": "arXiv",
   "date": "2025-01-01"
  },
+ "reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas": {
+  "title": "Reproducibility Challenges in Multi-Agent LLM Experiments: The Key Ideas",
+  "url": "https://scixa.com/en/article/reproducibility-challenges-in-multi-agent-llm-experiments",
+  "authors": "ScixaTeam",
+  "publication": "Scixa",
+  "date": "2026-10-10"
+ },
  "reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning": {
   "title": "Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning",
   "url": "https://arxiv.org/html/2606.04923v3",
