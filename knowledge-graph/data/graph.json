@@ -46499,6 +46499,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate.md"
+    },
+    {
+      "id": "raw-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+      "type": "RawArticle",
+      "label": "Encrypted AI Reasoning Was Portable\u2014and That Made It Exposable",
+      "title": "Encrypted AI Reasoning Was Portable\u2014and That Made It Exposable",
+      "url": "https://www.slagbot.ai/articles/encrypted-reasoning-trace-exposure",
+      "hash_sha256": "8d239ca50a02fb76",
+      "fetched_at": "2026-12-27T22:01:53Z",
+      "fetch_status": "ok",
+      "domain": "www.slagbot.ai",
+      "path": "raw/encrypted-ai-reasoning-was-portable-and-that-made-it-exposable.md",
+      "created_at": "2026-12-27T22:16:39Z"
+    },
+    {
+      "id": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+      "type": "SourceNote",
+      "label": "Notes on: Encrypted AI Reasoning Was Portable\u2014and That Made It Exposable",
+      "title": "Notes on: Encrypted AI Reasoning Was Portable\u2014and That Made It Exposable",
+      "raw": "encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+      "url": "https://www.slagbot.ai/articles/encrypted-reasoning-trace-exposure",
+      "created_at": "2026-12-27T22:02:16Z",
+      "updated_at": "2026-12-27T22:02:16Z",
+      "path": "source-notes/notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable.md"
+    },
+    {
+      "id": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+      "type": "EvergreenNote",
+      "label": "Providers bind replayable reasoning blocks to context and refuse cross-model substitution",
+      "title": "Providers bind replayable reasoning blocks to context and refuse cross-model substitution",
+      "slug": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+      "inputs": [
+        "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+        "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions"
+      ],
+      "provenance_urls": [
+        "https://www.slagbot.ai/articles/encrypted-reasoning-trace-exposure",
+        "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-27T22:13:22Z",
+      "updated_at": "2026-12-27T22:13:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution.md"
     }
   ],
   "edges": [
@@ -70844,6 +70892,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -72092,6 +72147,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
       "target": "raw-encode-your-ai-evaluation-release-gate-in-ci"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+      "target": "raw-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable"
     },
     {
       "type": "SUMMARIZES",
@@ -82515,6 +82575,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+      "target": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+      "target": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
       "target": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co"
     },
@@ -85623,8 +85693,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
-      "target": "coding-agents",
+      "source": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+      "target": "model-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

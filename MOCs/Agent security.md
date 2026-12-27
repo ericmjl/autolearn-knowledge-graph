@@ -144,6 +144,7 @@
 - [[notes-on-encrypted-reasoning-is-still-agent-state|Encrypted Reasoning Is Still Agent State]]
 - [[notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol|Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window - Thinkpol]]
 - [[notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too|Quarantine Queues Let Flaky Tests Sneak Back In, Agents Too]]
+- [[notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable|Encrypted AI Reasoning Was Portable—and That Made It Exposable]]
 
 ## Notes
 
@@ -283,6 +284,7 @@
 - [[session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap|Session-bound keys and proxy audit close the encrypted reasoning replay gap]]
 - [[monitorability-is-a-scarce-window-with-a-shelf-life|Monitorability is a scarce window with a shelf life]]
 - [[named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate|Named human approval gates the promotion of flaky tests back into the merge gate]]
+- [[providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution|Providers bind replayable reasoning blocks to context and refuse cross-model substitution]]
 
 ## Open questions
 
