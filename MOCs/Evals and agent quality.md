@@ -388,6 +388,7 @@
 - [[notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores|LLM Judge Calibration: Measure False Approvals Before Trusting Scores]]
 - [[notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide|How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide]]
 - [[notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol|Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window - Thinkpol]]
+- [[notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107|Self- and Other-Labels Induce Bidirectional Bias in LLM Judges]]
 
 ## Notes
 
@@ -808,6 +809,7 @@
 - [[thresholds-follow-performance-not-alarms|Thresholds follow performance, not alarms]]
 - [[a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts|A three-way uncertain verdict routes the flagged tail and re-derives as traffic drifts]]
 - [[monitorability-is-a-scarce-window-with-a-shelf-life|Monitorability is a scarce window with a shelf life]]
+- [[self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled|Self-preference disappears once selection quality and judge severity are controlled]]
 
 ## Open questions
 

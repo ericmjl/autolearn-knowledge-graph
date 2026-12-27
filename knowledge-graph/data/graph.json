@@ -46348,6 +46348,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/monitorability-is-a-scarce-window-with-a-shelf-life.md"
+    },
+    {
+      "id": "raw-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+      "type": "RawArticle",
+      "label": "Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+      "title": "Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+      "url": "https://arxiv.org/html/2608.18091",
+      "hash_sha256": "e051072853780bea",
+      "fetched_at": "2026-12-27T19:01:35Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107.md",
+      "created_at": "2026-12-27T19:17:10Z"
+    },
+    {
+      "id": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+      "type": "SourceNote",
+      "label": "Notes on: Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+      "title": "Notes on: Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+      "raw": "self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+      "url": "https://arxiv.org/html/2608.18091",
+      "created_at": "2026-12-27T19:02:15Z",
+      "updated_at": "2026-12-27T19:02:15Z",
+      "path": "source-notes/notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107.md"
+    },
+    {
+      "id": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+      "type": "EvergreenNote",
+      "label": "Self-preference disappears once selection quality and judge severity are controlled",
+      "title": "Self-preference disappears once selection quality and judge severity are controlled",
+      "slug": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+      "inputs": [
+        "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+        "blind-panels-hide-names-not-self-preference-bias"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2608.18091",
+        "https://www.startrise.io/blog/llm-judge-bias/",
+        "https://mlflow.org/articles/integrating-evaluation-into-ai-workflows-2026-guide/",
+        "https://arxiv.org/html/2511.21140",
+        "https://aclanthology.org/2026.findings-emnlp.1571/",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-27T19:13:32Z",
+      "updated_at": "2026-12-27T19:13:32Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled.md"
     }
   ],
   "edges": [
@@ -70651,6 +70702,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "monitorability-is-a-scarce-window-with-a-shelf-life",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "monitorability-is-a-scarce-window-with-a-shelf-life",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "monitorability-is-a-scarce-window-with-a-shelf-life",
+      "target": "reasoning-models",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -73794,6 +73880,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent",
       "target": "raw-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+      "target": "raw-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107"
     },
     {
       "type": "SUMMARIZES",
@@ -83342,6 +83433,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+      "target": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+      "target": "blind-panels-hide-names-not-self-preference-bias"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "self-report-training-generalizes-to-learned-behaviors-but-hallucinates-and-plateaus-out",
       "target": "notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors"
     },
@@ -85385,36 +85486,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
-      "target": "chain-of-thought",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "monitorability-is-a-scarce-window-with-a-shelf-life",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "monitorability-is-a-scarce-window-with-a-shelf-life",
-      "target": "agent-keeps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "monitorability-is-a-scarce-window-with-a-shelf-life",
-      "target": "reasoning-models",
+      "source": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+      "target": "blind-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
