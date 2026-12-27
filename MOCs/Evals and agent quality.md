@@ -796,6 +796,7 @@
 - [[production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen|Production faithfulness gates stay valid only while the instrument stays frozen]]
 - [[hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes|Hidden-verdict labeling keeps a refreshed judge advisory until the error split closes]]
 - [[calibrated-judges-still-need-scheduled-replay-before-scores-gate-release|Calibrated judges still need scheduled replay before scores gate release]]
+- [[signing-protects-transit-not-the-extraction-upstream|Signing protects transit, not the extraction upstream]]
 
 ## Open questions
 
