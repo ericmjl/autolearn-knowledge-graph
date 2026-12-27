@@ -1105,6 +1105,13 @@
   "publication": "MIT Media Lab",
   "date": "2026-07-24"
  },
+ "care-confounder-aware-aggregation-for-reliable-llm-evaluation": {
+  "title": "CARE: Confounder-Aware Aggregation for Reliable LLM Evaluation",
+  "url": "https://arxiv.org/abs/2603.00039",
+  "authors": "Zhao, Jitian, Shin, Changho, Huang, Tzu-Heng, GNVV, Satya Sai Srinath Namburi, Sala, Frederic",
+  "publication": "arXiv.org",
+  "date": "2026-02-09"
+ },
  "carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory": {
   "title": "CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
   "url": "https://arxiv.org/html/2612.14381",
