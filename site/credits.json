@@ -3961,6 +3961,13 @@
   "publication": "Wikipedia",
   "date": "2004-07-07"
  },
+ "ragas-in-production-five-failure-patterns": {
+  "title": "RAGAS in production: five failure patterns",
+  "url": "https://perun.au/insights/ragas-production/",
+  "authors": "Perun Engineering",
+  "publication": "Perun Engineering Pty Ltd",
+  "date": "2026-08-24"
+ },
  "ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in": {
   "title": "RAGShield: Provenance-Verified Defense-in-Depth Against Knowledge Base Poisoning in Government Retrieval-Augmented Generation Systems",
   "url": "https://arxiv.org/html/2604.00387v1",
