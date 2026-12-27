@@ -2687,6 +2687,13 @@
   "publication": "Agentic AI Wiki",
   "date": "2026-12-01"
  },
+ "judge-calibration-tracely-docs": {
+  "title": "Judge calibration — Tracely docs",
+  "url": "https://doc.tracely-ai.com/product/calibration",
+  "authors": "",
+  "publication": "doc.tracely-ai.com",
+  "date": ""
+ },
  "judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math": {
   "title": "Judgement Tasks Is Where Humans Have the Edge: Don’t Overgeneralize from Progress in Math and Code — The Hardest AI Problems Still Require More Work",
   "url": "https://www.deeplearning.ai/the-batch/formal-verification-meets-unverifiable-judgement",
