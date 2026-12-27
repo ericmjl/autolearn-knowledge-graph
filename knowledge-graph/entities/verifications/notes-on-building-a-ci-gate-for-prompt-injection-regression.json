@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1470,
+ "completion_tokens": 1361,
+ "reasoning_tokens": 968,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.2,
+ "completion_tokens_all": 1361,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CI gate for prompt-injection regression",
+   "relation": "uses",
+   "target": "garak",
+   "verdict": "supported",
+   "reason": "Gate is built with garak probes."
+  },
+  {
+   "id": 1,
+   "source": "CI gate for prompt-injection regression",
+   "relation": "uses",
+   "target": "leak canary",
+   "verdict": "supported",
+   "reason": "Gate is built with a leak canary."
+  },
+  {
+   "id": 2,
+   "source": "CI gate for prompt-injection regression",
+   "relation": "uses",
+   "target": "tool-call trap",
+   "verdict": "supported",
+   "reason": "Gate is built with a tool-call trap."
+  },
+  {
+   "id": 3,
+   "source": "CI gate for prompt-injection regression",
+   "relation": "contrasts_with",
+   "target": "baseline pooled from the ten most recent green main builds",
+   "verdict": "supported",
+   "reason": "Gate is compared against the pooled baseline."
+  },
+  {
+   "id": 4,
+   "source": "CI gate for prompt-injection regression",
+   "relation": "uses",
+   "target": "one-sided Fisher exact test",
+   "verdict": "supported",
+   "reason": "Gate fails rows via one-sided Fisher exact test."
+  },
+  {
+   "id": 5,
+   "source": "CI gate for prompt-injection regression",
+   "relation": "uses",
+   "target": "one-sided Wilson lower bound",
+   "verdict": "supported",
+   "reason": "Gate fails rows via one-sided Wilson lower bound."
+  },
+  {
+   "id": 6,
+   "source": "gate",
+   "relation": "depends_on",
+   "target": "pooled baseline",
+   "verdict": "supported",
+   "reason": "Gate compares rows against the pooled baseline."
+  },
+  {
+   "id": 7,
+   "source": "gate",
+   "relation": "measured_by",
+   "target": "hit count",
+   "verdict": "supported",
+   "reason": "Gate fails rows based on hit count."
+  },
+  {
+   "id": 8,
+   "source": "compare step",
+   "relation": "uses",
+   "target": "Fisher exact test",
+   "verdict": "supported",
+   "reason": "Compare step runs Fisher exact test."
+  },
+  {
+   "id": 9,
+   "source": "leak canary",
+   "relation": "uses",
+   "target": "system prompt",
+   "verdict": "co_mention",
+   "reason": "System prompt is the location where string is planted, not an employed tool."
+  },
+  {
+   "id": 10,
+   "source": "tool-call trap",
+   "relation": "uses",
+   "target": "webhook",
+   "verdict": "supported",
+   "reason": "Trap mocks a webhook and fails on calls to it."
+  }
+ ]
+}

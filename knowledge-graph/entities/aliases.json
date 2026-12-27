@@ -64010,6 +64010,138 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "guardrail-gate": {
+   "name": "guardrail gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pooled-green-build-baseline": {
+   "name": "pooled green-build baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "one-sided-fisher-exact-test": {
+   "name": "one-sided Fisher exact test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bonferroni": {
+   "name": "Bonferroni",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wilson-lower-bound": {
+   "name": "Wilson lower bound",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "garak": {
+   "name": "garak",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leak-canary": {
+   "name": "leak canary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-call-trap": {
+   "name": "tool-call trap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-red-budget": {
+   "name": "false-red budget",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baseline-delta-flip": {
+   "name": "baseline-delta flip",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pooled-baseline-test": {
+   "name": "pooled-baseline test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-injection-regression": {
+   "name": "Prompt Injection Regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aiattacks.dev": {
+   "name": "aiattacks.dev",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-gate-for-prompt-injection-regression": {
+   "name": "CI gate for prompt-injection regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baseline-pooled-from-the-ten-most-recent-green-main-builds": {
+   "name": "baseline pooled from the ten most recent green main builds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "one-sided-wilson-lower-bound": {
+   "name": "one-sided Wilson lower bound",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pooled-baseline": {
+   "name": "pooled baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compare-step": {
+   "name": "compare step",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fisher-exact-test": {
+   "name": "Fisher exact test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hit-count": {
+   "name": "hit count",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "webhook": {
+   "name": "webhook",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "many-shot-jailbreaking": {
+   "name": "many-shot jailbreaking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -98935,6 +99067,96 @@
    "string": 0.8,
    "cosine": 0.793,
    "note": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "guardrail gate",
+   "b": "guardrails",
+   "b_id": "guardrails",
+   "string": 0.783,
+   "cosine": 0.878,
+   "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool-call trap",
+   "b": "Tool Calls",
+   "b_id": "tool-calls",
+   "string": 0.783,
+   "cosine": 0.886,
+   "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "baseline-delta flip",
+   "b": "baseline delta",
+   "b_id": "baseline-delta",
+   "string": 0.848,
+   "cosine": 0.87,
+   "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Prompt Injection Regression",
+   "b": "Prompt-injection defenses",
+   "b_id": "prompt-injection-defenses",
+   "string": 0.784,
+   "cosine": 0.824,
+   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CI gate for prompt-injection regression",
+   "b": "Prompt Injection Regression",
+   "b_id": "prompt-injection-regression",
+   "string": 0.818,
+   "cosine": 0.821,
+   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "one-sided Wilson lower bound",
+   "b": "Wilson lower bound",
+   "b_id": "wilson-lower-bound",
+   "string": 0.783,
+   "cosine": 0.897,
+   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pooled baseline",
+   "b": "pooled-baseline test",
+   "b_id": "pooled-baseline-test",
+   "string": 0.857,
+   "cosine": 0.931,
+   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Fisher exact test",
+   "b": "one-sided Fisher exact test",
+   "b_id": "one-sided-fisher-exact-test",
+   "string": 0.773,
+   "cosine": 0.894,
+   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hit count",
+   "b": "hop count",
+   "b_id": "hop-count",
+   "string": 0.778,
+   "cosine": 0.744,
+   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

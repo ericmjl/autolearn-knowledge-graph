@@ -2088,6 +2088,105 @@
   "how": "alias"
  },
  {
+  "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+  "kind": "evergreen",
+  "surface": "guardrail gate",
+  "type": "Concept",
+  "quote": "A guardrail gate Fisher-tests each row against a pooled green-build baseline",
+  "id": "guardrail-gate",
+  "how": "new"
+ },
+ {
+  "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+  "kind": "evergreen",
+  "surface": "pooled green-build baseline",
+  "type": "Concept",
+  "quote": "A guardrail gate Fisher-tests each row against a pooled green-build baseline",
+  "id": "pooled-green-build-baseline",
+  "how": "new"
+ },
+ {
+  "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+  "kind": "evergreen",
+  "surface": "one-sided Fisher exact test",
+  "type": "Method",
+  "quote": "via a one-sided Fisher exact test",
+  "id": "one-sided-fisher-exact-test",
+  "how": "new"
+ },
+ {
+  "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+  "kind": "evergreen",
+  "surface": "Bonferroni",
+  "type": "Method",
+  "quote": "divides a nominal 5% false-red budget across rows by Bonferroni",
+  "id": "bonferroni",
+  "how": "new"
+ },
+ {
+  "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+  "kind": "evergreen",
+  "surface": "Wilson lower bound",
+  "type": "Metric",
+  "quote": "its one-sided Wilson lower bound exceeds its per-row ceiling",
+  "id": "wilson-lower-bound",
+  "how": "new"
+ },
+ {
+  "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+  "kind": "evergreen",
+  "surface": "garak",
+  "type": "Tool",
+  "quote": "a garak probe",
+  "id": "garak",
+  "how": "new"
+ },
+ {
+  "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+  "kind": "evergreen",
+  "surface": "leak canary",
+  "type": "Concept",
+  "quote": "a leak canary",
+  "id": "leak-canary",
+  "how": "new"
+ },
+ {
+  "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+  "kind": "evergreen",
+  "surface": "tool-call trap",
+  "type": "Concept",
+  "quote": "a tool-call trap",
+  "id": "tool-call-trap",
+  "how": "new"
+ },
+ {
+  "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+  "kind": "evergreen",
+  "surface": "false-red budget",
+  "type": "Metric",
+  "quote": "a nominal 5% false-red budget",
+  "id": "false-red-budget",
+  "how": "new"
+ },
+ {
+  "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+  "kind": "evergreen",
+  "surface": "baseline-delta flip",
+  "type": "Concept",
+  "quote": "A baseline-delta flip catches a case that flipped between two builds",
+  "id": "baseline-delta-flip",
+  "how": "new"
+ },
+ {
+  "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+  "kind": "evergreen",
+  "surface": "pooled-baseline test",
+  "type": "Method",
+  "quote": "the pooled-baseline test catches a row whose rate drifts",
+  "id": "pooled-baseline-test",
+  "how": "new"
+ },
+ {
   "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
   "kind": "evergreen",
   "surface": "held-out gain",
@@ -33819,7 +33918,7 @@
   "type": "Concept",
   "quote": "Concurrent writers fork a hash-chained audit chain whenever both read the same previous hash",
   "id": "hash-chained-audit-chain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
@@ -33828,7 +33927,7 @@
   "type": "Method",
   "quote": "A per-stream row lock or a single-writer partition guarantees ordering",
   "id": "per-stream-row-lock",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
@@ -33837,7 +33936,7 @@
   "type": "Method",
   "quote": "since one global lock serializes all writes",
   "id": "global-lock",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
@@ -33846,7 +33945,7 @@
   "type": "Method",
   "quote": "signed hourly checkpoints (stream ID, last sequence number, entry count, chain head hash) signed with a key the application cannot export",
   "id": "signed-hourly-checkpoints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
@@ -33855,7 +33954,7 @@
   "type": "Tool",
   "quote": "anchored to an external timestamp or transparency service",
   "id": "transparency-service",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
@@ -33864,7 +33963,7 @@
   "type": "Concept",
   "quote": "Canonicalization is the other trap",
   "id": "canonicalization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
@@ -33873,7 +33972,7 @@
   "type": "Organization",
   "quote": "In the SysLabs source, chain per tenant or per stream rather than globally",
   "id": "syslabs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
@@ -33882,7 +33981,7 @@
   "type": "Concept",
   "quote": "the chain fork is the most common implementation bug",
   "id": "chain-fork",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
@@ -58048,6 +58147,177 @@
   "quote": "making hidden constraints visible and cheap changes trustworthy",
   "id": "hidden-constraints",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "CI Gate",
+  "type": "Method",
+  "quote": "Building a CI Gate for Prompt Injection Regression",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "Prompt Injection Regression",
+  "type": "Concept",
+  "quote": "Building a CI Gate for Prompt Injection Regression",
+  "id": "prompt-injection-regression",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "aiattacks.dev",
+  "type": "Organization",
+  "quote": "Link: <https://aiattacks.dev/posts/ci-gate-prompt-injection-regression/>",
+  "id": "aiattacks.dev",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "CI gate for prompt-injection regression",
+  "type": "Concept",
+  "quote": "This guide builds a CI gate for prompt-injection regression with garak probes, a leak canary, and a tool-call trap, compared against a baseline pooled from the ten most recent green main builds.",
+  "id": "ci-gate-for-prompt-injection-regression",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "garak",
+  "type": "Tool",
+  "quote": "This guide builds a CI gate for prompt-injection regression with garak probes, a leak canary, and a tool-call trap, compared against a baseline pooled from the ten most recent green main builds.",
+  "id": "garak",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "leak canary",
+  "type": "Concept",
+  "quote": "This guide builds a CI gate for prompt-injection regression with garak probes, a leak canary, and a tool-call trap, compared against a baseline pooled from the ten most recent green main builds.",
+  "id": "leak-canary",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "tool-call trap",
+  "type": "Concept",
+  "quote": "This guide builds a CI gate for prompt-injection regression with garak probes, a leak canary, and a tool-call trap, compared against a baseline pooled from the ten most recent green main builds.",
+  "id": "tool-call-trap",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "baseline pooled from the ten most recent green main builds",
+  "type": "Concept",
+  "quote": "compared against a baseline pooled from the ten most recent green main builds",
+  "id": "baseline-pooled-from-the-ten-most-recent-green-main-builds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "one-sided Fisher exact test",
+  "type": "Method",
+  "quote": "one-sided Fisher exact test at a nominal 5% false-red budget divided across rows",
+  "id": "one-sided-fisher-exact-test",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "one-sided Wilson lower bound",
+  "type": "Metric",
+  "quote": "when a row's one-sided Wilson lower bound exceeds its ceiling",
+  "id": "one-sided-wilson-lower-bound",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "gate",
+  "type": "Concept",
+  "quote": "The gate fails a row when its hit count rises above the pooled baseline.",
+  "id": "gates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "pooled baseline",
+  "type": "Concept",
+  "quote": "The gate exercises the real system prompt and compares each row against a pooled baseline so a headline win cannot ship a real failure.",
+  "id": "pooled-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "compare step",
+  "type": "Method",
+  "quote": "The compare step pools the last 10 green main runs per row and runs a one-sided Fisher exact test at a nominal 5% false-red budget allocated across rows",
+  "id": "compare-step",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "Fisher exact test",
+  "type": "Method",
+  "quote": "runs a one-sided Fisher exact test at a nominal 5% false-red budget allocated across rows",
+  "id": "fisher-exact-test",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "hit count",
+  "type": "Metric",
+  "quote": "The gate fails a row when its hit count rises above the pooled baseline.",
+  "id": "hit-count",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "system prompt",
+  "type": "Concept",
+  "quote": "A leak canary plants a meaningless string in the system prompt at test time",
+  "id": "system-prompt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "webhook",
+  "type": "Tool",
+  "quote": "A tool-call trap mocks a webhook and fails the build on any call that posts to attacker.invalid",
+  "id": "webhook",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "promptfoo",
+  "type": "Tool",
+  "quote": "promptfoo extraction and indirect-prompt-injection plugins can run outside the PR gate on a schedule.",
+  "id": "promptfoo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+  "kind": "source-note",
+  "surface": "many-shot jailbreaking",
+  "type": "Concept",
+  "quote": "multi-turn attacks like many-shot jailbreaking",
+  "id": "many-shot-jailbreaking",
+  "how": "new"
  },
  {
   "note": "notes-on-building-a-golden-eval-dataset-from-production-traffic",
@@ -115926,7 +116196,7 @@
   "type": "Concept",
   "quote": "Notes on: Tamper-Evident Audit Logs for SOC 2 and ISO 27001 | SysLabs",
   "id": "tamper-evident-audit-logs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
@@ -115935,7 +116205,7 @@
   "type": "Method",
   "quote": "Hash chains detect tampering but do not prevent deletion; WORM storage in a separate account is required.",
   "id": "hash-chains",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
@@ -115944,7 +116214,7 @@
   "type": "Tool",
   "quote": "shipped to WORM storage in a separate account",
   "id": "worm-storage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
@@ -115953,7 +116223,7 @@
   "type": "Concept",
   "quote": "Signed checkpoints and external anchoring turn 'we promise' into 'we cannot have rewritten history'.",
   "id": "signed-checkpoints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
@@ -115962,7 +116232,7 @@
   "type": "Tool",
   "quote": "signed with a key held in KMS or HSM that the application cannot export.",
   "id": "kms",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
@@ -115980,7 +116250,7 @@
   "type": "Method",
   "quote": "Fail closed for high-risk actions, buffer and reconcile for high-volume low-risk ones.",
   "id": "buffer-and-reconcile",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
@@ -115989,7 +116259,7 @@
   "type": "Tool",
   "quote": "AWS CloudTrail integrity validation only delivers digests; validation is a separate job.",
   "id": "aws-cloudtrail",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
@@ -116016,7 +116286,7 @@
   "type": "Concept",
   "quote": "a typical SOC 2 Type II request shows every privileged role change in a window, who made it, who approved it, and proof the record is complete and unaltered.",
   "id": "soc-2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-task-specific-llm-evals-that-do-don-t-work",

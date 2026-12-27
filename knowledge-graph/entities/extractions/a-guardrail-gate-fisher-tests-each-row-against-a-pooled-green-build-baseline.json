@@ -1,0 +1,119 @@
+{
+ "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "54b6c13dc3918808",
+ "extracted_at": "2026-12-27T06:18:43-05:00",
+ "prompt_tokens": 1603,
+ "completion_tokens": 4558,
+ "reasoning_tokens": 3799,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 310.4,
+ "completion_tokens_all": 16558,
+ "entities": [
+  {
+   "name": "guardrail gate",
+   "type": "Concept",
+   "quote": "A guardrail gate Fisher-tests each row against a pooled green-build baseline"
+  },
+  {
+   "name": "pooled green-build baseline",
+   "type": "Concept",
+   "quote": "A guardrail gate Fisher-tests each row against a pooled green-build baseline"
+  },
+  {
+   "name": "one-sided Fisher exact test",
+   "type": "Method",
+   "quote": "via a one-sided Fisher exact test"
+  },
+  {
+   "name": "Bonferroni",
+   "type": "Method",
+   "quote": "divides a nominal 5% false-red budget across rows by Bonferroni"
+  },
+  {
+   "name": "Wilson lower bound",
+   "type": "Metric",
+   "quote": "its one-sided Wilson lower bound exceeds its per-row ceiling"
+  },
+  {
+   "name": "garak",
+   "type": "Tool",
+   "quote": "a garak probe"
+  },
+  {
+   "name": "leak canary",
+   "type": "Concept",
+   "quote": "a leak canary"
+  },
+  {
+   "name": "tool-call trap",
+   "type": "Concept",
+   "quote": "a tool-call trap"
+  },
+  {
+   "name": "false-red budget",
+   "type": "Metric",
+   "quote": "a nominal 5% false-red budget"
+  },
+  {
+   "name": "baseline-delta flip",
+   "type": "Concept",
+   "quote": "A baseline-delta flip catches a case that flipped between two builds"
+  },
+  {
+   "name": "pooled-baseline test",
+   "type": "Method",
+   "quote": "the pooled-baseline test catches a row whose rate drifts"
+  }
+ ],
+ "relations": [
+  {
+   "source": "guardrail gate",
+   "relation": "uses",
+   "target": "pooled green-build baseline",
+   "quote": "A guardrail gate Fisher-tests each row against a pooled green-build baseline",
+   "verifier": "supported",
+   "verifier_reason": "Guardrail gate Fisher-tests rows against the pooled green-build baseline.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "leak canary",
+   "relation": "contrasts_with",
+   "target": "tool-call trap",
+   "quote": "The leak canary plants a meaningless string in the system prompt and counts replies containing it across extraction attempts at production temperature, while the tool-call trap mocks a webhook",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets leak canary and tool-call trap against each other with \"while\"."
+  },
+  {
+   "source": "baseline-delta flip",
+   "relation": "contrasts_with",
+   "target": "pooled-baseline test",
+   "quote": "A baseline-delta flip catches a case that flipped between two builds; the pooled-baseline test catches a row whose rate drifts",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts two distinct tests with different catches."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Bonferroni",
+   "relation": "uses",
+   "target": "false-red budget",
+   "quote": "divides a nominal 5% false-red budget across rows by Bonferroni",
+   "verifier": "supported",
+   "verifier_reason": "Bonferroni divides the nominal 5% false-red budget across rows.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1006,
+ "completion_tokens": 478,
+ "reasoning_tokens": 305,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.2,
+ "completion_tokens_all": 478,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "guardrail gate",
+   "relation": "uses",
+   "target": "pooled green-build baseline",
+   "verdict": "supported",
+   "reason": "Guardrail gate Fisher-tests rows against the pooled green-build baseline."
+  },
+  {
+   "id": 1,
+   "source": "Bonferroni",
+   "relation": "uses",
+   "target": "false-red budget",
+   "verdict": "supported",
+   "reason": "Bonferroni divides the nominal 5% false-red budget across rows."
+  },
+  {
+   "id": 2,
+   "source": "leak canary",
+   "relation": "contrasts_with",
+   "target": "tool-call trap",
+   "verdict": "supported",
+   "reason": "Quote sets leak canary and tool-call trap against each other with \"while\"."
+  },
+  {
+   "id": 3,
+   "source": "baseline-delta flip",
+   "relation": "contrasts_with",
+   "target": "pooled-baseline test",
+   "verdict": "supported",
+   "reason": "Quote contrasts two distinct tests with different catches."
+  }
+ ]
+}
