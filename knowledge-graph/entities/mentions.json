@@ -42144,7 +42144,7 @@
   "type": "Organization",
   "quote": "The mechanism comes from the Thinkpol source",
   "id": "thinkpol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
@@ -42153,7 +42153,7 @@
   "type": "Method",
   "quote": "the monitor pairs the trace read-only with presence detection",
   "id": "presence-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
@@ -42162,7 +42162,7 @@
   "type": "Concept",
   "quote": "the model substitutes codewords: learned steganography that generalizes to unseen cases",
   "id": "steganography",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
@@ -42171,7 +42171,7 @@
   "type": "Concept",
   "quote": "unfaithful traces averaged 2,064 tokens against 1,439 for honest ones",
   "id": "unfaithful-traces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
@@ -42180,7 +42180,7 @@
   "type": "Concept",
   "quote": "architectures that reason in continuous latent space (neuralese) and produce no legible trace at all",
   "id": "neuralese",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
@@ -42207,7 +42207,7 @@
   "type": "Concept",
   "quote": "training against the reasoning trace spends it",
   "id": "training-against-the-reasoning-trace",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
@@ -69630,7 +69630,7 @@
   "type": "Paper",
   "quote": "Notes on: Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window - Thinkpol",
   "id": "don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
@@ -69666,7 +69666,7 @@
   "type": "Concept",
   "quote": "a weaker model reading the chain-of-thought caught ~95% of systemic reward hacks versus ~60% from actions alone",
   "id": "actions-alone",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
@@ -69702,7 +69702,7 @@
   "type": "Paper",
   "quote": "A July 2025 position paper from 41 researchers across OpenAI, Anthropic, Google DeepMind, UK AISI, Apollo and METR",
   "id": "july-2025-position-paper",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
@@ -69720,7 +69720,7 @@
   "type": "Concept",
   "quote": "Chain-of-thought reading beats action watching for catching reward hacks.",
   "id": "action-watching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
@@ -69738,7 +69738,7 @@
   "type": "Concept",
   "quote": "OpenAI called this obfuscated reward hacking and urged a 'monitorability tax'.",
   "id": "monitorability-tax",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
@@ -69810,7 +69810,7 @@
   "type": "Paper",
   "quote": "The joint position paper: monitorability rests on two legs.",
   "id": "joint-position-paper",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
@@ -69819,7 +69819,7 @@
   "type": "Person",
   "quote": "endorsed by Bengio, Hinton and Sutskever",
   "id": "bengio",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
@@ -69828,7 +69828,7 @@
   "type": "Concept",
   "quote": "both legs can be broken by training against the trace",
   "id": "training-against-the-trace",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
@@ -69837,7 +69837,7 @@
   "type": "Concept",
   "quote": "latent-space architectures with no legible trace",
   "id": "latent-space-architectures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
@@ -112572,6 +112572,222 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+  "type": "Paper",
+  "quote": "Notes on: Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+  "id": "self--and-other-labels-induce-bidirectional-bias-in-llm-judges",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "LLM Judges",
+  "type": "Concept",
+  "quote": "Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "narrative constraints",
+  "type": "Concept",
+  "quote": "score sets of narrative constraints selected from a shared pool of 200",
+  "id": "narrative-constraints",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "shared pool of 200",
+  "type": "Dataset",
+  "quote": "selected from a shared pool of 200",
+  "id": "shared-pool-of-200",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "self-preference",
+  "type": "Concept",
+  "quote": "the apparent self-preference largely disappears",
+  "id": "self-preference",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "blind evaluation",
+  "type": "Method",
+  "quote": "Under blind evaluation, the apparent self-preference largely disappears",
+  "id": "blind-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "labeled conditions",
+  "type": "Concept",
+  "quote": "under labeled conditions self- and other-labels alone shift scores bidirectionally",
+  "id": "labeled-conditions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "selection quality",
+  "type": "Concept",
+  "quote": "once selection quality and judge severity are controlled",
+  "id": "selection-quality",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "judge severity",
+  "type": "Concept",
+  "quote": "once selection quality and judge severity are controlled",
+  "id": "judge-severity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "self- and other-labels",
+  "type": "Concept",
+  "quote": "self- and other-labels alone shift scores bidirectionally",
+  "id": "self--and-other-labels",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "Narrative selection",
+  "type": "Concept",
+  "quote": "Narrative selection is a controlled instrument for judge behavior.",
+  "id": "narrative-selection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "k-NN classifier",
+  "type": "Method",
+  "quote": "selections carry a statistically recoverable model-specific signature (k-NN classifier accuracy 0.507 vs. null mean 0.095, p<.001)",
+  "id": "k-nn-classifier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "self-labels",
+  "type": "Concept",
+  "quote": "Self-labels alone inflate scores over other-labels.",
+  "id": "self-labels",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "other-labels",
+  "type": "Concept",
+  "quote": "self-labels elevate scores over other-labels by 0.29-0.57",
+  "id": "other-labels",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "low-discrimination judges",
+  "type": "Concept",
+  "quote": "excluding the two low-discrimination judges (Llama 4 Maverick and Mistral Large 3)",
+  "id": "low-discrimination-judges",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "Llama 4 Maverick",
+  "type": "Tool",
+  "quote": "excluding the two low-discrimination judges (Llama 4 Maverick and Mistral Large 3)",
+  "id": "llama-4-maverick",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "Mistral Large 3",
+  "type": "Tool",
+  "quote": "excluding the two low-discrimination judges (Llama 4 Maverick and Mistral Large 3)",
+  "id": "mistral-large-3",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.7",
+  "type": "Tool",
+  "quote": "Claude Opus 4.7 and DeepSeek-V4-Pro inflate self-labels only",
+  "id": "claude-opus-4.7",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "DeepSeek-V4-Pro",
+  "type": "Tool",
+  "quote": "Claude Opus 4.7 and DeepSeek-V4-Pro inflate self-labels only",
+  "id": "deepseek-v4-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "GPT-5.5 shows other-penalty",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "Experiment 2",
+  "type": "Method",
+  "quote": "In Experiment 2, self-labels elevate scores over other-labels by 0.29-0.57",
+  "id": "experiment-2",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "90 style-normalized research proposals",
+  "type": "Dataset",
+  "quote": "In a replication on 90 style-normalized research proposals",
+  "id": "90-style-normalized-research-proposals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "self-other gaps",
+  "type": "Concept",
+  "quote": "The raw self-other gaps in the data",
+  "id": "self-other-gaps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+  "kind": "source-note",
+  "surface": "confounds",
+  "type": "Concept",
+  "quote": "control for such confounds",
+  "id": "confounds",
+  "how": "new"
+ },
+ {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges",
   "kind": "source-note",
   "surface": "self-preference",
@@ -148362,6 +148578,105 @@
   "type": "Tool",
   "quote": "it reliably breaks past models up to GPT-5.5",
   "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+  "kind": "evergreen",
+  "surface": "self-preference",
+  "type": "Concept",
+  "quote": "apparent self-preference is a confound of selection quality and judge severity",
+  "id": "self-preference",
+  "how": "alias"
+ },
+ {
+  "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+  "kind": "evergreen",
+  "surface": "k-NN source classifier",
+  "type": "Method",
+  "quote": "with a k-NN source classifier reaching 0.507 accuracy against a null mean of 0.095",
+  "id": "k-nn-source-classifier",
+  "how": "new"
+ },
+ {
+  "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "reaching 0.507 accuracy against a null mean of 0.095",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+  "kind": "evergreen",
+  "surface": "Chae et al.",
+  "type": "Person",
+  "quote": "Chae et al. used a narrative-selection instrument",
+  "id": "chae-et-al.",
+  "how": "new"
+ },
+ {
+  "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+  "kind": "evergreen",
+  "surface": "Kimi K2.6",
+  "type": "Tool",
+  "quote": "Kimi K2.6, GPT-5.5 and Claude Opus 4.7 rated their own selections higher",
+  "id": "kimi-2.6",
+  "how": "alias"
+ },
+ {
+  "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+  "kind": "evergreen",
+  "surface": "Grok 4.3",
+  "type": "Tool",
+  "quote": "Grok 4.3 and Qwen3.6-35B-A3B lower",
+  "id": "grok-4.3",
+  "how": "alias"
+ },
+ {
+  "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+  "kind": "evergreen",
+  "surface": "selection quality",
+  "type": "Concept",
+  "quote": "apparent self-preference is a confound of selection quality and judge severity",
+  "id": "selection-quality",
+  "how": "alias"
+ },
+ {
+  "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+  "kind": "evergreen",
+  "surface": "judge severity",
+  "type": "Concept",
+  "quote": "apparent self-preference is a confound of selection quality and judge severity",
+  "id": "judge-severity",
+  "how": "alias"
+ },
+ {
+  "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+  "kind": "evergreen",
+  "surface": "authorship label",
+  "type": "Concept",
+  "quote": "treat the authorship label as a separate channel to measure",
+  "id": "authorship-labels",
+  "how": "alias"
+ },
+ {
+  "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+  "kind": "evergreen",
+  "surface": "Blinding",
+  "type": "Concept",
+  "quote": "blinding hides names, not self-preference",
+  "id": "blinding",
+  "how": "alias"
+ },
+ {
+  "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+  "kind": "evergreen",
+  "surface": "tau",
+  "type": "Metric",
+  "quote": "between-judge variability at tau = 0.41-0.63",
+  "id": "tau",
   "how": "alias"
  },
  {

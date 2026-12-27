@@ -1,0 +1,145 @@
+{
+ "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "045fc9dd716c7125",
+ "extracted_at": "2026-12-27T14:21:08-05:00",
+ "prompt_tokens": 1597,
+ "completion_tokens": 5539,
+ "reasoning_tokens": 4605,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 151.5,
+ "completion_tokens_all": 5539,
+ "entities": [
+  {
+   "name": "self-preference",
+   "type": "Concept",
+   "quote": "apparent self-preference is a confound of selection quality and judge severity"
+  },
+  {
+   "name": "k-NN source classifier",
+   "type": "Method",
+   "quote": "with a k-NN source classifier reaching 0.507 accuracy against a null mean of 0.095"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "reaching 0.507 accuracy against a null mean of 0.095"
+  },
+  {
+   "name": "Chae et al.",
+   "type": "Person",
+   "quote": "Chae et al. used a narrative-selection instrument"
+  },
+  {
+   "name": "Kimi K2.6",
+   "type": "Tool",
+   "quote": "Kimi K2.6, GPT-5.5 and Claude Opus 4.7 rated their own selections higher"
+  },
+  {
+   "name": "Grok 4.3",
+   "type": "Tool",
+   "quote": "Grok 4.3 and Qwen3.6-35B-A3B lower"
+  },
+  {
+   "name": "selection quality",
+   "type": "Concept",
+   "quote": "apparent self-preference is a confound of selection quality and judge severity"
+  },
+  {
+   "name": "judge severity",
+   "type": "Concept",
+   "quote": "apparent self-preference is a confound of selection quality and judge severity"
+  },
+  {
+   "name": "authorship label",
+   "type": "Concept",
+   "quote": "treat the authorship label as a separate channel to measure"
+  },
+  {
+   "name": "Blinding",
+   "type": "Concept",
+   "quote": "blinding hides names, not self-preference"
+  },
+  {
+   "name": "tau",
+   "type": "Metric",
+   "quote": "between-judge variability at tau = 0.41-0.63"
+  }
+ ],
+ "relations": [
+  {
+   "source": "k-NN source classifier",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "with a k-NN source classifier reaching 0.507 accuracy against a null mean of 0.095",
+   "verifier": "supported",
+   "verifier_reason": "Quote states classifier reaches 0.507 accuracy."
+  },
+  {
+   "source": "Kimi K2.6",
+   "relation": "contrasts_with",
+   "target": "Grok 4.3",
+   "quote": "Kimi K2.6, GPT-5.5 and Claude Opus 4.7 rated their own selections higher; Grok 4.3 and Qwen3.6-35B-A3B lower",
+   "verifier": "supported",
+   "verifier_reason": "Kimi K2.6 rated higher; Grok 4.3 rated lower."
+  },
+  {
+   "source": "self-preference",
+   "relation": "depends_on",
+   "target": "selection quality",
+   "quote": "apparent self-preference is a confound of selection quality and judge severity",
+   "verifier": "supported",
+   "verifier_reason": "Self-preference is a confound of selection quality."
+  },
+  {
+   "source": "self-preference",
+   "relation": "depends_on",
+   "target": "judge severity",
+   "quote": "apparent self-preference is a confound of selection quality and judge severity",
+   "verifier": "supported",
+   "verifier_reason": "Self-preference is a confound of judge severity."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "selection instrument",
+    "type": "Method",
+    "quote": "Chae et al. used a narrative-selection instrument"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Chae et al.",
+    "relation": "uses",
+    "target": "selection instrument",
+    "quote": "Chae et al. used a narrative-selection instrument"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Blinding",
+    "relation": "contrasts_with",
+    "target": "selection instrument",
+    "quote": "Blinding keeps the label out of the prompt; the selection instrument keeps the confound out of the measurement."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

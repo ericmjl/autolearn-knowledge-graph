@@ -126,7 +126,8 @@
     "LLM-as-Judge",
     "LLM-judge",
     "LLM as Judge",
-    "LLM Judge"
+    "LLM Judge",
+    "LLM Judges"
    ],
    "status": "reviewed",
    "review": "Eric approved merge 2026-12-04; canonical name is LLM-as-a-judge"
@@ -39528,7 +39529,9 @@
   "authorship-labels": {
    "name": "authorship labels",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "authorship label"
+   ],
    "status": "auto"
   },
   "output-style": {
@@ -64794,6 +64797,114 @@
   "latent-space-architectures": {
    "name": "latent-space architectures",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "narrative-constraints": {
+   "name": "narrative constraints",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-pool-of-200": {
+   "name": "shared pool of 200",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "labeled-conditions": {
+   "name": "labeled conditions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selection-quality": {
+   "name": "selection quality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-severity": {
+   "name": "judge severity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "narrative-selection": {
+   "name": "Narrative selection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "k-nn-classifier": {
+   "name": "k-NN classifier",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-labels": {
+   "name": "self-labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "other-labels": {
+   "name": "other-labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "low-discrimination-judges": {
+   "name": "low-discrimination judges",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llama-4-maverick": {
+   "name": "Llama 4 Maverick",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mistral-large-3": {
+   "name": "Mistral Large 3",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "experiment-2": {
+   "name": "Experiment 2",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "90-style-normalized-research-proposals": {
+   "name": "90 style-normalized research proposals",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-other-gaps": {
+   "name": "self-other gaps",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confounds": {
+   "name": "confounds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "k-nn-source-classifier": {
+   "name": "k-NN source classifier",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chae-et-al.": {
+   "name": "Chae et al.",
+   "type": "Person",
    "aliases": [],
    "status": "auto"
   }
@@ -100241,6 +100352,66 @@
    "string": 0.756,
    "cosine": 0.711,
    "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "selection quality",
+   "b": "instruction quality",
+   "b_id": "instruction-quality",
+   "string": 0.778,
+   "cosine": 0.757,
+   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge severity",
+   "b": "judge's verdict",
+   "b_id": "judge-s-verdict",
+   "string": 0.828,
+   "cosine": 0.782,
+   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "k-NN classifier",
+   "b": "classifiers",
+   "b_id": "classifiers",
+   "string": 0.8,
+   "cosine": 0.784,
+   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "self-labels",
+   "b": "stale labels",
+   "b_id": "stale-labels",
+   "string": 0.762,
+   "cosine": 0.762,
+   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "k-NN source classifier",
+   "b": "k-NN classifier",
+   "b_id": "k-nn-classifier",
+   "string": 0.811,
+   "cosine": 0.923,
+   "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Chae et al.",
+   "b": "Bao et al.",
+   "b_id": "bao-et-al.",
+   "string": 0.762,
+   "cosine": 0.808,
+   "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

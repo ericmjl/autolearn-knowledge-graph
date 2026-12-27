@@ -1,0 +1,46 @@
+{
+ "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 993,
+ "completion_tokens": 534,
+ "reasoning_tokens": 377,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.4,
+ "completion_tokens_all": 534,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "k-NN source classifier",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote states classifier reaches 0.507 accuracy."
+  },
+  {
+   "id": 1,
+   "source": "Kimi K2.6",
+   "relation": "contrasts_with",
+   "target": "Grok 4.3",
+   "verdict": "supported",
+   "reason": "Kimi K2.6 rated higher; Grok 4.3 rated lower."
+  },
+  {
+   "id": 2,
+   "source": "self-preference",
+   "relation": "depends_on",
+   "target": "selection quality",
+   "verdict": "supported",
+   "reason": "Self-preference is a confound of selection quality."
+  },
+  {
+   "id": 3,
+   "source": "self-preference",
+   "relation": "depends_on",
+   "target": "judge severity",
+   "verdict": "supported",
+   "reason": "Self-preference is a confound of judge severity."
+  }
+ ]
+}

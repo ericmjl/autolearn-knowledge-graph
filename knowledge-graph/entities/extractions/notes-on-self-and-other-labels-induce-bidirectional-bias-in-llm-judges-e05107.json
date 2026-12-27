@@ -1,0 +1,272 @@
+{
+ "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "9f362c2b7a188155",
+ "extracted_at": "2026-12-27T14:30:10-05:00",
+ "seconds": 687.4,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 10908,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+   "type": "Paper",
+   "quote": "Notes on: Self- and Other-Labels Induce Bidirectional Bias in LLM Judges"
+  },
+  {
+   "name": "LLM Judges",
+   "type": "Concept",
+   "quote": "Self- and Other-Labels Induce Bidirectional Bias in LLM Judges"
+  },
+  {
+   "name": "narrative constraints",
+   "type": "Concept",
+   "quote": "score sets of narrative constraints selected from a shared pool of 200"
+  },
+  {
+   "name": "shared pool of 200",
+   "type": "Dataset",
+   "quote": "selected from a shared pool of 200"
+  },
+  {
+   "name": "self-preference",
+   "type": "Concept",
+   "quote": "the apparent self-preference largely disappears"
+  },
+  {
+   "name": "blind evaluation",
+   "type": "Method",
+   "quote": "Under blind evaluation, the apparent self-preference largely disappears"
+  },
+  {
+   "name": "labeled conditions",
+   "type": "Concept",
+   "quote": "under labeled conditions self- and other-labels alone shift scores bidirectionally"
+  },
+  {
+   "name": "selection quality",
+   "type": "Concept",
+   "quote": "once selection quality and judge severity are controlled"
+  },
+  {
+   "name": "judge severity",
+   "type": "Concept",
+   "quote": "once selection quality and judge severity are controlled"
+  },
+  {
+   "name": "self- and other-labels",
+   "type": "Concept",
+   "quote": "self- and other-labels alone shift scores bidirectionally"
+  },
+  {
+   "name": "Narrative selection",
+   "type": "Concept",
+   "quote": "Narrative selection is a controlled instrument for judge behavior."
+  },
+  {
+   "name": "k-NN classifier",
+   "type": "Method",
+   "quote": "selections carry a statistically recoverable model-specific signature (k-NN classifier accuracy 0.507 vs. null mean 0.095, p<.001)"
+  },
+  {
+   "name": "self-labels",
+   "type": "Concept",
+   "quote": "Self-labels alone inflate scores over other-labels."
+  },
+  {
+   "name": "other-labels",
+   "type": "Concept",
+   "quote": "self-labels elevate scores over other-labels by 0.29-0.57"
+  },
+  {
+   "name": "low-discrimination judges",
+   "type": "Concept",
+   "quote": "excluding the two low-discrimination judges (Llama 4 Maverick and Mistral Large 3)"
+  },
+  {
+   "name": "Llama 4 Maverick",
+   "type": "Tool",
+   "quote": "excluding the two low-discrimination judges (Llama 4 Maverick and Mistral Large 3)"
+  },
+  {
+   "name": "Mistral Large 3",
+   "type": "Tool",
+   "quote": "excluding the two low-discrimination judges (Llama 4 Maverick and Mistral Large 3)"
+  },
+  {
+   "name": "Claude Opus 4.7",
+   "type": "Tool",
+   "quote": "Claude Opus 4.7 and DeepSeek-V4-Pro inflate self-labels only"
+  },
+  {
+   "name": "DeepSeek-V4-Pro",
+   "type": "Tool",
+   "quote": "Claude Opus 4.7 and DeepSeek-V4-Pro inflate self-labels only"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "GPT-5.5 shows other-penalty"
+  },
+  {
+   "name": "Experiment 2",
+   "type": "Method",
+   "quote": "In Experiment 2, self-labels elevate scores over other-labels by 0.29-0.57"
+  },
+  {
+   "name": "90 style-normalized research proposals",
+   "type": "Dataset",
+   "quote": "In a replication on 90 style-normalized research proposals"
+  },
+  {
+   "name": "self-other gaps",
+   "type": "Concept",
+   "quote": "The raw self-other gaps in the data"
+  },
+  {
+   "name": "confounds",
+   "type": "Concept",
+   "quote": "control for such confounds"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM Judges",
+   "relation": "uses",
+   "target": "narrative constraints",
+   "quote": "Ten LLM judges score sets of narrative constraints",
+   "verifier": "supported",
+   "verifier_reason": "Judges score sets of narrative constraints; they employ them as input.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "narrative constraints",
+   "relation": "part_of",
+   "target": "shared pool of 200",
+   "quote": "sets of narrative constraints selected from a shared pool of 200",
+   "verifier": "supported",
+   "verifier_reason": "Sets of narrative constraints are selected from a shared pool of 200."
+  },
+  {
+   "source": "blind evaluation",
+   "relation": "contrasts_with",
+   "target": "labeled conditions",
+   "quote": "Under blind evaluation, the apparent self-preference largely disappears once selection quality and judge severity are controlled, and under labeled conditions self- and other-labels alone shift scores bidirectionally",
+   "verifier": "supported",
+   "verifier_reason": "Blind evaluation and labeled conditions are set against each other."
+  },
+  {
+   "source": "self-preference",
+   "relation": "depends_on",
+   "target": "selection quality",
+   "quote": "the apparent self-preference largely disappears once selection quality and judge severity are controlled",
+   "verifier": "supported",
+   "verifier_reason": "Self-preference disappears once selection quality is controlled."
+  },
+  {
+   "source": "self-preference",
+   "relation": "depends_on",
+   "target": "judge severity",
+   "quote": "the apparent self-preference largely disappears once selection quality and judge severity are controlled",
+   "verifier": "supported",
+   "verifier_reason": "Self-preference disappears once judge severity is controlled."
+  },
+  {
+   "source": "Narrative selection",
+   "relation": "uses",
+   "target": "k-NN classifier",
+   "quote": "Narrative selection is a controlled instrument for judge behavior. The task eliminates stylistic confounds by design: selections carry a statistically recoverable model-specific signature (k-NN classifier accuracy 0.507 vs. null mean 0.095, p<.001)",
+   "verifier": "supported",
+   "verifier_reason": "Selections carry a signature recoverable by a k-NN classifier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "self-labels",
+   "relation": "contrasts_with",
+   "target": "other-labels",
+   "quote": "Self-labels alone inflate scores over other-labels.",
+   "verifier": "supported",
+   "verifier_reason": "Self-labels are set against other-labels (inflate over them)."
+  },
+  {
+   "source": "Llama 4 Maverick",
+   "relation": "part_of",
+   "target": "low-discrimination judges",
+   "quote": "excluding the two low-discrimination judges (Llama 4 Maverick and Mistral Large 3)",
+   "verifier": "supported",
+   "verifier_reason": "Llama 4 Maverick is one of the two low-discrimination judges."
+  },
+  {
+   "source": "Mistral Large 3",
+   "relation": "part_of",
+   "target": "low-discrimination judges",
+   "quote": "excluding the two low-discrimination judges (Llama 4 Maverick and Mistral Large 3)",
+   "verifier": "supported",
+   "verifier_reason": "Mistral Large 3 is one of the two low-discrimination judges."
+  },
+  {
+   "source": "Claude Opus 4.7",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "quote": "Claude Opus 4.7 and DeepSeek-V4-Pro inflate self-labels only; GPT-5.5 shows other-penalty",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus 4.7 and GPT-5.5 show opposite label effects."
+  },
+  {
+   "source": "DeepSeek-V4-Pro",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "quote": "Claude Opus 4.7 and DeepSeek-V4-Pro inflate self-labels only; GPT-5.5 shows other-penalty",
+   "verifier": "supported",
+   "verifier_reason": "DeepSeek-V4-Pro and GPT-5.5 show opposite label effects."
+  },
+  {
+   "source": "Llama 4 Maverick",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "quote": "GPT-5.5 shows other-penalty). Llama 4 Maverick deflates under both labels.",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.5 other-penalty vs Llama 4 Maverick deflation under both labels."
+  },
+  {
+   "source": "Experiment 2",
+   "relation": "uses",
+   "target": "self-labels",
+   "quote": "In Experiment 2, self-labels elevate scores over other-labels by 0.29-0.57",
+   "verifier": "supported",
+   "verifier_reason": "Experiment 2 uses self-labels to elevate scores.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "selection quality",
+   "relation": "contrasts_with",
+   "target": "self-preference",
+   "quote": "The raw self-other gaps in the data were attributable to selection quality and judge severity rather than genuine self-preference",
+   "verifier": "supported",
+   "verifier_reason": "Gaps attributable to selection quality rather than self-preference."
+  },
+  {
+   "source": "judge severity",
+   "relation": "contrasts_with",
+   "target": "self-preference",
+   "quote": "The raw self-other gaps in the data were attributable to selection quality and judge severity rather than genuine self-preference",
+   "verifier": "supported",
+   "verifier_reason": "Gaps attributable to judge severity rather than self-preference."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 28,
+  "relations": 15
+ },
+ "rejected_by_verifier": []
+}

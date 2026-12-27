@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+ "verifier_version": "v2",
+ "candidates": 15,
+ "prompt_tokens": 1492,
+ "completion_tokens": 2016,
+ "reasoning_tokens": 1393,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 45.0,
+ "completion_tokens_all": 2016,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM Judges",
+   "relation": "uses",
+   "target": "narrative constraints",
+   "verdict": "supported",
+   "reason": "Judges score sets of narrative constraints; they employ them as input."
+  },
+  {
+   "id": 1,
+   "source": "narrative constraints",
+   "relation": "part_of",
+   "target": "shared pool of 200",
+   "verdict": "supported",
+   "reason": "Sets of narrative constraints are selected from a shared pool of 200."
+  },
+  {
+   "id": 2,
+   "source": "blind evaluation",
+   "relation": "contrasts_with",
+   "target": "labeled conditions",
+   "verdict": "supported",
+   "reason": "Blind evaluation and labeled conditions are set against each other."
+  },
+  {
+   "id": 3,
+   "source": "self-preference",
+   "relation": "depends_on",
+   "target": "selection quality",
+   "verdict": "supported",
+   "reason": "Self-preference disappears once selection quality is controlled."
+  },
+  {
+   "id": 4,
+   "source": "self-preference",
+   "relation": "depends_on",
+   "target": "judge severity",
+   "verdict": "supported",
+   "reason": "Self-preference disappears once judge severity is controlled."
+  },
+  {
+   "id": 5,
+   "source": "Narrative selection",
+   "relation": "uses",
+   "target": "k-NN classifier",
+   "verdict": "supported",
+   "reason": "Selections carry a signature recoverable by a k-NN classifier."
+  },
+  {
+   "id": 6,
+   "source": "self-labels",
+   "relation": "contrasts_with",
+   "target": "other-labels",
+   "verdict": "supported",
+   "reason": "Self-labels are set against other-labels (inflate over them)."
+  },
+  {
+   "id": 7,
+   "source": "Llama 4 Maverick",
+   "relation": "part_of",
+   "target": "low-discrimination judges",
+   "verdict": "supported",
+   "reason": "Llama 4 Maverick is one of the two low-discrimination judges."
+  },
+  {
+   "id": 8,
+   "source": "Mistral Large 3",
+   "relation": "part_of",
+   "target": "low-discrimination judges",
+   "verdict": "supported",
+   "reason": "Mistral Large 3 is one of the two low-discrimination judges."
+  },
+  {
+   "id": 9,
+   "source": "Claude Opus 4.7",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "verdict": "supported",
+   "reason": "Claude Opus 4.7 and GPT-5.5 show opposite label effects."
+  },
+  {
+   "id": 10,
+   "source": "DeepSeek-V4-Pro",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "verdict": "supported",
+   "reason": "DeepSeek-V4-Pro and GPT-5.5 show opposite label effects."
+  },
+  {
+   "id": 11,
+   "source": "Llama 4 Maverick",
+   "relation": "contrasts_with",
+   "target": "GPT-5.5",
+   "verdict": "supported",
+   "reason": "GPT-5.5 other-penalty vs Llama 4 Maverick deflation under both labels."
+  },
+  {
+   "id": 12,
+   "source": "Experiment 2",
+   "relation": "uses",
+   "target": "self-labels",
+   "verdict": "supported",
+   "reason": "Experiment 2 uses self-labels to elevate scores."
+  },
+  {
+   "id": 13,
+   "source": "selection quality",
+   "relation": "contrasts_with",
+   "target": "self-preference",
+   "verdict": "supported",
+   "reason": "Gaps attributable to selection quality rather than self-preference."
+  },
+  {
+   "id": 14,
+   "source": "judge severity",
+   "relation": "contrasts_with",
+   "target": "self-preference",
+   "verdict": "supported",
+   "reason": "Gaps attributable to judge severity rather than self-preference."
+  }
+ ]
+}
