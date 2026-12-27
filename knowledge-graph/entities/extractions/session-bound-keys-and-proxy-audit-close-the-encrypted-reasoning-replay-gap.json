@@ -1,0 +1,130 @@
+{
+ "note": "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bc332a50036abf7d",
+ "extracted_at": "2026-12-27T12:22:34-05:00",
+ "prompt_tokens": 1458,
+ "completion_tokens": 9585,
+ "reasoning_tokens": 8497,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 266.0,
+ "completion_tokens_all": 9585,
+ "entities": [
+  {
+   "name": "encrypted reasoning replay gap",
+   "type": "Concept",
+   "quote": "Session-bound keys and proxy audit close the encrypted reasoning replay gap"
+  },
+  {
+   "name": "opaque signature blobs",
+   "type": "Concept",
+   "quote": "Providers hand opaque signature blobs to clients so stateless calls can resume later"
+  },
+  {
+   "name": "Claude Opus 4.8",
+   "type": "Tool",
+   "quote": "a block from Claude Opus 4.8 validated against Claude Haiku 4.5"
+  },
+  {
+   "name": "Claude Haiku 4.5",
+   "type": "Tool",
+   "quote": "a block from Claude Opus 4.8 validated against Claude Haiku 4.5"
+  },
+  {
+   "name": "HMAC",
+   "type": "Method",
+   "quote": "Binding the blob to the account, session, model version, and timestamp in the HMAC input"
+  },
+  {
+   "name": "policy-aware proxy",
+   "type": "Tool",
+   "quote": "A policy-aware proxy can then enforce the binding without the provider key"
+  },
+  {
+   "name": "Rye",
+   "type": "Organization",
+   "quote": "According to the Rye source, the standard observability stack skips opaque blobs"
+  },
+  {
+   "name": "standard observability stack",
+   "type": "Tool",
+   "quote": "According to the Rye source, the standard observability stack skips opaque blobs"
+  },
+  {
+   "name": "application-side controls",
+   "type": "Concept",
+   "quote": "according to the application-side controls note, builders own retention, telemetry exclusion, and tenant boundaries after the provider ships fixes"
+  },
+  {
+   "name": "encrypted reasoning block",
+   "type": "Concept",
+   "quote": "Treat every encrypted reasoning block as replayable state with an expiry schedule and a boundary policy"
+  },
+  {
+   "name": "invisible blob",
+   "type": "Concept",
+   "quote": "not as an invisible blob"
+  },
+  {
+   "name": "audit record",
+   "type": "Concept",
+   "quote": "keep an audit record with reasoning_block_present, size_bytes, model, session_id, and turn"
+  }
+ ],
+ "relations": [
+  {
+   "source": "policy-aware proxy",
+   "relation": "uses",
+   "target": "audit record",
+   "quote": "A policy-aware proxy can then enforce the binding without the provider key: flag requests that carry reasoning fields when extended thinking is off, alert on size anomalies, compare a session's recorded model version against the block's before forwarding, strip thinking and signature fields before any third-party integration, and keep an audit record with reasoning_block_present, size_bytes, model, session_id, and turn.",
+   "verifier": "supported",
+   "verifier_reason": "Proxy explicitly keeps an audit record with fields.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "encrypted reasoning block",
+   "relation": "contrasts_with",
+   "target": "invisible blob",
+   "quote": "Treat every encrypted reasoning block as replayable state with an expiry schedule and a boundary policy, not as an invisible blob",
+   "verifier": "supported",
+   "verifier_reason": "Quote says treat block as replayable state, not invisible blob."
+  },
+  {
+   "source": "Claude Opus 4.8",
+   "relation": "contrasts_with",
+   "target": "Claude Haiku 4.5",
+   "quote": "a block from Claude Opus 4.8 validated against Claude Haiku 4.5",
+   "verifier": "supported",
+   "verifier_reason": "Opus block is validated against Haiku, setting them against each other."
+  },
+  {
+   "source": "standard observability stack",
+   "relation": "contrasts_with",
+   "target": "application-side controls",
+   "quote": "According to the Rye source, the standard observability stack skips opaque blobs because it assumes plaintext fields are what matter, so secrets the model reasoned about never surface in any field the tooling inspects; according to the application-side controls note, builders own retention, telemetry exclusion, and tenant boundaries after the provider ships fixes.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts observability stack behavior with application-side controls."
+  },
+  {
+   "source": "Rye",
+   "relation": "contrasts_with",
+   "target": "application-side controls",
+   "quote": "According to the Rye source, the standard observability stack skips opaque blobs because it assumes plaintext fields are what matter, so secrets the model reasoned about never surface in any field the tooling inspects; according to the application-side controls note, builders own retention, telemetry exclusion, and tenant boundaries after the provider ships fixes.",
+   "verifier": "supported",
+   "verifier_reason": "Rye source is set against the application-side controls note."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

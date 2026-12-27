@@ -500,7 +500,8 @@
    "name": "encrypted reasoning blocks",
    "type": "Concept",
    "aliases": [
-    "Encrypted blocks"
+    "Encrypted blocks",
+    "encrypted reasoning block"
    ],
    "status": "reviewed",
    "review": "Eric approved merge 2026-12-04; canonical name is encrypted reasoning blocks"
@@ -64618,6 +64619,90 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "encrypted-reasoning": {
+   "name": "Encrypted reasoning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-replay-surfaces": {
+   "name": "Three replay surfaces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-session-replay": {
+   "name": "Cross-session replay",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-user-replay": {
+   "name": "Cross-user replay",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "policy-aware-proxy": {
+   "name": "Policy-aware proxy",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hmac": {
+   "name": "HMAC",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "audit-metadata": {
+   "name": "Audit metadata",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "plaintext-fields": {
+   "name": "Plaintext fields",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "secret-scanner": {
+   "name": "Secret scanner",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "encrypted-reasoning-replay-gap": {
+   "name": "encrypted reasoning replay gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "opaque-signature-blobs": {
+   "name": "opaque signature blobs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rye": {
+   "name": "Rye",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "standard-observability-stack": {
+   "name": "standard observability stack",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "invisible-blob": {
+   "name": "invisible blob",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -99943,6 +100028,76 @@
    "string": 0.75,
    "cosine": 0.965,
    "note": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Encrypted reasoning",
+   "b": "decrypted reasoning",
+   "b_id": "decrypted-reasoning",
+   "string": 0.947,
+   "cosine": 0.895,
+   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Three replay surfaces",
+   "b": "Three replay modes",
+   "b_id": "three-replay-modes",
+   "string": 0.757,
+   "cosine": 0.803,
+   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Cross-session replay",
+   "b": "Cross-session memory decay",
+   "b_id": "cross-session-memory-decay",
+   "string": 0.783,
+   "cosine": 0.827,
+   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Cross-user replay",
+   "b": "Cross-session replay",
+   "b_id": "cross-session-replay",
+   "string": 0.811,
+   "cosine": 0.901,
+   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Audit metadata",
+   "b": "Judge metadata",
+   "b_id": "judge-metadata",
+   "string": 0.786,
+   "cosine": 0.769,
+   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "encrypted reasoning replay gap",
+   "b": "encrypted reasoning traces",
+   "b_id": "encrypted-reasoning-traces",
+   "string": 0.8,
+   "cosine": 0.807,
+   "note": "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "opaque signature blobs",
+   "b": "Opaque blobs",
+   "b_id": "opaque-blobs",
+   "string": 0.688,
+   "cosine": 0.885,
+   "note": "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-encrypted-reasoning-is-still-agent-state",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1296,
+ "completion_tokens": 763,
+ "reasoning_tokens": 525,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.7,
+ "completion_tokens_all": 763,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Cross-model replay",
+   "relation": "part_of",
+   "target": "Three replay surfaces",
+   "verdict": "supported",
+   "reason": "Quote lists cross-model replay among the three replay surfaces."
+  },
+  {
+   "id": 1,
+   "source": "Cross-session replay",
+   "relation": "part_of",
+   "target": "Three replay surfaces",
+   "verdict": "supported",
+   "reason": "Quote lists cross-session replay among the three replay surfaces."
+  },
+  {
+   "id": 2,
+   "source": "Cross-user replay",
+   "relation": "part_of",
+   "target": "Three replay surfaces",
+   "verdict": "supported",
+   "reason": "Quote lists cross-user replay among the three replay surfaces."
+  },
+  {
+   "id": 3,
+   "source": "Encrypted reasoning",
+   "relation": "uses",
+   "target": "HMAC",
+   "verdict": "supported",
+   "reason": "Quote says encrypted reasoning block is bound via HMAC input fields."
+  },
+  {
+   "id": 4,
+   "source": "Policy-aware proxy",
+   "relation": "uses",
+   "target": "Audit metadata",
+   "verdict": "supported",
+   "reason": "Quote says the proxy sees audit metadata fields it cannot decrypt."
+  },
+  {
+   "id": 5,
+   "source": "Secret scanner",
+   "relation": "depends_on",
+   "target": "Plaintext fields",
+   "verdict": "supported",
+   "reason": "Quote says secret scanners assume plaintext fields are what matter."
+  }
+ ]
+}

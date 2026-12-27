@@ -1,0 +1,54 @@
+{
+ "note": "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1199,
+ "completion_tokens": 943,
+ "reasoning_tokens": 750,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.4,
+ "completion_tokens_all": 943,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "policy-aware proxy",
+   "relation": "uses",
+   "target": "audit record",
+   "verdict": "supported",
+   "reason": "Proxy explicitly keeps an audit record with fields."
+  },
+  {
+   "id": 1,
+   "source": "encrypted reasoning block",
+   "relation": "contrasts_with",
+   "target": "invisible blob",
+   "verdict": "supported",
+   "reason": "Quote says treat block as replayable state, not invisible blob."
+  },
+  {
+   "id": 2,
+   "source": "Claude Opus 4.8",
+   "relation": "contrasts_with",
+   "target": "Claude Haiku 4.5",
+   "verdict": "supported",
+   "reason": "Opus block is validated against Haiku, setting them against each other."
+  },
+  {
+   "id": 3,
+   "source": "standard observability stack",
+   "relation": "contrasts_with",
+   "target": "application-side controls",
+   "verdict": "supported",
+   "reason": "Quote contrasts observability stack behavior with application-side controls."
+  },
+  {
+   "id": 4,
+   "source": "Rye",
+   "relation": "contrasts_with",
+   "target": "application-side controls",
+   "verdict": "supported",
+   "reason": "Rye source is set against the application-side controls note."
+  }
+ ]
+}
