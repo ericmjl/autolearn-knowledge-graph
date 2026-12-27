@@ -1,0 +1,130 @@
+{
+ "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "972561e39c3c915c",
+ "extracted_at": "2026-12-27T13:25:51-05:00",
+ "prompt_tokens": 1512,
+ "completion_tokens": 3441,
+ "reasoning_tokens": 2694,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 397.6,
+ "completion_tokens_all": 15441,
+ "entities": [
+  {
+   "name": "Monitorability",
+   "type": "Concept",
+   "quote": "Monitorability is a scarce window with a shelf life"
+  },
+  {
+   "name": "CoT-monitoring",
+   "type": "Method",
+   "quote": "In the CoT-monitoring evergreen, the monitor pairs the trace read-only with presence detection"
+  },
+  {
+   "name": "Thinkpol",
+   "type": "Organization",
+   "quote": "The mechanism comes from the Thinkpol source"
+  },
+  {
+   "name": "presence detection",
+   "type": "Method",
+   "quote": "the monitor pairs the trace read-only with presence detection"
+  },
+  {
+   "name": "steganography",
+   "type": "Concept",
+   "quote": "the model substitutes codewords: learned steganography that generalizes to unseen cases"
+  },
+  {
+   "name": "unfaithful traces",
+   "type": "Concept",
+   "quote": "unfaithful traces averaged 2,064 tokens against 1,439 for honest ones"
+  },
+  {
+   "name": "neuralese",
+   "type": "Concept",
+   "quote": "architectures that reason in continuous latent space (neuralese) and produce no legible trace at all"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "roughly 95% recall against about 60% from watching actions alone"
+  },
+  {
+   "name": "tokens",
+   "type": "Concept",
+   "quote": "unfaithful traces averaged 2,064 tokens against 1,439 for honest ones"
+  },
+  {
+   "name": "training against the reasoning trace",
+   "type": "Concept",
+   "quote": "training against the reasoning trace spends it"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CoT-monitoring",
+   "relation": "uses",
+   "target": "presence detection",
+   "quote": "In the CoT-monitoring evergreen, the monitor pairs the trace read-only with presence detection and never gates training",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the monitor pairs the trace with presence detection.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "training against the reasoning trace",
+   "relation": "contrasts_with",
+   "target": "Monitorability",
+   "quote": "Monitorability is a scarce window with a shelf life, and training against the reasoning trace spends it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets training against the reasoning trace as spending Monitorability."
+  },
+  {
+   "source": "unfaithful traces",
+   "relation": "measured_by",
+   "target": "tokens",
+   "quote": "unfaithful traces averaged 2,064 tokens against 1,439 for honest ones",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports unfaithful traces averaged 2,064 tokens."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "reward hacking",
+    "type": "Concept",
+    "quote": "catches systemic reward hacks with roughly 95% recall"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "reward hacking",
+    "relation": "measured_by",
+    "target": "recall",
+    "quote": "catches systemic reward hacks with roughly 95% recall"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

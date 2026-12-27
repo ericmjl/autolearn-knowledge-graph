@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1173,
+ "completion_tokens": 1713,
+ "reasoning_tokens": 1375,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 47.4,
+ "completion_tokens_all": 1713,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window",
+   "relation": "proposed_by",
+   "target": "Thinkpol",
+   "verdict": "supported",
+   "reason": "Byline pairs the paper title with Thinkpol as its source."
+  },
+  {
+   "id": 1,
+   "source": "chain-of-thought",
+   "relation": "improves_on",
+   "target": "actions alone",
+   "verdict": "supported",
+   "reason": "Quote contrasts ~95% CoT catch rate with ~60% from actions alone."
+  },
+  {
+   "id": 2,
+   "source": "chain-of-thought",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "co_mention",
+   "reason": "Recall is attached to the monitor, not to chain-of-thought itself."
+  },
+  {
+   "id": 3,
+   "source": "reward hacks",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "co_mention",
+   "reason": "Recall measures catching reward hacks, not the reward hacks themselves."
+  },
+  {
+   "id": 4,
+   "source": "monitorability tax",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "OpenAI urged a 'monitorability tax', attributing it to OpenAI."
+  },
+  {
+   "id": 5,
+   "source": "chain-of-thought",
+   "relation": "improves_on",
+   "target": "action watching",
+   "verdict": "supported",
+   "reason": "Quote explicitly says chain-of-thought reading beats action watching."
+  },
+  {
+   "id": 6,
+   "source": "joint position paper",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "co_mention",
+   "reason": "OpenAI is one of many contributors; paper is joint, not solely OpenAI."
+  },
+  {
+   "id": 7,
+   "source": "latent-space architectures",
+   "relation": "contrasts_with",
+   "target": "trace",
+   "verdict": "co_mention",
+   "reason": "Quote only notes latent-space architectures lack a legible trace."
+  }
+ ]
+}

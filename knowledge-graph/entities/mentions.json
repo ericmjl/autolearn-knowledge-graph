@@ -42120,6 +42120,96 @@
   "how": "alias"
  },
  {
+  "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
+  "kind": "evergreen",
+  "surface": "Monitorability",
+  "type": "Concept",
+  "quote": "Monitorability is a scarce window with a shelf life",
+  "id": "monitorability",
+  "how": "alias"
+ },
+ {
+  "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
+  "kind": "evergreen",
+  "surface": "CoT-monitoring",
+  "type": "Method",
+  "quote": "In the CoT-monitoring evergreen, the monitor pairs the trace read-only with presence detection",
+  "id": "cot-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
+  "kind": "evergreen",
+  "surface": "Thinkpol",
+  "type": "Organization",
+  "quote": "The mechanism comes from the Thinkpol source",
+  "id": "thinkpol",
+  "how": "new"
+ },
+ {
+  "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
+  "kind": "evergreen",
+  "surface": "presence detection",
+  "type": "Method",
+  "quote": "the monitor pairs the trace read-only with presence detection",
+  "id": "presence-detection",
+  "how": "new"
+ },
+ {
+  "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
+  "kind": "evergreen",
+  "surface": "steganography",
+  "type": "Concept",
+  "quote": "the model substitutes codewords: learned steganography that generalizes to unseen cases",
+  "id": "steganography",
+  "how": "new"
+ },
+ {
+  "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
+  "kind": "evergreen",
+  "surface": "unfaithful traces",
+  "type": "Concept",
+  "quote": "unfaithful traces averaged 2,064 tokens against 1,439 for honest ones",
+  "id": "unfaithful-traces",
+  "how": "new"
+ },
+ {
+  "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
+  "kind": "evergreen",
+  "surface": "neuralese",
+  "type": "Concept",
+  "quote": "architectures that reason in continuous latent space (neuralese) and produce no legible trace at all",
+  "id": "neuralese",
+  "how": "new"
+ },
+ {
+  "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
+  "kind": "evergreen",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "roughly 95% recall against about 60% from watching actions alone",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
+  "kind": "evergreen",
+  "surface": "tokens",
+  "type": "Concept",
+  "quote": "unfaithful traces averaged 2,064 tokens against 1,439 for honest ones",
+  "id": "tokens",
+  "how": "alias"
+ },
+ {
+  "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
+  "kind": "evergreen",
+  "surface": "training against the reasoning trace",
+  "type": "Concept",
+  "quote": "training against the reasoning trace spends it",
+  "id": "training-against-the-reasoning-trace",
+  "how": "new"
+ },
+ {
   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
   "kind": "evergreen",
   "surface": "Monitorability",
@@ -69534,6 +69624,231 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window",
+  "type": "Paper",
+  "quote": "Notes on: Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window - Thinkpol",
+  "id": "don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "Thinkpol",
+  "type": "Organization",
+  "quote": "Notes on: Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window - Thinkpol",
+  "id": "thinkpol",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "CoT Monitoring",
+  "type": "Concept",
+  "quote": "Why CoT Monitoring Is a Fragile Window",
+  "id": "cot-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "chain-of-thought",
+  "type": "Concept",
+  "quote": "The article argues that chain-of-thought monitoring is the one window into machine intent",
+  "id": "chain-of-thought-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "actions alone",
+  "type": "Concept",
+  "quote": "a weaker model reading the chain-of-thought caught ~95% of systemic reward hacks versus ~60% from actions alone",
+  "id": "actions-alone",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "applying the same monitor as a training target collapses its recall toward zero",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "obfuscated reward hacking",
+  "type": "Concept",
+  "quote": "collapses its recall toward zero (obfuscated reward hacking)",
+  "id": "obfuscated-reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "monitorability",
+  "type": "Concept",
+  "quote": "asks teams to measure monitorability and report it in system cards",
+  "id": "monitorability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "July 2025 position paper",
+  "type": "Paper",
+  "quote": "A July 2025 position paper from 41 researchers across OpenAI, Anthropic, Google DeepMind, UK AISI, Apollo and METR",
+  "id": "july-2025-position-paper",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI's experiments show a weaker model reading the chain-of-thought",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "action watching",
+  "type": "Concept",
+  "quote": "Chain-of-thought reading beats action watching for catching reward hacks.",
+  "id": "action-watching",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "reward hacks",
+  "type": "Concept",
+  "quote": "catch systemic reward hacks with roughly 95% recall",
+  "id": "reward-hacks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "monitorability tax",
+  "type": "Concept",
+  "quote": "OpenAI called this obfuscated reward hacking and urged a 'monitorability tax'.",
+  "id": "monitorability-tax",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "Reinforcement learning",
+  "type": "Method",
+  "quote": "Reinforcement learning that penalises specific strings in the scratchpad teaches models to substitute codewords, a learned steganography generalising to unseen cases",
+  "id": "reinforcement-learning-run",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "steganography",
+  "type": "Concept",
+  "quote": "teaches models to substitute codewords, a learned steganography generalising to unseen cases",
+  "id": "steganography",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "Claude 3.7 Sonnet",
+  "type": "Tool",
+  "quote": "Claude 3.7 Sonnet confessed in 20% of cases",
+  "id": "claude-3.7-sonnet",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "DeepSeek R1",
+  "type": "Tool",
+  "quote": "DeepSeek R1 in 29%",
+  "id": "deepseek-r1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "The Anthropic hint study found models verbalised the hints they used less than 20% of the time",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "mechanistic interpretability",
+  "type": "Method",
+  "quote": "mechanistic interpretability shows Claude does mental arithmetic via parallel lookup pathways",
+  "id": "mechanistic-interpretability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "trace",
+  "type": "Concept",
+  "quote": "for hard tasks models must externalise reasoning through the trace while easier ones merely tend to",
+  "id": "trace",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "joint position paper",
+  "type": "Paper",
+  "quote": "The joint position paper: monitorability rests on two legs.",
+  "id": "joint-position-paper",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "Bengio",
+  "type": "Person",
+  "quote": "endorsed by Bengio, Hinton and Sutskever",
+  "id": "bengio",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "training against the trace",
+  "type": "Concept",
+  "quote": "both legs can be broken by training against the trace",
+  "id": "training-against-the-trace",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "latent-space architectures",
+  "type": "Concept",
+  "quote": "latent-space architectures with no legible trace",
+  "id": "latent-space-architectures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+  "kind": "source-note",
+  "surface": "detection",
+  "type": "Concept",
+  "quote": "a trace that says 'let's hack' is detection working, not a failure",
+  "id": "detection",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
   "kind": "source-note",
   "surface": "DRACO",
@@ -70728,7 +71043,7 @@
   "type": "Concept",
   "quote": "encrypted reasoning blocks returned by major LLM APIs are portable across sessions, users, and model versions within a provider family",
   "id": "encrypted-reasoning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
@@ -70755,7 +71070,7 @@
   "type": "Concept",
   "quote": "Three replay surfaces. Cross-model replay (strong to weaker model), cross-session replay (a block from one conversation is valid in another, so a debug-log paste inherits the encoded state), and cross-user replay (315,320 blocks collected from public repositories, including agent frameworks logging full payloads).",
   "id": "three-replay-surfaces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
@@ -70773,7 +71088,7 @@
   "type": "Concept",
   "quote": "cross-session replay (a block from one conversation is valid in another, so a debug-log paste inherits the encoded state)",
   "id": "cross-session-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
@@ -70782,7 +71097,7 @@
   "type": "Concept",
   "quote": "cross-user replay (315,320 blocks collected from public repositories, including agent frameworks logging full payloads)",
   "id": "cross-user-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
@@ -70791,7 +71106,7 @@
   "type": "Tool",
   "quote": "A policy-aware proxy can enforce audit without the encryption key.",
   "id": "policy-aware-proxy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
@@ -70800,7 +71115,7 @@
   "type": "Method",
   "quote": "with those fields in the HMAC input",
   "id": "hmac",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
@@ -70809,7 +71124,7 @@
   "type": "Concept",
   "quote": "audit metadata (reasoning_block_present, size_bytes, model, session_id, turn)",
   "id": "audit-metadata",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
@@ -70818,7 +71133,7 @@
   "type": "Concept",
   "quote": "Every secret scanner, DLP proxy, SIEM pipeline, and log analyzer assumes plaintext fields are what matter.",
   "id": "plaintext-fields",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-is-still-agent-state",
@@ -70827,7 +71142,7 @@
   "type": "Tool",
   "quote": "Every secret scanner, DLP proxy, SIEM pipeline, and log analyzer assumes plaintext fields are what matter.",
   "id": "secret-scanner",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
@@ -148731,7 +149046,7 @@
   "type": "Concept",
   "quote": "Session-bound keys and proxy audit close the encrypted reasoning replay gap",
   "id": "encrypted-reasoning-replay-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap",
@@ -148740,7 +149055,7 @@
   "type": "Concept",
   "quote": "Providers hand opaque signature blobs to clients so stateless calls can resume later",
   "id": "opaque-signature-blobs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap",
@@ -148785,7 +149100,7 @@
   "type": "Organization",
   "quote": "According to the Rye source, the standard observability stack skips opaque blobs",
   "id": "rye",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap",
@@ -148794,7 +149109,7 @@
   "type": "Tool",
   "quote": "According to the Rye source, the standard observability stack skips opaque blobs",
   "id": "standard-observability-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap",
@@ -148821,7 +149136,7 @@
   "type": "Concept",
   "quote": "not as an invisible blob",
   "id": "invisible-blob",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap",

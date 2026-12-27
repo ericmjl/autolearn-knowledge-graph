@@ -47386,7 +47386,9 @@
   "cot-monitoring": {
    "name": "CoT monitoring",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "CoT-monitoring"
+   ],
    "status": "auto"
   },
   "openai-s-emergent-misalignment": {
@@ -51505,7 +51507,8 @@
    "name": "reinforcement learning run",
    "type": "Concept",
    "aliases": [
-    "reinforcement learning"
+    "reinforcement learning",
+    "Reinforcement learning"
    ],
    "status": "auto"
   },
@@ -64700,6 +64703,96 @@
   },
   "invisible-blob": {
    "name": "invisible blob",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thinkpol": {
+   "name": "Thinkpol",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "presence-detection": {
+   "name": "presence detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "steganography": {
+   "name": "steganography",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unfaithful-traces": {
+   "name": "unfaithful traces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "neuralese": {
+   "name": "neuralese",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "training-against-the-reasoning-trace": {
+   "name": "training against the reasoning trace",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window": {
+   "name": "Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "actions-alone": {
+   "name": "actions alone",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "july-2025-position-paper": {
+   "name": "July 2025 position paper",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-watching": {
+   "name": "action watching",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitorability-tax": {
+   "name": "monitorability tax",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "joint-position-paper": {
+   "name": "joint position paper",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bengio": {
+   "name": "Bengio",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "training-against-the-trace": {
+   "name": "training against the trace",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latent-space-architectures": {
+   "name": "latent-space architectures",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -100098,6 +100191,56 @@
    "string": 0.688,
    "cosine": 0.885,
    "note": "session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "presence detection",
+   "b": "probe-based detection",
+   "b_id": "probe-based-detection",
+   "string": 0.769,
+   "cosine": 0.751,
+   "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "action watching",
+   "b": "score-watching",
+   "b_id": "score-watching",
+   "string": 0.759,
+   "cosine": 0.816,
+   "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "monitorability tax",
+   "b": "Monitorability",
+   "b_id": "monitorability",
+   "string": 0.875,
+   "cosine": 0.866,
+   "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "training against the trace",
+   "b": "training against the reasoning trace",
+   "b_id": "training-against-the-reasoning-trace",
+   "string": 0.839,
+   "cosine": 0.908,
+   "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "latent-space architectures",
+   "b": "cascade architecture",
+   "b_id": "cascade-architecture",
+   "string": 0.756,
+   "cosine": 0.711,
+   "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

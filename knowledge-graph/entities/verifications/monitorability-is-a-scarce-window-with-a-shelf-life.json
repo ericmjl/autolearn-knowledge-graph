@@ -1,0 +1,38 @@
+{
+ "note": "monitorability-is-a-scarce-window-with-a-shelf-life",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 940,
+ "completion_tokens": 397,
+ "reasoning_tokens": 276,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.9,
+ "completion_tokens_all": 397,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CoT-monitoring",
+   "relation": "uses",
+   "target": "presence detection",
+   "verdict": "supported",
+   "reason": "Quote says the monitor pairs the trace with presence detection."
+  },
+  {
+   "id": 1,
+   "source": "training against the reasoning trace",
+   "relation": "contrasts_with",
+   "target": "Monitorability",
+   "verdict": "supported",
+   "reason": "Quote sets training against the reasoning trace as spending Monitorability."
+  },
+  {
+   "id": 2,
+   "source": "unfaithful traces",
+   "relation": "measured_by",
+   "target": "tokens",
+   "verdict": "supported",
+   "reason": "Quote reports unfaithful traces averaged 2,064 tokens."
+  }
+ ]
+}

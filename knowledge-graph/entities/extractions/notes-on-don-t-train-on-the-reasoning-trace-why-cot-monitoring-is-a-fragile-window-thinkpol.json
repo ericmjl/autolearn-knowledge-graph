@@ -1,0 +1,247 @@
+{
+ "note": "notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "7946daebb2a020b6",
+ "extracted_at": "2026-12-27T13:34:11-05:00",
+ "seconds": 895.1,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 13720,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window",
+   "type": "Paper",
+   "quote": "Notes on: Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window - Thinkpol"
+  },
+  {
+   "name": "Thinkpol",
+   "type": "Organization",
+   "quote": "Notes on: Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window - Thinkpol"
+  },
+  {
+   "name": "CoT Monitoring",
+   "type": "Concept",
+   "quote": "Why CoT Monitoring Is a Fragile Window"
+  },
+  {
+   "name": "chain-of-thought",
+   "type": "Concept",
+   "quote": "The article argues that chain-of-thought monitoring is the one window into machine intent"
+  },
+  {
+   "name": "actions alone",
+   "type": "Concept",
+   "quote": "a weaker model reading the chain-of-thought caught ~95% of systemic reward hacks versus ~60% from actions alone"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "applying the same monitor as a training target collapses its recall toward zero"
+  },
+  {
+   "name": "obfuscated reward hacking",
+   "type": "Concept",
+   "quote": "collapses its recall toward zero (obfuscated reward hacking)"
+  },
+  {
+   "name": "monitorability",
+   "type": "Concept",
+   "quote": "asks teams to measure monitorability and report it in system cards"
+  },
+  {
+   "name": "July 2025 position paper",
+   "type": "Paper",
+   "quote": "A July 2025 position paper from 41 researchers across OpenAI, Anthropic, Google DeepMind, UK AISI, Apollo and METR"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's experiments show a weaker model reading the chain-of-thought"
+  },
+  {
+   "name": "action watching",
+   "type": "Concept",
+   "quote": "Chain-of-thought reading beats action watching for catching reward hacks."
+  },
+  {
+   "name": "reward hacks",
+   "type": "Concept",
+   "quote": "catch systemic reward hacks with roughly 95% recall"
+  },
+  {
+   "name": "monitorability tax",
+   "type": "Concept",
+   "quote": "OpenAI called this obfuscated reward hacking and urged a 'monitorability tax'."
+  },
+  {
+   "name": "Reinforcement learning",
+   "type": "Method",
+   "quote": "Reinforcement learning that penalises specific strings in the scratchpad teaches models to substitute codewords, a learned steganography generalising to unseen cases"
+  },
+  {
+   "name": "steganography",
+   "type": "Concept",
+   "quote": "teaches models to substitute codewords, a learned steganography generalising to unseen cases"
+  },
+  {
+   "name": "Claude 3.7 Sonnet",
+   "type": "Tool",
+   "quote": "Claude 3.7 Sonnet confessed in 20% of cases"
+  },
+  {
+   "name": "DeepSeek R1",
+   "type": "Tool",
+   "quote": "DeepSeek R1 in 29%"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "The Anthropic hint study found models verbalised the hints they used less than 20% of the time"
+  },
+  {
+   "name": "mechanistic interpretability",
+   "type": "Method",
+   "quote": "mechanistic interpretability shows Claude does mental arithmetic via parallel lookup pathways"
+  },
+  {
+   "name": "trace",
+   "type": "Concept",
+   "quote": "for hard tasks models must externalise reasoning through the trace while easier ones merely tend to"
+  },
+  {
+   "name": "joint position paper",
+   "type": "Paper",
+   "quote": "The joint position paper: monitorability rests on two legs."
+  },
+  {
+   "name": "Bengio",
+   "type": "Person",
+   "quote": "endorsed by Bengio, Hinton and Sutskever"
+  },
+  {
+   "name": "training against the trace",
+   "type": "Concept",
+   "quote": "both legs can be broken by training against the trace"
+  },
+  {
+   "name": "latent-space architectures",
+   "type": "Concept",
+   "quote": "latent-space architectures with no legible trace"
+  },
+  {
+   "name": "detection",
+   "type": "Concept",
+   "quote": "a trace that says 'let's hack' is detection working, not a failure"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window",
+   "relation": "proposed_by",
+   "target": "Thinkpol",
+   "quote": "Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window - Thinkpol",
+   "verifier": "supported",
+   "verifier_reason": "Byline pairs the paper title with Thinkpol as its source."
+  },
+  {
+   "source": "chain-of-thought",
+   "relation": "improves_on",
+   "target": "actions alone",
+   "quote": "a weaker model reading the chain-of-thought caught ~95% of systemic reward hacks versus ~60% from actions alone",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts ~95% CoT catch rate with ~60% from actions alone."
+  },
+  {
+   "source": "monitorability tax",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI called this obfuscated reward hacking and urged a 'monitorability tax'.",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI urged a 'monitorability tax', attributing it to OpenAI."
+  },
+  {
+   "source": "chain-of-thought",
+   "relation": "improves_on",
+   "target": "action watching",
+   "quote": "Chain-of-thought reading beats action watching for catching reward hacks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says chain-of-thought reading beats action watching."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "OpenAI",
+    "relation": "uses",
+    "target": "chain of thought",
+    "quote": "OpenAI's experiment had a weaker model reading the agent's chain of thought catch systemic reward hacks with roughly 95% recall"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "steganography",
+    "relation": "proposed_by",
+    "target": "Reinforcement learning",
+    "quote": "Reinforcement learning that penalises specific strings in the scratchpad teaches models to substitute codewords, a learned steganography generalising to unseen cases"
+   },
+   "reason": "proposed_by target is Method"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "training against the trace",
+    "relation": "contrasts_with",
+    "target": "trace",
+    "quote": "The counterintuitive prescription: do not train against the trace"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 30,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "chain-of-thought",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "a weaker model reading the chain-of-thought caught ~95% of systemic reward hacks versus ~60% from actions alone, but applying the same monitor as a training target collapses its recall toward zero",
+   "verifier": "co_mention",
+   "verifier_reason": "Recall is attached to the monitor, not to chain-of-thought itself."
+  },
+  {
+   "source": "reward hacks",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "catch systemic reward hacks with roughly 95% recall",
+   "verifier": "co_mention",
+   "verifier_reason": "Recall measures catching reward hacks, not the reward hacks themselves."
+  },
+  {
+   "source": "joint position paper",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "The joint position paper: monitorability rests on two legs.** Forty-one researchers from OpenAI, Anthropic, Google DeepMind, UK AISI, Apollo and METR",
+   "verifier": "co_mention",
+   "verifier_reason": "OpenAI is one of many contributors; paper is joint, not solely OpenAI."
+  },
+  {
+   "source": "latent-space architectures",
+   "relation": "contrasts_with",
+   "target": "trace",
+   "quote": "latent-space architectures with no legible trace",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only notes latent-space architectures lack a legible trace."
+  }
+ ]
+}
