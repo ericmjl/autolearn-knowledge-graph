@@ -1,0 +1,38 @@
+{
+ "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 959,
+ "completion_tokens": 780,
+ "reasoning_tokens": 650,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.8,
+ "completion_tokens_all": 780,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Hidden-verdict labeling",
+   "relation": "uses",
+   "target": "Missing-failure versus flagging-good-runs split",
+   "verdict": "supported",
+   "reason": "Quote says run the labeling loop and read the split."
+  },
+  {
+   "id": 1,
+   "source": "Human labeling",
+   "relation": "contrasts_with",
+   "target": "Re-run of the same thresholds",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts human labeling with re-running thresholds."
+  },
+  {
+   "id": 2,
+   "source": "Judge refresh",
+   "relation": "uses",
+   "target": "Human labeling",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but ties human labeling to re-calibration, not judge refresh."
+  }
+ ]
+}

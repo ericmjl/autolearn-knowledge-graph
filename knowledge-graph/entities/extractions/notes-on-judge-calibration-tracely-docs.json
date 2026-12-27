@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-judge-calibration-tracely-docs",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "17cc919223ef127d",
+ "extracted_at": "2026-12-26T21:18:59-05:00",
+ "prompt_tokens": 1417,
+ "completion_tokens": 3374,
+ "reasoning_tokens": 2658,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 125.0,
+ "completion_tokens_all": 3374,
+ "entities": [
+  {
+   "name": "Tracely",
+   "type": "Tool",
+   "quote": "Tracely's docs describe a human calibration loop for LLM judges before they are allowed to block a merge."
+  },
+  {
+   "name": "human calibration loop",
+   "type": "Method",
+   "quote": "Tracely's docs describe a human calibration loop for LLM judges before they are allowed to block a merge."
+  },
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "Tracely's docs describe a human calibration loop for LLM judges before they are allowed to block a merge."
+  },
+  {
+   "name": "pass or fail",
+   "type": "Concept",
+   "quote": "Reviewers pick an evaluator and label runs pass or fail (P or F) in the queue"
+  },
+  {
+   "name": "two error modes",
+   "type": "Concept",
+   "quote": "The numbers split into two error modes: missing failures (the rubric is too coarse) and flagging good runs (the rubric is too strict)."
+  },
+  {
+   "name": "missing failures",
+   "type": "Concept",
+   "quote": "The numbers split into two error modes: missing failures (the rubric is too coarse) and flagging good runs (the rubric is too strict)."
+  },
+  {
+   "name": "flagging good runs",
+   "type": "Concept",
+   "quote": "The numbers split into two error modes: missing failures (the rubric is too coarse) and flagging good runs (the rubric is too strict)."
+  },
+  {
+   "name": "rubric",
+   "type": "Concept",
+   "quote": "The numbers split into two error modes: missing failures (the rubric is too coarse) and flagging good runs (the rubric is too strict)."
+  },
+  {
+   "name": "judge's verdict",
+   "type": "Concept",
+   "quote": "with the judge's verdict hidden until they decide, so the verdict cannot sway them"
+  },
+  {
+   "name": "advisory",
+   "type": "Concept",
+   "quote": "Until the numbers improve, the evaluator stays advisory."
+  }
+ ],
+ "relations": [
+  {
+   "source": "missing failures",
+   "relation": "part_of",
+   "target": "two error modes",
+   "quote": "The numbers split into two error modes: missing failures (the rubric is too coarse) and flagging good runs (the rubric is too strict).",
+   "verifier": "supported",
+   "verifier_reason": "Quote splits numbers into two error modes, listing missing failures as one."
+  },
+  {
+   "source": "flagging good runs",
+   "relation": "part_of",
+   "target": "two error modes",
+   "quote": "The numbers split into two error modes: missing failures (the rubric is too coarse) and flagging good runs (the rubric is too strict).",
+   "verifier": "supported",
+   "verifier_reason": "Quote splits numbers into two error modes, listing flagging good runs as one."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

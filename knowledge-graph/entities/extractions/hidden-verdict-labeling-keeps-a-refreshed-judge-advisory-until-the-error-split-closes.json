@@ -1,0 +1,95 @@
+{
+ "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e367283a81fc576e",
+ "extracted_at": "2026-12-26T21:19:48-05:00",
+ "prompt_tokens": 1454,
+ "completion_tokens": 5653,
+ "reasoning_tokens": 5002,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 174.1,
+ "completion_tokens_all": 5653,
+ "entities": [
+  {
+   "name": "Hidden-verdict labeling",
+   "type": "Method",
+   "quote": "First, run the hidden-verdict labeling loop and read the missing-failure versus flagging-good-runs split"
+  },
+  {
+   "name": "Missing-failure versus flagging-good-runs split",
+   "type": "Concept",
+   "quote": "First, run the hidden-verdict labeling loop and read the missing-failure versus flagging-good-runs split"
+  },
+  {
+   "name": "Human labeling",
+   "type": "Method",
+   "quote": "re-calibration starts with human labeling held at advisory, not with a re-run of the same thresholds"
+  },
+  {
+   "name": "Re-run of the same thresholds",
+   "type": "Method",
+   "quote": "re-calibration starts with human labeling held at advisory, not with a re-run of the same thresholds"
+  },
+  {
+   "name": "Judge refresh",
+   "type": "Concept",
+   "quote": "A judge refresh hands the eval a new instrument, so re-calibration starts with human labeling held at advisory"
+  },
+  {
+   "name": "Tracely",
+   "type": "Tool",
+   "quote": "In the Tracely calibration docs, a reviewer picks an evaluator and labels runs pass or fail while the judge's verdict stays hidden"
+  },
+  {
+   "name": "MCC",
+   "type": "Metric",
+   "quote": "Second, re-measure MCC against every severity bar, critical severity first"
+  },
+  {
+   "name": "Error split",
+   "type": "Concept",
+   "quote": "The error split is the calibration signal"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Hidden-verdict labeling",
+   "relation": "uses",
+   "target": "Missing-failure versus flagging-good-runs split",
+   "quote": "First, run the hidden-verdict labeling loop and read the missing-failure versus flagging-good-runs split",
+   "verifier": "supported",
+   "verifier_reason": "Quote says run the labeling loop and read the split.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Human labeling",
+   "relation": "contrasts_with",
+   "target": "Re-run of the same thresholds",
+   "quote": "re-calibration starts with human labeling held at advisory, not with a re-run of the same thresholds",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts human labeling with re-running thresholds."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Judge refresh",
+   "relation": "uses",
+   "target": "Human labeling",
+   "quote": "A judge refresh hands the eval a new instrument, so re-calibration starts with human labeling held at advisory",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but ties human labeling to re-calibration, not judge refresh."
+  }
+ ]
+}

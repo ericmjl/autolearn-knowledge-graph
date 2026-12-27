@@ -34398,6 +34398,78 @@
   "how": "alias"
  },
  {
+  "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+  "kind": "evergreen",
+  "surface": "Hidden-verdict labeling",
+  "type": "Method",
+  "quote": "First, run the hidden-verdict labeling loop and read the missing-failure versus flagging-good-runs split",
+  "id": "hidden-verdict-labeling",
+  "how": "new"
+ },
+ {
+  "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+  "kind": "evergreen",
+  "surface": "Missing-failure versus flagging-good-runs split",
+  "type": "Concept",
+  "quote": "First, run the hidden-verdict labeling loop and read the missing-failure versus flagging-good-runs split",
+  "id": "missing-failure-versus-flagging-good-runs-split",
+  "how": "new"
+ },
+ {
+  "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+  "kind": "evergreen",
+  "surface": "Human labeling",
+  "type": "Method",
+  "quote": "re-calibration starts with human labeling held at advisory, not with a re-run of the same thresholds",
+  "id": "human-labeling",
+  "how": "new"
+ },
+ {
+  "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+  "kind": "evergreen",
+  "surface": "Re-run of the same thresholds",
+  "type": "Method",
+  "quote": "re-calibration starts with human labeling held at advisory, not with a re-run of the same thresholds",
+  "id": "re-run-of-the-same-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+  "kind": "evergreen",
+  "surface": "Judge refresh",
+  "type": "Concept",
+  "quote": "A judge refresh hands the eval a new instrument, so re-calibration starts with human labeling held at advisory",
+  "id": "judge-refresh",
+  "how": "new"
+ },
+ {
+  "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+  "kind": "evergreen",
+  "surface": "Tracely",
+  "type": "Tool",
+  "quote": "In the Tracely calibration docs, a reviewer picks an evaluator and labels runs pass or fail while the judge's verdict stays hidden",
+  "id": "tracely",
+  "how": "new"
+ },
+ {
+  "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+  "kind": "evergreen",
+  "surface": "MCC",
+  "type": "Metric",
+  "quote": "Second, re-measure MCC against every severity bar, critical severity first",
+  "id": "mcc",
+  "how": "alias"
+ },
+ {
+  "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+  "kind": "evergreen",
+  "surface": "Error split",
+  "type": "Concept",
+  "quote": "The error split is the calibration signal",
+  "id": "error-split",
+  "how": "new"
+ },
+ {
   "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
   "kind": "evergreen",
   "surface": "four-level framework",
@@ -85014,6 +85086,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-judge-calibration-tracely-docs",
+  "kind": "source-note",
+  "surface": "Tracely",
+  "type": "Tool",
+  "quote": "Tracely's docs describe a human calibration loop for LLM judges before they are allowed to block a merge.",
+  "id": "tracely",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-tracely-docs",
+  "kind": "source-note",
+  "surface": "human calibration loop",
+  "type": "Method",
+  "quote": "Tracely's docs describe a human calibration loop for LLM judges before they are allowed to block a merge.",
+  "id": "human-calibration-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-tracely-docs",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Concept",
+  "quote": "Tracely's docs describe a human calibration loop for LLM judges before they are allowed to block a merge.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-tracely-docs",
+  "kind": "source-note",
+  "surface": "pass or fail",
+  "type": "Concept",
+  "quote": "Reviewers pick an evaluator and label runs pass or fail (P or F) in the queue",
+  "id": "pass-or-fail",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-tracely-docs",
+  "kind": "source-note",
+  "surface": "two error modes",
+  "type": "Concept",
+  "quote": "The numbers split into two error modes: missing failures (the rubric is too coarse) and flagging good runs (the rubric is too strict).",
+  "id": "two-error-modes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-tracely-docs",
+  "kind": "source-note",
+  "surface": "missing failures",
+  "type": "Concept",
+  "quote": "The numbers split into two error modes: missing failures (the rubric is too coarse) and flagging good runs (the rubric is too strict).",
+  "id": "missing-failures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-tracely-docs",
+  "kind": "source-note",
+  "surface": "flagging good runs",
+  "type": "Concept",
+  "quote": "The numbers split into two error modes: missing failures (the rubric is too coarse) and flagging good runs (the rubric is too strict).",
+  "id": "flagging-good-runs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-tracely-docs",
+  "kind": "source-note",
+  "surface": "rubric",
+  "type": "Concept",
+  "quote": "The numbers split into two error modes: missing failures (the rubric is too coarse) and flagging good runs (the rubric is too strict).",
+  "id": "rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-tracely-docs",
+  "kind": "source-note",
+  "surface": "judge's verdict",
+  "type": "Concept",
+  "quote": "with the judge's verdict hidden until they decide, so the verdict cannot sway them",
+  "id": "judge-s-verdict",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-tracely-docs",
+  "kind": "source-note",
+  "surface": "advisory",
+  "type": "Concept",
+  "quote": "Until the numbers improve, the evaluator stays advisory.",
+  "id": "advisory",
+  "how": "new"
+ },
+ {
   "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
   "kind": "source-note",
   "surface": "Andrew Ng",
@@ -104487,7 +104649,7 @@
   "type": "Organization",
   "quote": "This Perun Engineering article walks through five production failure patterns that make RAGAS evaluation misleading.",
   "id": "perun-engineering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragas-in-production-five-failure-patterns",
@@ -104505,7 +104667,7 @@
   "type": "Concept",
   "quote": "Pin the exact judge model version in the Faithfulness(llm=...) configuration, not an alias",
   "id": "judge-model-version",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragas-in-production-five-failure-patterns",
@@ -104514,7 +104676,7 @@
   "type": "Metric",
   "quote": "context precision and recall silently shift when the chunking strategy changes",
   "id": "context-precision-and-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragas-in-production-five-failure-patterns",
@@ -104532,7 +104694,7 @@
   "type": "Metric",
   "quote": "Answer relevancy penalizes well-calibrated scoped answers.",
   "id": "answer-relevancy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragas-in-production-five-failure-patterns",
@@ -104550,7 +104712,7 @@
   "type": "Concept",
   "quote": "Judge model swaps invalidate faithfulness comparisons.",
   "id": "judge-model-swaps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragas-in-production-five-failure-patterns",
@@ -104559,7 +104721,7 @@
   "type": "Tool",
   "quote": "concurrency via run_config",
   "id": "run_config",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ragas-in-production-five-failure-patterns",
@@ -136590,7 +136752,7 @@
   "type": "Concept",
   "quote": "Production CI faithfulness gates stay valid only while the judge, chunking, and sampler stay frozen.",
   "id": "faithfulness-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
@@ -136608,7 +136770,7 @@
   "type": "Concept",
   "quote": "moving from 512-token to 256-token chunks redefines the retrieved-context unit, so context precision and recall drift mechanically with chunk size",
   "id": "chunk-size",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",

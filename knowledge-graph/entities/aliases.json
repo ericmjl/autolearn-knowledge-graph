@@ -63329,6 +63329,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "hidden-verdict-labeling": {
+   "name": "Hidden-verdict labeling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "missing-failure-versus-flagging-good-runs-split": {
+   "name": "Missing-failure versus flagging-good-runs split",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-labeling": {
+   "name": "Human labeling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-run-of-the-same-thresholds": {
+   "name": "Re-run of the same thresholds",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-refresh": {
+   "name": "Judge refresh",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tracely": {
+   "name": "Tracely",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "error-split": {
+   "name": "Error split",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-calibration-loop": {
+   "name": "human calibration loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pass-or-fail": {
+   "name": "pass or fail",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-error-modes": {
+   "name": "two error modes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "missing-failures": {
+   "name": "missing failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flagging-good-runs": {
+   "name": "flagging good runs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-s-verdict": {
+   "name": "judge's verdict",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "advisory": {
+   "name": "advisory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -97824,6 +97908,66 @@
    "string": 0.667,
    "cosine": 0.888,
    "note": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Human labeling",
+   "b": "Human labels",
+   "b_id": "human-labels",
+   "string": 0.88,
+   "cosine": 0.944,
+   "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Judge refresh",
+   "b": "judge regression",
+   "b_id": "judge-regression",
+   "string": 0.759,
+   "cosine": 0.819,
+   "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Tracely",
+   "b": "TRACE",
+   "b_id": "trace",
+   "string": 0.833,
+   "cosine": 0.881,
+   "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human calibration loop",
+   "b": "human calibration",
+   "b_id": "human-calibration",
+   "string": 0.872,
+   "cosine": 0.908,
+   "note": "notes-on-judge-calibration-tracely-docs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pass or fail",
+   "b": "pass/fail tests",
+   "b_id": "pass-fail-tests",
+   "string": 0.692,
+   "cosine": 0.933,
+   "note": "notes-on-judge-calibration-tracely-docs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "missing failures",
+   "b": "decision failure",
+   "b_id": "decision-failure",
+   "string": 0.774,
+   "cosine": 0.74,
+   "note": "notes-on-judge-calibration-tracely-docs",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

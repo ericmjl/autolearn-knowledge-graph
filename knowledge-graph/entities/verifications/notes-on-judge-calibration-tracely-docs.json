@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-judge-calibration-tracely-docs",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 921,
+ "completion_tokens": 262,
+ "reasoning_tokens": 170,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.3,
+ "completion_tokens_all": 262,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "missing failures",
+   "relation": "part_of",
+   "target": "two error modes",
+   "verdict": "supported",
+   "reason": "Quote splits numbers into two error modes, listing missing failures as one."
+  },
+  {
+   "id": 1,
+   "source": "flagging good runs",
+   "relation": "part_of",
+   "target": "two error modes",
+   "verdict": "supported",
+   "reason": "Quote splits numbers into two error modes, listing flagging good runs as one."
+  }
+ ]
+}
