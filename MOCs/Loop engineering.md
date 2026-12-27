@@ -446,6 +446,7 @@
 - [[a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline|A guardrail gate Fisher-tests each row against a pooled green-build baseline]]
 - [[thresholds-follow-performance-not-alarms|Thresholds follow performance, not alarms]]
 - [[velocity-ceilings-and-halt-with-handoff-beat-step-budgets|Velocity ceilings and halt-with-handoff beat step budgets]]
+- [[automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss|Automated probe search and adaptive red-teaming catch what fixed probes miss]]
 
 ## Open questions
 

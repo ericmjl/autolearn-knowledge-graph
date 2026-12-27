@@ -140,6 +140,7 @@
 - [[notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main|README.md · patronus-studio/wolf-defender-agent-trace-small at main]]
 - [[notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs|Tamper-Evident Audit Logs for SOC 2 and ISO 27001 | SysLabs]]
 - [[notes-on-building-a-ci-gate-for-prompt-injection-regression|Building a CI Gate for Prompt Injection Regression]]
+- [[notes-on-prod-ready-probes-for-gemini|Prod-Ready Probes for Gemini]]
 
 ## Notes
 

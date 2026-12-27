@@ -116,6 +116,7 @@
 - [[notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling|Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling]]
 - [[notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas|Reproducibility Challenges in Multi-Agent LLM Experiments: The Key Ideas]]
 - [[notes-on-building-a-ci-gate-for-prompt-injection-regression|Building a CI Gate for Prompt Injection Regression]]
+- [[notes-on-prod-ready-probes-for-gemini|Prod-Ready Probes for Gemini]]
 
 ## Notes
 

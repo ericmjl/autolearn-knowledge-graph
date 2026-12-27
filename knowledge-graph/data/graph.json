@@ -46086,6 +46086,60 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/velocity-ceilings-and-halt-with-handoff-beat-step-budgets.md"
+    },
+    {
+      "id": "raw-prod-ready-probes-for-gemini",
+      "type": "RawArticle",
+      "label": "Prod-Ready Probes for Gemini",
+      "title": "Prod-Ready Probes for Gemini",
+      "url": "https://www.emergentmind.com/papers/2601.11516",
+      "hash_sha256": "c2ad3e1644eb45f1",
+      "fetched_at": "2026-12-27T14:02:39Z",
+      "fetch_status": "ok",
+      "domain": "www.emergentmind.com",
+      "path": "raw/prod-ready-probes-for-gemini.md",
+      "created_at": "2026-12-27T14:18:39Z"
+    },
+    {
+      "id": "notes-on-prod-ready-probes-for-gemini",
+      "type": "SourceNote",
+      "label": "Notes on: Prod-Ready Probes for Gemini",
+      "title": "Notes on: Prod-Ready Probes for Gemini",
+      "raw": "prod-ready-probes-for-gemini",
+      "url": "https://www.emergentmind.com/papers/2601.11516",
+      "created_at": "2026-12-27T14:04:13Z",
+      "updated_at": "2026-12-27T14:04:13Z",
+      "path": "source-notes/notes-on-prod-ready-probes-for-gemini.md"
+    },
+    {
+      "id": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+      "type": "EvergreenNote",
+      "label": "Automated probe search and adaptive red-teaming catch what fixed probes miss",
+      "title": "Automated probe search and adaptive red-teaming catch what fixed probes miss",
+      "slug": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+      "inputs": [
+        "notes-on-prod-ready-probes-for-gemini",
+        "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix"
+      ],
+      "provenance_urls": [
+        "https://www.emergentmind.com/papers/2601.11516",
+        "https://learnmechinterp.com/topics/probes-in-production/",
+        "https://arxiv.org/html/2506.10805v1",
+        "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+      ],
+      "created_at": "2026-12-27T14:14:45Z",
+      "updated_at": "2026-12-27T14:14:45Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss.md"
     }
   ],
   "edges": [
@@ -70333,6 +70387,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -73116,6 +73184,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-probes-in-production",
       "target": "raw-probes-in-production"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-prod-ready-probes-for-gemini",
+      "target": "raw-prod-ready-probes-for-gemini"
     },
     {
       "type": "SUMMARIZES",
@@ -76434,6 +76507,16 @@
       "type": "SYNTHESIZES",
       "source": "automated-failure-attribution-narrows-the-suspect-list-not-the-verdict",
       "target": "focused-agents-outperform-tool-heavy-monoliths"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+      "target": "notes-on-prod-ready-probes-for-gemini"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+      "target": "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix"
     },
     {
       "type": "SYNTHESIZES",
@@ -84992,15 +85075,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
-      "target": "tool-calls",
+      "source": "notes-on-prod-ready-probes-for-gemini",
+      "target": "long-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
-      "target": "agent-loop",
+      "source": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+      "target": "long-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
