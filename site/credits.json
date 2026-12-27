@@ -1672,6 +1672,13 @@
   "publication": "Claude Lab",
   "date": "2026-07-01"
  },
+ "don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol": {
+  "title": "Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window - Thinkpol",
+  "url": "https://thinkpol.ai/blog/12-chain-of-thought-monitoring-fragile-window/",
+  "authors": "Thinkpol Team",
+  "publication": "Thinkpol",
+  "date": "2026-06-11"
+ },
  "draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training": {
   "title": "DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training",
   "url": "https://arxiv.org/html/2609.04094",
