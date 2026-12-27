@@ -141,6 +141,7 @@
 - [[notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs|Tamper-Evident Audit Logs for SOC 2 and ISO 27001 | SysLabs]]
 - [[notes-on-building-a-ci-gate-for-prompt-injection-regression|Building a CI Gate for Prompt Injection Regression]]
 - [[notes-on-prod-ready-probes-for-gemini|Prod-Ready Probes for Gemini]]
+- [[notes-on-encrypted-reasoning-is-still-agent-state|Encrypted Reasoning Is Still Agent State]]
 
 ## Notes
 
@@ -277,6 +278,7 @@
 - [[signing-protects-transit-not-the-extraction-upstream|Signing protects transit, not the extraction upstream]]
 - [[per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides|Per-step streaming monitors surface in-session drift that a clean final answer hides]]
 - [[hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed|Hash-chained audit chains fork under concurrent writers; per-stream locks and signed checkpoints restore integrity]]
+- [[session-bound-keys-and-proxy-audit-close-the-encrypted-reasoning-replay-gap|Session-bound keys and proxy audit close the encrypted reasoning replay gap]]
 
 ## Open questions
 
