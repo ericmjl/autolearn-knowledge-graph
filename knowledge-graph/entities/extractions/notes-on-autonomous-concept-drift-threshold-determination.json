@@ -1,0 +1,138 @@
+{
+ "note": "notes-on-autonomous-concept-drift-threshold-determination",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ba6e8a960fb824c7",
+ "extracted_at": "2026-12-27T07:16:47-05:00",
+ "prompt_tokens": 1622,
+ "completion_tokens": 4303,
+ "reasoning_tokens": 3337,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 91.3,
+ "completion_tokens_all": 4303,
+ "entities": [
+  {
+   "name": "concept drift",
+   "type": "Concept",
+   "quote": "It formalizes concept drift as a changing joint distribution over time"
+  },
+  {
+   "name": "DTD",
+   "type": "Method",
+   "quote": "proposes the Dynamic Threshold Determination (DTD) algorithm"
+  },
+  {
+   "name": "K-step comparison phase",
+   "type": "Method",
+   "quote": "DTD runs a K-step comparison phase evaluating three candidates in parallel rather than adapting immediately."
+  },
+  {
+   "name": "fixed drift-detection thresholds",
+   "type": "Concept",
+   "quote": "fixed drift-detection thresholds are fundamentally suboptimal"
+  },
+  {
+   "name": "dynamic, performance-driven thresholds",
+   "type": "Concept",
+   "quote": "dynamic, performance-driven thresholds can provably beat any single static threshold"
+  },
+  {
+   "name": "mean accuracy",
+   "type": "Metric",
+   "quote": "DTD-enhanced detectors reach higher mean accuracy"
+  },
+  {
+   "name": "CIFAR-10-CD",
+   "type": "Dataset",
+   "quote": "Across seven datasets (Airline, Elec2, PowerSupply; Sine, Mixed, CIFAR-10-CD, SEA variants)"
+  },
+  {
+   "name": "Early Drift Model",
+   "type": "Method",
+   "quote": "Early Drift Model assumes drift occurred earlier and sets theta to S_{t-1}"
+  },
+  {
+   "name": "Reactive Drift Model",
+   "type": "Method",
+   "quote": "Reactive Drift Model keeps the current threshold"
+  },
+  {
+   "name": "Previous Model",
+   "type": "Method",
+   "quote": "Previous Model treats the signal as a false alarm and sets theta to S_t + eta"
+  },
+  {
+   "name": "Autonomous Concept Drift Threshold Determination",
+   "type": "Paper",
+   "quote": "Notes on: Autonomous Concept Drift Threshold Determination"
+  }
+ ],
+ "relations": [
+  {
+   "source": "dynamic, performance-driven thresholds",
+   "relation": "contrasts_with",
+   "target": "fixed drift-detection thresholds",
+   "quote": "fixed drift-detection thresholds are fundamentally suboptimal and that dynamic, performance-driven thresholds can provably beat any single static threshold",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets dynamic thresholds against fixed ones, claiming dynamic beats static."
+  },
+  {
+   "source": "DTD",
+   "relation": "uses",
+   "target": "K-step comparison phase",
+   "quote": "DTD runs a K-step comparison phase evaluating three candidates in parallel rather than adapting immediately.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DTD runs a K-step comparison phase.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Early Drift Model",
+   "relation": "contrasts_with",
+   "target": "Reactive Drift Model",
+   "quote": "Early Drift Model assumes drift occurred earlier and sets theta to S_{t-1}; Reactive Drift Model keeps the current threshold",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Early and Reactive Drift Models' theta settings."
+  },
+  {
+   "source": "Reactive Drift Model",
+   "relation": "contrasts_with",
+   "target": "Previous Model",
+   "quote": "Reactive Drift Model keeps the current threshold; Previous Model treats the signal as a false alarm and sets theta to S_t + eta",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Reactive and Previous Model handling of the signal."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "DTD",
+    "relation": "measured_by",
+    "target": "mean accuracy",
+    "quote": "DTD-enhanced detectors reach higher mean accuracy"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "DTD",
+    "relation": "evaluated_on",
+    "target": "CIFAR-10-CD",
+    "quote": "Across seven datasets (Airline, Elec2, PowerSupply; Sine, Mixed, CIFAR-10-CD, SEA variants) with classifiers like Gaussian Naive Bayes, Very Fast Decision Tree, and ResNet-18, DTD-enhanced detectors reach higher mean accuracy"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

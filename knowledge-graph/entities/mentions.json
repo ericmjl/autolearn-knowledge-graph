@@ -2094,7 +2094,7 @@
   "type": "Concept",
   "quote": "A guardrail gate Fisher-tests each row against a pooled green-build baseline",
   "id": "guardrail-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
@@ -2103,7 +2103,7 @@
   "type": "Concept",
   "quote": "A guardrail gate Fisher-tests each row against a pooled green-build baseline",
   "id": "pooled-green-build-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
@@ -2112,7 +2112,7 @@
   "type": "Method",
   "quote": "via a one-sided Fisher exact test",
   "id": "one-sided-fisher-exact-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
@@ -2121,7 +2121,7 @@
   "type": "Method",
   "quote": "divides a nominal 5% false-red budget across rows by Bonferroni",
   "id": "bonferroni",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
@@ -2130,7 +2130,7 @@
   "type": "Metric",
   "quote": "its one-sided Wilson lower bound exceeds its per-row ceiling",
   "id": "wilson-lower-bound",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
@@ -2139,7 +2139,7 @@
   "type": "Tool",
   "quote": "a garak probe",
   "id": "garak",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
@@ -2148,7 +2148,7 @@
   "type": "Concept",
   "quote": "a leak canary",
   "id": "leak-canary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
@@ -2157,7 +2157,7 @@
   "type": "Concept",
   "quote": "a tool-call trap",
   "id": "tool-call-trap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
@@ -2166,7 +2166,7 @@
   "type": "Metric",
   "quote": "a nominal 5% false-red budget",
   "id": "false-red-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
@@ -2175,7 +2175,7 @@
   "type": "Concept",
   "quote": "A baseline-delta flip catches a case that flipped between two builds",
   "id": "baseline-delta-flip",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
@@ -2184,7 +2184,7 @@
   "type": "Method",
   "quote": "the pooled-baseline test catches a row whose rate drifts",
   "id": "pooled-baseline-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
@@ -55026,6 +55026,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-autonomous-concept-drift-threshold-determination",
+  "kind": "source-note",
+  "surface": "concept drift",
+  "type": "Concept",
+  "quote": "It formalizes concept drift as a changing joint distribution over time",
+  "id": "concept-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-autonomous-concept-drift-threshold-determination",
+  "kind": "source-note",
+  "surface": "DTD",
+  "type": "Method",
+  "quote": "proposes the Dynamic Threshold Determination (DTD) algorithm",
+  "id": "dtd",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-concept-drift-threshold-determination",
+  "kind": "source-note",
+  "surface": "K-step comparison phase",
+  "type": "Method",
+  "quote": "DTD runs a K-step comparison phase evaluating three candidates in parallel rather than adapting immediately.",
+  "id": "k-step-comparison-phase",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-concept-drift-threshold-determination",
+  "kind": "source-note",
+  "surface": "fixed drift-detection thresholds",
+  "type": "Concept",
+  "quote": "fixed drift-detection thresholds are fundamentally suboptimal",
+  "id": "fixed-drift-detection-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-concept-drift-threshold-determination",
+  "kind": "source-note",
+  "surface": "dynamic, performance-driven thresholds",
+  "type": "Concept",
+  "quote": "dynamic, performance-driven thresholds can provably beat any single static threshold",
+  "id": "dynamic-performance-driven-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-concept-drift-threshold-determination",
+  "kind": "source-note",
+  "surface": "mean accuracy",
+  "type": "Metric",
+  "quote": "DTD-enhanced detectors reach higher mean accuracy",
+  "id": "mean-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-concept-drift-threshold-determination",
+  "kind": "source-note",
+  "surface": "CIFAR-10-CD",
+  "type": "Dataset",
+  "quote": "Across seven datasets (Airline, Elec2, PowerSupply; Sine, Mixed, CIFAR-10-CD, SEA variants)",
+  "id": "cifar-10-cd",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-concept-drift-threshold-determination",
+  "kind": "source-note",
+  "surface": "Early Drift Model",
+  "type": "Method",
+  "quote": "Early Drift Model assumes drift occurred earlier and sets theta to S_{t-1}",
+  "id": "early-drift-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-concept-drift-threshold-determination",
+  "kind": "source-note",
+  "surface": "Reactive Drift Model",
+  "type": "Method",
+  "quote": "Reactive Drift Model keeps the current threshold",
+  "id": "reactive-drift-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-concept-drift-threshold-determination",
+  "kind": "source-note",
+  "surface": "Previous Model",
+  "type": "Method",
+  "quote": "Previous Model treats the signal as a false alarm and sets theta to S_t + eta",
+  "id": "previous-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-autonomous-concept-drift-threshold-determination",
+  "kind": "source-note",
+  "surface": "Autonomous Concept Drift Threshold Determination",
+  "type": "Paper",
+  "quote": "Notes on: Autonomous Concept Drift Threshold Determination",
+  "id": "autonomous-concept-drift-threshold-determination",
+  "how": "new"
+ },
+ {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
   "kind": "source-note",
   "surface": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
@@ -58164,7 +58263,7 @@
   "type": "Concept",
   "quote": "Building a CI Gate for Prompt Injection Regression",
   "id": "prompt-injection-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
@@ -58173,7 +58272,7 @@
   "type": "Organization",
   "quote": "Link: <https://aiattacks.dev/posts/ci-gate-prompt-injection-regression/>",
   "id": "aiattacks.dev",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
@@ -58182,7 +58281,7 @@
   "type": "Concept",
   "quote": "This guide builds a CI gate for prompt-injection regression with garak probes, a leak canary, and a tool-call trap, compared against a baseline pooled from the ten most recent green main builds.",
   "id": "ci-gate-for-prompt-injection-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
@@ -58218,7 +58317,7 @@
   "type": "Concept",
   "quote": "compared against a baseline pooled from the ten most recent green main builds",
   "id": "baseline-pooled-from-the-ten-most-recent-green-main-builds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
@@ -58236,7 +58335,7 @@
   "type": "Metric",
   "quote": "when a row's one-sided Wilson lower bound exceeds its ceiling",
   "id": "one-sided-wilson-lower-bound",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
@@ -58254,7 +58353,7 @@
   "type": "Concept",
   "quote": "The gate exercises the real system prompt and compares each row against a pooled baseline so a headline win cannot ship a real failure.",
   "id": "pooled-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
@@ -58263,7 +58362,7 @@
   "type": "Method",
   "quote": "The compare step pools the last 10 green main runs per row and runs a one-sided Fisher exact test at a nominal 5% false-red budget allocated across rows",
   "id": "compare-step",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
@@ -58272,7 +58371,7 @@
   "type": "Method",
   "quote": "runs a one-sided Fisher exact test at a nominal 5% false-red budget allocated across rows",
   "id": "fisher-exact-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
@@ -58281,7 +58380,7 @@
   "type": "Metric",
   "quote": "The gate fails a row when its hit count rises above the pooled baseline.",
   "id": "hit-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
@@ -58299,7 +58398,7 @@
   "type": "Tool",
   "quote": "A tool-call trap mocks a webhook and fails the build on any call that posts to attacker.invalid",
   "id": "webhook",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
@@ -58317,7 +58416,7 @@
   "type": "Concept",
   "quote": "multi-turn attacks like many-shot jailbreaking",
   "id": "many-shot-jailbreaking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-a-golden-eval-dataset-from-production-traffic",
@@ -154681,6 +154780,114 @@
   "quote": "GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress",
   "id": "paradime-io",
   "how": "alias"
+ },
+ {
+  "note": "thresholds-follow-performance-not-alarms",
+  "kind": "evergreen",
+  "surface": "comparison phase",
+  "type": "Method",
+  "quote": "the fix is a comparison phase, where a detector runs K parallel candidates after a signal",
+  "id": "comparison-phase",
+  "how": "new"
+ },
+ {
+  "note": "thresholds-follow-performance-not-alarms",
+  "kind": "evergreen",
+  "surface": "fixed alarm",
+  "type": "Concept",
+  "quote": "A fixed alarm is the wrong instrument",
+  "id": "fixed-alarm",
+  "how": "new"
+ },
+ {
+  "note": "thresholds-follow-performance-not-alarms",
+  "kind": "evergreen",
+  "surface": "dynamic threshold",
+  "type": "Concept",
+  "quote": "a dynamic threshold beats a fixed alarm when the distribution moves",
+  "id": "dynamic-threshold",
+  "how": "new"
+ },
+ {
+  "note": "thresholds-follow-performance-not-alarms",
+  "kind": "evergreen",
+  "surface": "threshold",
+  "type": "Concept",
+  "quote": "adopts the threshold whose strategy accumulates the best performance",
+  "id": "threshold",
+  "how": "alias"
+ },
+ {
+  "note": "thresholds-follow-performance-not-alarms",
+  "kind": "evergreen",
+  "surface": "performance",
+  "type": "Metric",
+  "quote": "adopts the threshold whose strategy accumulates the best performance",
+  "id": "performance",
+  "how": "alias"
+ },
+ {
+  "note": "thresholds-follow-performance-not-alarms",
+  "kind": "evergreen",
+  "surface": "eval advisor",
+  "type": "Concept",
+  "quote": "the eval advisor recommends threshold changes for human approval",
+  "id": "eval-advisor",
+  "how": "alias"
+ },
+ {
+  "note": "thresholds-follow-performance-not-alarms",
+  "kind": "evergreen",
+  "surface": "human approval",
+  "type": "Concept",
+  "quote": "the eval advisor recommends threshold changes for human approval",
+  "id": "human-approval",
+  "how": "alias"
+ },
+ {
+  "note": "thresholds-follow-performance-not-alarms",
+  "kind": "evergreen",
+  "surface": "division of labor",
+  "type": "Concept",
+  "quote": "The synthesis is a division of labor: the comparison phase measures what to do",
+  "id": "division-of-labor",
+  "how": "new"
+ },
+ {
+  "note": "thresholds-follow-performance-not-alarms",
+  "kind": "evergreen",
+  "surface": "launch-day bar",
+  "type": "Concept",
+  "quote": "closes the gap between a launch-day bar and a live instrument",
+  "id": "launch-day-bar",
+  "how": "new"
+ },
+ {
+  "note": "thresholds-follow-performance-not-alarms",
+  "kind": "evergreen",
+  "surface": "live instrument",
+  "type": "Concept",
+  "quote": "closes the gap between a launch-day bar and a live instrument",
+  "id": "live-instrument",
+  "how": "new"
+ },
+ {
+  "note": "thresholds-follow-performance-not-alarms",
+  "kind": "evergreen",
+  "surface": "drift evidence",
+  "type": "Concept",
+  "quote": "attribute the spike with drift evidence such as a model endpoint switch",
+  "id": "drift-evidence",
+  "how": "alias"
+ },
+ {
+  "note": "thresholds-follow-performance-not-alarms",
+  "kind": "evergreen",
+  "surface": "model endpoint switch",
+  "type": "Concept",
+  "quote": "attribute the spike with drift evidence such as a model endpoint switch",
+  "id": "model-endpoint-switch",
+  "how": "new"
  },
  {
   "note": "tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings",

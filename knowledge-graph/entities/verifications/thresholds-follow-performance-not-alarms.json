@@ -1,0 +1,62 @@
+{
+ "note": "thresholds-follow-performance-not-alarms",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1001,
+ "completion_tokens": 819,
+ "reasoning_tokens": 595,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.8,
+ "completion_tokens_all": 819,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "comparison phase",
+   "relation": "contrasts_with",
+   "target": "fixed alarm",
+   "verdict": "supported",
+   "reason": "Quote sets comparison phase against fixed alarm as the fix."
+  },
+  {
+   "id": 1,
+   "source": "dynamic threshold",
+   "relation": "contrasts_with",
+   "target": "fixed alarm",
+   "verdict": "supported",
+   "reason": "Quote contrasts dynamic threshold with fixed alarm as alternatives."
+  },
+  {
+   "id": 2,
+   "source": "threshold",
+   "relation": "measured_by",
+   "target": "performance",
+   "verdict": "supported",
+   "reason": "Quote selects threshold by accumulated performance."
+  },
+  {
+   "id": 3,
+   "source": "comparison phase",
+   "relation": "part_of",
+   "target": "division of labor",
+   "verdict": "supported",
+   "reason": "Comparison phase is named as a component of division of labor."
+  },
+  {
+   "id": 4,
+   "source": "eval advisor",
+   "relation": "depends_on",
+   "target": "human approval",
+   "verdict": "co_mention",
+   "reason": "Quote only says advisor recommends changes for human approval."
+  },
+  {
+   "id": 5,
+   "source": "launch-day bar",
+   "relation": "contrasts_with",
+   "target": "live instrument",
+   "verdict": "supported",
+   "reason": "Quote frames launch-day bar and live instrument as opposed."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "note": "thresholds-follow-performance-not-alarms",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "83db7a62ccf73235",
+ "extracted_at": "2026-12-27T07:16:41-05:00",
+ "prompt_tokens": 1303,
+ "completion_tokens": 3997,
+ "reasoning_tokens": 3169,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 85.0,
+ "completion_tokens_all": 3997,
+ "entities": [
+  {
+   "name": "comparison phase",
+   "type": "Method",
+   "quote": "the fix is a comparison phase, where a detector runs K parallel candidates after a signal"
+  },
+  {
+   "name": "fixed alarm",
+   "type": "Concept",
+   "quote": "A fixed alarm is the wrong instrument"
+  },
+  {
+   "name": "dynamic threshold",
+   "type": "Concept",
+   "quote": "a dynamic threshold beats a fixed alarm when the distribution moves"
+  },
+  {
+   "name": "threshold",
+   "type": "Concept",
+   "quote": "adopts the threshold whose strategy accumulates the best performance"
+  },
+  {
+   "name": "performance",
+   "type": "Metric",
+   "quote": "adopts the threshold whose strategy accumulates the best performance"
+  },
+  {
+   "name": "eval advisor",
+   "type": "Concept",
+   "quote": "the eval advisor recommends threshold changes for human approval"
+  },
+  {
+   "name": "human approval",
+   "type": "Concept",
+   "quote": "the eval advisor recommends threshold changes for human approval"
+  },
+  {
+   "name": "division of labor",
+   "type": "Concept",
+   "quote": "The synthesis is a division of labor: the comparison phase measures what to do"
+  },
+  {
+   "name": "launch-day bar",
+   "type": "Concept",
+   "quote": "closes the gap between a launch-day bar and a live instrument"
+  },
+  {
+   "name": "live instrument",
+   "type": "Concept",
+   "quote": "closes the gap between a launch-day bar and a live instrument"
+  },
+  {
+   "name": "drift evidence",
+   "type": "Concept",
+   "quote": "attribute the spike with drift evidence such as a model endpoint switch"
+  },
+  {
+   "name": "model endpoint switch",
+   "type": "Concept",
+   "quote": "attribute the spike with drift evidence such as a model endpoint switch"
+  }
+ ],
+ "relations": [
+  {
+   "source": "comparison phase",
+   "relation": "contrasts_with",
+   "target": "fixed alarm",
+   "quote": "A fixed alarm is the wrong instrument: the fix is a comparison phase",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets comparison phase against fixed alarm as the fix."
+  },
+  {
+   "source": "dynamic threshold",
+   "relation": "contrasts_with",
+   "target": "fixed alarm",
+   "quote": "a dynamic threshold beats a fixed alarm when the distribution moves",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts dynamic threshold with fixed alarm as alternatives."
+  },
+  {
+   "source": "threshold",
+   "relation": "measured_by",
+   "target": "performance",
+   "quote": "adopts the threshold whose strategy accumulates the best performance",
+   "verifier": "supported",
+   "verifier_reason": "Quote selects threshold by accumulated performance."
+  },
+  {
+   "source": "comparison phase",
+   "relation": "part_of",
+   "target": "division of labor",
+   "quote": "The synthesis is a division of labor: the comparison phase measures what to do",
+   "verifier": "supported",
+   "verifier_reason": "Comparison phase is named as a component of division of labor."
+  },
+  {
+   "source": "launch-day bar",
+   "relation": "contrasts_with",
+   "target": "live instrument",
+   "quote": "closes the gap between a launch-day bar and a live instrument",
+   "verifier": "supported",
+   "verifier_reason": "Quote frames launch-day bar and live instrument as opposed."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "eval advisor",
+   "relation": "depends_on",
+   "target": "human approval",
+   "quote": "the eval advisor recommends threshold changes for human approval",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only says advisor recommends changes for human approval."
+  }
+ ]
+}

@@ -64142,6 +64142,108 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "dtd": {
+   "name": "DTD",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "k-step-comparison-phase": {
+   "name": "K-step comparison phase",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-drift-detection-thresholds": {
+   "name": "fixed drift-detection thresholds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dynamic-performance-driven-thresholds": {
+   "name": "dynamic, performance-driven thresholds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-accuracy": {
+   "name": "mean accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cifar-10-cd": {
+   "name": "CIFAR-10-CD",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "early-drift-model": {
+   "name": "Early Drift Model",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reactive-drift-model": {
+   "name": "Reactive Drift Model",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "previous-model": {
+   "name": "Previous Model",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "autonomous-concept-drift-threshold-determination": {
+   "name": "Autonomous Concept Drift Threshold Determination",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "comparison-phase": {
+   "name": "comparison phase",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-alarm": {
+   "name": "fixed alarm",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dynamic-threshold": {
+   "name": "dynamic threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "division-of-labor": {
+   "name": "division of labor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "launch-day-bar": {
+   "name": "launch-day bar",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "live-instrument": {
+   "name": "live instrument",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-endpoint-switch": {
+   "name": "model endpoint switch",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -99157,6 +99259,86 @@
    "string": 0.778,
    "cosine": 0.744,
    "note": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "DTD",
+   "b": "TDD",
+   "b_id": "tdd",
+   "string": 0.667,
+   "cosine": 0.88,
+   "note": "notes-on-autonomous-concept-drift-threshold-determination",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "mean accuracy",
+   "b": "macro accuracy",
+   "b_id": "macro-accuracy",
+   "string": 0.815,
+   "cosine": 0.778,
+   "note": "notes-on-autonomous-concept-drift-threshold-determination",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Reactive Drift Model",
+   "b": "Early Drift Model",
+   "b_id": "early-drift-model",
+   "string": 0.757,
+   "cosine": 0.781,
+   "note": "notes-on-autonomous-concept-drift-threshold-determination",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "comparison phase",
+   "b": "K-step comparison phase",
+   "b_id": "k-step-comparison-phase",
+   "string": 0.821,
+   "cosine": 0.858,
+   "note": "thresholds-follow-performance-not-alarms",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fixed alarm",
+   "b": "fixed alpha",
+   "b_id": "fixed-alpha",
+   "string": 0.818,
+   "cosine": 0.776,
+   "note": "thresholds-follow-performance-not-alarms",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "dynamic threshold",
+   "b": "Static thresholds",
+   "b_id": "static-thresholds",
+   "string": 0.788,
+   "cosine": 0.866,
+   "note": "thresholds-follow-performance-not-alarms",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "launch-day bar",
+   "b": "launch-day baselines",
+   "b_id": "launch-day-baselines",
+   "string": 0.788,
+   "cosine": 0.832,
+   "note": "thresholds-follow-performance-not-alarms",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "live instrument",
+   "b": "live internet",
+   "b_id": "live-internet",
+   "string": 0.786,
+   "cosine": 0.799,
+   "note": "thresholds-follow-performance-not-alarms",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-autonomous-concept-drift-threshold-determination",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1012,
+ "completion_tokens": 455,
+ "reasoning_tokens": 288,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.3,
+ "completion_tokens_all": 455,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "dynamic, performance-driven thresholds",
+   "relation": "contrasts_with",
+   "target": "fixed drift-detection thresholds",
+   "verdict": "supported",
+   "reason": "Quote sets dynamic thresholds against fixed ones, claiming dynamic beats static."
+  },
+  {
+   "id": 1,
+   "source": "DTD",
+   "relation": "uses",
+   "target": "K-step comparison phase",
+   "verdict": "supported",
+   "reason": "Quote says DTD runs a K-step comparison phase."
+  },
+  {
+   "id": 2,
+   "source": "Early Drift Model",
+   "relation": "contrasts_with",
+   "target": "Reactive Drift Model",
+   "verdict": "supported",
+   "reason": "Quote contrasts Early and Reactive Drift Models' theta settings."
+  },
+  {
+   "id": 3,
+   "source": "Reactive Drift Model",
+   "relation": "contrasts_with",
+   "target": "Previous Model",
+   "verdict": "supported",
+   "reason": "Quote contrasts Reactive and Previous Model handling of the signal."
+  }
+ ]
+}
