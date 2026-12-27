@@ -1,0 +1,94 @@
+{
+ "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "36bced00d2ba2ce9",
+ "extracted_at": "2026-12-26T23:20:50-05:00",
+ "prompt_tokens": 1482,
+ "completion_tokens": 5074,
+ "reasoning_tokens": 4467,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 380.6,
+ "completion_tokens_all": 17074,
+ "entities": [
+  {
+   "name": "Calibration",
+   "type": "Concept",
+   "quote": "Calibration settles whether the judge was built right"
+  },
+  {
+   "name": "frozen re-score",
+   "type": "Concept",
+   "quote": "a scheduled frozen re-score settles whether it still measures what the team cares about"
+  },
+  {
+   "name": "frozen-replay",
+   "type": "Concept",
+   "quote": "The frozen-replay evergreen pins the instrument"
+  },
+  {
+   "name": "scorer-to-human agreement",
+   "type": "Metric",
+   "quote": "falling scorer-to-human agreement as the clearest single signal that the instrument moved"
+  },
+  {
+   "name": "confusion matrix",
+   "type": "Method",
+   "quote": "errors are read as a confusion matrix with failure recall rather than one agreement percentage"
+  },
+  {
+   "name": "failure recall",
+   "type": "Metric",
+   "quote": "errors are read as a confusion matrix with failure recall rather than one agreement percentage"
+  },
+  {
+   "name": "held-out confirmation run",
+   "type": "Concept",
+   "quote": "the prompt is frozen before the held-out confirmation run"
+  },
+  {
+   "name": "Learnetto",
+   "type": "Person",
+   "quote": "How to Calibrate an LLM Judge | Learnetto"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Calibration",
+   "relation": "contrasts_with",
+   "target": "frozen re-score",
+   "quote": "Calibration settles whether the judge was built right; a scheduled frozen re-score settles whether it still measures what the team cares about.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets calibration and frozen re-score against each other as distinct checks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "frozen-replay",
+   "relation": "measured_by",
+   "target": "scorer-to-human agreement",
+   "quote": "The frozen-replay evergreen pins the instrument: a pinned judge version, a frozen regression suite plus a rotating set refreshed from production records every few weeks, a fixed-cadence re-score, and falling scorer-to-human agreement as the clearest single signal that the instrument moved.",
+   "verifier": "co_mention",
+   "verifier_reason": "Agreement is named as a signal that the instrument moved, not as its measurement."
+  },
+  {
+   "source": "confusion matrix",
+   "relation": "uses",
+   "target": "failure recall",
+   "quote": "errors are read as a confusion matrix with failure recall rather than one agreement percentage",
+   "verifier": "supported",
+   "verifier_reason": "Errors are read as a confusion matrix with failure recall.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

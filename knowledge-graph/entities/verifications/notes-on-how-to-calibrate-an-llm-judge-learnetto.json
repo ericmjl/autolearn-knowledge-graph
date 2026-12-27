@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 892,
+ "completion_tokens": 265,
+ "reasoning_tokens": 185,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.6,
+ "completion_tokens_all": 265,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "deterministic checks",
+   "relation": "contrasts_with",
+   "target": "judge",
+   "verdict": "supported",
+   "reason": "Quote sets deterministic checks and judge as distinct alternatives."
+  },
+  {
+   "id": 1,
+   "source": "confusion matrix",
+   "relation": "contrasts_with",
+   "target": "agreement percentage",
+   "verdict": "supported",
+   "reason": "Quote says report confusion matrix instead of agreement percentage."
+  }
+ ]
+}

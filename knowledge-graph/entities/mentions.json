@@ -14679,6 +14679,78 @@
   "how": "alias"
  },
  {
+  "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+  "kind": "evergreen",
+  "surface": "Calibration",
+  "type": "Concept",
+  "quote": "Calibration settles whether the judge was built right",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+  "kind": "evergreen",
+  "surface": "frozen re-score",
+  "type": "Concept",
+  "quote": "a scheduled frozen re-score settles whether it still measures what the team cares about",
+  "id": "frozen-re-score",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+  "kind": "evergreen",
+  "surface": "frozen-replay",
+  "type": "Concept",
+  "quote": "The frozen-replay evergreen pins the instrument",
+  "id": "frozen-replay",
+  "how": "alias"
+ },
+ {
+  "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+  "kind": "evergreen",
+  "surface": "scorer-to-human agreement",
+  "type": "Metric",
+  "quote": "falling scorer-to-human agreement as the clearest single signal that the instrument moved",
+  "id": "scorer-to-human-agreement-rate",
+  "how": "auto-merge string=0.91 cos=0.94"
+ },
+ {
+  "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+  "kind": "evergreen",
+  "surface": "confusion matrix",
+  "type": "Method",
+  "quote": "errors are read as a confusion matrix with failure recall rather than one agreement percentage",
+  "id": "confusion-matrix",
+  "how": "alias"
+ },
+ {
+  "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+  "kind": "evergreen",
+  "surface": "failure recall",
+  "type": "Metric",
+  "quote": "errors are read as a confusion matrix with failure recall rather than one agreement percentage",
+  "id": "failure-recall",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+  "kind": "evergreen",
+  "surface": "held-out confirmation run",
+  "type": "Concept",
+  "quote": "the prompt is frozen before the held-out confirmation run",
+  "id": "held-out-confirmation-run",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+  "kind": "evergreen",
+  "surface": "Learnetto",
+  "type": "Person",
+  "quote": "How to Calibrate an LLM Judge | Learnetto",
+  "id": "learnetto",
+  "how": "new"
+ },
+ {
   "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
   "kind": "evergreen",
   "surface": "simulator drift",
@@ -41136,7 +41208,7 @@
   "type": "Method",
   "quote": "when the new tools ride added_tools and removed_tools inside a system_input step",
   "id": "system_input",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
@@ -41145,7 +41217,7 @@
   "type": "Tool",
   "quote": "when the new tools ride added_tools and removed_tools inside a system_input step",
   "id": "added_tools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
@@ -41154,7 +41226,7 @@
   "type": "Tool",
   "quote": "when the new tools ride added_tools and removed_tools inside a system_input step",
   "id": "removed_tools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
@@ -41163,7 +41235,7 @@
   "type": "Concept",
   "quote": "not inside a rewrite of the top-level tools list",
   "id": "top-level-tools-list",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
@@ -41199,7 +41271,7 @@
   "type": "Tool",
   "quote": "Only function tools can currently be updated this way; MCP server tools are not supported.",
   "id": "function-tools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
@@ -41208,7 +41280,7 @@
   "type": "Tool",
   "quote": "Only function tools can currently be updated this way; MCP server tools are not supported.",
   "id": "mcp-server-tools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
@@ -41217,7 +41289,7 @@
   "type": "Concept",
   "quote": "The two never substitute for an authorization layer.",
   "id": "authorization-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
@@ -73788,7 +73860,7 @@
   "type": "Tool",
   "quote": "a system_input step in the Gemini API Interactions API",
   "id": "gemini-interactions-api",
-  "how": "auto-merge string=1.00 cos=0.98"
+  "how": "alias"
  },
  {
   "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
@@ -73833,7 +73905,7 @@
   "type": "Concept",
   "quote": "One system_input per turn, directly before user_input",
   "id": "user_input",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
@@ -73860,7 +73932,7 @@
   "type": "Tool",
   "quote": "audit trail via interactions.get",
   "id": "interactions.get",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it",
@@ -80421,6 +80493,96 @@
   "type": "Organization",
   "quote": "checking 50 claims against Anthropic's docs and engineering blog",
   "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+  "kind": "source-note",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "A practical calibration workflow for LLM judges: define one observable decision criterion, build a balanced human reference set, establish inter-reviewer agreement, run the judge blind, diagnose false passes and failures, confirm on a held-out set, and monitor drift after deployment.",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+  "kind": "source-note",
+  "surface": "deterministic checks",
+  "type": "Method",
+  "quote": "Keep deterministic checks for anything code can verify; use the judge for one narrow open-ended property.",
+  "id": "deterministic-checks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+  "kind": "source-note",
+  "surface": "confusion matrix",
+  "type": "Metric",
+  "quote": "Report the confusion matrix instead of one agreement percentage, with failure recall and per-slice error rates.",
+  "id": "confusion-matrix",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+  "kind": "source-note",
+  "surface": "agreement percentage",
+  "type": "Metric",
+  "quote": "Report the confusion matrix instead of one agreement percentage, with failure recall and per-slice error rates.",
+  "id": "agreement-percentage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+  "kind": "source-note",
+  "surface": "failure recall",
+  "type": "Metric",
+  "quote": "Report the confusion matrix instead of one agreement percentage, with failure recall and per-slice error rates.",
+  "id": "failure-recall",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+  "kind": "source-note",
+  "surface": "label-preserving transformations",
+  "type": "Method",
+  "quote": "Probe position, length and family bias with label-preserving transformations.",
+  "id": "label-preserving-transformations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+  "kind": "source-note",
+  "surface": "balanced human reference set",
+  "type": "Dataset",
+  "quote": "Build a balanced human reference set with at least two qualified reviewers and adjudicated disagreements.",
+  "id": "balanced-human-reference-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+  "kind": "source-note",
+  "surface": "held-out set",
+  "type": "Dataset",
+  "quote": "confirm on a held-out set",
+  "id": "held-out-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+  "kind": "source-note",
+  "surface": "abstain label",
+  "type": "Concept",
+  "quote": "use an abstain label when evidence is missing.",
+  "id": "abstain-label",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+  "kind": "source-note",
+  "surface": "Learnetto",
+  "type": "Person",
+  "quote": "Notes on: How to Calibrate an LLM Judge | Learnetto",
+  "id": "learnetto",
   "how": "alias"
  },
  {

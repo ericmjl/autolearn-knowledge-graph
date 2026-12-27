@@ -6108,7 +6108,9 @@
   "frozen-replay": {
    "name": "frozen replay",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "frozen-replay"
+   ],
    "status": "auto"
   },
   "arize": {
@@ -6126,7 +6128,9 @@
   "scorer-to-human-agreement-rate": {
    "name": "scorer-to-human agreement rate",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "scorer-to-human agreement"
+   ],
    "status": "auto"
   },
   "disagreement-rate": {
@@ -63469,6 +63473,54 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "frozen-re-score": {
+   "name": "frozen re-score",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-recall": {
+   "name": "failure recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-confirmation-run": {
+   "name": "held-out confirmation run",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "learnetto": {
+   "name": "Learnetto",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agreement-percentage": {
+   "name": "agreement percentage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "label-preserving-transformations": {
+   "name": "label-preserving transformations",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "balanced-human-reference-set": {
+   "name": "balanced human reference set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstain-label": {
+   "name": "abstain label",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -98044,6 +98096,36 @@
    "string": 0.778,
    "cosine": 0.8,
    "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen re-score",
+   "b": "frozen core",
+   "b_id": "frozen-core",
+   "string": 0.846,
+   "cosine": 0.7,
+   "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "failure recall",
+   "b": "fail recall",
+   "b_id": "fail-recall",
+   "string": 0.88,
+   "cosine": 0.954,
+   "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "abstain label",
+   "b": "Abstain state",
+   "b_id": "abstain-state",
+   "string": 0.769,
+   "cosine": 0.801,
+   "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

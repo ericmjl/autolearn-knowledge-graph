@@ -1,0 +1,38 @@
+{
+ "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 986,
+ "completion_tokens": 842,
+ "reasoning_tokens": 713,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.1,
+ "completion_tokens_all": 842,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Calibration",
+   "relation": "contrasts_with",
+   "target": "frozen re-score",
+   "verdict": "supported",
+   "reason": "Quote sets calibration and frozen re-score against each other as distinct checks."
+  },
+  {
+   "id": 1,
+   "source": "frozen-replay",
+   "relation": "measured_by",
+   "target": "scorer-to-human agreement",
+   "verdict": "co_mention",
+   "reason": "Agreement is named as a signal that the instrument moved, not as its measurement."
+  },
+  {
+   "id": 2,
+   "source": "confusion matrix",
+   "relation": "uses",
+   "target": "failure recall",
+   "verdict": "supported",
+   "reason": "Errors are read as a confusion matrix with failure recall."
+  }
+ ]
+}
