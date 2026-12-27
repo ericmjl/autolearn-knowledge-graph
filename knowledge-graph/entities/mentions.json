@@ -13158,6 +13158,96 @@
   "how": "alias"
  },
  {
+  "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+  "kind": "evergreen",
+  "surface": "cascade",
+  "type": "Method",
+  "quote": "The cheap path is the cascade.",
+  "id": "cascade",
+  "how": "alias"
+ },
+ {
+  "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+  "kind": "evergreen",
+  "surface": "Gemini",
+  "type": "Tool",
+  "quote": "that cascade ships in user-facing Gemini instances",
+  "id": "gemini",
+  "how": "alias"
+ },
+ {
+  "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+  "kind": "evergreen",
+  "surface": "AlphaEvolve",
+  "type": "Tool",
+  "quote": "In the new source note, AlphaEvolve automates both halves of that loop",
+  "id": "alphaevolve",
+  "how": "new"
+ },
+ {
+  "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+  "kind": "evergreen",
+  "surface": "automated architecture search",
+  "type": "Method",
+  "quote": "pair the cascade with automated architecture search and adaptive red-teaming",
+  "id": "automated-architecture-search",
+  "how": "new"
+ },
+ {
+  "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+  "kind": "evergreen",
+  "surface": "adaptive red-teaming",
+  "type": "Method",
+  "quote": "pair the cascade with automated architecture search and adaptive red-teaming",
+  "id": "adaptive-red-teaming",
+  "how": "new"
+ },
+ {
+  "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+  "kind": "evergreen",
+  "surface": "bootstrap probability",
+  "type": "Metric",
+  "quote": "searching for probe architectures that beat baselines at bootstrap probability above 0.95",
+  "id": "bootstrap-probability",
+  "how": "new"
+ },
+ {
+  "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+  "kind": "evergreen",
+  "surface": "defense-in-depth",
+  "type": "Concept",
+  "quote": "keep the probe inside a broader defense-in-depth strategy rather than a single tuned layer",
+  "id": "defense-in-depth",
+  "how": "alias"
+ },
+ {
+  "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+  "kind": "evergreen",
+  "surface": "probe",
+  "type": "Concept",
+  "quote": "A probe runs on all traffic",
+  "id": "probe",
+  "how": "alias"
+ },
+ {
+  "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+  "kind": "evergreen",
+  "surface": "weighted error",
+  "type": "Metric",
+  "quote": "Threshold tuning with a weighted error that heavily penalizes overtriggering on benign inputs",
+  "id": "weighted-error",
+  "how": "new"
+ },
+ {
+  "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+  "kind": "evergreen",
+  "surface": "long-context false negatives",
+  "type": "Metric",
+  "quote": "the same move cuts long-context false negatives from 87.9 percent to 1.7-3.0 percent",
+  "id": "long-context-false-negatives",
+  "how": "new"
+ },
+ {
   "note": "backdoor-awareness-surfaces-in-reasoning-traces-but-the-trigger-story-is-fuzzy",
   "kind": "evergreen",
   "surface": "backdoor awareness",
@@ -45609,7 +45699,7 @@
   "type": "Paper",
   "quote": "Notes on: Agent Circuit Breakers: Why Step Budgets Are Fuses, Not Breakers - TianPan.co",
   "id": "agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
@@ -45627,7 +45717,7 @@
   "type": "Concept",
   "quote": "The article argues that step-count budgets are fuses, not circuit breakers",
   "id": "step-count-budgets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
@@ -45645,7 +45735,7 @@
   "type": "Method",
   "quote": "while real breakers trip proactively via semantic loop detection",
   "id": "semantic-loop-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
@@ -45654,7 +45744,7 @@
   "type": "Method",
   "quote": "semantic loop detection with two-tier escalation",
   "id": "two-tier-escalation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
@@ -45663,7 +45753,7 @@
   "type": "Concept",
   "quote": "semantic loop detection with two-tier escalation, a progress signal, a token-velocity ceiling",
   "id": "progress-signal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
@@ -45672,7 +45762,7 @@
   "type": "Concept",
   "quote": "a progress signal, a token-velocity ceiling, a tool-call distribution alarm as canary",
   "id": "token-velocity-ceiling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
@@ -45681,7 +45771,7 @@
   "type": "Method",
   "quote": "a progress signal, a token-velocity ceiling, a tool-call distribution alarm as canary",
   "id": "tool-call-distribution-alarm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
@@ -45690,7 +45780,7 @@
   "type": "Method",
   "quote": "a tool-call distribution alarm as canary, and halt-with-handoff as the trip path",
   "id": "halt-with-handoff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
@@ -45699,7 +45789,7 @@
   "type": "Concept",
   "quote": "The production pattern is a layered breaker stack.",
   "id": "layered-breaker-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
@@ -104418,6 +104508,186 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "Gemini",
+  "type": "Tool",
+  "quote": "Notes on: Prod-Ready Probes for Gemini",
+  "id": "gemini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "MultiMax",
+  "type": "Method",
+  "quote": "new probe architectures (MultiMax and Max-of-Rolling-Means with Attention)",
+  "id": "multimax",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "Max-of-Rolling-Means with Attention",
+  "type": "Method",
+  "quote": "new probe architectures (MultiMax and Max-of-Rolling-Means with Attention)",
+  "id": "max-of-rolling-means-attention",
+  "how": "auto-merge string=0.92 cos=0.95"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "AlphaEvolve",
+  "type": "Tool",
+  "quote": "AlphaEvolve can automate probe architecture search and adaptive red-teaming",
+  "id": "alphaevolve",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "Google's team",
+  "type": "Organization",
+  "quote": "Google's team on production-ready activation probes for Gemini",
+  "id": "google-s-team",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "activation probes",
+  "type": "Concept",
+  "quote": "production-ready activation probes for Gemini",
+  "id": "activation-probes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "two-level cascade",
+  "type": "Method",
+  "quote": "pair them in a two-level cascade with a prompted LLM fallback",
+  "id": "two-level-cascade",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "prompted LLM fallback",
+  "type": "Method",
+  "quote": "pair them in a two-level cascade with a prompted LLM fallback",
+  "id": "prompted-llm-fallback",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "adaptive red-teaming",
+  "type": "Concept",
+  "quote": "AlphaEvolve can automate probe architecture search and adaptive red-teaming",
+  "id": "adaptive-red-teaming",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "distribution shifts",
+  "type": "Concept",
+  "quote": "probes fail to generalize under distribution shifts",
+  "id": "distribution-shift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "Two-level probe-then-LLM cascade",
+  "type": "Method",
+  "quote": "Two-level probe-then-LLM cascade beats either alone at ~1/50th the cost.",
+  "id": "two-level-probe-then-llm-cascade",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "Misuse mitigation probes",
+  "type": "Concept",
+  "quote": "deployment of misuse mitigation probes in user-facing instances of Gemini",
+  "id": "misuse-mitigation-probes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "Softmax aggregation",
+  "type": "Concept",
+  "quote": "replaces softmax aggregation with per-head hard maxima",
+  "id": "softmax-aggregation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "Existing probe designs",
+  "type": "Concept",
+  "quote": "beat existing probe designs on long contexts",
+  "id": "existing-probe-designs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "Misuse mitigation",
+  "type": "Concept",
+  "quote": "activation probes as promising misuse mitigation",
+  "id": "misuse-mitigation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "LLM-only",
+  "type": "Concept",
+  "quote": "lower test loss than LLM-only",
+  "id": "llm-only",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "probe architecture search",
+  "type": "Method",
+  "quote": "AlphaEvolve can automate probe architecture search and adaptive red-teaming",
+  "id": "probe-architecture-search",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "bootstrap probability",
+  "type": "Metric",
+  "quote": "AlphaEvolve discovering a probe that outperforms other baselines with bootstrap probability above 0.95",
+  "id": "bootstrap-probability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "adaptive red-teaming jailbreaks",
+  "type": "Concept",
+  "quote": "Adaptive red-teaming jailbreaks still sometimes succeed, and no single probe design was best for every situation",
+  "id": "adaptive-red-teaming-jailbreaks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prod-ready-probes-for-gemini",
+  "kind": "source-note",
+  "surface": "residual risk",
+  "type": "Concept",
+  "quote": "residual risk persists regardless of architecture; ongoing monitoring and defense-in-depth are necessary",
+  "id": "residual-risk",
+  "how": "new"
+ },
+ {
   "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
   "kind": "source-note",
   "surface": "pass^k",
@@ -158523,7 +158793,7 @@
   "type": "Concept",
   "quote": "A layered breaker is a control surface that names which protection tripped and why.",
   "id": "layered-breaker",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
@@ -158532,7 +158802,7 @@
   "type": "Concept",
   "quote": "A step budget is a fuse and blows after the damage.",
   "id": "step-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",

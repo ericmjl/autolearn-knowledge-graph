@@ -1306,7 +1306,8 @@
    "name": "defense in depth",
    "type": "Concept",
    "aliases": [
-    "defense-in-depth framework"
+    "defense-in-depth framework",
+    "defense-in-depth"
    ],
    "status": "auto"
   },
@@ -9074,7 +9075,9 @@
   "distribution-shift": {
    "name": "distribution shift",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "distribution shifts"
+   ],
    "status": "auto"
   },
   "madam-rag": {
@@ -18435,7 +18438,9 @@
   "max-of-rolling-means-attention": {
    "name": "Max of Rolling Means Attention",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Max-of-Rolling-Means with Attention"
+   ],
    "status": "auto"
   },
   "false-refusal-rate": {
@@ -64315,6 +64320,114 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "alphaevolve": {
+   "name": "AlphaEvolve",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-architecture-search": {
+   "name": "automated architecture search",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-red-teaming": {
+   "name": "adaptive red-teaming",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bootstrap-probability": {
+   "name": "bootstrap probability",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weighted-error": {
+   "name": "weighted error",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "long-context-false-negatives": {
+   "name": "long-context false negatives",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "google-s-team": {
+   "name": "Google's team",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-level-cascade": {
+   "name": "two-level cascade",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompted-llm-fallback": {
+   "name": "prompted LLM fallback",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-level-probe-then-llm-cascade": {
+   "name": "Two-level probe-then-LLM cascade",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "misuse-mitigation-probes": {
+   "name": "Misuse mitigation probes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "softmax-aggregation": {
+   "name": "Softmax aggregation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "existing-probe-designs": {
+   "name": "Existing probe designs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "misuse-mitigation": {
+   "name": "Misuse mitigation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-only": {
+   "name": "LLM-only",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "probe-architecture-search": {
+   "name": "probe architecture search",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-red-teaming-jailbreaks": {
+   "name": "adaptive red-teaming jailbreaks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "residual-risk": {
+   "name": "residual risk",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -99460,6 +99573,96 @@
    "string": 0.846,
    "cosine": 0.888,
    "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adaptive red-teaming",
+   "b": "adaptive re-asking",
+   "b_id": "adaptive-re-asking",
+   "string": 0.842,
+   "cosine": 0.703,
+   "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bootstrap probability",
+   "b": "bootstrap interval",
+   "b_id": "bootstrap-interval",
+   "string": 0.667,
+   "cosine": 0.866,
+   "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "weighted error",
+   "b": "severity-weighted error",
+   "b_id": "severity-weighted-error",
+   "string": 0.757,
+   "cosine": 0.871,
+   "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "two-level cascade",
+   "b": "two-stage cascade",
+   "b_id": "two-stage-cascade",
+   "string": 0.765,
+   "cosine": 0.908,
+   "note": "notes-on-prod-ready-probes-for-gemini",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Misuse mitigation",
+   "b": "Mitigation",
+   "b_id": "mitigation",
+   "string": 0.741,
+   "cosine": 0.894,
+   "note": "notes-on-prod-ready-probes-for-gemini",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM-only",
+   "b": "LLM tool agents",
+   "b_id": "llm-tool-agents",
+   "string": 0.75,
+   "cosine": 0.78,
+   "note": "notes-on-prod-ready-probes-for-gemini",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "probe architecture search",
+   "b": "automated architecture search",
+   "b_id": "automated-architecture-search",
+   "string": 0.815,
+   "cosine": 0.79,
+   "note": "notes-on-prod-ready-probes-for-gemini",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adaptive red-teaming jailbreaks",
+   "b": "adaptive red-teaming",
+   "b_id": "adaptive-red-teaming",
+   "string": 0.8,
+   "cosine": 0.883,
+   "note": "notes-on-prod-ready-probes-for-gemini",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "residual risk",
+   "b": "residual work",
+   "b_id": "residual-work",
+   "string": 0.846,
+   "cosine": 0.809,
+   "note": "notes-on-prod-ready-probes-for-gemini",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

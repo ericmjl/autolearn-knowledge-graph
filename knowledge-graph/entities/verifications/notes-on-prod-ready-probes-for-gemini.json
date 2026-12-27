@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-prod-ready-probes-for-gemini",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1365,
+ "completion_tokens": 1597,
+ "reasoning_tokens": 1122,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.4,
+ "completion_tokens_all": 1597,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MultiMax",
+   "relation": "proposed_by",
+   "target": "Google's team",
+   "verdict": "supported",
+   "reason": "Google's team designs MultiMax as a new probe architecture."
+  },
+  {
+   "id": 1,
+   "source": "Max-of-Rolling-Means with Attention",
+   "relation": "proposed_by",
+   "target": "Google's team",
+   "verdict": "supported",
+   "reason": "Google's team designs Max-of-Rolling-Means with Attention."
+  },
+  {
+   "id": 2,
+   "source": "MultiMax",
+   "relation": "part_of",
+   "target": "two-level cascade",
+   "verdict": "supported",
+   "reason": "MultiMax is paired with another architecture in a two-level cascade."
+  },
+  {
+   "id": 3,
+   "source": "two-level cascade",
+   "relation": "uses",
+   "target": "prompted LLM fallback",
+   "verdict": "supported",
+   "reason": "The two-level cascade is paired with a prompted LLM fallback."
+  },
+  {
+   "id": 4,
+   "source": "AlphaEvolve",
+   "relation": "uses",
+   "target": "adaptive red-teaming",
+   "verdict": "supported",
+   "reason": "AlphaEvolve can automate adaptive red-teaming."
+  },
+  {
+   "id": 5,
+   "source": "activation probes",
+   "relation": "uses",
+   "target": "Misuse mitigation",
+   "verdict": "co_mention",
+   "reason": "Quote says probes are promising misuse mitigation, not that they use it."
+  },
+  {
+   "id": 6,
+   "source": "MultiMax",
+   "relation": "improves_on",
+   "target": "Existing probe designs",
+   "verdict": "supported",
+   "reason": "MultiMax beats existing probe designs on long contexts."
+  },
+  {
+   "id": 7,
+   "source": "Max-of-Rolling-Means with Attention",
+   "relation": "improves_on",
+   "target": "Existing probe designs",
+   "verdict": "supported",
+   "reason": "Max-of-Rolling-Means with Attention beats existing probe designs."
+  },
+  {
+   "id": 8,
+   "source": "MultiMax",
+   "relation": "contrasts_with",
+   "target": "Softmax aggregation",
+   "verdict": "supported",
+   "reason": "MultiMax replaces softmax aggregation with per-head hard maxima."
+  },
+  {
+   "id": 9,
+   "source": "Gemini",
+   "relation": "uses",
+   "target": "Misuse mitigation probes",
+   "verdict": "supported",
+   "reason": "Misuse mitigation probes are deployed in user-facing Gemini instances."
+  },
+  {
+   "id": 10,
+   "source": "AlphaEvolve",
+   "relation": "uses",
+   "target": "probe architecture search",
+   "verdict": "supported",
+   "reason": "AlphaEvolve can automate probe architecture search."
+  },
+  {
+   "id": 11,
+   "source": "AlphaEvolve",
+   "relation": "measured_by",
+   "target": "bootstrap probability",
+   "verdict": "co_mention",
+   "reason": "Bootstrap probability describes the discovered probe, not AlphaEvolve itself."
+  }
+ ]
+}

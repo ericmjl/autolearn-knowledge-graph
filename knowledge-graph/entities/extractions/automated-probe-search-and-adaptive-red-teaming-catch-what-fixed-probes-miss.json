@@ -1,0 +1,121 @@
+{
+ "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "a803f88017162303",
+ "extracted_at": "2026-12-27T09:34:09-05:00",
+ "seconds": 803.6,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 4671,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "cascade",
+   "type": "Method",
+   "quote": "The cheap path is the cascade."
+  },
+  {
+   "name": "Gemini",
+   "type": "Tool",
+   "quote": "that cascade ships in user-facing Gemini instances"
+  },
+  {
+   "name": "AlphaEvolve",
+   "type": "Tool",
+   "quote": "In the new source note, AlphaEvolve automates both halves of that loop"
+  },
+  {
+   "name": "automated architecture search",
+   "type": "Method",
+   "quote": "pair the cascade with automated architecture search and adaptive red-teaming"
+  },
+  {
+   "name": "adaptive red-teaming",
+   "type": "Method",
+   "quote": "pair the cascade with automated architecture search and adaptive red-teaming"
+  },
+  {
+   "name": "bootstrap probability",
+   "type": "Metric",
+   "quote": "searching for probe architectures that beat baselines at bootstrap probability above 0.95"
+  },
+  {
+   "name": "defense-in-depth",
+   "type": "Concept",
+   "quote": "keep the probe inside a broader defense-in-depth strategy rather than a single tuned layer"
+  },
+  {
+   "name": "probe",
+   "type": "Concept",
+   "quote": "A probe runs on all traffic"
+  },
+  {
+   "name": "weighted error",
+   "type": "Metric",
+   "quote": "Threshold tuning with a weighted error that heavily penalizes overtriggering on benign inputs"
+  },
+  {
+   "name": "long-context false negatives",
+   "type": "Metric",
+   "quote": "the same move cuts long-context false negatives from 87.9 percent to 1.7-3.0 percent"
+  }
+ ],
+ "relations": [
+  {
+   "source": "cascade",
+   "relation": "uses",
+   "target": "automated architecture search",
+   "quote": "pair the cascade with automated architecture search and adaptive red-teaming",
+   "verifier": "supported",
+   "verifier_reason": "Quote says pair the cascade with automated architecture search.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "cascade",
+   "relation": "uses",
+   "target": "adaptive red-teaming",
+   "quote": "pair the cascade with automated architecture search and adaptive red-teaming",
+   "verifier": "supported",
+   "verifier_reason": "Quote says pair the cascade with adaptive red-teaming.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "cascade",
+   "relation": "part_of",
+   "target": "Gemini",
+   "quote": "that cascade ships in user-facing Gemini instances",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the cascade ships in user-facing Gemini instances."
+  },
+  {
+   "source": "probe",
+   "relation": "part_of",
+   "target": "defense-in-depth",
+   "quote": "keep the probe inside a broader defense-in-depth strategy rather than a single tuned layer",
+   "verifier": "supported",
+   "verifier_reason": "Quote says keep the probe inside a broader defense-in-depth strategy."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AlphaEvolve",
+   "relation": "measured_by",
+   "target": "bootstrap probability",
+   "quote": "In the new source note, AlphaEvolve automates both halves of that loop, searching for probe architectures that beat baselines at bootstrap probability above 0.95 and generating adaptive attacks for testing.",
+   "verifier": "co_mention",
+   "verifier_reason": "Bootstrap probability is a criterion for probe architectures, not a measure of AlphaEvolve."
+  }
+ ]
+}

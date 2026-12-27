@@ -1,0 +1,231 @@
+{
+ "note": "notes-on-prod-ready-probes-for-gemini",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "74903657e8591edc",
+ "extracted_at": "2026-12-27T09:36:02-05:00",
+ "seconds": 915.8,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 9756,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Gemini",
+   "type": "Tool",
+   "quote": "Notes on: Prod-Ready Probes for Gemini"
+  },
+  {
+   "name": "MultiMax",
+   "type": "Method",
+   "quote": "new probe architectures (MultiMax and Max-of-Rolling-Means with Attention)"
+  },
+  {
+   "name": "Max-of-Rolling-Means with Attention",
+   "type": "Method",
+   "quote": "new probe architectures (MultiMax and Max-of-Rolling-Means with Attention)"
+  },
+  {
+   "name": "AlphaEvolve",
+   "type": "Tool",
+   "quote": "AlphaEvolve can automate probe architecture search and adaptive red-teaming"
+  },
+  {
+   "name": "Google's team",
+   "type": "Organization",
+   "quote": "Google's team on production-ready activation probes for Gemini"
+  },
+  {
+   "name": "activation probes",
+   "type": "Concept",
+   "quote": "production-ready activation probes for Gemini"
+  },
+  {
+   "name": "two-level cascade",
+   "type": "Method",
+   "quote": "pair them in a two-level cascade with a prompted LLM fallback"
+  },
+  {
+   "name": "prompted LLM fallback",
+   "type": "Method",
+   "quote": "pair them in a two-level cascade with a prompted LLM fallback"
+  },
+  {
+   "name": "adaptive red-teaming",
+   "type": "Concept",
+   "quote": "AlphaEvolve can automate probe architecture search and adaptive red-teaming"
+  },
+  {
+   "name": "distribution shifts",
+   "type": "Concept",
+   "quote": "probes fail to generalize under distribution shifts"
+  },
+  {
+   "name": "Two-level probe-then-LLM cascade",
+   "type": "Method",
+   "quote": "Two-level probe-then-LLM cascade beats either alone at ~1/50th the cost."
+  },
+  {
+   "name": "Misuse mitigation probes",
+   "type": "Concept",
+   "quote": "deployment of misuse mitigation probes in user-facing instances of Gemini"
+  },
+  {
+   "name": "Softmax aggregation",
+   "type": "Concept",
+   "quote": "replaces softmax aggregation with per-head hard maxima"
+  },
+  {
+   "name": "Existing probe designs",
+   "type": "Concept",
+   "quote": "beat existing probe designs on long contexts"
+  },
+  {
+   "name": "Misuse mitigation",
+   "type": "Concept",
+   "quote": "activation probes as promising misuse mitigation"
+  },
+  {
+   "name": "LLM-only",
+   "type": "Concept",
+   "quote": "lower test loss than LLM-only"
+  },
+  {
+   "name": "probe architecture search",
+   "type": "Method",
+   "quote": "AlphaEvolve can automate probe architecture search and adaptive red-teaming"
+  },
+  {
+   "name": "bootstrap probability",
+   "type": "Metric",
+   "quote": "AlphaEvolve discovering a probe that outperforms other baselines with bootstrap probability above 0.95"
+  },
+  {
+   "name": "adaptive red-teaming jailbreaks",
+   "type": "Concept",
+   "quote": "Adaptive red-teaming jailbreaks still sometimes succeed, and no single probe design was best for every situation"
+  },
+  {
+   "name": "residual risk",
+   "type": "Concept",
+   "quote": "residual risk persists regardless of architecture; ongoing monitoring and defense-in-depth are necessary"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MultiMax",
+   "relation": "proposed_by",
+   "target": "Google's team",
+   "quote": "Google's team on production-ready activation probes for Gemini: probes fail to generalize under distribution shifts, especially the short-to-long-context move, so they design new probe architectures (MultiMax and Max-of-Rolling-Means with Attention)",
+   "verifier": "supported",
+   "verifier_reason": "Google's team designs MultiMax as a new probe architecture."
+  },
+  {
+   "source": "Max-of-Rolling-Means with Attention",
+   "relation": "proposed_by",
+   "target": "Google's team",
+   "quote": "Google's team on production-ready activation probes for Gemini: probes fail to generalize under distribution shifts, especially the short-to-long-context move, so they design new probe architectures (MultiMax and Max-of-Rolling-Means with Attention)",
+   "verifier": "supported",
+   "verifier_reason": "Google's team designs Max-of-Rolling-Means with Attention."
+  },
+  {
+   "source": "MultiMax",
+   "relation": "part_of",
+   "target": "two-level cascade",
+   "quote": "new probe architectures (MultiMax and Max-of-Rolling-Means with Attention), pair them in a two-level cascade",
+   "verifier": "supported",
+   "verifier_reason": "MultiMax is paired with another architecture in a two-level cascade."
+  },
+  {
+   "source": "two-level cascade",
+   "relation": "uses",
+   "target": "prompted LLM fallback",
+   "quote": "pair them in a two-level cascade with a prompted LLM fallback",
+   "verifier": "supported",
+   "verifier_reason": "The two-level cascade is paired with a prompted LLM fallback.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AlphaEvolve",
+   "relation": "uses",
+   "target": "adaptive red-teaming",
+   "quote": "AlphaEvolve can automate probe architecture search and adaptive red-teaming",
+   "verifier": "supported",
+   "verifier_reason": "AlphaEvolve can automate adaptive red-teaming.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MultiMax",
+   "relation": "improves_on",
+   "target": "Existing probe designs",
+   "quote": "MultiMax and Max-of-Rolling-Means with Attention beat existing probe designs on long contexts.",
+   "verifier": "supported",
+   "verifier_reason": "MultiMax beats existing probe designs on long contexts."
+  },
+  {
+   "source": "Max-of-Rolling-Means with Attention",
+   "relation": "improves_on",
+   "target": "Existing probe designs",
+   "quote": "MultiMax and Max-of-Rolling-Means with Attention beat existing probe designs on long contexts.",
+   "verifier": "supported",
+   "verifier_reason": "Max-of-Rolling-Means with Attention beats existing probe designs."
+  },
+  {
+   "source": "MultiMax",
+   "relation": "contrasts_with",
+   "target": "Softmax aggregation",
+   "quote": "MultiMax, which replaces softmax aggregation with per-head hard maxima",
+   "verifier": "supported",
+   "verifier_reason": "MultiMax replaces softmax aggregation with per-head hard maxima."
+  },
+  {
+   "source": "Gemini",
+   "relation": "uses",
+   "target": "Misuse mitigation probes",
+   "quote": "deployment of misuse mitigation probes in user-facing instances of Gemini",
+   "verifier": "supported",
+   "verifier_reason": "Misuse mitigation probes are deployed in user-facing Gemini instances.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AlphaEvolve",
+   "relation": "uses",
+   "target": "probe architecture search",
+   "quote": "AlphaEvolve can automate probe architecture search and adaptive red-teaming",
+   "verifier": "supported",
+   "verifier_reason": "AlphaEvolve can automate probe architecture search.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 27,
+  "relations": 13
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "activation probes",
+   "relation": "uses",
+   "target": "Misuse mitigation",
+   "quote": "Prior work showed activation probes as promising misuse mitigation",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says probes are promising misuse mitigation, not that they use it."
+  },
+  {
+   "source": "AlphaEvolve",
+   "relation": "measured_by",
+   "target": "bootstrap probability",
+   "quote": "AlphaEvolve discovering a probe that outperforms other baselines with bootstrap probability above 0.95",
+   "verifier": "co_mention",
+   "verifier_reason": "Bootstrap probability describes the discovered probe, not AlphaEvolve itself."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 999,
+ "completion_tokens": 733,
+ "reasoning_tokens": 530,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.8,
+ "completion_tokens_all": 733,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "cascade",
+   "relation": "uses",
+   "target": "automated architecture search",
+   "verdict": "supported",
+   "reason": "Quote says pair the cascade with automated architecture search."
+  },
+  {
+   "id": 1,
+   "source": "cascade",
+   "relation": "uses",
+   "target": "adaptive red-teaming",
+   "verdict": "supported",
+   "reason": "Quote says pair the cascade with adaptive red-teaming."
+  },
+  {
+   "id": 2,
+   "source": "cascade",
+   "relation": "part_of",
+   "target": "Gemini",
+   "verdict": "supported",
+   "reason": "Quote says the cascade ships in user-facing Gemini instances."
+  },
+  {
+   "id": 3,
+   "source": "AlphaEvolve",
+   "relation": "measured_by",
+   "target": "bootstrap probability",
+   "verdict": "co_mention",
+   "reason": "Bootstrap probability is a criterion for probe architectures, not a measure of AlphaEvolve."
+  },
+  {
+   "id": 4,
+   "source": "probe",
+   "relation": "part_of",
+   "target": "defense-in-depth",
+   "verdict": "supported",
+   "reason": "Quote says keep the probe inside a broader defense-in-depth strategy."
+  }
+ ]
+}
