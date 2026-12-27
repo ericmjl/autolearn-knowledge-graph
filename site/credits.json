@@ -4409,6 +4409,13 @@
   "publication": "ACL Anthology",
   "date": "2026-10-28"
  },
+ "self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107": {
+  "title": "Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+  "url": "https://arxiv.org/html/2608.18091",
+  "authors": "Songeun Chae",
+  "publication": "arXiv",
+  "date": "2026-02-19"
+ },
  "self-calibrating-eval-the-end-of-manual-threshold-tuning": {
   "title": "Self-Calibrating Eval: The End of Manual Threshold Tuning",
   "url": "https://iris-eval.com/blog/self-calibrating-eval",
