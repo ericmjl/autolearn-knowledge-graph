@@ -6866,7 +6866,9 @@
   "uncertainty": {
    "name": "Uncertainty",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "uncertain"
+   ],
    "status": "auto"
   },
   "group-level-diversity-metrics": {
@@ -13681,7 +13683,9 @@
   "decision-models": {
    "name": "Decision models",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "decision model"
+   ],
    "status": "auto"
   },
   "guardrail-models": {
@@ -64428,6 +64432,126 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide": {
+   "name": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "apowerb-workflow": {
+   "name": "ApowerB workflow",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "typesafe-ai": {
+   "name": "TypeSafe AI",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-generation-loops": {
+   "name": "LLM generation loops",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "email-qualification": {
+   "name": "email qualification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "line-by-line-conformity": {
+   "name": "line-by-line conformity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-per-decision": {
+   "name": "cost per decision",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "share-of-uncertain-documents": {
+   "name": "share of uncertain documents",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-per-completed-document": {
+   "name": "cost per completed document",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-way-verdict": {
+   "name": "three-way verdict",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uncertain-route": {
+   "name": "uncertain route",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "min_confidence": {
+   "name": "min_confidence",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "classifier_uncertain": {
+   "name": "classifier_uncertain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "best-guess": {
+   "name": "best guess",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-error": {
+   "name": "calibration error",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "out-of-distribution-support-tickets": {
+   "name": "out-of-distribution support tickets",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uncertain-share": {
+   "name": "uncertain share",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "route-descriptions": {
+   "name": "route descriptions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decision-agent-template": {
+   "name": "Decision Agent template",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "closed-questions": {
+   "name": "closed questions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -99663,6 +99787,86 @@
    "string": 0.846,
    "cosine": 0.809,
    "note": "notes-on-prod-ready-probes-for-gemini",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "email qualification",
+   "b": "qualification",
+   "b_id": "qualification",
+   "string": 0.812,
+   "cosine": 0.858,
+   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cost per decision",
+   "b": "cost per question",
+   "b_id": "cost-per-question",
+   "string": 0.824,
+   "cosine": 0.835,
+   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cost per completed document",
+   "b": "cost per completed goal",
+   "b_id": "cost-per-completed-goal",
+   "string": 0.8,
+   "cosine": 0.848,
+   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "three-way verdict",
+   "b": "three-valued verdicts",
+   "b_id": "three-valued-verdicts",
+   "string": 0.811,
+   "cosine": 0.875,
+   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "uncertain route",
+   "b": "Uncertainty",
+   "b_id": "uncertainty",
+   "string": 0.769,
+   "cosine": 0.798,
+   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "min_confidence",
+   "b": "mean confidence",
+   "b_id": "mean-confidence",
+   "string": 0.828,
+   "cosine": 0.813,
+   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibration error",
+   "b": "expected calibration error",
+   "b_id": "expected-calibration-error",
+   "string": 0.791,
+   "cosine": 0.92,
+   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "route descriptions",
+   "b": "augmented descriptions",
+   "b_id": "augmented-descriptions",
+   "string": 0.789,
+   "cosine": 0.704,
+   "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

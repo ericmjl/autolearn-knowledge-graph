@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1351,
+ "completion_tokens": 2050,
+ "reasoning_tokens": 1645,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 75.5,
+ "completion_tokens_all": 2050,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ApowerB workflow",
+   "relation": "uses",
+   "target": "Jev",
+   "verdict": "supported",
+   "reason": "Workflow replaced loops with Jev decision model."
+  },
+  {
+   "id": 1,
+   "source": "Jev",
+   "relation": "proposed_by",
+   "target": "TypeSafe AI",
+   "verdict": "co_mention",
+   "reason": "Jev and TypeSafe AI are named together, no explicit proposer relation."
+  },
+  {
+   "id": 2,
+   "source": "Jev",
+   "relation": "improves_on",
+   "target": "LLM generation loops",
+   "verdict": "supported",
+   "reason": "LLM generation loops were replaced by Jev decision model."
+  },
+  {
+   "id": 3,
+   "source": "email qualification",
+   "relation": "part_of",
+   "target": "ApowerB workflow",
+   "verdict": "supported",
+   "reason": "Email qualification is one of two workflow decisions."
+  },
+  {
+   "id": 4,
+   "source": "line-by-line conformity",
+   "relation": "part_of",
+   "target": "ApowerB workflow",
+   "verdict": "supported",
+   "reason": "Line-by-line conformity is one of two workflow decisions."
+  },
+  {
+   "id": 5,
+   "source": "decision model",
+   "relation": "improves_on",
+   "target": "LLM generation loops",
+   "verdict": "supported",
+   "reason": "Decision model replaces costly, slow, unreliable LLM loop."
+  },
+  {
+   "id": 6,
+   "source": "uncertain route",
+   "relation": "depends_on",
+   "target": "min_confidence",
+   "verdict": "supported",
+   "reason": "Uncertain route occurs below min_confidence threshold."
+  },
+  {
+   "id": 7,
+   "source": "Jev",
+   "relation": "measured_by",
+   "target": "calibration error",
+   "verdict": "supported",
+   "reason": "Jev's calibration error is reported as 0.107."
+  },
+  {
+   "id": 8,
+   "source": "Jev",
+   "relation": "evaluated_on",
+   "target": "out-of-distribution support tickets",
+   "verdict": "supported",
+   "reason": "Jev was measured on out-of-distribution support tickets."
+  },
+  {
+   "id": 9,
+   "source": "Jev",
+   "relation": "uses",
+   "target": "route descriptions",
+   "verdict": "supported",
+   "reason": "Jev decides from route descriptions."
+  },
+  {
+   "id": 10,
+   "source": "Decision Agent template",
+   "relation": "contrasts_with",
+   "target": "LLM",
+   "verdict": "supported",
+   "reason": "Template contrasts LLM writing with decision model deciding."
+  }
+ ]
+}

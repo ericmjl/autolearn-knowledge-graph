@@ -1,0 +1,254 @@
+{
+ "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "1d78ae71607804fc",
+ "extracted_at": "2026-12-27T10:34:37-05:00",
+ "seconds": 1021.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 11589,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+   "type": "Paper",
+   "quote": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide"
+  },
+  {
+   "name": "ApowerB workflow",
+   "type": "Tool",
+   "quote": "with an ApowerB workflow that replaced LLM generation loops"
+  },
+  {
+   "name": "Jev",
+   "type": "Tool",
+   "quote": "closed-set decision model (Jev, TypeSafe AI)"
+  },
+  {
+   "name": "TypeSafe AI",
+   "type": "Organization",
+   "quote": "closed-set decision model (Jev, TypeSafe AI)"
+  },
+  {
+   "name": "LLM generation loops",
+   "type": "Concept",
+   "quote": "replaced LLM generation loops with a closed-set decision model"
+  },
+  {
+   "name": "email qualification",
+   "type": "Concept",
+   "quote": "for the two decisions in the flow: email qualification and line-by-line conformity"
+  },
+  {
+   "name": "line-by-line conformity",
+   "type": "Concept",
+   "quote": "for the two decisions in the flow: email qualification and line-by-line conformity"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "accuracy rose from about 90% to about 95%"
+  },
+  {
+   "name": "cost per decision",
+   "type": "Metric",
+   "quote": "Monitoring is built around three signals: cost per decision, the share of documents going uncertain, and cost per completed document."
+  },
+  {
+   "name": "share of uncertain documents",
+   "type": "Metric",
+   "quote": "the share of uncertain documents is the first one to move when something drifts"
+  },
+  {
+   "name": "cost per completed document",
+   "type": "Metric",
+   "quote": "Monitoring is built around three signals: cost per decision, the share of documents going uncertain, and cost per completed document."
+  },
+  {
+   "name": "decision model",
+   "type": "Method",
+   "quote": "the LLM generation loop cost money, was slow, parsed answers outside the list, and produced no usable confidence, so the workflow moved to a decision model that returns a probability per option in one pass."
+  },
+  {
+   "name": "three-way verdict",
+   "type": "Concept",
+   "quote": "A three-way verdict replaces a boolean."
+  },
+  {
+   "name": "uncertain route",
+   "type": "Concept",
+   "quote": "Below min_confidence (0.7 default) the node takes an uncertain route instead of choosing a best guess."
+  },
+  {
+   "name": "min_confidence",
+   "type": "Metric",
+   "quote": "Below min_confidence (0.7 default) the node takes an uncertain route instead of choosing a best guess."
+  },
+  {
+   "name": "classifier_uncertain",
+   "type": "Concept",
+   "quote": "If a workflow has no uncertain route, the run fails with classifier_uncertain and names the best guess and confidence; the run never silently routes a doubtful document to the closest label."
+  },
+  {
+   "name": "best guess",
+   "type": "Concept",
+   "quote": "The classifier node writes the route, label, confidence, best guess when it hesitated, and usage into the run's trace; the best guess is kept for the reviewer and never presented as a decision."
+  },
+  {
+   "name": "calibration error",
+   "type": "Metric",
+   "quote": "Calibration error is real: 0.107 out-of-distribution."
+  },
+  {
+   "name": "out-of-distribution support tickets",
+   "type": "Dataset",
+   "quote": "An independent study found Jev's calibration error at 0.107 on out-of-distribution support tickets; the 0.7 threshold is a starting point, not a truth."
+  },
+  {
+   "name": "uncertain share",
+   "type": "Metric",
+   "quote": "Monitoring tracks cost per decision, uncertain share, and cost per completed document."
+  },
+  {
+   "name": "route descriptions",
+   "type": "Concept",
+   "quote": "Jev decides from route descriptions, not names"
+  },
+  {
+   "name": "Decision Agent template",
+   "type": "Method",
+   "quote": "the Decision Agent template never classifies or scores items with an LLM when a Jev tool can do it"
+  },
+  {
+   "name": "LLM",
+   "type": "Tool",
+   "quote": "the LLM writes, the decision model decides"
+  },
+  {
+   "name": "closed questions",
+   "type": "Concept",
+   "quote": "it only works on closed questions"
+  },
+  {
+   "name": "uncertain",
+   "type": "Concept",
+   "quote": "(uncertain is a reserved route name)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "ApowerB workflow",
+   "relation": "uses",
+   "target": "Jev",
+   "quote": "with an ApowerB workflow that replaced LLM generation loops with a closed-set decision model (Jev, TypeSafe AI)",
+   "verifier": "supported",
+   "verifier_reason": "Workflow replaced loops with Jev decision model.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Jev",
+   "relation": "improves_on",
+   "target": "LLM generation loops",
+   "quote": "replaced LLM generation loops with a closed-set decision model (Jev, TypeSafe AI)",
+   "verifier": "supported",
+   "verifier_reason": "LLM generation loops were replaced by Jev decision model."
+  },
+  {
+   "source": "email qualification",
+   "relation": "part_of",
+   "target": "ApowerB workflow",
+   "quote": "with an ApowerB workflow that replaced LLM generation loops with a closed-set decision model (Jev, TypeSafe AI) for the two decisions in the flow: email qualification and line-by-line conformity",
+   "verifier": "supported",
+   "verifier_reason": "Email qualification is one of two workflow decisions."
+  },
+  {
+   "source": "line-by-line conformity",
+   "relation": "part_of",
+   "target": "ApowerB workflow",
+   "quote": "with an ApowerB workflow that replaced LLM generation loops with a closed-set decision model (Jev, TypeSafe AI) for the two decisions in the flow: email qualification and line-by-line conformity",
+   "verifier": "supported",
+   "verifier_reason": "Line-by-line conformity is one of two workflow decisions."
+  },
+  {
+   "source": "decision model",
+   "relation": "improves_on",
+   "target": "LLM generation loops",
+   "quote": "the LLM generation loop cost money, was slow, parsed answers outside the list, and produced no usable confidence, so the workflow moved to a decision model that returns a probability per option in one pass.",
+   "verifier": "supported",
+   "verifier_reason": "Decision model replaces costly, slow, unreliable LLM loop."
+  },
+  {
+   "source": "uncertain route",
+   "relation": "depends_on",
+   "target": "min_confidence",
+   "quote": "Below min_confidence (0.7 default) the node takes an uncertain route instead of choosing a best guess.",
+   "verifier": "supported",
+   "verifier_reason": "Uncertain route occurs below min_confidence threshold."
+  },
+  {
+   "source": "Jev",
+   "relation": "measured_by",
+   "target": "calibration error",
+   "quote": "An independent study found Jev's calibration error at 0.107 on out-of-distribution support tickets; the 0.7 threshold is a starting point, not a truth.",
+   "verifier": "supported",
+   "verifier_reason": "Jev's calibration error is reported as 0.107."
+  },
+  {
+   "source": "Jev",
+   "relation": "evaluated_on",
+   "target": "out-of-distribution support tickets",
+   "quote": "An independent study found Jev's calibration error at 0.107 on out-of-distribution support tickets; the 0.7 threshold is a starting point, not a truth.",
+   "verifier": "supported",
+   "verifier_reason": "Jev was measured on out-of-distribution support tickets."
+  },
+  {
+   "source": "Jev",
+   "relation": "uses",
+   "target": "route descriptions",
+   "quote": "Jev decides from route descriptions, not names",
+   "verifier": "supported",
+   "verifier_reason": "Jev decides from route descriptions.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Decision Agent template",
+   "relation": "contrasts_with",
+   "target": "LLM",
+   "quote": "the LLM writes, the decision model decides; the Decision Agent template never classifies or scores items with an LLM when a Jev tool can do it",
+   "verifier": "supported",
+   "verifier_reason": "Template contrasts LLM writing with decision model deciding."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "threshold problem",
+    "type": "Concept",
+    "quote": "how to set and re-derive the threshold is still an open question"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 29,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Jev",
+   "relation": "proposed_by",
+   "target": "TypeSafe AI",
+   "quote": "closed-set decision model (Jev, TypeSafe AI)",
+   "verifier": "co_mention",
+   "verifier_reason": "Jev and TypeSafe AI are named together, no explicit proposer relation."
+  }
+ ]
+}

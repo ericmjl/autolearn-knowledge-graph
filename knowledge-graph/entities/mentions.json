@@ -13182,7 +13182,7 @@
   "type": "Tool",
   "quote": "In the new source note, AlphaEvolve automates both halves of that loop",
   "id": "alphaevolve",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
@@ -13191,7 +13191,7 @@
   "type": "Method",
   "quote": "pair the cascade with automated architecture search and adaptive red-teaming",
   "id": "automated-architecture-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
@@ -13200,7 +13200,7 @@
   "type": "Method",
   "quote": "pair the cascade with automated architecture search and adaptive red-teaming",
   "id": "adaptive-red-teaming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
@@ -13209,7 +13209,7 @@
   "type": "Metric",
   "quote": "searching for probe architectures that beat baselines at bootstrap probability above 0.95",
   "id": "bootstrap-probability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
@@ -13236,7 +13236,7 @@
   "type": "Metric",
   "quote": "Threshold tuning with a weighted error that heavily penalizes overtriggering on benign inputs",
   "id": "weighted-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
@@ -13245,7 +13245,7 @@
   "type": "Metric",
   "quote": "the same move cuts long-context false negatives from 87.9 percent to 1.7-3.0 percent",
   "id": "long-context-false-negatives",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "backdoor-awareness-surfaces-in-reasoning-traces-but-the-trigger-story-is-fuzzy",
@@ -83763,6 +83763,231 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+  "type": "Paper",
+  "quote": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+  "id": "how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "ApowerB workflow",
+  "type": "Tool",
+  "quote": "with an ApowerB workflow that replaced LLM generation loops",
+  "id": "apowerb-workflow",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "Jev",
+  "type": "Tool",
+  "quote": "closed-set decision model (Jev, TypeSafe AI)",
+  "id": "jev",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "TypeSafe AI",
+  "type": "Organization",
+  "quote": "closed-set decision model (Jev, TypeSafe AI)",
+  "id": "typesafe-ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "LLM generation loops",
+  "type": "Concept",
+  "quote": "replaced LLM generation loops with a closed-set decision model",
+  "id": "llm-generation-loops",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "email qualification",
+  "type": "Concept",
+  "quote": "for the two decisions in the flow: email qualification and line-by-line conformity",
+  "id": "email-qualification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "line-by-line conformity",
+  "type": "Concept",
+  "quote": "for the two decisions in the flow: email qualification and line-by-line conformity",
+  "id": "line-by-line-conformity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "accuracy rose from about 90% to about 95%",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "cost per decision",
+  "type": "Metric",
+  "quote": "Monitoring is built around three signals: cost per decision, the share of documents going uncertain, and cost per completed document.",
+  "id": "cost-per-decision",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "share of uncertain documents",
+  "type": "Metric",
+  "quote": "the share of uncertain documents is the first one to move when something drifts",
+  "id": "share-of-uncertain-documents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "cost per completed document",
+  "type": "Metric",
+  "quote": "Monitoring is built around three signals: cost per decision, the share of documents going uncertain, and cost per completed document.",
+  "id": "cost-per-completed-document",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "decision model",
+  "type": "Method",
+  "quote": "the LLM generation loop cost money, was slow, parsed answers outside the list, and produced no usable confidence, so the workflow moved to a decision model that returns a probability per option in one pass.",
+  "id": "decision-models",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "three-way verdict",
+  "type": "Concept",
+  "quote": "A three-way verdict replaces a boolean.",
+  "id": "three-way-verdict",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "uncertain route",
+  "type": "Concept",
+  "quote": "Below min_confidence (0.7 default) the node takes an uncertain route instead of choosing a best guess.",
+  "id": "uncertain-route",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "min_confidence",
+  "type": "Metric",
+  "quote": "Below min_confidence (0.7 default) the node takes an uncertain route instead of choosing a best guess.",
+  "id": "min_confidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "classifier_uncertain",
+  "type": "Concept",
+  "quote": "If a workflow has no uncertain route, the run fails with classifier_uncertain and names the best guess and confidence; the run never silently routes a doubtful document to the closest label.",
+  "id": "classifier_uncertain",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "best guess",
+  "type": "Concept",
+  "quote": "The classifier node writes the route, label, confidence, best guess when it hesitated, and usage into the run's trace; the best guess is kept for the reviewer and never presented as a decision.",
+  "id": "best-guess",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "calibration error",
+  "type": "Metric",
+  "quote": "Calibration error is real: 0.107 out-of-distribution.",
+  "id": "calibration-error",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "out-of-distribution support tickets",
+  "type": "Dataset",
+  "quote": "An independent study found Jev's calibration error at 0.107 on out-of-distribution support tickets; the 0.7 threshold is a starting point, not a truth.",
+  "id": "out-of-distribution-support-tickets",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "uncertain share",
+  "type": "Metric",
+  "quote": "Monitoring tracks cost per decision, uncertain share, and cost per completed document.",
+  "id": "uncertain-share",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "route descriptions",
+  "type": "Concept",
+  "quote": "Jev decides from route descriptions, not names",
+  "id": "route-descriptions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "Decision Agent template",
+  "type": "Method",
+  "quote": "the Decision Agent template never classifies or scores items with an LLM when a Jev tool can do it",
+  "id": "decision-agent-template",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "LLM",
+  "type": "Tool",
+  "quote": "the LLM writes, the decision model decides",
+  "id": "llm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "closed questions",
+  "type": "Concept",
+  "quote": "it only works on closed questions",
+  "id": "closed-questions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+  "kind": "source-note",
+  "surface": "uncertain",
+  "type": "Concept",
+  "quote": "(uncertain is a reserved route name)",
+  "id": "uncertainty",
+  "how": "auto-merge string=0.90 cos=0.93"
+ },
+ {
   "note": "notes-on-how-we-monitor-internal-coding-agents-for-misalignment",
   "kind": "source-note",
   "surface": "OpenAI",
@@ -104532,7 +104757,7 @@
   "type": "Method",
   "quote": "new probe architectures (MultiMax and Max-of-Rolling-Means with Attention)",
   "id": "max-of-rolling-means-attention",
-  "how": "auto-merge string=0.92 cos=0.95"
+  "how": "alias"
  },
  {
   "note": "notes-on-prod-ready-probes-for-gemini",
@@ -104550,7 +104775,7 @@
   "type": "Organization",
   "quote": "Google's team on production-ready activation probes for Gemini",
   "id": "google-s-team",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prod-ready-probes-for-gemini",
@@ -104568,7 +104793,7 @@
   "type": "Method",
   "quote": "pair them in a two-level cascade with a prompted LLM fallback",
   "id": "two-level-cascade",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prod-ready-probes-for-gemini",
@@ -104577,7 +104802,7 @@
   "type": "Method",
   "quote": "pair them in a two-level cascade with a prompted LLM fallback",
   "id": "prompted-llm-fallback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prod-ready-probes-for-gemini",
@@ -104604,7 +104829,7 @@
   "type": "Method",
   "quote": "Two-level probe-then-LLM cascade beats either alone at ~1/50th the cost.",
   "id": "two-level-probe-then-llm-cascade",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prod-ready-probes-for-gemini",
@@ -104613,7 +104838,7 @@
   "type": "Concept",
   "quote": "deployment of misuse mitigation probes in user-facing instances of Gemini",
   "id": "misuse-mitigation-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prod-ready-probes-for-gemini",
@@ -104622,7 +104847,7 @@
   "type": "Concept",
   "quote": "replaces softmax aggregation with per-head hard maxima",
   "id": "softmax-aggregation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prod-ready-probes-for-gemini",
@@ -104631,7 +104856,7 @@
   "type": "Concept",
   "quote": "beat existing probe designs on long contexts",
   "id": "existing-probe-designs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prod-ready-probes-for-gemini",
@@ -104640,7 +104865,7 @@
   "type": "Concept",
   "quote": "activation probes as promising misuse mitigation",
   "id": "misuse-mitigation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prod-ready-probes-for-gemini",
@@ -104649,7 +104874,7 @@
   "type": "Concept",
   "quote": "lower test loss than LLM-only",
   "id": "llm-only",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prod-ready-probes-for-gemini",
@@ -104658,7 +104883,7 @@
   "type": "Method",
   "quote": "AlphaEvolve can automate probe architecture search and adaptive red-teaming",
   "id": "probe-architecture-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prod-ready-probes-for-gemini",
@@ -104676,7 +104901,7 @@
   "type": "Concept",
   "quote": "Adaptive red-teaming jailbreaks still sometimes succeed, and no single probe design was best for every situation",
   "id": "adaptive-red-teaming-jailbreaks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prod-ready-probes-for-gemini",
@@ -104685,7 +104910,7 @@
   "type": "Concept",
   "quote": "residual risk persists regardless of architecture; ongoing monitoring and defense-in-depth are necessary",
   "id": "residual-risk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
