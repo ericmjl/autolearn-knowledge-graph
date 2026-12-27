@@ -545,6 +545,13 @@
   "publication": "Scorable",
   "date": "2026-01-15"
  },
+ "ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh": {
+  "title": "AI evaluation in production: evals as regression tests | Pavel Glukhikh",
+  "url": "https://iampavel.com/ai/evaluating-ai-systems-in-production/",
+  "authors": "Pavel Glukhikh",
+  "publication": "Pavel Glukhikh — Engineering Publication",
+  "date": "2026-04-14"
+ },
  "ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co": {
   "title": "AI Oncall: What to Page On When Your System Thinks - TianPan.co",
   "url": "https://tianpan.co/blog/2026/04/17/ai-oncall-alerting-nondeterministic-systems",
