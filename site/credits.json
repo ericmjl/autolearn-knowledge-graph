@@ -741,6 +741,13 @@
   "publication": "arXiv",
   "date": "2025-01-15"
  },
+ "autonomous-concept-drift-threshold-determination": {
+  "title": "Autonomous Concept Drift Threshold Determination",
+  "url": "https://www.alphaxiv.org/abs/2511.09953",
+  "authors": "Pengqian Lu, Jie Lu, Anjin Liu, En Yu, Guangquan Zhang",
+  "publication": "Alphaxiv",
+  "date": "2025-11-13"
+ },
  "autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap": {
   "title": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
   "url": "https://arxiv.org/html/2608.05179",
