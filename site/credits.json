@@ -2561,6 +2561,13 @@
   "publication": "OpenAI",
   "date": "2026-10-29"
  },
+ "how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide": {
+  "title": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+  "url": "https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i",
+  "authors": "Anis Meziani",
+  "publication": "DEV Community",
+  "date": "2026-12-01"
+ },
  "how-we-monitor-internal-coding-agents-for-misalignment": {
   "title": "How we monitor internal coding agents for misalignment",
   "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/",
