@@ -1,0 +1,136 @@
+{
+ "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "672e015446c8f8a3",
+ "extracted_at": "2026-12-27T16:17:20-05:00",
+ "prompt_tokens": 1482,
+ "completion_tokens": 5344,
+ "reasoning_tokens": 4310,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 127.9,
+ "completion_tokens_all": 5344,
+ "entities": [
+  {
+   "name": "Flaky tests",
+   "type": "Concept",
+   "quote": "A flaky test re-enters the blocking suite through named human approval and a boring stability check, not through green reruns."
+  },
+  {
+   "name": "Quarantine registry",
+   "type": "Concept",
+   "quote": "The mechanism is the quarantine registry: without a recorded reason, owner, and approval, the queue is a list with no memory."
+  },
+  {
+   "name": "Human approval",
+   "type": "Concept",
+   "quote": "a human approval tied to a named owner"
+  },
+  {
+   "name": "Green reruns",
+   "type": "Concept",
+   "quote": "A flaky test re-enters the blocking suite through named human approval and a boring stability check, not through green reruns."
+  },
+  {
+   "name": "CODEOWNERS",
+   "type": "Tool",
+   "quote": "Route registry changes through the owning team with CODEOWNERS"
+  },
+  {
+   "name": "Mean time in quarantine",
+   "type": "Metric",
+   "quote": "Track mean time in quarantine by team, since it surfaces services with real instability"
+  },
+  {
+   "name": "Full-suite non-blocking dry run",
+   "type": "Method",
+   "quote": "The fix is at least one full-suite non-blocking dry run before the test earns blocking status again"
+  },
+  {
+   "name": "Quarantine job",
+   "type": "Concept",
+   "quote": "A test passing ten times in the quarantine job is not evidence"
+  },
+  {
+   "name": "Minimum viable gate",
+   "type": "Concept",
+   "quote": "the minimum viable gate requires three parts"
+  },
+  {
+   "name": "Canary deployments",
+   "type": "Concept",
+   "quote": "the same principle behind canary deployments"
+  },
+  {
+   "name": "Stability window",
+   "type": "Concept",
+   "quote": "a stability window of N consecutive passes over M days"
+  },
+  {
+   "name": "CI enforcement check",
+   "type": "Concept",
+   "quote": "a CI enforcement check that blocks promotion while the approval stays missing"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Flaky tests",
+   "relation": "depends_on",
+   "target": "Human approval",
+   "quote": "Named human approval gates the promotion of flaky tests back into the merge gate",
+   "verifier": "supported",
+   "verifier_reason": "Human approval gates flaky tests' promotion back into the merge gate."
+  },
+  {
+   "source": "Human approval",
+   "relation": "contrasts_with",
+   "target": "Green reruns",
+   "quote": "A flaky test re-enters the blocking suite through named human approval and a boring stability check, not through green reruns.",
+   "verifier": "supported",
+   "verifier_reason": "Human approval is contrasted with green reruns (\"not through green reruns\")."
+  },
+  {
+   "source": "Full-suite non-blocking dry run",
+   "relation": "improves_on",
+   "target": "Quarantine job",
+   "quote": "A test passing ten times in the quarantine job is not evidence, because the job often runs against a reduced fixture set, a stubbed third-party dependency, or a lower-concurrency runner. The fix is at least one full-suite non-blocking dry run before the test earns blocking status again",
+   "verifier": "supported",
+   "verifier_reason": "Quarantine job is not evidence; full-suite dry run is the fix."
+  },
+  {
+   "source": "Human approval",
+   "relation": "part_of",
+   "target": "Minimum viable gate",
+   "quote": "the minimum viable gate requires three parts: a stability window of N consecutive passes over M days, a human approval tied to a named owner, and a CI enforcement check",
+   "verifier": "supported",
+   "verifier_reason": "Human approval is listed as one of three parts of the minimum viable gate."
+  },
+  {
+   "source": "Stability window",
+   "relation": "part_of",
+   "target": "Minimum viable gate",
+   "quote": "the minimum viable gate requires three parts: a stability window of N consecutive passes over M days, a human approval tied to a named owner, and a CI enforcement check",
+   "verifier": "supported",
+   "verifier_reason": "Stability window is listed as one of three parts of the minimum viable gate."
+  },
+  {
+   "source": "CI enforcement check",
+   "relation": "part_of",
+   "target": "Minimum viable gate",
+   "quote": "the minimum viable gate requires three parts: a stability window of N consecutive passes over M days, a human approval tied to a named owner, and a CI enforcement check",
+   "verifier": "supported",
+   "verifier_reason": "CI enforcement check is listed as one of three parts of the minimum viable gate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

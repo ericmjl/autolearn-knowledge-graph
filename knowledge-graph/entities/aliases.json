@@ -65078,6 +65078,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "quarantine-registry": {
+   "name": "Quarantine registry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "green-reruns": {
+   "name": "Green reruns",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-time-in-quarantine": {
+   "name": "Mean time in quarantine",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-suite-non-blocking-dry-run": {
+   "name": "Full-suite non-blocking dry run",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarantine-job": {
+   "name": "Quarantine job",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minimum-viable-gate": {
+   "name": "Minimum viable gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canary-deployments": {
+   "name": "Canary deployments",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stability-window": {
+   "name": "Stability window",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-enforcement-check": {
+   "name": "CI enforcement check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarantine-queues": {
+   "name": "quarantine queues",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "promotion-rules": {
+   "name": "promotion rules",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "yaml-registry": {
+   "name": "YAML registry",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-approval-step": {
+   "name": "human approval step",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarantined-tests": {
+   "name": "quarantined tests",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -100693,6 +100777,106 @@
    "string": 0.895,
    "cosine": 0.815,
    "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Quarantine registry",
+   "b": "quarantine rule",
+   "b_id": "quarantine-rule",
+   "string": 0.765,
+   "cosine": 0.831,
+   "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Green reruns",
+   "b": "green test run",
+   "b_id": "green-test-run",
+   "string": 0.8,
+   "cosine": 0.818,
+   "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Quarantine job",
+   "b": "quarantine",
+   "b_id": "quarantine",
+   "string": 0.833,
+   "cosine": 0.887,
+   "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Minimum viable gate",
+   "b": "minimum viable loop",
+   "b_id": "minimum-viable-loop",
+   "string": 0.789,
+   "cosine": 0.804,
+   "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Stability window",
+   "b": "stability gating",
+   "b_id": "stability-gating",
+   "string": 0.75,
+   "cosine": 0.774,
+   "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "quarantine queues",
+   "b": "quarantine rule",
+   "b_id": "quarantine-rule",
+   "string": 0.839,
+   "cosine": 0.8,
+   "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "promotion rules",
+   "b": "promotion funnel",
+   "b_id": "promotion-funnel",
+   "string": 0.8,
+   "cosine": 0.766,
+   "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "YAML registry",
+   "b": "AI Registry",
+   "b_id": "ai-registry",
+   "string": 0.833,
+   "cosine": 0.722,
+   "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human approval step",
+   "b": "human approval gates",
+   "b_id": "human-approval-gates",
+   "string": 0.895,
+   "cosine": 0.845,
+   "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "quarantined tests",
+   "b": "Quarantine gates",
+   "b_id": "quarantine-gates",
+   "string": 0.839,
+   "cosine": 0.797,
+   "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

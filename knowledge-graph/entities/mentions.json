@@ -43083,6 +43083,114 @@
   "how": "alias"
  },
  {
+  "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+  "kind": "evergreen",
+  "surface": "Flaky tests",
+  "type": "Concept",
+  "quote": "A flaky test re-enters the blocking suite through named human approval and a boring stability check, not through green reruns.",
+  "id": "flaky-tests",
+  "how": "alias"
+ },
+ {
+  "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+  "kind": "evergreen",
+  "surface": "Quarantine registry",
+  "type": "Concept",
+  "quote": "The mechanism is the quarantine registry: without a recorded reason, owner, and approval, the queue is a list with no memory.",
+  "id": "quarantine-registry",
+  "how": "new"
+ },
+ {
+  "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+  "kind": "evergreen",
+  "surface": "Human approval",
+  "type": "Concept",
+  "quote": "a human approval tied to a named owner",
+  "id": "human-approval",
+  "how": "alias"
+ },
+ {
+  "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+  "kind": "evergreen",
+  "surface": "Green reruns",
+  "type": "Concept",
+  "quote": "A flaky test re-enters the blocking suite through named human approval and a boring stability check, not through green reruns.",
+  "id": "green-reruns",
+  "how": "new"
+ },
+ {
+  "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+  "kind": "evergreen",
+  "surface": "CODEOWNERS",
+  "type": "Tool",
+  "quote": "Route registry changes through the owning team with CODEOWNERS",
+  "id": "codeowners",
+  "how": "alias"
+ },
+ {
+  "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+  "kind": "evergreen",
+  "surface": "Mean time in quarantine",
+  "type": "Metric",
+  "quote": "Track mean time in quarantine by team, since it surfaces services with real instability",
+  "id": "mean-time-in-quarantine",
+  "how": "new"
+ },
+ {
+  "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+  "kind": "evergreen",
+  "surface": "Full-suite non-blocking dry run",
+  "type": "Method",
+  "quote": "The fix is at least one full-suite non-blocking dry run before the test earns blocking status again",
+  "id": "full-suite-non-blocking-dry-run",
+  "how": "new"
+ },
+ {
+  "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+  "kind": "evergreen",
+  "surface": "Quarantine job",
+  "type": "Concept",
+  "quote": "A test passing ten times in the quarantine job is not evidence",
+  "id": "quarantine-job",
+  "how": "new"
+ },
+ {
+  "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+  "kind": "evergreen",
+  "surface": "Minimum viable gate",
+  "type": "Concept",
+  "quote": "the minimum viable gate requires three parts",
+  "id": "minimum-viable-gate",
+  "how": "new"
+ },
+ {
+  "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+  "kind": "evergreen",
+  "surface": "Canary deployments",
+  "type": "Concept",
+  "quote": "the same principle behind canary deployments",
+  "id": "canary-deployments",
+  "how": "new"
+ },
+ {
+  "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+  "kind": "evergreen",
+  "surface": "Stability window",
+  "type": "Concept",
+  "quote": "a stability window of N consecutive passes over M days",
+  "id": "stability-window",
+  "how": "new"
+ },
+ {
+  "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+  "kind": "evergreen",
+  "surface": "CI enforcement check",
+  "type": "Concept",
+  "quote": "a CI enforcement check that blocks promotion while the approval stays missing",
+  "id": "ci-enforcement-check",
+  "how": "new"
+ },
+ {
   "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
   "kind": "evergreen",
   "surface": "WildClawBench",
@@ -99537,7 +99645,7 @@
   "type": "Paper",
   "quote": "Notes on: More Is Not More: What Matters for Opinion Diversity in LLM Simulations?",
   "id": "more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99546,7 +99654,7 @@
   "type": "Concept",
   "quote": "A factorial audit of LLM opinion diversity across input conditioning",
   "id": "llm-opinion-diversity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99555,7 +99663,7 @@
   "type": "Concept",
   "quote": "across input conditioning (persona depth, five levels)",
   "id": "input-conditioning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99564,7 +99672,7 @@
   "type": "Concept",
   "quote": "input conditioning (persona depth, five levels)",
   "id": "persona-depth",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99573,7 +99681,7 @@
   "type": "Concept",
   "quote": "interaction architecture (single-call, multi-turn self-prompting, multi-agent discussion)",
   "id": "interaction-architecture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99582,7 +99690,7 @@
   "type": "Method",
   "quote": "interaction architecture (single-call, multi-turn self-prompting, multi-agent discussion)",
   "id": "single-call",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99591,7 +99699,7 @@
   "type": "Method",
   "quote": "interaction architecture (single-call, multi-turn self-prompting, multi-agent discussion)",
   "id": "multi-turn-self-prompting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99600,7 +99708,7 @@
   "type": "Method",
   "quote": "interaction architecture (single-call, multi-turn self-prompting, multi-agent discussion)",
   "id": "multi-agent-discussion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99609,7 +99717,7 @@
   "type": "Dataset",
   "quote": "run on 100 real-user open-ended questions across 7 chat models",
   "id": "real-user-open-ended-questions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99618,7 +99726,7 @@
   "type": "Concept",
   "quote": "low-cost shortcuts (temperature, diversity instructions) barely move the needle",
   "id": "low-cost-shortcuts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99627,7 +99735,7 @@
   "type": "Method",
   "quote": "a single-sentence Role description yields approximately 2.5 times the MPD gain of the best low-cost strategy",
   "id": "role",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99636,7 +99744,7 @@
   "type": "Method",
   "quote": "The MPD gain from persona conditioning (None to Pro) is +13.6% in Single-Call, +11.5% in Multi-Turn, and +11.9% in Multi-Agent.",
   "id": "multi-turn",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99654,7 +99762,7 @@
   "type": "Metric",
   "quote": "mean +0.004 MPD",
   "id": "mpd",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99663,7 +99771,7 @@
   "type": "Metric",
   "quote": "split-half UCR approximately 30%",
   "id": "ucr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99672,7 +99780,7 @@
   "type": "Method",
   "quote": "Enhanced Prompt, Demographic Cueing, High Temperature, and Trait Assignment all produce only marginal effects relative to the None baseline",
   "id": "enhanced-prompt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99681,7 +99789,7 @@
   "type": "Method",
   "quote": "Enhanced Prompt, Demographic Cueing, High Temperature, and Trait Assignment all produce only marginal effects relative to the None baseline",
   "id": "demographic-cueing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99690,7 +99798,7 @@
   "type": "Method",
   "quote": "Enhanced Prompt, Demographic Cueing, High Temperature, and Trait Assignment all produce only marginal effects relative to the None baseline",
   "id": "high-temperature",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99699,7 +99807,7 @@
   "type": "Method",
   "quote": "Enhanced Prompt, Demographic Cueing, High Temperature, and Trait Assignment all produce only marginal effects relative to the None baseline",
   "id": "trait-assignment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99708,7 +99816,7 @@
   "type": "Concept",
   "quote": "Persona breadth outperforms persona depth for coverage.",
   "id": "persona-breadth",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99717,7 +99825,7 @@
   "type": "Method",
   "quote": "The audit protocol is reproducible with validated opinion extraction.",
   "id": "opinion-extraction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99744,7 +99852,7 @@
   "type": "Metric",
   "quote": "stability mean semantic Jaccard 0.948 across 3 extracts",
   "id": "semantic-jaccard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -99753,7 +99861,7 @@
   "type": "Metric",
   "quote": "98.2% strict precision human-annotated (398 opinions)",
   "id": "strict-precision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
@@ -106729,6 +106837,114 @@
   "quote": "Overclaiming contradicts the agent's own transcript",
   "id": "overclaiming",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+  "kind": "source-note",
+  "surface": "quarantine queues",
+  "type": "Concept",
+  "quote": "The article argues that quarantine queues without promotion rules leak",
+  "id": "quarantine-queues",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+  "kind": "source-note",
+  "surface": "promotion rules",
+  "type": "Concept",
+  "quote": "quarantine queues without promotion rules leak",
+  "id": "promotion-rules",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+  "kind": "source-note",
+  "surface": "promotion gate",
+  "type": "Concept",
+  "quote": "the article builds a promotion gate with a YAML registry, stability criteria, and named human approval",
+  "id": "promotion-gates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+  "kind": "source-note",
+  "surface": "YAML registry",
+  "type": "Tool",
+  "quote": "a promotion gate with a YAML registry",
+  "id": "yaml-registry",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+  "kind": "source-note",
+  "surface": "minimum viable gate",
+  "type": "Concept",
+  "quote": "The minimum viable gate has three parts. A stability window (N consecutive passes over M days), a human approval step tied to a named owner, and a CI enforcement check that blocks promotion if either condition is unmet.",
+  "id": "minimum-viable-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+  "kind": "source-note",
+  "surface": "stability window",
+  "type": "Concept",
+  "quote": "A stability window (N consecutive passes over M days)",
+  "id": "stability-window",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+  "kind": "source-note",
+  "surface": "human approval step",
+  "type": "Concept",
+  "quote": "a human approval step tied to a named owner",
+  "id": "human-approval-step",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+  "kind": "source-note",
+  "surface": "CI enforcement check",
+  "type": "Concept",
+  "quote": "a CI enforcement check that blocks promotion if either condition is unmet",
+  "id": "ci-enforcement-check",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+  "kind": "source-note",
+  "surface": "CODEOWNERS",
+  "type": "Tool",
+  "quote": "Route registry changes through the owning team via CODEOWNERS",
+  "id": "codeowners",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+  "kind": "source-note",
+  "surface": "OpenTelemetry",
+  "type": "Tool",
+  "quote": "capture the full OpenTelemetry trace on failure",
+  "id": "opentelemetry",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+  "kind": "source-note",
+  "surface": "mean time in quarantine",
+  "type": "Metric",
+  "quote": "Track mean time in quarantine by team",
+  "id": "mean-time-in-quarantine",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+  "kind": "source-note",
+  "surface": "quarantined tests",
+  "type": "Concept",
+  "quote": "A significant fraction of quarantined tests are stable tests exposing real intermittent infrastructure issues",
+  "id": "quarantined-tests",
+  "how": "new"
  },
  {
   "note": "notes-on-query-adaptive-hybrid-search",
@@ -134916,7 +135132,7 @@
   "type": "Concept",
   "quote": "Opinion diversity in LLM simulation is a structural property",
   "id": "opinion-diversity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
@@ -134925,7 +135141,7 @@
   "type": "Method",
   "quote": "a single-sentence occupation description already captures the majority of the persona effect, while Basic-to-Mid adds only about +0.004 mean MPD",
   "id": "single-sentence-occupation-description",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
@@ -134934,7 +135150,7 @@
   "type": "Method",
   "quote": "a single-sentence occupation description already captures the majority of the persona effect, while Basic-to-Mid adds only about +0.004 mean MPD",
   "id": "basic-to-mid",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
@@ -134943,7 +135159,7 @@
   "type": "Method",
   "quote": "In the factorial audit of 100 open-ended questions across 7 models",
   "id": "factorial-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
@@ -134979,7 +135195,7 @@
   "type": "Tool",
   "quote": "a three-dimension lexical scorer flags responses below 0.6 on the last 10 messages",
   "id": "lexical-scorer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
@@ -135006,7 +135222,7 @@
   "type": "Concept",
   "quote": "Scoring in-turn and measuring coverage are complementary, not interchangeable",
   "id": "in-turn",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",

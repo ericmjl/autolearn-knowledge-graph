@@ -1,0 +1,62 @@
+{
+ "note": "named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1143,
+ "completion_tokens": 714,
+ "reasoning_tokens": 459,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.5,
+ "completion_tokens_all": 714,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Flaky tests",
+   "relation": "depends_on",
+   "target": "Human approval",
+   "verdict": "supported",
+   "reason": "Human approval gates flaky tests' promotion back into the merge gate."
+  },
+  {
+   "id": 1,
+   "source": "Human approval",
+   "relation": "contrasts_with",
+   "target": "Green reruns",
+   "verdict": "supported",
+   "reason": "Human approval is contrasted with green reruns (\"not through green reruns\")."
+  },
+  {
+   "id": 2,
+   "source": "Full-suite non-blocking dry run",
+   "relation": "improves_on",
+   "target": "Quarantine job",
+   "verdict": "supported",
+   "reason": "Quarantine job is not evidence; full-suite dry run is the fix."
+  },
+  {
+   "id": 3,
+   "source": "Human approval",
+   "relation": "part_of",
+   "target": "Minimum viable gate",
+   "verdict": "supported",
+   "reason": "Human approval is listed as one of three parts of the minimum viable gate."
+  },
+  {
+   "id": 4,
+   "source": "Stability window",
+   "relation": "part_of",
+   "target": "Minimum viable gate",
+   "verdict": "supported",
+   "reason": "Stability window is listed as one of three parts of the minimum viable gate."
+  },
+  {
+   "id": 5,
+   "source": "CI enforcement check",
+   "relation": "part_of",
+   "target": "Minimum viable gate",
+   "verdict": "supported",
+   "reason": "CI enforcement check is listed as one of three parts of the minimum viable gate."
+  }
+ ]
+}

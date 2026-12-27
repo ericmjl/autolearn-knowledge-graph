@@ -1,0 +1,130 @@
+{
+ "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4c15dbb3576c785d",
+ "extracted_at": "2026-12-27T16:21:01-05:00",
+ "prompt_tokens": 1555,
+ "completion_tokens": 4236,
+ "reasoning_tokens": 3320,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 345.7,
+ "completion_tokens_all": 16236,
+ "entities": [
+  {
+   "name": "quarantine queues",
+   "type": "Concept",
+   "quote": "The article argues that quarantine queues without promotion rules leak"
+  },
+  {
+   "name": "promotion rules",
+   "type": "Concept",
+   "quote": "quarantine queues without promotion rules leak"
+  },
+  {
+   "name": "promotion gate",
+   "type": "Concept",
+   "quote": "the article builds a promotion gate with a YAML registry, stability criteria, and named human approval"
+  },
+  {
+   "name": "YAML registry",
+   "type": "Tool",
+   "quote": "a promotion gate with a YAML registry"
+  },
+  {
+   "name": "minimum viable gate",
+   "type": "Concept",
+   "quote": "The minimum viable gate has three parts. A stability window (N consecutive passes over M days), a human approval step tied to a named owner, and a CI enforcement check that blocks promotion if either condition is unmet."
+  },
+  {
+   "name": "stability window",
+   "type": "Concept",
+   "quote": "A stability window (N consecutive passes over M days)"
+  },
+  {
+   "name": "human approval step",
+   "type": "Concept",
+   "quote": "a human approval step tied to a named owner"
+  },
+  {
+   "name": "CI enforcement check",
+   "type": "Concept",
+   "quote": "a CI enforcement check that blocks promotion if either condition is unmet"
+  },
+  {
+   "name": "CODEOWNERS",
+   "type": "Tool",
+   "quote": "Route registry changes through the owning team via CODEOWNERS"
+  },
+  {
+   "name": "OpenTelemetry",
+   "type": "Tool",
+   "quote": "capture the full OpenTelemetry trace on failure"
+  },
+  {
+   "name": "mean time in quarantine",
+   "type": "Metric",
+   "quote": "Track mean time in quarantine by team"
+  },
+  {
+   "name": "quarantined tests",
+   "type": "Concept",
+   "quote": "A significant fraction of quarantined tests are stable tests exposing real intermittent infrastructure issues"
+  }
+ ],
+ "relations": [
+  {
+   "source": "promotion gate",
+   "relation": "uses",
+   "target": "YAML registry",
+   "quote": "the article builds a promotion gate with a YAML registry, stability criteria, and named human approval",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the promotion gate is built with a YAML registry.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "stability window",
+   "relation": "part_of",
+   "target": "minimum viable gate",
+   "quote": "The minimum viable gate has three parts. A stability window (N consecutive passes over M days), a human approval step tied to a named owner, and a CI enforcement check that blocks promotion if either condition is unmet.",
+   "verifier": "supported",
+   "verifier_reason": "Stability window is listed as one of three parts of the minimum viable gate."
+  },
+  {
+   "source": "human approval step",
+   "relation": "part_of",
+   "target": "minimum viable gate",
+   "quote": "The minimum viable gate has three parts. A stability window (N consecutive passes over M days), a human approval step tied to a named owner, and a CI enforcement check that blocks promotion if either condition is unmet.",
+   "verifier": "supported",
+   "verifier_reason": "Human approval step is listed as one of three parts of the minimum viable gate."
+  },
+  {
+   "source": "CI enforcement check",
+   "relation": "part_of",
+   "target": "minimum viable gate",
+   "quote": "The minimum viable gate has three parts. A stability window (N consecutive passes over M days), a human approval step tied to a named owner, and a CI enforcement check that blocks promotion if either condition is unmet.",
+   "verifier": "supported",
+   "verifier_reason": "CI enforcement check is listed as one of three parts of the minimum viable gate."
+  },
+  {
+   "source": "quarantine queues",
+   "relation": "depends_on",
+   "target": "promotion rules",
+   "quote": "The article argues that quarantine queues without promotion rules leak",
+   "verifier": "supported",
+   "verifier_reason": "Quote says quarantine queues without promotion rules leak, implying they need promotion rules."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

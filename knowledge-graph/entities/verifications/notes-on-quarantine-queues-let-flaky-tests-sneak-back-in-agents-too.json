@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1074,
+ "completion_tokens": 675,
+ "reasoning_tokens": 464,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.3,
+ "completion_tokens_all": 675,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "promotion gate",
+   "relation": "uses",
+   "target": "YAML registry",
+   "verdict": "supported",
+   "reason": "Quote says the promotion gate is built with a YAML registry."
+  },
+  {
+   "id": 1,
+   "source": "stability window",
+   "relation": "part_of",
+   "target": "minimum viable gate",
+   "verdict": "supported",
+   "reason": "Stability window is listed as one of three parts of the minimum viable gate."
+  },
+  {
+   "id": 2,
+   "source": "human approval step",
+   "relation": "part_of",
+   "target": "minimum viable gate",
+   "verdict": "supported",
+   "reason": "Human approval step is listed as one of three parts of the minimum viable gate."
+  },
+  {
+   "id": 3,
+   "source": "CI enforcement check",
+   "relation": "part_of",
+   "target": "minimum viable gate",
+   "verdict": "supported",
+   "reason": "CI enforcement check is listed as one of three parts of the minimum viable gate."
+  },
+  {
+   "id": 4,
+   "source": "quarantine queues",
+   "relation": "depends_on",
+   "target": "promotion rules",
+   "verdict": "supported",
+   "reason": "Quote says quarantine queues without promotion rules leak, implying they need promotion rules."
+  }
+ ]
+}
