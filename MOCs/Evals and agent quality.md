@@ -390,6 +390,7 @@
 - [[notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol|Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window - Thinkpol]]
 - [[notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107|Self- and Other-Labels Induce Bidirectional Bias in LLM Judges]]
 - [[notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations|More Is Not More: What Matters for Opinion Diversity in LLM Simulations?]]
+- [[notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation|CARE: Confounder-Aware Aggregation for Reliable LLM Evaluation]]
 
 ## Notes
 
@@ -813,6 +814,7 @@
 - [[self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled|Self-preference disappears once selection quality and judge severity are controlled]]
 - [[one-sentence-personas-capture-the-gain-architectures-decide-coverage|One-sentence personas capture the gain; architectures decide coverage]]
 - [[named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate|Named human approval gates the promotion of flaky tests back into the merge gate]]
+- [[correlated-judge-bias-hides-inside-the-dispersion-gate|Correlated judge bias hides inside the dispersion gate]]
 
 ## Open questions
 

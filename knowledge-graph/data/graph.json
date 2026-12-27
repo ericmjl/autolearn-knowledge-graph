@@ -46547,6 +46547,64 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution.md"
+    },
+    {
+      "id": "raw-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+      "type": "RawArticle",
+      "label": "CARE: Confounder-Aware Aggregation for Reliable LLM Evaluation",
+      "title": "CARE: Confounder-Aware Aggregation for Reliable LLM Evaluation",
+      "url": "https://arxiv.org/abs/2603.00039",
+      "hash_sha256": "1fc8b6a7c7306c9e",
+      "fetched_at": "2026-12-27T23:01:59Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/care-confounder-aware-aggregation-for-reliable-llm-evaluation.md",
+      "created_at": "2026-12-27T23:13:29Z"
+    },
+    {
+      "id": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+      "type": "SourceNote",
+      "label": "Notes on: CARE: Confounder-Aware Aggregation for Reliable LLM Evaluation",
+      "title": "Notes on: CARE: Confounder-Aware Aggregation for Reliable LLM Evaluation",
+      "raw": "care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+      "url": "https://arxiv.org/abs/2603.00039",
+      "created_at": "2026-12-27T23:02:18Z",
+      "updated_at": "2026-12-27T23:02:18Z",
+      "path": "source-notes/notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation.md"
+    },
+    {
+      "id": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+      "type": "EvergreenNote",
+      "label": "Correlated judge bias hides inside the dispersion gate",
+      "title": "Correlated judge bias hides inside the dispersion gate",
+      "slug": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+      "inputs": [
+        "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+        "coupled-consensus-turns-disagreement-into-a-verification-signal",
+        "nine-correlated-judges-carry-about-two-votes-of-information"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2603.00039",
+        "https://arxiv.org/html/2608.10665",
+        "https://www.alphaxiv.org/abs/2610.00972",
+        "https://ai.info/literacy/ai-agents/verifiers-tests-critics-outcomes",
+        "https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/",
+        "https://en.wikipedia.org/wiki/Oversight",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://machinelearning.apple.com/research/correlated-llm-evaluation-panels",
+        "https://www.adaline.ai/blog/llm-as-a-judge-reliability-bias",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-27T23:10:15Z",
+      "updated_at": "2026-12-27T23:10:15Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/correlated-judge-bias-hides-inside-the-dispersion-gate.md"
     }
   ],
   "edges": [
@@ -70899,6 +70957,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+      "target": "model-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -71687,6 +71773,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab",
       "target": "raw-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+      "target": "raw-care-confounder-aware-aggregation-for-reliable-llm-evaluation"
     },
     {
       "type": "SUMMARIZES",
@@ -78215,6 +78306,21 @@
       "type": "SYNTHESIZES",
       "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
       "target": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+      "target": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+      "target": "coupled-consensus-turns-disagreement-into-a-verification-signal"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+      "target": "nine-correlated-judges-carry-about-two-votes-of-information"
     },
     {
       "type": "SYNTHESIZES",
@@ -85690,34 +85796,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
-      "target": "model-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
-      "target": "chain-of-thought",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
