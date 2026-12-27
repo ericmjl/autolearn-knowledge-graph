@@ -1,0 +1,62 @@
+{
+ "note": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1146,
+ "completion_tokens": 1267,
+ "reasoning_tokens": 1014,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.0,
+ "completion_tokens_all": 1267,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "governance gate",
+   "relation": "uses",
+   "target": "count-based tumbling windows",
+   "verdict": "supported",
+   "reason": "Quote says inference events stream through count-based tumbling windows in the gate."
+  },
+  {
+   "id": 1,
+   "source": "governance gate",
+   "relation": "uses",
+   "target": "PSI",
+   "verdict": "supported",
+   "reason": "Quote says each window computes max feature PSI."
+  },
+  {
+   "id": 2,
+   "source": "KS",
+   "relation": "contrasts_with",
+   "target": "PSI",
+   "verdict": "supported",
+   "reason": "Quote contrasts KS-only warning with PSI threshold alerting."
+  },
+  {
+   "id": 3,
+   "source": "governance gate",
+   "relation": "uses",
+   "target": "accuracy",
+   "verdict": "wrong_type",
+   "reason": "Accuracy is a metric/threshold used for gating, not a tool the gate employs."
+  },
+  {
+   "id": 4,
+   "source": "governance gate",
+   "relation": "uses",
+   "target": "mgg.needs_reevaluation=true",
+   "verdict": "supported",
+   "reason": "Quote says flagged model is tagged mgg.needs_reevaluation=true in the registry."
+  },
+  {
+   "id": 5,
+   "source": "model-governance-gate",
+   "relation": "uses",
+   "target": "PSI",
+   "verdict": "supported",
+   "reason": "Repo description lists drift monitoring (PSI/KS) as a feature."
+  }
+ ]
+}

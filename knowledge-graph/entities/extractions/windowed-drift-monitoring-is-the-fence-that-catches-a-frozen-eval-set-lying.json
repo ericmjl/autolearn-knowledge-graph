@@ -1,0 +1,144 @@
+{
+ "note": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "83ec8dd7a9e8e035",
+ "extracted_at": "2026-12-26T18:23:54-05:00",
+ "prompt_tokens": 1502,
+ "completion_tokens": 6292,
+ "reasoning_tokens": 5251,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 446.7,
+ "completion_tokens_all": 18292,
+ "entities": [
+  {
+   "name": "Windowed drift monitoring",
+   "type": "Concept",
+   "quote": "Windowed drift monitoring closes the gap between a frozen eval set and live traffic"
+  },
+  {
+   "name": "frozen eval set",
+   "type": "Concept",
+   "quote": "Windowed drift monitoring closes the gap between a frozen eval set and live traffic"
+  },
+  {
+   "name": "governance gate",
+   "type": "Tool",
+   "quote": "In the governance gate, inference events stream through count-based tumbling windows of 200 events"
+  },
+  {
+   "name": "count-based tumbling windows",
+   "type": "Method",
+   "quote": "In the governance gate, inference events stream through count-based tumbling windows of 200 events"
+  },
+  {
+   "name": "PSI",
+   "type": "Metric",
+   "quote": "the gate alerts on PSI >= 0.25 rather than on a p-value"
+  },
+  {
+   "name": "KS",
+   "type": "Metric",
+   "quote": "KS alone only warns, because at high volume it flags trivial differences"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "accuracy falls below the 90% floor"
+  },
+  {
+   "name": "OOV rate",
+   "type": "Metric",
+   "quote": "PSI on the output-label mix, the OOV rate, accuracy, and p95 latency"
+  },
+  {
+   "name": "p95 latency",
+   "type": "Metric",
+   "quote": "PSI on the output-label mix, the OOV rate, accuracy, and p95 latency"
+  },
+  {
+   "name": "mgg.needs_reevaluation=true",
+   "type": "Concept",
+   "quote": "tagged mgg.needs_reevaluation=true in the registry"
+  },
+  {
+   "name": "hash-chained audit log",
+   "type": "Tool",
+   "quote": "rolled back with a reason that lands in the hash-chained audit log"
+  },
+  {
+   "name": "model-governance-gate",
+   "type": "Tool",
+   "quote": "GitHub - sonal0212/model-governance-gate: Model/prompt registry with evaluation gates"
+  }
+ ],
+ "relations": [
+  {
+   "source": "governance gate",
+   "relation": "uses",
+   "target": "count-based tumbling windows",
+   "quote": "In the governance gate, inference events stream through count-based tumbling windows of 200 events against a fixed reference window",
+   "verifier": "supported",
+   "verifier_reason": "Quote says inference events stream through count-based tumbling windows in the gate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "KS",
+   "relation": "contrasts_with",
+   "target": "PSI",
+   "quote": "The check is effect-size first: KS alone only warns, because at high volume it flags trivial differences, so the gate alerts on PSI >= 0.25 rather than on a p-value.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts KS-only warning with PSI threshold alerting."
+  },
+  {
+   "source": "governance gate",
+   "relation": "uses",
+   "target": "mgg.needs_reevaluation=true",
+   "quote": "In the governance gate, that decay becomes a measurable stream: when a window crosses the PSI threshold or accuracy falls below the 90% floor, the model is flagged for re-evaluation, tagged mgg.needs_reevaluation=true in the registry",
+   "verifier": "supported",
+   "verifier_reason": "Quote says flagged model is tagged mgg.needs_reevaluation=true in the registry.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "governance gate",
+   "relation": "uses",
+   "target": "PSI",
+   "quote": "In the governance gate, inference events stream through count-based tumbling windows of 200 events against a fixed reference window, and each window computes max feature PSI",
+   "verifier": "supported",
+   "verifier_reason": "Quote says each window computes max feature PSI.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "governance gate",
+   "relation": "uses",
+   "target": "accuracy",
+   "quote": "In the governance gate, that decay becomes a measurable stream: when a window crosses the PSI threshold or accuracy falls below the 90% floor",
+   "verifier": "wrong_type",
+   "verifier_reason": "Accuracy is a metric/threshold used for gating, not a tool the gate employs.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "model-governance-gate",
+   "relation": "uses",
+   "target": "PSI",
+   "quote": "GitHub - sonal0212/model-governance-gate: Model/prompt registry with evaluation gates, four-eyes approval, drift monitoring (PSI/KS)",
+   "verifier": "supported",
+   "verifier_reason": "Repo description lists drift monitoring (PSI/KS) as a feature.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -63155,6 +63155,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "governance-gate": {
+   "name": "governance gate",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "z-test": {
+   "name": "z-test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hash-chained-audit-log": {
+   "name": "hash-chained audit log",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paired-bootstrap": {
+   "name": "paired bootstrap",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "windowed-drift-monitoring": {
+   "name": "Windowed drift monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-eval-set": {
+   "name": "frozen eval set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "count-based-tumbling-windows": {
+   "name": "count-based tumbling windows",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "oov-rate": {
+   "name": "OOV rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mgg.needs_reevaluation-true": {
+   "name": "mgg.needs_reevaluation=true",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-governance-gate": {
+   "name": "model-governance-gate",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -97500,6 +97560,66 @@
    "string": 0.783,
    "cosine": 0.815,
    "note": "notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "governance gate",
+   "b": "coverage gate",
+   "b_id": "coverage-gate",
+   "string": 0.786,
+   "cosine": 0.76,
+   "note": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "z-test",
+   "b": "A/B test",
+   "b_id": "b-test",
+   "string": 0.833,
+   "cosine": 0.73,
+   "note": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "paired bootstrap",
+   "b": "bootstrap",
+   "b_id": "bootstrap",
+   "string": 0.72,
+   "cosine": 0.869,
+   "note": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Windowed drift monitoring",
+   "b": "drift monitoring",
+   "b_id": "drift-monitoring",
+   "string": 0.78,
+   "cosine": 0.89,
+   "note": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen eval set",
+   "b": "frozen eval",
+   "b_id": "frozen-eval",
+   "string": 0.846,
+   "cosine": 0.911,
+   "note": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model-governance-gate",
+   "b": "governance gate",
+   "b_id": "governance-gate",
+   "string": 0.833,
+   "cosine": 0.892,
+   "note": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

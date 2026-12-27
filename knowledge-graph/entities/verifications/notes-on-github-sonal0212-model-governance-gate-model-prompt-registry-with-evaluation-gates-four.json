@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1088,
+ "completion_tokens": 1470,
+ "reasoning_tokens": 1197,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 53.5,
+ "completion_tokens_all": 1470,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "governance gate",
+   "relation": "evaluated_on",
+   "target": "golden set",
+   "verdict": "co_mention",
+   "reason": "Candidates are evaluated on golden set, not the governance gate itself."
+  },
+  {
+   "id": 1,
+   "source": "A/B test",
+   "relation": "uses",
+   "target": "McNemar",
+   "verdict": "supported",
+   "reason": "Quote explicitly says A/B test uses McNemar."
+  },
+  {
+   "id": 2,
+   "source": "McNemar",
+   "relation": "contrasts_with",
+   "target": "z-test",
+   "verdict": "supported",
+   "reason": "Quote sets McNemar against z-test as alternatives."
+  },
+  {
+   "id": 3,
+   "source": "PSI",
+   "relation": "contrasts_with",
+   "target": "KS",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts PSI with KS."
+  },
+  {
+   "id": 4,
+   "source": "drift",
+   "relation": "measured_by",
+   "target": "PSI",
+   "verdict": "supported",
+   "reason": "Quote identifies PSI as the drift check."
+  },
+  {
+   "id": 5,
+   "source": "A/B test",
+   "relation": "evaluated_on",
+   "target": "golden set",
+   "verdict": "wrong_type",
+   "reason": "Quote says A/B test needs effects on golden set, not is evaluated on it."
+  },
+  {
+   "id": 6,
+   "source": "McNemar",
+   "relation": "uses",
+   "target": "paired bootstrap",
+   "verdict": "supported",
+   "reason": "Quote links McNemar with paired bootstrap for the 95% CI."
+  }
+ ]
+}

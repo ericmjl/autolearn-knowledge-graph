@@ -1,0 +1,149 @@
+{
+ "note": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2e5861620bfc670b",
+ "extracted_at": "2026-12-26T18:19:12-05:00",
+ "prompt_tokens": 1683,
+ "completion_tokens": 3640,
+ "reasoning_tokens": 2600,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 167.7,
+ "completion_tokens_all": 3640,
+ "entities": [
+  {
+   "name": "governance gate",
+   "type": "Tool",
+   "quote": "A governance gate for model and prompt changes: every candidate is evaluated on a versioned golden set, compared with production in a paired A/B test"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "A governance gate for model and prompt changes: every candidate is evaluated on a versioned golden set, compared with production in a paired A/B test"
+  },
+  {
+   "name": "A/B test",
+   "type": "Method",
+   "quote": "The A/B test answers whether the difference is real but needs large effects on a 12-20 case golden set"
+  },
+  {
+   "name": "McNemar",
+   "type": "Method",
+   "quote": "A/B test uses McNemar, not a z-test."
+  },
+  {
+   "name": "z-test",
+   "type": "Method",
+   "quote": "A/B test uses McNemar, not a z-test."
+  },
+  {
+   "name": "PSI",
+   "type": "Metric",
+   "quote": "PSI, not KS, is the effect-size-first drift check."
+  },
+  {
+   "name": "KS",
+   "type": "Metric",
+   "quote": "PSI, not KS, is the effect-size-first drift check."
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "Drift is measured in windows of 200 events."
+  },
+  {
+   "name": "MLflow",
+   "type": "Tool",
+   "quote": "Every run and lifecycle change is mirrored to MLflow and mirrored into a hash-chained audit log."
+  },
+  {
+   "name": "hash-chained audit log",
+   "type": "Concept",
+   "quote": "Every run and lifecycle change is mirrored to MLflow and mirrored into a hash-chained audit log."
+  },
+  {
+   "name": "paired bootstrap",
+   "type": "Method",
+   "quote": "Paired samples (same cases, two models) use McNemar because only the discordant cases carry information, with a paired bootstrap for the 95% CI"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "When drift or accuracy drops below the 90% floor"
+  }
+ ],
+ "relations": [
+  {
+   "source": "A/B test",
+   "relation": "uses",
+   "target": "McNemar",
+   "quote": "A/B test uses McNemar, not a z-test.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says A/B test uses McNemar.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "McNemar",
+   "relation": "contrasts_with",
+   "target": "z-test",
+   "quote": "A/B test uses McNemar, not a z-test.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets McNemar against z-test as alternatives."
+  },
+  {
+   "source": "PSI",
+   "relation": "contrasts_with",
+   "target": "KS",
+   "quote": "PSI, not KS, is the effect-size-first drift check.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts PSI with KS."
+  },
+  {
+   "source": "drift",
+   "relation": "measured_by",
+   "target": "PSI",
+   "quote": "PSI, not KS, is the effect-size-first drift check.",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies PSI as the drift check."
+  },
+  {
+   "source": "McNemar",
+   "relation": "uses",
+   "target": "paired bootstrap",
+   "quote": "Paired samples (same cases, two models) use McNemar because only the discordant cases carry information, with a paired bootstrap for the 95% CI",
+   "verifier": "supported",
+   "verifier_reason": "Quote links McNemar with paired bootstrap for the 95% CI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "governance gate",
+   "relation": "evaluated_on",
+   "target": "golden set",
+   "quote": "A governance gate for model and prompt changes: every candidate is evaluated on a versioned golden set, compared with production in a paired A/B test",
+   "verifier": "co_mention",
+   "verifier_reason": "Candidates are evaluated on golden set, not the governance gate itself."
+  },
+  {
+   "source": "A/B test",
+   "relation": "evaluated_on",
+   "target": "golden set",
+   "quote": "The A/B test answers whether the difference is real but needs large effects on a 12-20 case golden set",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says A/B test needs effects on golden set, not is evaluated on it."
+  }
+ ]
+}
