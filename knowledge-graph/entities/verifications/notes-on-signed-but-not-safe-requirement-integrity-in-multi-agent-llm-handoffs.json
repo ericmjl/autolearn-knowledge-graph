@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+ "verifier_version": "v2",
+ "candidates": 15,
+ "prompt_tokens": 1564,
+ "completion_tokens": 2133,
+ "reasoning_tokens": 1555,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 47.8,
+ "completion_tokens_all": 2133,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Signed but Not Safe",
+   "relation": "uses",
+   "target": "multi-agent LLM handoffs",
+   "verdict": "supported",
+   "reason": "Quote says Signed but Not Safe tests in multi-agent LLM handoffs."
+  },
+  {
+   "id": 1,
+   "source": "Signed but Not Safe",
+   "relation": "uses",
+   "target": "requirement integrity",
+   "verdict": "co_mention",
+   "reason": "Quote tests requirement integrity; does not say it uses it."
+  },
+  {
+   "id": 2,
+   "source": "deterministic verifier",
+   "relation": "improves_on",
+   "target": "LLM checker",
+   "verdict": "supported",
+   "reason": "78.7% vs 59.0% shows deterministic verifier does better."
+  },
+  {
+   "id": 3,
+   "source": "Qwen3-8B",
+   "relation": "measured_by",
+   "target": "unsafe commits",
+   "verdict": "supported",
+   "reason": "Qwen3-8B results are reported via unsafe commits."
+  },
+  {
+   "id": 4,
+   "source": "signed manifest",
+   "relation": "improves_on",
+   "target": "free-text",
+   "verdict": "supported",
+   "reason": "Unsafe commits drop from free-text to signed manifest."
+  },
+  {
+   "id": 5,
+   "source": "deterministic verification",
+   "relation": "improves_on",
+   "target": "LLM checker",
+   "verdict": "supported",
+   "reason": "Quote explicitly says deterministic verification beats LLM checker."
+  },
+  {
+   "id": 6,
+   "source": "gpt-oss-20b",
+   "relation": "measured_by",
+   "target": "unsafe commits",
+   "verdict": "supported",
+   "reason": "gpt-oss-20b is reported with signed-manifest unsafe commits."
+  },
+  {
+   "id": 7,
+   "source": "gemma-4-12b",
+   "relation": "measured_by",
+   "target": "unsafe commits",
+   "verdict": "supported",
+   "reason": "gemma-4-12b is reported with signed-manifest unsafe commits."
+  },
+  {
+   "id": 8,
+   "source": "pre-signing injection",
+   "relation": "measured_by",
+   "target": "unsafe commits",
+   "verdict": "supported",
+   "reason": "Pre-signing injection is tied to signed-manifest unsafe commits."
+  },
+  {
+   "id": 9,
+   "source": "PSE",
+   "relation": "uses",
+   "target": "deterministic gate",
+   "verdict": "co_mention",
+   "reason": "Deterministic gate is for PSE clauses; PSE does not use it."
+  },
+  {
+   "id": 10,
+   "source": "PSE",
+   "relation": "measured_by",
+   "target": "benign utility",
+   "verdict": "co_mention",
+   "reason": "PSE costs benign utility; not measured by it."
+  },
+  {
+   "id": 11,
+   "source": "PSE",
+   "relation": "measured_by",
+   "target": "unsafe commits",
+   "verdict": "co_mention",
+   "reason": "PSE clauses block unsafe commits; not a measurement of PSE."
+  },
+  {
+   "id": 12,
+   "source": "Qwen3-8B",
+   "relation": "uses",
+   "target": "signed manifest",
+   "verdict": "supported",
+   "reason": "Qwen3-8B is reported under signed manifest condition."
+  },
+  {
+   "id": 13,
+   "source": "signed manifest",
+   "relation": "measured_by",
+   "target": "unsafe commits",
+   "verdict": "supported",
+   "reason": "Signed manifest is reported via unsafe commits."
+  },
+  {
+   "id": 14,
+   "source": "free-text",
+   "relation": "contrasts_with",
+   "target": "signed manifest",
+   "verdict": "supported",
+   "reason": "Free-text and signed manifest are directly compared."
+  }
+ ]
+}

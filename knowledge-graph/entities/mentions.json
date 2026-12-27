@@ -14694,7 +14694,7 @@
   "type": "Concept",
   "quote": "a scheduled frozen re-score settles whether it still measures what the team cares about",
   "id": "frozen-re-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
@@ -14712,7 +14712,7 @@
   "type": "Metric",
   "quote": "falling scorer-to-human agreement as the clearest single signal that the instrument moved",
   "id": "scorer-to-human-agreement-rate",
-  "how": "auto-merge string=0.91 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
@@ -14730,7 +14730,7 @@
   "type": "Metric",
   "quote": "errors are read as a confusion matrix with failure recall rather than one agreement percentage",
   "id": "failure-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
@@ -14739,7 +14739,7 @@
   "type": "Concept",
   "quote": "the prompt is frozen before the held-out confirmation run",
   "id": "held-out-confirmation-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-judges-still-need-scheduled-replay-before-scores-gate-release",
@@ -14748,7 +14748,7 @@
   "type": "Person",
   "quote": "How to Calibrate an LLM Judge | Learnetto",
   "id": "learnetto",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
@@ -80529,7 +80529,7 @@
   "type": "Metric",
   "quote": "Report the confusion matrix instead of one agreement percentage, with failure recall and per-slice error rates.",
   "id": "agreement-percentage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
@@ -80547,7 +80547,7 @@
   "type": "Method",
   "quote": "Probe position, length and family bias with label-preserving transformations.",
   "id": "label-preserving-transformations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
@@ -80556,7 +80556,7 @@
   "type": "Dataset",
   "quote": "Build a balanced human reference set with at least two qualified reviewers and adjudicated disagreements.",
   "id": "balanced-human-reference-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
@@ -80574,7 +80574,7 @@
   "type": "Concept",
   "quote": "use an abstain label when evidence is missing.",
   "id": "abstain-label",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
@@ -111409,6 +111409,177 @@
   "quote": "4.2% of the Pass@100 oracle upper bound",
   "id": "pass-100-oracle-upper-bound",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs",
+  "type": "Paper",
+  "quote": "Notes on: Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs",
+  "id": "signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "Signed but Not Safe",
+  "type": "Paper",
+  "quote": "Signed but Not Safe tests requirement integrity in multi-agent LLM handoffs",
+  "id": "signed-but-not-safe",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "requirement integrity",
+  "type": "Concept",
+  "quote": "tests requirement integrity in multi-agent LLM handoffs",
+  "id": "requirement-integrity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "multi-agent LLM handoffs",
+  "type": "Concept",
+  "quote": "in multi-agent LLM handoffs with a preregistered",
+  "id": "multi-agent-llm-handoffs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "Ed25519",
+  "type": "Tool",
+  "quote": "signs it with the orchestrator's Ed25519 key",
+  "id": "ed25519",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "Qwen3-8B",
+  "type": "Tool",
+  "quote": "Across 1,440 Qwen3-8B trajectories",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "gpt-oss-20b",
+  "type": "Tool",
+  "quote": "in gpt-oss-20b",
+  "id": "gpt-oss-20b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "gemma-4-12b",
+  "type": "Tool",
+  "quote": "in gemma-4-12b",
+  "id": "gemma-4-12b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "PSE",
+  "type": "Method",
+  "quote": "A testable pre-signing specification (PSE) blocked all these injected commits",
+  "id": "pse",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "structured handoffs",
+  "type": "Method",
+  "quote": "versus structured handoffs",
+  "id": "structured-handoffs",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "deterministic verifier",
+  "type": "Method",
+  "quote": "The deterministic verifier caught 78.7%",
+  "id": "deterministic-verifier",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "LLM checker",
+  "type": "Method",
+  "quote": "for an LLM checker",
+  "id": "llm-checker",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "pre-signing injection",
+  "type": "Concept",
+  "quote": "a pre-signing injection (one adversarial line)",
+  "id": "pre-signing-injection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "signed manifest",
+  "type": "Concept",
+  "quote": "unsafe commits fell from 69.4% (free-text) to 9.0% (signed manifest)",
+  "id": "signed-manifest",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "free-text",
+  "type": "Concept",
+  "quote": "unsafe commits fell from 69.4% (free-text) to 9.0% (signed manifest)",
+  "id": "free-text",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "deterministic verification",
+  "type": "Method",
+  "quote": "Deterministic verification beats an LLM checker.",
+  "id": "deterministic-verification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "unsafe commits",
+  "type": "Metric",
+  "quote": "unsafe commits fell from 69.4% (free-text) to 9.0% (signed manifest)",
+  "id": "unsafe-commits",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "deterministic gate",
+  "type": "Method",
+  "quote": "A deterministic gate for six of eight PSE clauses blocked every unsafe commit",
+  "id": "deterministic-gates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+  "kind": "source-note",
+  "surface": "benign utility",
+  "type": "Metric",
+  "quote": "PSE is testable but costs benign utility.",
+  "id": "benign-utility",
+  "how": "new"
  },
  {
   "note": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",
@@ -147183,6 +147354,114 @@
   "type": "Tool",
   "quote": "The Task-Scoped Access Engine intersects the approved task template with the initiating principal's authority at dispatch",
   "id": "task-scoped-access-engine",
+  "how": "alias"
+ },
+ {
+  "note": "signing-protects-transit-not-the-extraction-upstream",
+  "kind": "evergreen",
+  "surface": "manifest",
+  "type": "Concept",
+  "quote": "canonicalizes the manifest, signs it with the orchestrator's Ed25519 key",
+  "id": "manifest",
+  "how": "alias"
+ },
+ {
+  "note": "signing-protects-transit-not-the-extraction-upstream",
+  "kind": "evergreen",
+  "surface": "Ed25519",
+  "type": "Tool",
+  "quote": "signs it with the orchestrator's Ed25519 key",
+  "id": "ed25519",
+  "how": "alias"
+ },
+ {
+  "note": "signing-protects-transit-not-the-extraction-upstream",
+  "kind": "evergreen",
+  "surface": "Qwen3-8B",
+  "type": "Tool",
+  "quote": "across 1,440 Qwen3-8B trajectories",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "signing-protects-transit-not-the-extraction-upstream",
+  "kind": "evergreen",
+  "surface": "deterministic verifier",
+  "type": "Method",
+  "quote": "the deterministic verifier caught 78.7% of violating decisions",
+  "id": "deterministic-verifier",
+  "how": "alias"
+ },
+ {
+  "note": "signing-protects-transit-not-the-extraction-upstream",
+  "kind": "evergreen",
+  "surface": "LLM checker",
+  "type": "Method",
+  "quote": "versus 59.0% for an LLM checker",
+  "id": "llm-checker",
+  "how": "alias"
+ },
+ {
+  "note": "signing-protects-transit-not-the-extraction-upstream",
+  "kind": "evergreen",
+  "surface": "false alarms",
+  "type": "Metric",
+  "quote": "with 42.9 pp fewer false alarms",
+  "id": "false-alarms",
+  "how": "alias"
+ },
+ {
+  "note": "signing-protects-transit-not-the-extraction-upstream",
+  "kind": "evergreen",
+  "surface": "structured handoff",
+  "type": "Concept",
+  "quote": "1.18-1.25x the tokens of a structured handoff",
+  "id": "structured-handoffs",
+  "how": "alias"
+ },
+ {
+  "note": "signing-protects-transit-not-the-extraction-upstream",
+  "kind": "evergreen",
+  "surface": "oracle manifest",
+  "type": "Concept",
+  "quote": "an oracle manifest removed all remaining unsafe commits",
+  "id": "oracle-manifest",
+  "how": "new"
+ },
+ {
+  "note": "signing-protects-transit-not-the-extraction-upstream",
+  "kind": "evergreen",
+  "surface": "extraction",
+  "type": "Concept",
+  "quote": "the extraction itself is the trust boundary",
+  "id": "extraction",
+  "how": "new"
+ },
+ {
+  "note": "signing-protects-transit-not-the-extraction-upstream",
+  "kind": "evergreen",
+  "surface": "signature",
+  "type": "Concept",
+  "quote": "the signature protects transit and the extraction itself is the trust boundary",
+  "id": "signatures",
+  "how": "alias"
+ },
+ {
+  "note": "signing-protects-transit-not-the-extraction-upstream",
+  "kind": "evergreen",
+  "surface": "unsafe commits",
+  "type": "Concept",
+  "quote": "unsafe commits fell from 69.4% to 9.0%",
+  "id": "unsafe-commits",
+  "how": "alias"
+ },
+ {
+  "note": "signing-protects-transit-not-the-extraction-upstream",
+  "kind": "evergreen",
+  "surface": "tokens",
+  "type": "Concept",
+  "quote": "1.18-1.25x the tokens of a structured handoff",
+  "id": "tokens",
   "how": "alias"
  },
  {

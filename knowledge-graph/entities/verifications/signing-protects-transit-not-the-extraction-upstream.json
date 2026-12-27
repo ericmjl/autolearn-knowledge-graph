@@ -1,0 +1,70 @@
+{
+ "note": "signing-protects-transit-not-the-extraction-upstream",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1104,
+ "completion_tokens": 1915,
+ "reasoning_tokens": 1643,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 68.9,
+ "completion_tokens_all": 1915,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "manifest",
+   "relation": "uses",
+   "target": "Ed25519",
+   "verdict": "supported",
+   "reason": "Manifest is signed with the orchestrator's Ed25519 key."
+  },
+  {
+   "id": 1,
+   "source": "deterministic verifier",
+   "relation": "contrasts_with",
+   "target": "LLM checker",
+   "verdict": "supported",
+   "reason": "Verifier is set against LLM checker with versus comparison."
+  },
+  {
+   "id": 2,
+   "source": "deterministic verifier",
+   "relation": "measured_by",
+   "target": "false alarms",
+   "verdict": "supported",
+   "reason": "Quote reports 42.9 pp fewer false alarms."
+  },
+  {
+   "id": 3,
+   "source": "oracle manifest",
+   "relation": "improves_on",
+   "target": "manifest",
+   "verdict": "supported",
+   "reason": "Oracle manifest removed all remaining unsafe commits."
+  },
+  {
+   "id": 4,
+   "source": "signature",
+   "relation": "contrasts_with",
+   "target": "extraction",
+   "verdict": "co_mention",
+   "reason": "Signature and extraction are mentioned but not contrasted."
+  },
+  {
+   "id": 5,
+   "source": "unsafe commits",
+   "relation": "evaluated_on",
+   "target": "Qwen3-8B",
+   "verdict": "co_mention",
+   "reason": "Qwen3-8B is a model/trajectories, not a benchmark."
+  },
+  {
+   "id": 6,
+   "source": "structured handoff",
+   "relation": "measured_by",
+   "target": "tokens",
+   "verdict": "co_mention",
+   "reason": "Tokens are a comparison baseline, not a measurement of handoff."
+  }
+ ]
+}

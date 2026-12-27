@@ -12505,7 +12505,9 @@
   "free-text": {
    "name": "free text",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "free-text"
+   ],
    "status": "auto"
   },
   "routing-code": {
@@ -29025,7 +29027,9 @@
   "structured-handoffs": {
    "name": "structured handoffs",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "structured handoff"
+   ],
    "status": "auto"
   },
   "thin-router": {
@@ -48740,7 +48744,9 @@
   "signatures": {
    "name": "signatures",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "signature"
+   ],
    "status": "auto"
   },
   "gmtp": {
@@ -63518,6 +63524,90 @@
   },
   "abstain-label": {
    "name": "abstain label",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs": {
+   "name": "Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signed-but-not-safe": {
+   "name": "Signed but Not Safe",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "requirement-integrity": {
+   "name": "requirement integrity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-agent-llm-handoffs": {
+   "name": "multi-agent LLM handoffs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gemma-4-12b": {
+   "name": "gemma-4-12b",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pse": {
+   "name": "PSE",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-checker": {
+   "name": "LLM checker",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-signing-injection": {
+   "name": "pre-signing injection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signed-manifest": {
+   "name": "signed manifest",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-verification": {
+   "name": "deterministic verification",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unsafe-commits": {
+   "name": "unsafe commits",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "benign-utility": {
+   "name": "benign utility",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "oracle-manifest": {
+   "name": "oracle manifest",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "extraction": {
+   "name": "extraction",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -98126,6 +98216,56 @@
    "string": 0.769,
    "cosine": 0.801,
    "note": "notes-on-how-to-calibrate-an-llm-judge-learnetto",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-agent LLM handoffs",
+   "b": "multi-agent handoffs",
+   "b_id": "multi-agent-handoffs",
+   "string": 0.905,
+   "cosine": 0.906,
+   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "gemma-4-12b",
+   "b": "Gemma-4-E4B",
+   "b_id": "gemma-4-e4b",
+   "string": 0.818,
+   "cosine": 0.9,
+   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM checker",
+   "b": "checker",
+   "b_id": "checker",
+   "string": 0.778,
+   "cosine": 0.739,
+   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deterministic verification",
+   "b": "deterministic verification layer",
+   "b_id": "deterministic-verification-layer",
+   "string": 0.897,
+   "cosine": 0.909,
+   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "extraction",
+   "b": "LLM extraction",
+   "b_id": "llm-extraction",
+   "string": 0.833,
+   "cosine": 0.79,
+   "note": "signing-protects-transit-not-the-extraction-upstream",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

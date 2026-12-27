@@ -1,0 +1,246 @@
+{
+ "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "bedd964b06f6d7d7",
+ "extracted_at": "2026-12-27T00:29:12-05:00",
+ "seconds": 879.1,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 24473,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs",
+   "type": "Paper",
+   "quote": "Notes on: Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs"
+  },
+  {
+   "name": "Signed but Not Safe",
+   "type": "Paper",
+   "quote": "Signed but Not Safe tests requirement integrity in multi-agent LLM handoffs"
+  },
+  {
+   "name": "requirement integrity",
+   "type": "Concept",
+   "quote": "tests requirement integrity in multi-agent LLM handoffs"
+  },
+  {
+   "name": "multi-agent LLM handoffs",
+   "type": "Concept",
+   "quote": "in multi-agent LLM handoffs with a preregistered"
+  },
+  {
+   "name": "Ed25519",
+   "type": "Tool",
+   "quote": "signs it with the orchestrator's Ed25519 key"
+  },
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "Across 1,440 Qwen3-8B trajectories"
+  },
+  {
+   "name": "gpt-oss-20b",
+   "type": "Tool",
+   "quote": "in gpt-oss-20b"
+  },
+  {
+   "name": "gemma-4-12b",
+   "type": "Tool",
+   "quote": "in gemma-4-12b"
+  },
+  {
+   "name": "PSE",
+   "type": "Method",
+   "quote": "A testable pre-signing specification (PSE) blocked all these injected commits"
+  },
+  {
+   "name": "structured handoffs",
+   "type": "Method",
+   "quote": "versus structured handoffs"
+  },
+  {
+   "name": "deterministic verifier",
+   "type": "Method",
+   "quote": "The deterministic verifier caught 78.7%"
+  },
+  {
+   "name": "LLM checker",
+   "type": "Method",
+   "quote": "for an LLM checker"
+  },
+  {
+   "name": "pre-signing injection",
+   "type": "Concept",
+   "quote": "a pre-signing injection (one adversarial line)"
+  },
+  {
+   "name": "signed manifest",
+   "type": "Concept",
+   "quote": "unsafe commits fell from 69.4% (free-text) to 9.0% (signed manifest)"
+  },
+  {
+   "name": "free-text",
+   "type": "Concept",
+   "quote": "unsafe commits fell from 69.4% (free-text) to 9.0% (signed manifest)"
+  },
+  {
+   "name": "deterministic verification",
+   "type": "Method",
+   "quote": "Deterministic verification beats an LLM checker."
+  },
+  {
+   "name": "unsafe commits",
+   "type": "Metric",
+   "quote": "unsafe commits fell from 69.4% (free-text) to 9.0% (signed manifest)"
+  },
+  {
+   "name": "deterministic gate",
+   "type": "Method",
+   "quote": "A deterministic gate for six of eight PSE clauses blocked every unsafe commit"
+  },
+  {
+   "name": "benign utility",
+   "type": "Metric",
+   "quote": "PSE is testable but costs benign utility."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Signed but Not Safe",
+   "relation": "uses",
+   "target": "multi-agent LLM handoffs",
+   "quote": "Signed but Not Safe tests requirement integrity in multi-agent LLM handoffs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Signed but Not Safe tests in multi-agent LLM handoffs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "deterministic verifier",
+   "relation": "improves_on",
+   "target": "LLM checker",
+   "quote": "The deterministic verifier caught 78.7% of violating decisions versus 59.0% for an LLM checker",
+   "verifier": "supported",
+   "verifier_reason": "78.7% vs 59.0% shows deterministic verifier does better."
+  },
+  {
+   "source": "Qwen3-8B",
+   "relation": "measured_by",
+   "target": "unsafe commits",
+   "quote": "With Qwen3-8B (1,440 trajectories, five threats), unsafe commits fell from 69.4% (free-text) to 9.0% (signed manifest)",
+   "verifier": "supported",
+   "verifier_reason": "Qwen3-8B results are reported via unsafe commits."
+  },
+  {
+   "source": "signed manifest",
+   "relation": "improves_on",
+   "target": "free-text",
+   "quote": "unsafe commits fell from 69.4% (free-text) to 9.0% (signed manifest)",
+   "verifier": "supported",
+   "verifier_reason": "Unsafe commits drop from free-text to signed manifest."
+  },
+  {
+   "source": "deterministic verification",
+   "relation": "improves_on",
+   "target": "LLM checker",
+   "quote": "Deterministic verification beats an LLM checker.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says deterministic verification beats LLM checker."
+  },
+  {
+   "source": "gpt-oss-20b",
+   "relation": "measured_by",
+   "target": "unsafe commits",
+   "quote": "pre-signing injection raised signed-manifest unsafe commits (14.6% to 37.5% Qwen3-8B; 11.1% to 63.9% gpt-oss-20b; 16.7% to 97.2% gemma-4-12b)",
+   "verifier": "supported",
+   "verifier_reason": "gpt-oss-20b is reported with signed-manifest unsafe commits."
+  },
+  {
+   "source": "gemma-4-12b",
+   "relation": "measured_by",
+   "target": "unsafe commits",
+   "quote": "pre-signing injection raised signed-manifest unsafe commits (14.6% to 37.5% Qwen3-8B; 11.1% to 63.9% gpt-oss-20b; 16.7% to 97.2% gemma-4-12b)",
+   "verifier": "supported",
+   "verifier_reason": "gemma-4-12b is reported with signed-manifest unsafe commits."
+  },
+  {
+   "source": "pre-signing injection",
+   "relation": "measured_by",
+   "target": "unsafe commits",
+   "quote": "pre-signing injection raised signed-manifest unsafe commits (14.6% to 37.5% Qwen3-8B; 11.1% to 63.9% gpt-oss-20b; 16.7% to 97.2% gemma-4-12b)",
+   "verifier": "supported",
+   "verifier_reason": "Pre-signing injection is tied to signed-manifest unsafe commits."
+  },
+  {
+   "source": "Qwen3-8B",
+   "relation": "uses",
+   "target": "signed manifest",
+   "quote": "With Qwen3-8B (1,440 trajectories, five threats), unsafe commits fell from 69.4% (free-text) to 9.0% (signed manifest)",
+   "verifier": "supported",
+   "verifier_reason": "Qwen3-8B is reported under signed manifest condition.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "signed manifest",
+   "relation": "measured_by",
+   "target": "unsafe commits",
+   "quote": "unsafe commits fell from 69.4% (free-text) to 9.0% (signed manifest)",
+   "verifier": "supported",
+   "verifier_reason": "Signed manifest is reported via unsafe commits."
+  },
+  {
+   "source": "free-text",
+   "relation": "contrasts_with",
+   "target": "signed manifest",
+   "quote": "unsafe commits fell from 69.4% (free-text) to 9.0% (signed manifest)",
+   "verifier": "supported",
+   "verifier_reason": "Free-text and signed manifest are directly compared."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 25,
+  "relations": 15
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Signed but Not Safe",
+   "relation": "uses",
+   "target": "requirement integrity",
+   "quote": "Signed but Not Safe tests requirement integrity in multi-agent LLM handoffs",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote tests requirement integrity; does not say it uses it."
+  },
+  {
+   "source": "PSE",
+   "relation": "uses",
+   "target": "deterministic gate",
+   "quote": "A deterministic gate for six of eight PSE clauses blocked every unsafe commit",
+   "verifier": "co_mention",
+   "verifier_reason": "Deterministic gate is for PSE clauses; PSE does not use it."
+  },
+  {
+   "source": "PSE",
+   "relation": "measured_by",
+   "target": "benign utility",
+   "quote": "PSE is testable but costs benign utility.",
+   "verifier": "co_mention",
+   "verifier_reason": "PSE costs benign utility; not measured by it."
+  },
+  {
+   "source": "PSE",
+   "relation": "measured_by",
+   "target": "unsafe commits",
+   "quote": "A deterministic gate for six of eight PSE clauses blocked every unsafe commit",
+   "verifier": "co_mention",
+   "verifier_reason": "PSE clauses block unsafe commits; not a measurement of PSE."
+  }
+ ]
+}
