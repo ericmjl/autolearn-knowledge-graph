@@ -1,0 +1,62 @@
+{
+ "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1255,
+ "completion_tokens": 635,
+ "reasoning_tokens": 395,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.2,
+ "completion_tokens_all": 635,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "token-velocity ceilings",
+   "relation": "contrasts_with",
+   "target": "step-count budget",
+   "verdict": "supported",
+   "reason": "Quote sets token-velocity ceilings against step-count budget."
+  },
+  {
+   "id": 1,
+   "source": "halt-with-handoff",
+   "relation": "contrasts_with",
+   "target": "step-count budget",
+   "verdict": "supported",
+   "reason": "Quote groups halt-with-handoff against step-count budget."
+  },
+  {
+   "id": 2,
+   "source": "semantic loop detection",
+   "relation": "part_of",
+   "target": "layered pattern",
+   "verdict": "supported",
+   "reason": "Semantic loop detection is listed as a layered-pattern component."
+  },
+  {
+   "id": 3,
+   "source": "tool-call distribution alarm",
+   "relation": "part_of",
+   "target": "layered pattern",
+   "verdict": "supported",
+   "reason": "Tool-call distribution alarm is listed as a layered-pattern component."
+  },
+  {
+   "id": 4,
+   "source": "halt-with-handoff",
+   "relation": "part_of",
+   "target": "layered pattern",
+   "verdict": "supported",
+   "reason": "Halt-with-handoff path is listed as a layered-pattern component."
+  },
+  {
+   "id": 5,
+   "source": "layered breaker",
+   "relation": "contrasts_with",
+   "target": "step budget",
+   "verdict": "supported",
+   "reason": "Quote contrasts layered breaker with step budget."
+  }
+ ]
+}

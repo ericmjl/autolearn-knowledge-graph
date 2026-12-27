@@ -45603,6 +45603,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+  "kind": "source-note",
+  "surface": "Agent Circuit Breakers: Why Step Budgets Are Fuses, Not Breakers",
+  "type": "Paper",
+  "quote": "Notes on: Agent Circuit Breakers: Why Step Budgets Are Fuses, Not Breakers - TianPan.co",
+  "id": "agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+  "kind": "source-note",
+  "surface": "TianPan.co",
+  "type": "Organization",
+  "quote": "Notes on: Agent Circuit Breakers: Why Step Budgets Are Fuses, Not Breakers - TianPan.co",
+  "id": "tianpan.co",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+  "kind": "source-note",
+  "surface": "step-count budgets",
+  "type": "Concept",
+  "quote": "The article argues that step-count budgets are fuses, not circuit breakers",
+  "id": "step-count-budgets",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+  "kind": "source-note",
+  "surface": "circuit breakers",
+  "type": "Concept",
+  "quote": "The article argues that step-count budgets are fuses, not circuit breakers",
+  "id": "circuit-breaker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+  "kind": "source-note",
+  "surface": "semantic loop detection",
+  "type": "Method",
+  "quote": "while real breakers trip proactively via semantic loop detection",
+  "id": "semantic-loop-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+  "kind": "source-note",
+  "surface": "two-tier escalation",
+  "type": "Method",
+  "quote": "semantic loop detection with two-tier escalation",
+  "id": "two-tier-escalation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+  "kind": "source-note",
+  "surface": "progress signal",
+  "type": "Concept",
+  "quote": "semantic loop detection with two-tier escalation, a progress signal, a token-velocity ceiling",
+  "id": "progress-signal",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+  "kind": "source-note",
+  "surface": "token-velocity ceiling",
+  "type": "Concept",
+  "quote": "a progress signal, a token-velocity ceiling, a tool-call distribution alarm as canary",
+  "id": "token-velocity-ceiling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+  "kind": "source-note",
+  "surface": "tool-call distribution alarm",
+  "type": "Method",
+  "quote": "a progress signal, a token-velocity ceiling, a tool-call distribution alarm as canary",
+  "id": "tool-call-distribution-alarm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+  "kind": "source-note",
+  "surface": "halt-with-handoff",
+  "type": "Method",
+  "quote": "a tool-call distribution alarm as canary, and halt-with-handoff as the trip path",
+  "id": "halt-with-handoff",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+  "kind": "source-note",
+  "surface": "layered breaker stack",
+  "type": "Concept",
+  "quote": "The production pattern is a layered breaker stack.",
+  "id": "layered-breaker-stack",
+  "how": "new"
+ },
+ {
   "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
   "kind": "source-note",
   "surface": "compaction",
@@ -55041,7 +55140,7 @@
   "type": "Method",
   "quote": "proposes the Dynamic Threshold Determination (DTD) algorithm",
   "id": "dtd",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-concept-drift-threshold-determination",
@@ -55050,7 +55149,7 @@
   "type": "Method",
   "quote": "DTD runs a K-step comparison phase evaluating three candidates in parallel rather than adapting immediately.",
   "id": "k-step-comparison-phase",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-concept-drift-threshold-determination",
@@ -55059,7 +55158,7 @@
   "type": "Concept",
   "quote": "fixed drift-detection thresholds are fundamentally suboptimal",
   "id": "fixed-drift-detection-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-concept-drift-threshold-determination",
@@ -55068,7 +55167,7 @@
   "type": "Concept",
   "quote": "dynamic, performance-driven thresholds can provably beat any single static threshold",
   "id": "dynamic-performance-driven-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-concept-drift-threshold-determination",
@@ -55077,7 +55176,7 @@
   "type": "Metric",
   "quote": "DTD-enhanced detectors reach higher mean accuracy",
   "id": "mean-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-concept-drift-threshold-determination",
@@ -55086,7 +55185,7 @@
   "type": "Dataset",
   "quote": "Across seven datasets (Airline, Elec2, PowerSupply; Sine, Mixed, CIFAR-10-CD, SEA variants)",
   "id": "cifar-10-cd",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-concept-drift-threshold-determination",
@@ -55095,7 +55194,7 @@
   "type": "Method",
   "quote": "Early Drift Model assumes drift occurred earlier and sets theta to S_{t-1}",
   "id": "early-drift-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-concept-drift-threshold-determination",
@@ -55104,7 +55203,7 @@
   "type": "Method",
   "quote": "Reactive Drift Model keeps the current threshold",
   "id": "reactive-drift-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-concept-drift-threshold-determination",
@@ -55113,7 +55212,7 @@
   "type": "Method",
   "quote": "Previous Model treats the signal as a false alarm and sets theta to S_t + eta",
   "id": "previous-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-concept-drift-threshold-determination",
@@ -55122,7 +55221,7 @@
   "type": "Paper",
   "quote": "Notes on: Autonomous Concept Drift Threshold Determination",
   "id": "autonomous-concept-drift-threshold-determination",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-autonomous-research-agents-a-survey-of-ai-scientists-and-the-verification-gap",
@@ -154788,7 +154887,7 @@
   "type": "Method",
   "quote": "the fix is a comparison phase, where a detector runs K parallel candidates after a signal",
   "id": "comparison-phase",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "thresholds-follow-performance-not-alarms",
@@ -154797,7 +154896,7 @@
   "type": "Concept",
   "quote": "A fixed alarm is the wrong instrument",
   "id": "fixed-alarm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "thresholds-follow-performance-not-alarms",
@@ -154806,7 +154905,7 @@
   "type": "Concept",
   "quote": "a dynamic threshold beats a fixed alarm when the distribution moves",
   "id": "dynamic-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "thresholds-follow-performance-not-alarms",
@@ -154851,7 +154950,7 @@
   "type": "Concept",
   "quote": "The synthesis is a division of labor: the comparison phase measures what to do",
   "id": "division-of-labor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "thresholds-follow-performance-not-alarms",
@@ -154860,7 +154959,7 @@
   "type": "Concept",
   "quote": "closes the gap between a launch-day bar and a live instrument",
   "id": "launch-day-bar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "thresholds-follow-performance-not-alarms",
@@ -154869,7 +154968,7 @@
   "type": "Concept",
   "quote": "closes the gap between a launch-day bar and a live instrument",
   "id": "live-instrument",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "thresholds-follow-performance-not-alarms",
@@ -154887,7 +154986,7 @@
   "type": "Concept",
   "quote": "attribute the spike with drift evidence such as a model endpoint switch",
   "id": "model-endpoint-switch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings",
@@ -158362,6 +158461,78 @@
   "quote": "JSON function documentation beats XML and Python (lowest)",
   "id": "xml",
   "how": "alias"
+ },
+ {
+  "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+  "kind": "evergreen",
+  "surface": "token-velocity ceilings",
+  "type": "Concept",
+  "quote": "Token-velocity ceilings and halt-with-handoff trip an agent loop within a minute's worth of damage, where a step-count budget only reports the damage after it is sunk.",
+  "id": "token-velocity-ceiling",
+  "how": "alias"
+ },
+ {
+  "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+  "kind": "evergreen",
+  "surface": "halt-with-handoff",
+  "type": "Method",
+  "quote": "Token-velocity ceilings and halt-with-handoff trip an agent loop within a minute's worth of damage, where a step-count budget only reports the damage after it is sunk.",
+  "id": "halt-with-handoff",
+  "how": "alias"
+ },
+ {
+  "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+  "kind": "evergreen",
+  "surface": "step-count budget",
+  "type": "Concept",
+  "quote": "Token-velocity ceilings and halt-with-handoff trip an agent loop within a minute's worth of damage, where a step-count budget only reports the damage after it is sunk.",
+  "id": "step-count-budgets",
+  "how": "alias"
+ },
+ {
+  "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+  "kind": "evergreen",
+  "surface": "layered pattern",
+  "type": "Concept",
+  "quote": "The layered pattern comes from the circuit-breaker source: a step budget as the fail-safe",
+  "id": "layered-pipeline",
+  "how": "alias"
+ },
+ {
+  "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+  "kind": "evergreen",
+  "surface": "semantic loop detection",
+  "type": "Method",
+  "quote": "semantic loop detection with two-tier escalation",
+  "id": "semantic-loop-detection",
+  "how": "alias"
+ },
+ {
+  "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+  "kind": "evergreen",
+  "surface": "tool-call distribution alarm",
+  "type": "Concept",
+  "quote": "a tool-call distribution alarm as the canary",
+  "id": "tool-call-distribution-alarm",
+  "how": "alias"
+ },
+ {
+  "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+  "kind": "evergreen",
+  "surface": "layered breaker",
+  "type": "Concept",
+  "quote": "A layered breaker is a control surface that names which protection tripped and why.",
+  "id": "layered-breaker",
+  "how": "new"
+ },
+ {
+  "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+  "kind": "evergreen",
+  "surface": "step budget",
+  "type": "Concept",
+  "quote": "A step budget is a fuse and blows after the damage.",
+  "id": "step-budget",
+  "how": "new"
  },
  {
   "note": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",

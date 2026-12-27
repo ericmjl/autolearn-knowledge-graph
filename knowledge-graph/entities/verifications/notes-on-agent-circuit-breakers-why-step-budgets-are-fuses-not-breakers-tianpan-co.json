@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1477,
+ "completion_tokens": 1143,
+ "reasoning_tokens": 758,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.3,
+ "completion_tokens_all": 1143,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agent Circuit Breakers: Why Step Budgets Are Fuses, Not Breakers",
+   "relation": "proposed_by",
+   "target": "TianPan.co",
+   "verdict": "co_mention",
+   "reason": "Quote only shows a notes page by TianPan.co about the title; no introduction relation."
+  },
+  {
+   "id": 1,
+   "source": "step-count budgets",
+   "relation": "contrasts_with",
+   "target": "circuit breakers",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts step-count budgets (fuses) with circuit breakers."
+  },
+  {
+   "id": 2,
+   "source": "semantic loop detection",
+   "relation": "improves_on",
+   "target": "step-count budgets",
+   "verdict": "supported",
+   "reason": "Quote contrasts proactive real breakers via semantic loop detection with step-count budgets that fail late."
+  },
+  {
+   "id": 3,
+   "source": "semantic loop detection",
+   "relation": "part_of",
+   "target": "layered breaker stack",
+   "verdict": "supported",
+   "reason": "Quote lists semantic loop detection among layered breaker stack components."
+  },
+  {
+   "id": 4,
+   "source": "two-tier escalation",
+   "relation": "part_of",
+   "target": "layered breaker stack",
+   "verdict": "co_mention",
+   "reason": "Two-tier escalation is nested under semantic loop detection, not separately listed as a stack component."
+  },
+  {
+   "id": 5,
+   "source": "progress signal",
+   "relation": "part_of",
+   "target": "layered breaker stack",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists a progress signal as part of the layered breaker stack."
+  },
+  {
+   "id": 6,
+   "source": "token-velocity ceiling",
+   "relation": "part_of",
+   "target": "layered breaker stack",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists a token-velocity ceiling as part of the stack."
+  },
+  {
+   "id": 7,
+   "source": "tool-call distribution alarm",
+   "relation": "part_of",
+   "target": "layered breaker stack",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists a tool-call distribution alarm as part of the stack."
+  },
+  {
+   "id": 8,
+   "source": "halt-with-handoff",
+   "relation": "part_of",
+   "target": "layered breaker stack",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists halt-with-handoff as part of the stack."
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4abbee553524d801",
+ "extracted_at": "2026-12-27T08:18:57-05:00",
+ "prompt_tokens": 1388,
+ "completion_tokens": 5594,
+ "reasoning_tokens": 4560,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 129.9,
+ "completion_tokens_all": 5594,
+ "entities": [
+  {
+   "name": "token-velocity ceilings",
+   "type": "Concept",
+   "quote": "Token-velocity ceilings and halt-with-handoff trip an agent loop within a minute's worth of damage, where a step-count budget only reports the damage after it is sunk."
+  },
+  {
+   "name": "halt-with-handoff",
+   "type": "Method",
+   "quote": "Token-velocity ceilings and halt-with-handoff trip an agent loop within a minute's worth of damage, where a step-count budget only reports the damage after it is sunk."
+  },
+  {
+   "name": "step-count budget",
+   "type": "Concept",
+   "quote": "Token-velocity ceilings and halt-with-handoff trip an agent loop within a minute's worth of damage, where a step-count budget only reports the damage after it is sunk."
+  },
+  {
+   "name": "layered pattern",
+   "type": "Concept",
+   "quote": "The layered pattern comes from the circuit-breaker source: a step budget as the fail-safe"
+  },
+  {
+   "name": "semantic loop detection",
+   "type": "Method",
+   "quote": "semantic loop detection with two-tier escalation"
+  },
+  {
+   "name": "tool-call distribution alarm",
+   "type": "Concept",
+   "quote": "a tool-call distribution alarm as the canary"
+  },
+  {
+   "name": "layered breaker",
+   "type": "Concept",
+   "quote": "A layered breaker is a control surface that names which protection tripped and why."
+  },
+  {
+   "name": "step budget",
+   "type": "Concept",
+   "quote": "A step budget is a fuse and blows after the damage."
+  }
+ ],
+ "relations": [
+  {
+   "source": "token-velocity ceilings",
+   "relation": "contrasts_with",
+   "target": "step-count budget",
+   "quote": "Token-velocity ceilings and halt-with-handoff trip an agent loop within a minute's worth of damage, where a step-count budget only reports the damage after it is sunk.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets token-velocity ceilings against step-count budget."
+  },
+  {
+   "source": "halt-with-handoff",
+   "relation": "contrasts_with",
+   "target": "step-count budget",
+   "quote": "Token-velocity ceilings and halt-with-handoff trip an agent loop within a minute's worth of damage, where a step-count budget only reports the damage after it is sunk.",
+   "verifier": "supported",
+   "verifier_reason": "Quote groups halt-with-handoff against step-count budget."
+  },
+  {
+   "source": "semantic loop detection",
+   "relation": "part_of",
+   "target": "layered pattern",
+   "quote": "The layered pattern comes from the circuit-breaker source: a step budget as the fail-safe, semantic loop detection with two-tier escalation",
+   "verifier": "supported",
+   "verifier_reason": "Semantic loop detection is listed as a layered-pattern component."
+  },
+  {
+   "source": "tool-call distribution alarm",
+   "relation": "part_of",
+   "target": "layered pattern",
+   "quote": "The layered pattern comes from the circuit-breaker source: a step budget as the fail-safe, semantic loop detection with two-tier escalation, a progress signal that forces the planner to declare a win condition, a token-velocity ceiling, a tool-call distribution alarm as the canary, and a halt-with-handoff path that preserves the work when any of these trip.",
+   "verifier": "supported",
+   "verifier_reason": "Tool-call distribution alarm is listed as a layered-pattern component."
+  },
+  {
+   "source": "halt-with-handoff",
+   "relation": "part_of",
+   "target": "layered pattern",
+   "quote": "The layered pattern comes from the circuit-breaker source: a step budget as the fail-safe, semantic loop detection with two-tier escalation, a progress signal that forces the planner to declare a win condition, a token-velocity ceiling, a tool-call distribution alarm as the canary, and a halt-with-handoff path that preserves the work when any of these trip.",
+   "verifier": "supported",
+   "verifier_reason": "Halt-with-handoff path is listed as a layered-pattern component."
+  },
+  {
+   "source": "layered breaker",
+   "relation": "contrasts_with",
+   "target": "step budget",
+   "quote": "A step budget is a fuse and blows after the damage. A layered breaker is a control surface that names which protection tripped and why.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts layered breaker with step budget."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

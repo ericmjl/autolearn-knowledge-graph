@@ -23315,7 +23315,8 @@
    "name": "layered pipeline",
    "type": "Method",
    "aliases": [
-    "layered system"
+    "layered system",
+    "layered pattern"
    ],
    "status": "auto"
   },
@@ -64244,6 +64245,76 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers": {
+   "name": "Agent Circuit Breakers: Why Step Budgets Are Fuses, Not Breakers",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-count-budgets": {
+   "name": "step-count budgets",
+   "type": "Concept",
+   "aliases": [
+    "step-count budget"
+   ],
+   "status": "auto"
+  },
+  "semantic-loop-detection": {
+   "name": "semantic loop detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-tier-escalation": {
+   "name": "two-tier escalation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "progress-signal": {
+   "name": "progress signal",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-velocity-ceiling": {
+   "name": "token-velocity ceiling",
+   "type": "Concept",
+   "aliases": [
+    "token-velocity ceilings"
+   ],
+   "status": "auto"
+  },
+  "tool-call-distribution-alarm": {
+   "name": "tool-call distribution alarm",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "halt-with-handoff": {
+   "name": "halt-with-handoff",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "layered-breaker-stack": {
+   "name": "layered breaker stack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "layered-breaker": {
+   "name": "layered breaker",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-budget": {
+   "name": "step budget",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -99339,6 +99410,56 @@
    "string": 0.786,
    "cosine": 0.799,
    "note": "thresholds-follow-performance-not-alarms",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic loop detection",
+   "b": "semantic-level detection",
+   "b_id": "semantic-level-detection",
+   "string": 0.851,
+   "cosine": 0.835,
+   "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "halt-with-handoff",
+   "b": "lost-in-handoff",
+   "b_id": "lost-in-handoff",
+   "string": 0.75,
+   "cosine": 0.822,
+   "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "layered breaker stack",
+   "b": "layered stack",
+   "b_id": "layered-stack",
+   "string": 0.765,
+   "cosine": 0.857,
+   "note": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "layered breaker",
+   "b": "layered breaker stack",
+   "b_id": "layered-breaker-stack",
+   "string": 0.833,
+   "cosine": 0.932,
+   "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "step budget",
+   "b": "per-step budgets",
+   "b_id": "per-step-budgets",
+   "string": 0.846,
+   "cosine": 0.888,
+   "note": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
