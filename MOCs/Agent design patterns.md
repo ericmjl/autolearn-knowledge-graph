@@ -193,6 +193,7 @@
 - [[early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied|Early diversity monitoring trips before aggregates move, but restoration cannot be relied on]]
 - [[adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model|Adaptive parallel reasoning hands the branch-and-join decision to the model]]
 - [[prescriptive-claim-and-ownership-rules-fix-agent-double-completion|Prescriptive claim and ownership rules fix agent double-completion]]
+- [[one-sentence-personas-capture-the-gain-architectures-decide-coverage|One-sentence personas capture the gain; architectures decide coverage]]
 
 ## Open questions
 

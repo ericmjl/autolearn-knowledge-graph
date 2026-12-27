@@ -46399,6 +46399,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled.md"
+    },
+    {
+      "id": "raw-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+      "type": "RawArticle",
+      "label": "More Is Not More: What Matters for Opinion Diversity in LLM Simulations?",
+      "title": "More Is Not More: What Matters for Opinion Diversity in LLM Simulations?",
+      "url": "https://arxiv.org/html/2607.20429",
+      "hash_sha256": "4009e87a6628a4c8",
+      "fetched_at": "2026-12-27T20:01:53Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations.md",
+      "created_at": "2026-12-27T20:15:02Z"
+    },
+    {
+      "id": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+      "type": "SourceNote",
+      "label": "Notes on: More Is Not More: What Matters for Opinion Diversity in LLM Simulations?",
+      "title": "Notes on: More Is Not More: What Matters for Opinion Diversity in LLM Simulations?",
+      "raw": "more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+      "url": "https://arxiv.org/html/2607.20429",
+      "created_at": "2026-12-27T20:03:24Z",
+      "updated_at": "2026-12-27T20:03:24Z",
+      "path": "source-notes/notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations.md"
+    },
+    {
+      "id": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+      "type": "EvergreenNote",
+      "label": "One-sentence personas capture the gain; architectures decide coverage",
+      "title": "One-sentence personas capture the gain; architectures decide coverage",
+      "slug": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+      "inputs": [
+        "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+        "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2607.20429",
+        "https://gist.github.com/robertdcurrier/c81485c0576ec0183c81746f3555f61d",
+        "https://arxiv.org/abs/2604.18005v2?ref=mail.cyberneticforests.com",
+        "https://preneurial.works/research/sentinel.html",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-27T20:11:37Z",
+      "updated_at": "2026-12-27T20:11:37Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/one-sentence-personas-capture-the-gain-architectures-decide-coverage.md"
     }
   ],
   "edges": [
@@ -70737,6 +70786,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
+      "target": "blind-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -73255,6 +73311,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
       "target": "raw-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+      "target": "raw-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations"
     },
     {
       "type": "SUMMARIZES",
@@ -81495,6 +81556,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+      "target": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+      "target": "in-turn-diversity-scoring-catches-multi-persona-collapse-before-aggregates-move"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
       "target": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy"
     },
@@ -85483,13 +85554,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
-      "target": "blind-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
