@@ -1742,6 +1742,13 @@
   "publication": "Vectory",
   "date": "2026-09-21"
  },
+ "encrypted-reasoning-is-still-agent-state": {
+  "title": "Encrypted Reasoning Is Still Agent State",
+  "url": "https://rye.ai/blog/reasoning-trace-leakage-llm-api-encrypted-blobs/",
+  "authors": "Peter W Njenga",
+  "publication": "Rye",
+  "date": "2026-08-12"
+ },
  "encrypted-reasoning-trace-security-for-api-teams-volanea": {
   "title": "Encrypted Reasoning Trace Security for API Teams | Volanea",
   "url": "https://www.volanea.com/blog/encrypted-reasoning-trace-security",
