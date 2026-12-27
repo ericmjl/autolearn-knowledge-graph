@@ -382,6 +382,7 @@
 - [[notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four|GitHub - sonal0212/model-governance-gate: Model/prompt registry with evaluation gates, four-eyes approval, drift monitoring (PSI/KS), rollback and a tamper-evident audit trail.]]
 - [[notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment|Workers Fear Skill Erosion as CHROs Ask for More Judgment]]
 - [[notes-on-ragas-in-production-five-failure-patterns|RAGAS in production: five failure patterns]]
+- [[notes-on-judge-calibration-tracely-docs|Judge calibration — Tracely docs]]
 
 ## Notes
 
@@ -792,6 +793,7 @@
 - [[windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying|Windowed drift monitoring is the fence that catches a frozen eval set lying]]
 - [[skill-retention-ledgers-keep-learning-visible-where-output-rises|Skill-retention ledgers keep learning visible where output rises]]
 - [[production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen|Production faithfulness gates stay valid only while the instrument stays frozen]]
+- [[hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes|Hidden-verdict labeling keeps a refreshed judge advisory until the error split closes]]
 
 ## Open questions
 

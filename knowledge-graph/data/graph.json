@@ -45464,6 +45464,63 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen.md"
+    },
+    {
+      "id": "raw-judge-calibration-tracely-docs",
+      "type": "RawArticle",
+      "label": "Judge calibration \u2014 Tracely docs",
+      "title": "Judge calibration \u2014 Tracely docs",
+      "url": "https://doc.tracely-ai.com/product/calibration",
+      "hash_sha256": "bb443c926145ad54",
+      "fetched_at": "2026-12-27T02:02:31Z",
+      "fetch_status": "ok",
+      "domain": "doc.tracely-ai.com",
+      "path": "raw/judge-calibration-tracely-docs.md",
+      "created_at": "2026-12-27T02:14:57Z"
+    },
+    {
+      "id": "notes-on-judge-calibration-tracely-docs",
+      "type": "SourceNote",
+      "label": "Notes on: Judge calibration \u2014 Tracely docs",
+      "title": "Notes on: Judge calibration \u2014 Tracely docs",
+      "raw": "judge-calibration-tracely-docs",
+      "url": "https://doc.tracely-ai.com/product/calibration",
+      "created_at": "2026-12-27T02:03:19Z",
+      "updated_at": "2026-12-27T02:03:19Z",
+      "path": "source-notes/notes-on-judge-calibration-tracely-docs.md"
+    },
+    {
+      "id": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+      "type": "EvergreenNote",
+      "label": "Hidden-verdict labeling keeps a refreshed judge advisory until the error split closes",
+      "title": "Hidden-verdict labeling keeps a refreshed judge advisory until the error split closes",
+      "slug": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+      "inputs": [
+        "notes-on-judge-calibration-tracely-docs",
+        "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line"
+      ],
+      "provenance_urls": [
+        "https://doc.tracely-ai.com/product/calibration",
+        "https://scorable.ai/post/ai-evaluation-for-ml-engineers",
+        "https://tianpan.co/blog/2026-04-23-llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://pnakhat.com/writing/llm-judge-calibration-ci.html",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-27T02:11:22Z",
+      "updated_at": "2026-12-27T02:11:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes.md"
     }
   ],
   "edges": [
@@ -69508,6 +69565,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragas-in-production-five-failure-patterns",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragas-in-production-five-failure-patterns",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragas-in-production-five-failure-patterns",
+      "target": "retrieval-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+      "target": "retrieval-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -71426,6 +71567,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-judge-calibration-meta-evaluation",
       "target": "raw-judge-calibration-meta-evaluation"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-judge-calibration-tracely-docs",
+      "target": "raw-judge-calibration-tracely-docs"
     },
     {
       "type": "SUMMARIZES",
@@ -78824,6 +78970,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+      "target": "notes-on-judge-calibration-tracely-docs"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
+      "target": "a-provider-refresh-re-opens-the-severity-scaled-mcc-pass-line"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
       "target": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic"
     },
@@ -83982,85 +84138,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
-      "target": "context-precision",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
-      "target": "context-precision",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
-      "target": "context-precision",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
-      "target": "context-precision",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ragas-in-production-five-failure-patterns",
-      "target": "context-precision",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ragas-in-production-five-failure-patterns",
-      "target": "retrieved-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ragas-in-production-five-failure-patterns",
-      "target": "retrieval-quality",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
-      "target": "context-precision",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
-      "target": "context-precision",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
-      "target": "context-precision",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
-      "target": "retrieved-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
-      "target": "retrieval-quality",
+      "source": "notes-on-judge-calibration-tracely-docs",
+      "target": "calibration-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
