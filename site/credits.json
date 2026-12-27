@@ -3898,6 +3898,13 @@
   "publication": "Learn Mechanistic Interpretability",
   "date": "2026-02-17"
  },
+ "prod-ready-probes-for-gemini": {
+  "title": "Prod-Ready Probes for Gemini",
+  "url": "https://www.emergentmind.com/papers/2601.11516",
+  "authors": "",
+  "publication": "emergentmind.com",
+  "date": "2026-01-20"
+ },
  "production-ai-agent-eval-suite-ci-cd-gates-eval-suites": {
   "title": "Production AI Agent Eval Suite: CI/CD Gates | Eval Suites",
   "url": "https://www.evalsuites.com/guides/production-ai-agent-eval-suite-ci-cd",
