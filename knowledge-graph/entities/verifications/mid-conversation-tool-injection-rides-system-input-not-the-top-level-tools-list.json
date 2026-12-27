@@ -1,0 +1,86 @@
+{
+ "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1224,
+ "completion_tokens": 1646,
+ "reasoning_tokens": 1286,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 49.8,
+ "completion_tokens_all": 1646,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Gemini",
+   "relation": "uses",
+   "target": "system_input",
+   "verdict": "supported",
+   "reason": "Quote places a system_input step in the Gemini source."
+  },
+  {
+   "id": 1,
+   "source": "system_input",
+   "relation": "uses",
+   "target": "added_tools",
+   "verdict": "co_mention",
+   "reason": "added_tools is carried inside system_input, not used by it."
+  },
+  {
+   "id": 2,
+   "source": "system_input",
+   "relation": "uses",
+   "target": "removed_tools",
+   "verdict": "co_mention",
+   "reason": "removed_tools is carried inside system_input, not used by it."
+  },
+  {
+   "id": 3,
+   "source": "system_input",
+   "relation": "contrasts_with",
+   "target": "top-level tools list",
+   "verdict": "supported",
+   "reason": "Quote contrasts system_input step with top-level tools list."
+  },
+  {
+   "id": 4,
+   "source": "allowedTools",
+   "relation": "contrasts_with",
+   "target": "activeTools",
+   "verdict": "supported",
+   "reason": "Quote sets allowedTools and activeTools against each other."
+  },
+  {
+   "id": 5,
+   "source": "allowedTools",
+   "relation": "part_of",
+   "target": "Responses API",
+   "verdict": "supported",
+   "reason": "Quote explicitly locates allowedTools in the Responses API."
+  },
+  {
+   "id": 6,
+   "source": "activeTools",
+   "relation": "part_of",
+   "target": "Responses API",
+   "verdict": "supported",
+   "reason": "Quote presents activeTools as the Responses API parallel to allowedTools."
+  },
+  {
+   "id": 7,
+   "source": "function tools",
+   "relation": "contrasts_with",
+   "target": "MCP server tools",
+   "verdict": "supported",
+   "reason": "Quote contrasts supported function tools with unsupported MCP server tools."
+  },
+  {
+   "id": 8,
+   "source": "system_input",
+   "relation": "depends_on",
+   "target": "authorization layer",
+   "verdict": "wrong_type",
+   "reason": "Quote says system_input is not an authorization boundary, not that it depends on one."
+  }
+ ]
+}

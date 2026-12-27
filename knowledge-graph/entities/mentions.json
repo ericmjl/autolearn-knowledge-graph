@@ -34404,7 +34404,7 @@
   "type": "Method",
   "quote": "First, run the hidden-verdict labeling loop and read the missing-failure versus flagging-good-runs split",
   "id": "hidden-verdict-labeling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
@@ -34413,7 +34413,7 @@
   "type": "Concept",
   "quote": "First, run the hidden-verdict labeling loop and read the missing-failure versus flagging-good-runs split",
   "id": "missing-failure-versus-flagging-good-runs-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
@@ -34422,7 +34422,7 @@
   "type": "Method",
   "quote": "re-calibration starts with human labeling held at advisory, not with a re-run of the same thresholds",
   "id": "human-labeling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
@@ -34431,7 +34431,7 @@
   "type": "Method",
   "quote": "re-calibration starts with human labeling held at advisory, not with a re-run of the same thresholds",
   "id": "re-run-of-the-same-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
@@ -34440,7 +34440,7 @@
   "type": "Concept",
   "quote": "A judge refresh hands the eval a new instrument, so re-calibration starts with human labeling held at advisory",
   "id": "judge-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
@@ -34449,7 +34449,7 @@
   "type": "Tool",
   "quote": "In the Tracely calibration docs, a reviewer picks an evaluator and labels runs pass or fail while the judge's verdict stays hidden",
   "id": "tracely",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes",
@@ -34467,7 +34467,7 @@
   "type": "Concept",
   "quote": "The error split is the calibration signal",
   "id": "error-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
@@ -41119,6 +41119,105 @@
   "quote": "The Eval Automation Trap: When Your Pipeline Drifts Away From What Users Actually Want - TianPan.co",
   "id": "eval-automation-trap",
   "how": "alias"
+ },
+ {
+  "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+  "kind": "evergreen",
+  "surface": "Gemini",
+  "type": "Tool",
+  "quote": "In the Gemini source, a system_input step sent directly before user_input carries the same authority as the top-level system_instruction",
+  "id": "gemini",
+  "how": "alias"
+ },
+ {
+  "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+  "kind": "evergreen",
+  "surface": "system_input",
+  "type": "Method",
+  "quote": "when the new tools ride added_tools and removed_tools inside a system_input step",
+  "id": "system_input",
+  "how": "new"
+ },
+ {
+  "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+  "kind": "evergreen",
+  "surface": "added_tools",
+  "type": "Tool",
+  "quote": "when the new tools ride added_tools and removed_tools inside a system_input step",
+  "id": "added_tools",
+  "how": "new"
+ },
+ {
+  "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+  "kind": "evergreen",
+  "surface": "removed_tools",
+  "type": "Tool",
+  "quote": "when the new tools ride added_tools and removed_tools inside a system_input step",
+  "id": "removed_tools",
+  "how": "new"
+ },
+ {
+  "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+  "kind": "evergreen",
+  "surface": "top-level tools list",
+  "type": "Concept",
+  "quote": "not inside a rewrite of the top-level tools list",
+  "id": "top-level-tools-list",
+  "how": "new"
+ },
+ {
+  "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+  "kind": "evergreen",
+  "surface": "Responses API",
+  "type": "Tool",
+  "quote": "The allowedTools evergreen shows the parallel in the Responses API",
+  "id": "responses-api",
+  "how": "alias"
+ },
+ {
+  "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+  "kind": "evergreen",
+  "surface": "allowedTools",
+  "type": "Tool",
+  "quote": "allowedTools sends the full frozen tool list and restricts which tools the model may call",
+  "id": "allowedtools",
+  "how": "alias"
+ },
+ {
+  "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+  "kind": "evergreen",
+  "surface": "activeTools",
+  "type": "Tool",
+  "quote": "while activeTools removes tools from the request and invalidates the cache",
+  "id": "activetools",
+  "how": "alias"
+ },
+ {
+  "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+  "kind": "evergreen",
+  "surface": "function tools",
+  "type": "Tool",
+  "quote": "Only function tools can currently be updated this way; MCP server tools are not supported.",
+  "id": "function-tools",
+  "how": "new"
+ },
+ {
+  "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+  "kind": "evergreen",
+  "surface": "MCP server tools",
+  "type": "Tool",
+  "quote": "Only function tools can currently be updated this way; MCP server tools are not supported.",
+  "id": "mcp-server-tools",
+  "how": "new"
+ },
+ {
+  "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+  "kind": "evergreen",
+  "surface": "authorization layer",
+  "type": "Concept",
+  "quote": "The two never substitute for an authorization layer.",
+  "id": "authorization-layer",
+  "how": "new"
  },
  {
   "note": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
@@ -73656,6 +73755,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+  "kind": "source-note",
+  "surface": "Samir Sengupta",
+  "type": "Person",
+  "quote": "A 2026-12-08 post from Samir Sengupta on Gemini mid-conversation instructions",
+  "id": "samir-sengupta",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+  "kind": "source-note",
+  "surface": "Google",
+  "type": "Organization",
+  "quote": "Google frames system_input as orchestration",
+  "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+  "kind": "source-note",
+  "surface": "Gemini",
+  "type": "Tool",
+  "quote": "Gemini mid-conversation instructions",
+  "id": "gemini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+  "kind": "source-note",
+  "surface": "Gemini API Interactions API",
+  "type": "Tool",
+  "quote": "a system_input step in the Gemini API Interactions API",
+  "id": "gemini-interactions-api",
+  "how": "auto-merge string=1.00 cos=0.98"
+ },
+ {
+  "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+  "kind": "source-note",
+  "surface": "system_input",
+  "type": "Method",
+  "quote": "A system_input step sent before user_input carries new instruction text",
+  "id": "system_input",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+  "kind": "source-note",
+  "surface": "prompt cache",
+  "type": "Concept",
+  "quote": "keeping the prompt cache valid",
+  "id": "prompt-cache",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+  "kind": "source-note",
+  "surface": "added_tools",
+  "type": "Method",
+  "quote": "Tool changes must go through added_tools and removed_tools",
+  "id": "added_tools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+  "kind": "source-note",
+  "surface": "removed_tools",
+  "type": "Method",
+  "quote": "removed_tools are processed before added_tools",
+  "id": "removed_tools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+  "kind": "source-note",
+  "surface": "user_input",
+  "type": "Concept",
+  "quote": "One system_input per turn, directly before user_input",
+  "id": "user_input",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "MCP server tools are not supported",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+  "kind": "source-note",
+  "surface": "function tools",
+  "type": "Tool",
+  "quote": "only function tools can currently be updated this way",
+  "id": "function-tools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+  "kind": "source-note",
+  "surface": "interactions.get",
+  "type": "Tool",
+  "quote": "audit trail via interactions.get",
+  "id": "interactions.get",
+  "how": "new"
+ },
+ {
   "note": "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it",
   "kind": "source-note",
   "surface": "data drift",
@@ -85101,7 +85308,7 @@
   "type": "Method",
   "quote": "Tracely's docs describe a human calibration loop for LLM judges before they are allowed to block a merge.",
   "id": "human-calibration-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-tracely-docs",
@@ -85119,7 +85326,7 @@
   "type": "Concept",
   "quote": "Reviewers pick an evaluator and label runs pass or fail (P or F) in the queue",
   "id": "pass-or-fail",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-tracely-docs",
@@ -85128,7 +85335,7 @@
   "type": "Concept",
   "quote": "The numbers split into two error modes: missing failures (the rubric is too coarse) and flagging good runs (the rubric is too strict).",
   "id": "two-error-modes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-tracely-docs",
@@ -85137,7 +85344,7 @@
   "type": "Concept",
   "quote": "The numbers split into two error modes: missing failures (the rubric is too coarse) and flagging good runs (the rubric is too strict).",
   "id": "missing-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-tracely-docs",
@@ -85146,7 +85353,7 @@
   "type": "Concept",
   "quote": "The numbers split into two error modes: missing failures (the rubric is too coarse) and flagging good runs (the rubric is too strict).",
   "id": "flagging-good-runs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-tracely-docs",
@@ -85164,7 +85371,7 @@
   "type": "Concept",
   "quote": "with the judge's verdict hidden until they decide, so the verdict cannot sway them",
   "id": "judge-s-verdict",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-tracely-docs",
@@ -85173,7 +85380,7 @@
   "type": "Concept",
   "quote": "Until the numbers improve, the evaluator stays advisory.",
   "id": "advisory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",

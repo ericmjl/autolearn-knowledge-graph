@@ -1,0 +1,158 @@
+{
+ "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dd9ec858ab9f139f",
+ "extracted_at": "2026-12-26T22:15:08-05:00",
+ "prompt_tokens": 1488,
+ "completion_tokens": 3604,
+ "reasoning_tokens": 2473,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 71.2,
+ "completion_tokens_all": 3604,
+ "entities": [
+  {
+   "name": "Gemini",
+   "type": "Tool",
+   "quote": "In the Gemini source, a system_input step sent directly before user_input carries the same authority as the top-level system_instruction"
+  },
+  {
+   "name": "system_input",
+   "type": "Method",
+   "quote": "when the new tools ride added_tools and removed_tools inside a system_input step"
+  },
+  {
+   "name": "added_tools",
+   "type": "Tool",
+   "quote": "when the new tools ride added_tools and removed_tools inside a system_input step"
+  },
+  {
+   "name": "removed_tools",
+   "type": "Tool",
+   "quote": "when the new tools ride added_tools and removed_tools inside a system_input step"
+  },
+  {
+   "name": "top-level tools list",
+   "type": "Concept",
+   "quote": "not inside a rewrite of the top-level tools list"
+  },
+  {
+   "name": "Responses API",
+   "type": "Tool",
+   "quote": "The allowedTools evergreen shows the parallel in the Responses API"
+  },
+  {
+   "name": "allowedTools",
+   "type": "Tool",
+   "quote": "allowedTools sends the full frozen tool list and restricts which tools the model may call"
+  },
+  {
+   "name": "activeTools",
+   "type": "Tool",
+   "quote": "while activeTools removes tools from the request and invalidates the cache"
+  },
+  {
+   "name": "function tools",
+   "type": "Tool",
+   "quote": "Only function tools can currently be updated this way; MCP server tools are not supported."
+  },
+  {
+   "name": "MCP server tools",
+   "type": "Tool",
+   "quote": "Only function tools can currently be updated this way; MCP server tools are not supported."
+  },
+  {
+   "name": "authorization layer",
+   "type": "Concept",
+   "quote": "The two never substitute for an authorization layer."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Gemini",
+   "relation": "uses",
+   "target": "system_input",
+   "quote": "In the Gemini source, a system_input step sent directly before user_input carries the same authority as the top-level system_instruction",
+   "verifier": "supported",
+   "verifier_reason": "Quote places a system_input step in the Gemini source.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "system_input",
+   "relation": "contrasts_with",
+   "target": "top-level tools list",
+   "quote": "when the new tools ride added_tools and removed_tools inside a system_input step, not inside a rewrite of the top-level tools list",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts system_input step with top-level tools list."
+  },
+  {
+   "source": "allowedTools",
+   "relation": "contrasts_with",
+   "target": "activeTools",
+   "quote": "allowedTools sends the full frozen tool list and restricts which tools the model may call, while activeTools removes tools from the request and invalidates the cache",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets allowedTools and activeTools against each other."
+  },
+  {
+   "source": "allowedTools",
+   "relation": "part_of",
+   "target": "Responses API",
+   "quote": "The allowedTools evergreen shows the parallel in the Responses API: allowedTools sends the full frozen tool list",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly locates allowedTools in the Responses API."
+  },
+  {
+   "source": "activeTools",
+   "relation": "part_of",
+   "target": "Responses API",
+   "quote": "The allowedTools evergreen shows the parallel in the Responses API: allowedTools sends the full frozen tool list and restricts which tools the model may call, while activeTools removes tools from the request and invalidates the cache",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents activeTools as the Responses API parallel to allowedTools."
+  },
+  {
+   "source": "function tools",
+   "relation": "contrasts_with",
+   "target": "MCP server tools",
+   "quote": "Only function tools can currently be updated this way; MCP server tools are not supported.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts supported function tools with unsupported MCP server tools."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "system_input",
+   "relation": "uses",
+   "target": "added_tools",
+   "quote": "when the new tools ride added_tools and removed_tools inside a system_input step",
+   "verifier": "co_mention",
+   "verifier_reason": "added_tools is carried inside system_input, not used by it."
+  },
+  {
+   "source": "system_input",
+   "relation": "uses",
+   "target": "removed_tools",
+   "quote": "when the new tools ride added_tools and removed_tools inside a system_input step",
+   "verifier": "co_mention",
+   "verifier_reason": "removed_tools is carried inside system_input, not used by it."
+  },
+  {
+   "source": "system_input",
+   "relation": "depends_on",
+   "target": "authorization layer",
+   "quote": "The two never substitute for an authorization layer. In the Gemini source, system_input is a steering and orchestration control, not a security boundary",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says system_input is not an authorization boundary, not that it depends on one."
+  }
+ ]
+}

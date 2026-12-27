@@ -28683,7 +28683,9 @@
   "gemini-interactions-api": {
    "name": "Gemini Interactions API",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Gemini API Interactions API"
+   ],
    "status": "auto"
   },
   "tool_search": {
@@ -63413,6 +63415,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "system_input": {
+   "name": "system_input",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "added_tools": {
+   "name": "added_tools",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "removed_tools": {
+   "name": "removed_tools",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "top-level-tools-list": {
+   "name": "top-level tools list",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "function-tools": {
+   "name": "function tools",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcp-server-tools": {
+   "name": "MCP server tools",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authorization-layer": {
+   "name": "authorization layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "user_input": {
+   "name": "user_input",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "interactions.get": {
+   "name": "interactions.get",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -97968,6 +98024,26 @@
    "string": 0.774,
    "cosine": 0.74,
    "note": "notes-on-judge-calibration-tracely-docs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MCP server tools",
+   "b": "MCP servers",
+   "b_id": "mcp-servers",
+   "string": 0.8,
+   "cosine": 0.902,
+   "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "authorization layer",
+   "b": "Abstraction layers",
+   "b_id": "abstraction-layers",
+   "string": 0.778,
+   "cosine": 0.8,
+   "note": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1004,
+ "completion_tokens": 797,
+ "reasoning_tokens": 578,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.2,
+ "completion_tokens_all": 797,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "system_input",
+   "relation": "part_of",
+   "target": "Gemini API Interactions API",
+   "verdict": "supported",
+   "reason": "Quote explicitly calls system_input a step in the Gemini API Interactions API."
+  },
+  {
+   "id": 1,
+   "source": "system_input",
+   "relation": "uses",
+   "target": "prompt cache",
+   "verdict": "co_mention",
+   "reason": "Prompt cache is mentioned as kept valid, not as something system_input uses."
+  },
+  {
+   "id": 2,
+   "source": "system_input",
+   "relation": "uses",
+   "target": "added_tools",
+   "verdict": "co_mention",
+   "reason": "system_input includes added_tools; quote does not say it uses it."
+  },
+  {
+   "id": 3,
+   "source": "system_input",
+   "relation": "uses",
+   "target": "removed_tools",
+   "verdict": "co_mention",
+   "reason": "system_input includes removed_tools; quote does not say it uses it."
+  },
+  {
+   "id": 4,
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "function tools",
+   "verdict": "supported",
+   "reason": "Quote contrasts function tools as supported with MCP server tools as not supported."
+  }
+ ]
+}

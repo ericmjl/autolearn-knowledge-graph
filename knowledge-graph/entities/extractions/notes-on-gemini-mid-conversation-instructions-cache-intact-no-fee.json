@@ -1,0 +1,129 @@
+{
+ "note": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b3940e501eefdae1",
+ "extracted_at": "2026-12-26T22:18:56-05:00",
+ "prompt_tokens": 1607,
+ "completion_tokens": 4545,
+ "reasoning_tokens": 3756,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 296.0,
+ "completion_tokens_all": 16545,
+ "entities": [
+  {
+   "name": "Samir Sengupta",
+   "type": "Person",
+   "quote": "A 2026-12-08 post from Samir Sengupta on Gemini mid-conversation instructions"
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Google frames system_input as orchestration"
+  },
+  {
+   "name": "Gemini",
+   "type": "Tool",
+   "quote": "Gemini mid-conversation instructions"
+  },
+  {
+   "name": "Gemini API Interactions API",
+   "type": "Tool",
+   "quote": "a system_input step in the Gemini API Interactions API"
+  },
+  {
+   "name": "system_input",
+   "type": "Method",
+   "quote": "A system_input step sent before user_input carries new instruction text"
+  },
+  {
+   "name": "prompt cache",
+   "type": "Concept",
+   "quote": "keeping the prompt cache valid"
+  },
+  {
+   "name": "added_tools",
+   "type": "Method",
+   "quote": "Tool changes must go through added_tools and removed_tools"
+  },
+  {
+   "name": "removed_tools",
+   "type": "Method",
+   "quote": "removed_tools are processed before added_tools"
+  },
+  {
+   "name": "user_input",
+   "type": "Concept",
+   "quote": "One system_input per turn, directly before user_input"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "MCP server tools are not supported"
+  },
+  {
+   "name": "function tools",
+   "type": "Tool",
+   "quote": "only function tools can currently be updated this way"
+  },
+  {
+   "name": "interactions.get",
+   "type": "Tool",
+   "quote": "audit trail via interactions.get"
+  }
+ ],
+ "relations": [
+  {
+   "source": "system_input",
+   "relation": "part_of",
+   "target": "Gemini API Interactions API",
+   "quote": "a system_input step in the Gemini API Interactions API",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly calls system_input a step in the Gemini API Interactions API."
+  },
+  {
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "function tools",
+   "quote": "only function tools can currently be updated this way, and MCP server tools are not supported",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts function tools as supported with MCP server tools as not supported."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "system_input",
+   "relation": "uses",
+   "target": "prompt cache",
+   "quote": "a system_input step in the Gemini API Interactions API lets developers change instructions or tools at any turn while keeping the prompt cache valid",
+   "verifier": "co_mention",
+   "verifier_reason": "Prompt cache is mentioned as kept valid, not as something system_input uses."
+  },
+  {
+   "source": "system_input",
+   "relation": "uses",
+   "target": "added_tools",
+   "quote": "When one system_input includes both fields, the API processes removed_tools before added_tools",
+   "verifier": "co_mention",
+   "verifier_reason": "system_input includes added_tools; quote does not say it uses it."
+  },
+  {
+   "source": "system_input",
+   "relation": "uses",
+   "target": "removed_tools",
+   "quote": "When one system_input includes both fields, the API processes removed_tools before added_tools",
+   "verifier": "co_mention",
+   "verifier_reason": "system_input includes removed_tools; quote does not say it uses it."
+  }
+ ]
+}
