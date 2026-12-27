@@ -385,6 +385,7 @@
 - [[notes-on-judge-calibration-tracely-docs|Judge calibration — Tracely docs]]
 - [[notes-on-how-to-calibrate-an-llm-judge-learnetto|How to Calibrate an LLM Judge | Learnetto]]
 - [[notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh|AI evaluation in production: evals as regression tests | Pavel Glukhikh]]
+- [[notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores|LLM Judge Calibration: Measure False Approvals Before Trusting Scores]]
 
 ## Notes
 
@@ -799,6 +800,7 @@
 - [[calibrated-judges-still-need-scheduled-replay-before-scores-gate-release|Calibrated judges still need scheduled replay before scores gate release]]
 - [[signing-protects-transit-not-the-extraction-upstream|Signing protects transit, not the extraction upstream]]
 - [[weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges|Weekly calibration, change-triggered surges, and pre-agreed rollback thresholds keep judges honest]]
+- [[false-approvals-and-abstention-coverage-gate-a-judge-s-release|False approvals and abstention coverage gate a judge's release]]
 
 ## Open questions
 

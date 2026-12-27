@@ -45723,6 +45723,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges.md"
+    },
+    {
+      "id": "raw-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+      "type": "RawArticle",
+      "label": "LLM Judge Calibration: Measure False Approvals Before Trusting Scores",
+      "title": "LLM Judge Calibration: Measure False Approvals Before Trusting Scores",
+      "url": "https://thomasthelliez.com/blog/llm-judge-calibration-false-approvals/",
+      "hash_sha256": "586266509ae8db1a",
+      "fetched_at": "2026-12-27T07:02:30Z",
+      "fetch_status": "ok",
+      "domain": "thomasthelliez.com",
+      "path": "raw/llm-judge-calibration-measure-false-approvals-before-trusting-scores.md",
+      "created_at": "2026-12-27T07:13:48Z"
+    },
+    {
+      "id": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Judge Calibration: Measure False Approvals Before Trusting Scores",
+      "title": "Notes on: LLM Judge Calibration: Measure False Approvals Before Trusting Scores",
+      "raw": "llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+      "url": "https://thomasthelliez.com/blog/llm-judge-calibration-false-approvals/",
+      "created_at": "2026-12-27T07:03:14Z",
+      "updated_at": "2026-12-27T07:03:14Z",
+      "path": "source-notes/notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores.md"
+    },
+    {
+      "id": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+      "type": "EvergreenNote",
+      "label": "False approvals and abstention coverage gate a judge's release",
+      "title": "False approvals and abstention coverage gate a judge's release",
+      "slug": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+      "inputs": [
+        "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+        "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale"
+      ],
+      "provenance_urls": [
+        "https://thomasthelliez.com/blog/llm-judge-calibration-false-approvals/",
+        "https://arxiv.org/html/2606.00093",
+        "https://arxiv.org/html/2611.09291v1",
+        "https://mlflow.org/articles/llm-judge-calibration/",
+        "https://hamel.dev/blog/posts/decision-model-evals/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-27T07:10:03Z",
+      "updated_at": "2026-12-27T07:10:03Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/false-approvals-and-abstention-coverage-gate-a-judge-s-release.md"
     }
   ],
   "edges": [
@@ -72092,6 +72142,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores",
+      "target": "raw-llm-judge-calibration-measure-false-approvals-before-trusting-scores"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-llm-judge-groundedness-evaluation-calibration-protocol",
       "target": "raw-llm-judge-groundedness-evaluation-calibration-protocol"
     },
@@ -78190,6 +78245,16 @@
       "target": "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context",
       "why": "Note A builds on Note B by adding the perplexity/familiarity mechanism and a familiarity probe to the claim-level faithfulness check.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+      "target": "notes-on-llm-judge-calibration-measure-false-approvals-before-trusting-scores"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+      "target": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale"
     },
     {
       "type": "SYNTHESIZES",
@@ -84432,6 +84497,20 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "false-approvals-and-abstention-coverage-gate-a-judge-s-release",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
