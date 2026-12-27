@@ -1651,6 +1651,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "documentation-freshness-signals-for-ai-retrieval-systems": {
+  "title": "Documentation Freshness Signals for AI Retrieval Systems",
+  "url": "https://docsascode.co/posts/documentation-freshness-signals-for-ai-retrieval-systems",
+  "authors": "Silas Bardem",
+  "publication": "Docs As Code",
+  "date": "2026-09-26"
+ },
  "does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge": {
   "title": "Does RAG Know When Retrieval Is Wrong? Diagnosing Context Compliance under Knowledge Conflict",
   "url": "https://arxiv.org/html/2605.14473v4",
