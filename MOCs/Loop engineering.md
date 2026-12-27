@@ -440,6 +440,7 @@
 - [[windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying|Windowed drift monitoring is the fence that catches a frozen eval set lying]]
 - [[production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen|Production faithfulness gates stay valid only while the instrument stays frozen]]
 - [[a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation|A variance pilot sizes the seed budget for multi-agent simulation]]
+- [[hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed|Hash-chained audit chains fork under concurrent writers; per-stream locks and signed checkpoints restore integrity]]
 
 ## Open questions
 

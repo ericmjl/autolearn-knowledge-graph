@@ -45881,6 +45881,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides.md"
+    },
+    {
+      "id": "raw-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
+      "type": "RawArticle",
+      "label": "Tamper-Evident Audit Logs for SOC 2 and ISO 27001 | SysLabs",
+      "title": "Tamper-Evident Audit Logs for SOC 2 and ISO 27001 | SysLabs",
+      "url": "https://www.syslabs.in/technical-articles/tamper-evident-audit-logging-architecting-immutable-audit-trails-for-soc-2-and-iso-27001",
+      "hash_sha256": "b1112dcd84daa170",
+      "fetched_at": "2026-12-27T10:01:55Z",
+      "fetch_status": "ok",
+      "domain": "www.syslabs.in",
+      "path": "raw/tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs.md",
+      "created_at": "2026-12-27T10:12:52Z"
+    },
+    {
+      "id": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
+      "type": "SourceNote",
+      "label": "Notes on: Tamper-Evident Audit Logs for SOC 2 and ISO 27001 | SysLabs",
+      "title": "Notes on: Tamper-Evident Audit Logs for SOC 2 and ISO 27001 | SysLabs",
+      "raw": "tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
+      "url": "https://www.syslabs.in/technical-articles/tamper-evident-audit-logging-architecting-immutable-audit-trails-for-soc-2-and-iso-27001",
+      "created_at": "2026-12-27T10:02:27Z",
+      "updated_at": "2026-12-27T10:02:27Z",
+      "path": "source-notes/notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs.md"
+    },
+    {
+      "id": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
+      "type": "EvergreenNote",
+      "label": "Hash-chained audit chains fork under concurrent writers; per-stream locks and signed checkpoints restore integrity",
+      "title": "Hash-chained audit chains fork under concurrent writers; per-stream locks and signed checkpoints restore integrity",
+      "slug": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
+      "inputs": [
+        "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
+        "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable"
+      ],
+      "provenance_urls": [
+        "https://www.syslabs.in/technical-articles/tamper-evident-audit-logging-architecting-immutable-audit-trails-for-soc-2-and-iso-27001",
+        "https://dev.to/t49qnsx7qtkpanks/append-only-merkle-trees-for-agent-audit-trails-5fbb",
+        "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+        "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-27T10:09:22Z",
+      "updated_at": "2026-12-27T10:09:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed.md"
     }
   ],
   "edges": [
@@ -70058,6 +70109,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -73406,6 +73499,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
       "target": "raw-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs",
+      "target": "raw-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs"
     },
     {
       "type": "SUMMARIZES",
@@ -79302,6 +79400,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
+      "target": "notes-on-tamper-evident-audit-logs-for-soc-2-and-iso-27001-syslabs"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed",
+      "target": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "hashed-version-stamped-chunks-are-the-precondition-for-catching-embedding-drift",
       "target": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer"
     },
@@ -84654,48 +84762,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
-      "target": "tool-descriptions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
-      "target": "agent-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
-      "target": "agent-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
-      "target": "tool-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
-      "target": "agent-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
