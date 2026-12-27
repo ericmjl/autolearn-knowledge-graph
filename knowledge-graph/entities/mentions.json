@@ -51093,6 +51093,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+  "kind": "source-note",
+  "surface": "Pavel Glukhikh",
+  "type": "Person",
+  "quote": "Notes on: AI evaluation in production: evals as regression tests | Pavel Glukhikh",
+  "id": "pavel-glukhikh",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+  "kind": "source-note",
+  "surface": "evals",
+  "type": "Concept",
+  "quote": "Notes on: AI evaluation in production: evals as regression tests | Pavel Glukhikh",
+  "id": "evals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+  "kind": "source-note",
+  "surface": "Golden sets",
+  "type": "Concept",
+  "quote": "Golden sets are the executable specification.",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "calibrated LLM-as-judge scoring",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+  "kind": "source-note",
+  "surface": "Pairwise regression",
+  "type": "Method",
+  "quote": "Pairwise regression is the one check worth keeping.",
+  "id": "pairwise-regression",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+  "kind": "source-note",
+  "surface": "Human review",
+  "type": "Concept",
+  "quote": "Human review has three deliberate roles.",
+  "id": "human-review",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+  "kind": "source-note",
+  "surface": "Incident thresholds",
+  "type": "Concept",
+  "quote": "Incident thresholds get decided before they are needed.",
+  "id": "incident-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+  "kind": "source-note",
+  "surface": "Observability",
+  "type": "Concept",
+  "quote": "Observability watches whether the system is up; evals watch whether it is right.",
+  "id": "observability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+  "kind": "source-note",
+  "surface": "judge-human agreement",
+  "type": "Metric",
+  "quote": "When judge-human agreement sags below roughly 80% on binary criteria",
+  "id": "human-judge-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+  "kind": "source-note",
+  "surface": "pairwise loss rate",
+  "type": "Metric",
+  "quote": "the pairwise no_regression check (pairwise loss rate <= 0.05 versus main)",
+  "id": "pairwise-loss-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+  "kind": "source-note",
+  "surface": "anchored-rubric grading",
+  "type": "Method",
+  "quote": "LLM-as-judge stays honest through anchored-rubric grading (not 1-to-10)",
+  "id": "anchored-rubric-grading",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+  "kind": "source-note",
+  "surface": "Production evaluation",
+  "type": "Concept",
+  "quote": "Production evaluation catches what pre-release evals cannot.",
+  "id": "production-evaluation",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-ai-oncall-what-to-page-on-when-your-system-thinks-tianpan-co",
   "kind": "source-note",
   "surface": "AI oncall",
@@ -111417,7 +111525,7 @@
   "type": "Paper",
   "quote": "Notes on: Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs",
   "id": "signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
@@ -111426,7 +111534,7 @@
   "type": "Paper",
   "quote": "Signed but Not Safe tests requirement integrity in multi-agent LLM handoffs",
   "id": "signed-but-not-safe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
@@ -111435,7 +111543,7 @@
   "type": "Concept",
   "quote": "tests requirement integrity in multi-agent LLM handoffs",
   "id": "requirement-integrity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
@@ -111444,7 +111552,7 @@
   "type": "Concept",
   "quote": "in multi-agent LLM handoffs with a preregistered",
   "id": "multi-agent-llm-handoffs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
@@ -111480,7 +111588,7 @@
   "type": "Tool",
   "quote": "in gemma-4-12b",
   "id": "gemma-4-12b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
@@ -111489,7 +111597,7 @@
   "type": "Method",
   "quote": "A testable pre-signing specification (PSE) blocked all these injected commits",
   "id": "pse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
@@ -111516,7 +111624,7 @@
   "type": "Method",
   "quote": "for an LLM checker",
   "id": "llm-checker",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
@@ -111525,7 +111633,7 @@
   "type": "Concept",
   "quote": "a pre-signing injection (one adversarial line)",
   "id": "pre-signing-injection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
@@ -111534,7 +111642,7 @@
   "type": "Concept",
   "quote": "unsafe commits fell from 69.4% (free-text) to 9.0% (signed manifest)",
   "id": "signed-manifest",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
@@ -111552,7 +111660,7 @@
   "type": "Method",
   "quote": "Deterministic verification beats an LLM checker.",
   "id": "deterministic-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
@@ -111561,7 +111669,7 @@
   "type": "Metric",
   "quote": "unsafe commits fell from 69.4% (free-text) to 9.0% (signed manifest)",
   "id": "unsafe-commits",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
@@ -111579,7 +111687,7 @@
   "type": "Metric",
   "quote": "PSE is testable but costs benign utility.",
   "id": "benign-utility",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",
@@ -147426,7 +147534,7 @@
   "type": "Concept",
   "quote": "an oracle manifest removed all remaining unsafe commits",
   "id": "oracle-manifest",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signing-protects-transit-not-the-extraction-upstream",
@@ -147435,7 +147543,7 @@
   "type": "Concept",
   "quote": "the extraction itself is the trust boundary",
   "id": "extraction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "signing-protects-transit-not-the-extraction-upstream",
@@ -157884,6 +157992,105 @@
   "type": "Person",
   "quote": "Context Compaction Without Busting Your Prompt Cache — Mugesh Rao",
   "id": "mugesh-rao",
+  "how": "alias"
+ },
+ {
+  "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+  "kind": "evergreen",
+  "surface": "Weekly calibration",
+  "type": "Concept",
+  "quote": "Weekly calibration, change-triggered surges, and pre-agreed rollback thresholds keep judges honest where a single calendar cadence cannot.",
+  "id": "weekly-calibration",
+  "how": "new"
+ },
+ {
+  "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+  "kind": "evergreen",
+  "surface": "Single calendar cadence",
+  "type": "Concept",
+  "quote": "Weekly calibration, change-triggered surges, and pre-agreed rollback thresholds keep judges honest where a single calendar cadence cannot.",
+  "id": "single-calendar-cadence",
+  "how": "new"
+ },
+ {
+  "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+  "kind": "evergreen",
+  "surface": "Golden set",
+  "type": "Concept",
+  "quote": "The golden set, 50 to 500 representative cases refreshed quarterly from production sampling, stays the executable specification both loops feed",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+  "kind": "evergreen",
+  "surface": "Production sampling",
+  "type": "Concept",
+  "quote": "The golden set, 50 to 500 representative cases refreshed quarterly from production sampling, stays the executable specification both loops feed",
+  "id": "production-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+  "kind": "evergreen",
+  "surface": "Calibration log",
+  "type": "Concept",
+  "quote": "the calibration log showing judge-human agreement over time",
+  "id": "calibration-log",
+  "how": "new"
+ },
+ {
+  "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+  "kind": "evergreen",
+  "surface": "Judge-human agreement",
+  "type": "Metric",
+  "quote": "the calibration log showing judge-human agreement over time",
+  "id": "human-judge-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+  "kind": "evergreen",
+  "surface": "Binary-criterion agreement",
+  "type": "Metric",
+  "quote": "stop trusting a judge whose binary-criterion agreement has fallen below 80%",
+  "id": "binary-criterion-agreement",
+  "how": "new"
+ },
+ {
+  "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+  "kind": "evergreen",
+  "surface": "Freshness",
+  "type": "Concept",
+  "quote": "Freshness is the second number that catches the move",
+  "id": "freshness",
+  "how": "alias"
+ },
+ {
+  "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+  "kind": "evergreen",
+  "surface": "Postmortem",
+  "type": "Concept",
+  "quote": "followed by a postmortem whose action items always include new golden-set cases",
+  "id": "postmortem",
+  "how": "new"
+ },
+ {
+  "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+  "kind": "evergreen",
+  "surface": "Golden-set cases",
+  "type": "Concept",
+  "quote": "followed by a postmortem whose action items always include new golden-set cases",
+  "id": "golden-set-cases",
+  "how": "new"
+ },
+ {
+  "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+  "kind": "evergreen",
+  "surface": "Pavel Glukhikh",
+  "type": "Person",
+  "quote": "AI evaluation in production: evals as regression tests | Pavel Glukhikh",
+  "id": "pavel-glukhikh",
   "how": "alias"
  },
  {

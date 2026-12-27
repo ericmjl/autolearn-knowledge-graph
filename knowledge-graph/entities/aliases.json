@@ -28214,7 +28214,8 @@
    "name": "human-judge agreement",
    "type": "Metric",
    "aliases": [
-    "Judge-human agreement"
+    "Judge-human agreement",
+    "judge-human agreement"
    ],
    "status": "auto"
   },
@@ -63611,6 +63612,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "pavel-glukhikh": {
+   "name": "Pavel Glukhikh",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pairwise-regression": {
+   "name": "Pairwise regression",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "incident-thresholds": {
+   "name": "Incident thresholds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pairwise-loss-rate": {
+   "name": "pairwise loss rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchored-rubric-grading": {
+   "name": "anchored-rubric grading",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-calibration": {
+   "name": "Weekly calibration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-calendar-cadence": {
+   "name": "Single calendar cadence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-log": {
+   "name": "Calibration log",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "binary-criterion-agreement": {
+   "name": "Binary-criterion agreement",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "postmortem": {
+   "name": "Postmortem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "golden-set-cases": {
+   "name": "Golden-set cases",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -98266,6 +98333,56 @@
    "string": 0.833,
    "cosine": 0.79,
    "note": "signing-protects-transit-not-the-extraction-upstream",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Incident thresholds",
+   "b": "confidence threshold",
+   "b_id": "confidence-threshold",
+   "string": 0.789,
+   "cosine": 0.753,
+   "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "anchored-rubric grading",
+   "b": "Anchored rubrics",
+   "b_id": "anchored-rubrics",
+   "string": 0.789,
+   "cosine": 0.9,
+   "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Weekly calibration",
+   "b": "Weekly recalibration",
+   "b_id": "weekly-recalibration",
+   "string": 0.947,
+   "cosine": 0.859,
+   "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Calibration log",
+   "b": "calibration loop",
+   "b_id": "calibration-loop",
+   "string": 0.903,
+   "cosine": 0.844,
+   "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Golden-set cases",
+   "b": "golden-set coverage",
+   "b_id": "golden-set-coverage",
+   "string": 0.824,
+   "cosine": 0.785,
+   "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

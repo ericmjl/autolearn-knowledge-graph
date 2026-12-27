@@ -1,0 +1,46 @@
+{
+ "note": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 973,
+ "completion_tokens": 1010,
+ "reasoning_tokens": 832,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.7,
+ "completion_tokens_all": 1010,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Weekly calibration",
+   "relation": "improves_on",
+   "target": "Single calendar cadence",
+   "verdict": "supported",
+   "reason": "Quote says weekly calibration keeps judges honest where single calendar cadence cannot."
+  },
+  {
+   "id": 1,
+   "source": "Golden set",
+   "relation": "depends_on",
+   "target": "Production sampling",
+   "verdict": "supported",
+   "reason": "Golden set is refreshed quarterly from production sampling, relying on it."
+  },
+  {
+   "id": 2,
+   "source": "Calibration log",
+   "relation": "uses",
+   "target": "Judge-human agreement",
+   "verdict": "co_mention",
+   "reason": "Log merely shows/reports judge-human agreement metric, not uses it."
+  },
+  {
+   "id": 3,
+   "source": "Postmortem",
+   "relation": "uses",
+   "target": "Golden-set cases",
+   "verdict": "co_mention",
+   "reason": "Postmortem action items include golden-set cases; it carries/includes them, not uses."
+  }
+ ]
+}

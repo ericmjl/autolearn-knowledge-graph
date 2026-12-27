@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1141,
+ "completion_tokens": 1056,
+ "reasoning_tokens": 796,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.9,
+ "completion_tokens_all": 1056,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "evals",
+   "relation": "proposed_by",
+   "target": "Pavel Glukhikh",
+   "verdict": "co_mention",
+   "reason": "Pavel Glukhikh is only the notes author, not the introducer of evals."
+  },
+  {
+   "id": 1,
+   "source": "evals",
+   "relation": "contrasts_with",
+   "target": "Observability",
+   "verdict": "supported",
+   "reason": "Quote sets Observability and evals against each other."
+  },
+  {
+   "id": 2,
+   "source": "evals",
+   "relation": "uses",
+   "target": "Production evaluation",
+   "verdict": "co_mention",
+   "reason": "Production evaluation is contrasted with pre-release evals, not used by them."
+  },
+  {
+   "id": 3,
+   "source": "LLM-as-judge",
+   "relation": "uses",
+   "target": "anchored-rubric grading",
+   "verdict": "supported",
+   "reason": "Quote says LLM-as-judge stays honest through anchored-rubric grading."
+  },
+  {
+   "id": 4,
+   "source": "LLM-as-judge",
+   "relation": "measured_by",
+   "target": "judge-human agreement",
+   "verdict": "supported",
+   "reason": "Judge-human agreement is used to judge/distrust the LLM-as-judge dashboard."
+  },
+  {
+   "id": 5,
+   "source": "Pairwise regression",
+   "relation": "measured_by",
+   "target": "pairwise loss rate",
+   "verdict": "supported",
+   "reason": "Pairwise regression is checked via pairwise loss rate <= 0.05."
+  }
+ ]
+}
