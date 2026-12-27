@@ -137,6 +137,7 @@
 - [[notes-on-pin-governance-constraints-across-agent-compaction|Pin Governance Constraints Across Agent Compaction]]
 - [[notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks|Air-Gapping Rogue AI Agents Brings Safer Agentic Testing Frameworks]]
 - [[notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs|Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs]]
+- [[notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main|README.md · patronus-studio/wolf-defender-agent-trace-small at main]]
 
 ## Notes
 
@@ -271,6 +272,7 @@
 - [[pin-rotations-arrive-only-on-the-out-of-band-operator-channel|Pin rotations arrive only on the out-of-band operator channel]]
 - [[graduated-isolation-gates-test-whether-a-staged-mcp-pipeline-breaks-the-lethal-trifecta|Graduated isolation gates test whether a staged MCP pipeline breaks the lethal trifecta]]
 - [[signing-protects-transit-not-the-extraction-upstream|Signing protects transit, not the extraction upstream]]
+- [[per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides|Per-step streaming monitors surface in-session drift that a clean final answer hides]]
 
 ## Open questions
 

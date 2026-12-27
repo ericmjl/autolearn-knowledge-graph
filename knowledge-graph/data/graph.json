@@ -45822,6 +45822,65 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation.md"
+    },
+    {
+      "id": "raw-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "type": "RawArticle",
+      "label": "README.md \u00b7 patronus-studio/wolf-defender-agent-trace-small at main",
+      "title": "README.md \u00b7 patronus-studio/wolf-defender-agent-trace-small at main",
+      "url": "https://huggingface.co/patronus-studio/wolf-defender-agent-trace-small/blob/main/README.md",
+      "hash_sha256": "a60d30c8c898626f",
+      "fetched_at": "2026-12-27T09:01:51Z",
+      "fetch_status": "ok",
+      "domain": "huggingface.co",
+      "path": "raw/readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main.md",
+      "created_at": "2026-12-27T09:15:26Z"
+    },
+    {
+      "id": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "type": "SourceNote",
+      "label": "Notes on: README.md \u00b7 patronus-studio/wolf-defender-agent-trace-small at main",
+      "title": "Notes on: README.md \u00b7 patronus-studio/wolf-defender-agent-trace-small at main",
+      "raw": "readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "url": "https://huggingface.co/patronus-studio/wolf-defender-agent-trace-small/blob/main/README.md",
+      "created_at": "2026-12-27T09:02:38Z",
+      "updated_at": "2026-12-27T09:02:38Z",
+      "path": "source-notes/notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main.md"
+    },
+    {
+      "id": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+      "type": "EvergreenNote",
+      "label": "Per-step streaming monitors surface in-session drift that a clean final answer hides",
+      "title": "Per-step streaming monitors surface in-session drift that a clean final answer hides",
+      "slug": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+      "inputs": [
+        "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+        "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers"
+      ],
+      "provenance_urls": [
+        "https://huggingface.co/patronus-studio/wolf-defender-agent-trace-small/blob/main/README.md",
+        "https://arxiv.org/html/2609.34537",
+        "https://gorilla.cs.berkeley.edu/blogs/17_bfcl_v4_prompt_variation.html",
+        "https://arxiv.org/html/2507.05619v2",
+        "https://arxiv.org/abs/2609.18366",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-27T09:11:31Z",
+      "updated_at": "2026-12-27T09:11:31Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides.md"
     }
   ],
   "edges": [
@@ -72890,6 +72949,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "target": "raw-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-reasoning-models-don-t-always-say-what-they-think",
       "target": "raw-reasoning-models-don-t-always-say-what-they-think"
     },
@@ -81002,6 +81066,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+      "target": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+      "target": "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "per-task-class-ceilings-with-tiered-slowdown-keep-agent-cost-inside-a-ceiling",
       "target": "notes-on-designing-spend-guardrails-for-agents-that-amplify-token-usage-openagent-mom"
     },
@@ -84580,6 +84654,48 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-step-streaming-monitors-surface-in-session-drift-that-a-clean-final-answer-hides",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
