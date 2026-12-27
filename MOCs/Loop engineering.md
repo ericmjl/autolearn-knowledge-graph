@@ -216,6 +216,7 @@
 - [[notes-on-snapshot-restore-vs-warm-pools-for-cold-starts|Snapshot-Restore vs Warm Pools for Cold Starts]]
 - [[notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks|Air-Gapping Rogue AI Agents Brings Safer Agentic Testing Frameworks]]
 - [[notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas|Reproducibility Challenges in Multi-Agent LLM Experiments: The Key Ideas]]
+- [[notes-on-autonomous-concept-drift-threshold-determination|Autonomous Concept Drift Threshold Determination]]
 
 ## Notes
 
@@ -442,6 +443,7 @@
 - [[a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation|A variance pilot sizes the seed budget for multi-agent simulation]]
 - [[hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed|Hash-chained audit chains fork under concurrent writers; per-stream locks and signed checkpoints restore integrity]]
 - [[a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline|A guardrail gate Fisher-tests each row against a pooled green-build baseline]]
+- [[thresholds-follow-performance-not-alarms|Thresholds follow performance, not alarms]]
 
 ## Open questions
 

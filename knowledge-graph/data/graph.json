@@ -45980,6 +45980,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline.md"
+    },
+    {
+      "id": "raw-autonomous-concept-drift-threshold-determination",
+      "type": "RawArticle",
+      "label": "Autonomous Concept Drift Threshold Determination",
+      "title": "Autonomous Concept Drift Threshold Determination",
+      "url": "https://www.alphaxiv.org/abs/2511.09953",
+      "hash_sha256": "0aac5bc9778ae12c",
+      "fetched_at": "2026-12-27T12:01:58Z",
+      "fetch_status": "ok",
+      "domain": "www.alphaxiv.org",
+      "path": "raw/autonomous-concept-drift-threshold-determination.md",
+      "created_at": "2026-12-27T12:14:15Z"
+    },
+    {
+      "id": "notes-on-autonomous-concept-drift-threshold-determination",
+      "type": "SourceNote",
+      "label": "Notes on: Autonomous Concept Drift Threshold Determination",
+      "title": "Notes on: Autonomous Concept Drift Threshold Determination",
+      "raw": "autonomous-concept-drift-threshold-determination",
+      "url": "https://www.alphaxiv.org/abs/2511.09953",
+      "created_at": "2026-12-27T12:02:30Z",
+      "updated_at": "2026-12-27T12:02:30Z",
+      "path": "source-notes/notes-on-autonomous-concept-drift-threshold-determination.md"
+    },
+    {
+      "id": "thresholds-follow-performance-not-alarms",
+      "type": "EvergreenNote",
+      "label": "Thresholds follow performance, not alarms",
+      "title": "Thresholds follow performance, not alarms",
+      "slug": "thresholds-follow-performance-not-alarms",
+      "inputs": [
+        "notes-on-autonomous-concept-drift-threshold-determination",
+        "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human"
+      ],
+      "provenance_urls": [
+        "https://www.alphaxiv.org/abs/2511.09953",
+        "https://iris-eval.com/blog/self-calibrating-eval",
+        "https://hamel.dev/blog/posts/decision-model-evals/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-27T12:09:25Z",
+      "updated_at": "2026-12-27T12:09:25Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/thresholds-follow-performance-not-alarms.md"
     }
   ],
   "edges": [
@@ -70199,6 +70251,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+      "target": "multi-hop-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -70727,6 +70807,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven",
       "target": "raw-autonomous-action-runtime-management-aarm-a-system-specification-for-securing-ai-driven"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-autonomous-concept-drift-threshold-determination",
+      "target": "raw-autonomous-concept-drift-threshold-determination"
     },
     {
       "type": "SUMMARIZES",
@@ -83980,6 +84065,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "thresholds-follow-performance-not-alarms",
+      "target": "notes-on-autonomous-concept-drift-threshold-determination"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "thresholds-follow-performance-not-alarms",
+      "target": "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings",
       "target": "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog"
     },
@@ -84825,34 +84920,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
-      "target": "multi-hop-retrieval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-a-ci-gate-for-prompt-injection-regression",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

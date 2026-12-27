@@ -803,6 +803,7 @@
 - [[false-approvals-and-abstention-coverage-gate-a-judge-s-release|False approvals and abstention coverage gate a judge's release]]
 - [[a-variance-pilot-sizes-the-seed-budget-for-multi-agent-simulation|A variance pilot sizes the seed budget for multi-agent simulation]]
 - [[a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline|A guardrail gate Fisher-tests each row against a pooled green-build baseline]]
+- [[thresholds-follow-performance-not-alarms|Thresholds follow performance, not alarms]]
 
 ## Open questions
 
