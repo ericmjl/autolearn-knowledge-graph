@@ -2400,6 +2400,13 @@
   "publication": "Bryce Watson",
   "date": "2026-03-16"
  },
+ "how-to-calibrate-an-llm-judge-learnetto": {
+  "title": "How to Calibrate an LLM Judge | Learnetto",
+  "url": "https://learnetto.com/calibrate-llm-judge",
+  "authors": "",
+  "publication": "Learnetto",
+  "date": "2026-12-04"
+ },
  "how-to-catch-prompt-regressions-after-a-model-update": {
   "title": "How to catch prompt regressions after a model update",
   "url": "https://latitude.so/blog/catch-prompt-regressions-after-model-updates",
