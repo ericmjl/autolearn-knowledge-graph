@@ -88,6 +88,7 @@
 - [[a-token-canary-catches-silent-model-change-before-accuracy-does|A token canary catches silent model change before accuracy does]]
 - [[apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings|Apply compaction at prefix lookup and budget admission on the planned savings]]
 - [[compaction-thresholds-should-chase-the-cache-not-the-token-count|Compaction thresholds should chase the cache, not the token count]]
+- [[velocity-ceilings-and-halt-with-handoff-beat-step-budgets|Velocity ceilings and halt-with-handoff beat step budgets]]
 
 ## Open questions
 

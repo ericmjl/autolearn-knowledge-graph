@@ -217,6 +217,7 @@
 - [[notes-on-air-gapping-rogue-ai-agents-brings-safer-agentic-testing-frameworks|Air-Gapping Rogue AI Agents Brings Safer Agentic Testing Frameworks]]
 - [[notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas|Reproducibility Challenges in Multi-Agent LLM Experiments: The Key Ideas]]
 - [[notes-on-autonomous-concept-drift-threshold-determination|Autonomous Concept Drift Threshold Determination]]
+- [[notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co|Agent Circuit Breakers: Why Step Budgets Are Fuses, Not Breakers - TianPan.co]]
 
 ## Notes
 
@@ -444,6 +445,7 @@
 - [[hash-chained-audit-chains-fork-under-concurrent-writers-per-stream-locks-and-signed|Hash-chained audit chains fork under concurrent writers; per-stream locks and signed checkpoints restore integrity]]
 - [[a-guardrail-gate-fisher-tests-each-row-against-a-pooled-green-build-baseline|A guardrail gate Fisher-tests each row against a pooled green-build baseline]]
 - [[thresholds-follow-performance-not-alarms|Thresholds follow performance, not alarms]]
+- [[velocity-ceilings-and-halt-with-handoff-beat-step-budgets|Velocity ceilings and halt-with-handoff beat step budgets]]
 
 ## Open questions
 

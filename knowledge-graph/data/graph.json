@@ -46032,6 +46032,60 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/thresholds-follow-performance-not-alarms.md"
+    },
+    {
+      "id": "raw-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+      "type": "RawArticle",
+      "label": "Agent Circuit Breakers: Why Step Budgets Are Fuses, Not Breakers - TianPan.co",
+      "title": "Agent Circuit Breakers: Why Step Budgets Are Fuses, Not Breakers - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/05/13/agent-circuit-breakers-step-budgets-are-fuses-not-breakers",
+      "hash_sha256": "6ec43eddb0d2857c",
+      "fetched_at": "2026-12-27T13:01:58Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co.md",
+      "created_at": "2026-12-27T13:15:42Z"
+    },
+    {
+      "id": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+      "type": "SourceNote",
+      "label": "Notes on: Agent Circuit Breakers: Why Step Budgets Are Fuses, Not Breakers - TianPan.co",
+      "title": "Notes on: Agent Circuit Breakers: Why Step Budgets Are Fuses, Not Breakers - TianPan.co",
+      "raw": "agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+      "url": "https://tianpan.co/blog/2026/05/13/agent-circuit-breakers-step-budgets-are-fuses-not-breakers",
+      "created_at": "2026-12-27T13:02:28Z",
+      "updated_at": "2026-12-27T13:02:28Z",
+      "path": "source-notes/notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co.md"
+    },
+    {
+      "id": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+      "type": "EvergreenNote",
+      "label": "Velocity ceilings and halt-with-handoff beat step budgets",
+      "title": "Velocity ceilings and halt-with-handoff beat step budgets",
+      "slug": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+      "inputs": [
+        "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+        "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026/05/13/agent-circuit-breakers-step-budgets-are-fuses-not-breakers",
+        "https://www.toxsec.com/p/hacking-hugging-face-to-cheat-a-benchmark",
+        "https://blaxel.ai/blog/sandbox-egress-control-outbound-allow-listing",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://simonwillison.net/2026/Aug/5/incident-report/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-27T13:12:17Z",
+      "updated_at": "2026-12-27T13:12:17Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/velocity-ceilings-and-halt-with-handoff-beat-step-budgets.md"
     }
   ],
   "edges": [
@@ -70400,6 +70454,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+      "target": "raw-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
       "target": "raw-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved"
     },
@@ -84631,6 +84690,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+      "target": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+      "target": "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",
       "target": "notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed"
     },
@@ -84920,6 +84989,20 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "velocity-ceilings-and-halt-with-handoff-beat-step-budgets",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
