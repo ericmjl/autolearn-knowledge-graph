@@ -3086,6 +3086,13 @@
   "publication": "MLflow AI Platform",
   "date": "2026-10-29"
  },
+ "llm-judge-calibration-measure-false-approvals-before-trusting-scores": {
+  "title": "LLM Judge Calibration: Measure False Approvals Before Trusting Scores",
+  "url": "https://thomasthelliez.com/blog/llm-judge-calibration-false-approvals/",
+  "authors": "Thomas THELLIEZ",
+  "publication": "Thomas THELLIEZ - Physical AI, Robotics and Product Engineering",
+  "date": "2026-11-20"
+ },
  "llm-judge-groundedness-evaluation-calibration-protocol": {
   "title": "LLM Judge Groundedness Evaluation Calibration Protocol",
   "url": "https://reliablecontext.com/articles/llm-judge-groundedness-calibration-protocol",
