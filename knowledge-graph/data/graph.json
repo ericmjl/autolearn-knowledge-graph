@@ -45521,6 +45521,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/hidden-verdict-labeling-keeps-a-refreshed-judge-advisory-until-the-error-split-closes.md"
+    },
+    {
+      "id": "raw-gemini-mid-conversation-instructions-cache-intact-no-fee",
+      "type": "RawArticle",
+      "label": "Gemini mid-conversation instructions: cache intact, no fee",
+      "title": "Gemini mid-conversation instructions: cache intact, no fee",
+      "url": "https://www.samcodeman.com/writing/gemini-mid-conversation-instructions-keep-prompt-cache",
+      "hash_sha256": "e1a80781edeb80b3",
+      "fetched_at": "2026-12-27T03:02:12Z",
+      "fetch_status": "ok",
+      "domain": "www.samcodeman.com",
+      "path": "raw/gemini-mid-conversation-instructions-cache-intact-no-fee.md",
+      "created_at": "2026-12-27T03:12:47Z"
+    },
+    {
+      "id": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+      "type": "SourceNote",
+      "label": "Notes on: Gemini mid-conversation instructions: cache intact, no fee",
+      "title": "Notes on: Gemini mid-conversation instructions: cache intact, no fee",
+      "raw": "gemini-mid-conversation-instructions-cache-intact-no-fee",
+      "url": "https://www.samcodeman.com/writing/gemini-mid-conversation-instructions-keep-prompt-cache",
+      "created_at": "2026-12-27T03:02:56Z",
+      "updated_at": "2026-12-27T03:02:56Z",
+      "path": "source-notes/notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee.md"
+    },
+    {
+      "id": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+      "type": "EvergreenNote",
+      "label": "Mid-conversation tool injection rides system_input, not the top-level tools list",
+      "title": "Mid-conversation tool injection rides system_input, not the top-level tools list",
+      "slug": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+      "inputs": [
+        "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+        "allowedtools-keeps-the-cache-activetools-breaks-it"
+      ],
+      "provenance_urls": [
+        "https://www.samcodeman.com/writing/gemini-mid-conversation-instructions-keep-prompt-cache",
+        "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
+        "https://developers.openai.com/api/docs/guides/tools-tool-search",
+        "https://dev.meta.ai/docs/tool-search",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "https://www.anthropic.com/research/advanced-tool-use",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-27T03:09:11Z",
+      "updated_at": "2026-12-27T03:09:11Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list.md"
     }
   ],
   "edges": [
@@ -69649,6 +69700,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-judge-calibration-tracely-docs",
+      "target": "calibration-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -71062,6 +71120,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
       "target": "raw-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+      "target": "raw-gemini-mid-conversation-instructions-cache-intact-no-fee"
     },
     {
       "type": "SUMMARIZES",
@@ -79932,6 +79995,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+      "target": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+      "target": "allowedtools-keeps-the-cache-activetools-breaks-it"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
       "target": "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows"
     },
@@ -84138,8 +84211,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-judge-calibration-tracely-docs",
-      "target": "calibration-loop",
+      "source": "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+      "target": "every-token",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
