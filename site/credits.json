@@ -1749,6 +1749,13 @@
   "publication": "Vectory",
   "date": "2026-09-21"
  },
+ "encrypted-ai-reasoning-was-portable-and-that-made-it-exposable": {
+  "title": "Encrypted AI Reasoning Was Portable—and That Made It Exposable",
+  "url": "https://www.slagbot.ai/articles/encrypted-reasoning-trace-exposure",
+  "authors": "",
+  "publication": "SlagBot",
+  "date": "2026-08-12"
+ },
  "encrypted-reasoning-is-still-agent-state": {
   "title": "Encrypted Reasoning Is Still Agent State",
   "url": "https://rye.ai/blog/reasoning-trace-leakage-llm-api-encrypted-blobs/",
