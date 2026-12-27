@@ -1,0 +1,111 @@
+{
+ "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d585f8b22b2fef15",
+ "extracted_at": "2026-12-26T19:18:18-05:00",
+ "prompt_tokens": 1744,
+ "completion_tokens": 5116,
+ "reasoning_tokens": 4340,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.0,
+ "completion_tokens_all": 5116,
+ "entities": [
+  {
+   "name": "Skill erosion",
+   "type": "Concept",
+   "quote": "An editorial framework for measuring AI-assisted skill erosion, built on IBM and other research."
+  },
+  {
+   "name": "IBM",
+   "type": "Organization",
+   "quote": "In IBM's September 21 release, 71% of surveyed CHROs put skills for evaluating, validating and overriding AI outputs near the top of workforce priorities"
+  },
+  {
+   "name": "Skill-retention ledger",
+   "type": "Method",
+   "quote": "A skill-retention ledger separates output, learning, control and employee cost."
+  },
+  {
+   "name": "30-minute weekly review",
+   "type": "Method",
+   "quote": "A 30-minute weekly review keeps judgment visible."
+  },
+  {
+   "name": "Baseline and transfer testing",
+   "type": "Method",
+   "quote": "Measurement requires a baseline and transfer testing, not surveys."
+  },
+  {
+   "name": "Explanation-seeking",
+   "type": "Method",
+   "quote": "Delegation harms learning; explanation-seeking protects it."
+  },
+  {
+   "name": "Delegation",
+   "type": "Concept",
+   "quote": "Full delegation was harmful; asking for explanations and preserving active problem solving could protect learning."
+  },
+  {
+   "name": "New-case transfer score",
+   "type": "Metric",
+   "quote": "Compare output gains with a new-case transfer score."
+  },
+  {
+   "name": "Cognitive decline",
+   "type": "Concept",
+   "quote": "IBM measured perceptions, priorities and reported conditions rather than cognitive decline over time."
+  },
+  {
+   "name": "Self-reported erosion",
+   "type": "Concept",
+   "quote": "The author argues that self-reported erosion is a warning, not a diagnosis"
+  },
+  {
+   "name": "workflows",
+   "type": "Concept",
+   "quote": "The proposed ledger organizes around a task or workflow, not a person-level score."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Explanation-seeking",
+   "relation": "contrasts_with",
+   "target": "Delegation",
+   "quote": "Delegation harms learning; explanation-seeking protects it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets explanation-seeking and delegation against each other."
+  },
+  {
+   "source": "Skill-retention ledger",
+   "relation": "uses",
+   "target": "workflows",
+   "quote": "proposes a skill-retention ledger organized around workflows (12 fields separating output, learning, control, employee cost) plus a 30-minute weekly review",
+   "verifier": "supported",
+   "verifier_reason": "Ledger is explicitly organized around workflows.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "30-minute weekly review",
+   "relation": "uses",
+   "target": "New-case transfer score",
+   "quote": "A 30-minute weekly review keeps judgment visible. Review one accepted output, one corrected output and one case where the employee rejected or bypassed the AI, then remove the completed answer and ask a rotating team member to frame the problem, identify evidence and explain failure modes. Compare output gains with a new-case transfer score.",
+   "verifier": "supported",
+   "verifier_reason": "Review compares output gains with the new-case transfer score.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "0b64d24c31ffa508",
+ "extracted_at": "2026-12-26T19:25:46-05:00",
+ "seconds": 574.6,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5744,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Skill-retention ledgers",
+   "type": "Concept",
+   "quote": "Skill-retention ledgers keep learning visible where output rises"
+  },
+  {
+   "name": "Debugging-skill erosion",
+   "type": "Concept",
+   "quote": "Debugging-skill erosion from agent overuse is measurable at the workflow level"
+  },
+  {
+   "name": "Agent overuse",
+   "type": "Concept",
+   "quote": "Debugging-skill erosion from agent overuse is measurable at the workflow level"
+  },
+  {
+   "name": "Feedback loop",
+   "type": "Concept",
+   "quote": "The mechanism is a feedback loop: agents let humans delegate implementation and review"
+  },
+  {
+   "name": "Cognitive decline",
+   "type": "Concept",
+   "quote": "the numbers record perceptions, not cognitive decline over time"
+  },
+  {
+   "name": "Transfer score",
+   "type": "Metric",
+   "quote": "A productivity gain with a falling transfer score calls for a workflow change"
+  },
+  {
+   "name": "Review time",
+   "type": "Metric",
+   "quote": "a stable transfer score with excessive review time means the automation is not economical"
+  },
+  {
+   "name": "30-minute weekly review",
+   "type": "Method",
+   "quote": "The operating rhythm is a 30-minute weekly review."
+  },
+  {
+   "name": "Transfer case",
+   "type": "Method",
+   "quote": "Then one transfer case: the completed answer is removed and a rotating team member frames the problem"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

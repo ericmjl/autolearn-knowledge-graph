@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 991,
+ "completion_tokens": 935,
+ "reasoning_tokens": 818,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.3,
+ "completion_tokens_all": 935,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Explanation-seeking",
+   "relation": "contrasts_with",
+   "target": "Delegation",
+   "verdict": "supported",
+   "reason": "Quote sets explanation-seeking and delegation against each other."
+  },
+  {
+   "id": 1,
+   "source": "Skill-retention ledger",
+   "relation": "uses",
+   "target": "workflows",
+   "verdict": "supported",
+   "reason": "Ledger is explicitly organized around workflows."
+  },
+  {
+   "id": 2,
+   "source": "30-minute weekly review",
+   "relation": "uses",
+   "target": "New-case transfer score",
+   "verdict": "supported",
+   "reason": "Review compares output gains with the new-case transfer score."
+  }
+ ]
+}

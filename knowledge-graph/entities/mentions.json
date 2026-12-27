@@ -75255,7 +75255,7 @@
   "type": "Tool",
   "quote": "A governance gate for model and prompt changes: every candidate is evaluated on a versioned golden set, compared with production in a paired A/B test",
   "id": "governance-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
@@ -75291,7 +75291,7 @@
   "type": "Method",
   "quote": "A/B test uses McNemar, not a z-test.",
   "id": "z-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
@@ -75336,7 +75336,7 @@
   "type": "Concept",
   "quote": "Every run and lifecycle change is mirrored to MLflow and mirrored into a hash-chained audit log.",
   "id": "hash-chained-audit-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
@@ -75345,7 +75345,7 @@
   "type": "Method",
   "quote": "Paired samples (same cases, two models) use McNemar because only the discordant cases carry information, with a paired bootstrap for the 95% CI",
   "id": "paired-bootstrap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-sonal0212-model-governance-gate-model-prompt-registry-with-evaluation-gates-four",
@@ -127602,6 +127602,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+  "kind": "source-note",
+  "surface": "Skill erosion",
+  "type": "Concept",
+  "quote": "An editorial framework for measuring AI-assisted skill erosion, built on IBM and other research.",
+  "id": "skills-erosion",
+  "how": "auto-merge string=0.96 cos=0.96"
+ },
+ {
+  "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+  "kind": "source-note",
+  "surface": "IBM",
+  "type": "Organization",
+  "quote": "In IBM's September 21 release, 71% of surveyed CHROs put skills for evaluating, validating and overriding AI outputs near the top of workforce priorities",
+  "id": "ibm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+  "kind": "source-note",
+  "surface": "Skill-retention ledger",
+  "type": "Method",
+  "quote": "A skill-retention ledger separates output, learning, control and employee cost.",
+  "id": "skill-retention-ledger",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+  "kind": "source-note",
+  "surface": "30-minute weekly review",
+  "type": "Method",
+  "quote": "A 30-minute weekly review keeps judgment visible.",
+  "id": "30-minute-weekly-review",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+  "kind": "source-note",
+  "surface": "Baseline and transfer testing",
+  "type": "Method",
+  "quote": "Measurement requires a baseline and transfer testing, not surveys.",
+  "id": "baseline-and-transfer-testing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+  "kind": "source-note",
+  "surface": "Explanation-seeking",
+  "type": "Method",
+  "quote": "Delegation harms learning; explanation-seeking protects it.",
+  "id": "explanation-seeking",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+  "kind": "source-note",
+  "surface": "Delegation",
+  "type": "Concept",
+  "quote": "Full delegation was harmful; asking for explanations and preserving active problem solving could protect learning.",
+  "id": "delegation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+  "kind": "source-note",
+  "surface": "New-case transfer score",
+  "type": "Metric",
+  "quote": "Compare output gains with a new-case transfer score.",
+  "id": "new-case-transfer-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+  "kind": "source-note",
+  "surface": "Cognitive decline",
+  "type": "Concept",
+  "quote": "IBM measured perceptions, priorities and reported conditions rather than cognitive decline over time.",
+  "id": "cognitive-decline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+  "kind": "source-note",
+  "surface": "Self-reported erosion",
+  "type": "Concept",
+  "quote": "The author argues that self-reported erosion is a warning, not a diagnosis",
+  "id": "self-reported-erosion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-workers-fear-skill-erosion-as-chros-ask-for-more-judgment",
+  "kind": "source-note",
+  "surface": "workflows",
+  "type": "Concept",
+  "quote": "The proposed ledger organizes around a task or workflow, not a person-level score.",
+  "id": "workflows",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-writing-effective-tools-for-ai-agents",
   "kind": "source-note",
   "surface": "Anthropic",
@@ -147177,6 +147276,87 @@
   "how": "alias"
  },
  {
+  "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+  "kind": "evergreen",
+  "surface": "Skill-retention ledgers",
+  "type": "Concept",
+  "quote": "Skill-retention ledgers keep learning visible where output rises",
+  "id": "skill-retention-ledger",
+  "how": "alias"
+ },
+ {
+  "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+  "kind": "evergreen",
+  "surface": "Debugging-skill erosion",
+  "type": "Concept",
+  "quote": "Debugging-skill erosion from agent overuse is measurable at the workflow level",
+  "id": "debugging-skill-erosion",
+  "how": "new"
+ },
+ {
+  "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+  "kind": "evergreen",
+  "surface": "Agent overuse",
+  "type": "Concept",
+  "quote": "Debugging-skill erosion from agent overuse is measurable at the workflow level",
+  "id": "agent-overuse",
+  "how": "alias"
+ },
+ {
+  "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+  "kind": "evergreen",
+  "surface": "Feedback loop",
+  "type": "Concept",
+  "quote": "The mechanism is a feedback loop: agents let humans delegate implementation and review",
+  "id": "feedback-loop",
+  "how": "alias"
+ },
+ {
+  "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+  "kind": "evergreen",
+  "surface": "Cognitive decline",
+  "type": "Concept",
+  "quote": "the numbers record perceptions, not cognitive decline over time",
+  "id": "cognitive-decline",
+  "how": "alias"
+ },
+ {
+  "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+  "kind": "evergreen",
+  "surface": "Transfer score",
+  "type": "Metric",
+  "quote": "A productivity gain with a falling transfer score calls for a workflow change",
+  "id": "transfer-score",
+  "how": "new"
+ },
+ {
+  "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+  "kind": "evergreen",
+  "surface": "Review time",
+  "type": "Metric",
+  "quote": "a stable transfer score with excessive review time means the automation is not economical",
+  "id": "review-time",
+  "how": "alias"
+ },
+ {
+  "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+  "kind": "evergreen",
+  "surface": "30-minute weekly review",
+  "type": "Method",
+  "quote": "The operating rhythm is a 30-minute weekly review.",
+  "id": "30-minute-weekly-review",
+  "how": "alias"
+ },
+ {
+  "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+  "kind": "evergreen",
+  "surface": "Transfer case",
+  "type": "Method",
+  "quote": "Then one transfer case: the completed answer is removed and a rotating team member frames the problem",
+  "id": "transfer-case",
+  "how": "new"
+ },
+ {
   "note": "slice-gates-and-graduating-traces-keep-the-deployment-gate-live",
   "kind": "evergreen",
   "surface": "deployment gate",
@@ -157137,7 +157317,7 @@
   "type": "Concept",
   "quote": "Windowed drift monitoring closes the gap between a frozen eval set and live traffic",
   "id": "windowed-drift-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
@@ -157146,7 +157326,7 @@
   "type": "Concept",
   "quote": "Windowed drift monitoring closes the gap between a frozen eval set and live traffic",
   "id": "frozen-eval-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
@@ -157164,7 +157344,7 @@
   "type": "Method",
   "quote": "In the governance gate, inference events stream through count-based tumbling windows of 200 events",
   "id": "count-based-tumbling-windows",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
@@ -157200,7 +157380,7 @@
   "type": "Metric",
   "quote": "PSI on the output-label mix, the OOV rate, accuracy, and p95 latency",
   "id": "oov-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
@@ -157218,7 +157398,7 @@
   "type": "Concept",
   "quote": "tagged mgg.needs_reevaluation=true in the registry",
   "id": "mgg.needs_reevaluation-true",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
@@ -157236,7 +157416,7 @@
   "type": "Tool",
   "quote": "GitHub - sonal0212/model-governance-gate: Model/prompt registry with evaluation gates",
   "id": "model-governance-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",

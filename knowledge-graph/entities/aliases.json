@@ -54,7 +54,9 @@
   "skills-erosion": {
    "name": "skills erosion",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Skill erosion"
+   ],
    "status": "auto"
   },
   "social-detachment": {
@@ -63215,6 +63217,68 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "skill-retention-ledger": {
+   "name": "Skill-retention ledger",
+   "type": "Method",
+   "aliases": [
+    "Skill-retention ledgers"
+   ],
+   "status": "auto"
+  },
+  "30-minute-weekly-review": {
+   "name": "30-minute weekly review",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baseline-and-transfer-testing": {
+   "name": "Baseline and transfer testing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "explanation-seeking": {
+   "name": "Explanation-seeking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "new-case-transfer-score": {
+   "name": "New-case transfer score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cognitive-decline": {
+   "name": "Cognitive decline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-reported-erosion": {
+   "name": "Self-reported erosion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "debugging-skill-erosion": {
+   "name": "Debugging-skill erosion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transfer-score": {
+   "name": "Transfer score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transfer-case": {
+   "name": "Transfer case",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -97620,6 +97684,36 @@
    "string": 0.833,
    "cosine": 0.892,
    "note": "windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Debugging-skill erosion",
+   "b": "Debugging skill",
+   "b_id": "debugging-skill",
+   "string": 0.789,
+   "cosine": 0.887,
+   "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Transfer score",
+   "b": "train score",
+   "b_id": "train-score",
+   "string": 0.8,
+   "cosine": 0.779,
+   "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Transfer case",
+   "b": "transient classes",
+   "b_id": "transient-classes",
+   "string": 0.759,
+   "cosine": 0.667,
+   "note": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
