@@ -437,6 +437,7 @@
 - [[replay-scales-by-recording-nondeterminism-and-causal-order|Replay scales by recording nondeterminism and causal order]]
 - [[warm-pools-hand-cold-starts-back-at-the-burst-peak|Warm pools hand cold starts back at the burst peak]]
 - [[windowed-drift-monitoring-is-the-fence-that-catches-a-frozen-eval-set-lying|Windowed drift monitoring is the fence that catches a frozen eval set lying]]
+- [[production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen|Production faithfulness gates stay valid only while the instrument stays frozen]]
 
 ## Open questions
 

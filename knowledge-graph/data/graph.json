@@ -45399,6 +45399,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/skill-retention-ledgers-keep-learning-visible-where-output-rises.md"
+    },
+    {
+      "id": "context-precision",
+      "type": "Concept",
+      "label": "Context Precision",
+      "created_at": "2026-12-27T01:15:52.499310Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+        "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+        "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+        "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
+        "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+        "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+        "notes-on-ragas-in-production-five-failure-patterns",
+        "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen"
+      ]
+    },
+    {
+      "id": "raw-ragas-in-production-five-failure-patterns",
+      "type": "RawArticle",
+      "label": "RAGAS in production: five failure patterns",
+      "title": "RAGAS in production: five failure patterns",
+      "url": "https://perun.au/insights/ragas-production/",
+      "hash_sha256": "e0fdf263b4010bc0",
+      "fetched_at": "2026-12-27T01:02:08Z",
+      "fetch_status": "ok",
+      "domain": "perun.au",
+      "path": "raw/ragas-in-production-five-failure-patterns.md",
+      "created_at": "2026-12-27T01:15:52Z"
+    },
+    {
+      "id": "notes-on-ragas-in-production-five-failure-patterns",
+      "type": "SourceNote",
+      "label": "Notes on: RAGAS in production: five failure patterns",
+      "title": "Notes on: RAGAS in production: five failure patterns",
+      "raw": "ragas-in-production-five-failure-patterns",
+      "url": "https://perun.au/insights/ragas-production/",
+      "created_at": "2026-12-27T01:02:55Z",
+      "updated_at": "2026-12-27T01:02:55Z",
+      "path": "source-notes/notes-on-ragas-in-production-five-failure-patterns.md"
+    },
+    {
+      "id": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+      "type": "EvergreenNote",
+      "label": "Production faithfulness gates stay valid only while the instrument stays frozen",
+      "title": "Production faithfulness gates stay valid only while the instrument stays frozen",
+      "slug": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+      "inputs": [
+        "notes-on-ragas-in-production-five-failure-patterns",
+        "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context"
+      ],
+      "provenance_urls": [
+        "https://perun.au/insights/ragas-production/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-27T01:12:19Z",
+      "updated_at": "2026-12-27T01:12:19Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen.md"
     }
   ],
   "edges": [
@@ -69436,6 +69501,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -72264,6 +72336,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-rag-wikipedia",
       "target": "raw-rag-wikipedia"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ragas-in-production-five-failure-patterns",
+      "target": "raw-ragas-in-production-five-failure-patterns"
     },
     {
       "type": "SUMMARIZES",
@@ -80676,6 +80753,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+      "target": "notes-on-ragas-in-production-five-failure-patterns"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+      "target": "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "production-misalignment-is-a-count-not-a-rate",
       "target": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group"
     },
@@ -83895,8 +83982,85 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "skill-retention-ledgers-keep-learning-visible-where-output-rises",
-      "target": "feedback-loop",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragas-in-production-five-failure-patterns",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragas-in-production-five-failure-patterns",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ragas-in-production-five-failure-patterns",
+      "target": "retrieval-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+      "target": "context-precision",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-faithfulness-gates-stay-valid-only-while-the-instrument-stays-frozen",
+      "target": "retrieval-quality",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
