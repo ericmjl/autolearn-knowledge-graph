@@ -4409,6 +4409,13 @@
   "publication": "arXiv",
   "date": "2025-05-12"
  },
+ "signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs": {
+  "title": "Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs",
+  "url": "https://arxiv.org/html/2611.07483",
+  "authors": "Xiaobo Chen Affiliation University",
+  "publication": "arXiv",
+  "date": "2026-10-17"
+ },
  "single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal": {
   "title": "Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets",
   "url": "https://arxiv.org/html/2604.02460v1",
