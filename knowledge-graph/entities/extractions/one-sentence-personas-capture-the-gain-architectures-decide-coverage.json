@@ -1,0 +1,171 @@
+{
+ "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a6ac9152ac78ef14",
+ "extracted_at": "2026-12-27T15:19:06-05:00",
+ "prompt_tokens": 1594,
+ "completion_tokens": 6717,
+ "reasoning_tokens": 5354,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 177.9,
+ "completion_tokens_all": 6717,
+ "entities": [
+  {
+   "name": "Opinion diversity",
+   "type": "Concept",
+   "quote": "Opinion diversity in LLM simulation is a structural property"
+  },
+  {
+   "name": "single-sentence occupation description",
+   "type": "Method",
+   "quote": "a single-sentence occupation description already captures the majority of the persona effect, while Basic-to-Mid adds only about +0.004 mean MPD"
+  },
+  {
+   "name": "Basic-to-Mid",
+   "type": "Method",
+   "quote": "a single-sentence occupation description already captures the majority of the persona effect, while Basic-to-Mid adds only about +0.004 mean MPD"
+  },
+  {
+   "name": "Factorial audit",
+   "type": "Method",
+   "quote": "In the factorial audit of 100 open-ended questions across 7 models"
+  },
+  {
+   "name": "Multi-Turn",
+   "type": "Method",
+   "quote": "Multi-Turn and Multi-Agent reach roughly 50% excess UCR"
+  },
+  {
+   "name": "Multi-Agent",
+   "type": "Method",
+   "quote": "Multi-Turn and Multi-Agent reach roughly 50% excess UCR"
+  },
+  {
+   "name": "Single-Call",
+   "type": "Method",
+   "quote": "rarefied category counts rise +82% under Multi-Turn, +46% under Single-Call, and barely +15% under Multi-Agent"
+  },
+  {
+   "name": "Lexical scorer",
+   "type": "Tool",
+   "quote": "a three-dimension lexical scorer flags responses below 0.6 on the last 10 messages"
+  },
+  {
+   "name": "UCR",
+   "type": "Metric",
+   "quote": "after baseline calibration (split-half UCR about 30%), Multi-Turn and Multi-Agent reach roughly 50% excess UCR"
+  },
+  {
+   "name": "MPD",
+   "type": "Metric",
+   "quote": "Basic-to-Mid adds only about +0.004 mean MPD"
+  },
+  {
+   "name": "in-turn",
+   "type": "Concept",
+   "quote": "Scoring in-turn and measuring coverage are complementary, not interchangeable"
+  },
+  {
+   "name": "Interaction architecture",
+   "type": "Concept",
+   "quote": "interaction architecture decides which region of opinion space a system covers"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Factorial audit",
+   "relation": "measured_by",
+   "target": "MPD",
+   "quote": "In the factorial audit of 100 open-ended questions across 7 models, the gain saturates fast: a single-sentence occupation description already captures the majority of the persona effect, while Basic-to-Mid adds only about +0.004 mean MPD",
+   "verifier": "supported",
+   "verifier_reason": "Factorial audit reports mean MPD gain, using MPD as the measured metric."
+  },
+  {
+   "source": "Multi-Turn",
+   "relation": "measured_by",
+   "target": "UCR",
+   "quote": "after baseline calibration (split-half UCR about 30%), Multi-Turn and Multi-Agent reach roughly 50% excess UCR",
+   "verifier": "supported",
+   "verifier_reason": "Multi-Turn reaches roughly 50% excess UCR."
+  },
+  {
+   "source": "Multi-Agent",
+   "relation": "measured_by",
+   "target": "UCR",
+   "quote": "after baseline calibration (split-half UCR about 30%), Multi-Turn and Multi-Agent reach roughly 50% excess UCR",
+   "verifier": "supported",
+   "verifier_reason": "Multi-Agent reaches roughly 50% excess UCR."
+  },
+  {
+   "source": "Multi-Turn",
+   "relation": "improves_on",
+   "target": "Multi-Agent",
+   "quote": "rarefied category counts rise +82% under Multi-Turn, +46% under Single-Call, and barely +15% under Multi-Agent",
+   "verifier": "supported",
+   "verifier_reason": "Multi-Turn rises +82% vs Multi-Agent's barely +15%."
+  },
+  {
+   "source": "Single-Call",
+   "relation": "improves_on",
+   "target": "Multi-Agent",
+   "quote": "rarefied category counts rise +82% under Multi-Turn, +46% under Single-Call, and barely +15% under Multi-Agent",
+   "verifier": "supported",
+   "verifier_reason": "Single-Call rises +46% vs Multi-Agent's barely +15%."
+  },
+  {
+   "source": "in-turn",
+   "relation": "uses",
+   "target": "Lexical scorer",
+   "quote": "The in-turn diversity evergreen polices the per-turn window: a three-dimension lexical scorer flags responses below 0.6 on the last 10 messages",
+   "verifier": "supported",
+   "verifier_reason": "In-turn polices the window via a three-dimension lexical scorer.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "in-turn",
+   "relation": "contrasts_with",
+   "target": "Factorial audit",
+   "quote": "Scoring in-turn and measuring coverage are complementary, not interchangeable: the lexical scorer guards the session, the factorial audit prices the architecture choice.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets in-turn scoring and factorial audit coverage as complementary, not interchangeable."
+  },
+  {
+   "source": "Multi-Turn",
+   "relation": "improves_on",
+   "target": "Single-Call",
+   "quote": "rarefied category counts rise +82% under Multi-Turn, +46% under Single-Call, and barely +15% under Multi-Agent",
+   "verifier": "supported",
+   "verifier_reason": "Multi-Turn rises +82% vs Single-Call's +46%."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "single-sentence occupation description",
+   "relation": "improves_on",
+   "target": "Basic-to-Mid",
+   "quote": "a single-sentence occupation description already captures the majority of the persona effect, while Basic-to-Mid adds only about +0.004 mean MPD",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Quote implies Basic-to-Mid adds only a small gain over single-sentence, not that single-sentence improves on it."
+  },
+  {
+   "source": "Factorial audit",
+   "relation": "uses",
+   "target": "Interaction architecture",
+   "quote": "interaction architecture decides which region of opinion space a system covers. In the factorial audit of 100 open-ended questions across 7 models",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear, but quote does not explicitly say the audit uses interaction architecture."
+  }
+ ]
+}

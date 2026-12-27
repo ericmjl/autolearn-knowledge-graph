@@ -1,0 +1,198 @@
+{
+ "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+ "verifier_version": "v2",
+ "candidates": 23,
+ "prompt_tokens": 2102,
+ "completion_tokens": 2301,
+ "reasoning_tokens": 1436,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 47.5,
+ "completion_tokens_all": 2301,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM opinion diversity",
+   "relation": "evaluated_on",
+   "target": "real-user open-ended questions",
+   "verdict": "supported",
+   "reason": "Audit of LLM opinion diversity run on 100 real-user open-ended questions."
+  },
+  {
+   "id": 1,
+   "source": "persona depth",
+   "relation": "part_of",
+   "target": "input conditioning",
+   "verdict": "supported",
+   "reason": "Persona depth is listed as a component of input conditioning."
+  },
+  {
+   "id": 2,
+   "source": "single-call",
+   "relation": "part_of",
+   "target": "interaction architecture",
+   "verdict": "supported",
+   "reason": "Single-call is listed as a component of interaction architecture."
+  },
+  {
+   "id": 3,
+   "source": "multi-turn self-prompting",
+   "relation": "part_of",
+   "target": "interaction architecture",
+   "verdict": "supported",
+   "reason": "Multi-turn self-prompting is listed as a component of interaction architecture."
+  },
+  {
+   "id": 4,
+   "source": "multi-agent discussion",
+   "relation": "part_of",
+   "target": "interaction architecture",
+   "verdict": "supported",
+   "reason": "Multi-agent discussion is listed as a component of interaction architecture."
+  },
+  {
+   "id": 5,
+   "source": "Role",
+   "relation": "measured_by",
+   "target": "MPD",
+   "verdict": "supported",
+   "reason": "Role description yields MPD gain, indicating MPD measurement."
+  },
+  {
+   "id": 6,
+   "source": "single-call",
+   "relation": "measured_by",
+   "target": "MPD",
+   "verdict": "supported",
+   "reason": "Single-Call reports an MPD gain of +13.6%."
+  },
+  {
+   "id": 7,
+   "source": "Multi-Turn",
+   "relation": "measured_by",
+   "target": "MPD",
+   "verdict": "supported",
+   "reason": "Multi-Turn reports an MPD gain of +11.5%."
+  },
+  {
+   "id": 8,
+   "source": "Multi-Agent",
+   "relation": "measured_by",
+   "target": "MPD",
+   "verdict": "supported",
+   "reason": "Multi-Agent reports an MPD gain of +11.9%."
+  },
+  {
+   "id": 9,
+   "source": "Multi-Turn",
+   "relation": "measured_by",
+   "target": "UCR",
+   "verdict": "supported",
+   "reason": "Multi-Turn is compared via excess UCR."
+  },
+  {
+   "id": 10,
+   "source": "Multi-Agent",
+   "relation": "measured_by",
+   "target": "UCR",
+   "verdict": "supported",
+   "reason": "Multi-Agent is compared via excess UCR."
+  },
+  {
+   "id": 11,
+   "source": "Multi-Turn",
+   "relation": "contrasts_with",
+   "target": "Multi-Agent",
+   "verdict": "supported",
+   "reason": "Multi-Turn and Multi-Agent are set against each other via UCR."
+  },
+  {
+   "id": 12,
+   "source": "Multi-Turn",
+   "relation": "improves_on",
+   "target": "single-call",
+   "verdict": "supported",
+   "reason": "Multi-Turn gain (+82%) exceeds Single-Call (+46%)."
+  },
+  {
+   "id": 13,
+   "source": "Enhanced Prompt",
+   "relation": "contrasts_with",
+   "target": "Role",
+   "verdict": "supported",
+   "reason": "Enhanced Prompt marginal vs Role's larger MPD gain."
+  },
+  {
+   "id": 14,
+   "source": "Demographic Cueing",
+   "relation": "contrasts_with",
+   "target": "Role",
+   "verdict": "supported",
+   "reason": "Demographic Cueing marginal vs Role's larger MPD gain."
+  },
+  {
+   "id": 15,
+   "source": "High Temperature",
+   "relation": "contrasts_with",
+   "target": "Role",
+   "verdict": "supported",
+   "reason": "High Temperature marginal vs Role's larger MPD gain."
+  },
+  {
+   "id": 16,
+   "source": "Trait Assignment",
+   "relation": "contrasts_with",
+   "target": "Role",
+   "verdict": "supported",
+   "reason": "Trait Assignment marginal vs Role's larger MPD gain."
+  },
+  {
+   "id": 17,
+   "source": "Persona breadth",
+   "relation": "improves_on",
+   "target": "persona depth",
+   "verdict": "supported",
+   "reason": "Persona breadth outperforms persona depth for coverage."
+  },
+  {
+   "id": 18,
+   "source": "opinion extraction",
+   "relation": "uses",
+   "target": "DeepSeek v3.2",
+   "verdict": "supported",
+   "reason": "Evaluation uses DeepSeek v3.2 opinion extraction."
+  },
+  {
+   "id": 19,
+   "source": "opinion extraction",
+   "relation": "measured_by",
+   "target": "semantic Jaccard",
+   "verdict": "supported",
+   "reason": "Stability measured by mean semantic Jaccard."
+  },
+  {
+   "id": 20,
+   "source": "opinion extraction",
+   "relation": "measured_by",
+   "target": "strict precision",
+   "verdict": "supported",
+   "reason": "Strict precision reported at 98.2%."
+  },
+  {
+   "id": 21,
+   "source": "opinion extraction",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "verdict": "supported",
+   "reason": "Extractor independence measured by Spearman rho."
+  },
+  {
+   "id": 22,
+   "source": "opinion extraction",
+   "relation": "uses",
+   "target": "Kimi K2.5",
+   "verdict": "supported",
+   "reason": "Subset re-extracted with Kimi K2.5."
+  }
+ ]
+}

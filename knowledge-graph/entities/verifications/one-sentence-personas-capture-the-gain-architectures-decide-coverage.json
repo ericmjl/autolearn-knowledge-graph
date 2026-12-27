@@ -1,0 +1,94 @@
+{
+ "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1342,
+ "completion_tokens": 1638,
+ "reasoning_tokens": 1209,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 57.3,
+ "completion_tokens_all": 1638,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "single-sentence occupation description",
+   "relation": "improves_on",
+   "target": "Basic-to-Mid",
+   "verdict": "wrong_direction",
+   "reason": "Quote implies Basic-to-Mid adds only a small gain over single-sentence, not that single-sentence improves on it."
+  },
+  {
+   "id": 1,
+   "source": "Factorial audit",
+   "relation": "measured_by",
+   "target": "MPD",
+   "verdict": "supported",
+   "reason": "Factorial audit reports mean MPD gain, using MPD as the measured metric."
+  },
+  {
+   "id": 2,
+   "source": "Multi-Turn",
+   "relation": "measured_by",
+   "target": "UCR",
+   "verdict": "supported",
+   "reason": "Multi-Turn reaches roughly 50% excess UCR."
+  },
+  {
+   "id": 3,
+   "source": "Multi-Agent",
+   "relation": "measured_by",
+   "target": "UCR",
+   "verdict": "supported",
+   "reason": "Multi-Agent reaches roughly 50% excess UCR."
+  },
+  {
+   "id": 4,
+   "source": "Multi-Turn",
+   "relation": "improves_on",
+   "target": "Multi-Agent",
+   "verdict": "supported",
+   "reason": "Multi-Turn rises +82% vs Multi-Agent's barely +15%."
+  },
+  {
+   "id": 5,
+   "source": "Single-Call",
+   "relation": "improves_on",
+   "target": "Multi-Agent",
+   "verdict": "supported",
+   "reason": "Single-Call rises +46% vs Multi-Agent's barely +15%."
+  },
+  {
+   "id": 6,
+   "source": "in-turn",
+   "relation": "uses",
+   "target": "Lexical scorer",
+   "verdict": "supported",
+   "reason": "In-turn polices the window via a three-dimension lexical scorer."
+  },
+  {
+   "id": 7,
+   "source": "Factorial audit",
+   "relation": "uses",
+   "target": "Interaction architecture",
+   "verdict": "co_mention",
+   "reason": "Both appear, but quote does not explicitly say the audit uses interaction architecture."
+  },
+  {
+   "id": 8,
+   "source": "in-turn",
+   "relation": "contrasts_with",
+   "target": "Factorial audit",
+   "verdict": "supported",
+   "reason": "Quote sets in-turn scoring and factorial audit coverage as complementary, not interchangeable."
+  },
+  {
+   "id": 9,
+   "source": "Multi-Turn",
+   "relation": "improves_on",
+   "target": "Single-Call",
+   "verdict": "supported",
+   "reason": "Multi-Turn rises +82% vs Single-Call's +46%."
+  }
+ ]
+}

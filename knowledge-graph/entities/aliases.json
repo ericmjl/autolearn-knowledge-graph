@@ -3163,7 +3163,8 @@
    "type": "Concept",
    "aliases": [
     "multi-agent system",
-    "multi-agent"
+    "multi-agent",
+    "Multi-Agent"
    ],
    "status": "auto"
   },
@@ -3270,7 +3271,9 @@
   "deepseek-v3.2": {
    "name": "DeepSeek-V3.2",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "DeepSeek v3.2"
+   ],
    "status": "auto"
   },
   "deepseek-v3-0324": {
@@ -64907,6 +64910,174 @@
    "type": "Person",
    "aliases": [],
    "status": "auto"
+  },
+  "more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations": {
+   "name": "More Is Not More: What Matters for Opinion Diversity in LLM Simulations?",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-opinion-diversity": {
+   "name": "LLM opinion diversity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "input-conditioning": {
+   "name": "input conditioning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "persona-depth": {
+   "name": "persona depth",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "interaction-architecture": {
+   "name": "interaction architecture",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-call": {
+   "name": "single-call",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-turn-self-prompting": {
+   "name": "multi-turn self-prompting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-agent-discussion": {
+   "name": "multi-agent discussion",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "real-user-open-ended-questions": {
+   "name": "real-user open-ended questions",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "low-cost-shortcuts": {
+   "name": "low-cost shortcuts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "role": {
+   "name": "Role",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-turn": {
+   "name": "Multi-Turn",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mpd": {
+   "name": "MPD",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ucr": {
+   "name": "UCR",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "enhanced-prompt": {
+   "name": "Enhanced Prompt",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "demographic-cueing": {
+   "name": "Demographic Cueing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "high-temperature": {
+   "name": "High Temperature",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trait-assignment": {
+   "name": "Trait Assignment",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "persona-breadth": {
+   "name": "Persona breadth",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "opinion-extraction": {
+   "name": "opinion extraction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-jaccard": {
+   "name": "semantic Jaccard",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "strict-precision": {
+   "name": "strict precision",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "opinion-diversity": {
+   "name": "Opinion diversity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-sentence-occupation-description": {
+   "name": "single-sentence occupation description",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "basic-to-mid": {
+   "name": "Basic-to-Mid",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "factorial-audit": {
+   "name": "Factorial audit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lexical-scorer": {
+   "name": "Lexical scorer",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "in-turn": {
+   "name": "in-turn",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -100412,6 +100583,116 @@
    "string": 0.762,
    "cosine": 0.808,
    "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "interaction architecture",
+   "b": "interaction structure",
+   "b_id": "interaction-structure",
+   "string": 0.8,
+   "cosine": 0.792,
+   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single-call",
+   "b": "single signal",
+   "b_id": "single-signal",
+   "string": 0.75,
+   "cosine": 0.789,
+   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-agent discussion",
+   "b": "multi-agent design",
+   "b_id": "multi-agent-design",
+   "string": 0.8,
+   "cosine": 0.819,
+   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Role",
+   "b": "ROPE",
+   "b_id": "rope",
+   "string": 0.75,
+   "cosine": 0.686,
+   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Multi-Turn",
+   "b": "multi-turn state",
+   "b_id": "multi-turn-state",
+   "string": 0.769,
+   "cosine": 0.918,
+   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "UCR",
+   "b": "CR",
+   "b_id": "cr",
+   "string": 0.8,
+   "cosine": 0.744,
+   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "High Temperature",
+   "b": "temperature 0",
+   "b_id": "temperature-0",
+   "string": 0.759,
+   "cosine": 0.769,
+   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Trait Assignment",
+   "b": "credit assignment",
+   "b_id": "credit-assignment",
+   "string": 0.848,
+   "cosine": 0.785,
+   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Persona breadth",
+   "b": "persona depth",
+   "b_id": "persona-depth",
+   "string": 0.786,
+   "cosine": 0.839,
+   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "strict precision",
+   "b": "semantic precision",
+   "b_id": "semantic-precision",
+   "string": 0.824,
+   "cosine": 0.76,
+   "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Opinion diversity",
+   "b": "LLM opinion diversity",
+   "b_id": "llm-opinion-diversity",
+   "string": 0.895,
+   "cosine": 0.815,
+   "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

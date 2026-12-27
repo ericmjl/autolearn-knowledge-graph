@@ -99531,6 +99531,240 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "More Is Not More: What Matters for Opinion Diversity in LLM Simulations?",
+  "type": "Paper",
+  "quote": "Notes on: More Is Not More: What Matters for Opinion Diversity in LLM Simulations?",
+  "id": "more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "LLM opinion diversity",
+  "type": "Concept",
+  "quote": "A factorial audit of LLM opinion diversity across input conditioning",
+  "id": "llm-opinion-diversity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "input conditioning",
+  "type": "Concept",
+  "quote": "across input conditioning (persona depth, five levels)",
+  "id": "input-conditioning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "persona depth",
+  "type": "Concept",
+  "quote": "input conditioning (persona depth, five levels)",
+  "id": "persona-depth",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "interaction architecture",
+  "type": "Concept",
+  "quote": "interaction architecture (single-call, multi-turn self-prompting, multi-agent discussion)",
+  "id": "interaction-architecture",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "single-call",
+  "type": "Method",
+  "quote": "interaction architecture (single-call, multi-turn self-prompting, multi-agent discussion)",
+  "id": "single-call",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "multi-turn self-prompting",
+  "type": "Method",
+  "quote": "interaction architecture (single-call, multi-turn self-prompting, multi-agent discussion)",
+  "id": "multi-turn-self-prompting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "multi-agent discussion",
+  "type": "Method",
+  "quote": "interaction architecture (single-call, multi-turn self-prompting, multi-agent discussion)",
+  "id": "multi-agent-discussion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "real-user open-ended questions",
+  "type": "Dataset",
+  "quote": "run on 100 real-user open-ended questions across 7 chat models",
+  "id": "real-user-open-ended-questions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "low-cost shortcuts",
+  "type": "Concept",
+  "quote": "low-cost shortcuts (temperature, diversity instructions) barely move the needle",
+  "id": "low-cost-shortcuts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "Role",
+  "type": "Method",
+  "quote": "a single-sentence Role description yields approximately 2.5 times the MPD gain of the best low-cost strategy",
+  "id": "role",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "Multi-Turn",
+  "type": "Method",
+  "quote": "The MPD gain from persona conditioning (None to Pro) is +13.6% in Single-Call, +11.5% in Multi-Turn, and +11.9% in Multi-Agent.",
+  "id": "multi-turn",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "Multi-Agent",
+  "type": "Method",
+  "quote": "The MPD gain from persona conditioning (None to Pro) is +13.6% in Single-Call, +11.5% in Multi-Turn, and +11.9% in Multi-Agent.",
+  "id": "multi-agent-systems",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "MPD",
+  "type": "Metric",
+  "quote": "mean +0.004 MPD",
+  "id": "mpd",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "UCR",
+  "type": "Metric",
+  "quote": "split-half UCR approximately 30%",
+  "id": "ucr",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "Enhanced Prompt",
+  "type": "Method",
+  "quote": "Enhanced Prompt, Demographic Cueing, High Temperature, and Trait Assignment all produce only marginal effects relative to the None baseline",
+  "id": "enhanced-prompt",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "Demographic Cueing",
+  "type": "Method",
+  "quote": "Enhanced Prompt, Demographic Cueing, High Temperature, and Trait Assignment all produce only marginal effects relative to the None baseline",
+  "id": "demographic-cueing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "High Temperature",
+  "type": "Method",
+  "quote": "Enhanced Prompt, Demographic Cueing, High Temperature, and Trait Assignment all produce only marginal effects relative to the None baseline",
+  "id": "high-temperature",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "Trait Assignment",
+  "type": "Method",
+  "quote": "Enhanced Prompt, Demographic Cueing, High Temperature, and Trait Assignment all produce only marginal effects relative to the None baseline",
+  "id": "trait-assignment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "Persona breadth",
+  "type": "Concept",
+  "quote": "Persona breadth outperforms persona depth for coverage.",
+  "id": "persona-breadth",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "opinion extraction",
+  "type": "Method",
+  "quote": "The audit protocol is reproducible with validated opinion extraction.",
+  "id": "opinion-extraction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "DeepSeek v3.2",
+  "type": "Tool",
+  "quote": "The evaluation uses DeepSeek v3.2 opinion extraction (temperature 0)",
+  "id": "deepseek-v3.2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "Kimi K2.5",
+  "type": "Tool",
+  "quote": "extractor independence Spearman rho 0.986 on a 20-question subset re-extracted with Kimi K2.5",
+  "id": "kimi-k2.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "semantic Jaccard",
+  "type": "Metric",
+  "quote": "stability mean semantic Jaccard 0.948 across 3 extracts",
+  "id": "semantic-jaccard",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "strict precision",
+  "type": "Metric",
+  "quote": "98.2% strict precision human-annotated (398 opinions)",
+  "id": "strict-precision",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations",
+  "kind": "source-note",
+  "surface": "Spearman rho",
+  "type": "Metric",
+  "quote": "extractor independence Spearman rho 0.986",
+  "id": "spearman-rho",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out",
   "kind": "source-note",
   "surface": "Coordination drift",
@@ -112596,7 +112830,7 @@
   "type": "Concept",
   "quote": "score sets of narrative constraints selected from a shared pool of 200",
   "id": "narrative-constraints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112605,7 +112839,7 @@
   "type": "Dataset",
   "quote": "selected from a shared pool of 200",
   "id": "shared-pool-of-200",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112632,7 +112866,7 @@
   "type": "Concept",
   "quote": "under labeled conditions self- and other-labels alone shift scores bidirectionally",
   "id": "labeled-conditions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112641,7 +112875,7 @@
   "type": "Concept",
   "quote": "once selection quality and judge severity are controlled",
   "id": "selection-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112650,7 +112884,7 @@
   "type": "Concept",
   "quote": "once selection quality and judge severity are controlled",
   "id": "judge-severity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112668,7 +112902,7 @@
   "type": "Concept",
   "quote": "Narrative selection is a controlled instrument for judge behavior.",
   "id": "narrative-selection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112677,7 +112911,7 @@
   "type": "Method",
   "quote": "selections carry a statistically recoverable model-specific signature (k-NN classifier accuracy 0.507 vs. null mean 0.095, p<.001)",
   "id": "k-nn-classifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112686,7 +112920,7 @@
   "type": "Concept",
   "quote": "Self-labels alone inflate scores over other-labels.",
   "id": "self-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112695,7 +112929,7 @@
   "type": "Concept",
   "quote": "self-labels elevate scores over other-labels by 0.29-0.57",
   "id": "other-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112704,7 +112938,7 @@
   "type": "Concept",
   "quote": "excluding the two low-discrimination judges (Llama 4 Maverick and Mistral Large 3)",
   "id": "low-discrimination-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112713,7 +112947,7 @@
   "type": "Tool",
   "quote": "excluding the two low-discrimination judges (Llama 4 Maverick and Mistral Large 3)",
   "id": "llama-4-maverick",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112722,7 +112956,7 @@
   "type": "Tool",
   "quote": "excluding the two low-discrimination judges (Llama 4 Maverick and Mistral Large 3)",
   "id": "mistral-large-3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112758,7 +112992,7 @@
   "type": "Method",
   "quote": "In Experiment 2, self-labels elevate scores over other-labels by 0.29-0.57",
   "id": "experiment-2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112767,7 +113001,7 @@
   "type": "Dataset",
   "quote": "In a replication on 90 style-normalized research proposals",
   "id": "90-style-normalized-research-proposals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112776,7 +113010,7 @@
   "type": "Concept",
   "quote": "The raw self-other gaps in the data",
   "id": "self-other-gaps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107",
@@ -112785,7 +113019,7 @@
   "type": "Concept",
   "quote": "control for such confounds",
   "id": "confounds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges",
@@ -134676,6 +134910,114 @@
   "how": "alias"
  },
  {
+  "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+  "kind": "evergreen",
+  "surface": "Opinion diversity",
+  "type": "Concept",
+  "quote": "Opinion diversity in LLM simulation is a structural property",
+  "id": "opinion-diversity",
+  "how": "new"
+ },
+ {
+  "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+  "kind": "evergreen",
+  "surface": "single-sentence occupation description",
+  "type": "Method",
+  "quote": "a single-sentence occupation description already captures the majority of the persona effect, while Basic-to-Mid adds only about +0.004 mean MPD",
+  "id": "single-sentence-occupation-description",
+  "how": "new"
+ },
+ {
+  "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+  "kind": "evergreen",
+  "surface": "Basic-to-Mid",
+  "type": "Method",
+  "quote": "a single-sentence occupation description already captures the majority of the persona effect, while Basic-to-Mid adds only about +0.004 mean MPD",
+  "id": "basic-to-mid",
+  "how": "new"
+ },
+ {
+  "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+  "kind": "evergreen",
+  "surface": "Factorial audit",
+  "type": "Method",
+  "quote": "In the factorial audit of 100 open-ended questions across 7 models",
+  "id": "factorial-audit",
+  "how": "new"
+ },
+ {
+  "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+  "kind": "evergreen",
+  "surface": "Multi-Turn",
+  "type": "Method",
+  "quote": "Multi-Turn and Multi-Agent reach roughly 50% excess UCR",
+  "id": "multi-turn",
+  "how": "alias"
+ },
+ {
+  "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+  "kind": "evergreen",
+  "surface": "Multi-Agent",
+  "type": "Method",
+  "quote": "Multi-Turn and Multi-Agent reach roughly 50% excess UCR",
+  "id": "multi-agent-systems",
+  "how": "alias"
+ },
+ {
+  "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+  "kind": "evergreen",
+  "surface": "Single-Call",
+  "type": "Method",
+  "quote": "rarefied category counts rise +82% under Multi-Turn, +46% under Single-Call, and barely +15% under Multi-Agent",
+  "id": "single-call",
+  "how": "alias"
+ },
+ {
+  "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+  "kind": "evergreen",
+  "surface": "Lexical scorer",
+  "type": "Tool",
+  "quote": "a three-dimension lexical scorer flags responses below 0.6 on the last 10 messages",
+  "id": "lexical-scorer",
+  "how": "new"
+ },
+ {
+  "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+  "kind": "evergreen",
+  "surface": "UCR",
+  "type": "Metric",
+  "quote": "after baseline calibration (split-half UCR about 30%), Multi-Turn and Multi-Agent reach roughly 50% excess UCR",
+  "id": "ucr",
+  "how": "alias"
+ },
+ {
+  "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+  "kind": "evergreen",
+  "surface": "MPD",
+  "type": "Metric",
+  "quote": "Basic-to-Mid adds only about +0.004 mean MPD",
+  "id": "mpd",
+  "how": "alias"
+ },
+ {
+  "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+  "kind": "evergreen",
+  "surface": "in-turn",
+  "type": "Concept",
+  "quote": "Scoring in-turn and measuring coverage are complementary, not interchangeable",
+  "id": "in-turn",
+  "how": "new"
+ },
+ {
+  "note": "one-sentence-personas-capture-the-gain-architectures-decide-coverage",
+  "kind": "evergreen",
+  "surface": "Interaction architecture",
+  "type": "Concept",
+  "quote": "interaction architecture decides which region of opinion space a system covers",
+  "id": "interaction-architecture",
+  "how": "alias"
+ },
+ {
   "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
   "kind": "evergreen",
   "surface": "pass@k",
@@ -148596,7 +148938,7 @@
   "type": "Method",
   "quote": "with a k-NN source classifier reaching 0.507 accuracy against a null mean of 0.095",
   "id": "k-nn-source-classifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
@@ -148614,7 +148956,7 @@
   "type": "Person",
   "quote": "Chae et al. used a narrative-selection instrument",
   "id": "chae-et-al.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-preference-disappears-once-selection-quality-and-judge-severity-are-controlled",
