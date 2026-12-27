@@ -46140,6 +46140,63 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss.md"
+    },
+    {
+      "id": "raw-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+      "type": "RawArticle",
+      "label": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+      "title": "How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+      "url": "https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i",
+      "hash_sha256": "c7e50f5282eb4629",
+      "fetched_at": "2026-12-27T15:02:04Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide.md",
+      "created_at": "2026-12-27T15:15:51Z"
+    },
+    {
+      "id": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+      "type": "SourceNote",
+      "label": "Notes on: How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+      "title": "Notes on: How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide",
+      "raw": "how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+      "url": "https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i",
+      "created_at": "2026-12-27T15:02:50Z",
+      "updated_at": "2026-12-27T15:02:50Z",
+      "path": "source-notes/notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide.md"
+    },
+    {
+      "id": "a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts",
+      "type": "EvergreenNote",
+      "label": "A three-way uncertain verdict routes the flagged tail and re-derives as traffic drifts",
+      "title": "A three-way uncertain verdict routes the flagged tail and re-derives as traffic drifts",
+      "slug": "a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts",
+      "inputs": [
+        "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+        "human-review-routes-the-flagged-tail-not-every-output"
+      ],
+      "provenance_urls": [
+        "https://dev.to/anis_meziani_52aab42304a8/how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide-k7i",
+        "https://alpeshnakrani.com/blog/human-in-the-loop-evaluation/",
+        "https://www.fiddler.ai/blog/human-in-the-loop-evaluation-llm-apps",
+        "https://oneuptime.com/blog/post/2026-08-31-maintain-stale-llm-golden-dataset/view",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-27T15:11:59Z",
+      "updated_at": "2026-12-27T15:11:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts.md"
     }
   ],
   "edges": [
@@ -70401,6 +70458,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-prod-ready-probes-for-gemini",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -72229,6 +72300,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-we-detect-frontier-model-misalignment",
       "target": "raw-how-we-detect-frontier-model-misalignment"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+      "target": "raw-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide"
     },
     {
       "type": "SUMMARIZES",
@@ -75459,6 +75535,16 @@
       "type": "SYNTHESIZES",
       "source": "a-task-s-monotonicity-decides-whether-coordination-is-needed",
       "target": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts",
+      "target": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts",
+      "target": "human-review-routes-the-flagged-tail-not-every-output"
     },
     {
       "type": "SYNTHESIZES",
@@ -85075,15 +85161,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-prod-ready-probes-for-gemini",
-      "target": "long-context",
+      "source": "notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
-      "target": "long-context",
+      "source": "a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

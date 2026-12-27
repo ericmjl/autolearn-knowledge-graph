@@ -117,6 +117,7 @@
 - [[notes-on-reproducibility-challenges-in-multi-agent-llm-experiments-the-key-ideas|Reproducibility Challenges in Multi-Agent LLM Experiments: The Key Ideas]]
 - [[notes-on-building-a-ci-gate-for-prompt-injection-regression|Building a CI Gate for Prompt Injection Regression]]
 - [[notes-on-prod-ready-probes-for-gemini|Prod-Ready Probes for Gemini]]
+- [[notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide|How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide]]
 
 ## Notes
 
