@@ -45672,6 +45672,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/signing-protects-transit-not-the-extraction-upstream.md"
+    },
+    {
+      "id": "raw-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+      "type": "RawArticle",
+      "label": "AI evaluation in production: evals as regression tests | Pavel Glukhikh",
+      "title": "AI evaluation in production: evals as regression tests | Pavel Glukhikh",
+      "url": "https://iampavel.com/ai/evaluating-ai-systems-in-production/",
+      "hash_sha256": "d023ce9d530c7af8",
+      "fetched_at": "2026-12-27T06:01:53Z",
+      "fetch_status": "ok",
+      "domain": "iampavel.com",
+      "path": "raw/ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh.md",
+      "created_at": "2026-12-27T06:13:36Z"
+    },
+    {
+      "id": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+      "type": "SourceNote",
+      "label": "Notes on: AI evaluation in production: evals as regression tests | Pavel Glukhikh",
+      "title": "Notes on: AI evaluation in production: evals as regression tests | Pavel Glukhikh",
+      "raw": "ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+      "url": "https://iampavel.com/ai/evaluating-ai-systems-in-production/",
+      "created_at": "2026-12-27T06:02:35Z",
+      "updated_at": "2026-12-27T06:02:35Z",
+      "path": "source-notes/notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh.md"
+    },
+    {
+      "id": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+      "type": "EvergreenNote",
+      "label": "Weekly calibration, change-triggered surges, and pre-agreed rollback thresholds keep judges honest",
+      "title": "Weekly calibration, change-triggered surges, and pre-agreed rollback thresholds keep judges honest",
+      "slug": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+      "inputs": [
+        "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+        "always-on-judges-age-through-drift-coverage-alignment-and-freshness"
+      ],
+      "provenance_urls": [
+        "https://iampavel.com/ai/evaluating-ai-systems-in-production/",
+        "https://scorable.ai/post/ai-agent-monitoring-for-heads-of-ai",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://galileo.ai/blog/multi-agent-ai-system-failure-recovery",
+        "https://en.wikipedia.org/wiki/Test",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-27T06:10:05Z",
+      "updated_at": "2026-12-27T06:10:05Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges.md"
     }
   ],
   "edges": [
@@ -69828,6 +69879,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -70216,6 +70274,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test",
       "target": "raw-ai-evaluation-for-ml-engineers-calibration-judges-as-code-and-failure-mode-driven-test"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
+      "target": "raw-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh"
     },
     {
       "type": "SUMMARIZES",
@@ -84184,6 +84247,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+      "target": "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "weekly-calibration-change-triggered-surges-and-pre-agreed-rollback-thresholds-keep-judges",
+      "target": "always-on-judges-age-through-drift-coverage-alignment-and-freshness"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
       "target": "notes-on-ai-engineering-evals-regression-gates-in-ci"
     },
@@ -84359,13 +84432,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-signed-but-not-safe-requirement-integrity-in-multi-agent-llm-handoffs",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
