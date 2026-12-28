@@ -1,0 +1,78 @@
+{
+ "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1236,
+ "completion_tokens": 1093,
+ "reasoning_tokens": 781,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.7,
+ "completion_tokens_all": 1093,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "calibrated drift alert",
+   "relation": "depends_on",
+   "target": "replay",
+   "verdict": "supported",
+   "reason": "Quote says the alert needs a replay of later runs."
+  },
+  {
+   "id": 1,
+   "source": "calibrated drift alert",
+   "relation": "depends_on",
+   "target": "frozen threshold",
+   "verdict": "supported",
+   "reason": "Quote says the alert needs a frozen threshold."
+  },
+  {
+   "id": 2,
+   "source": "silent drift",
+   "relation": "uses",
+   "target": "run-to-run spread",
+   "verdict": "supported",
+   "reason": "Silent drift is caught by comparing against run-to-run spread."
+  },
+  {
+   "id": 3,
+   "source": "freshness signal",
+   "relation": "depends_on",
+   "target": "missing scheduled runs",
+   "verdict": "supported",
+   "reason": "Missing scheduled runs trigger the freshness signal."
+  },
+  {
+   "id": 4,
+   "source": "baseline replay",
+   "relation": "uses",
+   "target": "frozen schedule",
+   "verdict": "supported",
+   "reason": "Baseline replay is run on a frozen schedule."
+  },
+  {
+   "id": 5,
+   "source": "baseline replay",
+   "relation": "uses",
+   "target": "practical-drop floor",
+   "verdict": "co_mention",
+   "reason": "Practical-drop floor is used for paging, not the replay itself."
+  },
+  {
+   "id": 6,
+   "source": "frozen threshold",
+   "relation": "part_of",
+   "target": "calibrated drift alert",
+   "verdict": "wrong_type",
+   "reason": "Quote says alert needs threshold, not that threshold is part of it."
+  },
+  {
+   "id": 7,
+   "source": "replay",
+   "relation": "part_of",
+   "target": "calibrated drift alert",
+   "verdict": "wrong_type",
+   "reason": "Quote says alert needs replay, not that replay is part of it."
+  }
+ ]
+}

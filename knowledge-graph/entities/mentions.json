@@ -306,6 +306,114 @@
   "how": "alias"
  },
  {
+  "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+  "kind": "evergreen",
+  "surface": "calibrated drift alert",
+  "type": "Concept",
+  "quote": "A calibrated drift alert needs repeated whole-run scores, a frozen threshold, and a replay of later runs before it earns the right to page.",
+  "id": "calibrated-drift-alert",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+  "kind": "evergreen",
+  "surface": "replay",
+  "type": "Method",
+  "quote": "and a replay of later runs before it earns the right to page",
+  "id": "replay",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+  "kind": "evergreen",
+  "surface": "frozen threshold",
+  "type": "Concept",
+  "quote": "A calibrated drift alert needs repeated whole-run scores, a frozen threshold, and a replay of later runs before it earns the right to page.",
+  "id": "frozen-threshold",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+  "kind": "evergreen",
+  "surface": "silent drift",
+  "type": "Concept",
+  "quote": "silent drift is caught by comparing a fresh run against the baseline's own run-to-run spread",
+  "id": "silent-drift",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+  "kind": "evergreen",
+  "surface": "run-to-run spread",
+  "type": "Concept",
+  "quote": "silent drift is caught by comparing a fresh run against the baseline's own run-to-run spread",
+  "id": "run-to-run-spread",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+  "kind": "evergreen",
+  "surface": "consecutive breaches",
+  "type": "Concept",
+  "quote": "Two consecutive breaches page, a good run recovers",
+  "id": "consecutive-breaches",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+  "kind": "evergreen",
+  "surface": "freshness signal",
+  "type": "Concept",
+  "quote": "missing scheduled runs break the consecutive-run rule and trigger a separate freshness signal",
+  "id": "freshness-signal",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+  "kind": "evergreen",
+  "surface": "missing scheduled runs",
+  "type": "Concept",
+  "quote": "missing scheduled runs break the consecutive-run rule and trigger a separate freshness signal",
+  "id": "missing-scheduled-runs",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+  "kind": "evergreen",
+  "surface": "baseline replay",
+  "type": "Method",
+  "quote": "Run the baseline replay on a frozen schedule, page only on a calibrated threshold breach with a practical-drop floor, and report breaches per eligible run, paging episodes per month, recovery behavior, and detection delay rather than trusting the calibration tail",
+  "id": "baseline-replay",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+  "kind": "evergreen",
+  "surface": "frozen schedule",
+  "type": "Concept",
+  "quote": "Run the baseline replay on a frozen schedule, page only on a calibrated threshold breach with a practical-drop floor, and report breaches per eligible run, paging episodes per month, recovery behavior, and detection delay rather than trusting the calibration tail",
+  "id": "frozen-schedule",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+  "kind": "evergreen",
+  "surface": "practical-drop floor",
+  "type": "Concept",
+  "quote": "Run the baseline replay on a frozen schedule, page only on a calibrated threshold breach with a practical-drop floor, and report breaches per eligible run, paging episodes per month, recovery behavior, and detection delay rather than trusting the calibration tail",
+  "id": "practical-drop-floor",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+  "kind": "evergreen",
+  "surface": "breaches per eligible run",
+  "type": "Metric",
+  "quote": "report breaches per eligible run, paging episodes per month, recovery behavior, and detection delay",
+  "id": "breaches-per-eligible-run",
+  "how": "new"
+ },
+ {
   "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
   "kind": "evergreen",
   "surface": "calibrated judge",
@@ -28626,7 +28734,7 @@
   "type": "Concept",
   "quote": "turns flake quarantine from a mute button into a gate",
   "id": "flake-quarantine",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
@@ -28644,7 +28752,7 @@
   "type": "Concept",
   "quote": "the flake-budget discipline in the flake-budgets evergreen",
   "id": "flake-budget-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
@@ -28662,7 +28770,7 @@
   "type": "Concept",
   "quote": "routes unstable cases to a soak instead of a single roll",
   "id": "soak",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
@@ -28671,7 +28779,7 @@
   "type": "Concept",
   "quote": "The expiry manifest adds the count ratchet on top",
   "id": "expiry-manifest",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
@@ -28680,7 +28788,7 @@
   "type": "Concept",
   "quote": "The expiry manifest adds the count ratchet on top",
   "id": "count-ratchet",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
@@ -28689,7 +28797,7 @@
   "type": "Metric",
   "quote": "a quarantine count no higher than the recorded baseline",
   "id": "quarantine-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
@@ -28698,7 +28806,7 @@
   "type": "Concept",
   "quote": "turns flake quarantine from a mute button into a gate",
   "id": "mute-button",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
@@ -28716,7 +28824,7 @@
   "type": "Concept",
   "quote": "Quarantine creep, permanent renewal, a non-blocking job nobody reads, and the single-red quarantine are the failure modes.",
   "id": "quarantine-creep",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
@@ -75696,7 +75804,7 @@
   "type": "Method",
   "quote": "automatic retries buy silence, while quarantine buys a name, an owner, and a deadline",
   "id": "automatic-retries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
@@ -75705,7 +75813,7 @@
   "type": "Concept",
   "quote": "Expiry is the enforcement mechanism and must stay short.",
   "id": "expiry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
@@ -75714,7 +75822,7 @@
   "type": "Concept",
   "quote": "A quarantine list editable outside code review is a mute button; entries carry test ID, owner, quarantine date, expiry date, and an optional reason.",
   "id": "quarantine-list",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-forest-of-thought-scaling-test-time-compute-for-enhancing-llm-reasoning",
@@ -85902,6 +86010,114 @@
   "type": "Tool",
   "quote": "running on any Kubernetes cluster with no vendor lock-in",
   "id": "kubernetes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+  "kind": "source-note",
+  "surface": "OneUptime post",
+  "type": "Paper",
+  "quote": "The OneUptime post argues that a single baseline run cannot decide whether a scheduled eval dropping from 90% to 87% passing is a regression or ordinary variation",
+  "id": "oneuptime-post",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+  "kind": "source-note",
+  "surface": "LangSmith",
+  "type": "Tool",
+  "quote": "LangSmith reruns both the target and evaluators while its test cache can reuse identical API results",
+  "id": "langsmith",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+  "kind": "source-note",
+  "surface": "response replay",
+  "type": "Method",
+  "quote": "Response replay manufactures stability; LangSmith reruns both the target and evaluators while its test cache can reuse identical API results",
+  "id": "response-replay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+  "kind": "source-note",
+  "surface": "alert threshold",
+  "type": "Concept",
+  "quote": "The alert threshold is the min of a lower-tail percentile and a practical-drop floor",
+  "id": "alert-thresholds",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+  "kind": "source-note",
+  "surface": "lower-tail percentile",
+  "type": "Metric",
+  "quote": "The alert threshold is the min of a lower-tail percentile and a practical-drop floor",
+  "id": "lower-tail-percentile",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+  "kind": "source-note",
+  "surface": "practical-drop floor",
+  "type": "Concept",
+  "quote": "The alert threshold is the min of a lower-tail percentile and a practical-drop floor",
+  "id": "practical-drop-floor",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+  "kind": "source-note",
+  "surface": "replay",
+  "type": "Method",
+  "quote": "It then replays later runs against the frozen threshold with a two-consecutive-breach paging rule",
+  "id": "replay",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+  "kind": "source-note",
+  "surface": "held-out runs",
+  "type": "Concept",
+  "quote": "Calibrate once, then replay frozen thresholds on held-out runs",
+  "id": "held-out-runs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+  "kind": "source-note",
+  "surface": "consecutive-run rule",
+  "type": "Method",
+  "quote": "missing scheduled runs interrupt the consecutive-run rule and trigger a separate freshness signal",
+  "id": "consecutive-run-rule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+  "kind": "source-note",
+  "surface": "detection delay",
+  "type": "Metric",
+  "quote": "reporting false alerts and detection delay from the replay rather than trusting the calibration tail's implied rate",
+  "id": "detection-delay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+  "kind": "source-note",
+  "surface": "false alerts",
+  "type": "Metric",
+  "quote": "reporting false alerts and detection delay from the replay rather than trusting the calibration tail's implied rate",
+  "id": "false-alerts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+  "kind": "source-note",
+  "surface": "freshness signal",
+  "type": "Concept",
+  "quote": "missing scheduled runs interrupt the consecutive-run rule and trigger a separate freshness signal",
+  "id": "freshness-signal",
   "how": "alias"
  },
  {

@@ -10861,7 +10861,8 @@
    "name": "alert thresholds",
    "type": "Concept",
    "aliases": [
-    "threshold alerts"
+    "threshold alerts",
+    "alert threshold"
    ],
    "status": "auto"
   },
@@ -66045,6 +66046,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "calibrated-drift-alert": {
+   "name": "calibrated drift alert",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-threshold": {
+   "name": "frozen threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "consecutive-breaches": {
+   "name": "consecutive breaches",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "freshness-signal": {
+   "name": "freshness signal",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "missing-scheduled-runs": {
+   "name": "missing scheduled runs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baseline-replay": {
+   "name": "baseline replay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-schedule": {
+   "name": "frozen schedule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "practical-drop-floor": {
+   "name": "practical-drop floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "breaches-per-eligible-run": {
+   "name": "breaches per eligible run",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "oneuptime-post": {
+   "name": "OneUptime post",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "response-replay": {
+   "name": "response replay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lower-tail-percentile": {
+   "name": "lower-tail percentile",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-runs": {
+   "name": "held-out runs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "consecutive-run-rule": {
+   "name": "consecutive-run rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detection-delay": {
+   "name": "detection delay",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-alerts": {
+   "name": "false alerts",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -102430,6 +102527,76 @@
    "string": 0.839,
    "cosine": 0.833,
    "note": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen threshold",
+   "b": "fresh threshold",
+   "b_id": "fresh-threshold",
+   "string": 0.839,
+   "cosine": 0.809,
+   "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "freshness signal",
+   "b": "freshness rails",
+   "b_id": "freshness-rails",
+   "string": 0.8,
+   "cosine": 0.807,
+   "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "baseline replay",
+   "b": "baseline delta",
+   "b_id": "baseline-delta",
+   "string": 0.828,
+   "cosine": 0.756,
+   "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen schedule",
+   "b": "frozen rule",
+   "b_id": "frozen-rule",
+   "string": 0.769,
+   "cosine": 0.806,
+   "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out runs",
+   "b": "holdout runs",
+   "b_id": "holdout-runs",
+   "string": 0.87,
+   "cosine": 0.919,
+   "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "detection delay",
+   "b": "detection AP",
+   "b_id": "detection-ap",
+   "string": 0.815,
+   "cosine": 0.766,
+   "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "false alerts",
+   "b": "false alarms",
+   "b_id": "false-alarms",
+   "string": 0.818,
+   "cosine": 0.886,
+   "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

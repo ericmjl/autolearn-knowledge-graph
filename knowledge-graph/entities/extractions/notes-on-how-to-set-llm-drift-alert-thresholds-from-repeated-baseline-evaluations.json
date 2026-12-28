@@ -1,0 +1,158 @@
+{
+ "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7a576117f65ddfef",
+ "extracted_at": "2026-12-28T08:12:38-05:00",
+ "prompt_tokens": 1935,
+ "completion_tokens": 7697,
+ "reasoning_tokens": 6554,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 207.7,
+ "completion_tokens_all": 7697,
+ "entities": [
+  {
+   "name": "OneUptime post",
+   "type": "Paper",
+   "quote": "The OneUptime post argues that a single baseline run cannot decide whether a scheduled eval dropping from 90% to 87% passing is a regression or ordinary variation"
+  },
+  {
+   "name": "LangSmith",
+   "type": "Tool",
+   "quote": "LangSmith reruns both the target and evaluators while its test cache can reuse identical API results"
+  },
+  {
+   "name": "response replay",
+   "type": "Method",
+   "quote": "Response replay manufactures stability; LangSmith reruns both the target and evaluators while its test cache can reuse identical API results"
+  },
+  {
+   "name": "alert threshold",
+   "type": "Concept",
+   "quote": "The alert threshold is the min of a lower-tail percentile and a practical-drop floor"
+  },
+  {
+   "name": "lower-tail percentile",
+   "type": "Metric",
+   "quote": "The alert threshold is the min of a lower-tail percentile and a practical-drop floor"
+  },
+  {
+   "name": "practical-drop floor",
+   "type": "Concept",
+   "quote": "The alert threshold is the min of a lower-tail percentile and a practical-drop floor"
+  },
+  {
+   "name": "replay",
+   "type": "Method",
+   "quote": "It then replays later runs against the frozen threshold with a two-consecutive-breach paging rule"
+  },
+  {
+   "name": "held-out runs",
+   "type": "Concept",
+   "quote": "Calibrate once, then replay frozen thresholds on held-out runs"
+  },
+  {
+   "name": "consecutive-run rule",
+   "type": "Method",
+   "quote": "missing scheduled runs interrupt the consecutive-run rule and trigger a separate freshness signal"
+  },
+  {
+   "name": "detection delay",
+   "type": "Metric",
+   "quote": "reporting false alerts and detection delay from the replay rather than trusting the calibration tail's implied rate"
+  },
+  {
+   "name": "false alerts",
+   "type": "Metric",
+   "quote": "reporting false alerts and detection delay from the replay rather than trusting the calibration tail's implied rate"
+  },
+  {
+   "name": "freshness signal",
+   "type": "Concept",
+   "quote": "missing scheduled runs interrupt the consecutive-run rule and trigger a separate freshness signal"
+  }
+ ],
+ "relations": [
+  {
+   "source": "alert threshold",
+   "relation": "uses",
+   "target": "practical-drop floor",
+   "quote": "The alert threshold is the min of a lower-tail percentile and a practical-drop floor",
+   "verifier": "supported",
+   "verifier_reason": "Threshold is defined as min of lower-tail percentile and floor.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "replay",
+   "relation": "uses",
+   "target": "held-out runs",
+   "quote": "Calibrate once, then replay frozen thresholds on held-out runs",
+   "verifier": "supported",
+   "verifier_reason": "Replay is applied on held-out runs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "response replay",
+   "relation": "contrasts_with",
+   "target": "LangSmith",
+   "quote": "Response replay manufactures stability; LangSmith reruns both the target and evaluators while its test cache can reuse identical API results",
+   "verifier": "supported",
+   "verifier_reason": "Response replay and LangSmith are set against each other."
+  },
+  {
+   "source": "freshness signal",
+   "relation": "depends_on",
+   "target": "consecutive-run rule",
+   "quote": "missing scheduled runs interrupt the consecutive-run rule and trigger a separate freshness signal",
+   "verifier": "supported",
+   "verifier_reason": "Freshness signal is triggered by consecutive-run rule interruption."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "alert threshold",
+   "relation": "uses",
+   "target": "lower-tail percentile",
+   "quote": "The alert threshold is the min of a lower-tail percentile and a practical-drop floor",
+   "verifier": "supported",
+   "verifier_reason": "Threshold is defined as min of lower-tail percentile and floor.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "replay",
+   "relation": "measured_by",
+   "target": "detection delay",
+   "quote": "reporting false alerts and detection delay from the replay rather than trusting the calibration tail's implied rate",
+   "verifier": "co_mention",
+   "verifier_reason": "Replay reports detection delay; not measured by it."
+  },
+  {
+   "source": "replay",
+   "relation": "measured_by",
+   "target": "false alerts",
+   "quote": "reporting false alerts and detection delay from the replay rather than trusting the calibration tail's implied rate",
+   "verifier": "co_mention",
+   "verifier_reason": "Replay reports false alerts; not measured by them."
+  },
+  {
+   "source": "OneUptime post",
+   "relation": "uses",
+   "target": "replay",
+   "quote": "The OneUptime post argues that a single baseline run cannot decide whether a scheduled eval dropping from 90% to 87% passing is a regression or ordinary variation; the monitor needs repeated complete whole-run scores to learn the distribution, and it needs a calibrated threshold with a replay check before it pages.",
+   "verifier": "co_mention",
+   "verifier_reason": "Post argues for a replay check; does not itself use replay."
+  }
+ ]
+}
