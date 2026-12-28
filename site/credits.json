@@ -48,6 +48,13 @@
   "publication": "Stackoverflow",
   "date": "2026-10-08"
  },
+ "a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems": {
+  "title": "A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems",
+  "url": "https://www.alphaxiv.org/abs/2610.28811",
+  "authors": "Wendy Zheng, Liang Wu, Yinhan He, Mayank Darbari, Jundong Li, Liangjie Hong",
+  "publication": "Alphaxiv",
+  "date": "2026-10-20"
+ },
  "a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control": {
   "title": "A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control",
   "url": "https://arxiv.org/html/2610.03458",
