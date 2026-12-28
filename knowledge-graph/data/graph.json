@@ -47355,6 +47355,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing.md"
+    },
+    {
+      "id": "raw-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+      "type": "RawArticle",
+      "label": "How to Set LLM Drift Alert Thresholds from Repeated Baseline Evaluations",
+      "title": "How to Set LLM Drift Alert Thresholds from Repeated Baseline Evaluations",
+      "url": "https://oneuptime.com/blog/post/2026-11-17-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations/view",
+      "hash_sha256": "960b71cd8a364559",
+      "fetched_at": "2026-12-28T13:01:30Z",
+      "fetch_status": "ok",
+      "domain": "oneuptime.com",
+      "path": "raw/how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations.md",
+      "created_at": "2026-12-28T13:08:30Z"
+    },
+    {
+      "id": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+      "type": "SourceNote",
+      "label": "Notes on: How to Set LLM Drift Alert Thresholds from Repeated Baseline Evaluations",
+      "title": "Notes on: How to Set LLM Drift Alert Thresholds from Repeated Baseline Evaluations",
+      "raw": "how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+      "url": "https://oneuptime.com/blog/post/2026-11-17-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations/view",
+      "created_at": "2026-12-28T13:02:01Z",
+      "updated_at": "2026-12-28T13:02:01Z",
+      "path": "source-notes/notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations.md"
+    },
+    {
+      "id": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+      "type": "EvergreenNote",
+      "label": "A calibrated baseline threshold survives replay before it pages",
+      "title": "A calibrated baseline threshold survives replay before it pages",
+      "slug": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+      "inputs": [
+        "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+        "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see"
+      ],
+      "provenance_urls": [
+        "https://oneuptime.com/blog/post/2026-11-17-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations/view",
+        "https://www.rightshold.com/answers/how-to-detect-silent-model-drift-between-ai-runs-with-recorded-baselines",
+        "https://arize.com/glossary/evaluation-drift/",
+        "https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-28T13:07:14Z",
+      "updated_at": "2026-12-28T13:07:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-calibrated-baseline-threshold-survives-replay-before-it-pages.md"
     }
   ],
   "edges": [
@@ -72400,6 +72452,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
+      "target": "code-review",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -74273,6 +74332,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies",
       "target": "raw-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+      "target": "raw-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations"
     },
     {
       "type": "SUMMARIZES",
@@ -76688,6 +76752,16 @@
       "type": "SYNTHESIZES",
       "source": "a-cache-breakpoint-at-the-system-prompt-boundary-holds-the-system-prompt-across-compaction",
       "target": "cache-continuity-not-the-trigger-decides-compaction-payoff"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+      "target": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
+      "target": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see"
     },
     {
       "type": "SYNTHESIZES",
@@ -87411,13 +87485,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
-      "target": "code-review",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
