@@ -1735,6 +1735,13 @@
   "publication": "TuringPulse",
   "date": "2026-01-31"
  },
+ "drift-detection-in-production": {
+  "title": "Drift Detection in Production",
+  "url": "https://llmbook.icsgen-ai.org/part-9-llm-evaluation-observability/module-44-online-eval-observability/section-44.5.html",
+  "authors": "",
+  "publication": "llmbook.icsgen-ai.org",
+  "date": "2019-01-01"
+ },
  "drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted": {
   "title": "Drift detection is the production eval — offline suites only catch what you predicted",
   "url": "https://madhavrao.in/garden/drift-is-the-production-eval.html",
