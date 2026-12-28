@@ -1,0 +1,132 @@
+{
+ "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "90a1e6ae56b2e356",
+ "extracted_at": "2026-12-28T06:07:43-05:00",
+ "prompt_tokens": 1565,
+ "completion_tokens": 3713,
+ "reasoning_tokens": 2822,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 94.7,
+ "completion_tokens_all": 3713,
+ "entities": [
+  {
+   "name": "registry",
+   "type": "Tool",
+   "quote": "The registry is the runtime counterpart: a governed catalog of discovery metadata, version history, and provenance that the gateway queries on every request"
+  },
+  {
+   "name": "gateway",
+   "type": "Tool",
+   "quote": "A gateway wired to it refuses to route to unregistered servers"
+  },
+  {
+   "name": "static catalog",
+   "type": "Concept",
+   "quote": "A static catalog behind a policy gate ages out the moment servers appear on their own."
+  },
+  {
+   "name": "trifecta",
+   "type": "Concept",
+   "quote": "the stage discipline of no stage holding all three trifecta factors only holds as long as the catalog stays current"
+  },
+  {
+   "name": "vetting",
+   "type": "Concept",
+   "quote": "Vetting is tracked as a structured field (unreviewed, approved, conditionally-approved, rejected) with reviewer and conditions"
+  },
+  {
+   "name": "versioning",
+   "type": "Concept",
+   "quote": "Versioning is the second axis. Breaking schema changes increment the major version"
+  },
+  {
+   "name": "policy refresh",
+   "type": "Method",
+   "quote": "the gateway picks up the change on the next policy refresh and the server goes unreachable for the agent"
+  },
+  {
+   "name": "audit trail",
+   "type": "Concept",
+   "quote": "so the registry becomes the audit trail a static catalog never was"
+  },
+  {
+   "name": "policy gate",
+   "type": "Concept",
+   "quote": "A static catalog behind a policy gate ages out the moment servers appear on their own."
+  },
+  {
+   "name": "federation",
+   "type": "Concept",
+   "quote": "adding federation or team-scoped registries only when the single catalog becomes a real bottleneck"
+  }
+ ],
+ "relations": [
+  {
+   "source": "gateway",
+   "relation": "uses",
+   "target": "registry",
+   "quote": "The registry is the runtime counterpart: a governed catalog of discovery metadata, version history, and provenance that the gateway queries on every request",
+   "verifier": "supported",
+   "verifier_reason": "Gateway queries the registry on every request.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "registry",
+   "relation": "contrasts_with",
+   "target": "static catalog",
+   "quote": "A static catalog behind a policy gate ages out the moment servers appear on their own. The registry is the runtime counterpart",
+   "verifier": "supported",
+   "verifier_reason": "Static catalog and registry are set as counterparts/alternatives."
+  },
+  {
+   "source": "registry",
+   "relation": "uses",
+   "target": "vetting",
+   "quote": "Vetting is tracked as a structured field (unreviewed, approved, conditionally-approved, rejected) with reviewer and conditions, so the registry becomes the audit trail a static catalog never was.",
+   "verifier": "supported",
+   "verifier_reason": "Vetting is tracked as a structured field in the registry.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "registry",
+   "relation": "uses",
+   "target": "versioning",
+   "quote": "Versioning is the second axis. Breaking schema changes increment the major version, and the registry is the enforcement point",
+   "verifier": "supported",
+   "verifier_reason": "Registry is the enforcement point for versioning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "gateway",
+   "relation": "depends_on",
+   "target": "policy refresh",
+   "quote": "the gateway picks up the change on the next policy refresh and the server goes unreachable for the agent",
+   "verifier": "supported",
+   "verifier_reason": "Gateway picks up changes on the next policy refresh."
+  },
+  {
+   "source": "trifecta",
+   "relation": "depends_on",
+   "target": "registry",
+   "quote": "the stage discipline of no stage holding all three trifecta factors only holds as long as the catalog stays current; the registry is the mechanism that keeps it current",
+   "verifier": "supported",
+   "verifier_reason": "Trifecta discipline holds only while registry keeps catalog current."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

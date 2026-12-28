@@ -4599,6 +4599,96 @@
   "how": "alias"
  },
  {
+  "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+  "kind": "evergreen",
+  "surface": "registry",
+  "type": "Tool",
+  "quote": "The registry is the runtime counterpart: a governed catalog of discovery metadata, version history, and provenance that the gateway queries on every request",
+  "id": "registry",
+  "how": "alias"
+ },
+ {
+  "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+  "kind": "evergreen",
+  "surface": "gateway",
+  "type": "Tool",
+  "quote": "A gateway wired to it refuses to route to unregistered servers",
+  "id": "gateway",
+  "how": "alias"
+ },
+ {
+  "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+  "kind": "evergreen",
+  "surface": "static catalog",
+  "type": "Concept",
+  "quote": "A static catalog behind a policy gate ages out the moment servers appear on their own.",
+  "id": "static-catalog",
+  "how": "new"
+ },
+ {
+  "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+  "kind": "evergreen",
+  "surface": "trifecta",
+  "type": "Concept",
+  "quote": "the stage discipline of no stage holding all three trifecta factors only holds as long as the catalog stays current",
+  "id": "trifecta",
+  "how": "alias"
+ },
+ {
+  "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+  "kind": "evergreen",
+  "surface": "vetting",
+  "type": "Concept",
+  "quote": "Vetting is tracked as a structured field (unreviewed, approved, conditionally-approved, rejected) with reviewer and conditions",
+  "id": "vetting",
+  "how": "new"
+ },
+ {
+  "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+  "kind": "evergreen",
+  "surface": "versioning",
+  "type": "Concept",
+  "quote": "Versioning is the second axis. Breaking schema changes increment the major version",
+  "id": "versioning",
+  "how": "alias"
+ },
+ {
+  "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+  "kind": "evergreen",
+  "surface": "policy refresh",
+  "type": "Method",
+  "quote": "the gateway picks up the change on the next policy refresh and the server goes unreachable for the agent",
+  "id": "policy-refresh",
+  "how": "new"
+ },
+ {
+  "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+  "kind": "evergreen",
+  "surface": "audit trail",
+  "type": "Concept",
+  "quote": "so the registry becomes the audit trail a static catalog never was",
+  "id": "audit-trail-agent",
+  "how": "alias"
+ },
+ {
+  "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+  "kind": "evergreen",
+  "surface": "policy gate",
+  "type": "Concept",
+  "quote": "A static catalog behind a policy gate ages out the moment servers appear on their own.",
+  "id": "policy-gate",
+  "how": "new"
+ },
+ {
+  "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+  "kind": "evergreen",
+  "surface": "federation",
+  "type": "Concept",
+  "quote": "adding federation or team-scoped registries only when the single catalog becomes a real bottleneck",
+  "id": "federation",
+  "how": "new"
+ },
+ {
   "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
   "kind": "evergreen",
   "surface": "regression gate",
@@ -71637,7 +71727,7 @@
   "type": "Concept",
   "quote": "Performance drift: reduce context size.",
   "id": "performance-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-in-production",
@@ -71646,7 +71736,7 @@
   "type": "Concept",
   "quote": "Cost drift: quarterly prompt audit.",
   "id": "cost-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-in-production",
@@ -71655,7 +71745,7 @@
   "type": "Method",
   "quote": "Rolling eval samples (50-200 production interactions daily scored by an LLM-as-judge)",
   "id": "rolling-eval-samples",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-in-production",
@@ -71673,7 +71763,7 @@
   "type": "Method",
   "quote": "output-distribution monitoring (average length, refusal rate, format-conformance, top-N phrases; shifts beyond 2 standard deviations flag model drift)",
   "id": "output-distribution-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-in-production",
@@ -71682,7 +71772,7 @@
   "type": "Method",
   "quote": "pinned-vs-current shadow comparison (5-10% of traffic through both versions, diff scored daily)",
   "id": "pinned-vs-current-shadow-comparison",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-in-production",
@@ -97945,6 +98035,96 @@
   "quote": "Context discipline runs as a workflow, not a one-time fix.",
   "id": "workflow-discipline",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+  "kind": "source-note",
+  "surface": "registry",
+  "type": "Concept",
+  "quote": "A registry is a governed catalog of discovery metadata, version history, and provenance signals.",
+  "id": "registry",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+  "kind": "source-note",
+  "surface": "informal discovery",
+  "type": "Concept",
+  "quote": "informal discovery (ad-hoc Slack links, GitHub repo READMEs, hard-coded URLs) silently connects agents to outdated, unvetted, or malicious endpoints.",
+  "id": "informal-discovery",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+  "kind": "source-note",
+  "surface": "semantic versioning",
+  "type": "Concept",
+  "quote": "The registry must enforce semantic versioning.",
+  "id": "semantic-versioning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+  "kind": "source-note",
+  "surface": "registry-aware gateway",
+  "type": "Tool",
+  "quote": "The value comes from a registry-aware gateway that refuses to route to unregistered servers, rejects deprecated versions, blocks failed-signature servers, and picks up registry-state changes on the next policy refresh without touching agent configuration; long refresh intervals leave a suspended server reachable for minutes or hours.",
+  "id": "registry-aware-gateway",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+  "kind": "source-note",
+  "surface": "immutable version pinning",
+  "type": "Concept",
+  "quote": "Immutable version pinning is needed for meaningful audit logs.",
+  "id": "immutable-version-pinning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+  "kind": "source-note",
+  "surface": "audit logs",
+  "type": "Concept",
+  "quote": "audit logs recording tool calls are only meaningful if the exact server version that handled each call is known and retrievable.",
+  "id": "audit-log",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+  "kind": "source-note",
+  "surface": "private registries",
+  "type": "Concept",
+  "quote": "Private registries are the authoritative source for production agents; federation and team-scoped registries should be added only when the single catalog becomes a bottleneck; public registries are useful as discovery but unsuitable as the sole trust anchor.",
+  "id": "private-registries",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+  "kind": "source-note",
+  "surface": "public registries",
+  "type": "Concept",
+  "quote": "public registries are useful as discovery but unsuitable as the sole trust anchor.",
+  "id": "public-registries",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+  "kind": "source-note",
+  "surface": "three discovery layers",
+  "type": "Concept",
+  "quote": "A registry exposes three discovery layers.",
+  "id": "three-discovery-layers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+  "kind": "source-note",
+  "surface": "re-review",
+  "type": "Concept",
+  "quote": "Re-review should be triggered by new major versions and at least annual cadence.",
+  "id": "re-review",
+  "how": "new"
  },
  {
   "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
@@ -149046,7 +149226,7 @@
   "type": "Concept",
   "quote": "output-distribution stats (average length, refusal rate, format-conformance, top-N phrases) that shift beyond two standard deviations",
   "id": "output-distribution-stats",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
@@ -149064,7 +149244,7 @@
   "type": "Concept",
   "quote": "the golden-set re-anchor still follows",
   "id": "golden-set-re-anchor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
@@ -149091,7 +149271,7 @@
   "type": "Concept",
   "quote": "The silent provider update is the motivating case",
   "id": "silent-provider-update",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
@@ -149100,7 +149280,7 @@
   "type": "Concept",
   "quote": "a static eval suite still scored 91%",
   "id": "static-eval-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
@@ -149127,7 +149307,7 @@
   "type": "Metric",
   "quote": "per-task call counts, not per-call cost",
   "id": "per-task-call-counts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rollout-model-diversity-beats-deeper-search-in-one-tree",

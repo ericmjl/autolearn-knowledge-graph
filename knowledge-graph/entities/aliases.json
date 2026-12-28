@@ -45065,7 +45065,9 @@
   "audit-trail-agent": {
    "name": "Audit Trail Agent",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "audit trail"
+   ],
    "status": "auto"
   },
   "rule-based-pipeline": {
@@ -65775,7 +65777,9 @@
   "audit-log": {
    "name": "audit log",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "audit logs"
+   ],
    "status": "auto"
   },
   "authority": {
@@ -65901,6 +65905,78 @@
   "per-task-call-counts": {
    "name": "per-task call counts",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-catalog": {
+   "name": "static catalog",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vetting": {
+   "name": "vetting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "policy-refresh": {
+   "name": "policy refresh",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "policy-gate": {
+   "name": "policy gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "federation": {
+   "name": "federation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "informal-discovery": {
+   "name": "informal discovery",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-versioning": {
+   "name": "semantic versioning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "registry-aware-gateway": {
+   "name": "registry-aware gateway",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "immutable-version-pinning": {
+   "name": "immutable version pinning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "public-registries": {
+   "name": "public registries",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-discovery-layers": {
+   "name": "three discovery layers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-review": {
+   "name": "re-review",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -102148,6 +102224,96 @@
    "string": 0.895,
    "cosine": 0.831,
    "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "static catalog",
+   "b": "Static CoT",
+   "b_id": "static-cot",
+   "string": 0.75,
+   "cosine": 0.76,
+   "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "vetting",
+   "b": "overfitting",
+   "b_id": "overfitting",
+   "string": 0.778,
+   "cosine": 0.611,
+   "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "policy refresh",
+   "b": "monthly refresh",
+   "b_id": "monthly-refresh",
+   "string": 0.759,
+   "cosine": 0.752,
+   "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "policy gate",
+   "b": "policy tokens",
+   "b_id": "policy-tokens",
+   "string": 0.783,
+   "cosine": 0.774,
+   "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "federation",
+   "b": "re-derivation",
+   "b_id": "re-derivation",
+   "string": 0.783,
+   "cosine": 0.633,
+   "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic versioning",
+   "b": "bench versioning",
+   "b_id": "bench-versioning",
+   "string": 0.8,
+   "cosine": 0.77,
+   "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "immutable version pinning",
+   "b": "immutable version",
+   "b_id": "immutable-version",
+   "string": 0.81,
+   "cosine": 0.86,
+   "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "three discovery layers",
+   "b": "three trigger layers",
+   "b_id": "three-trigger-layers",
+   "string": 0.75,
+   "cosine": 0.802,
+   "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-review",
+   "b": "trace review",
+   "b_id": "trace-review",
+   "string": 0.857,
+   "cosine": 0.78,
+   "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

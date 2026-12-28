@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0b5e8160fb055bc8",
+ "extracted_at": "2026-12-28T06:07:52-05:00",
+ "prompt_tokens": 1662,
+ "completion_tokens": 4810,
+ "reasoning_tokens": 3726,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 103.7,
+ "completion_tokens_all": 4810,
+ "entities": [
+  {
+   "name": "registry",
+   "type": "Concept",
+   "quote": "A registry is a governed catalog of discovery metadata, version history, and provenance signals."
+  },
+  {
+   "name": "informal discovery",
+   "type": "Concept",
+   "quote": "informal discovery (ad-hoc Slack links, GitHub repo READMEs, hard-coded URLs) silently connects agents to outdated, unvetted, or malicious endpoints."
+  },
+  {
+   "name": "semantic versioning",
+   "type": "Concept",
+   "quote": "The registry must enforce semantic versioning."
+  },
+  {
+   "name": "registry-aware gateway",
+   "type": "Tool",
+   "quote": "The value comes from a registry-aware gateway that refuses to route to unregistered servers, rejects deprecated versions, blocks failed-signature servers, and picks up registry-state changes on the next policy refresh without touching agent configuration; long refresh intervals leave a suspended server reachable for minutes or hours."
+  },
+  {
+   "name": "immutable version pinning",
+   "type": "Concept",
+   "quote": "Immutable version pinning is needed for meaningful audit logs."
+  },
+  {
+   "name": "audit logs",
+   "type": "Concept",
+   "quote": "audit logs recording tool calls are only meaningful if the exact server version that handled each call is known and retrievable."
+  },
+  {
+   "name": "private registries",
+   "type": "Concept",
+   "quote": "Private registries are the authoritative source for production agents; federation and team-scoped registries should be added only when the single catalog becomes a bottleneck; public registries are useful as discovery but unsuitable as the sole trust anchor."
+  },
+  {
+   "name": "public registries",
+   "type": "Concept",
+   "quote": "public registries are useful as discovery but unsuitable as the sole trust anchor."
+  },
+  {
+   "name": "three discovery layers",
+   "type": "Concept",
+   "quote": "A registry exposes three discovery layers."
+  },
+  {
+   "name": "re-review",
+   "type": "Concept",
+   "quote": "Re-review should be triggered by new major versions and at least annual cadence."
+  }
+ ],
+ "relations": [
+  {
+   "source": "registry",
+   "relation": "improves_on",
+   "target": "informal discovery",
+   "quote": "A registry is a governed catalog of discovery metadata, version history, and provenance signals. It is the fix for informal discovery where someone Slacks a colleague, a README points to a GitHub repo, or a developer hard-codes a URL; informal discovery fails at twenty servers and fails silently.",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls the registry the fix for informal discovery."
+  },
+  {
+   "source": "registry",
+   "relation": "uses",
+   "target": "semantic versioning",
+   "quote": "The registry must enforce semantic versioning.",
+   "verifier": "supported",
+   "verifier_reason": "Registry must enforce semantic versioning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "registry",
+   "relation": "depends_on",
+   "target": "registry-aware gateway",
+   "quote": "A registry alone is not a control. The value comes from a registry-aware gateway that refuses to route to unregistered servers, rejects deprecated versions, blocks failed-signature servers, and picks up registry-state changes on the next policy refresh without touching agent configuration; long refresh intervals leave a suspended server reachable for minutes or hours.",
+   "verifier": "supported",
+   "verifier_reason": "Registry alone is not a control; value comes from gateway."
+  },
+  {
+   "source": "audit logs",
+   "relation": "depends_on",
+   "target": "immutable version pinning",
+   "quote": "Immutable version pinning is needed for meaningful audit logs.",
+   "verifier": "supported",
+   "verifier_reason": "Immutable version pinning is needed for meaningful audit logs."
+  },
+  {
+   "source": "private registries",
+   "relation": "contrasts_with",
+   "target": "public registries",
+   "quote": "Private registries are the authoritative source for production agents; federation and team-scoped registries should be added only when the single catalog becomes a bottleneck; public registries are useful as discovery but unsuitable as the sole trust anchor.",
+   "verifier": "supported",
+   "verifier_reason": "Private and public registries are contrasted for trust/use."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "registry",
+   "relation": "uses",
+   "target": "three discovery layers",
+   "quote": "A registry exposes three discovery layers.",
+   "verifier": "co_mention",
+   "verifier_reason": "Registry exposes three discovery layers; not clearly uses them."
+  },
+  {
+   "source": "registry",
+   "relation": "uses",
+   "target": "re-review",
+   "quote": "the registry should surface entries approaching review expiry so teams schedule re-review proactively.",
+   "verifier": "co_mention",
+   "verifier_reason": "Registry surfaces expiring entries so teams schedule re-review."
+  }
+ ]
+}

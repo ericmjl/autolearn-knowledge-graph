@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1167,
+ "completion_tokens": 1045,
+ "reasoning_tokens": 783,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.3,
+ "completion_tokens_all": 1045,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "registry",
+   "relation": "improves_on",
+   "target": "informal discovery",
+   "verdict": "supported",
+   "reason": "Quote calls the registry the fix for informal discovery."
+  },
+  {
+   "id": 1,
+   "source": "registry",
+   "relation": "uses",
+   "target": "semantic versioning",
+   "verdict": "supported",
+   "reason": "Registry must enforce semantic versioning."
+  },
+  {
+   "id": 2,
+   "source": "registry",
+   "relation": "depends_on",
+   "target": "registry-aware gateway",
+   "verdict": "supported",
+   "reason": "Registry alone is not a control; value comes from gateway."
+  },
+  {
+   "id": 3,
+   "source": "audit logs",
+   "relation": "depends_on",
+   "target": "immutable version pinning",
+   "verdict": "supported",
+   "reason": "Immutable version pinning is needed for meaningful audit logs."
+  },
+  {
+   "id": 4,
+   "source": "registry",
+   "relation": "uses",
+   "target": "three discovery layers",
+   "verdict": "co_mention",
+   "reason": "Registry exposes three discovery layers; not clearly uses them."
+  },
+  {
+   "id": 5,
+   "source": "private registries",
+   "relation": "contrasts_with",
+   "target": "public registries",
+   "verdict": "supported",
+   "reason": "Private and public registries are contrasted for trust/use."
+  },
+  {
+   "id": 6,
+   "source": "registry",
+   "relation": "uses",
+   "target": "re-review",
+   "verdict": "co_mention",
+   "reason": "Registry surfaces expiring entries so teams schedule re-review."
+  }
+ ]
+}

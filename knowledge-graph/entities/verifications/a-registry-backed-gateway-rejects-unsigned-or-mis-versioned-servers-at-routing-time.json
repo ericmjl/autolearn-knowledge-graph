@@ -1,0 +1,62 @@
+{
+ "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1078,
+ "completion_tokens": 824,
+ "reasoning_tokens": 602,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.1,
+ "completion_tokens_all": 824,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gateway",
+   "relation": "uses",
+   "target": "registry",
+   "verdict": "supported",
+   "reason": "Gateway queries the registry on every request."
+  },
+  {
+   "id": 1,
+   "source": "registry",
+   "relation": "contrasts_with",
+   "target": "static catalog",
+   "verdict": "supported",
+   "reason": "Static catalog and registry are set as counterparts/alternatives."
+  },
+  {
+   "id": 2,
+   "source": "registry",
+   "relation": "uses",
+   "target": "vetting",
+   "verdict": "supported",
+   "reason": "Vetting is tracked as a structured field in the registry."
+  },
+  {
+   "id": 3,
+   "source": "registry",
+   "relation": "uses",
+   "target": "versioning",
+   "verdict": "supported",
+   "reason": "Registry is the enforcement point for versioning."
+  },
+  {
+   "id": 4,
+   "source": "gateway",
+   "relation": "depends_on",
+   "target": "policy refresh",
+   "verdict": "supported",
+   "reason": "Gateway picks up changes on the next policy refresh."
+  },
+  {
+   "id": 5,
+   "source": "trifecta",
+   "relation": "depends_on",
+   "target": "registry",
+   "verdict": "supported",
+   "reason": "Trifecta discipline holds only while registry keeps catalog current."
+  }
+ ]
+}
