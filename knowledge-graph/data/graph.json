@@ -46842,6 +46842,72 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/activations-hold-the-failing-step-before-the-model-writes-it.md"
+    },
+    {
+      "id": "tool-set",
+      "type": "Concept",
+      "label": "Tool Set",
+      "created_at": "2026-12-28T04:06:51.377176Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "context-signals-outrank-context-size",
+        "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
+        "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+        "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows",
+        "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+        "notes-on-guide-dynamic-tool-discovery",
+        "notes-on-tool-search-openai-api",
+        "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
+      ]
+    },
+    {
+      "id": "raw-guide-dynamic-tool-discovery",
+      "type": "RawArticle",
+      "label": "Guide: Dynamic Tool Discovery",
+      "title": "Guide: Dynamic Tool Discovery",
+      "url": "https://docs.spring.io/spring-ai/reference/guides/dynamic-tool-search.html",
+      "hash_sha256": "9f2ba783a0b5bf5f",
+      "fetched_at": "2026-12-28T04:01:26Z",
+      "fetch_status": "ok",
+      "domain": "docs.spring.io",
+      "path": "raw/guide-dynamic-tool-discovery.md",
+      "created_at": "2026-12-28T04:06:51Z"
+    },
+    {
+      "id": "notes-on-guide-dynamic-tool-discovery",
+      "type": "SourceNote",
+      "label": "Notes on: Guide: Dynamic Tool Discovery",
+      "title": "Notes on: Guide: Dynamic Tool Discovery",
+      "raw": "guide-dynamic-tool-discovery",
+      "url": "https://docs.spring.io/spring-ai/reference/guides/dynamic-tool-search.html",
+      "created_at": "2026-12-28T04:01:44Z",
+      "updated_at": "2026-12-28T04:01:44Z",
+      "path": "source-notes/notes-on-guide-dynamic-tool-discovery.md"
+    },
+    {
+      "id": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+      "type": "EvergreenNote",
+      "label": "Discovery stays honest when the index rebuilds only on tool-set change",
+      "title": "Discovery stays honest when the index rebuilds only on tool-set change",
+      "slug": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+      "inputs": [
+        "notes-on-guide-dynamic-tool-discovery",
+        "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+      ],
+      "provenance_urls": [
+        "https://docs.spring.io/spring-ai/reference/guides/dynamic-tool-search.html",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "https://www.anthropic.com/research/advanced-tool-use",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-28T04:05:44Z",
+      "updated_at": "2026-12-28T04:05:44Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change.md"
     }
   ],
   "edges": [
@@ -71390,6 +71456,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "activations-hold-the-failing-step-before-the-model-writes-it",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "activations-hold-the-failing-step-before-the-model-writes-it",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -72993,6 +73080,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance",
       "target": "raw-guard-stabilizing-recursive-self-improvement-with-regret-guidance"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-guide-dynamic-tool-discovery",
+      "target": "raw-guide-dynamic-tool-discovery"
     },
     {
       "type": "SUMMARIZES",
@@ -79222,6 +79314,16 @@
       "type": "SYNTHESIZES",
       "source": "deterministic-vector-ids-and-cardinality-asserts-close-the-ingestion-side-dedup-hole",
       "target": "silent-ingestion-time-dedup-regressions-hide-inside-clean-retrieval-metrics"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+      "target": "notes-on-guide-dynamic-tool-discovery"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+      "target": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
     },
     {
       "type": "SYNTHESIZES",
@@ -86264,22 +86366,99 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
-      "target": "agentic-systems",
+      "source": "notes-on-guide-dynamic-tool-discovery",
+      "target": "tool-search",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "activations-hold-the-failing-step-before-the-model-writes-it",
-      "target": "routing",
+      "source": "notes-on-guide-dynamic-tool-discovery",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "activations-hold-the-failing-step-before-the-model-writes-it",
-      "target": "agent-runs",
+      "source": "notes-on-guide-dynamic-tool-discovery",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-guide-dynamic-tool-discovery",
+      "target": "tool-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-decide-whether-your-enterprise-ai-workflow-needs-an-agent-or-a-deterministic",
+      "target": "tool-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-search-openai-api",
+      "target": "tool-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-shared-ceiling-leaks-unless-each-sub-agent-thread-tracks-its-own-spend",
+      "target": "tool-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "context-signals-outrank-context-size",
+      "target": "tool-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+      "target": "tool-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+      "target": "tool-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows",
+      "target": "tool-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+      "target": "tool-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+      "target": "tool-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

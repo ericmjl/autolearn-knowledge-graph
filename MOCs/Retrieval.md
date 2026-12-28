@@ -160,6 +160,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[surface-text-routing-sends-each-two-hop-query-down-its-own-retrieval-route|Surface-text routing sends each two-hop query down its own retrieval route]]
 - [[a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the|A compiled wiki absorbs source changes by ingesting the new version and editing only the affected pages]]
 - [[exponential-linear-and-step-decay-each-fit-a-different-content-velocity|Exponential, linear, and step decay each fit a different content velocity]]
+- [[discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change|Discovery stays honest when the index rebuilds only on tool-set change]]
 
 ## See also
 
