@@ -118,6 +118,7 @@
 - [[notes-on-building-a-ci-gate-for-prompt-injection-regression|Building a CI Gate for Prompt Injection Regression]]
 - [[notes-on-prod-ready-probes-for-gemini|Prod-Ready Probes for Gemini]]
 - [[notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide|How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide]]
+- [[notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems|A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems]]
 
 ## Notes
 
@@ -194,6 +195,7 @@
 - [[adaptive-parallel-reasoning-hands-the-branch-and-join-decision-to-the-model|Adaptive parallel reasoning hands the branch-and-join decision to the model]]
 - [[prescriptive-claim-and-ownership-rules-fix-agent-double-completion|Prescriptive claim and ownership rules fix agent double-completion]]
 - [[one-sentence-personas-capture-the-gain-architectures-decide-coverage|One-sentence personas capture the gain; architectures decide coverage]]
+- [[activations-hold-the-failing-step-before-the-model-writes-it|Activations hold the failing step before the model writes it]]
 
 ## Open questions
 

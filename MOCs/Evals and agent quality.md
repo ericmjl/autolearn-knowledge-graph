@@ -393,6 +393,7 @@
 - [[notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation|CARE: Confounder-Aware Aggregation for Reliable LLM Evaluation]]
 - [[notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead|LLM Benchmarks vs Production Evals in 2026: Why Public Scores Mislead]]
 - [[notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful|Which Agent Actions Need a Human Approval Gate (And How to Keep the Gate Meaningful) | DataBackfill]]
+- [[notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems|A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems]]
 
 ## Notes
 
@@ -820,6 +821,7 @@
 - [[live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see|Live production evals score the rubric vector a frozen canary cannot see]]
 - [[per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval|Per-action risk tiers, not a global toggle, decide which writes need approval]]
 - [[universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal|Universal monitoring pages humans but evasion thins the pause signal]]
+- [[activations-hold-the-failing-step-before-the-model-writes-it|Activations hold the failing step before the model writes it]]
 
 ## Open questions
 

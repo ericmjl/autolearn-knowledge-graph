@@ -46794,6 +46794,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal.md"
+    },
+    {
+      "id": "raw-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+      "type": "RawArticle",
+      "label": "A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems",
+      "title": "A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems",
+      "url": "https://www.alphaxiv.org/abs/2610.28811",
+      "hash_sha256": "1b7920d28f66ead7",
+      "fetched_at": "2026-12-28T03:01:56Z",
+      "fetch_status": "ok",
+      "domain": "www.alphaxiv.org",
+      "path": "raw/a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems.md",
+      "created_at": "2026-12-28T03:09:09Z"
+    },
+    {
+      "id": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+      "type": "SourceNote",
+      "label": "Notes on: A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems",
+      "title": "Notes on: A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems",
+      "raw": "a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+      "url": "https://www.alphaxiv.org/abs/2610.28811",
+      "created_at": "2026-12-28T03:02:31Z",
+      "updated_at": "2026-12-28T03:02:31Z",
+      "path": "source-notes/notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems.md"
+    },
+    {
+      "id": "activations-hold-the-failing-step-before-the-model-writes-it",
+      "type": "EvergreenNote",
+      "label": "Activations hold the failing step before the model writes it",
+      "title": "Activations hold the failing step before the model writes it",
+      "slug": "activations-hold-the-failing-step-before-the-model-writes-it",
+      "inputs": [
+        "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+        "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause"
+      ],
+      "provenance_urls": [
+        "https://www.alphaxiv.org/abs/2610.28811",
+        "https://arxiv.org/html/2606.03467",
+        "https://arxiv.org/html/2604.22708v1",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-28T03:07:54Z",
+      "updated_at": "2026-12-28T03:07:54Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/activations-hold-the-failing-step-before-the-model-writes-it.md"
     }
   ],
   "edges": [
@@ -71307,6 +71355,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -71340,6 +71423,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened",
       "target": "raw-a-green-exit-code-is-not-evidence-that-the-work-happened"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+      "target": "raw-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems"
     },
     {
       "type": "SUMMARIZES",
@@ -76690,6 +76778,16 @@
       "target": "growing-capability-makes-proxy-rewards-less-reliable",
       "why": "Note A builds on Note B\u2019s claim that growing capability makes proxy rewards less reliable by adding an internal-probe mechanism and a new monitoring implication.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "activations-hold-the-failing-step-before-the-model-writes-it",
+      "target": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "activations-hold-the-failing-step-before-the-model-writes-it",
+      "target": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause"
     },
     {
       "type": "SYNTHESIZES",
@@ -86166,36 +86264,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
-      "target": "chain-of-thought",
+      "source": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+      "target": "agentic-systems",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
-      "target": "full-context",
+      "source": "activations-hold-the-failing-step-before-the-model-writes-it",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal",
-      "target": "tool-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal",
-      "target": "chain-of-thought",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal",
-      "target": "full-context",
+      "source": "activations-hold-the-failing-step-before-the-model-writes-it",
+      "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
