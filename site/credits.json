@@ -5564,6 +5564,13 @@
   "publication": "John Young",
   "date": "2026-06-22"
  },
+ "which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful": {
+  "title": "Which Agent Actions Need a Human Approval Gate (And How to Keep the Gate Meaningful) | DataBackfill",
+  "url": "https://databackfill.com/blog/which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gat",
+  "authors": "DataBackfill Team",
+  "publication": "DataBackfill",
+  "date": "2026-10-30"
+ },
  "which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi": {
   "title": "Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems",
   "url": "https://arxiv.org/abs/2505.00212",
