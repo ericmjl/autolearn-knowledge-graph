@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e9c56fe1c766c87f",
+ "extracted_at": "2026-12-28T01:09:42-05:00",
+ "prompt_tokens": 1775,
+ "completion_tokens": 5202,
+ "reasoning_tokens": 4415,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 95.2,
+ "completion_tokens_all": 5202,
+ "entities": [
+  {
+   "name": "Semantic Gap",
+   "type": "Concept",
+   "quote": "Notes on: The Semantic Gap in Data Quality: Why Your Monitoring is Lying to You"
+  },
+  {
+   "name": "Structure-only monitoring",
+   "type": "Concept",
+   "quote": "Structure-only monitoring misses semantically wrong data."
+  },
+  {
+   "name": "push-down architecture",
+   "type": "Method",
+   "quote": "The fix the author proposes is a push-down architecture: platform-native compute for structural checks plus LLM-based semantic validation"
+  },
+  {
+   "name": "LLM-based semantic validation",
+   "type": "Method",
+   "quote": "platform-native compute for structural checks plus LLM-based semantic validation"
+  },
+  {
+   "name": "multi-agent specialization",
+   "type": "Method",
+   "quote": "Multi-agent specialization beats single-model detection."
+  },
+  {
+   "name": "single-model detection",
+   "type": "Method",
+   "quote": "Multi-agent specialization beats single-model detection."
+  },
+  {
+   "name": "decision layer",
+   "type": "Method",
+   "quote": "Decision layer gates autonomy on confidence."
+  },
+  {
+   "name": "confidence",
+   "type": "Metric",
+   "quote": "explicit confidence thresholds (only flag anomalies over 70% confidence)"
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "88% precision on deprecated ICD-10 codes"
+  },
+  {
+   "name": "LLM validation",
+   "type": "Method",
+   "quote": "LLM validation needs determinism discipline."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM-based semantic validation",
+   "relation": "part_of",
+   "target": "push-down architecture",
+   "quote": "The fix the author proposes is a push-down architecture: platform-native compute for structural checks plus LLM-based semantic validation",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines push-down architecture as platform-native compute plus LLM-based semantic validation."
+  },
+  {
+   "source": "decision layer",
+   "relation": "part_of",
+   "target": "push-down architecture",
+   "quote": "The fix the author proposes is a push-down architecture: platform-native compute for structural checks plus LLM-based semantic validation, coordinated by specialized agents with a confidence-thresholded decision layer",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes the architecture coordinated by agents with a confidence-thresholded decision layer."
+  },
+  {
+   "source": "multi-agent specialization",
+   "relation": "improves_on",
+   "target": "single-model detection",
+   "quote": "Multi-agent specialization beats single-model detection.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states multi-agent specialization beats single-model detection."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "decision layer",
+   "relation": "uses",
+   "target": "confidence",
+   "quote": "Decision layer gates autonomy on confidence.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says decision layer gates autonomy on confidence.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "LLM validation",
+   "relation": "uses",
+   "target": "confidence",
+   "quote": "LLM validation needs determinism discipline. The prompt pattern uses low temperature (0.1), structured JSON output with schema, explicit confidence thresholds (only flag anomalies over 70% confidence), and fallback handling for parsing failures.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM validation prompt pattern uses explicit confidence thresholds.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

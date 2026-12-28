@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1043,
+ "completion_tokens": 791,
+ "reasoning_tokens": 581,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.0,
+ "completion_tokens_all": 791,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-based semantic validation",
+   "relation": "part_of",
+   "target": "push-down architecture",
+   "verdict": "supported",
+   "reason": "Quote defines push-down architecture as platform-native compute plus LLM-based semantic validation."
+  },
+  {
+   "id": 1,
+   "source": "decision layer",
+   "relation": "part_of",
+   "target": "push-down architecture",
+   "verdict": "supported",
+   "reason": "Quote describes the architecture coordinated by agents with a confidence-thresholded decision layer."
+  },
+  {
+   "id": 2,
+   "source": "multi-agent specialization",
+   "relation": "improves_on",
+   "target": "single-model detection",
+   "verdict": "supported",
+   "reason": "Quote explicitly states multi-agent specialization beats single-model detection."
+  },
+  {
+   "id": 3,
+   "source": "decision layer",
+   "relation": "uses",
+   "target": "confidence",
+   "verdict": "supported",
+   "reason": "Quote says decision layer gates autonomy on confidence."
+  },
+  {
+   "id": 4,
+   "source": "LLM validation",
+   "relation": "uses",
+   "target": "confidence",
+   "verdict": "supported",
+   "reason": "Quote says LLM validation prompt pattern uses explicit confidence thresholds."
+  }
+ ]
+}

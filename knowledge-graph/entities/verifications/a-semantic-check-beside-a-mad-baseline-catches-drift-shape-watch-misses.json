@@ -1,0 +1,62 @@
+{
+ "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1044,
+ "completion_tokens": 756,
+ "reasoning_tokens": 534,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.5,
+ "completion_tokens_all": 756,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "semantic check",
+   "relation": "contrasts_with",
+   "target": "MAD baseline",
+   "verdict": "supported",
+   "reason": "Quote sets semantic check beside MAD baseline as closing its meaning gap."
+  },
+  {
+   "id": 1,
+   "source": "semantic check",
+   "relation": "depends_on",
+   "target": "MAD baseline",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned, but no dependency is asserted."
+  },
+  {
+   "id": 2,
+   "source": "semantic check",
+   "relation": "improves_on",
+   "target": "shape-watch",
+   "verdict": "supported",
+   "reason": "Semantic check catches drift that shape-watch misses."
+  },
+  {
+   "id": 3,
+   "source": "shadow-only",
+   "relation": "evaluated_on",
+   "target": "production incidents",
+   "verdict": "supported",
+   "reason": "Shadow-only rollout measures accuracy against production incidents."
+  },
+  {
+   "id": 4,
+   "source": "shadow-only",
+   "relation": "measured_by",
+   "target": "detection accuracy",
+   "verdict": "supported",
+   "reason": "Rollout measures detection accuracy."
+  },
+  {
+   "id": 5,
+   "source": "healthcare referral pipeline",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "supported",
+   "reason": "Pipeline flagged codes at 88% precision."
+  }
+ ]
+}

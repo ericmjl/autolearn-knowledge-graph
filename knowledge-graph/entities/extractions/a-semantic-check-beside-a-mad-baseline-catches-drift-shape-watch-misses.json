@@ -1,0 +1,127 @@
+{
+ "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b37119a8f176378b",
+ "extracted_at": "2026-12-28T01:09:06-05:00",
+ "prompt_tokens": 1278,
+ "completion_tokens": 3494,
+ "reasoning_tokens": 2658,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 59.4,
+ "completion_tokens_all": 3494,
+ "entities": [
+  {
+   "name": "MAD baseline",
+   "type": "Concept",
+   "quote": "A MAD baseline watches the shape of an agent's output, duration and byte size, and cannot read meaning"
+  },
+  {
+   "name": "semantic check",
+   "type": "Method",
+   "quote": "a semantic check beside it closes the gap for structurally perfect rows that carry test data, dead references, or wrong dates"
+  },
+  {
+   "name": "shape-watch",
+   "type": "Concept",
+   "quote": "a confident run at the usual speed passes shape-watch anyway"
+  },
+  {
+   "name": "shadow-only",
+   "type": "Method",
+   "quote": "the rollout runs shadow-only first and measures detection accuracy against production incidents"
+  },
+  {
+   "name": "detection accuracy",
+   "type": "Metric",
+   "quote": "measures detection accuracy against production incidents"
+  },
+  {
+   "name": "production incidents",
+   "type": "Dataset",
+   "quote": "measures detection accuracy against production incidents"
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "flagged 12% deprecated ICD-10 codes at 88% precision"
+  },
+  {
+   "name": "healthcare referral pipeline",
+   "type": "Dataset",
+   "quote": "a healthcare referral pipeline that flagged 12% deprecated ICD-10 codes at 88% precision"
+  },
+  {
+   "name": "confidence threshold",
+   "type": "Concept",
+   "quote": "gate any automatic action on a confidence threshold rather than on the shape change alone"
+  },
+  {
+   "name": "financial news pipeline",
+   "type": "Dataset",
+   "quote": "a 50K-article/day financial news pipeline that caught 847 test rows in 4 seconds"
+  }
+ ],
+ "relations": [
+  {
+   "source": "semantic check",
+   "relation": "contrasts_with",
+   "target": "MAD baseline",
+   "quote": "A MAD baseline watches the shape of an agent's output, duration and byte size, and cannot read meaning; a semantic check beside it closes the gap",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets semantic check beside MAD baseline as closing its meaning gap."
+  },
+  {
+   "source": "semantic check",
+   "relation": "improves_on",
+   "target": "shape-watch",
+   "quote": "A semantic check beside a MAD baseline catches drift shape-watch misses",
+   "verifier": "supported",
+   "verifier_reason": "Semantic check catches drift that shape-watch misses."
+  },
+  {
+   "source": "shadow-only",
+   "relation": "evaluated_on",
+   "target": "production incidents",
+   "quote": "the rollout runs shadow-only first and measures detection accuracy against production incidents",
+   "verifier": "supported",
+   "verifier_reason": "Shadow-only rollout measures accuracy against production incidents."
+  },
+  {
+   "source": "shadow-only",
+   "relation": "measured_by",
+   "target": "detection accuracy",
+   "quote": "the rollout runs shadow-only first and measures detection accuracy against production incidents",
+   "verifier": "supported",
+   "verifier_reason": "Rollout measures detection accuracy."
+  },
+  {
+   "source": "healthcare referral pipeline",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "a healthcare referral pipeline that flagged 12% deprecated ICD-10 codes at 88% precision",
+   "verifier": "supported",
+   "verifier_reason": "Pipeline flagged codes at 88% precision."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "semantic check",
+   "relation": "depends_on",
+   "target": "MAD baseline",
+   "quote": "Keep the MAD baseline on every scheduled agent, add a semantic check over a sample of its output",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned, but no dependency is asserted."
+  }
+ ]
+}

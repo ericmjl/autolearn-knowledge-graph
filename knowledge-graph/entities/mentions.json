@@ -5229,6 +5229,96 @@
   "how": "alias"
  },
  {
+  "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+  "kind": "evergreen",
+  "surface": "MAD baseline",
+  "type": "Concept",
+  "quote": "A MAD baseline watches the shape of an agent's output, duration and byte size, and cannot read meaning",
+  "id": "mad-baseline",
+  "how": "new"
+ },
+ {
+  "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+  "kind": "evergreen",
+  "surface": "semantic check",
+  "type": "Method",
+  "quote": "a semantic check beside it closes the gap for structurally perfect rows that carry test data, dead references, or wrong dates",
+  "id": "semantic-checks",
+  "how": "alias"
+ },
+ {
+  "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+  "kind": "evergreen",
+  "surface": "shape-watch",
+  "type": "Concept",
+  "quote": "a confident run at the usual speed passes shape-watch anyway",
+  "id": "shape-watch",
+  "how": "new"
+ },
+ {
+  "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+  "kind": "evergreen",
+  "surface": "shadow-only",
+  "type": "Method",
+  "quote": "the rollout runs shadow-only first and measures detection accuracy against production incidents",
+  "id": "shadow-only",
+  "how": "new"
+ },
+ {
+  "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+  "kind": "evergreen",
+  "surface": "detection accuracy",
+  "type": "Metric",
+  "quote": "measures detection accuracy against production incidents",
+  "id": "detection-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+  "kind": "evergreen",
+  "surface": "production incidents",
+  "type": "Dataset",
+  "quote": "measures detection accuracy against production incidents",
+  "id": "production-incidents",
+  "how": "alias"
+ },
+ {
+  "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+  "kind": "evergreen",
+  "surface": "precision",
+  "type": "Metric",
+  "quote": "flagged 12% deprecated ICD-10 codes at 88% precision",
+  "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+  "kind": "evergreen",
+  "surface": "healthcare referral pipeline",
+  "type": "Dataset",
+  "quote": "a healthcare referral pipeline that flagged 12% deprecated ICD-10 codes at 88% precision",
+  "id": "healthcare-referral-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+  "kind": "evergreen",
+  "surface": "confidence threshold",
+  "type": "Concept",
+  "quote": "gate any automatic action on a confidence threshold rather than on the shape change alone",
+  "id": "confidence-threshold",
+  "how": "alias"
+ },
+ {
+  "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+  "kind": "evergreen",
+  "surface": "financial news pipeline",
+  "type": "Dataset",
+  "quote": "a 50K-article/day financial news pipeline that caught 847 test rows in 4 seconds",
+  "id": "financial-news-pipeline",
+  "how": "new"
+ },
+ {
   "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
   "kind": "evergreen",
   "surface": "semantic external check",
@@ -64275,7 +64365,7 @@
   "type": "Method",
   "quote": "Masking often matches or beats summarization on cost and quality.",
   "id": "masking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
@@ -64329,7 +64419,7 @@
   "type": "Tool",
   "quote": "on Qwen3-Coder 480B, hybrid masking-plus-summary cut cost 7% against masking alone and 11% against summarization alone",
   "id": "qwen3-coder-480b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
@@ -123874,6 +123964,96 @@
   "quote": "leaderboards should adopt harness-model pairs with tokens per solved task, average no-action turns, and the failure-category vector as first-class metrics alongside pass rate",
   "id": "harness-model-pair",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+  "kind": "source-note",
+  "surface": "Semantic Gap",
+  "type": "Concept",
+  "quote": "Notes on: The Semantic Gap in Data Quality: Why Your Monitoring is Lying to You",
+  "id": "semantic-gap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+  "kind": "source-note",
+  "surface": "Structure-only monitoring",
+  "type": "Concept",
+  "quote": "Structure-only monitoring misses semantically wrong data.",
+  "id": "structure-only-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+  "kind": "source-note",
+  "surface": "push-down architecture",
+  "type": "Method",
+  "quote": "The fix the author proposes is a push-down architecture: platform-native compute for structural checks plus LLM-based semantic validation",
+  "id": "push-down-architecture",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+  "kind": "source-note",
+  "surface": "LLM-based semantic validation",
+  "type": "Method",
+  "quote": "platform-native compute for structural checks plus LLM-based semantic validation",
+  "id": "llm-based-semantic-validation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+  "kind": "source-note",
+  "surface": "multi-agent specialization",
+  "type": "Method",
+  "quote": "Multi-agent specialization beats single-model detection.",
+  "id": "multi-agent-specialization",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+  "kind": "source-note",
+  "surface": "single-model detection",
+  "type": "Method",
+  "quote": "Multi-agent specialization beats single-model detection.",
+  "id": "single-model-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+  "kind": "source-note",
+  "surface": "decision layer",
+  "type": "Method",
+  "quote": "Decision layer gates autonomy on confidence.",
+  "id": "decision-layer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+  "kind": "source-note",
+  "surface": "confidence",
+  "type": "Metric",
+  "quote": "explicit confidence thresholds (only flag anomalies over 70% confidence)",
+  "id": "confidence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+  "kind": "source-note",
+  "surface": "precision",
+  "type": "Metric",
+  "quote": "88% precision on deprecated ICD-10 codes",
+  "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+  "kind": "source-note",
+  "surface": "LLM validation",
+  "type": "Method",
+  "quote": "LLM validation needs determinism discipline.",
+  "id": "llm-validation",
+  "how": "new"
  },
  {
   "note": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",

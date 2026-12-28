@@ -24025,7 +24025,9 @@
   "semantic-checks": {
    "name": "semantic checks",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "semantic check"
+   ],
    "status": "auto"
   },
   "citation-drift": {
@@ -65583,6 +65585,90 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "mad-baseline": {
+   "name": "MAD baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shape-watch": {
+   "name": "shape-watch",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shadow-only": {
+   "name": "shadow-only",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detection-accuracy": {
+   "name": "detection accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "healthcare-referral-pipeline": {
+   "name": "healthcare referral pipeline",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "financial-news-pipeline": {
+   "name": "financial news pipeline",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-gap": {
+   "name": "Semantic Gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structure-only-monitoring": {
+   "name": "Structure-only monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "push-down-architecture": {
+   "name": "push-down architecture",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-based-semantic-validation": {
+   "name": "LLM-based semantic validation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-agent-specialization": {
+   "name": "multi-agent specialization",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-model-detection": {
+   "name": "single-model detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decision-layer": {
+   "name": "decision layer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-validation": {
+   "name": "LLM validation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -101588,6 +101674,86 @@
    "string": 0.75,
    "cosine": 0.859,
    "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MAD baseline",
+   "b": "Mean baseline",
+   "b_id": "mean-baseline",
+   "string": 0.88,
+   "cosine": 0.861,
+   "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "shadow-only",
+   "b": "shadow replay",
+   "b_id": "shadow-replay",
+   "string": 0.75,
+   "cosine": 0.805,
+   "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "detection accuracy",
+   "b": "selection accuracy",
+   "b_id": "selection-accuracy",
+   "string": 0.889,
+   "cosine": 0.861,
+   "note": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Semantic Gap",
+   "b": "Semantic gates",
+   "b_id": "semantic-gates",
+   "string": 0.88,
+   "cosine": 0.788,
+   "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Structure-only monitoring",
+   "b": "Structural-signal monitoring",
+   "b_id": "structural-signal-monitoring",
+   "string": 0.83,
+   "cosine": 0.843,
+   "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-agent specialization",
+   "b": "multi-agent simulation",
+   "b_id": "multi-agent-simulation",
+   "string": 0.833,
+   "cosine": 0.851,
+   "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "decision layer",
+   "b": "Detection Layer",
+   "b_id": "detection-layer",
+   "string": 0.828,
+   "cosine": 0.81,
+   "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM validation",
+   "b": "LLM evaluation",
+   "b_id": "llm-evaluation",
+   "string": 0.857,
+   "cosine": 0.884,
+   "note": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
