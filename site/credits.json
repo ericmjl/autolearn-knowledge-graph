@@ -3051,6 +3051,13 @@
   "publication": "Genαi",
   "date": "2026-06-22"
  },
+ "llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead": {
+  "title": "LLM Benchmarks vs Production Evals in 2026: Why Public Scores Mislead",
+  "url": "https://futureagi.com/blog/llm-benchmarks-vs-production-evals-2026/",
+  "authors": "NVJK Kartik",
+  "publication": "Future AGI",
+  "date": "2025-12-15"
+ },
  "llm-confidence-scoring-and-abstention-a-practical-guide": {
   "title": "LLM Confidence Scoring and Abstention: A Practical Guide",
   "url": "https://sincllm.com/blog/llm-confidence-scoring-abstention",
