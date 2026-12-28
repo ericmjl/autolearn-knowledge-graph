@@ -1,0 +1,54 @@
+{
+ "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1024,
+ "completion_tokens": 535,
+ "reasoning_tokens": 342,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.0,
+ "completion_tokens_all": 535,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "online eval",
+   "relation": "uses",
+   "target": "span-attached scoring",
+   "verdict": "supported",
+   "reason": "Quote says online eval closes blind spot with span-attached scoring."
+  },
+  {
+   "id": 1,
+   "source": "canary",
+   "relation": "contrasts_with",
+   "target": "online eval",
+   "verdict": "supported",
+   "reason": "Canary and online eval are set against each other with distinct roles."
+  },
+  {
+   "id": 2,
+   "source": "production traces",
+   "relation": "uses",
+   "target": "synthetic generation",
+   "verdict": "supported",
+   "reason": "Production traces are expanded by synthetic generation."
+  },
+  {
+   "id": 3,
+   "source": "model swap",
+   "relation": "depends_on",
+   "target": "live signal",
+   "verdict": "supported",
+   "reason": "Model swap ships on the live signal."
+  },
+  {
+   "id": 4,
+   "source": "canary",
+   "relation": "uses",
+   "target": "pinned cross-provider judge",
+   "verdict": "supported",
+   "reason": "Canary watches prompt with a pinned cross-provider judge."
+  }
+ ]
+}

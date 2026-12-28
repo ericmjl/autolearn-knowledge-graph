@@ -20742,7 +20742,7 @@
   "type": "Concept",
   "quote": "Correlated judge bias hides inside the dispersion gate that coupled consensus implements.",
   "id": "correlated-judge-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
@@ -20751,7 +20751,7 @@
   "type": "Method",
   "quote": "The coupled-consensus approach couples three frozen judges' scores to where the other judges landed and accepts a step only when mean confidence clears 0.6 and dispersion stays below 0.1",
   "id": "coupled-consensus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
@@ -20760,7 +20760,7 @@
   "type": "Concept",
   "quote": "dispersion gate that coupled consensus implements",
   "id": "dispersion-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
@@ -20769,7 +20769,7 @@
   "type": "Method",
   "quote": "Confounder-aware aggregation separates quality from confounders without ground-truth labels",
   "id": "confounder-aware-aggregation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
@@ -20787,7 +20787,7 @@
   "type": "Metric",
   "quote": "dispersion stays below 0.1",
   "id": "dispersion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
@@ -20814,7 +20814,7 @@
   "type": "Concept",
   "quote": "read the panel's effective vote count beside the dispersion metric",
   "id": "effective-vote-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
@@ -20823,7 +20823,7 @@
   "type": "Concept",
   "quote": "shared confounding factors such as verbosity, stylistic preferences, and training artifacts",
   "id": "shared-confounding-factors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
@@ -40200,6 +40200,96 @@
   "type": "Dataset",
   "quote": "19 of 122 attempts in the UK AISI evaluation produced unsanctioned action on the open internet",
   "id": "uk-aisi-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+  "kind": "evergreen",
+  "surface": "online eval",
+  "type": "Concept",
+  "quote": "The online eval closes that blind spot with span-attached scoring of real traces.",
+  "id": "online-evals",
+  "how": "alias"
+ },
+ {
+  "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+  "kind": "evergreen",
+  "surface": "canary",
+  "type": "Concept",
+  "quote": "The canary in the canary evergreen watches one fixed prompt through the production model path every few minutes",
+  "id": "canary",
+  "how": "alias"
+ },
+ {
+  "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+  "kind": "evergreen",
+  "surface": "span-attached scoring",
+  "type": "Method",
+  "quote": "The online eval closes that blind spot with span-attached scoring of real traces.",
+  "id": "span-attached-scoring",
+  "how": "new"
+ },
+ {
+  "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+  "kind": "evergreen",
+  "surface": "multi-axis rubric",
+  "type": "Concept",
+  "quote": "Live production evals score the multi-axis rubric that a frozen canary is blind to: groundedness, refusal calibration, tool-call accuracy, trajectory efficiency, format compliance, safety, and tone",
+  "id": "multi-axis-rubric",
+  "how": "alias"
+ },
+ {
+  "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+  "kind": "evergreen",
+  "surface": "adversarial probes",
+  "type": "Concept",
+  "quote": "50-100 adversarial probes covering safety, jailbreak, prompt injection, PII extraction, and policy violations",
+  "id": "adversarial-probes",
+  "how": "new"
+ },
+ {
+  "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+  "kind": "evergreen",
+  "surface": "synthetic generation",
+  "type": "Method",
+  "quote": "hand-curated production traces expanded by synthetic generation with evolutions to 1,000-2,000 variants",
+  "id": "synthetic-generation",
+  "how": "new"
+ },
+ {
+  "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+  "kind": "evergreen",
+  "surface": "production traces",
+  "type": "Dataset",
+  "quote": "hand-curated production traces expanded by synthetic generation with evolutions to 1,000-2,000 variants",
+  "id": "production-traces",
+  "how": "alias"
+ },
+ {
+  "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+  "kind": "evergreen",
+  "surface": "model swap",
+  "type": "Concept",
+  "quote": "A model swap ships on the live signal: 5-10% of traffic routed to the candidate for 1-2 weeks",
+  "id": "model-swap",
+  "how": "new"
+ },
+ {
+  "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+  "kind": "evergreen",
+  "surface": "live signal",
+  "type": "Concept",
+  "quote": "A model swap ships on the live signal: 5-10% of traffic routed to the candidate for 1-2 weeks",
+  "id": "live-signal",
+  "how": "new"
+ },
+ {
+  "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+  "kind": "evergreen",
+  "surface": "pinned cross-provider judge",
+  "type": "Tool",
+  "quote": "The canary in the canary evergreen watches one fixed prompt through the production model path every few minutes, with a pinned cross-provider judge",
+  "id": "pinned-cross-provider-judge",
   "how": "alias"
  },
  {
@@ -61458,7 +61548,7 @@
   "type": "Person",
   "quote": "The arXiv abstract of the CARE paper (Zhao, Shin, Huang, Namburi, Sala, 2026)",
   "id": "zhao",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
@@ -61476,7 +61566,7 @@
   "type": "Concept",
   "quote": "Shared latent confounders such as verbosity, stylistic preferences, and training artifacts cause standard aggregation rules to provide little gain or even amplify systematic mistakes.",
   "id": "shared-latent-confounders",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
@@ -61494,7 +61584,7 @@
   "type": "Concept",
   "quote": "CARE explicitly models judge scores as arising from both a latent true-quality signal and shared confounding factors",
   "id": "latent-true-quality-signal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
@@ -92572,6 +92662,105 @@
   "quote": "Pairwise accuracy above 90% can still mask up to about 43 percentage-point acceptance-rate gaps under a global cutoff across 23 languages",
   "id": "pairwise-accuracy",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+  "kind": "source-note",
+  "surface": "public LLM benchmarks",
+  "type": "Concept",
+  "quote": "The article argues that public LLM benchmarks are contaminated",
+  "id": "public-llm-benchmarks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+  "kind": "source-note",
+  "surface": "private, domain-specific eval",
+  "type": "Method",
+  "quote": "the fix is a private, domain-specific eval with rubric-level pass rates",
+  "id": "private-domain-specific-eval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+  "kind": "source-note",
+  "surface": "rubric-level pass rates",
+  "type": "Metric",
+  "quote": "the fix is a private, domain-specific eval with rubric-level pass rates",
+  "id": "rubric-level-pass-rates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+  "kind": "source-note",
+  "surface": "live A/B",
+  "type": "Method",
+  "quote": "a live A/B before a model swap ships",
+  "id": "live-a-b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+  "kind": "source-note",
+  "surface": "domain reproduction",
+  "type": "Method",
+  "quote": "A domain reproduction combines three sources.",
+  "id": "domain-reproduction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+  "kind": "source-note",
+  "surface": "synthetic generation",
+  "type": "Method",
+  "quote": "synthetic generation with evolutions expanded to 1,000-2,000 variants",
+  "id": "synthetic-generation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+  "kind": "source-note",
+  "surface": "adversarial probes",
+  "type": "Concept",
+  "quote": "50-100 adversarial probes covering safety",
+  "id": "adversarial-probes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+  "kind": "source-note",
+  "surface": "MMLU",
+  "type": "Dataset",
+  "quote": "Independent studies flag MMLU, HellaSwag, GSM8K, HumanEval, ARC, and BoolQ",
+  "id": "mmlu",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+  "kind": "source-note",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "Independent studies flag MMLU, HellaSwag, GSM8K, HumanEval, ARC, and BoolQ",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+  "kind": "source-note",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "SWE-bench Verified, AIME, tau-Bench, and AgentBench probe capability at all",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+  "kind": "source-note",
+  "surface": "LiveBench",
+  "type": "Dataset",
+  "quote": "Bottom-ranked models on LiveBench, MT-Bench, or HELM are poor general-purpose candidates",
+  "id": "livebench",
+  "how": "new"
  },
  {
   "note": "notes-on-llm-confidence-scoring-and-abstention-a-practical-guide",

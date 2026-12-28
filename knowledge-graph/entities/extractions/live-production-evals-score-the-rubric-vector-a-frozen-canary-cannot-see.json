@@ -1,0 +1,124 @@
+{
+ "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "70e8f6f757a5c75e",
+ "extracted_at": "2026-12-27T19:17:45-05:00",
+ "prompt_tokens": 1525,
+ "completion_tokens": 3724,
+ "reasoning_tokens": 2840,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 177.4,
+ "completion_tokens_all": 3724,
+ "entities": [
+  {
+   "name": "online eval",
+   "type": "Concept",
+   "quote": "The online eval closes that blind spot with span-attached scoring of real traces."
+  },
+  {
+   "name": "canary",
+   "type": "Concept",
+   "quote": "The canary in the canary evergreen watches one fixed prompt through the production model path every few minutes"
+  },
+  {
+   "name": "span-attached scoring",
+   "type": "Method",
+   "quote": "The online eval closes that blind spot with span-attached scoring of real traces."
+  },
+  {
+   "name": "multi-axis rubric",
+   "type": "Concept",
+   "quote": "Live production evals score the multi-axis rubric that a frozen canary is blind to: groundedness, refusal calibration, tool-call accuracy, trajectory efficiency, format compliance, safety, and tone"
+  },
+  {
+   "name": "adversarial probes",
+   "type": "Concept",
+   "quote": "50-100 adversarial probes covering safety, jailbreak, prompt injection, PII extraction, and policy violations"
+  },
+  {
+   "name": "synthetic generation",
+   "type": "Method",
+   "quote": "hand-curated production traces expanded by synthetic generation with evolutions to 1,000-2,000 variants"
+  },
+  {
+   "name": "production traces",
+   "type": "Dataset",
+   "quote": "hand-curated production traces expanded by synthetic generation with evolutions to 1,000-2,000 variants"
+  },
+  {
+   "name": "model swap",
+   "type": "Concept",
+   "quote": "A model swap ships on the live signal: 5-10% of traffic routed to the candidate for 1-2 weeks"
+  },
+  {
+   "name": "live signal",
+   "type": "Concept",
+   "quote": "A model swap ships on the live signal: 5-10% of traffic routed to the candidate for 1-2 weeks"
+  },
+  {
+   "name": "pinned cross-provider judge",
+   "type": "Tool",
+   "quote": "The canary in the canary evergreen watches one fixed prompt through the production model path every few minutes, with a pinned cross-provider judge"
+  }
+ ],
+ "relations": [
+  {
+   "source": "online eval",
+   "relation": "uses",
+   "target": "span-attached scoring",
+   "quote": "The online eval closes that blind spot with span-attached scoring of real traces.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says online eval closes blind spot with span-attached scoring.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "canary",
+   "relation": "contrasts_with",
+   "target": "online eval",
+   "quote": "the canary answers whether something moved, and the online eval answers whether the system is actually good for the workload",
+   "verifier": "supported",
+   "verifier_reason": "Canary and online eval are set against each other with distinct roles."
+  },
+  {
+   "source": "production traces",
+   "relation": "uses",
+   "target": "synthetic generation",
+   "quote": "hand-curated production traces expanded by synthetic generation with evolutions to 1,000-2,000 variants",
+   "verifier": "supported",
+   "verifier_reason": "Production traces are expanded by synthetic generation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "model swap",
+   "relation": "depends_on",
+   "target": "live signal",
+   "quote": "A model swap ships on the live signal: 5-10% of traffic routed to the candidate for 1-2 weeks",
+   "verifier": "supported",
+   "verifier_reason": "Model swap ships on the live signal."
+  },
+  {
+   "source": "canary",
+   "relation": "uses",
+   "target": "pinned cross-provider judge",
+   "quote": "The canary in the canary evergreen watches one fixed prompt through the production model path every few minutes, with a pinned cross-provider judge",
+   "verifier": "supported",
+   "verifier_reason": "Canary watches prompt with a pinned cross-provider judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

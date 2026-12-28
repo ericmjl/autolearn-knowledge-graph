@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1141,
+ "completion_tokens": 540,
+ "reasoning_tokens": 339,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.4,
+ "completion_tokens_all": 540,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "public LLM benchmarks",
+   "relation": "contrasts_with",
+   "target": "private, domain-specific eval",
+   "verdict": "supported",
+   "reason": "Public benchmarks are contrasted with the private, domain-specific eval as the fix."
+  },
+  {
+   "id": 1,
+   "source": "rubric-level pass rates",
+   "relation": "part_of",
+   "target": "private, domain-specific eval",
+   "verdict": "supported",
+   "reason": "Rubric-level pass rates are listed as part of the private eval."
+  },
+  {
+   "id": 2,
+   "source": "live A/B",
+   "relation": "part_of",
+   "target": "private, domain-specific eval",
+   "verdict": "supported",
+   "reason": "Live A/B is listed among the private eval components."
+  },
+  {
+   "id": 3,
+   "source": "domain reproduction",
+   "relation": "uses",
+   "target": "synthetic generation",
+   "verdict": "supported",
+   "reason": "Synthetic generation is one of the three sources combined."
+  },
+  {
+   "id": 4,
+   "source": "domain reproduction",
+   "relation": "uses",
+   "target": "adversarial probes",
+   "verdict": "supported",
+   "reason": "Adversarial probes are one of the three combined sources."
+  }
+ ]
+}

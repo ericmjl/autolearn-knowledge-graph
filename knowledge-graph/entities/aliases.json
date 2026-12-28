@@ -65272,6 +65272,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "span-attached-scoring": {
+   "name": "span-attached scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-probes": {
+   "name": "adversarial probes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-generation": {
+   "name": "synthetic generation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-swap": {
+   "name": "model swap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "live-signal": {
+   "name": "live signal",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "public-llm-benchmarks": {
+   "name": "public LLM benchmarks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "private-domain-specific-eval": {
+   "name": "private, domain-specific eval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubric-level-pass-rates": {
+   "name": "rubric-level pass rates",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "live-a-b": {
+   "name": "live A/B",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "domain-reproduction": {
+   "name": "domain reproduction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "livebench": {
+   "name": "LiveBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -101057,6 +101123,76 @@
    "string": 0.857,
    "cosine": 0.644,
    "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adversarial probes",
+   "b": "adversarial copies",
+   "b_id": "adversarial-copies",
+   "string": 0.824,
+   "cosine": 0.782,
+   "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "synthetic generation",
+   "b": "Selective generation",
+   "b_id": "selective-generation",
+   "string": 0.75,
+   "cosine": 0.803,
+   "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model swap",
+   "b": "model-swap PRs",
+   "b_id": "model-swap-prs",
+   "string": 0.87,
+   "cosine": 0.852,
+   "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "live signal",
+   "b": "single signal",
+   "b_id": "single-signal",
+   "string": 0.75,
+   "cosine": 0.803,
+   "note": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "public LLM benchmarks",
+   "b": "public benchmarks",
+   "b_id": "public-benchmarks",
+   "string": 0.889,
+   "cosine": 0.858,
+   "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "live A/B",
+   "b": "live RAG pipeline",
+   "b_id": "live-rag-pipeline",
+   "string": 0.75,
+   "cosine": 0.643,
+   "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LiveBench",
+   "b": "MLEBench",
+   "b_id": "mlebench",
+   "string": 0.824,
+   "cosine": 0.627,
+   "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

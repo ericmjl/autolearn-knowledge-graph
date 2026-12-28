@@ -1,0 +1,127 @@
+{
+ "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "36b9fdec47a5fa0f",
+ "extracted_at": "2026-12-27T19:19:11-05:00",
+ "prompt_tokens": 1749,
+ "completion_tokens": 7119,
+ "reasoning_tokens": 6149,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 262.6,
+ "completion_tokens_all": 7119,
+ "entities": [
+  {
+   "name": "public LLM benchmarks",
+   "type": "Concept",
+   "quote": "The article argues that public LLM benchmarks are contaminated"
+  },
+  {
+   "name": "private, domain-specific eval",
+   "type": "Method",
+   "quote": "the fix is a private, domain-specific eval with rubric-level pass rates"
+  },
+  {
+   "name": "rubric-level pass rates",
+   "type": "Metric",
+   "quote": "the fix is a private, domain-specific eval with rubric-level pass rates"
+  },
+  {
+   "name": "live A/B",
+   "type": "Method",
+   "quote": "a live A/B before a model swap ships"
+  },
+  {
+   "name": "domain reproduction",
+   "type": "Method",
+   "quote": "A domain reproduction combines three sources."
+  },
+  {
+   "name": "synthetic generation",
+   "type": "Method",
+   "quote": "synthetic generation with evolutions expanded to 1,000-2,000 variants"
+  },
+  {
+   "name": "adversarial probes",
+   "type": "Concept",
+   "quote": "50-100 adversarial probes covering safety"
+  },
+  {
+   "name": "MMLU",
+   "type": "Dataset",
+   "quote": "Independent studies flag MMLU, HellaSwag, GSM8K, HumanEval, ARC, and BoolQ"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "Independent studies flag MMLU, HellaSwag, GSM8K, HumanEval, ARC, and BoolQ"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "SWE-bench Verified, AIME, tau-Bench, and AgentBench probe capability at all"
+  },
+  {
+   "name": "LiveBench",
+   "type": "Dataset",
+   "quote": "Bottom-ranked models on LiveBench, MT-Bench, or HELM are poor general-purpose candidates"
+  }
+ ],
+ "relations": [
+  {
+   "source": "public LLM benchmarks",
+   "relation": "contrasts_with",
+   "target": "private, domain-specific eval",
+   "quote": "The article argues that public LLM benchmarks are contaminated, distribution-mismatched, and metric-mismatched, so they mislead production teams; the fix is a private, domain-specific eval with rubric-level pass rates",
+   "verifier": "supported",
+   "verifier_reason": "Public benchmarks are contrasted with the private, domain-specific eval as the fix."
+  },
+  {
+   "source": "rubric-level pass rates",
+   "relation": "part_of",
+   "target": "private, domain-specific eval",
+   "quote": "the fix is a private, domain-specific eval with rubric-level pass rates",
+   "verifier": "supported",
+   "verifier_reason": "Rubric-level pass rates are listed as part of the private eval."
+  },
+  {
+   "source": "live A/B",
+   "relation": "part_of",
+   "target": "private, domain-specific eval",
+   "quote": "the fix is a private, domain-specific eval with rubric-level pass rates, synthetic edge cases, adversarial probes, and a live A/B before a model swap ships",
+   "verifier": "supported",
+   "verifier_reason": "Live A/B is listed among the private eval components."
+  },
+  {
+   "source": "domain reproduction",
+   "relation": "uses",
+   "target": "synthetic generation",
+   "quote": "A domain reproduction combines three sources. Hand-curated traces (200 representative traces, hand-labeled, 1-2 days), synthetic generation with evolutions expanded to 1,000-2,000 variants with 30-50% rejection filtering",
+   "verifier": "supported",
+   "verifier_reason": "Synthetic generation is one of the three sources combined.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "domain reproduction",
+   "relation": "uses",
+   "target": "adversarial probes",
+   "quote": "A domain reproduction combines three sources. Hand-curated traces (200 representative traces, hand-labeled, 1-2 days), synthetic generation with evolutions expanded to 1,000-2,000 variants with 30-50% rejection filtering, and 50-100 adversarial probes covering safety",
+   "verifier": "supported",
+   "verifier_reason": "Adversarial probes are one of the three combined sources.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}
