@@ -2624,6 +2624,13 @@
   "publication": "DEV Community",
   "date": "2026-02-17"
  },
+ "how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations": {
+  "title": "How to Set LLM Drift Alert Thresholds from Repeated Baseline Evaluations",
+  "url": "https://oneuptime.com/blog/post/2026-11-17-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations/view",
+  "authors": "Nawaz Dhandala",
+  "publication": "OneUptime | One Complete Observability platform.",
+  "date": "2026-11-17"
+ },
  "how-to-use-decision-models-for-evals-hamel-s-blog": {
   "title": "How To Use Decision Models for Evals – Hamel’s Blog",
   "url": "https://hamel.dev/blog/posts/decision-model-evals/",
