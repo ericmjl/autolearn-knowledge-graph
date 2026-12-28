@@ -48,6 +48,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-neo-autonomous-ml-engineer|Neo — Autonomous ML Engineer]]
 - [[notes-on-investigating-reward-tampering-in-language-models|Investigating reward tampering in language models]]
 - [[notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you|The Semantic Gap in Data Quality: Why Your Monitoring is Lying to You]]
+- [[notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt|AI Agent Audit Log Integrity: Is Append-Only Enough? — Fullmakt]]
 
 ## Notes
 

@@ -287,6 +287,7 @@
 - [[named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate|Named human approval gates the promotion of flaky tests back into the merge gate]]
 - [[providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution|Providers bind replayable reasoning blocks to context and refuse cross-model substitution]]
 - [[per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval|Per-action risk tiers, not a global toggle, decide which writes need approval]]
+- [[an-agent-audit-log-must-record-authority-and-survive-side-door-gaps|An agent audit log must record authority and survive side-door gaps]]
 
 ## Open questions
 

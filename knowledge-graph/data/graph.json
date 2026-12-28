@@ -47145,6 +47145,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-convergence-ledger-turns-failure-summaries-into-gated-iterations.md"
+    },
+    {
+      "id": "raw-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+      "type": "RawArticle",
+      "label": "AI Agent Audit Log Integrity: Is Append-Only Enough? \u2014 Fullmakt",
+      "title": "AI Agent Audit Log Integrity: Is Append-Only Enough? \u2014 Fullmakt",
+      "url": "https://fullmakt.ai/blog/ai-agent-audit-log-integrity-append-only",
+      "hash_sha256": "5241bcab0ebe2020",
+      "fetched_at": "2026-12-28T09:01:24Z",
+      "fetch_status": "ok",
+      "domain": "fullmakt.ai",
+      "path": "raw/ai-agent-audit-log-integrity-is-append-only-enough-fullmakt.md",
+      "created_at": "2026-12-28T09:06:27Z"
+    },
+    {
+      "id": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+      "type": "SourceNote",
+      "label": "Notes on: AI Agent Audit Log Integrity: Is Append-Only Enough? \u2014 Fullmakt",
+      "title": "Notes on: AI Agent Audit Log Integrity: Is Append-Only Enough? \u2014 Fullmakt",
+      "raw": "ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+      "url": "https://fullmakt.ai/blog/ai-agent-audit-log-integrity-append-only",
+      "created_at": "2026-12-28T09:01:57Z",
+      "updated_at": "2026-12-28T09:01:57Z",
+      "path": "source-notes/notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt.md"
+    },
+    {
+      "id": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+      "type": "EvergreenNote",
+      "label": "An agent audit log must record authority and survive side-door gaps",
+      "title": "An agent audit log must record authority and survive side-door gaps",
+      "slug": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+      "inputs": [
+        "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+        "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable"
+      ],
+      "provenance_urls": [
+        "https://fullmakt.ai/blog/ai-agent-audit-log-integrity-append-only",
+        "https://dev.to/t49qnsx7qtkpanks/append-only-merkle-trees-for-agent-audit-trails-5fbb",
+        "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+        "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-28T09:05:23Z",
+      "updated_at": "2026-12-28T09:05:23Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/an-agent-audit-log-must-record-authority-and-survive-side-door-gaps.md"
     }
   ],
   "edges": [
@@ -72029,6 +72080,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-neo-autonomous-ml-engineer-c73a59",
+      "target": "agent-memory",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-neo-autonomous-ml-engineer-c73a59",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -72367,6 +72439,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
       "target": "raw-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+      "target": "raw-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt"
     },
     {
       "type": "SUMMARIZES",
@@ -77868,6 +77945,16 @@
       "type": "SYNTHESIZES",
       "source": "an-agent-asserted-citation-is-the-weakest-provenance-edge",
       "target": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+      "target": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+      "target": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable"
     },
     {
       "type": "SYNTHESIZES",
@@ -86978,22 +87065,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-neo-autonomous-ml-engineer-c73a59",
-      "target": "agent-memory",
+      "source": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+      "target": "every-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-neo-autonomous-ml-engineer-c73a59",
-      "target": "long-context",
+      "source": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+      "target": "agent-action",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
-      "target": "eval-set",
+      "source": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
