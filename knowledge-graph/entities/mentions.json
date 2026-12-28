@@ -52227,6 +52227,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+  "kind": "source-note",
+  "surface": "cost visibility",
+  "type": "Concept",
+  "quote": "The article contrasts cost visibility with cost enforcement for AI agents.",
+  "id": "cost-visibility",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+  "kind": "source-note",
+  "surface": "enforcement",
+  "type": "Concept",
+  "quote": "Enforcement is pre-execution, not post-execution.",
+  "id": "enforcement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+  "kind": "source-note",
+  "surface": "task-level granularity",
+  "type": "Concept",
+  "quote": "Task-level granularity defeats agent-level ceilings.",
+  "id": "task-level-granularity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+  "kind": "source-note",
+  "surface": "agent-level ceilings",
+  "type": "Concept",
+  "quote": "Task-level granularity defeats agent-level ceilings.",
+  "id": "agent-level-ceilings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+  "kind": "source-note",
+  "surface": "90th/99th percentile baseline",
+  "type": "Concept",
+  "quote": "The 90th/99th percentile baseline is the practical starting protocol.",
+  "id": "90th-99th-percentile-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+  "kind": "source-note",
+  "surface": "Waxell",
+  "type": "Organization",
+  "quote": "Waxell's own setup pairs an Observe baseline with Runtime ceilings derived from the 90th/99th percentile of observed task-type consumption.",
+  "id": "waxell",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+  "kind": "source-note",
+  "surface": "governance layer",
+  "type": "Concept",
+  "quote": "The governance layer checks the remaining token budget before an LLM call is placed",
+  "id": "governance-layer",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+  "kind": "source-note",
+  "surface": "API-key rotation",
+  "type": "Concept",
+  "quote": "API-key rotation (collateral damage) as the only hard stop",
+  "id": "api-key-rotation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+  "kind": "source-note",
+  "surface": "before state",
+  "type": "Concept",
+  "quote": "The before state converges on weekly checks, Slack alerts investigated in minutes or hours, and API-key rotation (collateral damage) as the only hard stop.",
+  "id": "before-state",
+  "how": "new"
+ },
+ {
   "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
   "kind": "source-note",
   "surface": "exponential backoff with full jitter",
@@ -57885,7 +57966,7 @@
   "type": "Method",
   "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise.",
   "id": "bayesjudge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
@@ -57894,7 +57975,7 @@
   "type": "Concept",
   "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise.",
   "id": "human-and-llm-pairwise-judgments",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
@@ -57903,7 +57984,7 @@
   "type": "Concept",
   "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise. It computes a panel-relative posterior verdict distribution over {A, Tie, B} per comparison, while jointly inferring per-rater human confusion matrices and per-judge scalar position bias.",
   "id": "human-confusion-matrices",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
@@ -57921,7 +58002,7 @@
   "type": "Metric",
   "quote": "On a controlled 1,000-comparison stream with 2 human raters and 2 LLM judges, final Frobenius errors for the expert and novice confusion matrices drop from 0.332 and 1.136 to 0.065 and 0.054",
   "id": "frobenius-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
@@ -57930,7 +58011,7 @@
   "type": "Metric",
   "quote": "Posterior entropy correlates with human voting entropy (Spearman rho = 0.404, p < 1e-40)",
   "id": "posterior-entropy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
@@ -57948,7 +58029,7 @@
   "type": "Dataset",
   "quote": "Leave-one-human-out prediction on SummEval shows the human-only channel predicts crowdworkers at 68.9% but experts at 43.7%, while the LLM swap channel captures expert judgment at 59.5%; fusing them yields the best expert prediction at 65.3% and the lowest crowdworker calibration error (ECE = 0.042).",
   "id": "summeval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
@@ -57966,7 +58047,7 @@
   "type": "Method",
   "quote": "Paired AB/BA order swaps are the identification instrument for LLM position bias.",
   "id": "paired-ab-ba-order-swaps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
@@ -57975,7 +58056,7 @@
   "type": "Method",
   "quote": "Two protocol instruments make the factors identifiable: tie-open labels expose ambiguity mass, and paired AB/BA order-swapped judge calls separate item preference from presentation-order effects.",
   "id": "tie-open-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
@@ -57984,7 +58065,7 @@
   "type": "Method",
   "quote": "The authors derive an exact online posterior recursion and a Rao-Blackwellized assumed-density SMC approximation for streaming inference.",
   "id": "rao-blackwellized-assumed-density-smc-approximation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs",
@@ -139308,7 +139389,7 @@
   "type": "Method",
   "quote": "In the BayesJudge source, paired AB/BA calls are the instrument for the judge side",
   "id": "paired-ab-ba-calls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
@@ -139335,7 +139416,7 @@
   "type": "Method",
   "quote": "with a Rao-Blackwellized assumed-density SMC filter doing the streaming inference",
   "id": "rao-blackwellized-assumed-density-smc-filter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
@@ -139353,7 +139434,7 @@
   "type": "Concept",
   "quote": "separate item preference from presentation-order bias",
   "id": "presentation-order-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
@@ -139362,7 +139443,7 @@
   "type": "Concept",
   "quote": "separate item preference from presentation-order bias",
   "id": "item-preference",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
@@ -139398,7 +139479,7 @@
   "type": "Metric",
   "quote": "59.5% versus 43.7% expert accuracy",
   "id": "expert-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
@@ -142314,6 +142395,51 @@
   "type": "Metric",
   "quote": "reported a median 3x speed gain and a median 29% salary sacrifice",
   "id": "median-3x-speed-gain",
+  "how": "alias"
+ },
+ {
+  "note": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+  "kind": "evergreen",
+  "surface": "ceiling",
+  "type": "Concept",
+  "quote": "The ceiling is only honest when it comes from measurement.",
+  "id": "ceiling",
+  "how": "new"
+ },
+ {
+  "note": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+  "kind": "evergreen",
+  "surface": "Waxell Observe",
+  "type": "Tool",
+  "quote": "Waxell Observe captures baseline token consumption per task type over two to four weeks of production traffic",
+  "id": "waxell-observe",
+  "how": "new"
+ },
+ {
+  "note": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+  "kind": "evergreen",
+  "surface": "Self-prediction",
+  "type": "Concept",
+  "quote": "Self-prediction is a coarse triage signal, not enforcement, because agents underestimate their own token cost with correlations below 0.4.",
+  "id": "self-prediction",
+  "how": "alias"
+ },
+ {
+  "note": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+  "kind": "evergreen",
+  "surface": "correlation",
+  "type": "Metric",
+  "quote": "agents underestimate their own token cost with correlations below 0.4",
+  "id": "correlations",
+  "how": "alias"
+ },
+ {
+  "note": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+  "kind": "evergreen",
+  "surface": "LangSmith",
+  "type": "Tool",
+  "quote": "Observability platforms like LangSmith, Helicone, Arize, and Datadog report what happened.",
+  "id": "langsmith",
   "how": "alias"
  },
  {

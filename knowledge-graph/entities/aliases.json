@@ -15035,7 +15035,8 @@
    "name": "correlations",
    "type": "Metric",
    "aliases": [
-    "Correlation"
+    "Correlation",
+    "correlation"
    ],
    "status": "auto"
   },
@@ -66451,6 +66452,66 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "cost-visibility": {
+   "name": "cost visibility",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "enforcement": {
+   "name": "enforcement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-level-granularity": {
+   "name": "task-level granularity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-level-ceilings": {
+   "name": "agent-level ceilings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "90th-99th-percentile-baseline": {
+   "name": "90th/99th percentile baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "waxell": {
+   "name": "Waxell",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "api-key-rotation": {
+   "name": "API-key rotation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "before-state": {
+   "name": "before state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ceiling": {
+   "name": "ceiling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "waxell-observe": {
+   "name": "Waxell Observe",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -103116,6 +103177,46 @@
    "string": 0.812,
    "cosine": 0.808,
    "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cost visibility",
+   "b": "score visibility",
+   "b_id": "score-visibility",
+   "string": 0.839,
+   "cosine": 0.771,
+   "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "enforcement",
+   "b": "enforcement layer",
+   "b_id": "enforcement-layer",
+   "string": 0.786,
+   "cosine": 0.865,
+   "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "API-key rotation",
+   "b": "Pin rotations",
+   "b_id": "pin-rotations",
+   "string": 0.786,
+   "cosine": 0.778,
+   "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ceiling",
+   "b": "wiki ceiling",
+   "b_id": "wiki-ceiling",
+   "string": 0.737,
+   "cosine": 0.867,
+   "note": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

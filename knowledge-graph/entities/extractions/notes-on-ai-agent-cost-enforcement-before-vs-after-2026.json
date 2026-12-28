@@ -1,0 +1,114 @@
+{
+ "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a3a80f7235eaea06",
+ "extracted_at": "2026-12-28T13:07:47-05:00",
+ "prompt_tokens": 1496,
+ "completion_tokens": 5901,
+ "reasoning_tokens": 5127,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 110.6,
+ "completion_tokens_all": 5901,
+ "entities": [
+  {
+   "name": "cost visibility",
+   "type": "Concept",
+   "quote": "The article contrasts cost visibility with cost enforcement for AI agents."
+  },
+  {
+   "name": "enforcement",
+   "type": "Concept",
+   "quote": "Enforcement is pre-execution, not post-execution."
+  },
+  {
+   "name": "task-level granularity",
+   "type": "Concept",
+   "quote": "Task-level granularity defeats agent-level ceilings."
+  },
+  {
+   "name": "agent-level ceilings",
+   "type": "Concept",
+   "quote": "Task-level granularity defeats agent-level ceilings."
+  },
+  {
+   "name": "90th/99th percentile baseline",
+   "type": "Concept",
+   "quote": "The 90th/99th percentile baseline is the practical starting protocol."
+  },
+  {
+   "name": "Waxell",
+   "type": "Organization",
+   "quote": "Waxell's own setup pairs an Observe baseline with Runtime ceilings derived from the 90th/99th percentile of observed task-type consumption."
+  },
+  {
+   "name": "governance layer",
+   "type": "Concept",
+   "quote": "The governance layer checks the remaining token budget before an LLM call is placed"
+  },
+  {
+   "name": "API-key rotation",
+   "type": "Concept",
+   "quote": "API-key rotation (collateral damage) as the only hard stop"
+  },
+  {
+   "name": "before state",
+   "type": "Concept",
+   "quote": "The before state converges on weekly checks, Slack alerts investigated in minutes or hours, and API-key rotation (collateral damage) as the only hard stop."
+  }
+ ],
+ "relations": [
+  {
+   "source": "cost visibility",
+   "relation": "contrasts_with",
+   "target": "enforcement",
+   "quote": "The article contrasts cost visibility with cost enforcement for AI agents.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the article contrasts cost visibility with cost enforcement."
+  },
+  {
+   "source": "task-level granularity",
+   "relation": "improves_on",
+   "target": "agent-level ceilings",
+   "quote": "Task-level granularity defeats agent-level ceilings.",
+   "verifier": "supported",
+   "verifier_reason": "\"Defeats\" asserts task-level granularity does better than agent-level ceilings."
+  },
+  {
+   "source": "API-key rotation",
+   "relation": "part_of",
+   "target": "before state",
+   "quote": "The before state converges on weekly checks, Slack alerts investigated in minutes or hours, and API-key rotation (collateral damage) as the only hard stop.",
+   "verifier": "supported",
+   "verifier_reason": "API-key rotation is listed as one element of the before state."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Waxell",
+   "relation": "uses",
+   "target": "90th/99th percentile baseline",
+   "quote": "Waxell's own setup pairs an Observe baseline with Runtime ceilings derived from the 90th/99th percentile of observed task-type consumption.",
+   "verifier": "co_mention",
+   "verifier_reason": "Percentile derives Runtime ceilings; Waxell pairs an Observe baseline, not a percentile baseline."
+  },
+  {
+   "source": "enforcement",
+   "relation": "depends_on",
+   "target": "governance layer",
+   "quote": "Enforcement is pre-execution, not post-execution. The governance layer checks the remaining token budget before an LLM call is placed",
+   "verifier": "co_mention",
+   "verifier_reason": "Governance layer checks budget; quote does not state enforcement depends on it."
+  }
+ ]
+}

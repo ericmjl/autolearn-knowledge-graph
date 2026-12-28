@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1031,
+ "completion_tokens": 985,
+ "reasoning_tokens": 765,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.5,
+ "completion_tokens_all": 985,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "cost visibility",
+   "relation": "contrasts_with",
+   "target": "enforcement",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the article contrasts cost visibility with cost enforcement."
+  },
+  {
+   "id": 1,
+   "source": "task-level granularity",
+   "relation": "improves_on",
+   "target": "agent-level ceilings",
+   "verdict": "supported",
+   "reason": "\"Defeats\" asserts task-level granularity does better than agent-level ceilings."
+  },
+  {
+   "id": 2,
+   "source": "Waxell",
+   "relation": "uses",
+   "target": "90th/99th percentile baseline",
+   "verdict": "co_mention",
+   "reason": "Percentile derives Runtime ceilings; Waxell pairs an Observe baseline, not a percentile baseline."
+  },
+  {
+   "id": 3,
+   "source": "enforcement",
+   "relation": "depends_on",
+   "target": "governance layer",
+   "verdict": "co_mention",
+   "reason": "Governance layer checks budget; quote does not state enforcement depends on it."
+  },
+  {
+   "id": 4,
+   "source": "API-key rotation",
+   "relation": "part_of",
+   "target": "before state",
+   "verdict": "supported",
+   "reason": "API-key rotation is listed as one element of the before state."
+  }
+ ]
+}
