@@ -1,4 +1,11 @@
 {
+ "0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims": {
+  "title": "0.27s at 37%: What the August Sandbox Burst Benchmark Really Says About Cold-Start Claims",
+  "url": "https://bex.co/blog/2026/10/04/superagent-sandbox-benchmark-cold-start-concurrency",
+  "authors": "Dora Noda",
+  "publication": "bex.co",
+  "date": "2026-10-04"
+ },
  "1-introduction": {
   "title": "1 Introduction",
   "url": "https://arxiv.org/html/2607.08124v3",
