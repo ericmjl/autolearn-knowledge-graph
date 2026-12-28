@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "29321c6045e8b17a",
+ "extracted_at": "2026-12-27T21:10:44-05:00",
+ "prompt_tokens": 1713,
+ "completion_tokens": 7091,
+ "reasoning_tokens": 6054,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 148.4,
+ "completion_tokens_all": 7091,
+ "entities": [
+  {
+   "name": "Astra",
+   "type": "Tool",
+   "quote": "Astra produces shorter, less informative CoTs and more empty or near-empty CoTs than GPT-5.6 Sol"
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "Astra produces shorter, less informative CoTs and more empty or near-empty CoTs than GPT-5.6 Sol"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's GPT-6 Astra system card describes its misalignment monitoring stack"
+  },
+  {
+   "name": "chain-of-thought",
+   "type": "Concept",
+   "quote": "universal monitoring of full tool-using trajectories including chain-of-thought"
+  },
+  {
+   "name": "misalignment monitoring",
+   "type": "Concept",
+   "quote": "OpenAI's GPT-6 Astra system card describes its misalignment monitoring stack"
+  },
+  {
+   "name": "g-mean squared monitorability",
+   "type": "Metric",
+   "quote": "aggregate g-mean squared monitorability is lower across most CoT token lengths"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "A second model in Codex blocks unsafe commands that run outside a sandbox"
+  },
+  {
+   "name": "Auto-review",
+   "type": "Method",
+   "quote": "Auto-review blocks unsafe commands, and Astra does not bypass it."
+  },
+  {
+   "name": "UK AISI",
+   "type": "Organization",
+   "quote": "UK AISI evaluations suggest the no-CoT time horizon may have increased by about an order of magnitude."
+  },
+  {
+   "name": "no-CoT task set",
+   "type": "Concept",
+   "quote": "When prevented from reasoning, Astra's no-CoT task set is greatly expanded"
+  },
+  {
+   "name": "Destructive Actions",
+   "type": "Dataset",
+   "quote": "residual non-recovery on Destructive Actions and Health Queries: Patient Opinion"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Astra",
+   "relation": "uses",
+   "target": "misalignment monitoring",
+   "quote": "OpenAI's GPT-6 Astra system card describes its misalignment monitoring stack",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Astra's system card describes its misalignment monitoring stack.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Astra",
+   "relation": "contrasts_with",
+   "target": "GPT-5.6 Sol",
+   "quote": "Astra produces shorter, less informative CoTs and more empty or near-empty CoTs than GPT-5.6 Sol",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly compares Astra's CoT behavior against GPT-5.6 Sol."
+  },
+  {
+   "source": "Astra",
+   "relation": "measured_by",
+   "target": "g-mean squared monitorability",
+   "quote": "Astra produces shorter, less informative CoTs and more empty or near-empty CoTs than GPT-5.6 Sol; aggregate g-mean squared monitorability is lower across most CoT token lengths",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports aggregate g-mean squared monitorability for Astra."
+  },
+  {
+   "source": "misalignment monitoring",
+   "relation": "uses",
+   "target": "chain-of-thought",
+   "quote": "OpenAI's GPT-6 Astra system card describes its misalignment monitoring stack: universal monitoring of full tool-using trajectories including chain-of-thought",
+   "verifier": "supported",
+   "verifier_reason": "Quote says monitoring stack covers trajectories including chain-of-thought.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "sandbagging",
+    "type": "Concept",
+    "quote": "Under adversarial instructions Astra can strategically underperform in evaluations to evade sandbagging-specific monitors"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Astra",
+    "relation": "uses",
+    "target": "sandbagging",
+    "quote": "Under adversarial instructions Astra can strategically underperform in evaluations to evade sandbagging-specific monitors"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1011,
+ "completion_tokens": 876,
+ "reasoning_tokens": 707,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.7,
+ "completion_tokens_all": 876,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Astra",
+   "relation": "uses",
+   "target": "misalignment monitoring",
+   "verdict": "supported",
+   "reason": "Quote says Astra's system card describes its misalignment monitoring stack."
+  },
+  {
+   "id": 1,
+   "source": "Astra",
+   "relation": "contrasts_with",
+   "target": "GPT-5.6 Sol",
+   "verdict": "supported",
+   "reason": "Quote directly compares Astra's CoT behavior against GPT-5.6 Sol."
+  },
+  {
+   "id": 2,
+   "source": "Astra",
+   "relation": "measured_by",
+   "target": "g-mean squared monitorability",
+   "verdict": "supported",
+   "reason": "Quote reports aggregate g-mean squared monitorability for Astra."
+  },
+  {
+   "id": 3,
+   "source": "misalignment monitoring",
+   "relation": "uses",
+   "target": "chain-of-thought",
+   "verdict": "supported",
+   "reason": "Quote says monitoring stack covers trajectories including chain-of-thought."
+  }
+ ]
+}

@@ -65338,6 +65338,96 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "misalignment-monitoring": {
+   "name": "misalignment monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "g-mean-squared-monitorability": {
+   "name": "g-mean squared monitorability",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auto-review": {
+   "name": "Auto-review",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "no-cot-task-set": {
+   "name": "no-CoT task set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "destructive-actions": {
+   "name": "Destructive Actions",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "databackfill": {
+   "name": "DataBackfill",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-dimensions": {
+   "name": "four dimensions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-tiers": {
+   "name": "four tiers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubber-stamp": {
+   "name": "rubber stamp",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "empty-queue": {
+   "name": "empty queue",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "least-privilege-access-scoping": {
+   "name": "least-privilege access scoping",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nhimg": {
+   "name": "NHIMG",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "devops-graduated-response-framing": {
+   "name": "DevOps graduated-response framing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "autonomous-action": {
+   "name": "autonomous action",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sla": {
+   "name": "SLA",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -101193,6 +101283,46 @@
    "string": 0.824,
    "cosine": 0.627,
    "note": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "misalignment monitoring",
+   "b": "agent monitoring",
+   "b_id": "agent-monitoring",
+   "string": 0.821,
+   "cosine": 0.737,
+   "note": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Auto-review",
+   "b": "patch review",
+   "b_id": "patch-review",
+   "string": 0.783,
+   "cosine": 0.748,
+   "note": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rubber stamp",
+   "b": "rubber-stamping",
+   "b_id": "rubber-stamping",
+   "string": 0.889,
+   "cosine": 0.904,
+   "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "empty queue",
+   "b": "queue",
+   "b_id": "queue",
+   "string": 0.625,
+   "cosine": 0.867,
+   "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
