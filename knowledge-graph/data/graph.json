@@ -47597,6 +47597,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full.md"
+    },
+    {
+      "id": "raw-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+      "type": "RawArticle",
+      "label": "BayesJudge: Uncertainty-Aware Bayesian Meta-Evaluation of Human and LLM Judgments",
+      "title": "BayesJudge: Uncertainty-Aware Bayesian Meta-Evaluation of Human and LLM Judgments",
+      "url": "https://arxiv.org/html/2610.11116v1",
+      "hash_sha256": "83847a409359bd61",
+      "fetched_at": "2026-12-28T17:01:03Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments.md",
+      "created_at": "2026-12-28T17:06:31Z"
+    },
+    {
+      "id": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+      "type": "SourceNote",
+      "label": "Notes on: BayesJudge: Uncertainty-Aware Bayesian Meta-Evaluation of Human and LLM Judgments",
+      "title": "Notes on: BayesJudge: Uncertainty-Aware Bayesian Meta-Evaluation of Human and LLM Judgments",
+      "raw": "bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+      "url": "https://arxiv.org/html/2610.11116v1",
+      "created_at": "2026-12-28T17:01:27Z",
+      "updated_at": "2026-12-28T17:01:27Z",
+      "path": "source-notes/notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments.md"
+    },
+    {
+      "id": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+      "type": "EvergreenNote",
+      "label": "Paired order-swapped calls and tie-open labels separate item preference from presentation bias",
+      "title": "Paired order-swapped calls and tie-open labels separate item preference from presentation bias",
+      "slug": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+      "inputs": [
+        "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+        "self-and-other-labels-not-output-quality-drive-llm-judge-bias"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2610.11116v1",
+        "https://aclanthology.org/2026.findings-emnlp.1571/",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-28T17:05:19Z",
+      "updated_at": "2026-12-28T17:05:19Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation.md"
     }
   ],
   "edges": [
@@ -72719,6 +72767,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+      "target": "retrieval-metrics",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+      "target": "frozen-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -73297,6 +73387,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats",
       "target": "raw-bad-genius-when-counterfactual-protocols-expose-harness-evolution-cheats"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+      "target": "raw-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments"
     },
     {
       "type": "SUMMARIZES",
@@ -83876,6 +83971,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+      "target": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+      "target": "self-and-other-labels-not-output-quality-drive-llm-judge-bias"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "paired-replay-separates-product-drift-from-judge-drift",
       "target": "notes-on-ai-evaluation-drift"
     },
@@ -87798,43 +87903,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
-      "target": "loop-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
-      "target": "overfitting",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+      "source": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
       "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
-      "target": "retrieval-metrics",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
-      "target": "loop-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
-      "target": "frozen-eval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

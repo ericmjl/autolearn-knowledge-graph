@@ -402,6 +402,7 @@
 - [[notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses|GateAdapt: Measurement-Gated Admission for Self-Modifying Agent Harnesses]]
 - [[notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm|GitHub - Effram360/judgecal: Statistically rigorous, batch-first reliability auditing for LLM judges & reward models — clustered-bootstrap CIs, McNemar, BH-FDR, power/MDE, planted-bias validation. No API key required.]]
 - [[notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates|How to Evaluate a RAG System (Retrieval Metrics, Generation Metrics, CI Gates)]]
+- [[notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments|BayesJudge: Uncertainty-Aware Bayesian Meta-Evaluation of Human and LLM Judgments]]
 
 ## Notes
 
@@ -837,6 +838,7 @@
 - [[a-calibrated-baseline-threshold-survives-replay-before-it-pages|A calibrated baseline threshold survives replay before it pages]]
 - [[evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff|Evidence-gated admission abstains instead of committing on a noise-floor diff]]
 - [[judge-self-preference-audits-need-statistical-power-not-just-cadence|Judge self-preference audits need statistical power, not just cadence]]
+- [[paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation|Paired order-swapped calls and tie-open labels separate item preference from presentation bias]]
 
 ## Open questions
 
