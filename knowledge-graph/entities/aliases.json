@@ -66307,6 +66307,66 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "fingerprint-drift-trigger": {
+   "name": "fingerprint drift trigger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-change-ci-gate": {
+   "name": "per-change CI gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scheduled-full-pass": {
+   "name": "scheduled full pass",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scheduled-pass": {
+   "name": "scheduled pass",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "logged-query-flywheel": {
+   "name": "logged-query flywheel",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rag-evaluation-harness": {
+   "name": "RAG evaluation harness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "generation-metrics": {
+   "name": "generation metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mrr": {
+   "name": "MRR",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ndcg": {
+   "name": "nDCG",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-acceptance": {
+   "name": "human acceptance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -102882,6 +102942,46 @@
    "string": 0.812,
    "cosine": 0.779,
    "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "scheduled pass",
+   "b": "scheduled full pass",
+   "b_id": "scheduled-full-pass",
+   "string": 0.848,
+   "cosine": 0.898,
+   "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RAG evaluation harness",
+   "b": "evaluation harnesses",
+   "b_id": "evaluation-harnesses",
+   "string": 0.878,
+   "cosine": 0.854,
+   "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "generation metrics",
+   "b": "detection metric",
+   "b_id": "detection-metric",
+   "string": 0.788,
+   "cosine": 0.796,
+   "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human acceptance",
+   "b": "human acceptance review",
+   "b_id": "human-acceptance-review",
+   "string": 0.821,
+   "cosine": 0.921,
+   "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

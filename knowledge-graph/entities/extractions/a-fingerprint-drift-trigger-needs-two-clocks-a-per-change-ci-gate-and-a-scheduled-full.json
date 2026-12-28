@@ -1,0 +1,101 @@
+{
+ "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0cb485667d1c9ddc",
+ "extracted_at": "2026-12-28T11:07:13-05:00",
+ "prompt_tokens": 1476,
+ "completion_tokens": 3312,
+ "reasoning_tokens": 2671,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 62.0,
+ "completion_tokens_all": 3312,
+ "entities": [
+  {
+   "name": "fingerprint drift trigger",
+   "type": "Concept",
+   "quote": "a fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass"
+  },
+  {
+   "name": "per-change CI gate",
+   "type": "Method",
+   "quote": "a fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass"
+  },
+  {
+   "name": "scheduled full pass",
+   "type": "Method",
+   "quote": "a fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass"
+  },
+  {
+   "name": "fingerprint",
+   "type": "Concept",
+   "quote": "the fingerprint is the instrument: snapshot the top-5 retrieved document IDs per eval query at index creation"
+  },
+  {
+   "name": "CI gate",
+   "type": "Method",
+   "quote": "the CI gate is the fast tripwire"
+  },
+  {
+   "name": "scheduled pass",
+   "type": "Method",
+   "quote": "the scheduled pass is the alarm"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "promote instructive failures into the golden set"
+  },
+  {
+   "name": "logged-query flywheel",
+   "type": "Method",
+   "quote": "The logged-query flywheel feeds the loop"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CI gate",
+   "relation": "contrasts_with",
+   "target": "scheduled pass",
+   "quote": "the CI gate is the fast tripwire for a regression inside a change, and the scheduled pass is the alarm for drift that no single PR caused",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets CI gate and scheduled pass against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "fingerprint drift trigger",
+   "relation": "uses",
+   "target": "per-change CI gate",
+   "quote": "a fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says trigger needs the gate; dependency, not use."
+  },
+  {
+   "source": "fingerprint drift trigger",
+   "relation": "uses",
+   "target": "scheduled full pass",
+   "quote": "a fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says trigger needs the scheduled pass; dependency, not use."
+  },
+  {
+   "source": "logged-query flywheel",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "The logged-query flywheel feeds the loop: sample production queries on a schedule, cluster failures by intent, and promote instructive failures into the golden set",
+   "verifier": "co_mention",
+   "verifier_reason": "Flywheel promotes failures into golden set; does not use it."
+  }
+ ]
+}

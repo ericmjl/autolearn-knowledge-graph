@@ -1,0 +1,190 @@
+{
+ "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "af9771d2023e7fb8",
+ "extracted_at": "2026-12-28T11:07:51-05:00",
+ "prompt_tokens": 1617,
+ "completion_tokens": 5825,
+ "reasoning_tokens": 4465,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 99.9,
+ "completion_tokens_all": 5825,
+ "entities": [
+  {
+   "name": "RAG evaluation harness",
+   "type": "Concept",
+   "quote": "The article describes a RAG evaluation harness that keeps a pipeline changeable"
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "Build a version-controlled golden set with real questions annotated with required passages and reference answers."
+  },
+  {
+   "name": "retrieval metrics",
+   "type": "Concept",
+   "quote": "Retrieval metrics are deterministic, fast, and model-free, and belong in every PR check."
+  },
+  {
+   "name": "generation metrics",
+   "type": "Concept",
+   "quote": "retrieval metrics kept separate from generation metrics"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "LLM-as-judge screening with human acceptance"
+  },
+  {
+   "name": "CI regression gates",
+   "type": "Concept",
+   "quote": "CI regression gates on every change"
+  },
+  {
+   "name": "Recall@k",
+   "type": "Metric",
+   "quote": "Recall@k, MRR, and nDCG score whether the needed passage ranked high enough"
+  },
+  {
+   "name": "MRR",
+   "type": "Metric",
+   "quote": "Recall@k, MRR, and nDCG score whether the needed passage ranked high enough"
+  },
+  {
+   "name": "nDCG",
+   "type": "Metric",
+   "quote": "Recall@k, MRR, and nDCG score whether the needed passage ranked high enough"
+  },
+  {
+   "name": "logged-query flywheel",
+   "type": "Concept",
+   "quote": "The logged-query flywheel: sample production queries, cluster by intent, promote instructive failures into the golden set."
+  },
+  {
+   "name": "human acceptance",
+   "type": "Concept",
+   "quote": "LLM-as-judge screening with human acceptance"
+  }
+ ],
+ "relations": [
+  {
+   "source": "golden set",
+   "relation": "part_of",
+   "target": "RAG evaluation harness",
+   "quote": "The article describes a RAG evaluation harness that keeps a pipeline changeable: a version-controlled golden set",
+   "verifier": "supported",
+   "verifier_reason": "Golden set is listed as a component of the harness."
+  },
+  {
+   "source": "retrieval metrics",
+   "relation": "contrasts_with",
+   "target": "generation metrics",
+   "quote": "retrieval metrics kept separate from generation metrics",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly keeps retrieval and generation metrics separate."
+  },
+  {
+   "source": "LLM-as-judge",
+   "relation": "part_of",
+   "target": "RAG evaluation harness",
+   "quote": "The article describes a RAG evaluation harness that keeps a pipeline changeable: a version-controlled golden set, retrieval metrics kept separate from generation metrics, LLM-as-judge screening with human acceptance",
+   "verifier": "supported",
+   "verifier_reason": "LLM-as-judge screening is listed as part of the harness."
+  },
+  {
+   "source": "LLM-as-judge",
+   "relation": "uses",
+   "target": "human acceptance",
+   "quote": "LLM-as-judge screening with human acceptance",
+   "verifier": "supported",
+   "verifier_reason": "Screening is explicitly done with human acceptance.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "logged-query flywheel",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "The logged-query flywheel: sample production queries, cluster by intent, promote instructive failures into the golden set.",
+   "verifier": "supported",
+   "verifier_reason": "Flywheel promotes failures into the golden set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RAG evaluation harness",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "The article describes a RAG evaluation harness that keeps a pipeline changeable: a version-controlled golden set",
+   "verifier": "supported",
+   "verifier_reason": "Harness is described as including a version-controlled golden set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RAG evaluation harness",
+   "relation": "uses",
+   "target": "retrieval metrics",
+   "quote": "The article describes a RAG evaluation harness that keeps a pipeline changeable: a version-controlled golden set, retrieval metrics kept separate from generation metrics",
+   "verifier": "supported",
+   "verifier_reason": "Harness includes retrieval metrics kept separate from generation metrics.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RAG evaluation harness",
+   "relation": "uses",
+   "target": "human acceptance",
+   "quote": "The article describes a RAG evaluation harness that keeps a pipeline changeable: a version-controlled golden set, retrieval metrics kept separate from generation metrics, LLM-as-judge screening with human acceptance",
+   "verifier": "supported",
+   "verifier_reason": "Harness includes LLM-as-judge screening with human acceptance.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "retrieval metrics",
+   "relation": "measured_by",
+   "target": "Recall@k",
+   "quote": "Retrieval metrics are deterministic, fast, and model-free, and belong in every PR check. Recall@k, MRR, and nDCG score whether the needed passage ranked high enough",
+   "verifier": "co_mention",
+   "verifier_reason": "Recall@k is named as a scoring metric, not a measure of retrieval metrics."
+  },
+  {
+   "source": "retrieval metrics",
+   "relation": "measured_by",
+   "target": "MRR",
+   "quote": "Retrieval metrics are deterministic, fast, and model-free, and belong in every PR check. Recall@k, MRR, and nDCG score whether the needed passage ranked high enough",
+   "verifier": "co_mention",
+   "verifier_reason": "MRR is named as a scoring metric, not a measure of retrieval metrics."
+  },
+  {
+   "source": "retrieval metrics",
+   "relation": "measured_by",
+   "target": "nDCG",
+   "quote": "Retrieval metrics are deterministic, fast, and model-free, and belong in every PR check. Recall@k, MRR, and nDCG score whether the needed passage ranked high enough",
+   "verifier": "co_mention",
+   "verifier_reason": "nDCG is named as a scoring metric, not a measure of retrieval metrics."
+  },
+  {
+   "source": "RAG evaluation harness",
+   "relation": "uses",
+   "target": "generation metrics",
+   "quote": "The article describes a RAG evaluation harness that keeps a pipeline changeable: a version-controlled golden set, retrieval metrics kept separate from generation metrics",
+   "verifier": "co_mention",
+   "verifier_reason": "Generation metrics are mentioned only as separate from retrieval metrics."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1387,
+ "completion_tokens": 1525,
+ "reasoning_tokens": 1067,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.9,
+ "completion_tokens_all": 1525,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "golden set",
+   "relation": "part_of",
+   "target": "RAG evaluation harness",
+   "verdict": "supported",
+   "reason": "Golden set is listed as a component of the harness."
+  },
+  {
+   "id": 1,
+   "source": "retrieval metrics",
+   "relation": "contrasts_with",
+   "target": "generation metrics",
+   "verdict": "supported",
+   "reason": "Quote explicitly keeps retrieval and generation metrics separate."
+  },
+  {
+   "id": 2,
+   "source": "retrieval metrics",
+   "relation": "measured_by",
+   "target": "Recall@k",
+   "verdict": "co_mention",
+   "reason": "Recall@k is named as a scoring metric, not a measure of retrieval metrics."
+  },
+  {
+   "id": 3,
+   "source": "retrieval metrics",
+   "relation": "measured_by",
+   "target": "MRR",
+   "verdict": "co_mention",
+   "reason": "MRR is named as a scoring metric, not a measure of retrieval metrics."
+  },
+  {
+   "id": 4,
+   "source": "retrieval metrics",
+   "relation": "measured_by",
+   "target": "nDCG",
+   "verdict": "co_mention",
+   "reason": "nDCG is named as a scoring metric, not a measure of retrieval metrics."
+  },
+  {
+   "id": 5,
+   "source": "LLM-as-judge",
+   "relation": "part_of",
+   "target": "RAG evaluation harness",
+   "verdict": "supported",
+   "reason": "LLM-as-judge screening is listed as part of the harness."
+  },
+  {
+   "id": 6,
+   "source": "LLM-as-judge",
+   "relation": "uses",
+   "target": "human acceptance",
+   "verdict": "supported",
+   "reason": "Screening is explicitly done with human acceptance."
+  },
+  {
+   "id": 7,
+   "source": "logged-query flywheel",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Flywheel promotes failures into the golden set."
+  },
+  {
+   "id": 8,
+   "source": "RAG evaluation harness",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Harness is described as including a version-controlled golden set."
+  },
+  {
+   "id": 9,
+   "source": "RAG evaluation harness",
+   "relation": "uses",
+   "target": "retrieval metrics",
+   "verdict": "supported",
+   "reason": "Harness includes retrieval metrics kept separate from generation metrics."
+  },
+  {
+   "id": 10,
+   "source": "RAG evaluation harness",
+   "relation": "uses",
+   "target": "generation metrics",
+   "verdict": "co_mention",
+   "reason": "Generation metrics are mentioned only as separate from retrieval metrics."
+  },
+  {
+   "id": 11,
+   "source": "RAG evaluation harness",
+   "relation": "uses",
+   "target": "human acceptance",
+   "verdict": "supported",
+   "reason": "Harness includes LLM-as-judge screening with human acceptance."
+  }
+ ]
+}

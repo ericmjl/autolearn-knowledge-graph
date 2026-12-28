@@ -1674,6 +1674,78 @@
   "how": "alias"
  },
  {
+  "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+  "kind": "evergreen",
+  "surface": "fingerprint drift trigger",
+  "type": "Concept",
+  "quote": "a fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass",
+  "id": "fingerprint-drift-trigger",
+  "how": "new"
+ },
+ {
+  "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+  "kind": "evergreen",
+  "surface": "per-change CI gate",
+  "type": "Method",
+  "quote": "a fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass",
+  "id": "per-change-ci-gate",
+  "how": "new"
+ },
+ {
+  "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+  "kind": "evergreen",
+  "surface": "scheduled full pass",
+  "type": "Method",
+  "quote": "a fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass",
+  "id": "scheduled-full-pass",
+  "how": "new"
+ },
+ {
+  "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+  "kind": "evergreen",
+  "surface": "fingerprint",
+  "type": "Concept",
+  "quote": "the fingerprint is the instrument: snapshot the top-5 retrieved document IDs per eval query at index creation",
+  "id": "fingerprint",
+  "how": "alias"
+ },
+ {
+  "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+  "kind": "evergreen",
+  "surface": "CI gate",
+  "type": "Method",
+  "quote": "the CI gate is the fast tripwire",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
+  "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+  "kind": "evergreen",
+  "surface": "scheduled pass",
+  "type": "Method",
+  "quote": "the scheduled pass is the alarm",
+  "id": "scheduled-pass",
+  "how": "new"
+ },
+ {
+  "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "promote instructive failures into the golden set",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+  "kind": "evergreen",
+  "surface": "logged-query flywheel",
+  "type": "Method",
+  "quote": "The logged-query flywheel feeds the loop",
+  "id": "logged-query-flywheel",
+  "how": "new"
+ },
+ {
   "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
   "kind": "evergreen",
   "surface": "canary",
@@ -39498,7 +39570,7 @@
   "type": "Tool",
   "quote": "In the judgecal source, an audit runs as a measurement problem",
   "id": "judgecal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
@@ -39525,7 +39597,7 @@
   "type": "Method",
   "quote": "each metric with a clustered-bootstrap confidence interval",
   "id": "clustered-bootstrap-confidence-interval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
@@ -39543,7 +39615,7 @@
   "type": "Method",
   "quote": "Benjamini-Hochberg q-values across the card",
   "id": "benjamini-hochberg",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
@@ -39552,7 +39624,7 @@
   "type": "Metric",
   "quote": "first-pick rate 64.7%",
   "id": "first-pick-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
@@ -39570,7 +39642,7 @@
   "type": "Concept",
   "quote": "Judge self-preference audits need statistical power, not just cadence",
   "id": "cadence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
@@ -78504,7 +78576,7 @@
   "type": "Method",
   "quote": "A planted-bias validation suite with a deterministic mock judge checks that every probe recovers known biases within its CI",
   "id": "planted-bias-validation-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
@@ -78513,7 +78585,7 @@
   "type": "Tool",
   "quote": "A deterministic mock judge injects analytically tractable position, verbosity, self-preference, template, and instability biases",
   "id": "deterministic-mock-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
@@ -78540,7 +78612,7 @@
   "type": "Paper",
   "quote": "The CALM taxonomy (arXiv 2410.02736) catalogs twelve distinct judge biases",
   "id": "calm-taxonomy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
@@ -78549,7 +78621,7 @@
   "type": "Metric",
   "quote": "minimum detectable effects computed against pre-registered effect-size floors",
   "id": "minimum-detectable-effects",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
@@ -78558,7 +78630,7 @@
   "type": "Concept",
   "quote": "produce a reliability card with card.json and card.md",
   "id": "reliability-card",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
@@ -78567,7 +78639,7 @@
   "type": "Paper",
   "quote": "a IJCNLP 2025 systematic study reports the median model flipping its verdict",
   "id": "ijcnlp-2025-systematic-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",
@@ -85372,6 +85444,105 @@
   "quote": "Re-run a small fixed canary subset on every release",
   "id": "canary-subset",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+  "kind": "source-note",
+  "surface": "RAG evaluation harness",
+  "type": "Concept",
+  "quote": "The article describes a RAG evaluation harness that keeps a pipeline changeable",
+  "id": "rag-evaluation-harness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+  "kind": "source-note",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "Build a version-controlled golden set with real questions annotated with required passages and reference answers.",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+  "kind": "source-note",
+  "surface": "retrieval metrics",
+  "type": "Concept",
+  "quote": "Retrieval metrics are deterministic, fast, and model-free, and belong in every PR check.",
+  "id": "retrieval-metrics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+  "kind": "source-note",
+  "surface": "generation metrics",
+  "type": "Concept",
+  "quote": "retrieval metrics kept separate from generation metrics",
+  "id": "generation-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "LLM-as-judge screening with human acceptance",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+  "kind": "source-note",
+  "surface": "CI regression gates",
+  "type": "Concept",
+  "quote": "CI regression gates on every change",
+  "id": "ci-regression-gates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+  "kind": "source-note",
+  "surface": "Recall@k",
+  "type": "Metric",
+  "quote": "Recall@k, MRR, and nDCG score whether the needed passage ranked high enough",
+  "id": "recall-k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+  "kind": "source-note",
+  "surface": "MRR",
+  "type": "Metric",
+  "quote": "Recall@k, MRR, and nDCG score whether the needed passage ranked high enough",
+  "id": "mrr",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+  "kind": "source-note",
+  "surface": "nDCG",
+  "type": "Metric",
+  "quote": "Recall@k, MRR, and nDCG score whether the needed passage ranked high enough",
+  "id": "ndcg",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+  "kind": "source-note",
+  "surface": "logged-query flywheel",
+  "type": "Concept",
+  "quote": "The logged-query flywheel: sample production queries, cluster by intent, promote instructive failures into the golden set.",
+  "id": "logged-query-flywheel",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+  "kind": "source-note",
+  "surface": "human acceptance",
+  "type": "Concept",
+  "quote": "LLM-as-judge screening with human acceptance",
+  "id": "human-acceptance",
+  "how": "new"
  },
  {
   "note": "notes-on-how-to-evaluate-an-ai-agent-before-production",

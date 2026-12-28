@@ -1,0 +1,46 @@
+{
+ "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 994,
+ "completion_tokens": 660,
+ "reasoning_tokens": 497,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.6,
+ "completion_tokens_all": 660,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "fingerprint drift trigger",
+   "relation": "uses",
+   "target": "per-change CI gate",
+   "verdict": "wrong_type",
+   "reason": "Quote says trigger needs the gate; dependency, not use."
+  },
+  {
+   "id": 1,
+   "source": "fingerprint drift trigger",
+   "relation": "uses",
+   "target": "scheduled full pass",
+   "verdict": "wrong_type",
+   "reason": "Quote says trigger needs the scheduled pass; dependency, not use."
+  },
+  {
+   "id": 2,
+   "source": "CI gate",
+   "relation": "contrasts_with",
+   "target": "scheduled pass",
+   "verdict": "supported",
+   "reason": "Quote sets CI gate and scheduled pass against each other."
+  },
+  {
+   "id": 3,
+   "source": "logged-query flywheel",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "co_mention",
+   "reason": "Flywheel promotes failures into golden set; does not use it."
+  }
+ ]
+}
