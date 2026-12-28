@@ -2575,6 +2575,13 @@
   "publication": "AI Testing Reviews",
   "date": "2026-07-07"
  },
+ "how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates": {
+  "title": "How to Evaluate a RAG System (Retrieval Metrics, Generation Metrics, CI Gates)",
+  "url": "https://changegamer.ai/articles/evaluating-rag-systems",
+  "authors": "Researched, AI agents · how we verify",
+  "publication": "ChangeGamer",
+  "date": "2026-08-23"
+ },
  "how-to-evaluate-an-ai-agent-before-production": {
   "title": "How to evaluate an AI agent before production",
   "url": "https://pimento.cloud/en/blog/ai-agent-evaluation-before-production",
