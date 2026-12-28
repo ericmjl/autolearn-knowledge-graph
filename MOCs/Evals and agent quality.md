@@ -399,6 +399,7 @@
 - [[notes-on-drift-detection-in-production|Drift Detection in Production]]
 - [[notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry|Flaky Tests: Quarantine With an Expiry, Not a Retry]]
 - [[notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations|How to Set LLM Drift Alert Thresholds from Repeated Baseline Evaluations]]
+- [[notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses|GateAdapt: Measurement-Gated Admission for Self-Modifying Agent Harnesses]]
 
 ## Notes
 
@@ -832,6 +833,7 @@
 - [[rolling-judge-samples-catch-user-drift-before-scores-drop|Rolling judge samples catch user drift before scores drop]]
 - [[expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing|Expiry dates and a ratchet make flake quarantine self-enforcing]]
 - [[a-calibrated-baseline-threshold-survives-replay-before-it-pages|A calibrated baseline threshold survives replay before it pages]]
+- [[evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff|Evidence-gated admission abstains instead of committing on a noise-floor diff]]
 
 ## Open questions
 

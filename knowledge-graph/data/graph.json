@@ -47407,6 +47407,74 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-calibrated-baseline-threshold-survives-replay-before-it-pages.md"
+    },
+    {
+      "id": "harness-edit",
+      "type": "Concept",
+      "label": "Harness Edit",
+      "created_at": "2026-12-28T14:06:16.583827Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits",
+        "notes-on-auditing-harness-tampering-in-self-improving-agents",
+        "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+        "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+        "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models",
+        "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
+        "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
+        "two-axis-tamper-audit-holds-the-self-improving-harness-honest"
+      ]
+    },
+    {
+      "id": "raw-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+      "type": "RawArticle",
+      "label": "GateAdapt: Measurement-Gated Admission for Self-Modifying Agent Harnesses",
+      "title": "GateAdapt: Measurement-Gated Admission for Self-Modifying Agent Harnesses",
+      "url": "https://taneemishere.github.io/gateadapt/",
+      "hash_sha256": "959d0ed94c995a50",
+      "fetched_at": "2026-12-28T14:01:16Z",
+      "fetch_status": "ok",
+      "domain": "taneemishere.github.io",
+      "path": "raw/gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses.md",
+      "created_at": "2026-12-28T14:06:16Z"
+    },
+    {
+      "id": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+      "type": "SourceNote",
+      "label": "Notes on: GateAdapt: Measurement-Gated Admission for Self-Modifying Agent Harnesses",
+      "title": "Notes on: GateAdapt: Measurement-Gated Admission for Self-Modifying Agent Harnesses",
+      "raw": "gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+      "url": "https://taneemishere.github.io/gateadapt/",
+      "created_at": "2026-12-28T14:02:28Z",
+      "updated_at": "2026-12-28T14:02:28Z",
+      "path": "source-notes/notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses.md"
+    },
+    {
+      "id": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+      "type": "EvergreenNote",
+      "label": "Evidence-gated admission abstains instead of committing on a noise-floor diff",
+      "title": "Evidence-gated admission abstains instead of committing on a noise-floor diff",
+      "slug": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+      "inputs": [
+        "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+        "fresh-state-bound-receipts-gate-release-not-green-tests"
+      ],
+      "provenance_urls": [
+        "https://taneemishere.github.io/gateadapt/",
+        "https://arxiv.org/html/2607.14890v1",
+        "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-28T14:05:11Z",
+      "updated_at": "2026-12-28T14:05:11Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff.md"
     }
   ],
   "edges": [
@@ -73945,6 +74013,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+      "target": "raw-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
       "target": "raw-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented"
     },
@@ -80923,6 +80996,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+      "target": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+      "target": "fresh-state-bound-receipts-gate-release-not-green-tests"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
       "target": "notes-on-dissent-breaking-false-consensus-in-multi-agent-debate-via-evidence-grounded-adaptive"
     },
@@ -87485,6 +87568,69 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-auditing-harness-tampering-in-self-improving-agents",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "two-axis-tamper-audit-holds-the-self-improving-harness-honest",
+      "target": "harness-edit",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
