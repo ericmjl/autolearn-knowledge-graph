@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1246,
+ "completion_tokens": 938,
+ "reasoning_tokens": 584,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.3,
+ "completion_tokens_all": 938,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Neo",
+   "relation": "uses",
+   "target": "multi-step reasoning",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Neo uses multi-step reasoning."
+  },
+  {
+   "id": 1,
+   "source": "Neo",
+   "relation": "uses",
+   "target": "GPU sandbox",
+   "verdict": "supported",
+   "reason": "Quote says Neo uses reasoning with knowledge base and GPU sandbox."
+  },
+  {
+   "id": 2,
+   "source": "Neo",
+   "relation": "evaluated_on",
+   "target": "MLEBench",
+   "verdict": "supported",
+   "reason": "Quote states Neo holds the #1 MLEBench score."
+  },
+  {
+   "id": 3,
+   "source": "Neo",
+   "relation": "contrasts_with",
+   "target": "RD-Agent",
+   "verdict": "supported",
+   "reason": "Quote sets Neo #1 vs RD-Agent on MLE-bench."
+  },
+  {
+   "id": 4,
+   "source": "Neo",
+   "relation": "contrasts_with",
+   "target": "AIDE",
+   "verdict": "supported",
+   "reason": "Quote sets Neo #1 vs AIDE on MLE-bench."
+  },
+  {
+   "id": 5,
+   "source": "Neo",
+   "relation": "uses",
+   "target": "JSON ledger",
+   "verdict": "co_mention",
+   "reason": "Quote says Neo describes a JSON ledger, not that it uses it."
+  },
+  {
+   "id": 6,
+   "source": "Neo",
+   "relation": "uses",
+   "target": "optimizer LLM",
+   "verdict": "co_mention",
+   "reason": "Quote says Neo describes an optimizer LLM, not that it uses it."
+  },
+  {
+   "id": 7,
+   "source": "Neo",
+   "relation": "uses",
+   "target": "target LLM",
+   "verdict": "co_mention",
+   "reason": "Quote says Neo describes a target LLM, not that it uses it."
+  },
+  {
+   "id": 8,
+   "source": "4-step workflow",
+   "relation": "part_of",
+   "target": "Neo",
+   "verdict": "supported",
+   "reason": "Quote attributes Neo's 4-step workflow to Neo."
+  }
+ ]
+}

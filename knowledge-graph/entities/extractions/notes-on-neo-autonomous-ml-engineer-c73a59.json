@@ -1,0 +1,155 @@
+{
+ "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1961f093916639dc",
+ "extracted_at": "2026-12-28T03:12:14-05:00",
+ "prompt_tokens": 1589,
+ "completion_tokens": 3257,
+ "reasoning_tokens": 2177,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 82.3,
+ "completion_tokens_all": 3257,
+ "entities": [
+  {
+   "name": "Neo",
+   "type": "Tool",
+   "quote": "Neo is an autonomous ML engineer that uses multi-step reasoning with a knowledge base and GPU sandbox to run hundreds of experiments and automatically select the best model."
+  },
+  {
+   "name": "MLEBench",
+   "type": "Dataset",
+   "quote": "34.2%, #1 Score on MLEBench in Aug 2025"
+  },
+  {
+   "name": "RD-Agent",
+   "type": "Tool",
+   "quote": "#1 vs RD-Agent & AIDE on MLE-bench"
+  },
+  {
+   "name": "AIDE",
+   "type": "Tool",
+   "quote": "#1 vs RD-Agent & AIDE on MLE-bench"
+  },
+  {
+   "name": "JSON ledger",
+   "type": "Tool",
+   "quote": "a JSON ledger that tracks every iteration until scores converge"
+  },
+  {
+   "name": "optimizer LLM",
+   "type": "Tool",
+   "quote": "an optimizer LLM that writes prompts and reads failure summaries"
+  },
+  {
+   "name": "target LLM",
+   "type": "Tool",
+   "quote": "a target LLM that runs batches against synthetic data"
+  },
+  {
+   "name": "4-step workflow",
+   "type": "Method",
+   "quote": "Every use case breaks into the same 4-step workflow"
+  },
+  {
+   "name": "multi-step reasoning",
+   "type": "Method",
+   "quote": "uses multi-step reasoning with a knowledge base and GPU sandbox"
+  },
+  {
+   "name": "GPU sandbox",
+   "type": "Tool",
+   "quote": "knowledge base and GPU sandbox"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Neo",
+   "relation": "uses",
+   "target": "multi-step reasoning",
+   "quote": "Neo uses multi-step reasoning with its extensive knowledge base and GPU sandbox",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Neo uses multi-step reasoning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Neo",
+   "relation": "uses",
+   "target": "GPU sandbox",
+   "quote": "Neo uses multi-step reasoning with its extensive knowledge base and GPU sandbox",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Neo uses reasoning with knowledge base and GPU sandbox.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Neo",
+   "relation": "evaluated_on",
+   "target": "MLEBench",
+   "quote": "Neo holds the #1 MLEBench score with 10x faster ML development.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Neo holds the #1 MLEBench score."
+  },
+  {
+   "source": "Neo",
+   "relation": "contrasts_with",
+   "target": "RD-Agent",
+   "quote": "Neo holds the #1 MLEBench score with 10x faster ML development. 34.2%, #1 Score on MLEBench in Aug 2025, #1 vs RD-Agent & AIDE on MLE-bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Neo #1 vs RD-Agent on MLE-bench."
+  },
+  {
+   "source": "Neo",
+   "relation": "contrasts_with",
+   "target": "AIDE",
+   "quote": "Neo holds the #1 MLEBench score with 10x faster ML development. 34.2%, #1 Score on MLEBench in Aug 2025, #1 vs RD-Agent & AIDE on MLE-bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Neo #1 vs AIDE on MLE-bench."
+  },
+  {
+   "source": "4-step workflow",
+   "relation": "part_of",
+   "target": "Neo",
+   "quote": "Neo's 4-step workflow covers task description, context, long runs, and steering.",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes Neo's 4-step workflow to Neo."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Neo",
+   "relation": "uses",
+   "target": "JSON ledger",
+   "quote": "Neo describes an optimizer LLM that writes prompts and reads failure summaries, a target LLM that runs batches against synthetic data, and a JSON ledger that tracks every iteration until scores converge.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says Neo describes a JSON ledger, not that it uses it."
+  },
+  {
+   "source": "Neo",
+   "relation": "uses",
+   "target": "optimizer LLM",
+   "quote": "Neo describes an optimizer LLM that writes prompts and reads failure summaries, a target LLM that runs batches against synthetic data, and a JSON ledger that tracks every iteration until scores converge.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says Neo describes an optimizer LLM, not that it uses it."
+  },
+  {
+   "source": "Neo",
+   "relation": "uses",
+   "target": "target LLM",
+   "quote": "Neo describes an optimizer LLM that writes prompts and reads failure summaries, a target LLM that runs batches against synthetic data, and a JSON ledger that tracks every iteration until scores converge.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says Neo describes a target LLM, not that it uses it."
+  }
+ ]
+}

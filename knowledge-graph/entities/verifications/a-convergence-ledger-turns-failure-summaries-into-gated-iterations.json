@@ -1,0 +1,46 @@
+{
+ "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1034,
+ "completion_tokens": 461,
+ "reasoning_tokens": 307,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.5,
+ "completion_tokens_all": 461,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Neo",
+   "relation": "evaluated_on",
+   "target": "MLEBench",
+   "verdict": "supported",
+   "reason": "Quote says Neo lands a 34.2% MLEBench score."
+  },
+  {
+   "id": 1,
+   "source": "Neo",
+   "relation": "uses",
+   "target": "multi-step reasoning",
+   "verdict": "supported",
+   "reason": "Quote says experiments run behind multi-step reasoning."
+  },
+  {
+   "id": 2,
+   "source": "Neo",
+   "relation": "contrasts_with",
+   "target": "RD-Agent",
+   "verdict": "supported",
+   "reason": "Quote says Neo holds #1 against RD-Agent."
+  },
+  {
+   "id": 3,
+   "source": "Neo",
+   "relation": "contrasts_with",
+   "target": "AIDE",
+   "verdict": "supported",
+   "reason": "Quote says Neo holds #1 against AIDE."
+  }
+ ]
+}

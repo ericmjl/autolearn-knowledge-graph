@@ -1179,6 +1179,96 @@
   "how": "alias"
  },
  {
+  "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+  "kind": "evergreen",
+  "surface": "Convergence ledger",
+  "type": "Concept",
+  "quote": "A convergence ledger turns observed failures into gated iterations, not a static eval set.",
+  "id": "convergence-ledger",
+  "how": "new"
+ },
+ {
+  "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+  "kind": "evergreen",
+  "surface": "failure-mining discipline",
+  "type": "Concept",
+  "quote": "That loop is the runtime counterpart of a failure-mining discipline",
+  "id": "failure-mining-discipline",
+  "how": "new"
+ },
+ {
+  "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+  "kind": "evergreen",
+  "surface": "Neo",
+  "type": "Tool",
+  "quote": "According to the Neo source, the mechanics run hundreds of experiments",
+  "id": "neo",
+  "how": "alias"
+ },
+ {
+  "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+  "kind": "evergreen",
+  "surface": "MLEBench",
+  "type": "Dataset",
+  "quote": "land a 34.2% MLEBench score",
+  "id": "mlebench",
+  "how": "alias"
+ },
+ {
+  "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+  "kind": "evergreen",
+  "surface": "RD-Agent",
+  "type": "Tool",
+  "quote": "hold #1 against RD-Agent and AIDE",
+  "id": "rd-agent",
+  "how": "alias"
+ },
+ {
+  "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+  "kind": "evergreen",
+  "surface": "AIDE",
+  "type": "Tool",
+  "quote": "hold #1 against RD-Agent and AIDE",
+  "id": "aide",
+  "how": "alias"
+ },
+ {
+  "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+  "kind": "evergreen",
+  "surface": "multi-step reasoning",
+  "type": "Method",
+  "quote": "run hundreds of experiments behind multi-step reasoning",
+  "id": "multi-step-reasoning",
+  "how": "alias"
+ },
+ {
+  "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+  "kind": "evergreen",
+  "surface": "JSON ledger",
+  "type": "Tool",
+  "quote": "a JSON ledger tracks every iteration until scores converge",
+  "id": "json-ledger",
+  "how": "alias"
+ },
+ {
+  "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+  "kind": "evergreen",
+  "surface": "triage records",
+  "type": "Concept",
+  "quote": "candidates become triage records",
+  "id": "triage-records",
+  "how": "new"
+ },
+ {
+  "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+  "kind": "evergreen",
+  "surface": "review boundary",
+  "type": "Concept",
+  "quote": "gate the promotion on a review boundary",
+  "id": "review-boundary",
+  "how": "new"
+ },
+ {
   "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
   "kind": "evergreen",
   "surface": "golden set",
@@ -14856,7 +14946,7 @@
   "type": "Tool",
   "quote": "Runloop's 0.89s median sits 10ms below Modal's 0.88s",
   "id": "runloop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
@@ -14892,7 +14982,7 @@
   "type": "Dataset",
   "quote": "Daytona posts a 0.27-second median in the August 100-way burst yet completed only 37 of 100 attempts",
   "id": "august-100-way-burst",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
@@ -14928,7 +15018,7 @@
   "type": "Concept",
   "quote": "the 0.27s container-pool row is a warm pool exhausted",
   "id": "warm-pool-exhausted",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
@@ -14937,7 +15027,7 @@
   "type": "Concept",
   "quote": "the pool behind it is a capacity bet",
   "id": "capacity-bet",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
@@ -44196,7 +44286,7 @@
   "type": "Person",
   "quote": "Dora Noda writes that the August 21, 2026 ComputeSDK burst benchmark",
   "id": "dora-noda",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
@@ -44205,7 +44295,7 @@
   "type": "Dataset",
   "quote": "the August 21, 2026 ComputeSDK burst benchmark",
   "id": "computesdk-burst-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
@@ -44286,7 +44376,7 @@
   "type": "Dataset",
   "quote": "Superagent's agent-experience benchmark (an AI coding agent named Sol live-testing ten providers on August 27, 2026)",
   "id": "agent-experience-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
@@ -44295,7 +44385,7 @@
   "type": "Tool",
   "quote": "restore snapshots (~125ms class, NumaVM March 2026)",
   "id": "numavm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-1-introduction-d39377",
@@ -102858,6 +102948,96 @@
   "type": "Dataset",
   "quote": "The DLQ is also the best source of real edge cases for the eval set.",
   "id": "eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
+  "kind": "source-note",
+  "surface": "Neo",
+  "type": "Tool",
+  "quote": "Neo is an autonomous ML engineer that uses multi-step reasoning with a knowledge base and GPU sandbox to run hundreds of experiments and automatically select the best model.",
+  "id": "neo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
+  "kind": "source-note",
+  "surface": "MLEBench",
+  "type": "Dataset",
+  "quote": "34.2%, #1 Score on MLEBench in Aug 2025",
+  "id": "mlebench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
+  "kind": "source-note",
+  "surface": "RD-Agent",
+  "type": "Tool",
+  "quote": "#1 vs RD-Agent & AIDE on MLE-bench",
+  "id": "rd-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
+  "kind": "source-note",
+  "surface": "AIDE",
+  "type": "Tool",
+  "quote": "#1 vs RD-Agent & AIDE on MLE-bench",
+  "id": "aide",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
+  "kind": "source-note",
+  "surface": "JSON ledger",
+  "type": "Tool",
+  "quote": "a JSON ledger that tracks every iteration until scores converge",
+  "id": "json-ledger",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
+  "kind": "source-note",
+  "surface": "optimizer LLM",
+  "type": "Tool",
+  "quote": "an optimizer LLM that writes prompts and reads failure summaries",
+  "id": "optimizer-llm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
+  "kind": "source-note",
+  "surface": "target LLM",
+  "type": "Tool",
+  "quote": "a target LLM that runs batches against synthetic data",
+  "id": "target-llm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
+  "kind": "source-note",
+  "surface": "4-step workflow",
+  "type": "Method",
+  "quote": "Every use case breaks into the same 4-step workflow",
+  "id": "4-step-workflow",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
+  "kind": "source-note",
+  "surface": "multi-step reasoning",
+  "type": "Method",
+  "quote": "uses multi-step reasoning with a knowledge base and GPU sandbox",
+  "id": "multi-step-reasoning",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
+  "kind": "source-note",
+  "surface": "GPU sandbox",
+  "type": "Tool",
+  "quote": "knowledge base and GPU sandbox",
+  "id": "gpu-sandbox",
   "how": "alias"
  },
  {

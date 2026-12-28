@@ -65717,6 +65717,48 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "convergence-ledger": {
+   "name": "Convergence ledger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-mining-discipline": {
+   "name": "failure-mining discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "triage-records": {
+   "name": "triage records",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "review-boundary": {
+   "name": "review boundary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "optimizer-llm": {
+   "name": "optimizer LLM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "target-llm": {
+   "name": "target LLM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "4-step-workflow": {
+   "name": "4-step workflow",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -101812,6 +101854,36 @@
    "string": 0.791,
    "cosine": 0.848,
    "note": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "triage records",
+   "b": "Trace Records",
+   "b_id": "trace-records",
+   "string": 0.88,
+   "cosine": 0.728,
+   "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "review boundary",
+   "b": "tier boundary",
+   "b_id": "tier-boundary",
+   "string": 0.786,
+   "cosine": 0.736,
+   "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "4-step workflow",
+   "b": "split workflow",
+   "b_id": "split-workflow",
+   "string": 0.759,
+   "cosine": 0.739,
+   "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
