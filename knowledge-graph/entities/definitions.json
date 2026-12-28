@@ -17868,24 +17868,24 @@
    "verifier_reason": "Passage describes context resets with structured handoff files carrying previous state and next steps."
   },
   "context-rot": {
-   "evidence_quote": "context rot degrades recall as window size grows",
-   "generated_at": "2026-12-07T13:19:29-05:00",
-   "input_hash": "a418f04551333a5c",
+   "evidence_quote": "Context rot degrades accuracy as input grows.",
+   "generated_at": "2026-12-28T00:48:39-05:00",
+   "input_hash": "017ce00878da2e8f",
    "model": "inkling-2-mini",
    "name": "context rot",
    "prompt_version": "d4",
    "source_notes": [
     "context-signals-outrank-context-size",
+    "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
     "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
     "notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance",
     "notes-on-effective-context-engineering-for-ai-agents",
-    "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
-    "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal"
+    "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework"
    ],
-   "text": "Context rot is the degradation of recall as input tokens grow, making context a finite resource for long-running agents.",
+   "text": "Context rot is a degradation in recall and accuracy as input grows and window size increases, making context a finite resource.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state context rot degrades recall as input tokens/window size grow, making context a finite resource for long-running agents."
+   "verifier_reason": "Passages state context rot degrades recall/accuracy as input or window grows, and that finite attention budget makes context a finite resource."
   },
   "context-rotation": {
    "evidence_quote": "domain vocabulary lost after context rotation",
@@ -18907,8 +18907,8 @@
   },
   "cost": {
    "evidence_quote": "harness choice barely moves success rate but shifts cost sharply",
-   "generated_at": "2026-12-27T22:47:24-05:00",
-   "input_hash": "8b185d4ff97214d2",
+   "generated_at": "2026-12-28T00:48:39-05:00",
+   "input_hash": "76b76bfdc3a64fe8",
    "model": "inkling-2-mini",
    "name": "cost",
    "prompt_version": "d4",
@@ -18917,13 +18917,13 @@
     "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
     "notes-on-agent-harnesses-need-their-ebpf",
     "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
-    "notes-on-harness-affects-cost-more-than-correctness",
-    "notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana"
+    "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+    "notes-on-harness-affects-cost-more-than-correctness"
    ],
-   "text": "Cost is the expense of running a model, harness, or call type, tracked per document, task, or call and compared against accuracy and latency.",
+   "text": "Cost is the expense measure used to compare agents, harnesses, and models, reported per document, per question, or relative to a baseline.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages track cost per document, task, call type, and harness, compared against accuracy and latency."
+   "verifier_reason": "Passages use cost to compare agents, harnesses, and models, reported per document, per question, or relative to a baseline."
   },
   "cost-accuracy-frontier": {
    "generated_at": "2026-12-04T16:38:10-05:00",
@@ -35692,22 +35692,24 @@
    "verifier_reason": "Passage states it is the enterprise answer connected to LLMs via MCP or API with freshness propagated automatically as pipelines run."
   },
   "gpqa-diamond": {
-   "evidence_quote": "recovers 56.3% of the loss in mean monitorability and 60.8% of the worst-case loss on GPQA-Diamond",
-   "generated_at": "2026-12-10T08:44:17-05:00",
-   "input_hash": "6c4c297f13129a83",
+   "evidence_quote": "Standardized open-source benchmarks (GPQA Diamond, BIG-Bench Hard, MuSR, TruthfulQA, BBEH, AIME 2025) run against your own deployment",
+   "generated_at": "2026-12-28T00:48:39-05:00",
+   "input_hash": "10b3988f394c38c9",
    "model": "inkling-2-mini",
    "name": "GPQA-Diamond",
    "prompt_version": "d4",
    "source_notes": [
+    "a-token-canary-catches-silent-model-change-before-accuracy-does",
+    "benchmark-price-falls-fastest-at-sota-debut",
     "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
+    "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
     "monitorability-is-a-trainable-attribute-of-a-policy",
-    "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
-    "notes-on-paper-page-ventor-qtest-threat-model-driven-verification-of-vendor-hosted-llm-apis"
+    "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft"
    ],
-   "text": "GPQA-Diamond is a benchmark used to measure model accuracy and monitorability loss, including mean and worst-case loss.",
+   "text": "GPQA Diamond is a standardized open-source reasoning-heavy benchmark used to evaluate models and as a release-gate check.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages tie GPQA-Diamond to accuracy and mean/worst-case monitorability loss."
+   "verifier_reason": "Passages call GPQA Diamond a standardized open-source reasoning-heavy benchmark used for evaluation and as a practical release-gate choice."
   },
   "gpt": {
    "generated_at": "2026-12-27T23:48:01-05:00",
@@ -36133,22 +36135,23 @@
    "verifier_reason": "Passages show GPT-5.6 Sol as harness proposer, verifier, and benchmark participant (ARC-AGI-3, HackBench)."
   },
   "gpt-6-astra": {
-   "evidence_quote": "beating GPT-6 Astra by 2.4 and 5.6 points",
-   "generated_at": "2026-12-05T22:16:58-05:00",
-   "input_hash": "a308ed9b9917f776",
+   "evidence_quote": "In the reinforcement learning run that produced GPT-6 Astra, OpenAI flagged 0.27% of compaction summaries",
+   "generated_at": "2026-12-28T00:48:39-05:00",
+   "input_hash": "342635bb0b45cd51",
    "model": "inkling-2-mini",
    "name": "GPT-6 Astra",
    "prompt_version": "d4",
    "source_notes": [
     "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
-    "notes-on-can-compaction-summaries-be-trusted",
-    "notes-on-combatting-adversarial-distillation",
-    "server-side-binding-controls-close-replayable-encrypted-reasoning"
+    "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+    "harness-rankings-do-not-transfer-across-models",
+    "notes-on-an-agent-s-own-compaction-summary-is-untrusted-input",
+    "notes-on-benchmarking-the-benchmarks-fidian"
    ],
-   "text": "GPT-6 Astra is a model used as a benchmark and safeguard reference point, compared against on benchmarks and in adaptive red-team evaluations.",
+   "text": "GPT-6 Astra is a model in the Astra family, produced by a reinforcement learning run and used as a reference point on benchmarks such as DeepSWE, Terminal-Bench, LiveCodeBench, SWE-bench Pro V2, SpreadsheetBench 2, SciCode, and Harvey LAB.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages compare GPT-6 Astra on benchmarks and use it as a safeguard/red-team reference point."
+   "verifier_reason": "Passages identify GPT-6 Astra as an Astra-family model from an RL run, used as a benchmark reference across DeepSWE, Terminal-Bench, LiveCodeBench, SWE-bench Pro V2, SpreadsheetBench 2, SciCode, and Harvey LAB."
   },
   "gpt-6.1-sol": {
    "evidence_quote": "the best LLM judge, GPT 6 Sol, reached 0.902",
@@ -36858,24 +36861,24 @@
    "verifier_reason": "Passage explicitly defines the growth loop as failure -> trace -> test case -> golden dataset gating releases."
   },
   "grpo": {
-   "evidence_quote": "then Group Relative Policy Optimization (GRPO)",
-   "generated_at": "2026-12-13T15:49:12-05:00",
-   "input_hash": "4e4f7ef4066574cf",
+   "evidence_quote": "within each rollout group, outcomes become relative advantages shared across all model-generated tokens",
+   "generated_at": "2026-12-28T00:49:11-05:00",
+   "input_hash": "d87c295740fba0dc",
    "model": "inkling-2-mini",
    "name": "GRPO",
    "prompt_version": "d4",
    "source_notes": [
+    "cheap-output-checks-match-internal-probes-on-verifiable-rewards",
     "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
     "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
     "notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier",
     "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents",
-    "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
-    "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable"
+    "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents-5c772e"
    ],
-   "text": "GRPO is a reinforcement-learning method used to train agents and verifiers, often with a binary pass/fail reward after supervised fine-tuning.",
+   "text": "GRPO is a reinforcement-learning optimization method that turns rollout outcomes into relative advantages shared across model-generated tokens, often with binary pass/fail or outcome rewards.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe GRPO as a training method (after SFT) using binary pass/fail reward, used for agents and verifiers."
+   "verifier_reason": "Passages describe GRPO as RL training with binary pass/fail or outcome rewards, turning rollout outcomes into relative advantages shared across model-generated tokens."
   },
   "grpo-resampling": {
    "generated_at": "2026-12-06T00:32:20-05:00",
@@ -36892,9 +36895,9 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "gsm8k": {
-   "evidence_quote": "with striking gains on benchmarks such as GSM8K",
-   "generated_at": "2026-12-12T04:49:01-05:00",
-   "input_hash": "fbaf6b400fb7fe75",
+   "evidence_quote": "The registered five-model audit on 200 GSM8K and 200 ARC-Challenge items found no exposure-consistent advantage",
+   "generated_at": "2026-12-28T00:49:11-05:00",
+   "input_hash": "e53d3738b9b71de8",
    "model": "inkling-2-mini",
    "name": "GSM8K",
    "prompt_version": "d4",
@@ -36902,14 +36905,14 @@
     "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
     "capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles",
     "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
+    "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
     "multi-path-reasoning-extends-chain-of-thought-to-planning",
-    "notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble",
-    "notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al"
+    "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic"
    ],
-   "text": "GSM8K is a benchmark used to measure arithmetic reasoning accuracy of large language models.",
+   "text": "GSM8K is a benchmark dataset used to measure model accuracy and to test contamination or leakage.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly cite GSM8K as a benchmark for arithmetic reasoning with accuracy scores (e.g., 97.33%, striking gains)."
+   "verifier_reason": "Passages use GSM8K as a benchmark for model accuracy and for contamination/leakage audits and detection."
   },
   "guard": {
    "evidence_quote": "the mechanism is to decompose each task into a pre-execution checklist of atomic binary predicates",
@@ -36958,24 +36961,24 @@
    "verifier_reason": "Passage describes guardrail models as separate models for safety classification, requiring extra inference latency and computational resources."
   },
   "guardrails": {
-   "evidence_quote": "evaluations are converted into runtime guardrails that block or steer risky actions instead of flagging problems after the fact",
-   "generated_at": "2026-12-13T21:48:57-05:00",
-   "input_hash": "ba070ad7acd39abc",
+   "evidence_quote": "a guardrail is a hardcoded, non-overrideable cap on the cost and complexity of one agent execution",
+   "generated_at": "2026-12-28T00:49:11-05:00",
+   "input_hash": "5f15730cfa5b4ca6",
    "model": "inkling-2-mini",
    "name": "guardrails",
    "prompt_version": "d4",
    "source_notes": [
+    "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+    "hardcoded-spend-guardrails-turn-loop-convergence-into-an-observable-terminal-event",
     "notes-on-agent-observability-splunk",
     "notes-on-agent-observability-splunk-492f2a",
-    "notes-on-agent-observability-splunk-ca1da2",
-    "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
-    "notes-on-the-lethal-trifecta-for-ai-agents-simon-willison",
-    "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication"
+    "notes-on-agent-observability-splunk-6c47c1",
+    "notes-on-agent-observability-splunk-ca1da2"
    ],
-   "text": "Guardrails are runtime checks that must happen during execution, blocking or steering risky agent actions rather than flagging problems after the fact; passages note they are unreliable and not trustworthy on their own.",
+   "text": "Guardrails are runtime limits or checks that keep agent behavior within bounds, such as hardcoded caps on cost and complexity or rules that block or steer risky actions.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe guardrails as runtime checks during execution that block or steer risky actions, and note they are unreliable/not trustworthy on their own."
+   "verifier_reason": "Passages define guardrails as hardcoded caps/limits and runtime checks that block or steer risky actions."
   },
   "guardrails-first-stack": {
    "evidence_quote": "Hugging Face's AI-based security stack correlated runtime analysis and SIEM signals into a coherent attack signal but failed to raise the alert's criticality",
@@ -37008,9 +37011,9 @@
    "verifier_reason": "Passage lists Guava among training benchmarks with percentages compared against other systems."
   },
   "gvisor": {
-   "evidence_quote": "Level 2 gVisor user-space kernel",
-   "generated_at": "2026-12-05T04:17:24-05:00",
-   "input_hash": "5c4088a47540f292",
+   "evidence_quote": "gVisor (runsc) gives a user-space kernel boundary, dense bin-packing and strong syscall interception for typical Python, Node or Go coding agents",
+   "generated_at": "2026-12-28T00:49:11-05:00",
+   "input_hash": "064e5ae593293fb2",
    "model": "inkling-2-mini",
    "name": "gVisor",
    "prompt_version": "d4",
@@ -37018,12 +37021,14 @@
     "containment-depth-tracks-how-hostile-the-agent-s-code-is",
     "live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox",
     "notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies",
-    "notes-on-securing-our-frontier-model-training-environment"
+    "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+    "notes-on-securing-our-frontier-model-training-environment",
+    "warm-pools-buy-fast-startup-only-when-image-pull-and-hydration-leave-the-wait-path"
    ],
-   "text": "gVisor is a sandbox isolation layer and user-space kernel used for LLM-generated code and agent sandboxes.",
+   "text": "gVisor is a sandboxing runtime that gives a user-space kernel boundary and strong syscall interception for untrusted or LLM-generated code.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe gVisor as a user-space kernel/sandbox isolation layer for LLM-generated code and agent sandboxes."
+   "verifier_reason": "Passages describe gVisor as a sandboxing runtime with a user-space kernel boundary and strong syscall interception for untrusted/LLM-generated code."
   },
   "gwet-s-ac2": {
    "evidence_quote": "Gwet's AC2 or Spearman and Kendall rank correlations track agreement better than Cohen's kappa or Krippendorff's alpha",
@@ -37104,8 +37109,8 @@
   },
   "haiku": {
    "evidence_quote": "Small models (Haiku/Mini-class) cover formatting, classification and simple Q&A",
-   "generated_at": "2026-12-12T07:45:44-05:00",
-   "input_hash": "581b8d76452bb154",
+   "generated_at": "2026-12-28T00:49:42-05:00",
+   "input_hash": "bf9ee6a1af74c0d5",
    "model": "inkling-2-mini",
    "name": "Haiku",
    "prompt_version": "d4",
@@ -37115,12 +37120,12 @@
     "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
     "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
     "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
-    "on-a-long-window-compaction-moves-into-the-model"
+    "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape"
    ],
-   "text": "Haiku is a small model used for formatting, classification, simple Q&A, verification subagents, and long-horizon runs, compared on cost and success.",
+   "text": "Haiku is a small model used for formatting, classification, simple Q&A and verification subagents, and is compared with larger models in benchmarks.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show Haiku as a small model used for formatting, classification, Q&A, verification subagents, and long-horizon runs, compared on cost and success."
+   "verifier_reason": "Passages call Haiku a small model covering formatting, classification and simple Q&A, used as a verification subagent, and compared against larger models in benchmarks."
   },
   "haiku-4.5": {
    "evidence_quote": "Haiku 4.5 in the Claude ecosystem",
@@ -37578,9 +37583,9 @@
    "verifier_reason": "Passage shows harmonic mean combining clean and adversarial accuracy to compare systems overall (statistically tied)."
   },
   "harness": {
-   "evidence_quote": "An agent is a model plus a harness, and the harness decides what the model sees, how the agent calls tools, and how it hands over the final answer.",
-   "generated_at": "2026-12-11T10:45:20-05:00",
-   "input_hash": "72d1d9993ba2b89f",
+   "evidence_quote": "the harness decides what the model sees, how the agent calls tools, and how it hands over the final answer",
+   "generated_at": "2026-12-28T00:49:42-05:00",
+   "input_hash": "ef0ae884cd6aac0c",
    "model": "inkling-2-mini",
    "name": "harness",
    "prompt_version": "d4",
@@ -37589,13 +37594,13 @@
     "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
     "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
     "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
-    "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
-    "held-out-cases-are-finite-inventory-never-a-renewable-service"
+    "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+    "held-constant-model-gains-from-harness-configuration-not-from-model-choice"
    ],
-   "text": "A harness is the loop and configuration around a model that decides what the model sees, how the agent calls tools, the turns and final handover, and strongly affects benchmark scores and cost.",
+   "text": "A harness is the loop around a model that decides what the model sees, how the agent calls tools, how trials end, and how the final answer is handed over.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define the harness as the loop/configuration around the model deciding turns, tool calls, what the model sees and final handover, affecting scores and cost."
+   "verifier_reason": "Passages define the harness as the loop around the model deciding what the model sees, tool calls, trial endings and final-answer handover."
   },
   "harness-bench": {
    "evidence_quote": "The paper reports Harness-Bench results: on 274 general tasks and 1,408 scored modules",
@@ -38027,22 +38032,24 @@
    "verifier_reason": "Passage states Harvey rebuilt Connector Library around an MCP Policy Engine enforcing runtime controls beyond initial review."
   },
   "harvey-lab": {
-   "evidence_quote": "more than 60% of Harvey LAB results that passed every criterion carried material hallucinations",
-   "generated_at": "2026-12-05T20:26:21-05:00",
-   "input_hash": "bb14914b4584c178",
+   "evidence_quote": "Harvey LAB (29% Recall; GPT-6.3 Astra solves 92.0% under Oracle vs 15.0% official)",
+   "generated_at": "2026-12-28T00:49:42-05:00",
+   "input_hash": "8cfd897ea459815c",
    "model": "inkling-2-mini",
    "name": "Harvey LAB",
    "prompt_version": "d4",
    "source_notes": [
+    "broken-verifiers-inflate-self-scored-progress-far-beyond-true-gains",
+    "notes-on-benchmarking-the-benchmarks-fidian",
     "notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses",
     "notes-on-uncovering-errors-in-ai-s-most-popular-benchmarks",
     "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
     "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks"
    ],
-   "text": "Harvey LAB is a benchmark scored by a judging model; it measures agent performance and has been criticized for grading issues, including material hallucinations in results that passed every criterion.",
+   "text": "Harvey LAB is a benchmark whose criteria are graded by verifiers and judges and used to measure agent success and grader reliability.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages identify it as a benchmark scored by a judging model, with grading issues including material hallucinations in results passing every criterion."
+   "verifier_reason": "Passages describe Harvey LAB as a benchmark scored by a judging model, used to measure agent success and grader Recall/Precision reliability."
   },
   "harvey-mcp-policy-engine": {
    "evidence_quote": "tools are pinned against an approved baseline, arguments are assessed by capacity and authority rather than by read/write labels, and every proposed call is checked against structured annotations and call history in a Rego policy before it runs",
@@ -38180,21 +38187,24 @@
    "verifier_reason": "Passages describe multiple gateway instances running behind health checks so a single fault has a sibling to route around."
   },
   "healthbench": {
-   "evidence_quote": "HealthBench meta-evaluation subset (29,511 physician-labeled criterion judgments)",
-   "generated_at": "2026-12-10T06:45:47-05:00",
-   "input_hash": "1c4898da2d6f1932",
+   "evidence_quote": "on HealthBench, a medical chat benchmark with subjective rubrics",
+   "generated_at": "2026-12-28T00:49:42-05:00",
+   "input_hash": "3269e9ecba237c7e",
    "model": "inkling-2-mini",
    "name": "HealthBench",
    "prompt_version": "d4",
    "source_notes": [
     "a-standing-calibration-needs-a-weekly-transportability-audit",
+    "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+    "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
     "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+    "notes-on-judging-the-judges-confidence-and-disagreement-in-rubrics-as-rewards",
     "notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning"
    ],
-   "text": "HealthBench is a meta-evaluation benchmark of physician-labeled criterion judgments, used to evaluate judges and to measure self-praise effects.",
+   "text": "HealthBench is a medical chat benchmark with subjective rubrics, used to evaluate judges and model scores.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe HealthBench as a meta-evaluation subset of physician-labeled criterion judgments used to evaluate judges and measure self-praise."
+   "verifier_reason": "Passages call HealthBench a medical chat benchmark with subjective rubrics, used to evaluate judges and model scores."
   },
   "healthy-controls": {
    "evidence_quote": "healthy controls using the same tools and decision path",
@@ -91108,5 +91118,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-27T23:49:58-05:00"
+ "updated_at": "2026-12-28T00:50:14-05:00"
 }

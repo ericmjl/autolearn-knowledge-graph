@@ -18027,6 +18027,15 @@
   "how": "alias"
  },
  {
+  "note": "compaction-is-a-ladder-of-cuts-not-a-single-threshold",
+  "kind": "evergreen",
+  "surface": "Context compaction",
+  "type": "Concept",
+  "quote": "Context compaction and why long agent sessions degrade",
+  "id": "context-compaction",
+  "how": "alias"
+ },
+ {
   "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
   "kind": "evergreen",
   "surface": "Compaction",
@@ -23937,7 +23946,7 @@
   "type": "Concept",
   "quote": "That on-demand load is the first half of honesty.",
   "id": "honesty",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
@@ -23955,7 +23964,7 @@
   "type": "Tool",
   "quote": "An advisor keeps one ToolIndex per session and rebuilds it only on the tool-set change",
   "id": "toolindex",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
@@ -23973,7 +23982,7 @@
   "type": "Dataset",
   "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic.",
   "id": "28-tool-benchmarks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
@@ -23982,7 +23991,7 @@
   "type": "Concept",
   "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic.",
   "id": "tokens-per-request",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
@@ -23991,7 +24000,7 @@
   "type": "Concept",
   "quote": "rebuilds it only on the tool-set change",
   "id": "tool-set-change",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
@@ -24027,7 +24036,7 @@
   "type": "Tool",
   "quote": "a call without a session id fails with an IllegalArgumentException",
   "id": "illegalargumentexception",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
@@ -24036,7 +24045,7 @@
   "type": "Paper",
   "quote": "In the Spring AI guide, the re-index trigger is the second half",
   "id": "spring-ai-guide",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
@@ -64242,6 +64251,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+  "kind": "source-note",
+  "surface": "Context rot",
+  "type": "Concept",
+  "quote": "Context rot degrades accuracy as input grows.",
+  "id": "context-rot",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+  "kind": "source-note",
+  "surface": "governance decay",
+  "type": "Concept",
+  "quote": "governance decay shows violations rising from 0% in full context to 30-59% after compaction unless the policy is kept outside the summary.",
+  "id": "governance-decay",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+  "kind": "source-note",
+  "surface": "Masking",
+  "type": "Method",
+  "quote": "Masking often matches or beats summarization on cost and quality.",
+  "id": "masking",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+  "kind": "source-note",
+  "surface": "summarization",
+  "type": "Method",
+  "quote": "In a SWE-bench Verified study, LLM summarization ran agents longer (Gemini 2.5 Flash averaged 52 turns, about 15% more than masking).",
+  "id": "summarization",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+  "kind": "source-note",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "governance decay shows violations rising from 0% in full context to 30-59% after compaction unless the policy is kept outside the summary.",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Claude Code auto-compacts at the model limit or an explicit token count (100K-1M), Codex compacts after a final response",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+  "kind": "source-note",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "Claude Code auto-compacts at the model limit or an explicit token count (100K-1M), Codex compacts after a final response",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+  "kind": "source-note",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "In a SWE-bench Verified study, LLM summarization ran agents longer (Gemini 2.5 Flash averaged 52 turns, about 15% more than masking).",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+  "kind": "source-note",
+  "surface": "Qwen3-Coder 480B",
+  "type": "Tool",
+  "quote": "on Qwen3-Coder 480B, hybrid masking-plus-summary cut cost 7% against masking alone and 11% against summarization alone",
+  "id": "qwen3-coder-480b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Context rot degrades accuracy as input grows.",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+  "kind": "source-note",
+  "surface": "violations",
+  "type": "Metric",
+  "quote": "governance decay shows violations rising from 0% in full context to 30-59% after compaction unless the policy is kept outside the summary.",
+  "id": "violation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+  "kind": "source-note",
+  "surface": "cost",
+  "type": "Metric",
+  "quote": "on Qwen3-Coder 480B, hybrid masking-plus-summary cut cost 7% against masking alone and 11% against summarization alone",
+  "id": "cost",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-context-compaction-in-llm-agents-part-4-theory-and-safety-nazmi",
   "kind": "source-note",
   "surface": "Context Compaction in LLM Agents: Part 4 - Theory and Safety",
@@ -79260,7 +79377,7 @@
   "type": "Concept",
   "quote": "Notes on: Guide: Dynamic Tool Discovery",
   "id": "dynamic-tool-discovery",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-guide-dynamic-tool-discovery",
@@ -79278,7 +79395,7 @@
   "type": "Tool",
   "quote": "A Spring AI guide describing the Tool Search pattern",
   "id": "spring-ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-guide-dynamic-tool-discovery",
@@ -79341,7 +79458,7 @@
   "type": "Tool",
   "quote": "RegexToolIndex needs nothing more",
   "id": "regextoolindex",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-guide-dynamic-tool-discovery",
@@ -79350,7 +79467,7 @@
   "type": "Tool",
   "quote": "LuceneToolIndex needs lucene-core",
   "id": "lucenetoolindex",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-guide-dynamic-tool-discovery",
@@ -79359,7 +79476,7 @@
   "type": "Tool",
   "quote": "VectorToolIndex needs spring-ai-vector-store",
   "id": "vectortoolindex",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-guide-dynamic-tool-discovery",
@@ -79368,7 +79485,7 @@
   "type": "Tool",
   "quote": "LuceneToolIndex needs lucene-core",
   "id": "lucene-core",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-guide-dynamic-tool-discovery",
@@ -79377,7 +79494,7 @@
   "type": "Tool",
   "quote": "VectorToolIndex needs spring-ai-vector-store",
   "id": "spring-ai-vector-store",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-guide-dynamic-tool-discovery",

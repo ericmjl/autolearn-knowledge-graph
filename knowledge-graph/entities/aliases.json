@@ -65571,6 +65571,18 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "masking": {
+   "name": "Masking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3-coder-480b": {
+   "name": "Qwen3-Coder 480B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -101556,6 +101568,26 @@
    "string": 0.75,
    "cosine": 0.674,
    "note": "notes-on-guide-dynamic-tool-discovery",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Masking",
+   "b": "masking plan",
+   "b_id": "masking-plan",
+   "string": 0.737,
+   "cosine": 0.866,
+   "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3-Coder 480B",
+   "b": "Qwen2.5-Coder-3B",
+   "b_id": "qwen2.5-coder-3b",
+   "string": 0.75,
+   "cosine": 0.859,
+   "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

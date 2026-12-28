@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1160,
+ "completion_tokens": 1647,
+ "reasoning_tokens": 1335,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.4,
+ "completion_tokens_all": 1647,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Context rot",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote ties context rot directly to accuracy degradation."
+  },
+  {
+   "id": 1,
+   "source": "governance decay",
+   "relation": "measured_by",
+   "target": "violations",
+   "verdict": "supported",
+   "reason": "Quote says governance decay shows violations rising."
+  },
+  {
+   "id": 2,
+   "source": "Masking",
+   "relation": "improves_on",
+   "target": "summarization",
+   "verdict": "supported",
+   "reason": "Quote says masking matches or beats summarization."
+  },
+  {
+   "id": 3,
+   "source": "summarization",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Quote places LLM summarization in a SWE-bench Verified study."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3-Coder 480B",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "co_mention",
+   "reason": "Cost is cut by hybrid method on Qwen3-Coder, not Qwen3-Coder measured by cost."
+  },
+  {
+   "id": 5,
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Quote contrasts Claude Code and Codex compaction behavior."
+  },
+  {
+   "id": 6,
+   "source": "compaction",
+   "relation": "measured_by",
+   "target": "violations",
+   "verdict": "co_mention",
+   "reason": "Compaction is mentioned alongside rising violations, not as measured by them."
+  },
+  {
+   "id": 7,
+   "source": "summarization",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "supported",
+   "reason": "Quote compares summarization on cost and quality."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "note": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "71718fc61803faa3",
+ "extracted_at": "2026-12-28T00:10:47-05:00",
+ "prompt_tokens": 1678,
+ "completion_tokens": 7140,
+ "reasoning_tokens": 5924,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 152.7,
+ "completion_tokens_all": 7140,
+ "entities": [
+  {
+   "name": "Context rot",
+   "type": "Concept",
+   "quote": "Context rot degrades accuracy as input grows."
+  },
+  {
+   "name": "governance decay",
+   "type": "Concept",
+   "quote": "governance decay shows violations rising from 0% in full context to 30-59% after compaction unless the policy is kept outside the summary."
+  },
+  {
+   "name": "Masking",
+   "type": "Method",
+   "quote": "Masking often matches or beats summarization on cost and quality."
+  },
+  {
+   "name": "summarization",
+   "type": "Method",
+   "quote": "In a SWE-bench Verified study, LLM summarization ran agents longer (Gemini 2.5 Flash averaged 52 turns, about 15% more than masking)."
+  },
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "governance decay shows violations rising from 0% in full context to 30-59% after compaction unless the policy is kept outside the summary."
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code auto-compacts at the model limit or an explicit token count (100K-1M), Codex compacts after a final response"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "Claude Code auto-compacts at the model limit or an explicit token count (100K-1M), Codex compacts after a final response"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "In a SWE-bench Verified study, LLM summarization ran agents longer (Gemini 2.5 Flash averaged 52 turns, about 15% more than masking)."
+  },
+  {
+   "name": "Qwen3-Coder 480B",
+   "type": "Tool",
+   "quote": "on Qwen3-Coder 480B, hybrid masking-plus-summary cut cost 7% against masking alone and 11% against summarization alone"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Context rot degrades accuracy as input grows."
+  },
+  {
+   "name": "violations",
+   "type": "Metric",
+   "quote": "governance decay shows violations rising from 0% in full context to 30-59% after compaction unless the policy is kept outside the summary."
+  },
+  {
+   "name": "cost",
+   "type": "Metric",
+   "quote": "on Qwen3-Coder 480B, hybrid masking-plus-summary cut cost 7% against masking alone and 11% against summarization alone"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Context rot",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Context rot degrades accuracy as input grows.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties context rot directly to accuracy degradation."
+  },
+  {
+   "source": "governance decay",
+   "relation": "measured_by",
+   "target": "violations",
+   "quote": "governance decay shows violations rising from 0% in full context to 30-59% after compaction unless the policy is kept outside the summary.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says governance decay shows violations rising."
+  },
+  {
+   "source": "Masking",
+   "relation": "improves_on",
+   "target": "summarization",
+   "quote": "Masking often matches or beats summarization on cost and quality.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says masking matches or beats summarization."
+  },
+  {
+   "source": "summarization",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "In a SWE-bench Verified study, LLM summarization ran agents longer (Gemini 2.5 Flash averaged 52 turns, about 15% more than masking).",
+   "verifier": "supported",
+   "verifier_reason": "Quote places LLM summarization in a SWE-bench Verified study."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "quote": "Claude Code auto-compacts at the model limit or an explicit token count (100K-1M), Codex compacts after a final response",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Claude Code and Codex compaction behavior."
+  },
+  {
+   "source": "summarization",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "Masking often matches or beats summarization on cost and quality.",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares summarization on cost and quality."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Qwen3-Coder 480B",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "on Qwen3-Coder 480B, hybrid masking-plus-summary cut cost 7% against masking alone and 11% against summarization alone",
+   "verifier": "co_mention",
+   "verifier_reason": "Cost is cut by hybrid method on Qwen3-Coder, not Qwen3-Coder measured by cost."
+  },
+  {
+   "source": "compaction",
+   "relation": "measured_by",
+   "target": "violations",
+   "quote": "governance decay shows violations rising from 0% in full context to 30-59% after compaction unless the policy is kept outside the summary.",
+   "verifier": "co_mention",
+   "verifier_reason": "Compaction is mentioned alongside rising violations, not as measured by them."
+  }
+ ]
+}
