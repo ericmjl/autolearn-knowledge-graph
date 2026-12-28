@@ -25865,7 +25865,8 @@
    "name": "blinded panel",
    "type": "Method",
    "aliases": [
-    "Blind panels"
+    "Blind panels",
+    "blind panels"
    ],
    "status": "auto"
   },
@@ -66238,6 +66239,74 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "judgecal": {
+   "name": "judgecal",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clustered-bootstrap-confidence-interval": {
+   "name": "clustered-bootstrap confidence interval",
+   "type": "Method",
+   "aliases": [
+    "clustered-bootstrap confidence intervals"
+   ],
+   "status": "auto"
+  },
+  "benjamini-hochberg": {
+   "name": "Benjamini-Hochberg",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "first-pick-rate": {
+   "name": "first-pick rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cadence": {
+   "name": "cadence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "planted-bias-validation-suite": {
+   "name": "planted-bias validation suite",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-mock-judge": {
+   "name": "deterministic mock judge",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calm-taxonomy": {
+   "name": "CALM taxonomy",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minimum-detectable-effects": {
+   "name": "minimum detectable effects",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reliability-card": {
+   "name": "reliability card",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ijcnlp-2025-systematic-study": {
+   "name": "IJCNLP 2025 systematic study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -102783,6 +102852,36 @@
    "string": 0.759,
    "cosine": 0.705,
    "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "clustered-bootstrap confidence interval",
+   "b": "paired bootstrap confidence intervals",
+   "b_id": "paired-bootstrap-confidence-intervals",
+   "string": 0.88,
+   "cosine": 0.877,
+   "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deterministic mock judge",
+   "b": "deterministic gates",
+   "b_id": "deterministic-gates",
+   "string": 0.762,
+   "cosine": 0.743,
+   "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reliability card",
+   "b": "reliability gate",
+   "b_id": "reliability-gate",
+   "string": 0.812,
+   "cosine": 0.779,
+   "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

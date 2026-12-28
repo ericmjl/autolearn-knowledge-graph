@@ -1,0 +1,62 @@
+{
+ "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1139,
+ "completion_tokens": 1464,
+ "reasoning_tokens": 1200,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.3,
+ "completion_tokens_all": 1464,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "clustered-bootstrap confidence interval",
+   "verdict": "supported",
+   "reason": "Quote says each metric is paired with a clustered-bootstrap confidence interval; judgecal uses it."
+  },
+  {
+   "id": 1,
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "McNemar",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists McNemar p-values on order-flip pairs as part of the audit."
+  },
+  {
+   "id": 2,
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "Benjamini-Hochberg",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists Benjamini-Hochberg q-values across the card."
+  },
+  {
+   "id": 3,
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "self-preference",
+   "verdict": "supported",
+   "reason": "Quote states the self-preference probe is a named metric in the judgecal source."
+  },
+  {
+   "id": 4,
+   "source": "statistical power",
+   "relation": "contrasts_with",
+   "target": "cadence",
+   "verdict": "supported",
+   "reason": "Quote sets statistical power against cadence (\"not just cadence\")."
+  },
+  {
+   "id": 5,
+   "source": "blind panels",
+   "relation": "contrasts_with",
+   "target": "self-preference",
+   "verdict": "supported",
+   "reason": "Quote contrasts blind panels (hide names) with self-preference (not hidden)."
+  }
+ ]
+}

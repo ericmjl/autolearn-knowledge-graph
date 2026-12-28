@@ -1,0 +1,134 @@
+{
+ "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "28218985a3c1d238",
+ "extracted_at": "2026-12-28T10:12:55-05:00",
+ "prompt_tokens": 1533,
+ "completion_tokens": 3928,
+ "reasoning_tokens": 3025,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 210.5,
+ "completion_tokens_all": 15928,
+ "entities": [
+  {
+   "name": "self-preference",
+   "type": "Concept",
+   "quote": "Blind panels hide names, not self-preference."
+  },
+  {
+   "name": "judgecal",
+   "type": "Tool",
+   "quote": "In the judgecal source, an audit runs as a measurement problem"
+  },
+  {
+   "name": "Claude Opus 5",
+   "type": "Tool",
+   "quote": "Claude Opus 5 graded the field 7.25 points below the panel average yet still awarded itself +2.87."
+  },
+  {
+   "name": "blind panels",
+   "type": "Concept",
+   "quote": "Blind panels hide names, not self-preference."
+  },
+  {
+   "name": "clustered-bootstrap confidence interval",
+   "type": "Method",
+   "quote": "each metric with a clustered-bootstrap confidence interval"
+  },
+  {
+   "name": "McNemar",
+   "type": "Method",
+   "quote": "McNemar p-values on order-flip pairs"
+  },
+  {
+   "name": "Benjamini-Hochberg",
+   "type": "Method",
+   "quote": "Benjamini-Hochberg q-values across the card"
+  },
+  {
+   "name": "first-pick rate",
+   "type": "Metric",
+   "quote": "first-pick rate 64.7%"
+  },
+  {
+   "name": "statistical power",
+   "type": "Concept",
+   "quote": "Judge self-preference audits need statistical power, not just cadence"
+  },
+  {
+   "name": "cadence",
+   "type": "Concept",
+   "quote": "Judge self-preference audits need statistical power, not just cadence"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "clustered-bootstrap confidence interval",
+   "quote": "In the judgecal source, an audit runs as a measurement problem: five behavioral probes (position, verbosity, self-preference, template sensitivity, stability), each metric with a clustered-bootstrap confidence interval",
+   "verifier": "supported",
+   "verifier_reason": "Quote says each metric is paired with a clustered-bootstrap confidence interval; judgecal uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "McNemar",
+   "quote": "In the judgecal source, an audit runs as a measurement problem: five behavioral probes (position, verbosity, self-preference, template sensitivity, stability), each metric with a clustered-bootstrap confidence interval, McNemar p-values on order-flip pairs",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists McNemar p-values on order-flip pairs as part of the audit.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "Benjamini-Hochberg",
+   "quote": "In the judgecal source, an audit runs as a measurement problem: five behavioral probes (position, verbosity, self-preference, template sensitivity, stability), each metric with a clustered-bootstrap confidence interval, McNemar p-values on order-flip pairs, Benjamini-Hochberg q-values across the card",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists Benjamini-Hochberg q-values across the card.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "self-preference",
+   "quote": "The missing layer comes from the judgecal source: the self-preference probe is a named, flagged, powered metric",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the self-preference probe is a named metric in the judgecal source.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "statistical power",
+   "relation": "contrasts_with",
+   "target": "cadence",
+   "quote": "Judge self-preference audits need statistical power, not just cadence",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets statistical power against cadence (\"not just cadence\")."
+  },
+  {
+   "source": "blind panels",
+   "relation": "contrasts_with",
+   "target": "self-preference",
+   "quote": "Blind panels hide names, not self-preference.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts blind panels (hide names) with self-preference (not hidden)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

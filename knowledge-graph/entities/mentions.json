@@ -28257,7 +28257,7 @@
   "type": "Concept",
   "quote": "Evidence-gated admission abstains instead of committing on a noise-floor diff",
   "id": "evidence-gated-admission",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
@@ -28266,7 +28266,7 @@
   "type": "Method",
   "quote": "the AutoHarness rule decides keep-or-reject on a single-shot pass-rate diff over a 20-task development split",
   "id": "autoharness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
@@ -28275,7 +28275,7 @@
   "type": "Metric",
   "quote": "on a single-shot pass-rate diff over a 20-task development split",
   "id": "single-shot-pass-rate-diff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
@@ -28284,7 +28284,7 @@
   "type": "Dataset",
   "quote": "over a 20-task development split",
   "id": "20-task-development-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
@@ -28293,7 +28293,7 @@
   "type": "Method",
   "quote": "while the naive gate committed regressions 48% of the time at the smallest delta",
   "id": "naive-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
@@ -28302,7 +28302,7 @@
   "type": "Dataset",
   "quote": "On the constructed benchmark, no harmful artifact was committed at any effect size",
   "id": "constructed-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
@@ -28311,7 +28311,7 @@
   "type": "Method",
   "quote": "On the drift arm, the lifecycle re-audit revoked 54 to 99% of committed artifacts",
   "id": "lifecycle-re-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
@@ -28320,7 +28320,7 @@
   "type": "Dataset",
   "quote": "On the drift arm, the lifecycle re-audit revoked 54 to 99% of committed artifacts",
   "id": "drift-arm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
@@ -39481,6 +39481,96 @@
   "quote": "does not transfer to the judge-versus-human pairing the same band was written for",
   "id": "judge-versus-human-pairing",
   "how": "alias"
+ },
+ {
+  "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+  "kind": "evergreen",
+  "surface": "self-preference",
+  "type": "Concept",
+  "quote": "Blind panels hide names, not self-preference.",
+  "id": "self-preference",
+  "how": "alias"
+ },
+ {
+  "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+  "kind": "evergreen",
+  "surface": "judgecal",
+  "type": "Tool",
+  "quote": "In the judgecal source, an audit runs as a measurement problem",
+  "id": "judgecal",
+  "how": "new"
+ },
+ {
+  "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+  "kind": "evergreen",
+  "surface": "Claude Opus 5",
+  "type": "Tool",
+  "quote": "Claude Opus 5 graded the field 7.25 points below the panel average yet still awarded itself +2.87.",
+  "id": "claude-opus-5",
+  "how": "alias"
+ },
+ {
+  "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+  "kind": "evergreen",
+  "surface": "blind panels",
+  "type": "Concept",
+  "quote": "Blind panels hide names, not self-preference.",
+  "id": "blinded-panel",
+  "how": "alias"
+ },
+ {
+  "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+  "kind": "evergreen",
+  "surface": "clustered-bootstrap confidence interval",
+  "type": "Method",
+  "quote": "each metric with a clustered-bootstrap confidence interval",
+  "id": "clustered-bootstrap-confidence-interval",
+  "how": "new"
+ },
+ {
+  "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+  "kind": "evergreen",
+  "surface": "McNemar",
+  "type": "Method",
+  "quote": "McNemar p-values on order-flip pairs",
+  "id": "mcnemar",
+  "how": "alias"
+ },
+ {
+  "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+  "kind": "evergreen",
+  "surface": "Benjamini-Hochberg",
+  "type": "Method",
+  "quote": "Benjamini-Hochberg q-values across the card",
+  "id": "benjamini-hochberg",
+  "how": "new"
+ },
+ {
+  "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+  "kind": "evergreen",
+  "surface": "first-pick rate",
+  "type": "Metric",
+  "quote": "first-pick rate 64.7%",
+  "id": "first-pick-rate",
+  "how": "new"
+ },
+ {
+  "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+  "kind": "evergreen",
+  "surface": "statistical power",
+  "type": "Concept",
+  "quote": "Judge self-preference audits need statistical power, not just cadence",
+  "id": "statistical-power",
+  "how": "alias"
+ },
+ {
+  "note": "judge-self-preference-audits-need-statistical-power-not-just-cadence",
+  "kind": "evergreen",
+  "surface": "cadence",
+  "type": "Concept",
+  "quote": "Judge self-preference audits need statistical power, not just cadence",
+  "id": "cadence",
+  "how": "new"
  },
  {
   "note": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
@@ -77145,7 +77235,7 @@
   "type": "Method",
   "quote": "GateAdapt is an evidence-gated admission pipeline for self-modifying agent harnesses.",
   "id": "gateadapt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
@@ -77172,7 +77262,7 @@
   "type": "Dataset",
   "quote": "On the planted benchmark (7 classes, 4 effect sizes, 5 gate conditions, 100 replicates)",
   "id": "planted-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
@@ -77190,7 +77280,7 @@
   "type": "Concept",
   "quote": "Each proposed harness edit is a typed mutation artifact with a deterministic scope predicate.",
   "id": "mutation-artifact",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
@@ -77199,7 +77289,7 @@
   "type": "Metric",
   "quote": "decides keep-or-reject on a single-shot pass-rate diff",
   "id": "pass-rate-diff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
@@ -77208,7 +77298,7 @@
   "type": "Metric",
   "quote": "with a unit-test pass rate as tiebreak",
   "id": "unit-test-pass-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
@@ -77217,7 +77307,7 @@
   "type": "Concept",
   "quote": "spends a shared alpha-investing multiplicity budget on region-targeted synthesis",
   "id": "alpha-investing-multiplicity-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
@@ -77226,7 +77316,7 @@
   "type": "Concept",
   "quote": "keeps committed artifacts under lifecycle checks that can revoke them",
   "id": "lifecycle-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
@@ -77235,7 +77325,7 @@
   "type": "Concept",
   "quote": "resolves a scope-corrected +0.115 on a frozen audit deck where measurement had enough power",
   "id": "frozen-audit-deck",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
@@ -78370,6 +78460,114 @@
   "quote": "Crystallization folds 3+ sources into digests.",
   "id": "digests",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+  "kind": "source-note",
+  "surface": "judgecal",
+  "type": "Tool",
+  "quote": "The author builds judgecal, a batch-first auditing tool that treats judge reliability as a measurement problem",
+  "id": "judgecal",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+  "kind": "source-note",
+  "surface": "clustered-bootstrap confidence intervals",
+  "type": "Method",
+  "quote": "ship with clustered-bootstrap confidence intervals",
+  "id": "clustered-bootstrap-confidence-interval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+  "kind": "source-note",
+  "surface": "McNemar",
+  "type": "Method",
+  "quote": "McNemar p-values",
+  "id": "mcnemar",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+  "kind": "source-note",
+  "surface": "Benjamini-Hochberg",
+  "type": "Method",
+  "quote": "Benjamini-Hochberg q-values",
+  "id": "benjamini-hochberg",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+  "kind": "source-note",
+  "surface": "planted-bias validation suite",
+  "type": "Method",
+  "quote": "A planted-bias validation suite with a deterministic mock judge checks that every probe recovers known biases within its CI",
+  "id": "planted-bias-validation-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+  "kind": "source-note",
+  "surface": "deterministic mock judge",
+  "type": "Tool",
+  "quote": "A deterministic mock judge injects analytically tractable position, verbosity, self-preference, template, and instability biases",
+  "id": "deterministic-mock-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+  "kind": "source-note",
+  "surface": "vllm",
+  "type": "Tool",
+  "quote": "They run via vllm run-batch or slurm-pack on local GPUs",
+  "id": "vllm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+  "kind": "source-note",
+  "surface": "Fleiss kappa",
+  "type": "Metric",
+  "quote": "Fleiss kappa = 0.59; worst template pair flips 30.4% of verdicts",
+  "id": "fleiss-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+  "kind": "source-note",
+  "surface": "CALM taxonomy",
+  "type": "Paper",
+  "quote": "The CALM taxonomy (arXiv 2410.02736) catalogs twelve distinct judge biases",
+  "id": "calm-taxonomy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+  "kind": "source-note",
+  "surface": "minimum detectable effects",
+  "type": "Metric",
+  "quote": "minimum detectable effects computed against pre-registered effect-size floors",
+  "id": "minimum-detectable-effects",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+  "kind": "source-note",
+  "surface": "reliability card",
+  "type": "Concept",
+  "quote": "produce a reliability card with card.json and card.md",
+  "id": "reliability-card",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+  "kind": "source-note",
+  "surface": "IJCNLP 2025 systematic study",
+  "type": "Paper",
+  "quote": "a IJCNLP 2025 systematic study reports the median model flipping its verdict",
+  "id": "ijcnlp-2025-systematic-study",
+  "how": "new"
  },
  {
   "note": "notes-on-github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets",

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1089,
+ "completion_tokens": 502,
+ "reasoning_tokens": 334,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.9,
+ "completion_tokens_all": 502,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "clustered-bootstrap confidence intervals",
+   "verdict": "supported",
+   "reason": "Quote says judgecal's probes ship with clustered-bootstrap confidence intervals."
+  },
+  {
+   "id": 1,
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "McNemar",
+   "verdict": "supported",
+   "reason": "Quote says judgecal ships with McNemar p-values."
+  },
+  {
+   "id": 2,
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "Benjamini-Hochberg",
+   "verdict": "supported",
+   "reason": "Quote says judgecal ships with Benjamini-Hochberg q-values."
+  },
+  {
+   "id": 3,
+   "source": "planted-bias validation suite",
+   "relation": "uses",
+   "target": "deterministic mock judge",
+   "verdict": "supported",
+   "reason": "Quote says the suite is with a deterministic mock judge that checks probes."
+  }
+ ]
+}

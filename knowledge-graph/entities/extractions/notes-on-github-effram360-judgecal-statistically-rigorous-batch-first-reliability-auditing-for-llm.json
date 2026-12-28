@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4ec11865c054dcd8",
+ "extracted_at": "2026-12-28T10:10:52-05:00",
+ "prompt_tokens": 2087,
+ "completion_tokens": 4710,
+ "reasoning_tokens": 3764,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 90.0,
+ "completion_tokens_all": 4710,
+ "entities": [
+  {
+   "name": "judgecal",
+   "type": "Tool",
+   "quote": "The author builds judgecal, a batch-first auditing tool that treats judge reliability as a measurement problem"
+  },
+  {
+   "name": "clustered-bootstrap confidence intervals",
+   "type": "Method",
+   "quote": "ship with clustered-bootstrap confidence intervals"
+  },
+  {
+   "name": "McNemar",
+   "type": "Method",
+   "quote": "McNemar p-values"
+  },
+  {
+   "name": "Benjamini-Hochberg",
+   "type": "Method",
+   "quote": "Benjamini-Hochberg q-values"
+  },
+  {
+   "name": "planted-bias validation suite",
+   "type": "Method",
+   "quote": "A planted-bias validation suite with a deterministic mock judge checks that every probe recovers known biases within its CI"
+  },
+  {
+   "name": "deterministic mock judge",
+   "type": "Tool",
+   "quote": "A deterministic mock judge injects analytically tractable position, verbosity, self-preference, template, and instability biases"
+  },
+  {
+   "name": "vllm",
+   "type": "Tool",
+   "quote": "They run via vllm run-batch or slurm-pack on local GPUs"
+  },
+  {
+   "name": "Fleiss kappa",
+   "type": "Metric",
+   "quote": "Fleiss kappa = 0.59; worst template pair flips 30.4% of verdicts"
+  },
+  {
+   "name": "CALM taxonomy",
+   "type": "Paper",
+   "quote": "The CALM taxonomy (arXiv 2410.02736) catalogs twelve distinct judge biases"
+  },
+  {
+   "name": "minimum detectable effects",
+   "type": "Metric",
+   "quote": "minimum detectable effects computed against pre-registered effect-size floors"
+  },
+  {
+   "name": "reliability card",
+   "type": "Concept",
+   "quote": "produce a reliability card with card.json and card.md"
+  },
+  {
+   "name": "IJCNLP 2025 systematic study",
+   "type": "Paper",
+   "quote": "a IJCNLP 2025 systematic study reports the median model flipping its verdict"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "clustered-bootstrap confidence intervals",
+   "quote": "The author builds judgecal, a batch-first auditing tool that treats judge reliability as a measurement problem: five behavioral bias probes (position, verbosity, self-preference, template sensitivity, stability) ship with clustered-bootstrap confidence intervals",
+   "verifier": "supported",
+   "verifier_reason": "Quote says judgecal's probes ship with clustered-bootstrap confidence intervals.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "McNemar",
+   "quote": "The author builds judgecal, a batch-first auditing tool that treats judge reliability as a measurement problem: five behavioral bias probes (position, verbosity, self-preference, template sensitivity, stability) ship with clustered-bootstrap confidence intervals, McNemar p-values",
+   "verifier": "supported",
+   "verifier_reason": "Quote says judgecal ships with McNemar p-values.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "judgecal",
+   "relation": "uses",
+   "target": "Benjamini-Hochberg",
+   "quote": "The author builds judgecal, a batch-first auditing tool that treats judge reliability as a measurement problem: five behavioral bias probes (position, verbosity, self-preference, template sensitivity, stability) ship with clustered-bootstrap confidence intervals, McNemar p-values, Benjamini-Hochberg q-values",
+   "verifier": "supported",
+   "verifier_reason": "Quote says judgecal ships with Benjamini-Hochberg q-values.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "planted-bias validation suite",
+   "relation": "uses",
+   "target": "deterministic mock judge",
+   "quote": "A planted-bias validation suite with a deterministic mock judge checks that every probe recovers known biases within its CI",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the suite is with a deterministic mock judge that checks probes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}
