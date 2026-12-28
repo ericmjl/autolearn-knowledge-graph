@@ -46995,6 +46995,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/compaction-is-a-ladder-of-cuts-not-a-single-threshold.md"
+    },
+    {
+      "id": "raw-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+      "type": "RawArticle",
+      "label": "The Semantic Gap in Data Quality: Why Your Monitoring is Lying to You",
+      "title": "The Semantic Gap in Data Quality: Why Your Monitoring is Lying to You",
+      "url": "https://dev.to/vivekjami/the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you-af4",
+      "hash_sha256": "4099b17a978e4f27",
+      "fetched_at": "2026-12-28T06:01:48Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you.md",
+      "created_at": "2026-12-28T06:07:29Z"
+    },
+    {
+      "id": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+      "type": "SourceNote",
+      "label": "Notes on: The Semantic Gap in Data Quality: Why Your Monitoring is Lying to You",
+      "title": "Notes on: The Semantic Gap in Data Quality: Why Your Monitoring is Lying to You",
+      "raw": "the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+      "url": "https://dev.to/vivekjami/the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you-af4",
+      "created_at": "2026-12-28T06:02:24Z",
+      "updated_at": "2026-12-28T06:02:24Z",
+      "path": "source-notes/notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you.md"
+    },
+    {
+      "id": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+      "type": "EvergreenNote",
+      "label": "A semantic check beside a MAD baseline catches drift shape-watch misses",
+      "title": "A semantic check beside a MAD baseline catches drift shape-watch misses",
+      "slug": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+      "inputs": [
+        "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+        "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides"
+      ],
+      "provenance_urls": [
+        "https://dev.to/vivekjami/the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you-af4",
+        "https://runvouch.com/blog/agent-drift-detection-output-size-duration",
+        "https://jatinbansal.com/ai-engineering/long-horizon-reliability/",
+        "https://arxiv.org/html/2603.29231v1",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-28T06:06:20Z",
+      "updated_at": "2026-12-28T06:06:20Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses.md"
     }
   ],
   "edges": [
@@ -71662,6 +71713,223 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
+      "target": "context-rot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+      "target": "context-rot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+      "target": "agent-sessions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+      "target": "context-rot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
+      "target": "context-rot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance",
+      "target": "context-rot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-effective-context-engineering-for-ai-agents",
+      "target": "context-rot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment",
+      "target": "agent-sessions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
+      "target": "agent-sessions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-managing-context-compaction",
+      "target": "agent-sessions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
+      "target": "agent-sessions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+      "target": "agent-sessions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-is-lying-to-you-and-the-lies-are-getting-better",
+      "target": "agent-sessions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "context-rot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-is-a-ladder-of-cuts-not-a-single-threshold",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-is-a-ladder-of-cuts-not-a-single-threshold",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-is-a-ladder-of-cuts-not-a-single-threshold",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-is-a-ladder-of-cuts-not-a-single-threshold",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-is-a-ladder-of-cuts-not-a-single-threshold",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
+      "target": "agent-sessions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "context-signals-outrank-context-size",
+      "target": "context-rot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-live-verification-beats-agent-self-grading",
+      "target": "context-rot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-misalignment-is-a-count-not-a-rate",
+      "target": "agent-sessions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal",
+      "target": "context-rot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -75298,6 +75566,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you",
+      "target": "raw-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag",
       "target": "raw-the-semantic-illusion-certified-limits-of-embedding-based-hallucination-detection-in-rag"
     },
@@ -76667,6 +76940,16 @@
       "type": "SYNTHESIZES",
       "source": "a-sealed-recorded-baseline-catches-the-drift-a-flat-score-cannot-see",
       "target": "frozen-replay-and-falling-human-agreement-catch-judge-drift-the-score-cannot-see"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+      "target": "notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses",
+      "target": "a-7-run-mad-baseline-on-duration-and-size-catches-silent-drift-that-exit-0-hides"
     },
     {
       "type": "SYNTHESIZES",
@@ -86563,223 +86846,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
-      "target": "context-rot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
-      "target": "context-rot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
-      "target": "input-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
-      "target": "tool-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
-      "target": "agent-sessions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
-      "target": "context-rot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
-      "target": "token-counts",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
-      "target": "every-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-and-why-long-agent-sessions-degrade",
-      "target": "context-compaction",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
-      "target": "context-rot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance",
-      "target": "context-rot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-effective-context-engineering-for-ai-agents",
-      "target": "context-rot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment",
-      "target": "agent-sessions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
-      "target": "agent-sessions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-managing-context-compaction",
-      "target": "agent-sessions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-readme-md-patronus-studio-wolf-defender-agent-trace-small-at-main",
-      "target": "agent-sessions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
-      "target": "agent-sessions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-coding-agent-is-lying-to-you-and-the-lies-are-getting-better",
-      "target": "agent-sessions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
-      "target": "context-rot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-is-a-ladder-of-cuts-not-a-single-threshold",
-      "target": "input-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-is-a-ladder-of-cuts-not-a-single-threshold",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-is-a-ladder-of-cuts-not-a-single-threshold",
-      "target": "tool-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-is-a-ladder-of-cuts-not-a-single-threshold",
-      "target": "every-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-is-a-ladder-of-cuts-not-a-single-threshold",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-thresholds-should-chase-the-cache-not-the-token-count",
-      "target": "agent-sessions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "context-signals-outrank-context-size",
-      "target": "context-rot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "independent-live-verification-beats-agent-self-grading",
-      "target": "context-rot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-misalignment-is-a-count-not-a-rate",
-      "target": "agent-sessions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal",
-      "target": "context-rot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

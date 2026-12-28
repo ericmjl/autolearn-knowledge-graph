@@ -47,6 +47,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-interpretability-probes|Interpretability & Probes]]
 - [[notes-on-neo-autonomous-ml-engineer|Neo — Autonomous ML Engineer]]
 - [[notes-on-investigating-reward-tampering-in-language-models|Investigating reward tampering in language models]]
+- [[notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you|The Semantic Gap in Data Quality: Why Your Monitoring is Lying to You]]
 
 ## Notes
 
@@ -76,6 +77,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[reference-dataset-size-sets-the-drift-metric-and-the-threshold|Reference dataset size sets the drift metric and the threshold]]
 - [[early-diversity-monitoring-trips-before-aggregates-move-but-restoration-cannot-be-relied|Early diversity monitoring trips before aggregates move, but restoration cannot be relied on]]
 - [[clustered-production-traces-and-expected-behavior-labels-feed-the-golden-set|Clustered production traces and expected-behavior labels feed the golden set]]
+- [[a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses|A semantic check beside a MAD baseline catches drift shape-watch misses]]
 
 ## Open questions
 
