@@ -1,0 +1,140 @@
+{
+ "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8dca504a72604fd6",
+ "extracted_at": "2026-12-28T04:08:50-05:00",
+ "prompt_tokens": 1771,
+ "completion_tokens": 4951,
+ "reasoning_tokens": 3919,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 96.3,
+ "completion_tokens_all": 4951,
+ "entities": [
+  {
+   "name": "Fullmakt",
+   "type": "Organization",
+   "quote": "The Fullmakt article asks whether append-only logging is enough for AI agent audit trails."
+  },
+  {
+   "name": "AI Agent Audit Log Integrity: Is Append-Only Enough?",
+   "type": "Paper",
+   "quote": "Notes on: AI Agent Audit Log Integrity: Is Append-Only Enough? — Fullmakt"
+  },
+  {
+   "name": "append-only logging",
+   "type": "Concept",
+   "quote": "The Fullmakt article asks whether append-only logging is enough for AI agent audit trails."
+  },
+  {
+   "name": "tamper-evidence",
+   "type": "Concept",
+   "quote": "tamper-evidence needs restricted database roles plus an export to write-once storage"
+  },
+  {
+   "name": "agent audit log",
+   "type": "Concept",
+   "quote": "An agent audit log answers five questions: who acted, what was called, with what input, with what authority, and what came back."
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "Fullmakt brokers every MCP or A2A call through the broker"
+  },
+  {
+   "name": "A2A",
+   "type": "Tool",
+   "quote": "Fullmakt brokers every MCP or A2A call through the broker"
+  },
+  {
+   "name": "SHA-256",
+   "type": "Method",
+   "quote": "ideally a SHA-256 hash of the canonical arguments"
+  },
+  {
+   "name": "SIEM",
+   "type": "Tool",
+   "quote": "with entries exported to write-once object storage or a SIEM that the application cannot modify"
+  },
+  {
+   "name": "side-door calls",
+   "type": "Concept",
+   "quote": "reports side-door calls through a side-channel endpoint"
+  },
+  {
+   "name": "choke point",
+   "type": "Concept",
+   "quote": "Log at the one choke point every agent call must take."
+  }
+ ],
+ "relations": [
+  {
+   "source": "AI Agent Audit Log Integrity: Is Append-Only Enough?",
+   "relation": "proposed_by",
+   "target": "Fullmakt",
+   "quote": "Notes on: AI Agent Audit Log Integrity: Is Append-Only Enough? — Fullmakt",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the notes/paper to Fullmakt."
+  },
+  {
+   "source": "Fullmakt",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "Fullmakt brokers every MCP or A2A call through the broker",
+   "verifier": "supported",
+   "verifier_reason": "Fullmakt brokers every MCP call.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Fullmakt",
+   "relation": "uses",
+   "target": "A2A",
+   "quote": "Fullmakt brokers every MCP or A2A call through the broker",
+   "verifier": "supported",
+   "verifier_reason": "Fullmakt brokers every A2A call.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "agent audit log",
+   "relation": "uses",
+   "target": "SHA-256",
+   "quote": "An agent audit log answers five questions: who acted, what was called, with what input, with what authority, and what came back. For each agent action the record carries the agent principal and the human it acted for, the tool name, method and upstream host, ideally a SHA-256 hash of the canonical arguments",
+   "verifier": "supported",
+   "verifier_reason": "Audit record ideally carries a SHA-256 hash.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "side-door calls",
+   "relation": "contrasts_with",
+   "target": "choke point",
+   "quote": "Log at the one choke point every agent call must take. Put the audit write on the path every agent call passes through so completeness does not depend on each agent behaving; Fullmakt brokers every MCP or A2A call through the broker and reports side-door calls through a side-channel endpoint, flagged as externally reported.",
+   "verifier": "supported",
+   "verifier_reason": "Side-door calls are reported separately from the choke point."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "append-only logging",
+    "relation": "contrasts_with",
+    "target": "tamper-evidence",
+    "quote": "Fullmakt itself records entries append-only by application convention, without a cryptographic hash chain, and that tamper-evidence needs restricted database roles plus an export to write-once storage."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,70 @@
+{
+ "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1147,
+ "completion_tokens": 1497,
+ "reasoning_tokens": 1189,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.3,
+ "completion_tokens_all": 1497,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Fullmakt",
+   "relation": "uses",
+   "target": "SHA-256",
+   "verdict": "supported",
+   "reason": "Quote says each Fullmakt entry carries a canonical SHA-256 hash of the arguments."
+  },
+  {
+   "id": 1,
+   "source": "audit log",
+   "relation": "depends_on",
+   "target": "authority",
+   "verdict": "co_mention",
+   "reason": "Quote says the audit log must record authority; it does not state a dependency."
+  },
+  {
+   "id": 2,
+   "source": "audit write",
+   "relation": "uses",
+   "target": "choke point",
+   "verdict": "supported",
+   "reason": "Quote places the audit write at the one choke point every call passes."
+  },
+  {
+   "id": 3,
+   "source": "audit write",
+   "relation": "depends_on",
+   "target": "synchronous writes",
+   "verdict": "wrong_type",
+   "reason": "Quote says fall back to synchronous writes, i.e. use them, not depend on them."
+  },
+  {
+   "id": 4,
+   "source": "Fullmakt broker",
+   "relation": "contrasts_with",
+   "target": "hash chain",
+   "verdict": "supported",
+   "reason": "Quote contrasts append-only-by-convention broker with absence of cryptographic hash chain."
+  },
+  {
+   "id": 5,
+   "source": "authority record",
+   "relation": "contrasts_with",
+   "target": "hash chain",
+   "verdict": "supported",
+   "reason": "Quote sets authority record and hash chain against each other as complementary guarantees."
+  },
+  {
+   "id": 6,
+   "source": "Fullmakt",
+   "relation": "uses",
+   "target": "side-channel report",
+   "verdict": "supported",
+   "reason": "Quote says Fullmakt source adds a side-channel report of brokered vs self-reported calls."
+  }
+ ]
+}

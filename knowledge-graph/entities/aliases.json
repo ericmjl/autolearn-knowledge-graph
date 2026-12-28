@@ -63999,7 +63999,9 @@
   "hash-chains": {
    "name": "Hash chains",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "hash chain"
+   ],
    "status": "auto"
   },
   "worm-storage": {
@@ -65757,6 +65759,84 @@
   "4-step-workflow": {
    "name": "4-step workflow",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fullmakt": {
+   "name": "Fullmakt",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "audit-log": {
+   "name": "audit log",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authority": {
+   "name": "authority",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authority-record": {
+   "name": "authority record",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "choke-point": {
+   "name": "choke point",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synchronous-writes": {
+   "name": "synchronous writes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fullmakt-broker": {
+   "name": "Fullmakt broker",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "side-door-calls": {
+   "name": "side-door calls",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tamper-evidence": {
+   "name": "tamper-evidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "audit-write": {
+   "name": "audit write",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "side-channel-report": {
+   "name": "side-channel report",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-agent-audit-log-integrity-is-append-only-enough": {
+   "name": "AI Agent Audit Log Integrity: Is Append-Only Enough?",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "append-only-logging": {
+   "name": "append-only logging",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -101884,6 +101964,76 @@
    "string": 0.759,
    "cosine": 0.739,
    "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "audit log",
+   "b": "audit gap",
+   "b_id": "audit-gap",
+   "string": 0.778,
+   "cosine": 0.755,
+   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "authority",
+   "b": "authority graph",
+   "b_id": "authority-graph",
+   "string": 0.75,
+   "cosine": 0.829,
+   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "authority record",
+   "b": "audit record",
+   "b_id": "audit-record",
+   "string": 0.786,
+   "cosine": 0.793,
+   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "choke point",
+   "b": "checkpoint",
+   "b_id": "checkpoint",
+   "string": 0.762,
+   "cosine": 0.684,
+   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tamper-evidence",
+   "b": "tamper-evident receipts",
+   "b_id": "tamper-evident-receipts",
+   "string": 0.811,
+   "cosine": 0.824,
+   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "side-channel report",
+   "b": "side channel",
+   "b_id": "side-channel",
+   "string": 0.774,
+   "cosine": 0.905,
+   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "append-only logging",
+   "b": "append-only ratings",
+   "b_id": "append-only-ratings",
+   "string": 0.811,
+   "cosine": 0.811,
+   "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

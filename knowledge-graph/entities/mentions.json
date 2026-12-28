@@ -1185,7 +1185,7 @@
   "type": "Concept",
   "quote": "A convergence ledger turns observed failures into gated iterations, not a static eval set.",
   "id": "convergence-ledger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
@@ -1194,7 +1194,7 @@
   "type": "Concept",
   "quote": "That loop is the runtime counterpart of a failure-mining discipline",
   "id": "failure-mining-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
@@ -1257,7 +1257,7 @@
   "type": "Concept",
   "quote": "candidates become triage records",
   "id": "triage-records",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-convergence-ledger-turns-failure-summaries-into-gated-iterations",
@@ -1266,7 +1266,7 @@
   "type": "Concept",
   "quote": "gate the promotion on a review boundary",
   "id": "review-boundary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
@@ -10654,6 +10654,123 @@
   "quote": "treat the Declared value as untrusted until an annotation protocol or replay confirms it",
   "id": "replay",
   "how": "alias"
+ },
+ {
+  "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+  "kind": "evergreen",
+  "surface": "Fullmakt",
+  "type": "Paper",
+  "quote": "In the Fullmakt source, each entry carries the acting principal and the human it acted for, the tool, method and upstream host, a canonical SHA-256 hash of the arguments, the credential references and the approval envelope, and the upstream status, latency and any error.",
+  "id": "fullmakt",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+  "kind": "evergreen",
+  "surface": "audit log",
+  "type": "Concept",
+  "quote": "An agent audit log must record the authority behind a call",
+  "id": "audit-log",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+  "kind": "evergreen",
+  "surface": "authority",
+  "type": "Concept",
+  "quote": "An agent audit log must record the authority behind a call",
+  "id": "authority",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+  "kind": "evergreen",
+  "surface": "authority record",
+  "type": "Concept",
+  "quote": "A chain without the authority record proves integrity of bytes, not of authorization",
+  "id": "authority-record",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+  "kind": "evergreen",
+  "surface": "hash chain",
+  "type": "Concept",
+  "quote": "with no cryptographic hash chain",
+  "id": "hash-chains",
+  "how": "alias"
+ },
+ {
+  "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+  "kind": "evergreen",
+  "surface": "choke point",
+  "type": "Concept",
+  "quote": "Place the audit write at the one choke point every call passes",
+  "id": "choke-point",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+  "kind": "evergreen",
+  "surface": "synchronous writes",
+  "type": "Method",
+  "quote": "fall back to synchronous writes when the buffer fills",
+  "id": "synchronous-writes",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+  "kind": "evergreen",
+  "surface": "SHA-256",
+  "type": "Tool",
+  "quote": "a canonical SHA-256 hash of the arguments",
+  "id": "sha-256",
+  "how": "alias"
+ },
+ {
+  "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+  "kind": "evergreen",
+  "surface": "Fullmakt broker",
+  "type": "Tool",
+  "quote": "The Fullmakt broker itself is append-only by application convention",
+  "id": "fullmakt-broker",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+  "kind": "evergreen",
+  "surface": "side-door calls",
+  "type": "Concept",
+  "quote": "side-door calls that skip the gateway",
+  "id": "side-door-calls",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+  "kind": "evergreen",
+  "surface": "tamper-evidence",
+  "type": "Concept",
+  "quote": "tamper-evidence comes from restricted database roles plus an export",
+  "id": "tamper-evidence",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+  "kind": "evergreen",
+  "surface": "audit write",
+  "type": "Concept",
+  "quote": "Place the audit write at the one choke point every call passes",
+  "id": "audit-write",
+  "how": "new"
+ },
+ {
+  "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+  "kind": "evergreen",
+  "surface": "side-channel report",
+  "type": "Concept",
+  "quote": "plus a side-channel report of brokered versus self-reported calls",
+  "id": "side-channel-report",
+  "how": "new"
  },
  {
   "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
@@ -51477,6 +51594,105 @@
   "type": "Organization",
   "quote": "OpenAI project budgets are soft thresholds",
   "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+  "kind": "source-note",
+  "surface": "Fullmakt",
+  "type": "Organization",
+  "quote": "The Fullmakt article asks whether append-only logging is enough for AI agent audit trails.",
+  "id": "fullmakt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+  "kind": "source-note",
+  "surface": "AI Agent Audit Log Integrity: Is Append-Only Enough?",
+  "type": "Paper",
+  "quote": "Notes on: AI Agent Audit Log Integrity: Is Append-Only Enough? — Fullmakt",
+  "id": "ai-agent-audit-log-integrity-is-append-only-enough",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+  "kind": "source-note",
+  "surface": "append-only logging",
+  "type": "Concept",
+  "quote": "The Fullmakt article asks whether append-only logging is enough for AI agent audit trails.",
+  "id": "append-only-logging",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+  "kind": "source-note",
+  "surface": "tamper-evidence",
+  "type": "Concept",
+  "quote": "tamper-evidence needs restricted database roles plus an export to write-once storage",
+  "id": "tamper-evidence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+  "kind": "source-note",
+  "surface": "agent audit log",
+  "type": "Concept",
+  "quote": "An agent audit log answers five questions: who acted, what was called, with what input, with what authority, and what came back.",
+  "id": "agent-audit-log",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "Fullmakt brokers every MCP or A2A call through the broker",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+  "kind": "source-note",
+  "surface": "A2A",
+  "type": "Tool",
+  "quote": "Fullmakt brokers every MCP or A2A call through the broker",
+  "id": "a2a",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+  "kind": "source-note",
+  "surface": "SHA-256",
+  "type": "Method",
+  "quote": "ideally a SHA-256 hash of the canonical arguments",
+  "id": "sha-256",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+  "kind": "source-note",
+  "surface": "SIEM",
+  "type": "Tool",
+  "quote": "with entries exported to write-once object storage or a SIEM that the application cannot modify",
+  "id": "siem",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+  "kind": "source-note",
+  "surface": "side-door calls",
+  "type": "Concept",
+  "quote": "reports side-door calls through a side-channel endpoint",
+  "id": "side-door-calls",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+  "kind": "source-note",
+  "surface": "choke point",
+  "type": "Concept",
+  "quote": "Log at the one choke point every agent call must take.",
+  "id": "choke-point",
   "how": "alias"
  },
  {
@@ -103002,7 +103218,7 @@
   "type": "Tool",
   "quote": "an optimizer LLM that writes prompts and reads failure summaries",
   "id": "optimizer-llm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
@@ -103011,7 +103227,7 @@
   "type": "Tool",
   "quote": "a target LLM that runs batches against synthetic data",
   "id": "target-llm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
@@ -103020,7 +103236,7 @@
   "type": "Method",
   "quote": "Every use case breaks into the same 4-step workflow",
   "id": "4-step-workflow",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-neo-autonomous-ml-engineer-c73a59",
