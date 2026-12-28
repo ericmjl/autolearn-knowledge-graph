@@ -47645,6 +47645,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation.md"
+    },
+    {
+      "id": "raw-ai-agent-cost-enforcement-before-vs-after-2026",
+      "type": "RawArticle",
+      "label": "AI Agent Cost Enforcement: Before vs. After [2026]",
+      "title": "AI Agent Cost Enforcement: Before vs. After [2026]",
+      "url": "https://waxell.ai/blog/ai-agent-cost-enforcement-before-after",
+      "hash_sha256": "531d562f71108dca",
+      "fetched_at": "2026-12-28T18:01:26Z",
+      "fetch_status": "ok",
+      "domain": "waxell.ai",
+      "path": "raw/ai-agent-cost-enforcement-before-vs-after-2026.md",
+      "created_at": "2026-12-28T18:05:16Z"
+    },
+    {
+      "id": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+      "type": "SourceNote",
+      "label": "Notes on: AI Agent Cost Enforcement: Before vs. After [2026]",
+      "title": "Notes on: AI Agent Cost Enforcement: Before vs. After [2026]",
+      "raw": "ai-agent-cost-enforcement-before-vs-after-2026",
+      "url": "https://waxell.ai/blog/ai-agent-cost-enforcement-before-after",
+      "created_at": "2026-12-28T18:01:43Z",
+      "updated_at": "2026-12-28T18:01:43Z",
+      "path": "source-notes/notes-on-ai-agent-cost-enforcement-before-vs-after-2026.md"
+    },
+    {
+      "id": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+      "type": "EvergreenNote",
+      "label": "Pre-execution budget ceilings, not dashboards, stop agent spend at the wall",
+      "title": "Pre-execution budget ceilings, not dashboards, stop agent spend at the wall",
+      "slug": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+      "inputs": [
+        "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+        "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling"
+      ],
+      "provenance_urls": [
+        "https://waxell.ai/blog/ai-agent-cost-enforcement-before-after",
+        "https://lenvanderhof.com/en/blog/agent-runtime-budget/",
+        "https://arxiv.org/html/2604.22750v3",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-28T18:03:52Z",
+      "updated_at": "2026-12-28T18:03:52Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall.md"
     }
   ],
   "edges": [
@@ -72809,6 +72857,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -73152,6 +73207,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
       "target": "raw-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+      "target": "raw-ai-agent-cost-enforcement-before-vs-after-2026"
     },
     {
       "type": "SUMMARIZES",
@@ -84376,6 +84436,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+      "target": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+      "target": "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
       "target": "notes-on-pre-warm-sandboxes-openai-api"
     },
@@ -87903,8 +87973,50 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
-      "target": "routing",
+      "source": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+      "target": "tools-like",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+      "target": "token-budget",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

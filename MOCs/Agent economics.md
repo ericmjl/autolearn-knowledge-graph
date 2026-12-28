@@ -35,6 +35,7 @@
 - [[notes-on-the-plunging-price-of-thought|The plunging price of thought]]
 - [[notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads|Sandbox Warm Pool Sizing for Bursty Agent Workloads]]
 - [[notes-on-the-political-economy-of-multi-agent-governance|The political economy of multi-agent governance]]
+- [[notes-on-ai-agent-cost-enforcement-before-vs-after-2026|AI Agent Cost Enforcement: Before vs. After [2026]]]
 
 ## Notes
 
@@ -90,6 +91,7 @@
 - [[compaction-thresholds-should-chase-the-cache-not-the-token-count|Compaction thresholds should chase the cache, not the token count]]
 - [[velocity-ceilings-and-halt-with-handoff-beat-step-budgets|Velocity ceilings and halt-with-handoff beat step budgets]]
 - [[bursts-size-the-pool-on-p99-and-success-rate-not-the-median|Bursts size the pool on P99 and success rate, not the median]]
+- [[pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall|Pre-execution budget ceilings, not dashboards, stop agent spend at the wall]]
 
 ## Open questions
 

@@ -198,6 +198,7 @@
 - [[prescriptive-claim-and-ownership-rules-fix-agent-double-completion|Prescriptive claim and ownership rules fix agent double-completion]]
 - [[one-sentence-personas-capture-the-gain-architectures-decide-coverage|One-sentence personas capture the gain; architectures decide coverage]]
 - [[activations-hold-the-failing-step-before-the-model-writes-it|Activations hold the failing step before the model writes it]]
+- [[pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall|Pre-execution budget ceilings, not dashboards, stop agent spend at the wall]]
 
 ## Open questions
 
