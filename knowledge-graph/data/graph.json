@@ -47196,6 +47196,65 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/an-agent-audit-log-must-record-authority-and-survive-side-door-gaps.md"
+    },
+    {
+      "id": "raw-drift-detection-in-production",
+      "type": "RawArticle",
+      "label": "Drift Detection in Production",
+      "title": "Drift Detection in Production",
+      "url": "https://llmbook.icsgen-ai.org/part-9-llm-evaluation-observability/module-44-online-eval-observability/section-44.5.html",
+      "hash_sha256": "4277cd1d3338609f",
+      "fetched_at": "2026-12-28T10:01:27Z",
+      "fetch_status": "ok",
+      "domain": "llmbook.icsgen-ai.org",
+      "path": "raw/drift-detection-in-production.md",
+      "created_at": "2026-12-28T10:05:49Z"
+    },
+    {
+      "id": "notes-on-drift-detection-in-production",
+      "type": "SourceNote",
+      "label": "Notes on: Drift Detection in Production",
+      "title": "Notes on: Drift Detection in Production",
+      "raw": "drift-detection-in-production",
+      "url": "https://llmbook.icsgen-ai.org/part-9-llm-evaluation-observability/module-44-online-eval-observability/section-44.5.html",
+      "created_at": "2026-12-28T10:01:43Z",
+      "updated_at": "2026-12-28T10:01:43Z",
+      "path": "source-notes/notes-on-drift-detection-in-production.md"
+    },
+    {
+      "id": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+      "type": "EvergreenNote",
+      "label": "Rolling judge samples catch user drift before scores drop",
+      "title": "Rolling judge samples catch user drift before scores drop",
+      "slug": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+      "inputs": [
+        "notes-on-drift-detection-in-production",
+        "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert",
+        "user-drift-not-system-drift-ages-the-eval-set"
+      ],
+      "provenance_urls": [
+        "https://llmbook.icsgen-ai.org/part-9-llm-evaluation-observability/module-44-online-eval-observability/section-44.5.html",
+        "https://learnaiengineering.dev/series/llm-evaluation/chapter/online-eval-and-regression",
+        "https://tianpan.co/blog/2026-07-02-your-users-drift-while-your-model-stands-still",
+        "https://oneuptime.com/blog/post/2026-08-31-maintain-stale-llm-golden-dataset/view",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://www.shiftquality.com/post/tutorial-6-monitor-for-prompt-drift"
+      ],
+      "created_at": "2026-12-28T10:04:41Z",
+      "updated_at": "2026-12-28T10:04:41Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/rolling-judge-samples-catch-user-drift-before-scores-drop.md"
     }
   ],
   "edges": [
@@ -72101,6 +72160,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+      "target": "agent-action",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -73339,6 +73419,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
       "target": "raw-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "raw-drift-detection-in-production"
     },
     {
       "type": "SUMMARIZES",
@@ -84652,6 +84737,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+      "target": "notes-on-drift-detection-in-production"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+      "target": "a-weekly-online-eval-refresh-turns-user-drift-into-a-pageable-alert"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+      "target": "user-drift-not-system-drift-ages-the-eval-set"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "rollout-model-diversity-beats-deeper-search-in-one-tree",
       "target": "notes-on-scaling-test-time-compute-for-llm-agents"
     },
@@ -87065,22 +87165,71 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
-      "target": "every-agent",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "context-size",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
-      "target": "agent-action",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "output-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
-      "target": "agent-cannot",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "token-spend",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+      "target": "eval-suite",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

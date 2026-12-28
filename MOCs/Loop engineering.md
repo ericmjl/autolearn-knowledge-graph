@@ -220,6 +220,7 @@
 - [[notes-on-agent-circuit-breakers-why-step-budgets-are-fuses-not-breakers-tianpan-co|Agent Circuit Breakers: Why Step Budgets Are Fuses, Not Breakers - TianPan.co]]
 - [[notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims|0.27s at 37%: What the August Sandbox Burst Benchmark Really Says About Cold-Start Claims]]
 - [[notes-on-neo-autonomous-ml-engineer-c73a59|Neo — Autonomous ML Engineer]]
+- [[notes-on-drift-detection-in-production|Drift Detection in Production]]
 
 ## Notes
 

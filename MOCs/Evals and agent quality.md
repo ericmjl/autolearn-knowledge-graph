@@ -396,6 +396,7 @@
 - [[notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems|A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems]]
 - [[notes-on-the-semantic-gap-in-data-quality-why-your-monitoring-is-lying-to-you|The Semantic Gap in Data Quality: Why Your Monitoring is Lying to You]]
 - [[notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt|AI Agent Audit Log Integrity: Is Append-Only Enough? — Fullmakt]]
+- [[notes-on-drift-detection-in-production|Drift Detection in Production]]
 
 ## Notes
 
@@ -826,6 +827,7 @@
 - [[activations-hold-the-failing-step-before-the-model-writes-it|Activations hold the failing step before the model writes it]]
 - [[a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses|A semantic check beside a MAD baseline catches drift shape-watch misses]]
 - [[an-agent-audit-log-must-record-authority-and-survive-side-door-gaps|An agent audit log must record authority and survive side-door gaps]]
+- [[rolling-judge-samples-catch-user-drift-before-scores-drop|Rolling judge samples catch user drift before scores drop]]
 
 ## Open questions
 
