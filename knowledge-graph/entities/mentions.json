@@ -7647,7 +7647,7 @@
   "type": "Method",
   "quote": "a linearly decaying position prior pushes attribution toward early steps",
   "id": "position-prior",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "activations-hold-the-failing-step-before-the-model-writes-it",
@@ -7656,7 +7656,7 @@
   "type": "Method",
   "quote": "Grafting writes the decodable signal into the output at 38.10%, routing locator-head votes into writer heads at the final token",
   "id": "grafting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "activations-hold-the-failing-step-before-the-model-writes-it",
@@ -7692,7 +7692,7 @@
   "type": "Dataset",
   "quote": "on Qwen 2.5 0.5B Algo it reaches 36.51% step accuracy",
   "id": "algo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "activations-hold-the-failing-step-before-the-model-writes-it",
@@ -7701,7 +7701,7 @@
   "type": "Tool",
   "quote": "on Qwen 2.5 0.5B Algo it reaches 36.51% step accuracy",
   "id": "qwen2.5-0.5b",
-  "how": "auto-merge string=0.96 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "activations-hold-the-failing-step-before-the-model-writes-it",
@@ -7710,7 +7710,7 @@
   "type": "Metric",
   "quote": "it reaches 36.51% step accuracy against 23.81% for the best prompting baseline",
   "id": "step-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
@@ -23929,6 +23929,114 @@
   "quote": "per-document chunk counts and top-K concentration are the alerts that surface the rot",
   "id": "top-k-concentration",
   "how": "alias"
+ },
+ {
+  "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+  "kind": "evergreen",
+  "surface": "honesty",
+  "type": "Concept",
+  "quote": "That on-demand load is the first half of honesty.",
+  "id": "honesty",
+  "how": "new"
+ },
+ {
+  "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+  "kind": "evergreen",
+  "surface": "tool search",
+  "type": "Method",
+  "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic.",
+  "id": "tool-search-tool",
+  "how": "alias"
+ },
+ {
+  "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+  "kind": "evergreen",
+  "surface": "ToolIndex",
+  "type": "Tool",
+  "quote": "An advisor keeps one ToolIndex per session and rebuilds it only on the tool-set change",
+  "id": "toolindex",
+  "how": "new"
+ },
+ {
+  "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+  "kind": "evergreen",
+  "surface": "search tool",
+  "type": "Tool",
+  "quote": "The first request carries only the search tool; the model calls it with a description of the need",
+  "id": "tool-search-tool",
+  "how": "alias"
+ },
+ {
+  "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+  "kind": "evergreen",
+  "surface": "28-tool benchmarks",
+  "type": "Dataset",
+  "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic.",
+  "id": "28-tool-benchmarks",
+  "how": "new"
+ },
+ {
+  "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+  "kind": "evergreen",
+  "surface": "tokens per request",
+  "type": "Concept",
+  "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic.",
+  "id": "tokens-per-request",
+  "how": "new"
+ },
+ {
+  "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+  "kind": "evergreen",
+  "surface": "tool-set change",
+  "type": "Concept",
+  "quote": "rebuilds it only on the tool-set change",
+  "id": "tool-set-change",
+  "how": "new"
+ },
+ {
+  "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+  "kind": "evergreen",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic.",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+  "kind": "evergreen",
+  "surface": "Gemini",
+  "type": "Tool",
+  "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic.",
+  "id": "gemini",
+  "how": "alias"
+ },
+ {
+  "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic.",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+  "kind": "evergreen",
+  "surface": "IllegalArgumentException",
+  "type": "Tool",
+  "quote": "a call without a session id fails with an IllegalArgumentException",
+  "id": "illegalargumentexception",
+  "how": "new"
+ },
+ {
+  "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+  "kind": "evergreen",
+  "surface": "Spring AI guide",
+  "type": "Paper",
+  "quote": "In the Spring AI guide, the re-index trigger is the second half",
+  "id": "spring-ai-guide",
+  "how": "new"
  },
  {
   "note": "distribution-shift-forces-recalibration-of-the-evidence-gates-not-re-labeling",
@@ -44655,7 +44763,7 @@
   "type": "Paper",
   "quote": "Notes on: A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems",
   "id": "mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
@@ -44700,7 +44808,7 @@
   "type": "Dataset",
   "quote": "Craft, human-crafted, averages 29 steps",
   "id": "craft",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
@@ -44718,7 +44826,7 @@
   "type": "Metric",
   "quote": "agent accuracy only requires naming the responsible agent",
   "id": "agent-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
@@ -44736,7 +44844,7 @@
   "type": "Method",
   "quote": "the best prompting baseline (All-at-Once) reaches 23.81% step accuracy",
   "id": "all-at-once",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
@@ -44745,7 +44853,7 @@
   "type": "Concept",
   "quote": "which the authors read as a knows-but-won't-say gap",
   "id": "knows-but-won-t-say-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
@@ -79143,6 +79251,150 @@
   "type": "Tool",
   "quote": "cuts tokens per task by 54.5% versus the base agent",
   "id": "base-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "Dynamic Tool Discovery",
+  "type": "Concept",
+  "quote": "Notes on: Guide: Dynamic Tool Discovery",
+  "id": "dynamic-tool-discovery",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "Tool Search pattern",
+  "type": "Method",
+  "quote": "the Tool Search pattern for dynamic tool discovery",
+  "id": "tool-search-tool",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "Spring AI",
+  "type": "Tool",
+  "quote": "A Spring AI guide describing the Tool Search pattern",
+  "id": "spring-ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "several MCP servers",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "tokens per request cut by 34% with OpenAI",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "Gemini",
+  "type": "Tool",
+  "quote": "tokens per request cut by 34% with OpenAI, 60% with Gemini, and 64% with Anthropic",
+  "id": "gemini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "tokens per request cut by 34% with OpenAI, 60% with Gemini, and 64% with Anthropic",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "tokens per request",
+  "type": "Concept",
+  "quote": "tokens per request cut by 34% with OpenAI",
+  "id": "tokens-per-request",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "ToolIndex",
+  "type": "Tool",
+  "quote": "The tools of the request are indexed in a ToolIndex once per session",
+  "id": "toolindex",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "RegexToolIndex",
+  "type": "Tool",
+  "quote": "RegexToolIndex needs nothing more",
+  "id": "regextoolindex",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "LuceneToolIndex",
+  "type": "Tool",
+  "quote": "LuceneToolIndex needs lucene-core",
+  "id": "lucenetoolindex",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "VectorToolIndex",
+  "type": "Tool",
+  "quote": "VectorToolIndex needs spring-ai-vector-store",
+  "id": "vectortoolindex",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "lucene-core",
+  "type": "Tool",
+  "quote": "LuceneToolIndex needs lucene-core",
+  "id": "lucene-core",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "spring-ai-vector-store",
+  "type": "Tool",
+  "quote": "VectorToolIndex needs spring-ai-vector-store",
+  "id": "spring-ai-vector-store",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "IllegalArgumentException",
+  "type": "Concept",
+  "quote": "a call without a session id fails with an IllegalArgumentException",
+  "id": "illegalargumentexception",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-guide-dynamic-tool-discovery",
+  "kind": "source-note",
+  "surface": "28-tool benchmark",
+  "type": "Dataset",
+  "quote": "Tool search cuts tokens per request by roughly a third to two-thirds on a 28-tool benchmark.",
+  "id": "28-tool-benchmarks",
   "how": "alias"
  },
  {

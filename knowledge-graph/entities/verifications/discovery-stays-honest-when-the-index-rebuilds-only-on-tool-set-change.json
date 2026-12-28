@@ -1,0 +1,38 @@
+{
+ "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 970,
+ "completion_tokens": 730,
+ "reasoning_tokens": 597,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.4,
+ "completion_tokens_all": 730,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "tool search",
+   "relation": "measured_by",
+   "target": "tokens per request",
+   "verdict": "supported",
+   "reason": "Quote says tool search cut tokens per request, a metric it is measured by."
+  },
+  {
+   "id": 1,
+   "source": "tool search",
+   "relation": "evaluated_on",
+   "target": "28-tool benchmarks",
+   "verdict": "supported",
+   "reason": "Quote places tool search results in the 28-tool benchmarks."
+  },
+  {
+   "id": 2,
+   "source": "ToolIndex",
+   "relation": "depends_on",
+   "target": "tool-set change",
+   "verdict": "co_mention",
+   "reason": "Quote mentions ToolIndex rebuilt on tool-set change, not a dependency."
+  }
+ ]
+}

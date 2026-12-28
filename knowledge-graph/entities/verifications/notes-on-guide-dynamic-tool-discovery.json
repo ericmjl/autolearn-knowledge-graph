@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-guide-dynamic-tool-discovery",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 998,
+ "completion_tokens": 818,
+ "reasoning_tokens": 613,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.3,
+ "completion_tokens_all": 818,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI",
+   "relation": "measured_by",
+   "target": "tokens per request",
+   "verdict": "supported",
+   "reason": "Quote ties OpenAI to a 34% cut in tokens per request."
+  },
+  {
+   "id": 1,
+   "source": "Gemini",
+   "relation": "measured_by",
+   "target": "tokens per request",
+   "verdict": "supported",
+   "reason": "Quote ties Gemini to a 60% cut in tokens per request."
+  },
+  {
+   "id": 2,
+   "source": "Anthropic",
+   "relation": "measured_by",
+   "target": "tokens per request",
+   "verdict": "supported",
+   "reason": "Quote ties Anthropic to a 64% cut in tokens per request."
+  },
+  {
+   "id": 3,
+   "source": "LuceneToolIndex",
+   "relation": "depends_on",
+   "target": "lucene-core",
+   "verdict": "supported",
+   "reason": "Quote explicitly says LuceneToolIndex needs lucene-core."
+  },
+  {
+   "id": 4,
+   "source": "VectorToolIndex",
+   "relation": "depends_on",
+   "target": "spring-ai-vector-store",
+   "verdict": "supported",
+   "reason": "Quote explicitly says VectorToolIndex needs spring-ai-vector-store."
+  }
+ ]
+}

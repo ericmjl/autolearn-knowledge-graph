@@ -1,0 +1,119 @@
+{
+ "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6cc8ec7ed9ed9200",
+ "extracted_at": "2026-12-27T23:08:35-05:00",
+ "prompt_tokens": 1304,
+ "completion_tokens": 3484,
+ "reasoning_tokens": 2581,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 60.5,
+ "completion_tokens_all": 3484,
+ "entities": [
+  {
+   "name": "honesty",
+   "type": "Concept",
+   "quote": "That on-demand load is the first half of honesty."
+  },
+  {
+   "name": "tool search",
+   "type": "Method",
+   "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic."
+  },
+  {
+   "name": "ToolIndex",
+   "type": "Tool",
+   "quote": "An advisor keeps one ToolIndex per session and rebuilds it only on the tool-set change"
+  },
+  {
+   "name": "search tool",
+   "type": "Tool",
+   "quote": "The first request carries only the search tool; the model calls it with a description of the need"
+  },
+  {
+   "name": "28-tool benchmarks",
+   "type": "Dataset",
+   "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic."
+  },
+  {
+   "name": "tokens per request",
+   "type": "Concept",
+   "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic."
+  },
+  {
+   "name": "tool-set change",
+   "type": "Concept",
+   "quote": "rebuilds it only on the tool-set change"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic."
+  },
+  {
+   "name": "Gemini",
+   "type": "Tool",
+   "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic."
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic."
+  },
+  {
+   "name": "IllegalArgumentException",
+   "type": "Tool",
+   "quote": "a call without a session id fails with an IllegalArgumentException"
+  },
+  {
+   "name": "Spring AI guide",
+   "type": "Paper",
+   "quote": "In the Spring AI guide, the re-index trigger is the second half"
+  }
+ ],
+ "relations": [
+  {
+   "source": "tool search",
+   "relation": "measured_by",
+   "target": "tokens per request",
+   "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says tool search cut tokens per request, a metric it is measured by."
+  },
+  {
+   "source": "tool search",
+   "relation": "evaluated_on",
+   "target": "28-tool benchmarks",
+   "quote": "In the 28-tool benchmarks, tool search cut tokens per request by 34% with OpenAI, 60% with Gemini and 64% with Anthropic.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places tool search results in the 28-tool benchmarks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens per request",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ToolIndex",
+   "relation": "depends_on",
+   "target": "tool-set change",
+   "quote": "An advisor keeps one ToolIndex per session and rebuilds it only on the tool-set change",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions ToolIndex rebuilt on tool-set change, not a dependency."
+  }
+ ]
+}

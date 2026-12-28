@@ -16116,7 +16116,8 @@
    "type": "Method",
    "aliases": [
     "tool search",
-    "search tool"
+    "search tool",
+    "Tool Search pattern"
    ],
    "status": "auto"
   },
@@ -65484,6 +65485,92 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "honesty": {
+   "name": "honesty",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "toolindex": {
+   "name": "ToolIndex",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "28-tool-benchmarks": {
+   "name": "28-tool benchmarks",
+   "type": "Dataset",
+   "aliases": [
+    "28-tool benchmark"
+   ],
+   "status": "auto"
+  },
+  "tokens-per-request": {
+   "name": "tokens per request",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-set-change": {
+   "name": "tool-set change",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "illegalargumentexception": {
+   "name": "IllegalArgumentException",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "spring-ai-guide": {
+   "name": "Spring AI guide",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dynamic-tool-discovery": {
+   "name": "Dynamic Tool Discovery",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "spring-ai": {
+   "name": "Spring AI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regextoolindex": {
+   "name": "RegexToolIndex",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lucenetoolindex": {
+   "name": "LuceneToolIndex",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vectortoolindex": {
+   "name": "VectorToolIndex",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lucene-core": {
+   "name": "lucene-core",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "spring-ai-vector-store": {
+   "name": "spring-ai-vector-store",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -101429,6 +101516,46 @@
    "string": 0.75,
    "cosine": 0.764,
    "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tokens per request",
+   "b": "tokens-per-request target",
+   "b_id": "tokens-per-request-target",
+   "string": 0.837,
+   "cosine": 0.873,
+   "note": "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RegexToolIndex",
+   "b": "ToolIndex",
+   "b_id": "toolindex",
+   "string": 0.783,
+   "cosine": 0.726,
+   "note": "notes-on-guide-dynamic-tool-discovery",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LuceneToolIndex",
+   "b": "RegexToolIndex",
+   "b_id": "regextoolindex",
+   "string": 0.759,
+   "cosine": 0.686,
+   "note": "notes-on-guide-dynamic-tool-discovery",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "VectorToolIndex",
+   "b": "ToolIndex",
+   "b_id": "toolindex",
+   "string": 0.75,
+   "cosine": 0.674,
+   "note": "notes-on-guide-dynamic-tool-discovery",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

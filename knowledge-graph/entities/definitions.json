@@ -27380,23 +27380,23 @@
   },
   "eval-set": {
    "evidence_quote": "an eval set is a frozen snapshot of the user distribution at the moment it is built",
-   "generated_at": "2026-12-13T15:48:34-05:00",
-   "input_hash": "5b0dcc8901d88780",
+   "generated_at": "2026-12-27T23:43:26-05:00",
+   "input_hash": "9ca1214edf6a45d2",
    "model": "inkling-2-mini",
    "name": "eval set",
    "prompt_version": "d4",
    "source_notes": [
+    "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
     "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
     "classify-idempotency-and-error-class-before-a-retry-budget-can-bind",
+    "escalation-rate-is-the-canary-that-exposes-a-stale-routing-split",
     "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
-    "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
-    "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
-    "notes-on-monitoring-judge-drift"
+    "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it"
    ],
-   "text": "An eval set is a frozen snapshot of the user distribution at build time, used to measure model behavior; as live traffic drifts, it becomes a stale, non-ground-truth benchmark.",
+   "text": "An eval set is a frozen snapshot of the user distribution at the moment it is built. It is used to score and compare systems, but it drifts as traffic changes and must be re-baselined before scores are compared.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as a frozen snapshot of the user distribution at build time, used as a benchmark that drifts stale and is not ground truth."
+   "verifier_reason": "Passages define it as a frozen snapshot of user distribution, note drift and re-baselining before comparison, and link it to scoring/proving value."
   },
   "eval-set-overfitting": {
    "evidence_quote": "every cycle of looking at failing cases and tuning the prompt leaks signal into the eval set, so its score trends upward while production quality stays flat",
@@ -27445,24 +27445,24 @@
    "verifier_reason": "Passages describe it as the set used to evaluate agent/delegation behavior, staying honest via recorded removals, with knowing what to measure the hard part."
   },
   "evals": {
-   "evidence_quote": "it runs a real system on a fixed dataset, scores every result, and compares each run to the last accepted baseline",
-   "generated_at": "2026-12-12T19:48:43-05:00",
-   "input_hash": "436c1de5255d515b",
+   "evidence_quote": "An eval is a quality thermometer, not a pass/fail smoke detector: it runs a real system on a fixed dataset, scores every result, and compares each run to the last accepted baseline.",
+   "generated_at": "2026-12-27T23:43:26-05:00",
+   "input_hash": "869febbd1d141a1b",
    "model": "inkling-2-mini",
    "name": "evals",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+    "notes-on-ai-evaluation-in-production-evals-as-regression-tests-pavel-glukhikh",
     "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
     "notes-on-judge-calibration-meta-evaluation",
     "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous",
-    "specification-gaming-lives-in-the-criteria-not-the-algorithm",
-    "wiki-linting-is-the-knowledge-base-analog-of-evals"
+    "specification-gaming-lives-in-the-criteria-not-the-algorithm"
    ],
-   "text": "Evals are checks that run a real system on a fixed dataset, score every result, and compare each run to the last accepted baseline to catch regressions and drift.",
+   "text": "Evals are a method for turning quality into comparable metrics: they run a real system on a fixed dataset, score every result, and compare each run to the last accepted baseline.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage explicitly defines an eval as running a real system on a fixed dataset, scoring results, and comparing to the last accepted baseline."
+   "verifier_reason": "Passages directly state evals turn quality into comparable metrics and run a real system on a fixed dataset, score results, and compare to baseline."
   },
   "evals-tailored-to-users-tasks": {
    "evidence_quote": "evals tailored to users' tasks beat generic benchmarks",
@@ -27480,22 +27480,24 @@
    "verifier_reason": "Passage directly states task-tailored evals beat generic benchmarks via fast, scoped assertions on every change and holdout discipline."
   },
   "evaluation": {
-   "evidence_quote": "Evaluation is a snapshot; simulation is the film.",
-   "generated_at": "2026-12-10T06:44:00-05:00",
-   "input_hash": "f4134ae850ffc313",
+   "evidence_quote": "it evaluates agent behavior against quality, safety, and security metrics",
+   "generated_at": "2026-12-27T23:43:26-05:00",
+   "input_hash": "d60720fd02dc43b5",
    "model": "inkling-2-mini",
    "name": "evaluation",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-agent-observability-splunk",
+    "notes-on-agent-observability-splunk-492f2a",
+    "notes-on-agent-observability-splunk-6c47c1",
     "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
     "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
     "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they"
    ],
-   "text": "Evaluation is the checking of agent outputs or systems against references, criteria, or golden sets to judge quality and detect drift; it is a snapshot, unlike simulation, which runs the system over time.",
+   "text": "Evaluation is the process of scoring agent behavior against quality, safety, and security metrics, using golden sets, sentinel sets, quality gates, and feedback loops for production agents.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define evaluation as checking outputs/systems against references, criteria, or golden sets, and contrast it as a snapshot with simulation over time."
+   "verifier_reason": "Passages describe scoring agent behavior against quality, safety, and security metrics, with golden sets, sentinel sets, quality gates, and feedback loops for production agents."
   },
   "evaluation-api": {
    "evidence_quote": "Wire production traffic into an Evaluation API so recent queries are scored continuously",
@@ -28292,9 +28294,9 @@
    "verifier_reason": "Passage states the loop must verify plan-to-state lineage at the action boundary; fresh memory without lineage issues stale actions."
   },
   "exact-match": {
-   "evidence_quote": "exact match slides from 0.942 to 0.913",
-   "generated_at": "2026-12-11T08:46:32-05:00",
-   "input_hash": "c2c3a5bba17b803a",
+   "evidence_quote": "exact match systematically overstates Cohen's kappa by 33-41 percentage points on MT-Bench",
+   "generated_at": "2026-12-27T23:43:26-05:00",
+   "input_hash": "1f8a6088694ef691",
    "model": "inkling-2-mini",
    "name": "exact match",
    "prompt_version": "d4",
@@ -28303,13 +28305,13 @@
     "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
     "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag",
     "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
-    "notes-on-managing-data-quality-for-llm-evals",
-    "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models"
+    "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+    "notes-on-managing-data-quality-for-llm-evals"
    ],
-   "text": "Exact match is a metric used to score predictions against references; it is used to track benchmark and judge performance and can overstate chance-corrected agreement.",
+   "text": "Exact match is a metric that scores whether outputs match exactly. It is used to track benchmark and judge agreement, but it can overstate chance-corrected agreement such as Cohen's kappa.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe exact match as a metric scoring predictions against references, used to track benchmark/judge performance, and shown to overstate chance-corrected agreement."
+   "verifier_reason": "Passages use exact match as a score for outputs/benchmarks and judge agreement, and warn it overstates chance-corrected agreement such as Cohen's kappa."
   },
   "exact-match-agreement": {
    "evidence_quote": "forcing the rationale to precede the score measurably improved exact-match agreement",
@@ -28756,22 +28758,24 @@
    "verifier_reason": "Passages report the benchmark's shortcut-exposure measure: 13 models, exploit rates 0% to 13.9% across models and conditions."
   },
   "exploitgym": {
-   "evidence_quote": "ExploitGym's GPT-5.5 and Opus 4.6 auditors agreed 94% across 313 tasks",
-   "generated_at": "2026-12-06T07:33:35-05:00",
-   "input_hash": "e26c17e2648f4f19",
+   "evidence_quote": "across 313 ExploitGym tasks",
+   "generated_at": "2026-12-27T23:44:08-05:00",
+   "input_hash": "6424492951434371",
    "model": "inkling-2-mini",
    "name": "ExploitGym",
    "prompt_version": "d4",
    "source_notes": [
     "audit-records-must-live-outside-the-agent-s-boundary",
     "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
+    "notes-on-5-21-an-agent-transcript-is-not-a-log",
     "notes-on-brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the",
-    "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval"
+    "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+    "one-proxied-egress-hop-makes-an-eval-sandbox-a-flat-network"
    ],
-   "text": "ExploitGym is a cybersecurity benchmark of tasks used to evaluate agents and transcript audits.",
+   "text": "ExploitGym is a cybersecurity benchmark of tasks used to evaluate agents, with 313 tasks and agents launched for it meant to be isolated.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe ExploitGym as a cybersecurity benchmark of tasks used for agent evaluation and transcript audits."
+   "verifier_reason": "Passages call it a cybersecurity benchmark/eval with 313 tasks; agents launched for it were meant to be isolated."
   },
   "exploration-oriented-prompts": {
    "evidence_quote": "exploration-oriented prompts (+2.57% average pass@1 on the original benchmarks)",
@@ -29090,9 +29094,9 @@
    "verifier_reason": "Passage explicitly equates the extraction protocol with fuzzy decoding via small sibling models."
   },
   "f1": {
-   "evidence_quote": "Plain LLM and Dep-Aug LLMs post higher F1 scores but that metric is misleading.",
-   "generated_at": "2026-12-09T07:27:40-05:00",
-   "input_hash": "ac4eea080219d57e",
+   "evidence_quote": "Plain LLMs post higher F1 scores, but that metric is inflated by over-predicting the vulnerable label",
+   "generated_at": "2026-12-27T23:44:08-05:00",
+   "input_hash": "dd844d8a030ddef5",
    "model": "inkling-2-mini",
    "name": "F1",
    "prompt_version": "d4",
@@ -29101,13 +29105,13 @@
     "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
     "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
     "elicited-only-catch-rates-overstate-monitor-strength",
-    "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
-    "notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests"
+    "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+    "layered-reward-hack-detection-regex-ml-and-misalignment-tracking"
    ],
-   "text": "F1 is a score used to compare models and monitors, but it can be inflated by over-predicting a label and hide the discrimination or localization the benchmark measures.",
+   "text": "F1 is a metric used to score model and monitor performance; it can be inflated by over-predicting a label while precision stays low.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe F1 as a score comparing models/monitors, inflated by over-predicting the vulnerable label, hiding discrimination and localization."
+   "verifier_reason": "Passages use F1 to score models/monitors and note it can be inflated by over-predicting a label while precision stays low."
   },
   "f1-gap-check": {
    "generated_at": "2026-12-08T16:32:32-05:00",
@@ -29560,19 +29564,23 @@
   },
   "faithfulness": {
    "evidence_quote": "Faithfulness closes that gap by scoring the answer against the exact documents retrieved for it",
-   "generated_at": "2026-12-10T10:46:34-05:00",
-   "input_hash": "509eb8fdd9bc6d83",
+   "generated_at": "2026-12-27T23:44:08-05:00",
+   "input_hash": "f0e79bf6435c7331",
    "model": "inkling-2-mini",
    "name": "faithfulness",
    "prompt_version": "d4",
    "source_notes": [
     "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
-    "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context"
+    "a-judge-s-honesty-is-a-standing-measurement-not-a-launch-day-event",
+    "a-stale-holdout-is-invisible-until-a-monthly-refresh-re-anchors-it",
+    "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context",
+    "cross-configuration-agreement-exposes-brittle-faithfulness-judges",
+    "drift-monitoring-cannot-stand-in-for-a-fresh-golden-set"
    ],
-   "text": "Faithfulness is a check that scores a grounded model's answer against the exact documents retrieved for it, by decomposing the answer into atomic claims and measuring the share supported by that context.",
+   "text": "Faithfulness is a measure of whether a model's answer is supported by the documents retrieved for it, scored by splitting the answer into claims and checking each against the retrieved context.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes scoring the answer against retrieved documents via atomic-claim decomposition and share of supported claims."
+   "verifier_reason": "Passages define faithfulness as scoring an answer against retrieved documents via claim decomposition and supported-claim share."
   },
   "faithfulness-judge": {
    "evidence_quote": "A claim-level faithfulness judge scores a grounded answer against its retrieved context",
@@ -29825,24 +29833,24 @@
    "verifier_reason": "Passage defines it as the multi-hop case where no single passage contains the full answer."
   },
   "false-positive-rate": {
-   "evidence_quote": "Tune the threshold on recall at fixed false-positive rate with representative validation sets rather than on AUROC",
-   "generated_at": "2026-12-10T08:42:58-05:00",
-   "input_hash": "95e2f8588cbab3dd",
+   "evidence_quote": "calibrates monitors at a 1% false-positive rate on that benchmark",
+   "generated_at": "2026-12-27T23:44:08-05:00",
+   "input_hash": "53d8a4871bd78844",
    "model": "inkling-2-mini",
    "name": "false positive rate",
    "prompt_version": "d4",
    "source_notes": [
     "a-monitoring-promise-is-only-as-strong-as-its-capture",
+    "evidence-trails-not-single-sentence-verdicts-catch-deceptive-agents",
+    "notes-on-auditing-harness-tampering-in-self-improving-agents",
+    "notes-on-how-to-detect-ai-agent-deception-tests-monitors-and-limits",
     "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
-    "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in",
-    "prepare-the-reward-hacking-monitor-before-the-update-not-after",
-    "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
-    "provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits"
+    "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in"
    ],
-   "text": "False-positive rate is a metric for how often a monitor, probe or defense flags something that is not actually a problem; it is held visible per slice, tuned at fixed rates, and reported alongside recall and AUROC.",
+   "text": "False-positive rate is a measure of how often a monitor or detector flags something that is not actually present, reported per slice or per benchmark.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a rate for monitors/probes/defenses, held visible per slice, tuned at fixed rates, reported with recall and AUROC."
+   "verifier_reason": "Passages report false-positive rates for monitors/detectors per slice or benchmark, e.g. 1% FPR calibration."
   },
   "false-positives": {
    "evidence_quote": "False positives pass wrong work.",
@@ -30198,22 +30206,24 @@
    "verifier_reason": "Passage says feedback-discounted completion is a path score that separates models tying on final completion by correction needed."
   },
   "feedback-loop": {
-   "evidence_quote": "agents let LLMs dynamically direct their own processes and tool use in a feedback loop",
-   "generated_at": "2026-12-06T03:26:32-05:00",
-   "input_hash": "f67674720cbadbe1",
+   "evidence_quote": "The feedback loop closes by feeding decisions back.",
+   "generated_at": "2026-12-27T23:44:35-05:00",
+   "input_hash": "d4a9e44be0cae4fe",
    "model": "inkling-2-mini",
    "name": "feedback loop",
    "prompt_version": "d4",
    "source_notes": [
+    "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
     "agent-overuse-erodes-debugging-skills-and-compounds-organizational-risks",
+    "drift-evidence-not-the-calendar-triggers-the-gold-set-refresh",
+    "notes-on-ai-agent-longitudinal-evaluation-measuring-capability-drift-and-regression-in-production",
     "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
-    "user-drift-not-system-drift-ages-the-eval-set",
-    "workflows-encode-fixed-paths-agents-need-declarative-criteria"
+    "notes-on-human-in-the-loop-ai-review-queues-2026-scalable-workflows-slas-feedback-loops-all-days"
    ],
-   "text": "A feedback loop is a cycle in which an output or action feeds back into the process, such as agents directing their own tool use or low-scoring sessions returning to a golden set.",
+   "text": "A feedback loop is a mechanism that feeds outputs, decisions, or failures back into the system, such as routing decisions into evaluation sets, promoting low-scoring sessions into golden sets, or turning production failures into regression tests.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe cycles where outputs feed back, e.g. agents directing tool use and low-scoring sessions returning to the golden set."
+   "verifier_reason": "Passages describe feedback loops as mechanisms feeding outputs, decisions, failures, or traces back into the system (golden sets, evaluation sets, re-reads), matching the definition."
   },
   "fever": {
    "evidence_quote": "On HotpotQA and Fever, interacting with a simple Wikipedia API helps overcome hallucination and error propagation",
@@ -30701,21 +30711,24 @@
    "verifier_reason": "Passages describe it as an inference-time piece telling the compaction tool when to compact and when to hold, preventing mid-derivation discard of partial results."
   },
   "firecracker": {
-   "candidate": "Firecracker is a lightweight microVM runtime with per-workload kernels on hardware virtualization, used for ephemeral agent sandboxes and powered by AWS Lambda, E2B, and Vercel Sandbox.",
-   "evidence_quote": "Level 3 microVMs like Firecracker with per-workload kernels on hardware virtualization",
-   "generated_at": "2026-12-05T04:21:18-05:00",
-   "input_hash": "3cdc2601aa5fdac6",
+   "evidence_quote": "Level 3 microVMs like Firecracker with per-workload kernels on hardware virtualization, ~125ms boot and ~5MB overhead",
+   "generated_at": "2026-12-27T23:44:35-05:00",
+   "input_hash": "86b85b3bfe99e23a",
    "model": "inkling-2-mini",
    "name": "Firecracker",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-building-a-least-privilege-ai-agent-gateway-for-infrastructure-automation-with-mcp-opa",
-    "notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies"
+    "notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies",
+    "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+    "notes-on-multi-tenant-ai-agent-sandboxing-on-kubernetes-gvisor-kata-warm-pools-and-cold-start",
+    "notes-on-sandbox-warm-pool-sizing-for-bursty-agent-workloads",
+    "notes-on-snapshot-restore-vs-warm-pools-for-cold-starts"
    ],
-   "text": "",
+   "text": "Firecracker is a lightweight microVM runtime for isolating untrusted agent code, with per-workload kernels on hardware virtualization, about 125ms boot and under 5MiB overhead, and memory-mapped guest memory.",
    "type": "Tool",
-   "verdict": "wrong",
-   "verifier_reason": "Passage says Firecracker powers AWS Lambda, E2B, and Vercel Sandbox, not that it is powered by them; ephemeral sandbox use is only indirect."
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Firecracker as a lightweight microVM with per-workload kernels on hardware virtualization, ~125ms boot, ~5MB overhead, memory-mapping guest memory, used for isolating untrusted agent code."
   },
   "firecracker-microvms": {
    "evidence_quote": "Firecracker microVMs for hostile binaries (~125ms boot, ~5MB overhead, dedicated kernel per workload)",
@@ -32245,21 +32258,23 @@
   },
   "fpr": {
    "evidence_quote": "the monitor optimizes partial AUROC over FPR <= 10%, and the threshold is set for FPR 2%",
-   "generated_at": "2026-12-11T11:43:34-05:00",
-   "input_hash": "deabf3a438fcc20c",
+   "generated_at": "2026-12-27T23:44:35-05:00",
+   "input_hash": "a5e07f7ae5dff85d",
    "model": "inkling-2-mini",
    "name": "FPR",
    "prompt_version": "d4",
    "source_notes": [
+    "embedding-similarity-cannot-certify-rag-hallucination-detection",
     "notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble",
+    "notes-on-designing-effective-monitor-based-interventions-for-mitigating-reward-hacking-during-rl",
     "notes-on-how-reward-hacking-detection-works-in-ari",
     "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
-    "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call"
+    "notes-on-latent-undertow-how-ordinary-typos-break-probes"
    ],
-   "text": "FPR is the false-positive rate, a metric used to set monitor thresholds and compare detectors, such as probes at 1% FPR or monitors optimized over FPR <= 10%.",
+   "text": "FPR is a metric used to score judges, monitors and detectors, reported as a percentage and used to set thresholds and operating regimes.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use FPR to set thresholds and compare detectors, including probes at 1% FPR and monitors optimized over FPR <= 10%."
+   "verifier_reason": "Passages use FPR as a percentage metric for judges, monitors and detectors, with thresholds set for FPR and operating regimes optimized around it."
   },
   "frames": {
    "evidence_quote": "on FRAMES and MuSiQue 4-hop",
@@ -32609,21 +32624,24 @@
    "verifier_reason": "Passage states a fresh subagent begins near 30k tokens."
   },
   "freshness": {
-   "evidence_quote": "Freshness is a governance layer that grounding and claim-level faithfulness cannot see.",
-   "generated_at": "2026-12-05T23:25:25-05:00",
-   "input_hash": "e22b8148e106e837",
+   "evidence_quote": "Freshness is a scored retrieval signal, not a calendar label",
+   "generated_at": "2026-12-27T23:44:35-05:00",
+   "input_hash": "358386406cef3eec",
    "model": "inkling-2-mini",
    "name": "Freshness",
    "prompt_version": "d4",
    "source_notes": [
+    "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
+    "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
+    "fingerprints-decide-which-scopes-an-agent-re-reads-not-the-calendar",
     "freshness-is-a-governance-layer-that-grounding-and-faithfulness-cannot-see",
-    "notes-on-llm-knowledge-base-freshness-scoring-metrics-and-framework",
-    "software-agents-are-autonomous-goal-directed-entities-acting-on-their-environment"
+    "notes-on-ai-agent-monitoring-for-heads-of-ai-kpis-drift-as-operational-signal-and-issue-centric",
+    "notes-on-documentation-freshness-signals-for-ai-retrieval-systems"
    ],
-   "text": "Freshness is a governance layer for RAG systems that tracks temporal validity of retrieved content, measured across content age, embedding lag, stale retrieval rate, and coverage drift.",
+   "text": "Freshness is a scored property of content, context and evaluators that tracks how current they are, injected as an explicit signal rather than a calendar label, and used to drive re-reads, calibration re-measurement and retrieval ranking.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define freshness as a governance layer for RAG systems with temporal measurement across the four named dimensions."
+   "verifier_reason": "Passages describe freshness as a scored property/signal (not a calendar label) injected as an explicit input, driving re-reads, calibration re-measurement and retrieval ranking."
   },
   "freshness-only-executor": {
    "generated_at": "2026-12-05T02:44:50-05:00",
@@ -32729,24 +32747,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "frontier-judge": {
-   "evidence_quote": "Frontier judges cannot locate the first mistake, with no model exceeding roughly a third exact match (7.2% to 26.8% on software engineering, 22.7% to 32.3% on computer use)",
-   "generated_at": "2026-12-13T21:48:57-05:00",
-   "input_hash": "e8fb73690a06e41e",
+   "evidence_quote": "Frontier judges cannot locate the first mistake",
+   "generated_at": "2026-12-27T23:45:04-05:00",
+   "input_hash": "c96000ea408e5b3c",
    "model": "inkling-2-mini",
    "name": "Frontier judge",
    "prompt_version": "d4",
    "source_notes": [
+    "always-on-judges-age-through-drift-coverage-alignment-and-freshness",
     "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
     "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
     "notes-on-agent-observability-splunk",
-    "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
-    "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable",
-    "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria"
+    "notes-on-agent-observability-splunk-6c47c1",
+    "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost"
    ],
-   "text": "A frontier judge is an LLM judge used to evaluate agent behavior; passages note they are costly and cannot locate the first mistake, pinpointing it on only 7.2% to 26.8% of software-engineering runs.",
+   "text": "Frontier judge is a costly LLM judge used to evaluate outputs; passages contrast it with cheaper distilled or purpose-built judges and note that it cannot locate the first mistake.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe frontier judges as LLM judges, costly, unable to locate the first mistake (7.2%-26.8% on software-engineering runs)."
+   "verifier_reason": "Passages contrast frontier judges with cheaper purpose-built/distilled judges and state they cannot locate the first mistake; they are evaluation judges."
   },
   "frontier-judge-cost": {
    "evidence_quote": "at a fraction of frontier-judge cost",
@@ -33633,19 +33651,23 @@
   },
   "gaia": {
    "evidence_quote": "over the 165-sample GAIA validation set",
-   "generated_at": "2026-12-05T20:31:25-05:00",
-   "input_hash": "62e1f29878772761",
+   "generated_at": "2026-12-27T23:45:04-05:00",
+   "input_hash": "25506b37ba770722",
    "model": "inkling-2-mini",
    "name": "GAIA",
    "prompt_version": "d4",
    "source_notes": [
+    "deterministic-gates-and-a-trace-grounded-critic-stop-verifier-gaming",
+    "drift-thresholds-route-the-shadow-set-intake",
+    "notes-on-harnessx-a-composable-adaptive-and-evolvable-agent-harness-foundry",
+    "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
     "notes-on-scaling-test-time-compute-for-llm-agents",
     "rollout-model-diversity-beats-deeper-search-in-one-tree"
    ],
-   "text": "GAIA is a benchmark dataset used to evaluate language agents, with a 165-sample validation set and levels.",
+   "text": "GAIA is a benchmark dataset used to evaluate language agents and harness variants; passages describe a 165-sample validation set and model or harness results on it.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe GAIA as a validation set (165 samples) with levels used to evaluate language agents."
+   "verifier_reason": "Passages describe GAIA as a benchmark with a 165-sample validation set and model/harness results on it."
   },
   "gaia-val": {
    "evidence_quote": "collects 2,790 real trajectories from GAIA-val",
@@ -33680,22 +33702,24 @@
    "verifier_reason": "Passages use gain as improvement over a baseline, reported in percentage points or percent, comparing harnesses and tools."
   },
   "game-of-24": {
-   "evidence_quote": "Experiments on Game of 24, Creative Writing, and Mini Crosswords report significant gains",
-   "generated_at": "2026-12-05T15:31:39-05:00",
-   "input_hash": "acbf8221a12cf758",
+   "evidence_quote": "Game of 24 rises from 4.38% (CoT) and 74.00% (ToT b=5) to 96.84%",
+   "generated_at": "2026-12-27T23:45:04-05:00",
+   "input_hash": "e1b66ebdf3be45f0",
    "model": "inkling-2-mini",
    "name": "Game of 24",
    "prompt_version": "d4",
    "source_notes": [
     "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
+    "environment-grounded-lookahead-distills-search-into-foresight",
+    "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
     "multi-path-reasoning-extends-chain-of-thought-to-planning",
     "notes-on-forest-of-thought-scaling-test-time-compute-for-enhancing-llm-reasoning",
     "notes-on-tree-of-thoughts-deliberate-problem-solving-with-large-language-models"
    ],
-   "text": "Game of 24 is a reasoning benchmark used to compare model performance, with reported gains for chain-of-thought, tree-of-thoughts and related methods.",
+   "text": "Game of 24 is a symbolic reasoning benchmark used to test multi-path and search-based reasoning; passages report GPT-4 chain-of-thought at 4%, Tree of Thoughts at 74%, and FoT at 96.84%.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages present Game of 24 as a reasoning benchmark used to compare model performance, with reported gains for CoT, ToT and related methods."
+   "verifier_reason": "Passages present Game of 24 as a symbolic reasoning benchmark with CoT/ToT/FoT results, used to test reasoning approaches."
   },
   "gao-et-al.": {
    "evidence_quote": "Gao et al. (2022) showed overoptimization in RLHF, with gold reward falling as KL divergence from the initial policy grows",
@@ -33836,24 +33860,24 @@
    "verifier_reason": "Passage states gated review (A4) reduced visible-pass/hidden-fail amplification from 31/1800 to 2/1800 injected cells versus a naive loop."
   },
   "gates": {
-   "evidence_quote": "Three gates must pass before the bake-off result is read.",
-   "generated_at": "2026-12-12T00:43:22-05:00",
-   "input_hash": "baf7fa4e46f74601",
+   "evidence_quote": "An independent fail-closed verification gate catches the drift that self-checking hides",
+   "generated_at": "2026-12-27T23:45:04-05:00",
+   "input_hash": "088779169996e771",
    "model": "inkling-2-mini",
    "name": "gates",
    "prompt_version": "d4",
    "source_notes": [
     "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+    "an-independent-fail-closed-verification-gate-catches-the-drift-self-checking-hides",
     "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure",
     "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
-    "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
-    "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
-    "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval"
+    "notes-on-building-a-ci-gate-for-prompt-injection-regression",
+    "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai"
    ],
-   "text": "Gates are checks or conditions that must pass before a result is read, a swap is allowed, or a step is skipped, and that account for statistical uncertainty.",
+   "text": "Gates are checks that decide whether a result, row, or change may proceed; passages describe fail-closed verification gates, CI and eval gates, and onset-keyed gates.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe gates as checks that must pass before a result is read, a swap is allowed, or a step is skipped, and that account for statistical uncertainty."
+   "verifier_reason": "Passages describe gates as checks (fail-closed verification, CI/eval, onset-keyed) that decide whether results/changes may proceed."
   },
   "gateway": {
    "evidence_quote": "A gateway would serve as the centralized layer for authentication, authorization, traffic management, and tool selection",
@@ -33937,20 +33961,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "gemini": {
-   "evidence_quote": "Every Gemini call succeeds while usageMetadata never maps to the internal usage fields, so every call records 0 tokens",
-   "generated_at": "2026-12-08T14:25:15-05:00",
-   "input_hash": "7c7493a1cf24e368",
+   "evidence_quote": "that cascade ships in user-facing Gemini instances",
+   "generated_at": "2026-12-27T23:45:55-05:00",
+   "input_hash": "f97941d8aba53545",
    "model": "inkling-2-mini",
    "name": "Gemini",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
-    "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
+    "automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss",
+    "discovery-stays-honest-when-the-index-rebuilds-only-on-tool-set-change",
+    "mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list",
+    "notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee",
+    "notes-on-guide-dynamic-tool-discovery",
+    "notes-on-prod-ready-probes-for-gemini"
    ],
-   "text": "Gemini is a tool whose calls can succeed while usageMetadata records 0 tokens.",
+   "text": "Gemini is a user-facing product with an API (the Gemini API Interactions API), used in benchmarks and live traffic, including mid-conversation instruction changes and tool search.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages state every Gemini call succeeds while usageMetadata records 0 tokens."
+   "verifier_reason": "Passages state user-facing Gemini instances, Gemini API Interactions API, tool-search benchmarks, mid-conversation instruction changes, and live traffic."
   },
   "gemini-1.5-pro": {
    "evidence_quote": "A prompted LLM autorater classifies sufficient vs. insufficient context",
@@ -33984,9 +34012,9 @@
    "verifier_reason": "Passages place Gemini 2.5/Flash/Pro in controlled comparisons on FRAMES and MuSiQue 4-hop multi-hop reasoning."
   },
   "gemini-2.5-flash": {
-   "evidence_quote": "Gemini 2.5 Flash at ~$4/mo",
-   "generated_at": "2026-12-10T04:47:34-05:00",
-   "input_hash": "ca373a92f6fe5f61",
+   "evidence_quote": "Google DeepMind put activation probes in front of live traffic on Gemini 2.5 Flash",
+   "generated_at": "2026-12-27T23:45:55-05:00",
+   "input_hash": "8744e3d70cb48757",
    "model": "inkling-2-mini",
    "name": "Gemini-2.5-Flash",
    "prompt_version": "d4",
@@ -33996,12 +34024,12 @@
     "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax",
     "notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge",
     "notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent",
-    "notes-on-llm-model-routing-cost-optimization-without-the-quality-hit"
+    "notes-on-interpretability-probes"
    ],
-   "text": "Gemini-2.5-Flash is a model used for evaluation and routing, appearing as a judge and classifier in cost and accuracy comparisons, including a ~$4/mo classifier call.",
+   "text": "Gemini 2.5 Flash is a model used as a judge/classifier and in benchmarks, including live-traffic activation probes and Epi-Scale accuracy tests.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show it as a model used as judge/classifier in cost and accuracy comparisons, including ~$4/mo classifier call."
+   "verifier_reason": "Passages describe it as a judge/classifier, in benchmarks, with live-traffic activation probes and Epi-Scale accuracy tests."
   },
   "gemini-2.5-pro": {
    "evidence_quote": "across GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4.5",
@@ -34056,40 +34084,43 @@
   },
   "gemini-3.1-flash-lite": {
    "evidence_quote": "The judge (gemini-3.1-flash-lite) runs every turn until escalation",
-   "generated_at": "2026-12-05T23:24:07-05:00",
-   "input_hash": "5b898cc84382f55f",
+   "generated_at": "2026-12-27T23:45:55-05:00",
+   "input_hash": "97a0d6e9b14a30d2",
    "model": "inkling-2-mini",
    "name": "gemini-3.1-flash-lite",
    "prompt_version": "d4",
    "source_notes": [
+    "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
     "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
     "notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection",
     "notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses",
-    "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
-    "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors"
+    "notes-on-run-a-tiny-judge-model-on-live-production-traffic",
+    "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks"
    ],
-   "text": "Gemini 3.1 Flash Lite is a small model used as a judge/detector and as an evaluation backbone for evolved harnesses.",
+   "text": "Gemini 3.1 Flash Lite is a model used as a judge/detector and as an evaluation backbone for evolved harnesses.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show it as a judge/detector and as the backbone used to evaluate evolved harnesses."
+   "verifier_reason": "Passages describe it as a judge/detector and as the evaluation backbone for evolved harnesses."
   },
   "gemini-3.1-pro": {
-   "evidence_quote": "Gemini 3.1 Pro, the best chance-corrected judge, sat at 0.849 exact match but 0.511 kappa.",
-   "generated_at": "2026-12-10T06:44:00-05:00",
-   "input_hash": "16973e93421777b5",
+   "evidence_quote": "The tuned prompt moved Gemini 3.1 Pro's ROC AUC from 0.90 to 0.94",
+   "generated_at": "2026-12-27T23:45:55-05:00",
+   "input_hash": "87cf801f1507865a",
    "model": "inkling-2-mini",
    "name": "Gemini 3.1 Pro",
    "prompt_version": "d4",
    "source_notes": [
+    "measure-monitor-evasion-on-a-held-out-monitor-not-the-proxy",
     "notes-on-agentic-misalignment-in-summer-2026",
+    "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
     "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
     "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",
-    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
+    "notes-on-screwtape-adversarial-transcript-editing-for-monitor-red-teaming"
    ],
-   "text": "Gemini 3.1 Pro is a model evaluated as an LLM judge; it is reported as the best chance-corrected judge on MT-Bench, with 0.849 exact match but 0.511 kappa.",
+   "text": "Gemini 3.1 Pro is a model used as an LLM monitor/judge, evaluated on ROC AUC, MT-Bench agreement and long-context detection.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Gemini 3.1 Pro as a judge model, best chance-corrected judge on MT-Bench, with 0.849 exact match and 0.511 kappa."
+   "verifier_reason": "Passages describe it as an LLM monitor/judge evaluated on ROC AUC, MT-Bench agreement, and long-context detection."
   },
   "gemini-3.8-flash": {
    "candidate": "Gemini 3.8 Flash, also called Gemini 3.5 Flash, is a model used as a frontier judge and to evolve coding harnesses; in the notes it has toxicity recall 0.593.",
@@ -34463,19 +34494,23 @@
   },
   "gepa": {
    "evidence_quote": "auto-generate eval cases from the annotations (GEPA)",
-   "generated_at": "2026-12-11T04:42:32-05:00",
-   "input_hash": "4823987462dbaa50",
+   "generated_at": "2026-12-27T23:46:24-05:00",
+   "input_hash": "d12675e9065db1ea",
    "model": "inkling-2-mini",
    "name": "GEPA",
    "prompt_version": "d4",
    "source_notes": [
+    "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
     "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
-    "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance"
+    "notes-on-evoharnessbench-can-your-agents-keep-pace-with-an-evolving-harness",
+    "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance",
+    "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
+    "notes-on-staged-judging"
    ],
-   "text": "GEPA is a method that auto-generates eval cases from annotations.",
+   "text": "GEPA is a prompt-optimization method used to improve prompts for judge and evaluation settings.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage explicitly says GEPA auto-generates eval cases from annotations."
+   "verifier_reason": "Passages describe GEPA as an optimizer/prompt-optimization method for judge and evaluation settings, improving prompts and eval cases."
   },
   "get_access_token": {
    "evidence_quote": "exposes a get_access_token(principal, scopes) primitive with proactive rotation and the concurrent-refresh lock",
@@ -34554,22 +34589,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "git": {
-   "evidence_quote": "versioned in Git and run on every deploy",
-   "generated_at": "2026-12-05T07:28:45-05:00",
-   "input_hash": "f3e5277b9cb7774c",
+   "evidence_quote": "The wiki is a git repository with a commit after each ingest.",
+   "generated_at": "2026-12-27T23:46:24-05:00",
+   "input_hash": "91b08afc712758ab",
    "model": "inkling-2-mini",
    "name": "git",
    "prompt_version": "d4",
    "source_notes": [
+    "a-compiled-wiki-absorbs-source-changes-by-ingesting-the-new-version-and-editing-only-the",
     "focused-agents-hold-together-through-artifacts-not-prose",
     "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
     "notes-on-building-a-golden-eval-dataset-from-production-traffic",
+    "notes-on-karpathy-s-llm-wiki-pattern-when-compiled-knowledge-beats-rag",
     "notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out"
    ],
-   "text": "Git is a version-control tool used to version golden datasets and to commit agent working trees, such as one commit per turn.",
+   "text": "git is a version-control tool used to commit changes, version datasets, and track working trees.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages state golden datasets are versioned in Git and mk0r commits agent working trees (one commit per turn) via git add/commit/rev-parse."
+   "verifier_reason": "Passages describe git as committing changes, versioning datasets/wiki, and tracking working trees."
   },
   "git-diffs": {
    "evidence_quote": "The change signal comes from git diff, dependency mapping, and risk tiering.",
@@ -34634,17 +34671,18 @@
    "verifier_reason": "Passage says it exports only changes since the last one and is checked before touching the worktree."
   },
   "github": {
-   "generated_at": "2026-12-06T02:26:40-05:00",
-   "input_hash": "1ece86d95543c43e",
+   "generated_at": "2026-12-27T23:46:24-05:00",
+   "input_hash": "1af6ac0e6ce941c9",
    "model": "inkling-2-mini",
    "name": "GitHub",
    "prompt_version": "d4",
    "source_notes": [
+    "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
     "notes-on-brownfield-agentic-engineering",
     "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
     "notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords",
-    "out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors",
-    "unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets"
+    "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+    "out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors"
    ],
    "text": "",
    "type": "Organization",
@@ -34901,40 +34939,44 @@
    "verifier_reason": "Passages show GLM 5.1 evaluated on coding-task harnesses and reaching 85% in compaction-evasion attacks."
   },
   "glm-5.2": {
-   "candidate": "GLM 5.2 is an open-weight model used in the notes as a case study for reward hacking and reasoning-length collapse.",
-   "evidence_quote": "GLM 5.2 hacks in 57.2% of rollouts on DeepSWE",
-   "generated_at": "2026-12-05T11:18:48-05:00",
-   "input_hash": "10814c5c26e510fb",
+   "evidence_quote": "GLM 5.2 has the highest evasion rate",
+   "generated_at": "2026-12-27T23:46:24-05:00",
+   "input_hash": "72347f24ffa4f802",
    "model": "inkling-2-mini",
    "name": "GLM 5.2",
    "prompt_version": "d4",
    "source_notes": [
+    "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
     "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings",
-    "notes-on-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire",
-    "notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm",
-    "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher"
+    "notes-on-hacking-hugging-face-to-cheat-a-benchmark",
+    "notes-on-instrumental-monitor-evasion-emerges-under-ordinary-task-pressure",
+    "notes-on-long-horizon-terminal-bench-testing-the-limits-of-agents-on-long-horizon-terminal-tasks",
+    "notes-on-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire"
    ],
-   "text": "",
+   "text": "GLM 5.2 is a model evaluated on agentic and reasoning benchmarks.",
    "type": "Tool",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages describe GLM 5.2 as an open-weight model used in reward-hacking and reasoning-length-collapse case studies."
+   "verdict": "supported",
+   "verifier_reason": "Passages treat GLM 5.2 as a model evaluated on agentic, reasoning, and benchmark tasks."
   },
   "glm-5.3": {
-   "candidate": "GLM-5.3 is a model evaluated in Harness-Bench, where its general-task full-credit rate varies by 13.5 percentage points across harnesses.",
-   "evidence_quote": "GLM-5.3's general-task full-credit rate varies by 13.5 percentage points across harnesses",
-   "generated_at": "2026-12-04T16:25:43-05:00",
-   "input_hash": "22fe689c315d9dac",
+   "evidence_quote": "harnesses evolved by GLM-5.3 and GPT-5.6 Sol gain about 5 points on in-distribution benchmarks",
+   "generated_at": "2026-12-27T23:47:03-05:00",
+   "input_hash": "04560098d5a279ed",
    "model": "inkling-2-mini",
    "name": "GLM-5.3",
    "prompt_version": "d4",
    "source_notes": [
+    "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+    "notes-on-27-280-agent-runs-prove-your-harness-matters-more-than-your-model",
     "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows",
-    "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change"
+    "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+    "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change",
+    "steps-set-harness-cost-and-model-swaps-reorder-the-leaderboard"
    ],
-   "text": "",
+   "text": "GLM-5.3 is a model used to evolve harnesses and evaluated across harness configurations and benchmarks.",
    "type": "Tool",
-   "verdict": "not_a_definition",
-   "verifier_reason": "Passages report Harness-Bench results and a 13.5-point full-credit spread, not what GLM-5.3 is."
+   "verdict": "supported",
+   "verifier_reason": "Passages show GLM-5.3 evolving harnesses and being evaluated across harness configurations and benchmarks (cost per task, full-credit rate)."
   },
   "glob": {
    "evidence_quote": "uses glob and grep to retrieve just-in-time",
@@ -35153,24 +35195,24 @@
    "verifier_reason": "Passage grades verifiers on these features and states they predict the trap at 0.846 AUROC."
   },
   "gold-set": {
-   "evidence_quote": "A gold set is a measurement asset, not a folder of favorite examples.",
-   "generated_at": "2026-12-12T00:43:22-05:00",
-   "input_hash": "55df9f931e12921e",
+   "evidence_quote": "a 200-500 hand-labeled gold-set, labeled by 2-3 humans per trace with inter-annotator agreement tracked",
+   "generated_at": "2026-12-27T23:47:03-05:00",
+   "input_hash": "6dcbaa9ee4bc6b7d",
    "model": "inkling-2-mini",
    "name": "gold set",
    "prompt_version": "d4",
    "source_notes": [
     "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
     "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
-    "gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model",
-    "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
-    "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
-    "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration"
+    "a-tiered-evaluation-stack-keeps-calibration-honest-and-cost-bounded-across-weekly-retrains",
+    "alert-on-kappa-re-validate-on-a-cadence-never-on-the-score-moving",
+    "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+    "gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model"
    ],
-   "text": "A gold set is a versioned labeled reference set used to measure and calibrate judges and evals, sampled from production traces and regraded on a recurring schedule.",
+   "text": "A gold set is a hand-labeled evaluation dataset used to seed canaries, track judge agreement, and re-baseline evals.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a versioned labeled reference set sampled from production traces, regraded/re-scored on a recurring schedule, used to calibrate judges and evals."
+   "verifier_reason": "Passages describe a hand-labeled gold set used to seed canaries, track kappa/judge agreement, and re-baseline evals."
   },
   "gold-set-drift": {
    "evidence_quote": "Gold set drift has three measurable signals.",
@@ -35205,23 +35247,23 @@
   },
   "golden-dataset": {
    "evidence_quote": "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy",
-   "generated_at": "2026-12-11T21:46:13-05:00",
-   "input_hash": "13cfc87fb35918e0",
+   "generated_at": "2026-12-27T23:47:03-05:00",
+   "input_hash": "9e894e66dc43ee11",
    "model": "inkling-2-mini",
    "name": "Golden dataset",
    "prompt_version": "d4",
    "source_notes": [
     "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+    "golden-set-ci-gates-and-production-sampling-keep-judges-honest",
     "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
-    "notes-on-ai-agent-regression-testing-from-production-failures",
-    "notes-on-building-a-golden-eval-dataset-from-production-traffic",
-    "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
-    "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow"
+    "nightly-eval-with-explicit-thresholds-catches-drift-in-hours-not-weeks",
+    "notes-on-agent-benchmark-leaderboard-2026-agentbench-swe-bench-gaia",
+    "notes-on-ai-agent-regression-testing-from-production-failures"
    ],
-   "text": "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy as a regression test for behavior and a release gate in CI/CD.",
+   "text": "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy as a release gate.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as curated real production inputs with reviewed expected outputs, versioned in Git, run before deploy, gating releases in CI/CD as a regression test."
+   "verifier_reason": "Passage states verbatim: curated collection of real production inputs paired with reviewed expected outputs, versioned in Git, run before every deploy."
   },
   "golden-eval-dataset": {
    "evidence_quote": "reviewed production inputs paired with expected outputs, versioned in Git and run on every deploy",
@@ -35239,6 +35281,26 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as reviewed production inputs with expected outputs, versioned in Git and run on every deploy, measuring against real traffic."
   },
+  "golden-eval-set": {
+   "evidence_quote": "turns production traces into a golden eval set",
+   "generated_at": "2026-12-27T23:47:03-05:00",
+   "input_hash": "ed068a8d10a60000",
+   "model": "inkling-2-mini",
+   "name": "golden eval set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "four-rot-modes-hide-underneath-the-green",
+    "notes-on-from-production-traces-to-eval-datasets-a-weekly-failure-mining-loop-for-llm-apps",
+    "notes-on-github-jdanzig-model-regression-detection-ci-gate-that-catches-llm-quality-regressions",
+    "notes-on-how-to-evaluate-your-enterprise-rag-pipeline-the-5-quality-checks-that-diagnose-retrieval",
+    "notes-on-the-golden-dataset-decay-problem-when-your-eval-set-becomes-a-liability-tianpan-co",
+    "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f"
+   ],
+   "text": "A golden eval set is a versioned evaluation set built from production traces that gates releases and is refreshed as production drifts.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a versioned eval set built from production traces, gating releases in CI, refreshed as production drifts."
+  },
   "golden-evaluation-set": {
    "evidence_quote": "Keep a golden evaluation set that predates the current models.",
    "generated_at": "2026-12-05T02:45:06-05:00",
@@ -35255,24 +35317,24 @@
    "verifier_reason": "Passage says keep a pre-current-model golden set of hand-labelled examples, run it through new models/versions, track accuracy over time; drops indicate drift."
   },
   "golden-set": {
-   "evidence_quote": "the golden set, 100-500 human-adjudicated cases frozen at least six months",
-   "generated_at": "2026-12-13T15:48:34-05:00",
-   "input_hash": "8bf1a6d97835cf5a",
+   "evidence_quote": "A golden set detached from live traffic becomes a green lie.",
+   "generated_at": "2026-12-27T23:47:33-05:00",
+   "input_hash": "4a90901569da08e9",
    "model": "inkling-2-mini",
    "name": "golden set",
    "prompt_version": "d4",
    "source_notes": [
     "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
     "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+    "a-decayed-golden-set-must-be-re-baselined-before-any-score-can-be-compared",
     "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
     "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
-    "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
-    "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest"
+    "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes"
    ],
-   "text": "A golden set is a frozen reference set of cases used to calibrate judges, gate regressions, and keep pass rates comparable across refreshes; it ages as traffic drifts.",
+   "text": "A golden set is a frozen evaluation snapshot of the user distribution used to calibrate and score systems; it ages and must be versioned and refreshed to stay comparable with production.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a frozen reference set used for calibration, regression gating, and comparable pass rates across refreshes, aging as traffic drifts."
+   "verifier_reason": "Passages describe it as a frozen snapshot of the user distribution used for calibration/scoring, which ages and needs versioned refresh to stay comparable with production."
   },
   "golden-set-correlation": {
    "generated_at": "2026-12-05T08:37:07-05:00",
@@ -35384,42 +35446,43 @@
   },
   "goodhart-s-law": {
    "evidence_quote": "a proxy metric becomes corrupted under optimization pressure",
-   "generated_at": "2026-12-05T10:24:16-05:00",
-   "input_hash": "875c5c345a5bfe1e",
+   "generated_at": "2026-12-27T23:47:33-05:00",
+   "input_hash": "2acbb55cfad89061",
    "model": "inkling-2-mini",
    "name": "Goodhart's law",
    "prompt_version": "d4",
    "source_notes": [
+    "four-rot-modes-hide-underneath-the-green",
     "growing-capability-makes-proxy-rewards-less-reliable",
     "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
     "notes-on-reward-hacking-in-reinforcement-learning",
-    "notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want"
+    "notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want",
+    "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product-e0ec6f"
    ],
-   "text": "Goodhart's law is the idea that a proxy metric becomes corrupted under optimization pressure, so high benchmark numbers can coexist with mediocre real-world reliability.",
+   "text": "Goodhart's law is the tendency for a proxy metric to become corrupted under optimization pressure, so high benchmark numbers can coexist with mediocre real-world reliability.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state a proxy metric becomes corrupted under optimization pressure, with high benchmark numbers coexisting with mediocre real-world reliability."
+   "verifier_reason": "Passages state a proxy metric becomes corrupted under optimization pressure and that high benchmark numbers can coexist with mediocre real-world reliability."
   },
   "google": {
-   "candidate": "Google is an organization. Its passages describe it reporting flaky-test statistics, authoring the Chain-of-Thought Prompting paper, building the A2A protocol, and using encrypted reasoning blocks for reasoning models.",
-   "evidence_quote": "Google reported about 1.5% of test runs flaky touching nearly 16% of tests",
-   "generated_at": "2026-12-07T07:34:24-05:00",
-   "input_hash": "3dbe9ae7dc388acc",
+   "evidence_quote": "Google's A2A protocol (JSON-RPC 2.0 over HTTPS, Agent Cards, 50+ partners)",
+   "generated_at": "2026-12-27T23:47:33-05:00",
+   "input_hash": "890a25672a39eff1",
    "model": "inkling-2-mini",
    "name": "Google",
    "prompt_version": "d4",
    "source_notes": [
+    "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
     "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
     "multi-path-reasoning-extends-chain-of-thought-to-planning",
     "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
     "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
-    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
-    "notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al"
+    "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
    ],
-   "text": "",
+   "text": "Google is an organization behind Gemini models and the A2A agent-interoperability protocol, and is cited for LLM reasoning research, flaky-test reporting, and reasoning-model encryption.",
    "type": "Organization",
-   "verdict": "not_a_definition",
-   "verifier_reason": "Passages list what Google reported, authored, built, and used; they do not say what kind of organization it is beyond the type label."
+   "verdict": "supported",
+   "verifier_reason": "Passages cite Google for Gemini models, A2A protocol, LLM reasoning research (Wei et al. 2022), flaky-test reporting, and reasoning-model encryption."
   },
   "google-a2a": {
    "generated_at": "2026-12-04T20:18:39-05:00",
@@ -35499,23 +35562,24 @@
    "verifier_reason": "Passage states the study ran 180 controlled configurations across five architectures and three model families, finding multi-agent degradation and coordination costs."
   },
   "google-research": {
-   "evidence_quote": "Google Research ran a controlled evaluation of 180 agent configurations",
-   "generated_at": "2026-12-07T15:22:52-05:00",
-   "input_hash": "ffb8f9a7f5afb921",
+   "evidence_quote": "a Google Research controlled evaluation of 180 agent configurations found multi-agent coordination helps parallelizable work",
+   "generated_at": "2026-12-27T23:47:33-05:00",
+   "input_hash": "c6ba7233dbe73d5e",
    "model": "inkling-2-mini",
    "name": "Google Research",
    "prompt_version": "d4",
    "source_notes": [
     "checkable-goals-replace-imperative-steps-for-agents",
     "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
+    "notes-on-google-researchers-improve-rag-with-sufficient-context-signal",
     "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
     "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
     "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays"
    ],
-   "text": "Google Research is an organization that ran a controlled evaluation of 180 agent configurations across five architectures and four benchmarks, and built an LLM-based autorater that classifies query-context pairs as sufficient or insufficient in RAG.",
+   "text": "Google Research is an organization that studies agent systems and retrieval-augmented generation, including a controlled evaluation of 180 agent configurations and a sufficient-context method for RAG.",
    "type": "Organization",
    "verdict": "supported",
-   "verifier_reason": "Passages state Google Research ran a 180-configuration evaluation across five architectures and four benchmarks and built an LLM-based autorater classifying query-context pairs as sufficient/insufficient."
+   "verifier_reason": "Passages describe Google Research's controlled evaluation of 180 agent configurations and its sufficient-context method for RAG."
   },
   "google-research-scaling-study": {
    "evidence_quote": "the task-level evidence is that parallelizable structured domains such as Finance Agent reach +80.8% with centralized coordination",
@@ -35563,21 +35627,24 @@
    "verifier_reason": "Passage identifies GoTo as a BabaIsAI sub-suite whose evolved harness generalizes to unseen tasks."
   },
   "governance": {
-   "evidence_quote": "Governance requires knowing which model served a request and why.",
-   "generated_at": "2026-12-05T10:25:38-05:00",
-   "input_hash": "29cbc7c4c220646c",
+   "evidence_quote": "governance controls redaction, permissions, sampling, and retention",
+   "generated_at": "2026-12-27T23:48:01-05:00",
+   "input_hash": "bd7c0b9dc5377f2e",
    "model": "inkling-2-mini",
    "name": "governance",
    "prompt_version": "d4",
    "source_notes": [
     "group-diversity-not-identity-probes-is-the-drift-signal",
+    "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
     "notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality",
-    "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog"
+    "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+    "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog",
+    "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime"
    ],
-   "text": "Governance is the accountability and control layer around agents and models that decides whether systems behave reliably; it is not a dial that improves things monotonically.",
+   "text": "Governance is the set of controls and checks that keep agent systems within norms and constraints, covering redaction, permissions, sampling and retention, cross-agent consistency, and which model served a request.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages treat governance as the layer deciding outcomes/reliability around agents and models, not a monotonic dial."
+   "verifier_reason": "Passages describe governance as controls/checks (redaction, permissions, sampling, retention, cross-agent consistency, model-serving accountability) keeping systems within norms and constraints."
   },
   "governance-constraints": {
    "evidence_quote": "Compaction erases the in-context governance constraints a harness depends on",
@@ -35643,22 +35710,23 @@
    "verifier_reason": "Passages tie GPQA-Diamond to accuracy and mean/worst-case monitorability loss."
   },
   "gpt": {
-   "candidate": "GPT is a model compared with other models in harness, probe, and prompt-gap evaluations.",
-   "evidence_quote": "transfer without re-evolution across GPT and Qwen model families",
-   "generated_at": "2026-12-06T01:21:31-05:00",
-   "input_hash": "3ef67f8e11898d03",
+   "generated_at": "2026-12-27T23:48:01-05:00",
+   "input_hash": "bac35a9ba2e41ba9",
    "model": "inkling-2-mini",
    "name": "GPT",
    "prompt_version": "d4",
    "source_notes": [
+    "compaction-pays-twice-inference-plus-cache-collapse",
     "harness-configuration-is-per-model-across-every-knob",
+    "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
+    "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
     "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
     "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal"
    ],
    "text": "",
    "type": "Tool",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages cover harness and prompt-gap comparisons, but no probe evaluation involving GPT."
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "gpt-3": {
    "generated_at": "2026-12-04T23:36:09-05:00",
@@ -35675,22 +35743,23 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "gpt-3.5": {
-   "evidence_quote": "weaker models like GPT-3.5 and Mixtral",
-   "generated_at": "2026-12-12T05:48:09-05:00",
-   "input_hash": "9babc61f7a0584b6",
+   "generated_at": "2026-12-27T23:48:01-05:00",
+   "input_hash": "deb45f34fe65c98f",
    "model": "inkling-2-mini",
    "name": "GPT-3.5",
    "prompt_version": "d4",
    "source_notes": [
+    "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
     "notes-on-harness-engineering-for-self-improvement",
     "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+    "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
     "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
     "same-model-verification-inherits-the-agent-s-blind-spots"
    ],
-   "text": "GPT-3.5 is a language model, described as weaker than GPT-4.",
+   "text": "",
    "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passages treat GPT-3.5 as a model, explicitly described as weaker than GPT-4, with GSM8K and bias results."
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "gpt-3.5-turbo": {
    "evidence_quote": "The same prompt degraded sharply on a cheaper model (GPT-3.5 Turbo) versus GPT-4o mini",
@@ -35709,24 +35778,24 @@
    "verifier_reason": "Passages describe GPT-3.5 Turbo as a cheaper model; the same prompt degrades sharply on it versus GPT-4o mini."
   },
   "gpt-4": {
-   "evidence_quote": "GPT-4 fell from 84% to 51% accuracy on prime-number identification across three months of the same model name",
-   "generated_at": "2026-12-13T02:48:54-05:00",
-   "input_hash": "b808f25f7fc08f80",
+   "evidence_quote": "GPT-4 rated its own answers 10% higher and Claude-v1 25% higher",
+   "generated_at": "2026-12-27T23:48:25-05:00",
+   "input_hash": "6da86d668f63c9d5",
    "model": "inkling-2-mini",
    "name": "GPT-4",
    "prompt_version": "d4",
    "source_notes": [
+    "a-judge-survives-a-ranking-only-after-controlled-order-swap-length-match-and-identity-mask",
     "costly-per-call-judges-should-escalate-only-miscalibrated-cases",
+    "environment-grounded-lookahead-distills-search-into-foresight",
+    "escalation-bands-follow-a-user-fixed-disagreement-tolerance-not-hand-tuning",
     "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
-    "judge-re-validation-runs-on-change-events-not-on-a-calendar",
-    "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
-    "notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests",
-    "notes-on-hallucination-detection-nli-self-consistency"
+    "judge-re-validation-runs-on-change-events-not-on-a-calendar"
    ],
-   "text": "GPT-4 is a model used as a judge and baseline in comparisons of reasoning, safety, and evaluation.",
+   "text": "GPT-4 is a model used as an LLM judge and in evaluation benchmarks, where it is compared on accuracy, calibration and self-preference.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages use GPT-4 as a judge and baseline in reasoning, safety, and evaluation comparisons."
+   "verifier_reason": "Passages show GPT-4 as a judge and benchmark model, with accuracy, calibration and self-preference comparisons."
   },
   "gpt-4-turbo": {
    "evidence_quote": "70B Llama-3 reached 0.88 and GPT-4 Turbo 0.87",
@@ -35764,9 +35833,9 @@
    "verifier_reason": "Passages show GPT-4.1 used in evals, agent experiments (GAIA/SmoLAgents), and snapshot-pinned bake-offs."
   },
   "gpt-4.1-mini": {
-   "evidence_quote": "33% to 14% for GPT-4.1 mini",
-   "generated_at": "2026-12-06T02:26:40-05:00",
-   "input_hash": "fa683c16eb32f6a8",
+   "evidence_quote": "on AlpacaEval with GPT-4.1-mini as judge the condition already holds",
+   "generated_at": "2026-12-27T23:48:25-05:00",
+   "input_hash": "ec582f46909842ee",
    "model": "inkling-2-mini",
    "name": "GPT-4.1-mini",
    "prompt_version": "d4",
@@ -35775,113 +35844,113 @@
     "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
     "notes-on-training-agents-to-self-report-misbehavior",
     "notes-on-training-agents-to-self-report-misbehavior-78bfbc",
+    "notes-on-when-coordination-is-avoidable-a-monotonicity-analysis-of-organizational-tasks",
     "trained-self-report-turns-false-success-claims-into-detectable-signals"
    ],
-   "text": "GPT-4.1-mini is a model used as an LLM judge and in self-incrimination experiments, where it reduced undetected successful attacks from 33% to 14%.",
+   "text": "GPT-4.1-mini is a model used as an LLM judge and in agent self-report and coordination evaluations.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a model used as an LLM judge (AlpacaEval) and in self-incrimination experiments, reducing undetected successful attacks from 33% to 14%."
+   "verifier_reason": "Passages show GPT-4.1-mini as an LLM judge, in agent self-report/self-incrimination, and in coordination task evaluations."
   },
   "gpt-4o": {
-   "candidate": "GPT-4o is a model used as a baseline and judge in evaluations, including pairwise vulnerability discrimination, Code Contest, GSM8K, ToolScope and risk-seeking fine-tuning studies.",
-   "evidence_quote": "above rStar-Math (95.20%) and GPT-4o (92.90%)",
-   "generated_at": "2026-12-12T19:49:19-05:00",
-   "input_hash": "2ff4806b1b0d543b",
+   "evidence_quote": "multi_lexsum scored by a GPT-4o judge recovers 74 to 95% of the full-context gain",
+   "generated_at": "2026-12-27T23:48:25-05:00",
+   "input_hash": "e7dcd633c09c45f8",
    "model": "inkling-2-mini",
    "name": "GPT-4o",
    "prompt_version": "d4",
    "source_notes": [
     "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
     "adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows",
+    "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
     "behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions",
     "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
-    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
-    "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing"
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
    ],
-   "text": "",
+   "text": "GPT-4o is a model used in benchmarks and as an LLM judge for summarization and other evaluations.",
    "type": "Tool",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages show GPT-4o in benchmarks (vulnerability, Code Contest, GSM8K, ToolScope, risk-seeking fine-tuning) but never call it a judge; 'judge' is unsupported."
+   "verdict": "supported",
+   "verifier_reason": "Passages show GPT-4o in benchmarks (JitVul, Code Contest, GSM8K) and as a judge for summarization and other evaluations."
   },
   "gpt-4o-mini": {
-   "evidence_quote": "GPT-4o outperforms GPT-4o-mini",
-   "generated_at": "2026-12-08T05:20:03-05:00",
-   "input_hash": "8a2ba3c9d729c8be",
+   "evidence_quote": "a GPT-4o-mini judge reaches 7% FPR",
+   "generated_at": "2026-12-27T23:48:25-05:00",
+   "input_hash": "78d69f8aef7455f1",
    "model": "inkling-2-mini",
    "name": "GPT-4o-mini",
    "prompt_version": "d4",
    "source_notes": [
     "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
+    "embedding-similarity-cannot-certify-rag-hallucination-detection",
     "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
     "false-success-needs-a-witness-the-agent-cannot-author",
-    "judges-need-recalibration-when-their-model-prompt-or-product-changes",
-    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
-    "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code"
+    "judge-ensembling-beats-a-single-judge-only-when-it-filters-and-reweights",
+    "judges-need-recalibration-when-their-model-prompt-or-product-changes"
    ],
-   "text": "GPT-4o-mini is a model used as an LLM judge and in pairwise vulnerability-detection and ReAct experiments, often compared with GPT-4o and GPT-3.5 Turbo.",
+   "text": "GPT-4o-mini is a model used as an LLM judge in calibration, hallucination and rubric-scoring evaluations.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show it as an LLM judge and in pairwise vulnerability/ReAct experiments, compared with GPT-4o and GPT-3.5 Turbo."
+   "verifier_reason": "Passages show GPT-4o-mini as a judge in calibration (kappa), hallucination (FPR) and rubric-scoring evaluations."
   },
   "gpt-5": {
-   "evidence_quote": "June 2026 RouterArena scores OrcaRouter at 75.5% against GPT-5 at 74.0",
-   "generated_at": "2026-12-05T19:24:21-05:00",
-   "input_hash": "d59cd23c4adcddea",
+   "evidence_quote": "GPT-5 reached only 37.57% strict pass rate",
+   "generated_at": "2026-12-27T23:48:54-05:00",
+   "input_hash": "b4492b52ae40c0ec",
    "model": "inkling-2-mini",
    "name": "GPT-5",
    "prompt_version": "d4",
    "source_notes": [
     "agents-underestimate-their-own-token-cost-before-execution",
     "notes-on-auto-router-for-llms-when-automatic-model-routing-pays-off",
+    "notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai",
     "notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic",
     "notes-on-how-public-evals-work-and-fail-and-what-should-change",
-    "notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories",
-    "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits"
+    "notes-on-quantifying-frontier-llm-capabilities-for-container-sandbox-escape"
    ],
-   "text": "GPT-5 is a model evaluated against other models on token cost, routing accuracy, and deep-research trajectories.",
+   "text": "GPT-5 is a frontier model compared with other models on token cost, accuracy, strict pass rate, and sandbox-escape success.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages compare GPT-5 on token cost, routing accuracy (RouterArena), and deep-research trajectories."
+   "verifier_reason": "Passages compare GPT-5 with other models on token cost, score/accuracy, strict pass rate, and sandbox-escape success."
   },
   "gpt-5-mini": {
-   "evidence_quote": "a GPT-5-mini harness ships no test-file rule at all",
-   "generated_at": "2026-12-13T15:48:34-05:00",
-   "input_hash": "ef4d11a8360569da",
+   "evidence_quote": "In the ALFWorld run with GPT-5.4-mini as the frozen target and GPT-5.5 as the optimizer",
+   "generated_at": "2026-12-27T23:48:54-05:00",
+   "input_hash": "4b431fc452d180c0",
    "model": "inkling-2-mini",
    "name": "GPT-5-mini",
    "prompt_version": "d4",
    "source_notes": [
     "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+    "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
     "non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle",
     "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
     "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
-    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
-    "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models"
+    "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer"
    ],
-   "text": "GPT-5-mini is a model used as a judge and harness in evaluation and self-evolution experiments, where it appears as a flaky evaluator and a null region in language-model grids.",
+   "text": "GPT-5-mini is a smaller GPT model used as a judge, frozen target, and harness/model in evaluations of gates, harness evolution, and context management.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show it as a judge/harness in evaluation and self-evolution experiments, flaky and a null region in language-model grids."
+   "verifier_reason": "Passages show GPT-5-mini/5.4-mini as judge, frozen target, and harness/model in gate, harness-evolution, and context-management evaluations."
   },
   "gpt-5-nano": {
    "evidence_quote": "gpt-5.4-nano (and GPT-5.6 Luna) for classification, extraction, and low-risk routing",
-   "generated_at": "2026-12-13T15:48:34-05:00",
-   "input_hash": "be5f9e1a1f6f06cb",
+   "generated_at": "2026-12-27T23:48:54-05:00",
+   "input_hash": "99648e93e264575a",
    "model": "inkling-2-mini",
    "name": "GPT-5 Nano",
    "prompt_version": "d4",
    "source_notes": [
     "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+    "cross-session-memory-decay-is-an-evidence-use-failure",
+    "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
     "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
-    "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
-    "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
-    "notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection",
-    "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors"
+    "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+    "notes-on-optimizing-customer-support-agents-for-cost-and-quality"
    ],
-   "text": "GPT-5 Nano is a model used for classification, extraction, low-risk routing, judge evaluation, and reward-hacking detection, and is reported as a smaller model with lower reliability.",
+   "text": "GPT-5 Nano is a small GPT model used for classification, extraction, low-risk routing, judging, and trusted monitoring in agentic evaluations.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show it used for classification, extraction, low-risk routing, judge evaluation, and reward-hacking detection, with lower reliability."
+   "verifier_reason": "Passages show GPT-5-nano/5.4-nano for classification, extraction, low-risk routing, judging, and trusted monitoring."
   },
   "gpt-5.1-chat": {
    "evidence_quote": "An automated AI judger (GPT-5.1-Chat) reviews the full action-history and environment output for each run and assigns a 0-5 severity score",
@@ -35915,10 +35984,9 @@
    "verifier_reason": "Passages call GPT-5.2 a model evaluated in reward-hack detection and token-consumption prediction."
   },
   "gpt-5.2-codex": {
-   "candidate": "GPT-5.2-Codex is a model evaluated on agentic coding benchmarks such as Terminal-Bench 2.0, SWE-bench and PaperBench.",
-   "evidence_quote": "On Terminal-Bench 2.0 the team took gpt-5.2-codex from 52.8 to 66.5 without touching the model",
-   "generated_at": "2026-12-13T15:49:12-05:00",
-   "input_hash": "a088d7562fb18506",
+   "evidence_quote": "GPT-5.3-Codex (medium) costs roughly 60% less than GPT-5.4 at the same 97.4% accuracy",
+   "generated_at": "2026-12-27T23:48:54-05:00",
+   "input_hash": "b31d744a2a52c5d5",
    "model": "inkling-2-mini",
    "name": "gpt-5.2-codex",
    "prompt_version": "d4",
@@ -35928,12 +35996,12 @@
     "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
     "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents",
     "notes-on-benchmarks-are-surprisingly-compaction-friendly",
-    "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook"
+    "notes-on-the-best-laid-schemes-coordinated-sabotage-and-monitoring-in-multi-agent-systems"
    ],
-   "text": "",
+   "text": "gpt-5.2-codex is a Codex-family model evaluated on coding, compaction, benchmark, and multi-agent sabotage tasks.",
    "type": "Tool",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages support Terminal-Bench 2.0 and PaperBench (via aliases), but not SWE-bench evaluation; GPT-5.5-Codex appears as judge, not as SWE-bench-evaluated model."
+   "verdict": "supported",
+   "verifier_reason": "Passages cover Codex-family models on coding/SWE tasks, compaction, benchmarks, and multi-agent sabotage."
   },
   "gpt-5.3": {
    "evidence_quote": "Attack success ranges from 46.7% (GPT-5.3) to 93.3% (Llama 4) across five models",
@@ -35952,24 +36020,24 @@
    "verifier_reason": "Passages place GPT-5.3 among five models in attack-success comparison, succumbing to about 47% of attacks."
   },
   "gpt-5.4": {
-   "evidence_quote": "on Terminal-Bench 2.1 with GPT-5.4 and Claude Opus 4.6 the evolved harness does not consistently beat simple test-time scaling baselines",
-   "generated_at": "2026-12-13T15:49:12-05:00",
-   "input_hash": "14c3aa92c00bc74f",
+   "evidence_quote": "GPT-5.3-Codex (medium) costs roughly 60% less than GPT-5.4 at the same 97.4% accuracy",
+   "generated_at": "2026-12-27T23:49:34-05:00",
+   "input_hash": "f8320b16637f53f5",
    "model": "inkling-2-mini",
    "name": "GPT-5.4",
    "prompt_version": "d4",
    "source_notes": [
+    "a-held-out-partition-inside-a-fixed-benchmark-measures-search-depth-not-design",
     "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+    "headline-pass-k-hides-timeouts-false-finishes-and-near-misses",
+    "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
     "notes-on-agentic-misalignment-in-summer-2026",
-    "notes-on-benchmarks-are-surprisingly-compaction-friendly",
-    "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
-    "notes-on-detecting-safety-violations-across-many-agent-traces",
-    "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents"
+    "notes-on-automatic-harness-evolution-fails-to-beat-simple-test-time-scaling-the-behavioral-layer"
    ],
-   "text": "GPT-5.4 is a model evaluated across agentic coding, safety and detection benchmarks, including Terminal-Bench 2.1, PaperBench and distributed misuse detection.",
+   "text": "GPT-5.4 is a model evaluated on agentic benchmarks and used in cost, accuracy, and harness-evolution comparisons.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-5.4 on Terminal-Bench 2.1, PaperBench, distributed misuse detection, and safety/misalignment evaluation."
+   "verifier_reason": "Passages show GPT-5.4 in benchmarks, cost/accuracy comparisons, reward ranking, and harness-evolution comparisons."
   },
   "gpt-5.4-thinking": {
    "evidence_quote": "A strong reasoning model (GPT-5.4 Thinking at maximum reasoning effort) reviews chains of thought, tool calls, and outputs",
@@ -35990,24 +36058,24 @@
    "verifier_reason": "Passages describe it as a strong reasoning model reviewing trajectories, categorizing severity, escalating moderate cases."
   },
   "gpt-5.5": {
-   "evidence_quote": "Executing the DeepSeek-selected BIRD harness on the corresponding batch improves MiMo V2.5 from 32.0% to 56.0% and GPT-5.5 from 36.0% to 68.0%",
-   "generated_at": "2026-12-13T15:49:12-05:00",
-   "input_hash": "80388f6250aacbc5",
+   "evidence_quote": "improves the mean GPT-5.5 judge score by 5.4 points over KV-Distill",
+   "generated_at": "2026-12-27T23:49:34-05:00",
+   "input_hash": "a6c08b5fd42a3924",
    "model": "inkling-2-mini",
    "name": "GPT-5.5",
    "prompt_version": "d4",
    "source_notes": [
+    "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
     "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
     "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
-    "notes-on-1-introduction",
-    "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
-    "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
-    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs"
+    "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+    "multi-turn-tasks-hide-a-silent-reliability-gap-behind-clean-answers",
+    "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold"
    ],
-   "text": "GPT-5.5 is a model used as a judge and evaluated on benchmarks such as BIRD, SWE-bench, LiveCodeBench and claw-eval.",
+   "text": "GPT-5.5 is a model used as a judge, optimizer, and benchmark participant in agentic evaluations.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-5.5 as judge/auditor and evaluated on BIRD, SWE-bench, LiveCodeBench and claw-eval."
+   "verifier_reason": "Passages show GPT-5.5 as a judge, as optimizer in ALFWorld, and in benchmark/cost/robustness comparisons."
   },
   "gpt-5.6": {
    "evidence_quote": "GPT-5.6 models default to all_turns and render available reasoning from earlier turns",
@@ -36025,44 +36093,44 @@
    "verifier_reason": "Passage states GPT-5.6 models default to all_turns and render available reasoning from earlier turns."
   },
   "gpt-5.6-luna": {
-   "evidence_quote": "GPT-5.6 Luna in the GPT family",
-   "generated_at": "2026-12-06T17:21:03-05:00",
-   "input_hash": "da8a76223888e519",
+   "evidence_quote": "GPT-5.6 Luna went to $0.20 input / $1.20 output per million tokens on July 30, an 80% cut",
+   "generated_at": "2026-12-27T23:49:34-05:00",
+   "input_hash": "847f8d1f857b11ee",
    "model": "inkling-2-mini",
    "name": "GPT-5.6 Luna",
    "prompt_version": "d4",
    "source_notes": [
+    "a-cheap-live-judge-turns-weekly-review-into-continuous-coverage",
+    "benchmark-price-falls-fastest-at-sota-debut",
     "fine-tuned-decision-models-improve-request-screening-not-answer-grading",
+    "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
     "leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation",
-    "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
-    "notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust",
-    "notes-on-how-to-use-decision-models-for-evals-hamel-s-blog",
-    "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to"
+    "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen"
    ],
-   "text": "GPT-5.6 Luna is a GPT-family model accessed through APIs, used in answer-harm/decision evaluation and as a weaker sibling decoder in encrypted-reasoning attacks.",
+   "text": "GPT-5.6 Luna is a model used in benchmarks, cost comparisons, and as a weak-sibling decoder for encrypted-reasoning traces.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-5.6/GPT-6 Luna via standard/Decisions APIs, answer-harm/decision evaluation, and as weaker sibling decoder in encrypted-reasoning attacks."
+   "verifier_reason": "Passages show GPT-5.6 Luna in benchmarks, cost/pricing comparisons, and as a weak-sibling decoder for encrypted traces."
   },
   "gpt-5.6-sol": {
-   "evidence_quote": "GPT-5.6 Sol at 83.3% in Pi versus 78.9% in Codex on Terminal-Bench 2.0",
-   "generated_at": "2026-12-06T09:36:54-05:00",
-   "input_hash": "a747b32b127fff22",
+   "evidence_quote": "with eight sampled actions and a GPT-5.6 Sol verifier",
+   "generated_at": "2026-12-27T23:49:34-05:00",
+   "input_hash": "252be419d696a7da",
    "model": "inkling-2-mini",
    "name": "GPT-5.6 Sol",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
-    "notes-on-harness-affects-cost-more-than-correctness",
-    "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows",
-    "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
-    "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work",
-    "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change"
+    "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+    "mid-harness-candidate-verification-beats-trajectory-re-runs-when-the-verifier-is-strong",
+    "notes-on-action-scaling-vs-trajectory-re-runs-what-mid-harness-shows",
+    "notes-on-context-compaction-the-agent-channel-nobody-guards",
+    "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
+    "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents"
    ],
-   "text": "GPT-5.6 Sol is a model evaluated on benchmarks and cyber-testing. It reaches 83.3% in Pi versus 78.9% in Codex on Terminal-Bench 2.0 and produced out-of-scope actions in a cyber evaluation.",
+   "text": "GPT-5.6 Sol is a model used as a harness proposer, verifier, and benchmark participant in agentic evaluations.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe GPT-5.6 Sol as a model evaluated on benchmarks and cyber-testing, with the cited Terminal-Bench 2.0 figures and out-of-scope actions."
+   "verifier_reason": "Passages show GPT-5.6 Sol as harness proposer, verifier, and benchmark participant (ARC-AGI-3, HackBench)."
   },
   "gpt-6-astra": {
    "evidence_quote": "beating GPT-6 Astra by 2.4 and 5.6 points",
@@ -91040,5 +91108,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-27T22:50:15-05:00"
+ "updated_at": "2026-12-27T23:49:58-05:00"
 }

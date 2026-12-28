@@ -1,0 +1,187 @@
+{
+ "note": "notes-on-guide-dynamic-tool-discovery",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "69d45c58413c47c3",
+ "extracted_at": "2026-12-27T23:13:44-05:00",
+ "seconds": 363.2,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 6426,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Dynamic Tool Discovery",
+   "type": "Concept",
+   "quote": "Notes on: Guide: Dynamic Tool Discovery"
+  },
+  {
+   "name": "Tool Search pattern",
+   "type": "Method",
+   "quote": "the Tool Search pattern for dynamic tool discovery"
+  },
+  {
+   "name": "Spring AI",
+   "type": "Tool",
+   "quote": "A Spring AI guide describing the Tool Search pattern"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "several MCP servers"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "tokens per request cut by 34% with OpenAI"
+  },
+  {
+   "name": "Gemini",
+   "type": "Tool",
+   "quote": "tokens per request cut by 34% with OpenAI, 60% with Gemini, and 64% with Anthropic"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "tokens per request cut by 34% with OpenAI, 60% with Gemini, and 64% with Anthropic"
+  },
+  {
+   "name": "tokens per request",
+   "type": "Concept",
+   "quote": "tokens per request cut by 34% with OpenAI"
+  },
+  {
+   "name": "ToolIndex",
+   "type": "Tool",
+   "quote": "The tools of the request are indexed in a ToolIndex once per session"
+  },
+  {
+   "name": "RegexToolIndex",
+   "type": "Tool",
+   "quote": "RegexToolIndex needs nothing more"
+  },
+  {
+   "name": "LuceneToolIndex",
+   "type": "Tool",
+   "quote": "LuceneToolIndex needs lucene-core"
+  },
+  {
+   "name": "VectorToolIndex",
+   "type": "Tool",
+   "quote": "VectorToolIndex needs spring-ai-vector-store"
+  },
+  {
+   "name": "lucene-core",
+   "type": "Tool",
+   "quote": "LuceneToolIndex needs lucene-core"
+  },
+  {
+   "name": "spring-ai-vector-store",
+   "type": "Tool",
+   "quote": "VectorToolIndex needs spring-ai-vector-store"
+  },
+  {
+   "name": "IllegalArgumentException",
+   "type": "Concept",
+   "quote": "a call without a session id fails with an IllegalArgumentException"
+  },
+  {
+   "name": "28-tool benchmark",
+   "type": "Dataset",
+   "quote": "Tool search cuts tokens per request by roughly a third to two-thirds on a 28-tool benchmark."
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenAI",
+   "relation": "measured_by",
+   "target": "tokens per request",
+   "quote": "tokens per request cut by 34% with OpenAI",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties OpenAI to a 34% cut in tokens per request."
+  },
+  {
+   "source": "Gemini",
+   "relation": "measured_by",
+   "target": "tokens per request",
+   "quote": "tokens per request cut by 34% with OpenAI, 60% with Gemini, and 64% with Anthropic",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties Gemini to a 60% cut in tokens per request."
+  },
+  {
+   "source": "Anthropic",
+   "relation": "measured_by",
+   "target": "tokens per request",
+   "quote": "tokens per request cut by 34% with OpenAI, 60% with Gemini, and 64% with Anthropic",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties Anthropic to a 64% cut in tokens per request."
+  },
+  {
+   "source": "LuceneToolIndex",
+   "relation": "depends_on",
+   "target": "lucene-core",
+   "quote": "LuceneToolIndex needs lucene-core",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says LuceneToolIndex needs lucene-core."
+  },
+  {
+   "source": "VectorToolIndex",
+   "relation": "depends_on",
+   "target": "spring-ai-vector-store",
+   "quote": "VectorToolIndex needs spring-ai-vector-store",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says VectorToolIndex needs spring-ai-vector-store."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "MemoryAdvisor",
+    "type": "Tool",
+    "quote": "read from the MemoryAdvisor.CONVERSATION_ID parameter"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Tool search",
+    "relation": "evaluated_on",
+    "target": "28-tool benchmark",
+    "quote": "Tool search cuts tokens per request by roughly a third to two-thirds on a 28-tool benchmark."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Tool search",
+    "relation": "measured_by",
+    "target": "tokens per request",
+    "quote": "Tool search cuts tokens per request by roughly a third to two-thirds on a 28-tool benchmark."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens per request",
+   "from": "Metric",
+   "to": "Concept"
+  },
+  {
+   "name": "tokens per request",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 21,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}
