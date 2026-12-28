@@ -1301,6 +1301,13 @@
   "publication": "OpenRouter Blog",
   "date": "2026-10-01"
  },
+ "context-compaction-and-why-long-agent-sessions-degrade": {
+  "title": "Context compaction and why long agent sessions degrade",
+  "url": "https://harnesslab.co/blog/context-compaction/",
+  "authors": "Harness Lab",
+  "publication": "Harness Lab",
+  "date": "2026-11-15"
+ },
  "context-compaction-in-agent-frameworks": {
   "title": "Context compaction in agent frameworks",
   "url": "https://crabtalk.ai/blog/context-compaction",
