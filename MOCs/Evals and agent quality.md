@@ -391,6 +391,7 @@
 - [[notes-on-self-and-other-labels-induce-bidirectional-bias-in-llm-judges-e05107|Self- and Other-Labels Induce Bidirectional Bias in LLM Judges]]
 - [[notes-on-more-is-not-more-what-matters-for-opinion-diversity-in-llm-simulations|More Is Not More: What Matters for Opinion Diversity in LLM Simulations?]]
 - [[notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation|CARE: Confounder-Aware Aggregation for Reliable LLM Evaluation]]
+- [[notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead|LLM Benchmarks vs Production Evals in 2026: Why Public Scores Mislead]]
 
 ## Notes
 
@@ -815,6 +816,7 @@
 - [[one-sentence-personas-capture-the-gain-architectures-decide-coverage|One-sentence personas capture the gain; architectures decide coverage]]
 - [[named-human-approval-gates-the-promotion-of-flaky-tests-back-into-the-merge-gate|Named human approval gates the promotion of flaky tests back into the merge gate]]
 - [[correlated-judge-bias-hides-inside-the-dispersion-gate|Correlated judge bias hides inside the dispersion gate]]
+- [[live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see|Live production evals score the rubric vector a frozen canary cannot see]]
 
 ## Open questions
 

@@ -46605,6 +46605,93 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/correlated-judge-bias-hides-inside-the-dispersion-gate.md"
+    },
+    {
+      "id": "user-feedback",
+      "type": "Concept",
+      "label": "User Feedback",
+      "created_at": "2026-12-28T00:13:08.513678Z",
+      "discovered": true,
+      "discovery_count": 9,
+      "source_notes": [
+        "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+        "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+        "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+        "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+        "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+        "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+        "notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring",
+        "notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better",
+        "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift"
+      ]
+    },
+    {
+      "id": "raw-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+      "type": "RawArticle",
+      "label": "LLM Benchmarks vs Production Evals in 2026: Why Public Scores Mislead",
+      "title": "LLM Benchmarks vs Production Evals in 2026: Why Public Scores Mislead",
+      "url": "https://futureagi.com/blog/llm-benchmarks-vs-production-evals-2026/",
+      "hash_sha256": "8e02c95825d95a5f",
+      "fetched_at": "2026-12-28T00:02:02Z",
+      "fetch_status": "ok",
+      "domain": "futureagi.com",
+      "path": "raw/llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead.md",
+      "created_at": "2026-12-28T00:13:08Z"
+    },
+    {
+      "id": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Benchmarks vs Production Evals in 2026: Why Public Scores Mislead",
+      "title": "Notes on: LLM Benchmarks vs Production Evals in 2026: Why Public Scores Mislead",
+      "raw": "llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+      "url": "https://futureagi.com/blog/llm-benchmarks-vs-production-evals-2026/",
+      "created_at": "2026-12-28T00:02:41Z",
+      "updated_at": "2026-12-28T00:02:41Z",
+      "path": "source-notes/notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead.md"
+    },
+    {
+      "id": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+      "type": "EvergreenNote",
+      "label": "Live production evals score the rubric vector a frozen canary cannot see",
+      "title": "Live production evals score the rubric vector a frozen canary cannot see",
+      "slug": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+      "inputs": [
+        "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+        "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps"
+      ],
+      "provenance_urls": [
+        "https://futureagi.com/blog/llm-benchmarks-vs-production-evals-2026/",
+        "https://dev.to/gabrielanhaia/your-llm-got-quietly-dumber-last-week-your-dashboards-have-no-idea-573b",
+        "https://www.shipwithjev.com/blog/judge-drift-monitoring",
+        "https://futureagi.com/blog/llm-as-judge-best-practices-2026/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://tianpan.co/blog/2026/04/10/model-fingerprinting-detecting-silent-llm-swaps",
+        "https://aitechconnect.in/tips/production-drift-detection-llm-evals",
+        "https://www.braintrust.dev/articles/agent-observability-complete-guide-2026",
+        "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.honeyhive.ai/learn/online-vs-offline-evaluation",
+        "https://arize.com/resources/agent-evals-from-traces/",
+        "https://www.evidentlyai.com/blog/how-to-align-llm-judge-with-human-labels",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4"
+      ],
+      "created_at": "2026-12-28T00:09:33Z",
+      "updated_at": "2026-12-28T00:09:33Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see.md"
     }
   ],
   "edges": [
@@ -73166,6 +73253,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+      "target": "raw-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-llm-confidence-scoring-and-abstention-a-practical-guide",
       "target": "raw-llm-confidence-scoring-and-abstention-a-practical-guide"
     },
@@ -81268,6 +81360,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+      "target": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+      "target": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "local-calibration-not-headline-accuracy-gates-sentence-level-grounding-judges",
       "target": "notes-on-llm-judge-groundedness-evaluation-calibration-protocol"
     },
@@ -85796,6 +85898,118 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
