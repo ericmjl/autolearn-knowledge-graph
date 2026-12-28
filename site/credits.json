@@ -2197,6 +2197,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "gpt-6-astra-system-card-openai-deployment-safety-hub": {
+  "title": "GPT-6 Astra System Card - OpenAI Deployment Safety Hub",
+  "url": "https://deploymentsafety.openai.com/gpt-6-astra",
+  "authors": "",
+  "publication": "OpenAI Deployment Safety Hub",
+  "date": "2026-09-03"
+ },
  "gpt-red-automated-red-teaming-via-self-play-at-scale": {
   "title": "GPT-Red: Automated Red Teaming via Self-Play at Scale",
   "url": "https://arxiv.org/abs/2607.26115",
