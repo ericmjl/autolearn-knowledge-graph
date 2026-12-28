@@ -448,6 +448,7 @@
 - [[velocity-ceilings-and-halt-with-handoff-beat-step-budgets|Velocity ceilings and halt-with-handoff beat step budgets]]
 - [[automated-probe-search-and-adaptive-red-teaming-catch-what-fixed-probes-miss|Automated probe search and adaptive red-teaming catch what fixed probes miss]]
 - [[a-three-way-uncertain-verdict-routes-the-flagged-tail-and-re-derives-as-traffic-drifts|A three-way uncertain verdict routes the flagged tail and re-derives as traffic drifts]]
+- [[compaction-is-a-ladder-of-cuts-not-a-single-threshold|Compaction is a ladder of cuts, not a single threshold]]
 
 ## Open questions
 

@@ -83,6 +83,7 @@
 - [[notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee|Gemini mid-conversation instructions: cache intact, no fee]]
 - [[notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub|GPT-6 Astra System Card - OpenAI Deployment Safety Hub]]
 - [[notes-on-guide-dynamic-tool-discovery|Guide: Dynamic Tool Discovery]]
+- [[notes-on-context-compaction-and-why-long-agent-sessions-degrade|Context compaction and why long agent sessions degrade]]
 
 ## Notes
 
