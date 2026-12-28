@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 987,
+ "completion_tokens": 564,
+ "reasoning_tokens": 413,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.1,
+ "completion_tokens_all": 564,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "human-in-the-loop",
+   "relation": "uses",
+   "target": "four dimensions",
+   "verdict": "co_mention",
+   "reason": "Quote says actions are scored on four dimensions, not that human-in-the-loop uses them."
+  },
+  {
+   "id": 1,
+   "source": "human-in-the-loop",
+   "relation": "uses",
+   "target": "four tiers",
+   "verdict": "co_mention",
+   "reason": "Quote says actions are assigned one of four tiers, not that human-in-the-loop uses tiers."
+  },
+  {
+   "id": 2,
+   "source": "DevOps graduated-response framing",
+   "relation": "uses",
+   "target": "autonomous action",
+   "verdict": "co_mention",
+   "reason": "Quote mentions autonomous action as a possible warrant, not as something the framing uses."
+  }
+ ]
+}

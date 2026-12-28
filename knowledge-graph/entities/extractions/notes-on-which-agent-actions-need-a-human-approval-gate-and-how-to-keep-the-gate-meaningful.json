@@ -1,0 +1,133 @@
+{
+ "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1cb4d8d1f2e5c459",
+ "extracted_at": "2026-12-27T20:18:14-05:00",
+ "prompt_tokens": 1950,
+ "completion_tokens": 6059,
+ "reasoning_tokens": 5026,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 175.9,
+ "completion_tokens_all": 6059,
+ "entities": [
+  {
+   "name": "DataBackfill",
+   "type": "Organization",
+   "quote": "The DataBackfill article argues that human-in-the-loop should be a per-action policy, not a global toggle."
+  },
+  {
+   "name": "human-in-the-loop",
+   "type": "Concept",
+   "quote": "human-in-the-loop should be a per-action policy, not a global toggle"
+  },
+  {
+   "name": "four dimensions",
+   "type": "Concept",
+   "quote": "Each distinct action gets scored on four dimensions (reversibility, blast radius, signal quality, business criticality)"
+  },
+  {
+   "name": "four tiers",
+   "type": "Concept",
+   "quote": "assigned one of four tiers: observe, recommend, act-with-approval, or autonomous"
+  },
+  {
+   "name": "rubber stamp",
+   "type": "Concept",
+   "quote": "the rubber stamp (gate too many low-stakes actions and reviewers stop reading)"
+  },
+  {
+   "name": "empty queue",
+   "type": "Concept",
+   "quote": "the empty queue (no owner, no SLA, unanswered escalations stall the agent)"
+  },
+  {
+   "name": "least-privilege access scoping",
+   "type": "Concept",
+   "quote": "approval gating complements but never replaces least-privilege access scoping"
+  },
+  {
+   "name": "WorkOS",
+   "type": "Organization",
+   "quote": "WorkOS redesign: show the exact action, affected resources, expected effects, and reasons for escalation"
+  },
+  {
+   "name": "NHIMG",
+   "type": "Organization",
+   "quote": "The NHIMG framing requires approval when an action could change infrastructure, expose sensitive data, move laterally, or trigger a business-critical consequence."
+  },
+  {
+   "name": "DevOps graduated-response framing",
+   "type": "Method",
+   "quote": "DevOps graduated-response framing: a memory leak that will OOM a pod in 90 seconds may warrant autonomous action"
+  },
+  {
+   "name": "autonomous action",
+   "type": "Concept",
+   "quote": "a memory leak that will OOM a pod in 90 seconds may warrant autonomous action"
+  },
+  {
+   "name": "SLA",
+   "type": "Metric",
+   "quote": "define an SLA for how long an unanswered approval can sit before escalation"
+  }
+ ],
+ "relations": [],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "WorkOS",
+    "relation": "improves_on",
+    "target": "rubber stamp",
+    "quote": "Rubber-stamp failure mode. Gating too many low-stakes actions trains reviewers to click yes without reading. WorkOS redesign: show the exact action, affected resources, expected effects, and reasons for escalation"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "empty queue",
+    "relation": "depends_on",
+    "target": "SLA",
+    "quote": "Empty-queue failure mode. Approval gates assume a reliable human on the other end. Name an owner for the approval queue, define an SLA for how long an unanswered approval can sit before escalation"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "human-in-the-loop",
+   "relation": "uses",
+   "target": "four dimensions",
+   "quote": "human-in-the-loop should be a per-action policy, not a global toggle. Each distinct action gets scored on four dimensions",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says actions are scored on four dimensions, not that human-in-the-loop uses them."
+  },
+  {
+   "source": "human-in-the-loop",
+   "relation": "uses",
+   "target": "four tiers",
+   "quote": "The DataBackfill article argues that human-in-the-loop should be a per-action policy, not a global toggle. Each distinct action gets scored on four dimensions (reversibility, blast radius, signal quality, business criticality) and assigned one of four tiers",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says actions are assigned one of four tiers, not that human-in-the-loop uses tiers."
+  },
+  {
+   "source": "DevOps graduated-response framing",
+   "relation": "uses",
+   "target": "autonomous action",
+   "quote": "DevOps graduated-response framing: a memory leak that will OOM a pod in 90 seconds may warrant autonomous action",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions autonomous action as a possible warrant, not as something the framing uses."
+  }
+ ]
+}
