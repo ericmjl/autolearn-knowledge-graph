@@ -47539,6 +47539,64 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/judge-self-preference-audits-need-statistical-power-not-just-cadence.md"
+    },
+    {
+      "id": "raw-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+      "type": "RawArticle",
+      "label": "How to Evaluate a RAG System (Retrieval Metrics, Generation Metrics, CI Gates)",
+      "title": "How to Evaluate a RAG System (Retrieval Metrics, Generation Metrics, CI Gates)",
+      "url": "https://changegamer.ai/articles/evaluating-rag-systems",
+      "hash_sha256": "e865aa4b699f81e4",
+      "fetched_at": "2026-12-28T16:01:27Z",
+      "fetch_status": "ok",
+      "domain": "changegamer.ai",
+      "path": "raw/how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates.md",
+      "created_at": "2026-12-28T16:05:32Z"
+    },
+    {
+      "id": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+      "type": "SourceNote",
+      "label": "Notes on: How to Evaluate a RAG System (Retrieval Metrics, Generation Metrics, CI Gates)",
+      "title": "Notes on: How to Evaluate a RAG System (Retrieval Metrics, Generation Metrics, CI Gates)",
+      "raw": "how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+      "url": "https://changegamer.ai/articles/evaluating-rag-systems",
+      "created_at": "2026-12-28T16:01:43Z",
+      "updated_at": "2026-12-28T16:01:43Z",
+      "path": "source-notes/notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates.md"
+    },
+    {
+      "id": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+      "type": "EvergreenNote",
+      "label": "A fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass",
+      "title": "A fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass",
+      "slug": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+      "inputs": [
+        "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+        "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against"
+      ],
+      "provenance_urls": [
+        "https://changegamer.ai/articles/evaluating-rag-systems",
+        "https://tianpan.co/blog/2026/05/07/rag-eval-invalidation-corpus-update-paradox",
+        "https://wj.pro/en-US/knowledge/ai-model-version-drift-evaluation",
+        "https://tianpan.co/blog/2026-04-23-llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://pnakhat.com/writing/llm-judge-calibration-ci.html",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-28T16:04:21Z",
+      "updated_at": "2026-12-28T16:04:21Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full.md"
     }
   ],
   "edges": [
@@ -72654,6 +72712,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -74492,6 +74557,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
       "target": "raw-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+      "target": "raw-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates"
     },
     {
       "type": "SUMMARIZES",
@@ -77171,6 +77241,16 @@
       "target": "grounding-improves-when-hallucination-is-scored-per-failure-mode",
       "why": "A builds on B\u2019s per-failure-mode scoring/regression-set idea and extends it into a living threat-modeling taxonomy with adversarial/operational stakes.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+      "target": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+      "target": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against"
     },
     {
       "type": "SYNTHESIZES",
@@ -87718,8 +87798,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm",
-      "target": "judge-reliability",
+      "source": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+      "target": "retrieval-metrics",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+      "target": "loop-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
+      "target": "frozen-eval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

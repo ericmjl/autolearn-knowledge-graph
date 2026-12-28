@@ -401,6 +401,7 @@
 - [[notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations|How to Set LLM Drift Alert Thresholds from Repeated Baseline Evaluations]]
 - [[notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses|GateAdapt: Measurement-Gated Admission for Self-Modifying Agent Harnesses]]
 - [[notes-on-github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm|GitHub - Effram360/judgecal: Statistically rigorous, batch-first reliability auditing for LLM judges & reward models — clustered-bootstrap CIs, McNemar, BH-FDR, power/MDE, planted-bias validation. No API key required.]]
+- [[notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates|How to Evaluate a RAG System (Retrieval Metrics, Generation Metrics, CI Gates)]]
 
 ## Notes
 

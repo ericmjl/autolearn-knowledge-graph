@@ -94,6 +94,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-gate-generation-on-retrieval-sufficiency-not-model-confidence-agentpatterns-ai|Gate Generation on Retrieval Sufficiency, Not Model Confidence — AgentPatterns.ai]]
 - [[notes-on-when-context-bites-detecting-rag-poisoning-via-document-level-attention-collapse|When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse]]
 - [[notes-on-documentation-freshness-signals-for-ai-retrieval-systems|Documentation Freshness Signals for AI Retrieval Systems]]
+- [[notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates|How to Evaluate a RAG System (Retrieval Metrics, Generation Metrics, CI Gates)]]
 
 ## Notes
 
