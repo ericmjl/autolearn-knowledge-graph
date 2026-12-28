@@ -811,6 +811,13 @@
   "publication": "Redreamality",
   "date": "2026-09-28"
  },
+ "bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments": {
+  "title": "BayesJudge: Uncertainty-Aware Bayesian Meta-Evaluation of Human and LLM Judgments",
+  "url": "https://arxiv.org/html/2610.11116v1",
+  "authors": "Jiahao Zhang Affiliation South China Normal University Email jerrycu scnu edu cn",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs": {
   "title": "Before a Stray Instruction in a Fetched Page Drives Your Unattended Agent — Tainting Inputs to Downgrade Capabilities",
   "url": "https://antigravitylab.net/en/articles/agents/antigravity-untrusted-input-taint-tracking-capability-downgrade",
