@@ -1680,7 +1680,7 @@
   "type": "Concept",
   "quote": "a fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass",
   "id": "fingerprint-drift-trigger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
@@ -1689,7 +1689,7 @@
   "type": "Method",
   "quote": "a fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass",
   "id": "per-change-ci-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
@@ -1698,7 +1698,7 @@
   "type": "Method",
   "quote": "a fingerprint drift trigger needs two clocks, a per-change CI gate and a scheduled full pass",
   "id": "scheduled-full-pass",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
@@ -1725,7 +1725,7 @@
   "type": "Method",
   "quote": "the scheduled pass is the alarm",
   "id": "scheduled-pass",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fingerprint-drift-trigger-needs-two-clocks-a-per-change-ci-gate-and-a-scheduled-full",
@@ -1743,7 +1743,7 @@
   "type": "Method",
   "quote": "The logged-query flywheel feeds the loop",
   "id": "logged-query-flywheel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-fixed-canary-with-a-pinned-cross-provider-judge-isolates-silent-provider-swaps",
@@ -57879,6 +57879,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+  "kind": "source-note",
+  "surface": "BayesJudge",
+  "type": "Method",
+  "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise.",
+  "id": "bayesjudge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+  "kind": "source-note",
+  "surface": "human and LLM pairwise judgments",
+  "type": "Concept",
+  "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise.",
+  "id": "human-and-llm-pairwise-judgments",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+  "kind": "source-note",
+  "surface": "human confusion matrices",
+  "type": "Concept",
+  "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise. It computes a panel-relative posterior verdict distribution over {A, Tie, B} per comparison, while jointly inferring per-rater human confusion matrices and per-judge scalar position bias.",
+  "id": "human-confusion-matrices",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+  "kind": "source-note",
+  "surface": "position bias",
+  "type": "Concept",
+  "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise. It computes a panel-relative posterior verdict distribution over {A, Tie, B} per comparison, while jointly inferring per-rater human confusion matrices and per-judge scalar position bias.",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+  "kind": "source-note",
+  "surface": "Frobenius error",
+  "type": "Metric",
+  "quote": "On a controlled 1,000-comparison stream with 2 human raters and 2 LLM judges, final Frobenius errors for the expert and novice confusion matrices drop from 0.332 and 1.136 to 0.065 and 0.054",
+  "id": "frobenius-error",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+  "kind": "source-note",
+  "surface": "posterior entropy",
+  "type": "Metric",
+  "quote": "Posterior entropy correlates with human voting entropy (Spearman rho = 0.404, p < 1e-40)",
+  "id": "posterior-entropy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+  "kind": "source-note",
+  "surface": "Spearman rho",
+  "type": "Metric",
+  "quote": "Posterior entropy correlates with human voting entropy (Spearman rho = 0.404, p < 1e-40)",
+  "id": "spearman-rho",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+  "kind": "source-note",
+  "surface": "SummEval",
+  "type": "Dataset",
+  "quote": "Leave-one-human-out prediction on SummEval shows the human-only channel predicts crowdworkers at 68.9% but experts at 43.7%, while the LLM swap channel captures expert judgment at 59.5%; fusing them yields the best expert prediction at 65.3% and the lowest crowdworker calibration error (ECE = 0.042).",
+  "id": "summeval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+  "kind": "source-note",
+  "surface": "ECE",
+  "type": "Metric",
+  "quote": "Leave-one-human-out prediction on SummEval shows the human-only channel predicts crowdworkers at 68.9% but experts at 43.7%, while the LLM swap channel captures expert judgment at 59.5%; fusing them yields the best expert prediction at 65.3% and the lowest crowdworker calibration error (ECE = 0.042).",
+  "id": "ece",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+  "kind": "source-note",
+  "surface": "paired AB/BA order swaps",
+  "type": "Method",
+  "quote": "Paired AB/BA order swaps are the identification instrument for LLM position bias.",
+  "id": "paired-ab-ba-order-swaps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+  "kind": "source-note",
+  "surface": "tie-open labels",
+  "type": "Method",
+  "quote": "Two protocol instruments make the factors identifiable: tie-open labels expose ambiguity mass, and paired AB/BA order-swapped judge calls separate item preference from presentation-order effects.",
+  "id": "tie-open-labels",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+  "kind": "source-note",
+  "surface": "Rao-Blackwellized assumed-density SMC approximation",
+  "type": "Method",
+  "quote": "The authors derive an exact online posterior recursion and a Rao-Blackwellized assumed-density SMC approximation for streaming inference.",
+  "id": "rao-blackwellized-assumed-density-smc-approximation",
+  "how": "new"
+ },
+ {
   "note": "notes-on-before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs",
   "kind": "source-note",
   "surface": "unattended agent",
@@ -85452,7 +85560,7 @@
   "type": "Concept",
   "quote": "The article describes a RAG evaluation harness that keeps a pipeline changeable",
   "id": "rag-evaluation-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
@@ -85479,7 +85587,7 @@
   "type": "Concept",
   "quote": "retrieval metrics kept separate from generation metrics",
   "id": "generation-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
@@ -85515,7 +85623,7 @@
   "type": "Metric",
   "quote": "Recall@k, MRR, and nDCG score whether the needed passage ranked high enough",
   "id": "mrr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
@@ -85524,7 +85632,7 @@
   "type": "Metric",
   "quote": "Recall@k, MRR, and nDCG score whether the needed passage ranked high enough",
   "id": "ndcg",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
@@ -85542,7 +85650,7 @@
   "type": "Concept",
   "quote": "LLM-as-judge screening with human acceptance",
   "id": "human-acceptance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-evaluate-an-ai-agent-before-production",
@@ -139191,6 +139299,114 @@
   "type": "Concept",
   "quote": "a graceful stop-and-handoff instead of an abrupt kill",
   "id": "graceful-stop-and-handoff",
+  "how": "alias"
+ },
+ {
+  "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+  "kind": "evergreen",
+  "surface": "paired AB/BA calls",
+  "type": "Method",
+  "quote": "In the BayesJudge source, paired AB/BA calls are the instrument for the judge side",
+  "id": "paired-ab-ba-calls",
+  "how": "new"
+ },
+ {
+  "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+  "kind": "evergreen",
+  "surface": "tie-open labels",
+  "type": "Method",
+  "quote": "tie-open labels are the instrument for the item side",
+  "id": "tie-open-labels",
+  "how": "alias"
+ },
+ {
+  "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+  "kind": "evergreen",
+  "surface": "BayesJudge",
+  "type": "Paper",
+  "quote": "In the BayesJudge source, paired AB/BA calls are the instrument for the judge side",
+  "id": "bayesjudge",
+  "how": "alias"
+ },
+ {
+  "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+  "kind": "evergreen",
+  "surface": "Rao-Blackwellized assumed-density SMC filter",
+  "type": "Method",
+  "quote": "with a Rao-Blackwellized assumed-density SMC filter doing the streaming inference",
+  "id": "rao-blackwellized-assumed-density-smc-filter",
+  "how": "new"
+ },
+ {
+  "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+  "kind": "evergreen",
+  "surface": "SummEval",
+  "type": "Dataset",
+  "quote": "On SummEval, the LLM swap channel captures expert judgment",
+  "id": "summeval",
+  "how": "alias"
+ },
+ {
+  "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+  "kind": "evergreen",
+  "surface": "presentation-order bias",
+  "type": "Concept",
+  "quote": "separate item preference from presentation-order bias",
+  "id": "presentation-order-bias",
+  "how": "new"
+ },
+ {
+  "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+  "kind": "evergreen",
+  "surface": "item preference",
+  "type": "Concept",
+  "quote": "separate item preference from presentation-order bias",
+  "id": "item-preference",
+  "how": "new"
+ },
+ {
+  "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+  "kind": "evergreen",
+  "surface": "posterior entropy",
+  "type": "Metric",
+  "quote": "report posterior entropy as a routing signal",
+  "id": "posterior-entropy",
+  "how": "alias"
+ },
+ {
+  "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+  "kind": "evergreen",
+  "surface": "Spearman rho",
+  "type": "Metric",
+  "quote": "Posterior entropy tracks genuine human disagreement (Spearman rho = 0.404)",
+  "id": "spearman-rho",
+  "how": "alias"
+ },
+ {
+  "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+  "kind": "evergreen",
+  "surface": "ECE",
+  "type": "Metric",
+  "quote": "lowest crowdworker calibration error (ECE = 0.042)",
+  "id": "ece",
+  "how": "alias"
+ },
+ {
+  "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+  "kind": "evergreen",
+  "surface": "expert accuracy",
+  "type": "Metric",
+  "quote": "59.5% versus 43.7% expert accuracy",
+  "id": "expert-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+  "kind": "evergreen",
+  "surface": "Frobenius error",
+  "type": "Metric",
+  "quote": "expert and novice confusion matrices fall from 0.332 and 1.136 Frobenius error",
+  "id": "frobenius-error",
   "how": "alias"
  },
  {

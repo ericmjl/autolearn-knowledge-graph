@@ -1,0 +1,78 @@
+{
+ "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1238,
+ "completion_tokens": 1740,
+ "reasoning_tokens": 1422,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.4,
+ "completion_tokens_all": 1740,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "BayesJudge",
+   "relation": "uses",
+   "target": "paired AB/BA calls",
+   "verdict": "supported",
+   "reason": "Quote says paired AB/BA calls are the judge-side instrument in BayesJudge."
+  },
+  {
+   "id": 1,
+   "source": "BayesJudge",
+   "relation": "uses",
+   "target": "tie-open labels",
+   "verdict": "supported",
+   "reason": "Quote says tie-open labels are the item-side instrument in BayesJudge."
+  },
+  {
+   "id": 2,
+   "source": "BayesJudge",
+   "relation": "uses",
+   "target": "Rao-Blackwellized assumed-density SMC filter",
+   "verdict": "supported",
+   "reason": "Quote says the SMC filter does streaming inference in BayesJudge."
+  },
+  {
+   "id": 3,
+   "source": "presentation-order bias",
+   "relation": "contrasts_with",
+   "target": "item preference",
+   "verdict": "supported",
+   "reason": "Quote explicitly separates item preference from presentation-order bias."
+  },
+  {
+   "id": 4,
+   "source": "posterior entropy",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "verdict": "co_mention",
+   "reason": "Spearman rho quantifies tracking, not a measurement of posterior entropy."
+  },
+  {
+   "id": 5,
+   "source": "SummEval",
+   "relation": "measured_by",
+   "target": "expert accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports expert accuracy results on SummEval."
+  },
+  {
+   "id": 6,
+   "source": "SummEval",
+   "relation": "measured_by",
+   "target": "ECE",
+   "verdict": "supported",
+   "reason": "Quote reports ECE = 0.042 on SummEval."
+  },
+  {
+   "id": 7,
+   "source": "tie-open labels",
+   "relation": "part_of",
+   "target": "BayesJudge",
+   "verdict": "supported",
+   "reason": "Quote identifies tie-open labels as BayesJudge's item-side instrument."
+  }
+ ]
+}

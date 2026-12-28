@@ -1,0 +1,157 @@
+{
+ "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "b8c4c0b6fdf44849",
+ "extracted_at": "2026-12-28T12:14:38-05:00",
+ "seconds": 441.4,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 4638,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "paired AB/BA calls",
+   "type": "Method",
+   "quote": "In the BayesJudge source, paired AB/BA calls are the instrument for the judge side"
+  },
+  {
+   "name": "tie-open labels",
+   "type": "Method",
+   "quote": "tie-open labels are the instrument for the item side"
+  },
+  {
+   "name": "BayesJudge",
+   "type": "Paper",
+   "quote": "In the BayesJudge source, paired AB/BA calls are the instrument for the judge side"
+  },
+  {
+   "name": "Rao-Blackwellized assumed-density SMC filter",
+   "type": "Method",
+   "quote": "with a Rao-Blackwellized assumed-density SMC filter doing the streaming inference"
+  },
+  {
+   "name": "SummEval",
+   "type": "Dataset",
+   "quote": "On SummEval, the LLM swap channel captures expert judgment"
+  },
+  {
+   "name": "presentation-order bias",
+   "type": "Concept",
+   "quote": "separate item preference from presentation-order bias"
+  },
+  {
+   "name": "item preference",
+   "type": "Concept",
+   "quote": "separate item preference from presentation-order bias"
+  },
+  {
+   "name": "posterior entropy",
+   "type": "Metric",
+   "quote": "report posterior entropy as a routing signal"
+  },
+  {
+   "name": "Spearman rho",
+   "type": "Metric",
+   "quote": "Posterior entropy tracks genuine human disagreement (Spearman rho = 0.404)"
+  },
+  {
+   "name": "ECE",
+   "type": "Metric",
+   "quote": "lowest crowdworker calibration error (ECE = 0.042)"
+  },
+  {
+   "name": "expert accuracy",
+   "type": "Metric",
+   "quote": "59.5% versus 43.7% expert accuracy"
+  },
+  {
+   "name": "Frobenius error",
+   "type": "Metric",
+   "quote": "expert and novice confusion matrices fall from 0.332 and 1.136 Frobenius error"
+  }
+ ],
+ "relations": [
+  {
+   "source": "BayesJudge",
+   "relation": "uses",
+   "target": "paired AB/BA calls",
+   "quote": "In the BayesJudge source, paired AB/BA calls are the instrument for the judge side",
+   "verifier": "supported",
+   "verifier_reason": "Quote says paired AB/BA calls are the judge-side instrument in BayesJudge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "BayesJudge",
+   "relation": "uses",
+   "target": "tie-open labels",
+   "quote": "In the BayesJudge source, paired AB/BA calls are the instrument for the judge side and tie-open labels are the instrument for the item side",
+   "verifier": "supported",
+   "verifier_reason": "Quote says tie-open labels are the item-side instrument in BayesJudge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "BayesJudge",
+   "relation": "uses",
+   "target": "Rao-Blackwellized assumed-density SMC filter",
+   "quote": "In the BayesJudge source, paired AB/BA calls are the instrument for the judge side and tie-open labels are the instrument for the item side, with a Rao-Blackwellized assumed-density SMC filter doing the streaming inference",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the SMC filter does streaming inference in BayesJudge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "presentation-order bias",
+   "relation": "contrasts_with",
+   "target": "item preference",
+   "quote": "separate item preference from presentation-order bias",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly separates item preference from presentation-order bias."
+  },
+  {
+   "source": "SummEval",
+   "relation": "measured_by",
+   "target": "expert accuracy",
+   "quote": "On SummEval, the LLM swap channel captures expert judgment that the human-only channel misses (59.5% versus 43.7% expert accuracy), and fusing the two yields 65.3% expert accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports expert accuracy results on SummEval."
+  },
+  {
+   "source": "SummEval",
+   "relation": "measured_by",
+   "target": "ECE",
+   "quote": "On SummEval, the LLM swap channel captures expert judgment that the human-only channel misses (59.5% versus 43.7% expert accuracy), and fusing the two yields 65.3% expert accuracy with the lowest crowdworker calibration error (ECE = 0.042)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ECE = 0.042 on SummEval."
+  },
+  {
+   "source": "tie-open labels",
+   "relation": "part_of",
+   "target": "BayesJudge",
+   "quote": "In the BayesJudge source, paired AB/BA calls are the instrument for the judge side and tie-open labels are the instrument for the item side",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies tie-open labels as BayesJudge's item-side instrument."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "posterior entropy",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "quote": "Posterior entropy tracks genuine human disagreement (Spearman rho = 0.404)",
+   "verifier": "co_mention",
+   "verifier_reason": "Spearman rho quantifies tracking, not a measurement of posterior entropy."
+  }
+ ]
+}

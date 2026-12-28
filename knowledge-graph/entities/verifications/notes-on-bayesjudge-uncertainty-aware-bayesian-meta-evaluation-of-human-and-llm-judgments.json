@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1228,
+ "completion_tokens": 1530,
+ "reasoning_tokens": 1277,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.4,
+ "completion_tokens_all": 1530,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "BayesJudge",
+   "relation": "uses",
+   "target": "human and LLM pairwise judgments",
+   "verdict": "supported",
+   "reason": "Quote says BayesJudge treats human and LLM pairwise judgments as evidence."
+  },
+  {
+   "id": 1,
+   "source": "BayesJudge",
+   "relation": "uses",
+   "target": "human confusion matrices",
+   "verdict": "co_mention",
+   "reason": "Quote says BayesJudge infers human confusion matrices, not uses them."
+  },
+  {
+   "id": 2,
+   "source": "BayesJudge",
+   "relation": "uses",
+   "target": "position bias",
+   "verdict": "co_mention",
+   "reason": "Quote says BayesJudge infers scalar position bias, not uses it."
+  },
+  {
+   "id": 3,
+   "source": "human confusion matrices",
+   "relation": "measured_by",
+   "target": "Frobenius error",
+   "verdict": "supported",
+   "reason": "Quote reports final Frobenius errors for expert and novice confusion matrices."
+  },
+  {
+   "id": 4,
+   "source": "posterior entropy",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "verdict": "supported",
+   "reason": "Quote quantifies posterior entropy correlation with Spearman rho = 0.404."
+  },
+  {
+   "id": 5,
+   "source": "SummEval",
+   "relation": "measured_by",
+   "target": "ECE",
+   "verdict": "co_mention",
+   "reason": "Quote reports ECE for prediction on SummEval, not SummEval itself."
+  }
+ ]
+}

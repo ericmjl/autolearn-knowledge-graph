@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "08ab4a6cd9398492",
+ "extracted_at": "2026-12-28T12:13:20-05:00",
+ "prompt_tokens": 1871,
+ "completion_tokens": 9745,
+ "reasoning_tokens": 8307,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 367.0,
+ "completion_tokens_all": 21745,
+ "entities": [
+  {
+   "name": "BayesJudge",
+   "type": "Method",
+   "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise."
+  },
+  {
+   "name": "human and LLM pairwise judgments",
+   "type": "Concept",
+   "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise."
+  },
+  {
+   "name": "human confusion matrices",
+   "type": "Concept",
+   "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise. It computes a panel-relative posterior verdict distribution over {A, Tie, B} per comparison, while jointly inferring per-rater human confusion matrices and per-judge scalar position bias."
+  },
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise. It computes a panel-relative posterior verdict distribution over {A, Tie, B} per comparison, while jointly inferring per-rater human confusion matrices and per-judge scalar position bias."
+  },
+  {
+   "name": "Frobenius error",
+   "type": "Metric",
+   "quote": "On a controlled 1,000-comparison stream with 2 human raters and 2 LLM judges, final Frobenius errors for the expert and novice confusion matrices drop from 0.332 and 1.136 to 0.065 and 0.054"
+  },
+  {
+   "name": "posterior entropy",
+   "type": "Metric",
+   "quote": "Posterior entropy correlates with human voting entropy (Spearman rho = 0.404, p < 1e-40)"
+  },
+  {
+   "name": "Spearman rho",
+   "type": "Metric",
+   "quote": "Posterior entropy correlates with human voting entropy (Spearman rho = 0.404, p < 1e-40)"
+  },
+  {
+   "name": "SummEval",
+   "type": "Dataset",
+   "quote": "Leave-one-human-out prediction on SummEval shows the human-only channel predicts crowdworkers at 68.9% but experts at 43.7%, while the LLM swap channel captures expert judgment at 59.5%; fusing them yields the best expert prediction at 65.3% and the lowest crowdworker calibration error (ECE = 0.042)."
+  },
+  {
+   "name": "ECE",
+   "type": "Metric",
+   "quote": "Leave-one-human-out prediction on SummEval shows the human-only channel predicts crowdworkers at 68.9% but experts at 43.7%, while the LLM swap channel captures expert judgment at 59.5%; fusing them yields the best expert prediction at 65.3% and the lowest crowdworker calibration error (ECE = 0.042)."
+  },
+  {
+   "name": "paired AB/BA order swaps",
+   "type": "Method",
+   "quote": "Paired AB/BA order swaps are the identification instrument for LLM position bias."
+  },
+  {
+   "name": "tie-open labels",
+   "type": "Method",
+   "quote": "Two protocol instruments make the factors identifiable: tie-open labels expose ambiguity mass, and paired AB/BA order-swapped judge calls separate item preference from presentation-order effects."
+  },
+  {
+   "name": "Rao-Blackwellized assumed-density SMC approximation",
+   "type": "Method",
+   "quote": "The authors derive an exact online posterior recursion and a Rao-Blackwellized assumed-density SMC approximation for streaming inference."
+  }
+ ],
+ "relations": [
+  {
+   "source": "BayesJudge",
+   "relation": "uses",
+   "target": "human and LLM pairwise judgments",
+   "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says BayesJudge treats human and LLM pairwise judgments as evidence.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "human confusion matrices",
+   "relation": "measured_by",
+   "target": "Frobenius error",
+   "quote": "On a controlled 1,000-comparison stream with 2 human raters and 2 LLM judges, final Frobenius errors for the expert and novice confusion matrices drop from 0.332 and 1.136 to 0.065 and 0.054",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports final Frobenius errors for expert and novice confusion matrices."
+  },
+  {
+   "source": "posterior entropy",
+   "relation": "measured_by",
+   "target": "Spearman rho",
+   "quote": "Posterior entropy correlates with human voting entropy (Spearman rho = 0.404, p < 1e-40)",
+   "verifier": "supported",
+   "verifier_reason": "Quote quantifies posterior entropy correlation with Spearman rho = 0.404."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "BayesJudge",
+   "relation": "uses",
+   "target": "human confusion matrices",
+   "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise. It computes a panel-relative posterior verdict distribution over {A, Tie, B} per comparison, while jointly inferring per-rater human confusion matrices and per-judge scalar position bias.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says BayesJudge infers human confusion matrices, not uses them."
+  },
+  {
+   "source": "BayesJudge",
+   "relation": "uses",
+   "target": "position bias",
+   "quote": "BayesJudge treats conflicting human and LLM pairwise judgments as evidence rather than noise. It computes a panel-relative posterior verdict distribution over {A, Tie, B} per comparison, while jointly inferring per-rater human confusion matrices and per-judge scalar position bias.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says BayesJudge infers scalar position bias, not uses it."
+  },
+  {
+   "source": "SummEval",
+   "relation": "measured_by",
+   "target": "ECE",
+   "quote": "Leave-one-human-out prediction on SummEval shows the human-only channel predicts crowdworkers at 68.9% but experts at 43.7%, while the LLM swap channel captures expert judgment at 59.5%; fusing them yields the best expert prediction at 65.3% and the lowest crowdworker calibration error (ECE = 0.042).",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote reports ECE for prediction on SummEval, not SummEval itself."
+  }
+ ]
+}

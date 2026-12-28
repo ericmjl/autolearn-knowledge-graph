@@ -66367,6 +66367,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "bayesjudge": {
+   "name": "BayesJudge",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-and-llm-pairwise-judgments": {
+   "name": "human and LLM pairwise judgments",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-confusion-matrices": {
+   "name": "human confusion matrices",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frobenius-error": {
+   "name": "Frobenius error",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "posterior-entropy": {
+   "name": "posterior entropy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "summeval": {
+   "name": "SummEval",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paired-ab-ba-order-swaps": {
+   "name": "paired AB/BA order swaps",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tie-open-labels": {
+   "name": "tie-open labels",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rao-blackwellized-assumed-density-smc-approximation": {
+   "name": "Rao-Blackwellized assumed-density SMC approximation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paired-ab-ba-calls": {
+   "name": "paired AB/BA calls",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rao-blackwellized-assumed-density-smc-filter": {
+   "name": "Rao-Blackwellized assumed-density SMC filter",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "presentation-order-bias": {
+   "name": "presentation-order bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "item-preference": {
+   "name": "item preference",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expert-accuracy": {
+   "name": "expert accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -102982,6 +103066,56 @@
    "string": 0.821,
    "cosine": 0.921,
    "note": "notes-on-how-to-evaluate-a-rag-system-retrieval-metrics-generation-metrics-ci-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human confusion matrices",
+   "b": "confusion matrix",
+   "b_id": "confusion-matrix",
+   "string": 0.769,
+   "cosine": 0.887,
+   "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "paired AB/BA order swaps",
+   "b": "paired AB+BA position swaps",
+   "b_id": "paired-ab+ba-position-swaps",
+   "string": 0.735,
+   "cosine": 0.889,
+   "note": "notes-on-bayesjudge-uncertainty-aware-bayesian-meta-evaluation-of-human-and-llm-judgments",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Rao-Blackwellized assumed-density SMC filter",
+   "b": "Rao-Blackwellized assumed-density SMC approximation",
+   "b_id": "rao-blackwellized-assumed-density-smc-approximation",
+   "string": 0.842,
+   "cosine": 0.909,
+   "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "item preference",
+   "b": "split preference",
+   "b_id": "split-preference",
+   "string": 0.839,
+   "cosine": 0.774,
+   "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "expert accuracy",
+   "b": "reported accuracy",
+   "b_id": "reported-accuracy",
+   "string": 0.812,
+   "cosine": 0.808,
+   "note": "paired-order-swapped-calls-and-tie-open-labels-separate-item-preference-from-presentation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
