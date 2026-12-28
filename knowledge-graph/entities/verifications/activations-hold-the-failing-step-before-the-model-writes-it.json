@@ -1,0 +1,54 @@
+{
+ "note": "activations-hold-the-failing-step-before-the-model-writes-it",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1104,
+ "completion_tokens": 934,
+ "reasoning_tokens": 703,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.4,
+ "completion_tokens_all": 934,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "linear probe",
+   "relation": "measured_by",
+   "target": "step accuracy",
+   "verdict": "supported",
+   "reason": "Probe reaches 36.51% step accuracy, scored by that metric."
+  },
+  {
+   "id": 1,
+   "source": "linear probe",
+   "relation": "uses",
+   "target": "Qwen 2.5 0.5B",
+   "verdict": "co_mention",
+   "reason": "Qwen 2.5 0.5B is mentioned as the setting, not as used by the probe."
+  },
+  {
+   "id": 2,
+   "source": "linear probe",
+   "relation": "evaluated_on",
+   "target": "Algo",
+   "verdict": "supported",
+   "reason": "Probe reaches 36.51% step accuracy on Qwen 2.5 0.5B Algo."
+  },
+  {
+   "id": 3,
+   "source": "Qwen 2.5 0.5B",
+   "relation": "evaluated_on",
+   "target": "Algo",
+   "verdict": "co_mention",
+   "reason": "Quote attributes the score to the probe, not to Qwen 2.5 0.5B."
+  },
+  {
+   "id": 4,
+   "source": "Algo",
+   "relation": "part_of",
+   "target": "Who&When",
+   "verdict": "supported",
+   "reason": "Quote calls Algo a subset of Who&When."
+  }
+ ]
+}

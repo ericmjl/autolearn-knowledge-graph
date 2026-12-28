@@ -7632,6 +7632,87 @@
   "how": "alias"
  },
  {
+  "note": "activations-hold-the-failing-step-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "linear probe",
+  "type": "Method",
+  "quote": "a linear probe trained on the hidden representations at the final token of every step scores whether that step caused the failure",
+  "id": "linear-probe",
+  "how": "alias"
+ },
+ {
+  "note": "activations-hold-the-failing-step-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "position prior",
+  "type": "Method",
+  "quote": "a linearly decaying position prior pushes attribution toward early steps",
+  "id": "position-prior",
+  "how": "new"
+ },
+ {
+  "note": "activations-hold-the-failing-step-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "grafting",
+  "type": "Method",
+  "quote": "Grafting writes the decodable signal into the output at 38.10%, routing locator-head votes into writer heads at the final token",
+  "id": "grafting",
+  "how": "new"
+ },
+ {
+  "note": "activations-hold-the-failing-step-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "Step-by-Step",
+  "type": "Method",
+  "quote": "The prior ranks the true root cause above Step-by-Step by 9.52% on the Algo subset",
+  "id": "step-by-step",
+  "how": "alias"
+ },
+ {
+  "note": "activations-hold-the-failing-step-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "multi-scale differencing",
+  "type": "Method",
+  "quote": "removing multi-scale differencing hurts most on the 29-step Craft subset",
+  "id": "multi-scale-differencing",
+  "how": "alias"
+ },
+ {
+  "note": "activations-hold-the-failing-step-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "Who&When",
+  "type": "Dataset",
+  "quote": "over 200% on the Hand-Crafted subset of Who&When",
+  "id": "who-when",
+  "how": "alias"
+ },
+ {
+  "note": "activations-hold-the-failing-step-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "Algo",
+  "type": "Dataset",
+  "quote": "on Qwen 2.5 0.5B Algo it reaches 36.51% step accuracy",
+  "id": "algo",
+  "how": "new"
+ },
+ {
+  "note": "activations-hold-the-failing-step-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "Qwen 2.5 0.5B",
+  "type": "Tool",
+  "quote": "on Qwen 2.5 0.5B Algo it reaches 36.51% step accuracy",
+  "id": "qwen2.5-0.5b",
+  "how": "auto-merge string=0.96 cos=0.96"
+ },
+ {
+  "note": "activations-hold-the-failing-step-before-the-model-writes-it",
+  "kind": "evergreen",
+  "surface": "step accuracy",
+  "type": "Metric",
+  "quote": "it reaches 36.51% step accuracy against 23.81% for the best prompting baseline",
+  "id": "step-accuracy",
+  "how": "new"
+ },
+ {
   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
   "kind": "evergreen",
   "surface": "Adaptive delegation",
@@ -44568,6 +44649,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+  "kind": "source-note",
+  "surface": "A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems",
+  "type": "Paper",
+  "quote": "Notes on: A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems",
+  "id": "mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+  "kind": "source-note",
+  "surface": "linear probe",
+  "type": "Method",
+  "quote": "A linear probe trained on frozen-model activations at each step's final token",
+  "id": "linear-probe",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+  "kind": "source-note",
+  "surface": "grafting",
+  "type": "Method",
+  "quote": "Test-time grafting needs no ground-truth label for the current transcript.",
+  "id": "grafting",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+  "kind": "source-note",
+  "surface": "Who&When",
+  "type": "Dataset",
+  "quote": "The Who&When benchmark has two subsets.",
+  "id": "who-when",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+  "kind": "source-note",
+  "surface": "Algo",
+  "type": "Dataset",
+  "quote": "Algo, automatically generated, averages nine steps",
+  "id": "algo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+  "kind": "source-note",
+  "surface": "Craft",
+  "type": "Dataset",
+  "quote": "Craft, human-crafted, averages 29 steps",
+  "id": "craft",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+  "kind": "source-note",
+  "surface": "step accuracy",
+  "type": "Metric",
+  "quote": "Step accuracy is the share of predictions that name the exact failing step",
+  "id": "step-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+  "kind": "source-note",
+  "surface": "agent accuracy",
+  "type": "Metric",
+  "quote": "agent accuracy only requires naming the responsible agent",
+  "id": "agent-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+  "kind": "source-note",
+  "surface": "Qwen 2.5 0.5B",
+  "type": "Tool",
+  "quote": "On Qwen 2.5 0.5B Algo",
+  "id": "qwen2.5-0.5b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+  "kind": "source-note",
+  "surface": "All-at-Once",
+  "type": "Method",
+  "quote": "the best prompting baseline (All-at-Once) reaches 23.81% step accuracy",
+  "id": "all-at-once",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+  "kind": "source-note",
+  "surface": "knows-but-won't-say gap",
+  "type": "Concept",
+  "quote": "which the authors read as a knows-but-won't-say gap",
+  "id": "knows-but-won-t-say-gap",
+  "how": "new"
+ },
+ {
   "note": "notes-on-a-near-zero-monitor-readout-is-not-evidence-of-behavioral-control",
   "kind": "source-note",
   "surface": "near-zero monitor readout",
@@ -78315,7 +78495,7 @@
   "type": "Concept",
   "quote": "OpenAI's GPT-6 Astra system card describes its misalignment monitoring stack",
   "id": "misalignment-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
@@ -78324,7 +78504,7 @@
   "type": "Metric",
   "quote": "aggregate g-mean squared monitorability is lower across most CoT token lengths",
   "id": "g-mean-squared-monitorability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
@@ -78342,7 +78522,7 @@
   "type": "Method",
   "quote": "Auto-review blocks unsafe commands, and Astra does not bypass it.",
   "id": "auto-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
@@ -78360,7 +78540,7 @@
   "type": "Concept",
   "quote": "When prevented from reasoning, Astra's no-CoT task set is greatly expanded",
   "id": "no-cot-task-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
@@ -78369,7 +78549,7 @@
   "type": "Dataset",
   "quote": "residual non-recovery on Destructive Actions and Health Queries: Patient Opinion",
   "id": "destructive-actions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
@@ -130677,7 +130857,7 @@
   "type": "Organization",
   "quote": "The DataBackfill article argues that human-in-the-loop should be a per-action policy, not a global toggle.",
   "id": "databackfill",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
@@ -130695,7 +130875,7 @@
   "type": "Concept",
   "quote": "Each distinct action gets scored on four dimensions (reversibility, blast radius, signal quality, business criticality)",
   "id": "four-dimensions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
@@ -130704,7 +130884,7 @@
   "type": "Concept",
   "quote": "assigned one of four tiers: observe, recommend, act-with-approval, or autonomous",
   "id": "four-tiers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
@@ -130713,7 +130893,7 @@
   "type": "Concept",
   "quote": "the rubber stamp (gate too many low-stakes actions and reviewers stop reading)",
   "id": "rubber-stamp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
@@ -130722,7 +130902,7 @@
   "type": "Concept",
   "quote": "the empty queue (no owner, no SLA, unanswered escalations stall the agent)",
   "id": "empty-queue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
@@ -130731,7 +130911,7 @@
   "type": "Concept",
   "quote": "approval gating complements but never replaces least-privilege access scoping",
   "id": "least-privilege-access-scoping",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
@@ -130749,7 +130929,7 @@
   "type": "Organization",
   "quote": "The NHIMG framing requires approval when an action could change infrastructure, expose sensitive data, move laterally, or trigger a business-critical consequence.",
   "id": "nhimg",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
@@ -130758,7 +130938,7 @@
   "type": "Method",
   "quote": "DevOps graduated-response framing: a memory leak that will OOM a pod in 90 seconds may warrant autonomous action",
   "id": "devops-graduated-response-framing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
@@ -130767,7 +130947,7 @@
   "type": "Concept",
   "quote": "a memory leak that will OOM a pod in 90 seconds may warrant autonomous action",
   "id": "autonomous-action",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
@@ -130776,7 +130956,7 @@
   "type": "Metric",
   "quote": "define an SLA for how long an unanswered approval can sit before escalation",
   "id": "sla",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-which-agent-causes-task-failures-and-when-on-automated-failure-attribution-of-llm-multi",

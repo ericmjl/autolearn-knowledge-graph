@@ -1,0 +1,114 @@
+{
+ "note": "activations-hold-the-failing-step-before-the-model-writes-it",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f52c62ce1cc96f1f",
+ "extracted_at": "2026-12-27T22:12:27-05:00",
+ "prompt_tokens": 1488,
+ "completion_tokens": 6553,
+ "reasoning_tokens": 5679,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 158.5,
+ "completion_tokens_all": 6553,
+ "entities": [
+  {
+   "name": "linear probe",
+   "type": "Method",
+   "quote": "a linear probe trained on the hidden representations at the final token of every step scores whether that step caused the failure"
+  },
+  {
+   "name": "position prior",
+   "type": "Method",
+   "quote": "a linearly decaying position prior pushes attribution toward early steps"
+  },
+  {
+   "name": "grafting",
+   "type": "Method",
+   "quote": "Grafting writes the decodable signal into the output at 38.10%, routing locator-head votes into writer heads at the final token"
+  },
+  {
+   "name": "Step-by-Step",
+   "type": "Method",
+   "quote": "The prior ranks the true root cause above Step-by-Step by 9.52% on the Algo subset"
+  },
+  {
+   "name": "multi-scale differencing",
+   "type": "Method",
+   "quote": "removing multi-scale differencing hurts most on the 29-step Craft subset"
+  },
+  {
+   "name": "Who&When",
+   "type": "Dataset",
+   "quote": "over 200% on the Hand-Crafted subset of Who&When"
+  },
+  {
+   "name": "Algo",
+   "type": "Dataset",
+   "quote": "on Qwen 2.5 0.5B Algo it reaches 36.51% step accuracy"
+  },
+  {
+   "name": "Qwen 2.5 0.5B",
+   "type": "Tool",
+   "quote": "on Qwen 2.5 0.5B Algo it reaches 36.51% step accuracy"
+  },
+  {
+   "name": "step accuracy",
+   "type": "Metric",
+   "quote": "it reaches 36.51% step accuracy against 23.81% for the best prompting baseline"
+  }
+ ],
+ "relations": [
+  {
+   "source": "linear probe",
+   "relation": "measured_by",
+   "target": "step accuracy",
+   "quote": "a linear probe trained on the hidden representations at the final token of every step scores whether that step caused the failure, and on Qwen 2.5 0.5B Algo it reaches 36.51% step accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Probe reaches 36.51% step accuracy, scored by that metric."
+  },
+  {
+   "source": "linear probe",
+   "relation": "evaluated_on",
+   "target": "Algo",
+   "quote": "a linear probe trained on the hidden representations at the final token of every step scores whether that step caused the failure, and on Qwen 2.5 0.5B Algo it reaches 36.51% step accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Probe reaches 36.51% step accuracy on Qwen 2.5 0.5B Algo."
+  },
+  {
+   "source": "Algo",
+   "relation": "part_of",
+   "target": "Who&When",
+   "quote": "on the Algo subset and over 200% on the Hand-Crafted subset of Who&When",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls Algo a subset of Who&When."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "linear probe",
+   "relation": "uses",
+   "target": "Qwen 2.5 0.5B",
+   "quote": "a linear probe trained on the hidden representations at the final token of every step scores whether that step caused the failure, and on Qwen 2.5 0.5B Algo it reaches 36.51% step accuracy",
+   "verifier": "co_mention",
+   "verifier_reason": "Qwen 2.5 0.5B is mentioned as the setting, not as used by the probe."
+  },
+  {
+   "source": "Qwen 2.5 0.5B",
+   "relation": "evaluated_on",
+   "target": "Algo",
+   "quote": "on Qwen 2.5 0.5B Algo it reaches 36.51% step accuracy",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote attributes the score to the probe, not to Qwen 2.5 0.5B."
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9e14cc5e1be5dc8b",
+ "extracted_at": "2026-12-27T22:12:11-05:00",
+ "prompt_tokens": 1631,
+ "completion_tokens": 5756,
+ "reasoning_tokens": 4554,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 143.2,
+ "completion_tokens_all": 5756,
+ "entities": [
+  {
+   "name": "A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems",
+   "type": "Paper",
+   "quote": "Notes on: A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems"
+  },
+  {
+   "name": "linear probe",
+   "type": "Method",
+   "quote": "A linear probe trained on frozen-model activations at each step's final token"
+  },
+  {
+   "name": "grafting",
+   "type": "Method",
+   "quote": "Test-time grafting needs no ground-truth label for the current transcript."
+  },
+  {
+   "name": "Who&When",
+   "type": "Dataset",
+   "quote": "The Who&When benchmark has two subsets."
+  },
+  {
+   "name": "Algo",
+   "type": "Dataset",
+   "quote": "Algo, automatically generated, averages nine steps"
+  },
+  {
+   "name": "Craft",
+   "type": "Dataset",
+   "quote": "Craft, human-crafted, averages 29 steps"
+  },
+  {
+   "name": "step accuracy",
+   "type": "Metric",
+   "quote": "Step accuracy is the share of predictions that name the exact failing step"
+  },
+  {
+   "name": "agent accuracy",
+   "type": "Metric",
+   "quote": "agent accuracy only requires naming the responsible agent"
+  },
+  {
+   "name": "Qwen 2.5 0.5B",
+   "type": "Tool",
+   "quote": "On Qwen 2.5 0.5B Algo"
+  },
+  {
+   "name": "All-at-Once",
+   "type": "Method",
+   "quote": "the best prompting baseline (All-at-Once) reaches 23.81% step accuracy"
+  },
+  {
+   "name": "knows-but-won't-say gap",
+   "type": "Concept",
+   "quote": "which the authors read as a knows-but-won't-say gap"
+  }
+ ],
+ "relations": [
+  {
+   "source": "linear probe",
+   "relation": "measured_by",
+   "target": "step accuracy",
+   "quote": "A linear probe trained on frozen-model activations at each step's final token scores whether a step caused the failure; probes beat prompting baselines on step accuracy across the evaluated models",
+   "verifier": "supported",
+   "verifier_reason": "Quote says probes beat baselines on step accuracy."
+  },
+  {
+   "source": "grafting",
+   "relation": "measured_by",
+   "target": "step accuracy",
+   "quote": "grafting beats direct-prompting baselines on step accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says grafting beats baselines on step accuracy."
+  },
+  {
+   "source": "Algo",
+   "relation": "part_of",
+   "target": "Who&When",
+   "quote": "The Who&When benchmark has two subsets.** Algo, automatically generated, averages nine steps",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Who&When has two subsets, including Algo."
+  },
+  {
+   "source": "Craft",
+   "relation": "part_of",
+   "target": "Who&When",
+   "quote": "The Who&When benchmark has two subsets.** Algo, automatically generated, averages nine steps; Craft, human-crafted, averages 29 steps",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Who&When has two subsets, including Craft."
+  },
+  {
+   "source": "step accuracy",
+   "relation": "contrasts_with",
+   "target": "agent accuracy",
+   "quote": "Step accuracy is the share of predictions that name the exact failing step; agent accuracy only requires naming the responsible agent",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts exact failing step vs responsible agent."
+  },
+  {
+   "source": "grafting",
+   "relation": "improves_on",
+   "target": "All-at-Once",
+   "quote": "the best prompting baseline (All-at-Once) reaches 23.81% step accuracy versus 36.51% for the linear probe and 38.10% for grafting",
+   "verifier": "supported",
+   "verifier_reason": "Grafting 38.10% exceeds All-at-Once 23.81%."
+  },
+  {
+   "source": "linear probe",
+   "relation": "improves_on",
+   "target": "All-at-Once",
+   "quote": "the best prompting baseline (All-at-Once) reaches 23.81% step accuracy versus 36.51% for the linear probe and 38.10% for grafting",
+   "verifier": "supported",
+   "verifier_reason": "Linear probe 36.51% exceeds All-at-Once 23.81%."
+  },
+  {
+   "source": "Qwen 2.5 0.5B",
+   "relation": "evaluated_on",
+   "target": "Algo",
+   "quote": "On Qwen 2.5 0.5B Algo",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Qwen 2.5 0.5B on Algo."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "linear probe",
+    "relation": "contrasts_with",
+    "target": "grafting",
+    "quote": "across settings probing remains stronger than grafting"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Qwen 2.5 0.5B",
+   "relation": "measured_by",
+   "target": "step accuracy",
+   "quote": "On Qwen 2.5 0.5B Algo, the best prompting baseline (All-at-Once) reaches 23.81% step accuracy",
+   "verifier": "co_mention",
+   "verifier_reason": "Step accuracy is reported for All-at-Once, not Qwen itself."
+  }
+ ]
+}

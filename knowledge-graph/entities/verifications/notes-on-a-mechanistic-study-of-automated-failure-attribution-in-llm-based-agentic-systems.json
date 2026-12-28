@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1257,
+ "completion_tokens": 1494,
+ "reasoning_tokens": 1132,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.6,
+ "completion_tokens_all": 1494,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "linear probe",
+   "relation": "measured_by",
+   "target": "step accuracy",
+   "verdict": "supported",
+   "reason": "Quote says probes beat baselines on step accuracy."
+  },
+  {
+   "id": 1,
+   "source": "grafting",
+   "relation": "measured_by",
+   "target": "step accuracy",
+   "verdict": "supported",
+   "reason": "Quote explicitly says grafting beats baselines on step accuracy."
+  },
+  {
+   "id": 2,
+   "source": "Algo",
+   "relation": "part_of",
+   "target": "Who&When",
+   "verdict": "supported",
+   "reason": "Quote states Who&When has two subsets, including Algo."
+  },
+  {
+   "id": 3,
+   "source": "Craft",
+   "relation": "part_of",
+   "target": "Who&When",
+   "verdict": "supported",
+   "reason": "Quote states Who&When has two subsets, including Craft."
+  },
+  {
+   "id": 4,
+   "source": "step accuracy",
+   "relation": "contrasts_with",
+   "target": "agent accuracy",
+   "verdict": "supported",
+   "reason": "Quote contrasts exact failing step vs responsible agent."
+  },
+  {
+   "id": 5,
+   "source": "Qwen 2.5 0.5B",
+   "relation": "measured_by",
+   "target": "step accuracy",
+   "verdict": "co_mention",
+   "reason": "Step accuracy is reported for All-at-Once, not Qwen itself."
+  },
+  {
+   "id": 6,
+   "source": "grafting",
+   "relation": "improves_on",
+   "target": "All-at-Once",
+   "verdict": "supported",
+   "reason": "Grafting 38.10% exceeds All-at-Once 23.81%."
+  },
+  {
+   "id": 7,
+   "source": "linear probe",
+   "relation": "improves_on",
+   "target": "All-at-Once",
+   "verdict": "supported",
+   "reason": "Linear probe 36.51% exceeds All-at-Once 23.81%."
+  },
+  {
+   "id": 8,
+   "source": "Qwen 2.5 0.5B",
+   "relation": "evaluated_on",
+   "target": "Algo",
+   "verdict": "supported",
+   "reason": "Quote sets Qwen 2.5 0.5B on Algo."
+  }
+ ]
+}

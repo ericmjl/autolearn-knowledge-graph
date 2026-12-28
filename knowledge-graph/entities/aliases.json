@@ -57538,7 +57538,9 @@
   "qwen2.5-0.5b": {
    "name": "Qwen2.5-0.5B",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Qwen 2.5 0.5B"
+   ],
    "status": "auto"
   },
   "string-matching": {
@@ -65426,6 +65428,60 @@
   "sla": {
    "name": "SLA",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "position-prior": {
+   "name": "position prior",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grafting": {
+   "name": "grafting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "algo": {
+   "name": "Algo",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-accuracy": {
+   "name": "step accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems": {
+   "name": "A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "craft": {
+   "name": "Craft",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-accuracy": {
+   "name": "agent accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "all-at-once": {
+   "name": "All-at-Once",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "knows-but-won-t-say-gap": {
+   "name": "knows-but-won't-say gap",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -101323,6 +101379,56 @@
    "string": 0.625,
    "cosine": 0.867,
    "note": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "position prior",
+   "b": "position pairing",
+   "b_id": "position-pairing",
+   "string": 0.8,
+   "cosine": 0.757,
+   "note": "activations-hold-the-failing-step-before-the-model-writes-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "step accuracy",
+   "b": "per-step accuracy",
+   "b_id": "per-step-accuracy",
+   "string": 0.867,
+   "cosine": 0.908,
+   "note": "activations-hold-the-failing-step-before-the-model-writes-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Craft",
+   "b": "Crafter",
+   "b_id": "crafter",
+   "string": 0.833,
+   "cosine": 0.791,
+   "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent accuracy",
+   "b": "mean accuracy",
+   "b_id": "mean-accuracy",
+   "string": 0.815,
+   "cosine": 0.766,
+   "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "All-at-Once",
+   "b": "at least once",
+   "b_id": "at-least-once",
+   "string": 0.75,
+   "cosine": 0.764,
+   "note": "notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
