@@ -2141,6 +2141,13 @@
   "publication": "GitHub",
   "date": "2026-04-05"
  },
+ "github-effram360-judgecal-statistically-rigorous-batch-first-reliability-auditing-for-llm": {
+  "title": "GitHub - Effram360/judgecal: Statistically rigorous, batch-first reliability auditing for LLM judges & reward models — clustered-bootstrap CIs, McNemar, BH-FDR, power/MDE, planted-bias validation. No API key required.",
+  "url": "https://github.com/Effram360/judgecal",
+  "authors": "",
+  "publication": "GitHub",
+  "date": "2026-06-11"
+ },
  "github-harsha-moparthy-evalgate-evaluation-driven-ci-for-ai-features-tiered-golden-sets": {
   "title": "GitHub - harsha-moparthy/evalgate: Evaluation-driven CI for AI features: tiered golden sets, paired bootstrap significance on per-item score deltas, validated judges, and a PASS/BLOCK/INCONCLUSIVE merge gate that escalates tiers only when it cannot decide. 300 real gemma4 responses, reproducible offline.",
   "url": "https://github.com/harsha-moparthy/evalgate",
