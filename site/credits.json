@@ -2078,6 +2078,13 @@
   "publication": "AgentPatterns.ai",
   "date": "2026-09-13"
  },
+ "gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses": {
+  "title": "GateAdapt: Measurement-Gated Admission for Self-Modifying Agent Harnesses",
+  "url": "https://taneemishere.github.io/gateadapt/",
+  "authors": "Taneem Ullah Jan",
+  "publication": "Taneem Ullah Jan",
+  "date": "2026-11-03"
+ },
  "gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented": {
   "title": "GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents",
   "url": "https://arxiv.org/html/2609.12191v1",
