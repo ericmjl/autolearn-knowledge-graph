@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1116,
+ "completion_tokens": 966,
+ "reasoning_tokens": 759,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.9,
+ "completion_tokens_all": 966,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GateAdapt",
+   "relation": "uses",
+   "target": "mutation artifact",
+   "verdict": "co_mention",
+   "reason": "Quote describes edits as mutation artifacts, not GateAdapt employing them."
+  },
+  {
+   "id": 1,
+   "source": "AutoHarness",
+   "relation": "uses",
+   "target": "AppWorld",
+   "verdict": "supported",
+   "reason": "Gate decides on a 20-task split drawn from AppWorld."
+  },
+  {
+   "id": 2,
+   "source": "AutoHarness",
+   "relation": "measured_by",
+   "target": "pass-rate diff",
+   "verdict": "supported",
+   "reason": "Gate keep-or-reject decision is based on single-shot pass-rate diff."
+  },
+  {
+   "id": 3,
+   "source": "AutoHarness",
+   "relation": "uses",
+   "target": "unit-test pass rate",
+   "verdict": "supported",
+   "reason": "Unit-test pass rate is explicitly used as tiebreak."
+  },
+  {
+   "id": 4,
+   "source": "naive gate",
+   "relation": "evaluated_on",
+   "target": "planted benchmark",
+   "verdict": "supported",
+   "reason": "Naive gate's commit rates are reported on the planted benchmark."
+  }
+ ]
+}

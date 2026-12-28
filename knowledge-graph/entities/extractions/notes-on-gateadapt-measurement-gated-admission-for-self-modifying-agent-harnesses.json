@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9e058f6e2bd30076",
+ "extracted_at": "2026-12-28T09:12:41-05:00",
+ "prompt_tokens": 2198,
+ "completion_tokens": 9152,
+ "reasoning_tokens": 8149,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 341.0,
+ "completion_tokens_all": 21152,
+ "entities": [
+  {
+   "name": "GateAdapt",
+   "type": "Method",
+   "quote": "GateAdapt is an evidence-gated admission pipeline for self-modifying agent harnesses."
+  },
+  {
+   "name": "AutoHarness",
+   "type": "Tool",
+   "quote": "The AutoHarness gate decides keep-or-reject on a single-shot pass-rate diff over a 20-task development split drawn from AppWorld with a unit-test pass rate as tiebreak"
+  },
+  {
+   "name": "AppWorld",
+   "type": "Dataset",
+   "quote": "a 20-task development split drawn from AppWorld"
+  },
+  {
+   "name": "planted benchmark",
+   "type": "Dataset",
+   "quote": "On the planted benchmark (7 classes, 4 effect sizes, 5 gate conditions, 100 replicates)"
+  },
+  {
+   "name": "naive gate",
+   "type": "Concept",
+   "quote": "while the naive gate committed them 48% of the time at the smallest delta"
+  },
+  {
+   "name": "mutation artifact",
+   "type": "Concept",
+   "quote": "Each proposed harness edit is a typed mutation artifact with a deterministic scope predicate."
+  },
+  {
+   "name": "pass-rate diff",
+   "type": "Metric",
+   "quote": "decides keep-or-reject on a single-shot pass-rate diff"
+  },
+  {
+   "name": "unit-test pass rate",
+   "type": "Metric",
+   "quote": "with a unit-test pass rate as tiebreak"
+  },
+  {
+   "name": "alpha-investing multiplicity budget",
+   "type": "Concept",
+   "quote": "spends a shared alpha-investing multiplicity budget on region-targeted synthesis"
+  },
+  {
+   "name": "lifecycle checks",
+   "type": "Concept",
+   "quote": "keeps committed artifacts under lifecycle checks that can revoke them"
+  },
+  {
+   "name": "frozen audit deck",
+   "type": "Concept",
+   "quote": "resolves a scope-corrected +0.115 on a frozen audit deck where measurement had enough power"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AutoHarness",
+   "relation": "uses",
+   "target": "AppWorld",
+   "quote": "The AutoHarness gate decides keep-or-reject on a single-shot pass-rate diff over a 20-task development split drawn from AppWorld with a unit-test pass rate as tiebreak",
+   "verifier": "supported",
+   "verifier_reason": "Gate decides on a 20-task split drawn from AppWorld.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AutoHarness",
+   "relation": "measured_by",
+   "target": "pass-rate diff",
+   "quote": "The AutoHarness gate decides keep-or-reject on a single-shot pass-rate diff over a 20-task development split drawn from AppWorld",
+   "verifier": "supported",
+   "verifier_reason": "Gate keep-or-reject decision is based on single-shot pass-rate diff."
+  },
+  {
+   "source": "naive gate",
+   "relation": "evaluated_on",
+   "target": "planted benchmark",
+   "quote": "On the planted benchmark (7 classes, 4 effect sizes, 5 gate conditions, 100 replicates), artifacts planted to regress the suite were committed 0% of the time at every effect size while the naive gate committed them 48% of the time at the smallest delta",
+   "verifier": "supported",
+   "verifier_reason": "Naive gate's commit rates are reported on the planted benchmark."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "SAFFRON",
+    "type": "Method",
+    "quote": "Multiplicity is a SAFFRON-style alpha-investing pool."
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GateAdapt",
+   "relation": "uses",
+   "target": "mutation artifact",
+   "quote": "GateAdapt is an evidence-gated admission pipeline for self-modifying agent harnesses. Each proposed harness edit is a typed mutation artifact with a deterministic scope predicate.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote describes edits as mutation artifacts, not GateAdapt employing them."
+  },
+  {
+   "source": "AutoHarness",
+   "relation": "uses",
+   "target": "unit-test pass rate",
+   "quote": "The AutoHarness gate decides keep-or-reject on a single-shot pass-rate diff over a 20-task development split drawn from AppWorld with a unit-test pass rate as tiebreak",
+   "verifier": "supported",
+   "verifier_reason": "Unit-test pass rate is explicitly used as tiebreak.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

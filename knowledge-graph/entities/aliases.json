@@ -66142,6 +66142,102 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "evidence-gated-admission": {
+   "name": "Evidence-gated admission",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "autoharness": {
+   "name": "AutoHarness",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-shot-pass-rate-diff": {
+   "name": "single-shot pass-rate diff",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "20-task-development-split": {
+   "name": "20-task development split",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-gate": {
+   "name": "naive gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "constructed-benchmark": {
+   "name": "constructed benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lifecycle-re-audit": {
+   "name": "lifecycle re-audit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-arm": {
+   "name": "drift arm",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gateadapt": {
+   "name": "GateAdapt",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "planted-benchmark": {
+   "name": "planted benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mutation-artifact": {
+   "name": "mutation artifact",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pass-rate-diff": {
+   "name": "pass-rate diff",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unit-test-pass-rate": {
+   "name": "unit-test pass rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alpha-investing-multiplicity-budget": {
+   "name": "alpha-investing multiplicity budget",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lifecycle-checks": {
+   "name": "lifecycle checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-audit-deck": {
+   "name": "frozen audit deck",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -102597,6 +102693,96 @@
    "string": 0.818,
    "cosine": 0.886,
    "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AutoHarness",
+   "b": "harness",
+   "b_id": "harness",
+   "string": 0.778,
+   "cosine": 0.645,
+   "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "naive gate",
+   "b": "naive penalties",
+   "b_id": "naive-penalties",
+   "string": 0.75,
+   "cosine": 0.729,
+   "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "constructed benchmark",
+   "b": "ConstraintRot benchmark",
+   "b_id": "constraintrot-benchmark",
+   "string": 0.773,
+   "cosine": 0.733,
+   "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "planted benchmark",
+   "b": "offline benchmark",
+   "b_id": "offline-benchmark",
+   "string": 0.765,
+   "cosine": 0.771,
+   "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "mutation artifact",
+   "b": "compaction artifacts",
+   "b_id": "compaction-artifacts",
+   "string": 0.833,
+   "cosine": 0.684,
+   "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pass-rate diff",
+   "b": "pass rate",
+   "b_id": "pass-rate",
+   "string": 0.783,
+   "cosine": 0.883,
+   "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "unit-test pass rate",
+   "b": "public-test pass rate",
+   "b_id": "public-test-pass-rate",
+   "string": 0.85,
+   "cosine": 0.841,
+   "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "lifecycle checks",
+   "b": "lifecycle cost",
+   "b_id": "lifecycle-cost",
+   "string": 0.759,
+   "cosine": 0.796,
+   "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen audit deck",
+   "b": "frozen suite",
+   "b_id": "frozen-suite",
+   "string": 0.759,
+   "cosine": 0.705,
+   "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

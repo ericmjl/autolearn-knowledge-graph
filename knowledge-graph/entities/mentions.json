@@ -312,7 +312,7 @@
   "type": "Concept",
   "quote": "A calibrated drift alert needs repeated whole-run scores, a frozen threshold, and a replay of later runs before it earns the right to page.",
   "id": "calibrated-drift-alert",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
@@ -330,7 +330,7 @@
   "type": "Concept",
   "quote": "A calibrated drift alert needs repeated whole-run scores, a frozen threshold, and a replay of later runs before it earns the right to page.",
   "id": "frozen-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
@@ -357,7 +357,7 @@
   "type": "Concept",
   "quote": "Two consecutive breaches page, a good run recovers",
   "id": "consecutive-breaches",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
@@ -366,7 +366,7 @@
   "type": "Concept",
   "quote": "missing scheduled runs break the consecutive-run rule and trigger a separate freshness signal",
   "id": "freshness-signal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
@@ -375,7 +375,7 @@
   "type": "Concept",
   "quote": "missing scheduled runs break the consecutive-run rule and trigger a separate freshness signal",
   "id": "missing-scheduled-runs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
@@ -384,7 +384,7 @@
   "type": "Method",
   "quote": "Run the baseline replay on a frozen schedule, page only on a calibrated threshold breach with a practical-drop floor, and report breaches per eligible run, paging episodes per month, recovery behavior, and detection delay rather than trusting the calibration tail",
   "id": "baseline-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
@@ -393,7 +393,7 @@
   "type": "Concept",
   "quote": "Run the baseline replay on a frozen schedule, page only on a calibrated threshold breach with a practical-drop floor, and report breaches per eligible run, paging episodes per month, recovery behavior, and detection delay rather than trusting the calibration tail",
   "id": "frozen-schedule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
@@ -402,7 +402,7 @@
   "type": "Concept",
   "quote": "Run the baseline replay on a frozen schedule, page only on a calibrated threshold breach with a practical-drop floor, and report breaches per eligible run, paging episodes per month, recovery behavior, and detection delay rather than trusting the calibration tail",
   "id": "practical-drop-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-baseline-threshold-survives-replay-before-it-pages",
@@ -411,7 +411,7 @@
   "type": "Metric",
   "quote": "report breaches per eligible run, paging episodes per month, recovery behavior, and detection delay",
   "id": "breaches-per-eligible-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
@@ -28249,6 +28249,78 @@
   "quote": "Huynh et al. report that representative examples improve human-autorater consistency while excessive complexity reduces it",
   "id": "excessive-complexity",
   "how": "alias"
+ },
+ {
+  "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+  "kind": "evergreen",
+  "surface": "Evidence-gated admission",
+  "type": "Concept",
+  "quote": "Evidence-gated admission abstains instead of committing on a noise-floor diff",
+  "id": "evidence-gated-admission",
+  "how": "new"
+ },
+ {
+  "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+  "kind": "evergreen",
+  "surface": "AutoHarness",
+  "type": "Method",
+  "quote": "the AutoHarness rule decides keep-or-reject on a single-shot pass-rate diff over a 20-task development split",
+  "id": "autoharness",
+  "how": "new"
+ },
+ {
+  "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+  "kind": "evergreen",
+  "surface": "single-shot pass-rate diff",
+  "type": "Metric",
+  "quote": "on a single-shot pass-rate diff over a 20-task development split",
+  "id": "single-shot-pass-rate-diff",
+  "how": "new"
+ },
+ {
+  "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+  "kind": "evergreen",
+  "surface": "20-task development split",
+  "type": "Dataset",
+  "quote": "over a 20-task development split",
+  "id": "20-task-development-split",
+  "how": "new"
+ },
+ {
+  "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+  "kind": "evergreen",
+  "surface": "naive gate",
+  "type": "Method",
+  "quote": "while the naive gate committed regressions 48% of the time at the smallest delta",
+  "id": "naive-gate",
+  "how": "new"
+ },
+ {
+  "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+  "kind": "evergreen",
+  "surface": "constructed benchmark",
+  "type": "Dataset",
+  "quote": "On the constructed benchmark, no harmful artifact was committed at any effect size",
+  "id": "constructed-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+  "kind": "evergreen",
+  "surface": "lifecycle re-audit",
+  "type": "Method",
+  "quote": "On the drift arm, the lifecycle re-audit revoked 54 to 99% of committed artifacts",
+  "id": "lifecycle-re-audit",
+  "how": "new"
+ },
+ {
+  "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+  "kind": "evergreen",
+  "surface": "drift arm",
+  "type": "Dataset",
+  "quote": "On the drift arm, the lifecycle re-audit revoked 54 to 99% of committed artifacts",
+  "id": "drift-arm",
+  "how": "new"
  },
  {
   "note": "evidence-saturation-not-verbal-agreement-ends-a-multi-agent-debate",
@@ -77067,6 +77139,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+  "kind": "source-note",
+  "surface": "GateAdapt",
+  "type": "Method",
+  "quote": "GateAdapt is an evidence-gated admission pipeline for self-modifying agent harnesses.",
+  "id": "gateadapt",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+  "kind": "source-note",
+  "surface": "AutoHarness",
+  "type": "Tool",
+  "quote": "The AutoHarness gate decides keep-or-reject on a single-shot pass-rate diff over a 20-task development split drawn from AppWorld with a unit-test pass rate as tiebreak",
+  "id": "autoharness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+  "kind": "source-note",
+  "surface": "AppWorld",
+  "type": "Dataset",
+  "quote": "a 20-task development split drawn from AppWorld",
+  "id": "appworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+  "kind": "source-note",
+  "surface": "planted benchmark",
+  "type": "Dataset",
+  "quote": "On the planted benchmark (7 classes, 4 effect sizes, 5 gate conditions, 100 replicates)",
+  "id": "planted-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+  "kind": "source-note",
+  "surface": "naive gate",
+  "type": "Concept",
+  "quote": "while the naive gate committed them 48% of the time at the smallest delta",
+  "id": "naive-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+  "kind": "source-note",
+  "surface": "mutation artifact",
+  "type": "Concept",
+  "quote": "Each proposed harness edit is a typed mutation artifact with a deterministic scope predicate.",
+  "id": "mutation-artifact",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+  "kind": "source-note",
+  "surface": "pass-rate diff",
+  "type": "Metric",
+  "quote": "decides keep-or-reject on a single-shot pass-rate diff",
+  "id": "pass-rate-diff",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+  "kind": "source-note",
+  "surface": "unit-test pass rate",
+  "type": "Metric",
+  "quote": "with a unit-test pass rate as tiebreak",
+  "id": "unit-test-pass-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+  "kind": "source-note",
+  "surface": "alpha-investing multiplicity budget",
+  "type": "Concept",
+  "quote": "spends a shared alpha-investing multiplicity budget on region-targeted synthesis",
+  "id": "alpha-investing-multiplicity-budget",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+  "kind": "source-note",
+  "surface": "lifecycle checks",
+  "type": "Concept",
+  "quote": "keeps committed artifacts under lifecycle checks that can revoke them",
+  "id": "lifecycle-checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gateadapt-measurement-gated-admission-for-self-modifying-agent-harnesses",
+  "kind": "source-note",
+  "surface": "frozen audit deck",
+  "type": "Concept",
+  "quote": "resolves a scope-corrected +0.115 on a frozen audit deck where measurement had enough power",
+  "id": "frozen-audit-deck",
+  "how": "new"
+ },
+ {
   "note": "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
   "kind": "source-note",
   "surface": "GAUGE",
@@ -86019,7 +86190,7 @@
   "type": "Paper",
   "quote": "The OneUptime post argues that a single baseline run cannot decide whether a scheduled eval dropping from 90% to 87% passing is a regression or ordinary variation",
   "id": "oneuptime-post",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
@@ -86037,7 +86208,7 @@
   "type": "Method",
   "quote": "Response replay manufactures stability; LangSmith reruns both the target and evaluators while its test cache can reuse identical API results",
   "id": "response-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
@@ -86055,7 +86226,7 @@
   "type": "Metric",
   "quote": "The alert threshold is the min of a lower-tail percentile and a practical-drop floor",
   "id": "lower-tail-percentile",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
@@ -86082,7 +86253,7 @@
   "type": "Concept",
   "quote": "Calibrate once, then replay frozen thresholds on held-out runs",
   "id": "held-out-runs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
@@ -86091,7 +86262,7 @@
   "type": "Method",
   "quote": "missing scheduled runs interrupt the consecutive-run rule and trigger a separate freshness signal",
   "id": "consecutive-run-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
@@ -86100,7 +86271,7 @@
   "type": "Metric",
   "quote": "reporting false alerts and detection delay from the replay rather than trusting the calibration tail's implied rate",
   "id": "detection-delay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",
@@ -86109,7 +86280,7 @@
   "type": "Metric",
   "quote": "reporting false alerts and detection delay from the replay rather than trusting the calibration tail's implied rate",
   "id": "false-alerts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-set-llm-drift-alert-thresholds-from-repeated-baseline-evaluations",

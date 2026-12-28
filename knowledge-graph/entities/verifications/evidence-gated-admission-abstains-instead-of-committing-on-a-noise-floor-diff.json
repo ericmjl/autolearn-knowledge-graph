@@ -1,0 +1,46 @@
+{
+ "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1012,
+ "completion_tokens": 733,
+ "reasoning_tokens": 564,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.4,
+ "completion_tokens_all": 733,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AutoHarness",
+   "relation": "uses",
+   "target": "single-shot pass-rate diff",
+   "verdict": "supported",
+   "reason": "AutoHarness rule decides keep-or-reject on the single-shot pass-rate diff."
+  },
+  {
+   "id": 1,
+   "source": "AutoHarness",
+   "relation": "evaluated_on",
+   "target": "20-task development split",
+   "verdict": "co_mention",
+   "reason": "Split is mentioned as the basis for the decision, not as an evaluation target."
+  },
+  {
+   "id": 2,
+   "source": "naive gate",
+   "relation": "evaluated_on",
+   "target": "constructed benchmark",
+   "verdict": "supported",
+   "reason": "Naive gate performance is reported on the constructed benchmark."
+  },
+  {
+   "id": 3,
+   "source": "lifecycle re-audit",
+   "relation": "evaluated_on",
+   "target": "drift arm",
+   "verdict": "supported",
+   "reason": "Lifecycle re-audit results are reported on the drift arm."
+  }
+ ]
+}

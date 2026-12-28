@@ -1,0 +1,102 @@
+{
+ "note": "evidence-gated-admission-abstains-instead-of-committing-on-a-noise-floor-diff",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e17486a8e39e1416",
+ "extracted_at": "2026-12-28T09:11:54-05:00",
+ "prompt_tokens": 1642,
+ "completion_tokens": 4989,
+ "reasoning_tokens": 4299,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 293.3,
+ "completion_tokens_all": 16989,
+ "entities": [
+  {
+   "name": "Evidence-gated admission",
+   "type": "Concept",
+   "quote": "Evidence-gated admission abstains instead of committing on a noise-floor diff"
+  },
+  {
+   "name": "AutoHarness",
+   "type": "Method",
+   "quote": "the AutoHarness rule decides keep-or-reject on a single-shot pass-rate diff over a 20-task development split"
+  },
+  {
+   "name": "single-shot pass-rate diff",
+   "type": "Metric",
+   "quote": "on a single-shot pass-rate diff over a 20-task development split"
+  },
+  {
+   "name": "20-task development split",
+   "type": "Dataset",
+   "quote": "over a 20-task development split"
+  },
+  {
+   "name": "naive gate",
+   "type": "Method",
+   "quote": "while the naive gate committed regressions 48% of the time at the smallest delta"
+  },
+  {
+   "name": "constructed benchmark",
+   "type": "Dataset",
+   "quote": "On the constructed benchmark, no harmful artifact was committed at any effect size"
+  },
+  {
+   "name": "lifecycle re-audit",
+   "type": "Method",
+   "quote": "On the drift arm, the lifecycle re-audit revoked 54 to 99% of committed artifacts"
+  },
+  {
+   "name": "drift arm",
+   "type": "Dataset",
+   "quote": "On the drift arm, the lifecycle re-audit revoked 54 to 99% of committed artifacts"
+  }
+ ],
+ "relations": [
+  {
+   "source": "naive gate",
+   "relation": "evaluated_on",
+   "target": "constructed benchmark",
+   "quote": "On the constructed benchmark, no harmful artifact was committed at any effect size, while the naive gate committed regressions 48% of the time at the smallest delta",
+   "verifier": "supported",
+   "verifier_reason": "Naive gate performance is reported on the constructed benchmark."
+  },
+  {
+   "source": "lifecycle re-audit",
+   "relation": "evaluated_on",
+   "target": "drift arm",
+   "quote": "On the drift arm, the lifecycle re-audit revoked 54 to 99% of committed artifacts whose true effect inverted",
+   "verifier": "supported",
+   "verifier_reason": "Lifecycle re-audit results are reported on the drift arm."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AutoHarness",
+   "relation": "uses",
+   "target": "single-shot pass-rate diff",
+   "quote": "the AutoHarness rule decides keep-or-reject on a single-shot pass-rate diff over a 20-task development split",
+   "verifier": "supported",
+   "verifier_reason": "AutoHarness rule decides keep-or-reject on the single-shot pass-rate diff.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "AutoHarness",
+   "relation": "evaluated_on",
+   "target": "20-task development split",
+   "quote": "the AutoHarness rule decides keep-or-reject on a single-shot pass-rate diff over a 20-task development split",
+   "verifier": "co_mention",
+   "verifier_reason": "Split is mentioned as the basis for the decision, not as an evaluation target."
+  }
+ ]
+}
