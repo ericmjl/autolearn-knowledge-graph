@@ -4623,7 +4623,7 @@
   "type": "Concept",
   "quote": "A static catalog behind a policy gate ages out the moment servers appear on their own.",
   "id": "static-catalog",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
@@ -4641,7 +4641,7 @@
   "type": "Concept",
   "quote": "Vetting is tracked as a structured field (unreviewed, approved, conditionally-approved, rejected) with reviewer and conditions",
   "id": "vetting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
@@ -4659,7 +4659,7 @@
   "type": "Method",
   "quote": "the gateway picks up the change on the next policy refresh and the server goes unreachable for the agent",
   "id": "policy-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
@@ -4677,7 +4677,7 @@
   "type": "Concept",
   "quote": "A static catalog behind a policy gate ages out the moment servers appear on their own.",
   "id": "policy-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
@@ -4686,7 +4686,7 @@
   "type": "Concept",
   "quote": "adding federation or team-scoped registries only when the single catalog becomes a real bottleneck",
   "id": "federation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-regression-gate-blocks-an-llm-change-only-when-the-paired-drop-clears-a-bootstrap-bound",
@@ -28618,6 +28618,105 @@
   "quote": "The discipline in the flaky-substrate note is that quarantine and attribution precede the loop",
   "id": "attribution",
   "how": "alias"
+ },
+ {
+  "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+  "kind": "evergreen",
+  "surface": "flake quarantine",
+  "type": "Concept",
+  "quote": "turns flake quarantine from a mute button into a gate",
+  "id": "flake-quarantine",
+  "how": "new"
+ },
+ {
+  "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+  "kind": "evergreen",
+  "surface": "enforcement layer",
+  "type": "Concept",
+  "quote": "That is the enforcement layer on top of the flake-budget discipline",
+  "id": "enforcement-layer",
+  "how": "alias"
+ },
+ {
+  "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+  "kind": "evergreen",
+  "surface": "flake-budget discipline",
+  "type": "Concept",
+  "quote": "the flake-budget discipline in the flake-budgets evergreen",
+  "id": "flake-budget-discipline",
+  "how": "new"
+ },
+ {
+  "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+  "kind": "evergreen",
+  "surface": "pass rates",
+  "type": "Metric",
+  "quote": "which gates merges on pass rates with margin",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+  "kind": "evergreen",
+  "surface": "soak",
+  "type": "Concept",
+  "quote": "routes unstable cases to a soak instead of a single roll",
+  "id": "soak",
+  "how": "new"
+ },
+ {
+  "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+  "kind": "evergreen",
+  "surface": "expiry manifest",
+  "type": "Concept",
+  "quote": "The expiry manifest adds the count ratchet on top",
+  "id": "expiry-manifest",
+  "how": "new"
+ },
+ {
+  "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+  "kind": "evergreen",
+  "surface": "count ratchet",
+  "type": "Concept",
+  "quote": "The expiry manifest adds the count ratchet on top",
+  "id": "count-ratchet",
+  "how": "new"
+ },
+ {
+  "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+  "kind": "evergreen",
+  "surface": "quarantine count",
+  "type": "Metric",
+  "quote": "a quarantine count no higher than the recorded baseline",
+  "id": "quarantine-count",
+  "how": "new"
+ },
+ {
+  "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+  "kind": "evergreen",
+  "surface": "mute button",
+  "type": "Concept",
+  "quote": "turns flake quarantine from a mute button into a gate",
+  "id": "mute-button",
+  "how": "new"
+ },
+ {
+  "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+  "kind": "evergreen",
+  "surface": "CI",
+  "type": "Tool",
+  "quote": "into a gate that fails CI when an entry outlives its deadline",
+  "id": "ci",
+  "how": "alias"
+ },
+ {
+  "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+  "kind": "evergreen",
+  "surface": "quarantine creep",
+  "type": "Concept",
+  "quote": "Quarantine creep, permanent renewal, a non-blocking job nobody reads, and the single-red quarantine are the failure modes.",
+  "id": "quarantine-creep",
+  "how": "new"
  },
  {
   "note": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
@@ -75582,6 +75681,42 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
+  "kind": "source-note",
+  "surface": "Quarantine",
+  "type": "Method",
+  "quote": "automatic retries buy silence, while quarantine buys a name, an owner, and a deadline",
+  "id": "quarantine",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
+  "kind": "source-note",
+  "surface": "Automatic retries",
+  "type": "Method",
+  "quote": "automatic retries buy silence, while quarantine buys a name, an owner, and a deadline",
+  "id": "automatic-retries",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
+  "kind": "source-note",
+  "surface": "Expiry",
+  "type": "Concept",
+  "quote": "Expiry is the enforcement mechanism and must stay short.",
+  "id": "expiry",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
+  "kind": "source-note",
+  "surface": "Quarantine list",
+  "type": "Concept",
+  "quote": "A quarantine list editable outside code review is a mute button; entries carry test ID, owner, quarantine date, expiry date, and an optional reason.",
+  "id": "quarantine-list",
+  "how": "new"
+ },
+ {
   "note": "notes-on-forest-of-thought-scaling-test-time-compute-for-enhancing-llm-reasoning",
   "kind": "source-note",
   "surface": "Forest-of-Thought",
@@ -98052,7 +98187,7 @@
   "type": "Concept",
   "quote": "informal discovery (ad-hoc Slack links, GitHub repo READMEs, hard-coded URLs) silently connects agents to outdated, unvetted, or malicious endpoints.",
   "id": "informal-discovery",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
@@ -98061,7 +98196,7 @@
   "type": "Concept",
   "quote": "The registry must enforce semantic versioning.",
   "id": "semantic-versioning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
@@ -98070,7 +98205,7 @@
   "type": "Tool",
   "quote": "The value comes from a registry-aware gateway that refuses to route to unregistered servers, rejects deprecated versions, blocks failed-signature servers, and picks up registry-state changes on the next policy refresh without touching agent configuration; long refresh intervals leave a suspended server reachable for minutes or hours.",
   "id": "registry-aware-gateway",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
@@ -98079,7 +98214,7 @@
   "type": "Concept",
   "quote": "Immutable version pinning is needed for meaningful audit logs.",
   "id": "immutable-version-pinning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
@@ -98106,7 +98241,7 @@
   "type": "Concept",
   "quote": "public registries are useful as discovery but unsuitable as the sole trust anchor.",
   "id": "public-registries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
@@ -98115,7 +98250,7 @@
   "type": "Concept",
   "quote": "A registry exposes three discovery layers.",
   "id": "three-discovery-layers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
@@ -98124,7 +98259,7 @@
   "type": "Concept",
   "quote": "Re-review should be triggered by new major versions and at least annual cadence.",
   "id": "re-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",

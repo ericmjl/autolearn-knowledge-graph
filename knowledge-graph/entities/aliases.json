@@ -65979,6 +65979,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "flake-quarantine": {
+   "name": "flake quarantine",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flake-budget-discipline": {
+   "name": "flake-budget discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "soak": {
+   "name": "soak",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expiry-manifest": {
+   "name": "expiry manifest",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "count-ratchet": {
+   "name": "count ratchet",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarantine-count": {
+   "name": "quarantine count",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mute-button": {
+   "name": "mute button",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarantine-creep": {
+   "name": "quarantine creep",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automatic-retries": {
+   "name": "Automatic retries",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expiry": {
+   "name": "Expiry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarantine-list": {
+   "name": "Quarantine list",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -102314,6 +102380,56 @@
    "string": 0.857,
    "cosine": 0.78,
    "note": "notes-on-mcp-server-registry-discovery-versioning-trust",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flake quarantine",
+   "b": "quarantine",
+   "b_id": "quarantine",
+   "string": 0.769,
+   "cosine": 0.868,
+   "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "count ratchet",
+   "b": "Trust Ratchet",
+   "b_id": "trust-ratchet",
+   "string": 0.769,
+   "cosine": 0.826,
+   "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "quarantine creep",
+   "b": "quarantine rule",
+   "b_id": "quarantine-rule",
+   "string": 0.839,
+   "cosine": 0.768,
+   "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Automatic retries",
+   "b": "automatic trigger",
+   "b_id": "automatic-trigger",
+   "string": 0.848,
+   "cosine": 0.738,
+   "note": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Quarantine list",
+   "b": "quarantined tests",
+   "b_id": "quarantined-tests",
+   "string": 0.839,
+   "cosine": 0.833,
+   "note": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

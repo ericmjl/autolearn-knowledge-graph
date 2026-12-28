@@ -1,0 +1,147 @@
+{
+ "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b65f3eeb15dd8ffa",
+ "extracted_at": "2026-12-28T07:12:35-05:00",
+ "prompt_tokens": 1472,
+ "completion_tokens": 7319,
+ "reasoning_tokens": 6377,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 258.2,
+ "completion_tokens_all": 19319,
+ "entities": [
+  {
+   "name": "flake quarantine",
+   "type": "Concept",
+   "quote": "turns flake quarantine from a mute button into a gate"
+  },
+  {
+   "name": "enforcement layer",
+   "type": "Concept",
+   "quote": "That is the enforcement layer on top of the flake-budget discipline"
+  },
+  {
+   "name": "flake-budget discipline",
+   "type": "Concept",
+   "quote": "the flake-budget discipline in the flake-budgets evergreen"
+  },
+  {
+   "name": "pass rates",
+   "type": "Metric",
+   "quote": "which gates merges on pass rates with margin"
+  },
+  {
+   "name": "soak",
+   "type": "Concept",
+   "quote": "routes unstable cases to a soak instead of a single roll"
+  },
+  {
+   "name": "expiry manifest",
+   "type": "Concept",
+   "quote": "The expiry manifest adds the count ratchet on top"
+  },
+  {
+   "name": "count ratchet",
+   "type": "Concept",
+   "quote": "The expiry manifest adds the count ratchet on top"
+  },
+  {
+   "name": "quarantine count",
+   "type": "Metric",
+   "quote": "a quarantine count no higher than the recorded baseline"
+  },
+  {
+   "name": "mute button",
+   "type": "Concept",
+   "quote": "turns flake quarantine from a mute button into a gate"
+  },
+  {
+   "name": "CI",
+   "type": "Tool",
+   "quote": "into a gate that fails CI when an entry outlives its deadline"
+  },
+  {
+   "name": "quarantine creep",
+   "type": "Concept",
+   "quote": "Quarantine creep, permanent renewal, a non-blocking job nobody reads, and the single-red quarantine are the failure modes."
+  }
+ ],
+ "relations": [
+  {
+   "source": "enforcement layer",
+   "relation": "depends_on",
+   "target": "flake-budget discipline",
+   "quote": "That is the enforcement layer on top of the flake-budget discipline",
+   "verifier": "supported",
+   "verifier_reason": "Enforcement layer is explicitly on top of flake-budget discipline."
+  },
+  {
+   "source": "flake-budget discipline",
+   "relation": "uses",
+   "target": "soak",
+   "quote": "the flake-budget discipline in the flake-budgets evergreen, which gates merges on pass rates with margin and routes unstable cases to a soak instead of a single roll",
+   "verifier": "supported",
+   "verifier_reason": "Discipline routes unstable cases to a soak.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "expiry manifest",
+   "relation": "uses",
+   "target": "count ratchet",
+   "quote": "The expiry manifest adds the count ratchet on top",
+   "verifier": "supported",
+   "verifier_reason": "Expiry manifest adds the count ratchet on top.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "flake quarantine",
+   "relation": "contrasts_with",
+   "target": "mute button",
+   "quote": "turns flake quarantine from a mute button into a gate",
+   "verifier": "supported",
+   "verifier_reason": "Flake quarantine is contrasted with a mute button."
+  },
+  {
+   "source": "flake quarantine",
+   "relation": "uses",
+   "target": "CI",
+   "quote": "turns flake quarantine from a mute button into a gate that fails CI when an entry outlives its deadline",
+   "verifier": "supported",
+   "verifier_reason": "Flake quarantine gate fails CI when deadline is exceeded.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "flake-budget discipline",
+   "relation": "uses",
+   "target": "pass rates",
+   "quote": "the flake-budget discipline in the flake-budgets evergreen, which gates merges on pass rates with margin",
+   "verifier": "supported",
+   "verifier_reason": "Discipline gates merges on pass rates with margin.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "expiry manifest",
+   "relation": "measured_by",
+   "target": "quarantine count",
+   "quote": "The expiry manifest adds the count ratchet on top: a merge requires all non-quarantined tests green, a valid manifest, and a quarantine count no higher than the recorded baseline",
+   "verifier": "co_mention",
+   "verifier_reason": "Quarantine count is a merge requirement, not a measure of the manifest."
+  }
+ ]
+}

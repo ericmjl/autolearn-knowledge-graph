@@ -1,0 +1,70 @@
+{
+ "note": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1117,
+ "completion_tokens": 1784,
+ "reasoning_tokens": 1517,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.0,
+ "completion_tokens_all": 1784,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "enforcement layer",
+   "relation": "depends_on",
+   "target": "flake-budget discipline",
+   "verdict": "supported",
+   "reason": "Enforcement layer is explicitly on top of flake-budget discipline."
+  },
+  {
+   "id": 1,
+   "source": "flake-budget discipline",
+   "relation": "uses",
+   "target": "pass rates",
+   "verdict": "supported",
+   "reason": "Discipline gates merges on pass rates with margin."
+  },
+  {
+   "id": 2,
+   "source": "flake-budget discipline",
+   "relation": "uses",
+   "target": "soak",
+   "verdict": "supported",
+   "reason": "Discipline routes unstable cases to a soak."
+  },
+  {
+   "id": 3,
+   "source": "expiry manifest",
+   "relation": "uses",
+   "target": "count ratchet",
+   "verdict": "supported",
+   "reason": "Expiry manifest adds the count ratchet on top."
+  },
+  {
+   "id": 4,
+   "source": "expiry manifest",
+   "relation": "measured_by",
+   "target": "quarantine count",
+   "verdict": "co_mention",
+   "reason": "Quarantine count is a merge requirement, not a measure of the manifest."
+  },
+  {
+   "id": 5,
+   "source": "flake quarantine",
+   "relation": "contrasts_with",
+   "target": "mute button",
+   "verdict": "supported",
+   "reason": "Flake quarantine is contrasted with a mute button."
+  },
+  {
+   "id": 6,
+   "source": "flake quarantine",
+   "relation": "uses",
+   "target": "CI",
+   "verdict": "supported",
+   "reason": "Flake quarantine gate fails CI when deadline is exceeded."
+  }
+ ]
+}

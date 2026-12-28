@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 952,
+ "completion_tokens": 565,
+ "reasoning_tokens": 435,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.0,
+ "completion_tokens_all": 565,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Quarantine",
+   "relation": "contrasts_with",
+   "target": "Automatic retries",
+   "verdict": "supported",
+   "reason": "Quote sets automatic retries against quarantine with \"while\"."
+  },
+  {
+   "id": 1,
+   "source": "Quarantine",
+   "relation": "depends_on",
+   "target": "Expiry",
+   "verdict": "supported",
+   "reason": "Expiry dates bound the quarantine; overdue entries trigger failure."
+  },
+  {
+   "id": 2,
+   "source": "Quarantine list",
+   "relation": "uses",
+   "target": "Expiry",
+   "verdict": "co_mention",
+   "reason": "Entries carry expiry date as a field; not actively used."
+  }
+ ]
+}
