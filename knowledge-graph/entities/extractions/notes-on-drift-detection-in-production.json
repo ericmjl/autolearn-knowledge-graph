@@ -1,0 +1,187 @@
+{
+ "note": "notes-on-drift-detection-in-production",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f682860b9d66ef66",
+ "extracted_at": "2026-12-28T05:08:41-05:00",
+ "prompt_tokens": 1588,
+ "completion_tokens": 5784,
+ "reasoning_tokens": 4532,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 111.5,
+ "completion_tokens_all": 5784,
+ "entities": [
+  {
+   "name": "input drift",
+   "type": "Concept",
+   "quote": "Input drift: expand the eval set with recent samples."
+  },
+  {
+   "name": "model drift",
+   "type": "Concept",
+   "quote": "Model drift: pin to a known-good version."
+  },
+  {
+   "name": "context drift",
+   "type": "Concept",
+   "quote": "Context drift: refresh the retrieval index."
+  },
+  {
+   "name": "performance drift",
+   "type": "Concept",
+   "quote": "Performance drift: reduce context size."
+  },
+  {
+   "name": "cost drift",
+   "type": "Concept",
+   "quote": "Cost drift: quarterly prompt audit."
+  },
+  {
+   "name": "rolling eval samples",
+   "type": "Method",
+   "quote": "Rolling eval samples (50-200 production interactions daily scored by an LLM-as-judge)"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "Rolling eval samples (50-200 production interactions daily scored by an LLM-as-judge)"
+  },
+  {
+   "name": "output-distribution monitoring",
+   "type": "Method",
+   "quote": "output-distribution monitoring (average length, refusal rate, format-conformance, top-N phrases; shifts beyond 2 standard deviations flag model drift)"
+  },
+  {
+   "name": "pinned-vs-current shadow comparison",
+   "type": "Method",
+   "quote": "pinned-vs-current shadow comparison (5-10% of traffic through both versions, diff scored daily)"
+  },
+  {
+   "name": "standard deviations",
+   "type": "Metric",
+   "quote": "shifts beyond 2 standard deviations flag model drift"
+  }
+ ],
+ "relations": [
+  {
+   "source": "rolling eval samples",
+   "relation": "uses",
+   "target": "LLM-as-judge",
+   "quote": "Rolling eval samples (50-200 production interactions daily scored by an LLM-as-judge)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says rolling eval samples are daily scored by an LLM-as-judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "drift",
+    "type": "Concept",
+    "quote": "A production-drift taxonomy: five flavors (input, model, context, performance, cost), each with a distinct cause, signal, and first response."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "input drift",
+    "relation": "part_of",
+    "target": "drift",
+    "quote": "Input drift: expand the eval set with recent samples."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "model drift",
+    "relation": "part_of",
+    "target": "drift",
+    "quote": "Model drift: pin to a known-good version."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "context drift",
+    "relation": "part_of",
+    "target": "drift",
+    "quote": "Context drift: refresh the retrieval index."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "performance drift",
+    "relation": "part_of",
+    "target": "drift",
+    "quote": "Performance drift: reduce context size."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "cost drift",
+    "relation": "part_of",
+    "target": "drift",
+    "quote": "Cost drift: quarterly prompt audit."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "drift",
+    "relation": "uses",
+    "target": "rolling eval samples",
+    "quote": "Rolling eval samples (50-200 production interactions daily scored by an LLM-as-judge), output-distribution monitoring (average length, refusal rate, format-conformance, top-N phrases; shifts beyond 2 standard deviations flag model drift), and pinned-vs-current shadow comparison (5-10% of traffic through both versions, diff scored daily)."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "drift",
+    "relation": "uses",
+    "target": "output-distribution monitoring",
+    "quote": "Rolling eval samples (50-200 production interactions daily scored by an LLM-as-judge), output-distribution monitoring (average length, refusal rate, format-conformance, top-N phrases; shifts beyond 2 standard deviations flag model drift), and pinned-vs-current shadow comparison (5-10% of traffic through both versions, diff scored daily)."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "drift",
+    "relation": "uses",
+    "target": "pinned-vs-current shadow comparison",
+    "quote": "Rolling eval samples (50-200 production interactions daily scored by an LLM-as-judge), output-distribution monitoring (average length, refusal rate, format-conformance, top-N phrases; shifts beyond 2 standard deviations flag model drift), and pinned-vs-current shadow comparison (5-10% of traffic through both versions, diff scored daily)."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "output-distribution monitoring",
+   "relation": "measured_by",
+   "target": "standard deviations",
+   "quote": "output-distribution monitoring (average length, refusal rate, format-conformance, top-N phrases; shifts beyond 2 standard deviations flag model drift)",
+   "verifier": "co_mention",
+   "verifier_reason": "Standard deviations are mentioned as a drift-flag threshold, not as the measurement basis."
+  }
+ ]
+}

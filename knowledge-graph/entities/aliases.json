@@ -6660,7 +6660,9 @@
   "standard-deviation": {
    "name": "Standard deviation",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "standard deviations"
+   ],
    "status": "auto"
   },
   "standard-rag": {
@@ -34006,7 +34008,9 @@
   "thumbs-downs": {
    "name": "thumbs-downs",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "thumbs-down"
+   ],
    "status": "auto"
   },
   "frozen-eval": {
@@ -65837,6 +65841,66 @@
   "append-only-logging": {
    "name": "append-only logging",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "performance-drift": {
+   "name": "performance drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-drift": {
+   "name": "cost drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rolling-eval-samples": {
+   "name": "rolling eval samples",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-distribution-monitoring": {
+   "name": "output-distribution monitoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pinned-vs-current-shadow-comparison": {
+   "name": "pinned-vs-current shadow comparison",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-distribution-stats": {
+   "name": "output-distribution stats",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "golden-set-re-anchor": {
+   "name": "golden-set re-anchor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-provider-update": {
+   "name": "silent provider update",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-eval-suite": {
+   "name": "static eval suite",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-task-call-counts": {
+   "name": "per-task call counts",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -102034,6 +102098,56 @@
    "string": 0.811,
    "cosine": 0.811,
    "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "performance drift",
+   "b": "Performance Drift in Agent Systems",
+   "b_id": "performance-drift-in-agent-systems",
+   "string": 0.919,
+   "cosine": 0.849,
+   "note": "notes-on-drift-detection-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cost drift",
+   "b": "content drift",
+   "b_id": "content-drift",
+   "string": 0.783,
+   "cosine": 0.81,
+   "note": "notes-on-drift-detection-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "output-distribution stats",
+   "b": "output-distribution monitoring",
+   "b_id": "output-distribution-monitoring",
+   "string": 0.778,
+   "cosine": 0.893,
+   "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "silent provider update",
+   "b": "Silent provider drift",
+   "b_id": "silent-provider-drift",
+   "string": 0.837,
+   "cosine": 0.821,
+   "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "static eval suite",
+   "b": "stochastic eval suite",
+   "b_id": "stochastic-eval-suite",
+   "string": 0.895,
+   "cosine": 0.831,
+   "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

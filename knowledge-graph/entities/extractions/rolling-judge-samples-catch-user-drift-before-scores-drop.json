@@ -1,0 +1,137 @@
+{
+ "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ddd564cffaef803b",
+ "extracted_at": "2026-12-28T05:08:10-05:00",
+ "prompt_tokens": 1352,
+ "completion_tokens": 4216,
+ "reasoning_tokens": 3270,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 81.0,
+ "completion_tokens_all": 4216,
+ "entities": [
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "scored by an LLM judge"
+  },
+  {
+   "name": "rolling eval samples",
+   "type": "Method",
+   "quote": "rolling eval samples of 50-200 production interactions scored by an LLM judge"
+  },
+  {
+   "name": "output-distribution stats",
+   "type": "Concept",
+   "quote": "output-distribution stats (average length, refusal rate, format-conformance, top-N phrases) that shift beyond two standard deviations"
+  },
+  {
+   "name": "pinned-vs-current shadow comparison",
+   "type": "Method",
+   "quote": "a pinned-vs-current shadow comparison of 5-10% of traffic"
+  },
+  {
+   "name": "golden-set re-anchor",
+   "type": "Concept",
+   "quote": "the golden-set re-anchor still follows"
+  },
+  {
+   "name": "user drift",
+   "type": "Concept",
+   "quote": "user drift, not system drift, ages the eval set"
+  },
+  {
+   "name": "system drift",
+   "type": "Concept",
+   "quote": "user drift, not system drift, ages the eval set"
+  },
+  {
+   "name": "silent provider update",
+   "type": "Concept",
+   "quote": "The silent provider update is the motivating case"
+  },
+  {
+   "name": "static eval suite",
+   "type": "Concept",
+   "quote": "a static eval suite still scored 91%"
+  },
+  {
+   "name": "thumbs-down",
+   "type": "Metric",
+   "quote": "thumbs-down creep from 4% to 11% over eight months"
+  },
+  {
+   "name": "cost drift",
+   "type": "Concept",
+   "quote": "Cost drift hides inside agentic workflows"
+  },
+  {
+   "name": "per-task call counts",
+   "type": "Metric",
+   "quote": "per-task call counts, not per-call cost"
+  }
+ ],
+ "relations": [
+  {
+   "source": "silent provider update",
+   "relation": "measured_by",
+   "target": "thumbs-down",
+   "quote": "The silent provider update is the motivating case: thumbs-down creep from 4% to 11% over eight months while a static eval suite still scored 91%",
+   "verifier": "supported",
+   "verifier_reason": "Thumbs-down creep from 4% to 11% is the signal for the silent provider update."
+  },
+  {
+   "source": "silent provider update",
+   "relation": "contrasts_with",
+   "target": "static eval suite",
+   "quote": "The silent provider update is the motivating case: thumbs-down creep from 4% to 11% over eight months while a static eval suite still scored 91%",
+   "verifier": "supported",
+   "verifier_reason": "“while a static eval suite still scored 91%” sets the update against the suite."
+  },
+  {
+   "source": "user drift",
+   "relation": "contrasts_with",
+   "target": "system drift",
+   "quote": "user drift, not system drift, ages the eval set",
+   "verifier": "supported",
+   "verifier_reason": "“user drift, not system drift” explicitly contrasts the two."
+  },
+  {
+   "source": "golden-set re-anchor",
+   "relation": "depends_on",
+   "target": "user drift",
+   "quote": "the golden-set re-anchor still follows, since the benchmark ages away from the live traffic (see: user drift, not system drift, ages the eval set)",
+   "verifier": "supported",
+   "verifier_reason": "Re-anchor follows because benchmark ages away from live traffic, citing user drift."
+  },
+  {
+   "source": "cost drift",
+   "relation": "measured_by",
+   "target": "per-task call counts",
+   "quote": "Cost drift hides inside agentic workflows, so per-task call counts, not per-call cost, catch the five-to-eight-loop growth.",
+   "verifier": "supported",
+   "verifier_reason": "Per-task call counts catch cost drift, not per-call cost."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "rolling eval samples",
+   "relation": "uses",
+   "target": "LLM judge",
+   "quote": "rolling eval samples of 50-200 production interactions scored by an LLM judge",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says samples are scored by an LLM judge, not that they use it."
+  }
+ ]
+}

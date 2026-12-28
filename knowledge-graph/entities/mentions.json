@@ -10662,7 +10662,7 @@
   "type": "Paper",
   "quote": "In the Fullmakt source, each entry carries the acting principal and the human it acted for, the tool, method and upstream host, a canonical SHA-256 hash of the arguments, the credential references and the approval envelope, and the upstream status, latency and any error.",
   "id": "fullmakt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
@@ -10671,7 +10671,7 @@
   "type": "Concept",
   "quote": "An agent audit log must record the authority behind a call",
   "id": "audit-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
@@ -10680,7 +10680,7 @@
   "type": "Concept",
   "quote": "An agent audit log must record the authority behind a call",
   "id": "authority",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
@@ -10689,7 +10689,7 @@
   "type": "Concept",
   "quote": "A chain without the authority record proves integrity of bytes, not of authorization",
   "id": "authority-record",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
@@ -10707,7 +10707,7 @@
   "type": "Concept",
   "quote": "Place the audit write at the one choke point every call passes",
   "id": "choke-point",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
@@ -10716,7 +10716,7 @@
   "type": "Method",
   "quote": "fall back to synchronous writes when the buffer fills",
   "id": "synchronous-writes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
@@ -10734,7 +10734,7 @@
   "type": "Tool",
   "quote": "The Fullmakt broker itself is append-only by application convention",
   "id": "fullmakt-broker",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
@@ -10743,7 +10743,7 @@
   "type": "Concept",
   "quote": "side-door calls that skip the gateway",
   "id": "side-door-calls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
@@ -10752,7 +10752,7 @@
   "type": "Concept",
   "quote": "tamper-evidence comes from restricted database roles plus an export",
   "id": "tamper-evidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
@@ -10761,7 +10761,7 @@
   "type": "Concept",
   "quote": "Place the audit write at the one choke point every call passes",
   "id": "audit-write",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-audit-log-must-record-authority-and-survive-side-door-gaps",
@@ -10770,7 +10770,7 @@
   "type": "Concept",
   "quote": "plus a side-channel report of brokered versus self-reported calls",
   "id": "side-channel-report",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agent-s-audit-chain-must-be-append-only-hash-chained-and-agent-unreachable",
@@ -51612,7 +51612,7 @@
   "type": "Paper",
   "quote": "Notes on: AI Agent Audit Log Integrity: Is Append-Only Enough? — Fullmakt",
   "id": "ai-agent-audit-log-integrity-is-append-only-enough",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
@@ -51621,7 +51621,7 @@
   "type": "Concept",
   "quote": "The Fullmakt article asks whether append-only logging is enough for AI agent audit trails.",
   "id": "append-only-logging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-audit-log-integrity-is-append-only-enough-fullmakt",
@@ -71601,6 +71601,96 @@
   "type": "Concept",
   "quote": "cannot be caught by any single metric",
   "id": "single-metric",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-in-production",
+  "kind": "source-note",
+  "surface": "input drift",
+  "type": "Concept",
+  "quote": "Input drift: expand the eval set with recent samples.",
+  "id": "input-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-in-production",
+  "kind": "source-note",
+  "surface": "model drift",
+  "type": "Concept",
+  "quote": "Model drift: pin to a known-good version.",
+  "id": "model-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-in-production",
+  "kind": "source-note",
+  "surface": "context drift",
+  "type": "Concept",
+  "quote": "Context drift: refresh the retrieval index.",
+  "id": "context-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-in-production",
+  "kind": "source-note",
+  "surface": "performance drift",
+  "type": "Concept",
+  "quote": "Performance drift: reduce context size.",
+  "id": "performance-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-in-production",
+  "kind": "source-note",
+  "surface": "cost drift",
+  "type": "Concept",
+  "quote": "Cost drift: quarterly prompt audit.",
+  "id": "cost-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-in-production",
+  "kind": "source-note",
+  "surface": "rolling eval samples",
+  "type": "Method",
+  "quote": "Rolling eval samples (50-200 production interactions daily scored by an LLM-as-judge)",
+  "id": "rolling-eval-samples",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-in-production",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "Rolling eval samples (50-200 production interactions daily scored by an LLM-as-judge)",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-in-production",
+  "kind": "source-note",
+  "surface": "output-distribution monitoring",
+  "type": "Method",
+  "quote": "output-distribution monitoring (average length, refusal rate, format-conformance, top-N phrases; shifts beyond 2 standard deviations flag model drift)",
+  "id": "output-distribution-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-in-production",
+  "kind": "source-note",
+  "surface": "pinned-vs-current shadow comparison",
+  "type": "Method",
+  "quote": "pinned-vs-current shadow comparison (5-10% of traffic through both versions, diff scored daily)",
+  "id": "pinned-vs-current-shadow-comparison",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-in-production",
+  "kind": "source-note",
+  "surface": "standard deviations",
+  "type": "Metric",
+  "quote": "shifts beyond 2 standard deviations flag model drift",
+  "id": "standard-deviation",
   "how": "alias"
  },
  {
@@ -148930,6 +149020,114 @@
   "quote": "role assignment needing periodic global information and a controller",
   "id": "controller",
   "how": "alias"
+ },
+ {
+  "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+  "kind": "evergreen",
+  "surface": "LLM judge",
+  "type": "Method",
+  "quote": "scored by an LLM judge",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+  "kind": "evergreen",
+  "surface": "rolling eval samples",
+  "type": "Method",
+  "quote": "rolling eval samples of 50-200 production interactions scored by an LLM judge",
+  "id": "rolling-eval-samples",
+  "how": "alias"
+ },
+ {
+  "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+  "kind": "evergreen",
+  "surface": "output-distribution stats",
+  "type": "Concept",
+  "quote": "output-distribution stats (average length, refusal rate, format-conformance, top-N phrases) that shift beyond two standard deviations",
+  "id": "output-distribution-stats",
+  "how": "new"
+ },
+ {
+  "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+  "kind": "evergreen",
+  "surface": "pinned-vs-current shadow comparison",
+  "type": "Method",
+  "quote": "a pinned-vs-current shadow comparison of 5-10% of traffic",
+  "id": "pinned-vs-current-shadow-comparison",
+  "how": "alias"
+ },
+ {
+  "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+  "kind": "evergreen",
+  "surface": "golden-set re-anchor",
+  "type": "Concept",
+  "quote": "the golden-set re-anchor still follows",
+  "id": "golden-set-re-anchor",
+  "how": "new"
+ },
+ {
+  "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+  "kind": "evergreen",
+  "surface": "user drift",
+  "type": "Concept",
+  "quote": "user drift, not system drift, ages the eval set",
+  "id": "user-drift",
+  "how": "alias"
+ },
+ {
+  "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+  "kind": "evergreen",
+  "surface": "system drift",
+  "type": "Concept",
+  "quote": "user drift, not system drift, ages the eval set",
+  "id": "system-drift",
+  "how": "alias"
+ },
+ {
+  "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+  "kind": "evergreen",
+  "surface": "silent provider update",
+  "type": "Concept",
+  "quote": "The silent provider update is the motivating case",
+  "id": "silent-provider-update",
+  "how": "new"
+ },
+ {
+  "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+  "kind": "evergreen",
+  "surface": "static eval suite",
+  "type": "Concept",
+  "quote": "a static eval suite still scored 91%",
+  "id": "static-eval-suite",
+  "how": "new"
+ },
+ {
+  "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+  "kind": "evergreen",
+  "surface": "thumbs-down",
+  "type": "Metric",
+  "quote": "thumbs-down creep from 4% to 11% over eight months",
+  "id": "thumbs-downs",
+  "how": "alias"
+ },
+ {
+  "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+  "kind": "evergreen",
+  "surface": "cost drift",
+  "type": "Concept",
+  "quote": "Cost drift hides inside agentic workflows",
+  "id": "cost-drift",
+  "how": "alias"
+ },
+ {
+  "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+  "kind": "evergreen",
+  "surface": "per-task call counts",
+  "type": "Metric",
+  "quote": "per-task call counts, not per-call cost",
+  "id": "per-task-call-counts",
+  "how": "new"
  },
  {
   "note": "rollout-model-diversity-beats-deeper-search-in-one-tree",

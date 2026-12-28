@@ -1,0 +1,62 @@
+{
+ "note": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1098,
+ "completion_tokens": 1632,
+ "reasoning_tokens": 1371,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.0,
+ "completion_tokens_all": 1632,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "rolling eval samples",
+   "relation": "uses",
+   "target": "LLM judge",
+   "verdict": "wrong_type",
+   "reason": "Quote says samples are scored by an LLM judge, not that they use it."
+  },
+  {
+   "id": 1,
+   "source": "silent provider update",
+   "relation": "measured_by",
+   "target": "thumbs-down",
+   "verdict": "supported",
+   "reason": "Thumbs-down creep from 4% to 11% is the signal for the silent provider update."
+  },
+  {
+   "id": 2,
+   "source": "silent provider update",
+   "relation": "contrasts_with",
+   "target": "static eval suite",
+   "verdict": "supported",
+   "reason": "“while a static eval suite still scored 91%” sets the update against the suite."
+  },
+  {
+   "id": 3,
+   "source": "user drift",
+   "relation": "contrasts_with",
+   "target": "system drift",
+   "verdict": "supported",
+   "reason": "“user drift, not system drift” explicitly contrasts the two."
+  },
+  {
+   "id": 4,
+   "source": "golden-set re-anchor",
+   "relation": "depends_on",
+   "target": "user drift",
+   "verdict": "supported",
+   "reason": "Re-anchor follows because benchmark ages away from live traffic, citing user drift."
+  },
+  {
+   "id": 5,
+   "source": "cost drift",
+   "relation": "measured_by",
+   "target": "per-task call counts",
+   "verdict": "supported",
+   "reason": "Per-task call counts catch cost drift, not per-call cost."
+  }
+ ]
+}
