@@ -3366,6 +3366,13 @@
   "publication": "Codersarts",
   "date": "2026-10-23"
  },
+ "mcp-server-registry-discovery-versioning-trust": {
+  "title": "MCP Server Registry: Discovery, Versioning, Trust",
+  "url": "https://mcp-beast.ai/blog/mcp-server-registry",
+  "authors": "Antoine van der Lee",
+  "publication": "MCP Beast",
+  "date": "2026-04-08"
+ },
  "measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026": {
   "title": "Measuring AI Agent ROI: 12 Metrics That Actually Matter in 2026",
   "url": "https://promethium.ai/guides/measuring-ai-agent-roi-12-metrics-2026/",
