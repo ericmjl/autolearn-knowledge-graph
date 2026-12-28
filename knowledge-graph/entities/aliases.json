@@ -30705,7 +30705,9 @@
   "read-tool": {
    "name": "read-tool",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Read tools"
+   ],
    "status": "auto"
   },
   "gemini": {
@@ -66510,6 +66512,90 @@
   "waxell-observe": {
    "name": "Waxell Observe",
    "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-contract": {
+   "name": "Evidence contract",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "freshness-windows": {
+   "name": "Freshness windows",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "optimistic-concurrency": {
+   "name": "Optimistic concurrency",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "current_version-check": {
+   "name": "current_version check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "source-to-index-lag": {
+   "name": "Source-to-index lag",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selective-refresh": {
+   "name": "Selective refresh",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggressive-caching": {
+   "name": "Aggressive caching",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-time-revalidation": {
+   "name": "Action-time revalidation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "freshness-aware-retrieval": {
+   "name": "Freshness-aware retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-tools": {
+   "name": "Action tools",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "read-time-context": {
+   "name": "Read-time context",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-time-evidence": {
+   "name": "Action-time evidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrieval-time": {
+   "name": "Retrieval time",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "permanent-authority": {
+   "name": "Permanent authority",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -103217,6 +103303,96 @@
    "string": 0.737,
    "cosine": 0.867,
    "note": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Evidence contract",
+   "b": "evidence tracing",
+   "b_id": "evidence-tracing",
+   "string": 0.788,
+   "cosine": 0.774,
+   "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Freshness windows",
+   "b": "freshness signal",
+   "b_id": "freshness-signal",
+   "string": 0.75,
+   "cosine": 0.822,
+   "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "current_version check",
+   "b": "version check",
+   "b_id": "version-check",
+   "string": 0.765,
+   "cosine": 0.877,
+   "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Selective refresh",
+   "b": "reactive refreshes",
+   "b_id": "reactive-refreshes",
+   "string": 0.848,
+   "cosine": 0.827,
+   "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Action-time revalidation",
+   "b": "One-time validation",
+   "b_id": "one-time-validation",
+   "string": 0.837,
+   "cosine": 0.676,
+   "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Action tools",
+   "b": "activeTools",
+   "b_id": "activetools",
+   "string": 0.762,
+   "cosine": 0.78,
+   "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Read-time context",
+   "b": "reader context",
+   "b_id": "reader-context",
+   "string": 0.839,
+   "cosine": 0.85,
+   "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Action-time evidence",
+   "b": "Action-time revalidation",
+   "b_id": "action-time-revalidation",
+   "string": 0.773,
+   "cosine": 0.793,
+   "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Retrieval time",
+   "b": "retrieval metrics",
+   "b_id": "retrieval-metrics",
+   "string": 0.8,
+   "cosine": 0.821,
+   "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

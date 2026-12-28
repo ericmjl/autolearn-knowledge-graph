@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1030,
+ "completion_tokens": 764,
+ "reasoning_tokens": 534,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.2,
+ "completion_tokens_all": 764,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Freshness-aware retrieval",
+   "relation": "proposed_by",
+   "target": "Microsoft",
+   "verdict": "supported",
+   "reason": "Quote attributes freshness-aware retrieval to Microsoft."
+  },
+  {
+   "id": 1,
+   "source": "Read tools",
+   "relation": "contrasts_with",
+   "target": "Action tools",
+   "verdict": "supported",
+   "reason": "Quote contrasts read tools and action tools with \"while\"."
+  },
+  {
+   "id": 2,
+   "source": "Read-time context",
+   "relation": "contrasts_with",
+   "target": "Action-time evidence",
+   "verdict": "supported",
+   "reason": "Quote says the guide separates the two concepts."
+  },
+  {
+   "id": 3,
+   "source": "Freshness",
+   "relation": "uses",
+   "target": "Action-time revalidation",
+   "verdict": "supported",
+   "reason": "Quote lists action-time revalidation among freshness mechanisms."
+  },
+  {
+   "id": 4,
+   "source": "Source-to-index lag",
+   "relation": "contrasts_with",
+   "target": "Retrieval time",
+   "verdict": "supported",
+   "reason": "Quote contrasts source-to-index lag with retrieval time."
+  },
+  {
+   "id": 5,
+   "source": "Memory",
+   "relation": "contrasts_with",
+   "target": "Permanent authority",
+   "verdict": "supported",
+   "reason": "Quote contrasts memory with permanent authority via \"not\"."
+  }
+ ]
+}

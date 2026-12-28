@@ -1,0 +1,138 @@
+{
+ "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f403dd656d8c725d",
+ "extracted_at": "2026-12-28T14:08:57-05:00",
+ "prompt_tokens": 1714,
+ "completion_tokens": 4732,
+ "reasoning_tokens": 3837,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.5,
+ "completion_tokens_all": 4732,
+ "entities": [
+  {
+   "name": "Freshness",
+   "type": "Concept",
+   "quote": "freshness must be a machine-enforced precondition for action"
+  },
+  {
+   "name": "Action-time revalidation",
+   "type": "Method",
+   "quote": "through freshness metadata, age limits by action, action-time revalidation, and fail-closed fallback"
+  },
+  {
+   "name": "Freshness-aware retrieval",
+   "type": "Method",
+   "quote": "Microsoft's freshness-aware retrieval biases ranking toward newer documents"
+  },
+  {
+   "name": "Microsoft",
+   "type": "Organization",
+   "quote": "Microsoft's freshness-aware retrieval biases ranking toward newer documents"
+  },
+  {
+   "name": "Read tools",
+   "type": "Concept",
+   "quote": "Read tools allow broad access for reasoning, while action tools carry narrower permissions"
+  },
+  {
+   "name": "Action tools",
+   "type": "Concept",
+   "quote": "Read tools allow broad access for reasoning, while action tools carry narrower permissions"
+  },
+  {
+   "name": "Read-time context",
+   "type": "Concept",
+   "quote": "The guide separates read-time context from action-time evidence"
+  },
+  {
+   "name": "Action-time evidence",
+   "type": "Concept",
+   "quote": "The guide separates read-time context from action-time evidence"
+  },
+  {
+   "name": "Source-to-index lag",
+   "type": "Metric",
+   "quote": "Measure end-to-end source-to-index lag, not just retrieval time"
+  },
+  {
+   "name": "Retrieval time",
+   "type": "Metric",
+   "quote": "Measure end-to-end source-to-index lag, not just retrieval time"
+  },
+  {
+   "name": "Memory",
+   "type": "Concept",
+   "quote": "Memory is a clue to re-query, not permanent authority"
+  },
+  {
+   "name": "Permanent authority",
+   "type": "Concept",
+   "quote": "Memory is a clue to re-query, not permanent authority"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Freshness-aware retrieval",
+   "relation": "proposed_by",
+   "target": "Microsoft",
+   "quote": "Microsoft's freshness-aware retrieval biases ranking toward newer documents",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes freshness-aware retrieval to Microsoft."
+  },
+  {
+   "source": "Read tools",
+   "relation": "contrasts_with",
+   "target": "Action tools",
+   "quote": "Read tools allow broad access for reasoning, while action tools carry narrower permissions",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts read tools and action tools with \"while\"."
+  },
+  {
+   "source": "Read-time context",
+   "relation": "contrasts_with",
+   "target": "Action-time evidence",
+   "quote": "The guide separates read-time context from action-time evidence",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the guide separates the two concepts."
+  },
+  {
+   "source": "Freshness",
+   "relation": "uses",
+   "target": "Action-time revalidation",
+   "quote": "through freshness metadata, age limits by action, action-time revalidation, and fail-closed fallback",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists action-time revalidation among freshness mechanisms.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Source-to-index lag",
+   "relation": "contrasts_with",
+   "target": "Retrieval time",
+   "quote": "Measure end-to-end source-to-index lag, not just retrieval time",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts source-to-index lag with retrieval time."
+  },
+  {
+   "source": "Memory",
+   "relation": "contrasts_with",
+   "target": "Permanent authority",
+   "quote": "Memory is a clue to re-query, not permanent authority",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts memory with permanent authority via \"not\"."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

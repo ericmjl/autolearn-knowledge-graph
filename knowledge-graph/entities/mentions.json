@@ -31392,6 +31392,87 @@
   "how": "alias"
  },
  {
+  "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+  "kind": "evergreen",
+  "surface": "Freshness",
+  "type": "Concept",
+  "quote": "Freshness is a machine-checked precondition of the write, not of the step.",
+  "id": "freshness",
+  "how": "alias"
+ },
+ {
+  "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+  "kind": "evergreen",
+  "surface": "Evidence contract",
+  "type": "Concept",
+  "quote": "The mechanism is an evidence contract that deterministic code evaluates before the action runs.",
+  "id": "evidence-contract",
+  "how": "new"
+ },
+ {
+  "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+  "kind": "evergreen",
+  "surface": "Freshness windows",
+  "type": "Concept",
+  "quote": "Freshness windows attach to the action rather than the agent: a customer name may be safe to reuse for hours, inventory needs minute-level checks, and a fraud score needs seconds.",
+  "id": "freshness-windows",
+  "how": "new"
+ },
+ {
+  "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+  "kind": "evergreen",
+  "surface": "Optimistic concurrency",
+  "type": "Method",
+  "quote": "using optimistic concurrency, a current_version check, or a canonical hash.",
+  "id": "optimistic-concurrency",
+  "how": "new"
+ },
+ {
+  "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+  "kind": "evergreen",
+  "surface": "current_version check",
+  "type": "Method",
+  "quote": "using optimistic concurrency, a current_version check, or a canonical hash.",
+  "id": "current_version-check",
+  "how": "new"
+ },
+ {
+  "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+  "kind": "evergreen",
+  "surface": "Source-to-index lag",
+  "type": "Metric",
+  "quote": "The signal that detects staleness is the source-to-index lag, not the time since the agent read the index.",
+  "id": "source-to-index-lag",
+  "how": "new"
+ },
+ {
+  "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+  "kind": "evergreen",
+  "surface": "Selective refresh",
+  "type": "Method",
+  "quote": "selective refresh for high-impact reads and aggressive caching for stable data is the right split.",
+  "id": "selective-refresh",
+  "how": "new"
+ },
+ {
+  "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+  "kind": "evergreen",
+  "surface": "Aggressive caching",
+  "type": "Method",
+  "quote": "selective refresh for high-impact reads and aggressive caching for stable data is the right split.",
+  "id": "aggressive-caching",
+  "how": "new"
+ },
+ {
+  "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+  "kind": "evergreen",
+  "surface": "Action boundary",
+  "type": "Concept",
+  "quote": "the action boundary re-reads the declared dependency set at execution time and fails closed on incomplete validation",
+  "id": "action-boundary",
+  "how": "alias"
+ },
+ {
   "note": "freshness-requires-a-pipeline-of-metadata-decay-and-regression-tests",
   "kind": "evergreen",
   "surface": "staleness",
@@ -52233,7 +52314,7 @@
   "type": "Concept",
   "quote": "The article contrasts cost visibility with cost enforcement for AI agents.",
   "id": "cost-visibility",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
@@ -52242,7 +52323,7 @@
   "type": "Concept",
   "quote": "Enforcement is pre-execution, not post-execution.",
   "id": "enforcement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
@@ -52251,7 +52332,7 @@
   "type": "Concept",
   "quote": "Task-level granularity defeats agent-level ceilings.",
   "id": "task-level-granularity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
@@ -52260,7 +52341,7 @@
   "type": "Concept",
   "quote": "Task-level granularity defeats agent-level ceilings.",
   "id": "agent-level-ceilings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
@@ -52269,7 +52350,7 @@
   "type": "Concept",
   "quote": "The 90th/99th percentile baseline is the practical starting protocol.",
   "id": "90th-99th-percentile-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
@@ -52278,7 +52359,7 @@
   "type": "Organization",
   "quote": "Waxell's own setup pairs an Observe baseline with Runtime ceilings derived from the 90th/99th percentile of observed task-type consumption.",
   "id": "waxell",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
@@ -52296,7 +52377,7 @@
   "type": "Concept",
   "quote": "API-key rotation (collateral damage) as the only hard stop",
   "id": "api-key-rotation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-cost-enforcement-before-vs-after-2026",
@@ -52305,7 +52386,7 @@
   "type": "Concept",
   "quote": "The before state converges on weekly checks, Slack alerts investigated in minutes or hours, and API-key rotation (collateral damage) as the only hard stop.",
   "id": "before-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-error-handling-guide-2026-retries-fallbacks",
@@ -86848,6 +86929,114 @@
   "quote": "missing scheduled runs interrupt the consecutive-run rule and trigger a separate freshness signal",
   "id": "freshness-signal",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+  "kind": "source-note",
+  "surface": "Freshness",
+  "type": "Concept",
+  "quote": "freshness must be a machine-enforced precondition for action",
+  "id": "freshness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+  "kind": "source-note",
+  "surface": "Action-time revalidation",
+  "type": "Method",
+  "quote": "through freshness metadata, age limits by action, action-time revalidation, and fail-closed fallback",
+  "id": "action-time-revalidation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+  "kind": "source-note",
+  "surface": "Freshness-aware retrieval",
+  "type": "Method",
+  "quote": "Microsoft's freshness-aware retrieval biases ranking toward newer documents",
+  "id": "freshness-aware-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+  "kind": "source-note",
+  "surface": "Microsoft",
+  "type": "Organization",
+  "quote": "Microsoft's freshness-aware retrieval biases ranking toward newer documents",
+  "id": "microsoft",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+  "kind": "source-note",
+  "surface": "Read tools",
+  "type": "Concept",
+  "quote": "Read tools allow broad access for reasoning, while action tools carry narrower permissions",
+  "id": "read-tool",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+  "kind": "source-note",
+  "surface": "Action tools",
+  "type": "Concept",
+  "quote": "Read tools allow broad access for reasoning, while action tools carry narrower permissions",
+  "id": "action-tools",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+  "kind": "source-note",
+  "surface": "Read-time context",
+  "type": "Concept",
+  "quote": "The guide separates read-time context from action-time evidence",
+  "id": "read-time-context",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+  "kind": "source-note",
+  "surface": "Action-time evidence",
+  "type": "Concept",
+  "quote": "The guide separates read-time context from action-time evidence",
+  "id": "action-time-evidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+  "kind": "source-note",
+  "surface": "Source-to-index lag",
+  "type": "Metric",
+  "quote": "Measure end-to-end source-to-index lag, not just retrieval time",
+  "id": "source-to-index-lag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+  "kind": "source-note",
+  "surface": "Retrieval time",
+  "type": "Metric",
+  "quote": "Measure end-to-end source-to-index lag, not just retrieval time",
+  "id": "retrieval-time",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+  "kind": "source-note",
+  "surface": "Memory",
+  "type": "Concept",
+  "quote": "Memory is a clue to re-query, not permanent authority",
+  "id": "memory",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-stop-an-ai-agent-from-acting-on-stale-data",
+  "kind": "source-note",
+  "surface": "Permanent authority",
+  "type": "Concept",
+  "quote": "Memory is a clue to re-query, not permanent authority",
+  "id": "permanent-authority",
+  "how": "new"
  },
  {
   "note": "notes-on-how-to-use-decision-models-for-evals-hamel-s-blog",
@@ -142404,7 +142593,7 @@
   "type": "Concept",
   "quote": "The ceiling is only honest when it comes from measurement.",
   "id": "ceiling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",
@@ -142413,7 +142602,7 @@
   "type": "Tool",
   "quote": "Waxell Observe captures baseline token consumption per task type over two to four weeks of production traffic",
   "id": "waxell-observe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pre-execution-budget-ceilings-not-dashboards-stop-agent-spend-at-the-wall",

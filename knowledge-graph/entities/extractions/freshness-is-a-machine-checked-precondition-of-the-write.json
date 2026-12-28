@@ -1,0 +1,89 @@
+{
+ "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "54149bca9d10f4cc",
+ "extracted_at": "2026-12-28T14:09:05-05:00",
+ "prompt_tokens": 1544,
+ "completion_tokens": 5019,
+ "reasoning_tokens": 4427,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.6,
+ "completion_tokens_all": 5019,
+ "entities": [
+  {
+   "name": "Freshness",
+   "type": "Concept",
+   "quote": "Freshness is a machine-checked precondition of the write, not of the step."
+  },
+  {
+   "name": "Evidence contract",
+   "type": "Concept",
+   "quote": "The mechanism is an evidence contract that deterministic code evaluates before the action runs."
+  },
+  {
+   "name": "Freshness windows",
+   "type": "Concept",
+   "quote": "Freshness windows attach to the action rather than the agent: a customer name may be safe to reuse for hours, inventory needs minute-level checks, and a fraud score needs seconds."
+  },
+  {
+   "name": "Optimistic concurrency",
+   "type": "Method",
+   "quote": "using optimistic concurrency, a current_version check, or a canonical hash."
+  },
+  {
+   "name": "current_version check",
+   "type": "Method",
+   "quote": "using optimistic concurrency, a current_version check, or a canonical hash."
+  },
+  {
+   "name": "Source-to-index lag",
+   "type": "Metric",
+   "quote": "The signal that detects staleness is the source-to-index lag, not the time since the agent read the index."
+  },
+  {
+   "name": "Selective refresh",
+   "type": "Method",
+   "quote": "selective refresh for high-impact reads and aggressive caching for stable data is the right split."
+  },
+  {
+   "name": "Aggressive caching",
+   "type": "Method",
+   "quote": "selective refresh for high-impact reads and aggressive caching for stable data is the right split."
+  },
+  {
+   "name": "Action boundary",
+   "type": "Concept",
+   "quote": "the action boundary re-reads the declared dependency set at execution time and fails closed on incomplete validation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Optimistic concurrency",
+   "relation": "contrasts_with",
+   "target": "current_version check",
+   "quote": "using optimistic concurrency, a current_version check, or a canonical hash.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists optimistic concurrency and current_version check as alternatives (\"or\")."
+  },
+  {
+   "source": "Selective refresh",
+   "relation": "contrasts_with",
+   "target": "Aggressive caching",
+   "quote": "selective refresh for high-impact reads and aggressive caching for stable data is the right split.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets selective refresh and aggressive caching as a split of alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

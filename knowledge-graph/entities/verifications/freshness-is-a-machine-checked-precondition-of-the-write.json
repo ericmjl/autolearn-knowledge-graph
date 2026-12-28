@@ -1,0 +1,30 @@
+{
+ "note": "freshness-is-a-machine-checked-precondition-of-the-write",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 894,
+ "completion_tokens": 255,
+ "reasoning_tokens": 162,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.2,
+ "completion_tokens_all": 255,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Optimistic concurrency",
+   "relation": "contrasts_with",
+   "target": "current_version check",
+   "verdict": "supported",
+   "reason": "Quote lists optimistic concurrency and current_version check as alternatives (\"or\")."
+  },
+  {
+   "id": 1,
+   "source": "Selective refresh",
+   "relation": "contrasts_with",
+   "target": "Aggressive caching",
+   "verdict": "supported",
+   "reason": "Quote sets selective refresh and aggressive caching as a split of alternatives."
+  }
+ ]
+}
