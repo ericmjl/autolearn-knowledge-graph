@@ -46692,6 +46692,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see.md"
+    },
+    {
+      "id": "raw-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
+      "type": "RawArticle",
+      "label": "Which Agent Actions Need a Human Approval Gate (And How to Keep the Gate Meaningful) | DataBackfill",
+      "title": "Which Agent Actions Need a Human Approval Gate (And How to Keep the Gate Meaningful) | DataBackfill",
+      "url": "https://databackfill.com/blog/which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gat",
+      "hash_sha256": "db77c8d425acd80f",
+      "fetched_at": "2026-12-28T01:01:57Z",
+      "fetch_status": "ok",
+      "domain": "databackfill.com",
+      "path": "raw/which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful.md",
+      "created_at": "2026-12-28T01:13:43Z"
+    },
+    {
+      "id": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
+      "type": "SourceNote",
+      "label": "Notes on: Which Agent Actions Need a Human Approval Gate (And How to Keep the Gate Meaningful) | DataBackfill",
+      "title": "Notes on: Which Agent Actions Need a Human Approval Gate (And How to Keep the Gate Meaningful) | DataBackfill",
+      "raw": "which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
+      "url": "https://databackfill.com/blog/which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gat",
+      "created_at": "2026-12-28T01:02:40Z",
+      "updated_at": "2026-12-28T01:02:40Z",
+      "path": "source-notes/notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful.md"
+    },
+    {
+      "id": "per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval",
+      "type": "EvergreenNote",
+      "label": "Per-action risk tiers, not a global toggle, decide which writes need approval",
+      "title": "Per-action risk tiers, not a global toggle, decide which writes need approval",
+      "slug": "per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval",
+      "inputs": [
+        "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
+        "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
+      ],
+      "provenance_urls": [
+        "https://databackfill.com/blog/which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gat",
+        "https://jeremycleland.com/blog/approval-fatigue-ai-agent-action-gates",
+        "https://dev.to/max_quimby/your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for-5233",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-28T01:09:47Z",
+      "updated_at": "2026-12-28T01:09:47Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval.md"
     }
   ],
   "edges": [
@@ -71072,6 +71120,118 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+      "target": "retrieval-corpus",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
+      "target": "user-feedback",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -75045,6 +75205,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
       "target": "raw-where-just-in-time-context-retrieval-silently-breaks-john-young"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
+      "target": "raw-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful"
     },
     {
       "type": "SUMMARIZES",
@@ -82107,6 +82272,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval",
+      "target": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval",
+      "target": "approval-fatigue-breaks-the-action-layer-gate-unless-approvals-stay-bounded"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor",
       "target": "notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents"
     },
@@ -85901,113 +86076,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-calibrated-abstention-the-capability-every-layer-of-your-llm-stack-punishes-tianpan-co",
-      "target": "user-feedback",
+      "source": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
+      "target": "human-in-the-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-embedding-drift-and-stale-vectors-the-silent-rag-pipeline-killer",
-      "target": "user-feedback",
+      "source": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
+      "target": "single-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
-      "target": "user-feedback",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
-      "target": "user-feedback",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
-      "target": "retrieved-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
-      "target": "eval-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-benchmarks-vs-production-evals-in-2026-why-public-scores-mislead",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-mlflow-open-source-ai-platform-for-agents-llms-models",
-      "target": "user-feedback",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring",
-      "target": "user-feedback",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better",
-      "target": "user-feedback",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
-      "target": "user-feedback",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
-      "target": "user-feedback",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
-      "target": "retrieval-corpus",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
-      "target": "eval-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "real-time-perplexity-and-coherence-monitors-catch-silent-production-judge-drift",
-      "target": "user-feedback",
+      "source": "per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval",
+      "target": "single-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
