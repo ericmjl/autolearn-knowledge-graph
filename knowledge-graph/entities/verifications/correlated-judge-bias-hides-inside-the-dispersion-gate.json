@@ -1,0 +1,46 @@
+{
+ "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1049,
+ "completion_tokens": 1379,
+ "reasoning_tokens": 1199,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.2,
+ "completion_tokens_all": 1379,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "coupled-consensus",
+   "relation": "measured_by",
+   "target": "mean confidence",
+   "verdict": "supported",
+   "reason": "Quote says coupled-consensus accepts a step only when mean confidence clears 0.6."
+  },
+  {
+   "id": 1,
+   "source": "coupled-consensus",
+   "relation": "measured_by",
+   "target": "dispersion",
+   "verdict": "supported",
+   "reason": "Quote says coupled-consensus accepts a step only when dispersion stays below 0.1."
+  },
+  {
+   "id": 2,
+   "source": "confounder-aware aggregation",
+   "relation": "measured_by",
+   "target": "error",
+   "verdict": "supported",
+   "reason": "Quote reports confounder-aware aggregation reduces error by up to 26.8%."
+  },
+  {
+   "id": 3,
+   "source": "correlated judge bias",
+   "relation": "part_of",
+   "target": "dispersion gate",
+   "verdict": "supported",
+   "reason": "Quote says correlated judge bias hides inside the dispersion gate."
+  }
+ ]
+}

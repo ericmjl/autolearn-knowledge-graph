@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "716309695b93e893",
+ "extracted_at": "2026-12-27T18:16:34-05:00",
+ "prompt_tokens": 1452,
+ "completion_tokens": 3647,
+ "reasoning_tokens": 2866,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 97.0,
+ "completion_tokens_all": 3647,
+ "entities": [
+  {
+   "name": "CARE",
+   "type": "Method",
+   "quote": "CARE models judge scores as arising from a latent true-quality signal plus shared confounding factors"
+  },
+  {
+   "name": "Zhao",
+   "type": "Person",
+   "quote": "The arXiv abstract of the CARE paper (Zhao, Shin, Huang, Namburi, Sala, 2026)"
+  },
+  {
+   "name": "aggregation error",
+   "type": "Metric",
+   "quote": "CARE reduces aggregation error across 12 benchmarks."
+  },
+  {
+   "name": "shared latent confounders",
+   "type": "Concept",
+   "quote": "Shared latent confounders such as verbosity, stylistic preferences, and training artifacts cause standard aggregation rules to provide little gain or even amplify systematic mistakes."
+  },
+  {
+   "name": "correlated errors",
+   "type": "Concept",
+   "quote": "Correlated errors come from shared latent confounders."
+  },
+  {
+   "name": "latent true-quality signal",
+   "type": "Concept",
+   "quote": "CARE explicitly models judge scores as arising from both a latent true-quality signal and shared confounding factors"
+  },
+  {
+   "name": "shared confounding factors",
+   "type": "Concept",
+   "quote": "CARE models judge scores as arising from a latent true-quality signal plus shared confounding factors"
+  },
+  {
+   "name": "Majority vote",
+   "type": "Method",
+   "quote": "Majority vote and averaging implicitly treat judges as providing independent estimates of true quality"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CARE",
+   "relation": "proposed_by",
+   "target": "Zhao",
+   "quote": "The arXiv abstract of the CARE paper (Zhao, Shin, Huang, Namburi, Sala, 2026)",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies Zhao as author of the CARE paper."
+  },
+  {
+   "source": "correlated errors",
+   "relation": "depends_on",
+   "target": "shared latent confounders",
+   "quote": "Correlated errors come from shared latent confounders.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states correlated errors come from shared latent confounders."
+  },
+  {
+   "source": "CARE",
+   "relation": "uses",
+   "target": "latent true-quality signal",
+   "quote": "CARE explicitly models judge scores as arising from both a latent true-quality signal and shared confounding factors",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CARE models scores as arising from a latent true-quality signal.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CARE",
+   "relation": "uses",
+   "target": "shared confounding factors",
+   "quote": "CARE models judge scores as arising from a latent true-quality signal plus shared confounding factors",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CARE models scores as arising from shared confounding factors.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Majority vote",
+   "relation": "contrasts_with",
+   "target": "correlated errors",
+   "quote": "Majority vote and averaging implicitly treat judges as providing independent estimates of true quality, but in practice judges exhibit correlated errors.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts majority vote's independence assumption with correlated errors."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "CARE",
+   "relation": "measured_by",
+   "target": "aggregation error",
+   "quote": "CARE reduces aggregation error across 12 benchmarks.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says CARE reduces aggregation error, not that it is measured by it."
+  }
+ ]
+}

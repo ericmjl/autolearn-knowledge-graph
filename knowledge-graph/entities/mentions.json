@@ -20736,6 +20736,96 @@
   "how": "alias"
  },
  {
+  "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+  "kind": "evergreen",
+  "surface": "correlated judge bias",
+  "type": "Concept",
+  "quote": "Correlated judge bias hides inside the dispersion gate that coupled consensus implements.",
+  "id": "correlated-judge-bias",
+  "how": "new"
+ },
+ {
+  "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+  "kind": "evergreen",
+  "surface": "coupled-consensus",
+  "type": "Method",
+  "quote": "The coupled-consensus approach couples three frozen judges' scores to where the other judges landed and accepts a step only when mean confidence clears 0.6 and dispersion stays below 0.1",
+  "id": "coupled-consensus",
+  "how": "new"
+ },
+ {
+  "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+  "kind": "evergreen",
+  "surface": "dispersion gate",
+  "type": "Concept",
+  "quote": "dispersion gate that coupled consensus implements",
+  "id": "dispersion-gate",
+  "how": "new"
+ },
+ {
+  "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+  "kind": "evergreen",
+  "surface": "confounder-aware aggregation",
+  "type": "Method",
+  "quote": "Confounder-aware aggregation separates quality from confounders without ground-truth labels",
+  "id": "confounder-aware-aggregation",
+  "how": "new"
+ },
+ {
+  "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+  "kind": "evergreen",
+  "surface": "mean confidence",
+  "type": "Metric",
+  "quote": "mean confidence clears 0.6",
+  "id": "mean-confidence",
+  "how": "alias"
+ },
+ {
+  "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+  "kind": "evergreen",
+  "surface": "dispersion",
+  "type": "Metric",
+  "quote": "dispersion stays below 0.1",
+  "id": "dispersion",
+  "how": "new"
+ },
+ {
+  "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+  "kind": "evergreen",
+  "surface": "error",
+  "type": "Metric",
+  "quote": "reduces error by up to 26.8%",
+  "id": "errors",
+  "how": "alias"
+ },
+ {
+  "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+  "kind": "evergreen",
+  "surface": "CARE",
+  "type": "Paper",
+  "quote": "In the CARE source, judge scores arise from a latent true-quality signal plus shared confounding factors",
+  "id": "care",
+  "how": "alias"
+ },
+ {
+  "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+  "kind": "evergreen",
+  "surface": "effective vote count",
+  "type": "Concept",
+  "quote": "read the panel's effective vote count beside the dispersion metric",
+  "id": "effective-vote-count",
+  "how": "new"
+ },
+ {
+  "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+  "kind": "evergreen",
+  "surface": "shared confounding factors",
+  "type": "Concept",
+  "quote": "shared confounding factors such as verbosity, stylistic preferences, and training artifacts",
+  "id": "shared-confounding-factors",
+  "how": "new"
+ },
+ {
   "note": "correlation-ids-tie-human-approval-checkpoints-to-agent-actions-across-providers",
   "kind": "evergreen",
   "surface": "correlation ID",
@@ -61353,6 +61443,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+  "kind": "source-note",
+  "surface": "CARE",
+  "type": "Method",
+  "quote": "CARE models judge scores as arising from a latent true-quality signal plus shared confounding factors",
+  "id": "care",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+  "kind": "source-note",
+  "surface": "Zhao",
+  "type": "Person",
+  "quote": "The arXiv abstract of the CARE paper (Zhao, Shin, Huang, Namburi, Sala, 2026)",
+  "id": "zhao",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+  "kind": "source-note",
+  "surface": "aggregation error",
+  "type": "Metric",
+  "quote": "CARE reduces aggregation error across 12 benchmarks.",
+  "id": "aggregation-error",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+  "kind": "source-note",
+  "surface": "shared latent confounders",
+  "type": "Concept",
+  "quote": "Shared latent confounders such as verbosity, stylistic preferences, and training artifacts cause standard aggregation rules to provide little gain or even amplify systematic mistakes.",
+  "id": "shared-latent-confounders",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+  "kind": "source-note",
+  "surface": "correlated errors",
+  "type": "Concept",
+  "quote": "Correlated errors come from shared latent confounders.",
+  "id": "correlated-errors",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+  "kind": "source-note",
+  "surface": "latent true-quality signal",
+  "type": "Concept",
+  "quote": "CARE explicitly models judge scores as arising from both a latent true-quality signal and shared confounding factors",
+  "id": "latent-true-quality-signal",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+  "kind": "source-note",
+  "surface": "shared confounding factors",
+  "type": "Concept",
+  "quote": "CARE models judge scores as arising from a latent true-quality signal plus shared confounding factors",
+  "id": "shared-confounding-factors",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+  "kind": "source-note",
+  "surface": "Majority vote",
+  "type": "Method",
+  "quote": "Majority vote and averaging implicitly treat judges as providing independent estimates of true quality",
+  "id": "majority-vote",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory",
   "kind": "source-note",
   "surface": "CARTA",
@@ -71160,7 +71322,7 @@
   "type": "Concept",
   "quote": "confidential is not the same as context-bound",
   "id": "confidential",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
@@ -71169,7 +71331,7 @@
   "type": "Concept",
   "quote": "confidential is not the same as context-bound, and context-bound is not the same as authorized",
   "id": "context-bound",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
@@ -71178,7 +71340,7 @@
   "type": "Concept",
   "quote": "context-bound is not the same as authorized",
   "id": "authorized",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
@@ -71187,7 +71349,7 @@
   "type": "Concept",
   "quote": "Client-carried state is a confused-deputy problem.",
   "id": "confused-deputy-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
@@ -71205,7 +71367,7 @@
   "type": "Concept",
   "quote": "Hidden model state is untrusted input.",
   "id": "hidden-model-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable",
@@ -142134,7 +142296,7 @@
   "type": "Concept",
   "quote": "A provider can turn a replayed encrypted reasoning block from a bearer capability into a rejected handle",
   "id": "bearer-capability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
@@ -142143,7 +142305,7 @@
   "type": "Concept",
   "quote": "A provider can turn a replayed encrypted reasoning block from a bearer capability into a rejected handle",
   "id": "rejected-handle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
@@ -142152,7 +142314,7 @@
   "type": "Concept",
   "quote": "with separate keys, short lifetimes, and default refusal of cross-model substitution",
   "id": "cross-model-substitution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",

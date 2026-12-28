@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1044,
+ "completion_tokens": 1307,
+ "reasoning_tokens": 1065,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 46.8,
+ "completion_tokens_all": 1307,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CARE",
+   "relation": "proposed_by",
+   "target": "Zhao",
+   "verdict": "supported",
+   "reason": "Quote identifies Zhao as author of the CARE paper."
+  },
+  {
+   "id": 1,
+   "source": "CARE",
+   "relation": "measured_by",
+   "target": "aggregation error",
+   "verdict": "wrong_type",
+   "reason": "Quote says CARE reduces aggregation error, not that it is measured by it."
+  },
+  {
+   "id": 2,
+   "source": "correlated errors",
+   "relation": "depends_on",
+   "target": "shared latent confounders",
+   "verdict": "supported",
+   "reason": "Quote states correlated errors come from shared latent confounders."
+  },
+  {
+   "id": 3,
+   "source": "CARE",
+   "relation": "uses",
+   "target": "latent true-quality signal",
+   "verdict": "supported",
+   "reason": "Quote says CARE models scores as arising from a latent true-quality signal."
+  },
+  {
+   "id": 4,
+   "source": "CARE",
+   "relation": "uses",
+   "target": "shared confounding factors",
+   "verdict": "supported",
+   "reason": "Quote says CARE models scores as arising from shared confounding factors."
+  },
+  {
+   "id": 5,
+   "source": "Majority vote",
+   "relation": "contrasts_with",
+   "target": "correlated errors",
+   "verdict": "supported",
+   "reason": "Quote contrasts majority vote's independence assumption with correlated errors."
+  }
+ ]
+}

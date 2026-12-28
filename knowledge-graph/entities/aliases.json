@@ -26016,7 +26016,9 @@
   "errors": {
    "name": "errors",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "error"
+   ],
    "status": "auto"
   },
   "verifier-checked-outcomes": {
@@ -65210,6 +65212,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "correlated-judge-bias": {
+   "name": "correlated judge bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coupled-consensus": {
+   "name": "coupled-consensus",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dispersion-gate": {
+   "name": "dispersion gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confounder-aware-aggregation": {
+   "name": "confounder-aware aggregation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dispersion": {
+   "name": "dispersion",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "effective-vote-count": {
+   "name": "effective vote count",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-confounding-factors": {
+   "name": "shared confounding factors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zhao": {
+   "name": "Zhao",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-latent-confounders": {
+   "name": "shared latent confounders",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latent-true-quality-signal": {
+   "name": "latent true-quality signal",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -100975,6 +101037,26 @@
    "string": 0.756,
    "cosine": 0.776,
    "note": "providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "dispersion",
+   "b": "dispersion metric",
+   "b_id": "dispersion-metric",
+   "string": 0.741,
+   "cosine": 0.901,
+   "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Zhao",
+   "b": "Hao",
+   "b_id": "hao",
+   "string": 0.857,
+   "cosine": 0.644,
+   "note": "notes-on-care-confounder-aware-aggregation-for-reliable-llm-evaluation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,121 @@
+{
+ "note": "correlated-judge-bias-hides-inside-the-dispersion-gate",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "38494bba74030273",
+ "extracted_at": "2026-12-27T18:17:13-05:00",
+ "prompt_tokens": 1392,
+ "completion_tokens": 4930,
+ "reasoning_tokens": 4081,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 135.7,
+ "completion_tokens_all": 4930,
+ "entities": [
+  {
+   "name": "correlated judge bias",
+   "type": "Concept",
+   "quote": "Correlated judge bias hides inside the dispersion gate that coupled consensus implements."
+  },
+  {
+   "name": "coupled-consensus",
+   "type": "Method",
+   "quote": "The coupled-consensus approach couples three frozen judges' scores to where the other judges landed and accepts a step only when mean confidence clears 0.6 and dispersion stays below 0.1"
+  },
+  {
+   "name": "dispersion gate",
+   "type": "Concept",
+   "quote": "dispersion gate that coupled consensus implements"
+  },
+  {
+   "name": "confounder-aware aggregation",
+   "type": "Method",
+   "quote": "Confounder-aware aggregation separates quality from confounders without ground-truth labels"
+  },
+  {
+   "name": "mean confidence",
+   "type": "Metric",
+   "quote": "mean confidence clears 0.6"
+  },
+  {
+   "name": "dispersion",
+   "type": "Metric",
+   "quote": "dispersion stays below 0.1"
+  },
+  {
+   "name": "error",
+   "type": "Metric",
+   "quote": "reduces error by up to 26.8%"
+  },
+  {
+   "name": "CARE",
+   "type": "Paper",
+   "quote": "In the CARE source, judge scores arise from a latent true-quality signal plus shared confounding factors"
+  },
+  {
+   "name": "effective vote count",
+   "type": "Concept",
+   "quote": "read the panel's effective vote count beside the dispersion metric"
+  },
+  {
+   "name": "shared confounding factors",
+   "type": "Concept",
+   "quote": "shared confounding factors such as verbosity, stylistic preferences, and training artifacts"
+  }
+ ],
+ "relations": [
+  {
+   "source": "coupled-consensus",
+   "relation": "measured_by",
+   "target": "mean confidence",
+   "quote": "The coupled-consensus approach couples three frozen judges' scores to where the other judges landed and accepts a step only when mean confidence clears 0.6 and dispersion stays below 0.1",
+   "verifier": "supported",
+   "verifier_reason": "Quote says coupled-consensus accepts a step only when mean confidence clears 0.6."
+  },
+  {
+   "source": "coupled-consensus",
+   "relation": "measured_by",
+   "target": "dispersion",
+   "quote": "The coupled-consensus approach couples three frozen judges' scores to where the other judges landed and accepts a step only when mean confidence clears 0.6 and dispersion stays below 0.1",
+   "verifier": "supported",
+   "verifier_reason": "Quote says coupled-consensus accepts a step only when dispersion stays below 0.1."
+  },
+  {
+   "source": "confounder-aware aggregation",
+   "relation": "measured_by",
+   "target": "error",
+   "quote": "Confounder-aware aggregation separates quality from confounders without ground-truth labels, quantifies the systematic bias omitted by aggregation that ignores confounding latent factors, and reduces error by up to 26.8% across 12 public benchmarks",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports confounder-aware aggregation reduces error by up to 26.8%."
+  },
+  {
+   "source": "correlated judge bias",
+   "relation": "part_of",
+   "target": "dispersion gate",
+   "quote": "Correlated judge bias hides inside the dispersion gate that coupled consensus implements.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says correlated judge bias hides inside the dispersion gate."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "coupled-consensus",
+    "relation": "uses",
+    "target": "dispersion gate",
+    "quote": "dispersion gate that coupled consensus implements"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}
