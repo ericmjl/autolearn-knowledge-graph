@@ -475,6 +475,13 @@
   "publication": "RockB",
   "date": "2026-07-08"
  },
+ "ai-agent-audit-log-integrity-is-append-only-enough-fullmakt": {
+  "title": "AI Agent Audit Log Integrity: Is Append-Only Enough? — Fullmakt",
+  "url": "https://fullmakt.ai/blog/ai-agent-audit-log-integrity-append-only",
+  "authors": "Fullmakt Team",
+  "publication": "Fullmakt",
+  "date": "2026-10-17"
+ },
  "ai-agent-error-handling-guide-2026-retries-fallbacks": {
   "title": "AI Agent Error Handling Guide 2026: Retries & Fallbacks",
   "url": "https://www.misar.blog/@synor/articles/ai-agent-error-handling",
