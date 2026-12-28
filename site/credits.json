@@ -2246,6 +2246,13 @@
   "publication": "Alphaxiv",
   "date": "2026-11-17"
  },
+ "guide-dynamic-tool-discovery": {
+  "title": "Guide: Dynamic Tool Discovery",
+  "url": "https://docs.spring.io/spring-ai/reference/guides/dynamic-tool-search.html",
+  "authors": "",
+  "publication": "docs.spring.io",
+  "date": "2025-11-04"
+ },
  "hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents": {
   "title": "HackBench: Detecting and Localizing Reward Hacking in Autoresearch Agents",
   "url": "https://facebookresearch.github.io/RAM/blogs/hackbench/",
