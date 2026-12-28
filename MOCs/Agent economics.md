@@ -89,6 +89,7 @@
 - [[apply-compaction-at-prefix-lookup-and-budget-admission-on-the-planned-savings|Apply compaction at prefix lookup and budget admission on the planned savings]]
 - [[compaction-thresholds-should-chase-the-cache-not-the-token-count|Compaction thresholds should chase the cache, not the token count]]
 - [[velocity-ceilings-and-halt-with-handoff-beat-step-budgets|Velocity ceilings and halt-with-handoff beat step budgets]]
+- [[bursts-size-the-pool-on-p99-and-success-rate-not-the-median|Bursts size the pool on P99 and success rate, not the median]]
 
 ## Open questions
 

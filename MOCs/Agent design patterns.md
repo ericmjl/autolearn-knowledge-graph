@@ -119,6 +119,7 @@
 - [[notes-on-prod-ready-probes-for-gemini|Prod-Ready Probes for Gemini]]
 - [[notes-on-how-we-made-an-ai-workflow-100x-cheaper-and-27-faster-we-stopped-asking-an-llm-to-decide|How we made an AI workflow 100x cheaper and 27% faster: we stopped asking an LLM to decide]]
 - [[notes-on-a-mechanistic-study-of-automated-failure-attribution-in-llm-based-agentic-systems|A Mechanistic Study of Automated Failure Attribution in LLM-based Agentic Systems]]
+- [[notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims|0.27s at 37%: What the August Sandbox Burst Benchmark Really Says About Cold-Start Claims]]
 
 ## Notes
 

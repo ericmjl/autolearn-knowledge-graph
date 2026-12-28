@@ -47046,6 +47046,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-semantic-check-beside-a-mad-baseline-catches-drift-shape-watch-misses.md"
+    },
+    {
+      "id": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+      "type": "RawArticle",
+      "label": "0.27s at 37%: What the August Sandbox Burst Benchmark Really Says About Cold-Start Claims",
+      "title": "0.27s at 37%: What the August Sandbox Burst Benchmark Really Says About Cold-Start Claims",
+      "url": "https://bex.co/blog/2026/10/04/superagent-sandbox-benchmark-cold-start-concurrency",
+      "hash_sha256": "dfc28ca76149a703",
+      "fetched_at": "2026-12-28T07:01:17Z",
+      "fetch_status": "ok",
+      "domain": "bex.co",
+      "path": "raw/0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims.md",
+      "created_at": "2026-12-28T07:04:41Z"
+    },
+    {
+      "id": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+      "type": "SourceNote",
+      "label": "Notes on: 0.27s at 37%: What the August Sandbox Burst Benchmark Really Says About Cold-Start Claims",
+      "title": "Notes on: 0.27s at 37%: What the August Sandbox Burst Benchmark Really Says About Cold-Start Claims",
+      "raw": "0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+      "url": "https://bex.co/blog/2026/10/04/superagent-sandbox-benchmark-cold-start-concurrency",
+      "created_at": "2026-12-28T07:01:45Z",
+      "updated_at": "2026-12-28T07:01:45Z",
+      "path": "source-notes/notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims.md"
+    },
+    {
+      "id": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+      "type": "EvergreenNote",
+      "label": "Bursts size the pool on P99 and success rate, not the median",
+      "title": "Bursts size the pool on P99 and success rate, not the median",
+      "slug": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+      "inputs": [
+        "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+        "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control"
+      ],
+      "provenance_urls": [
+        "https://bex.co/blog/2026/10/04/superagent-sandbox-benchmark-cold-start-concurrency",
+        "https://tianpan.co/blog/2026/07/02/the-warm-sandbox-pool",
+        "https://www.getqpro.com/blog/sandbox-startup-benchmark-2026",
+        "https://docs.openhands.dev/cookbook/warm-sandbox-pool",
+        "https://dev.to/aiagentengineering/how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies-14pk"
+      ],
+      "created_at": "2026-12-28T07:03:35Z",
+      "updated_at": "2026-12-28T07:03:35Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/bursts-size-the-pool-on-p99-and-success-rate-not-the-median.md"
     }
   ],
   "edges": [
@@ -71931,6 +71979,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
+      "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
     },
@@ -78366,6 +78419,16 @@
       "target": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays",
       "why": "A builds on B's task-property/baseline-strength boundary and adds scaffold accounting, equal-compute baselines, and an audit protocol.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+      "target": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "bursts-size-the-pool-on-p99-and-success-rate-not-the-median",
+      "target": "warm-pool-sizing-is-a-bet-on-traffic-you-don-t-control"
     },
     {
       "type": "SYNTHESIZES",
