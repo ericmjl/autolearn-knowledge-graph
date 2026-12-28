@@ -146,6 +146,7 @@
 - [[notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too|Quarantine Queues Let Flaky Tests Sneak Back In, Agents Too]]
 - [[notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable|Encrypted AI Reasoning Was Portable—and That Made It Exposable]]
 - [[notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub|GPT-6 Astra System Card - OpenAI Deployment Safety Hub]]
+- [[notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry|Flaky Tests: Quarantine With an Expiry, Not a Retry]]
 
 ## Notes
 
@@ -289,6 +290,7 @@
 - [[per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval|Per-action risk tiers, not a global toggle, decide which writes need approval]]
 - [[an-agent-audit-log-must-record-authority-and-survive-side-door-gaps|An agent audit log must record authority and survive side-door gaps]]
 - [[a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time|A registry-backed gateway rejects unsigned or mis-versioned servers at routing time]]
+- [[expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing|Expiry dates and a ratchet make flake quarantine self-enforcing]]
 
 ## Open questions
 

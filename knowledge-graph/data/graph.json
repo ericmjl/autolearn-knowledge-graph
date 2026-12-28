@@ -47304,6 +47304,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time.md"
+    },
+    {
+      "id": "raw-flaky-tests-quarantine-with-an-expiry-not-a-retry",
+      "type": "RawArticle",
+      "label": "Flaky Tests: Quarantine With an Expiry, Not a Retry",
+      "title": "Flaky Tests: Quarantine With an Expiry, Not a Retry",
+      "url": "https://dev.to/codego_3211/flaky-tests-quarantine-with-an-expiry-not-a-retry-23oi",
+      "hash_sha256": "3a4d3e30c43d3b7c",
+      "fetched_at": "2026-12-28T12:02:17Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/flaky-tests-quarantine-with-an-expiry-not-a-retry.md",
+      "created_at": "2026-12-28T12:07:27Z"
+    },
+    {
+      "id": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
+      "type": "SourceNote",
+      "label": "Notes on: Flaky Tests: Quarantine With an Expiry, Not a Retry",
+      "title": "Notes on: Flaky Tests: Quarantine With an Expiry, Not a Retry",
+      "raw": "flaky-tests-quarantine-with-an-expiry-not-a-retry",
+      "url": "https://dev.to/codego_3211/flaky-tests-quarantine-with-an-expiry-not-a-retry-23oi",
+      "created_at": "2026-12-28T12:02:48Z",
+      "updated_at": "2026-12-28T12:02:48Z",
+      "path": "source-notes/notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry.md"
+    },
+    {
+      "id": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+      "type": "EvergreenNote",
+      "label": "Expiry dates and a ratchet make flake quarantine self-enforcing",
+      "title": "Expiry dates and a ratchet make flake quarantine self-enforcing",
+      "slug": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+      "inputs": [
+        "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
+        "flake-budgets-and-variance-gates-keep-the-merge-gate-honest"
+      ],
+      "provenance_urls": [
+        "https://dev.to/codego_3211/flaky-tests-quarantine-with-an-expiry-not-a-retry-23oi",
+        "https://pnakhat.com/writing/flaky-agent-evals-ci.html",
+        "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://arxiv.org/html/2607.14890v1"
+      ],
+      "created_at": "2026-12-28T12:06:20Z",
+      "updated_at": "2026-12-28T12:06:20Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing.md"
     }
   ],
   "edges": [
@@ -72300,6 +72351,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -73728,6 +73828,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co",
       "target": "raw-flaky-tests-poison-agent-loops-faster-than-they-ever-hurt-humans-tianpan-co"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
+      "target": "raw-flaky-tests-quarantine-with-an-expiry-not-a-retry"
     },
     {
       "type": "SUMMARIZES",
@@ -80816,6 +80921,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+      "target": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "expiry-dates-and-a-ratchet-make-flake-quarantine-self-enforcing",
+      "target": "flake-budgets-and-variance-gates-keep-the-merge-gate-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "exponential-linear-and-step-decay-each-fit-a-different-content-velocity",
       "target": "notes-on-documentation-freshness-signals-for-ai-retrieval-systems"
     },
@@ -87299,50 +87414,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
-      "target": "production-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
-      "target": "agent-cannot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
-      "target": "mcp-server",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
-      "target": "agent-cannot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
-      "target": "routing",
+      "source": "notes-on-flaky-tests-quarantine-with-an-expiry-not-a-retry",
+      "target": "code-review",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
