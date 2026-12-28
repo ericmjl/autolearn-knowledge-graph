@@ -2001,6 +2001,13 @@
   "publication": "Tianpan_Co",
   "date": "2026-07-02"
  },
+ "flaky-tests-quarantine-with-an-expiry-not-a-retry": {
+  "title": "Flaky Tests: Quarantine With an Expiry, Not a Retry",
+  "url": "https://dev.to/codego_3211/flaky-tests-quarantine-with-an-expiry-not-a-retry-23oi",
+  "authors": "Emery Lin",
+  "publication": "DEV Community",
+  "date": "2026-12-03"
+ },
  "forest-of-thought-scaling-test-time-compute-for-enhancing-llm-reasoning": {
   "title": "Forest-of-Thought: Scaling Test-Time Compute for Enhancing LLM Reasoning",
   "url": "https://arxiv.org/html/2412.09078v5",
