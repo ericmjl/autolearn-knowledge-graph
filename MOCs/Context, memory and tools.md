@@ -81,6 +81,7 @@
 - [[notes-on-context-compaction-without-busting-your-prompt-cache-mugesh-rao|Context Compaction Without Busting Your Prompt Cache — Mugesh Rao]]
 - [[notes-on-pin-governance-constraints-across-agent-compaction|Pin Governance Constraints Across Agent Compaction]]
 - [[notes-on-gemini-mid-conversation-instructions-cache-intact-no-fee|Gemini mid-conversation instructions: cache intact, no fee]]
+- [[notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub|GPT-6 Astra System Card - OpenAI Deployment Safety Hub]]
 
 ## Notes
 

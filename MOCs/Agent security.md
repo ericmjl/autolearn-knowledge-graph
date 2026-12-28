@@ -145,6 +145,7 @@
 - [[notes-on-don-t-train-on-the-reasoning-trace-why-cot-monitoring-is-a-fragile-window-thinkpol|Don't Train on the Reasoning Trace: Why CoT Monitoring Is a Fragile Window - Thinkpol]]
 - [[notes-on-quarantine-queues-let-flaky-tests-sneak-back-in-agents-too|Quarantine Queues Let Flaky Tests Sneak Back In, Agents Too]]
 - [[notes-on-encrypted-ai-reasoning-was-portable-and-that-made-it-exposable|Encrypted AI Reasoning Was Portable—and That Made It Exposable]]
+- [[notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub|GPT-6 Astra System Card - OpenAI Deployment Safety Hub]]
 
 ## Notes
 

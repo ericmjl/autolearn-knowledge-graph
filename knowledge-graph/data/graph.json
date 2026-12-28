@@ -46740,6 +46740,60 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval.md"
+    },
+    {
+      "id": "raw-gpt-6-astra-system-card-openai-deployment-safety-hub",
+      "type": "RawArticle",
+      "label": "GPT-6 Astra System Card - OpenAI Deployment Safety Hub",
+      "title": "GPT-6 Astra System Card - OpenAI Deployment Safety Hub",
+      "url": "https://deploymentsafety.openai.com/gpt-6-astra",
+      "hash_sha256": "861527667d24d001",
+      "fetched_at": "2026-12-28T02:01:31Z",
+      "fetch_status": "ok",
+      "domain": "deploymentsafety.openai.com",
+      "path": "raw/gpt-6-astra-system-card-openai-deployment-safety-hub.md",
+      "created_at": "2026-12-28T02:07:31Z"
+    },
+    {
+      "id": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
+      "type": "SourceNote",
+      "label": "Notes on: GPT-6 Astra System Card - OpenAI Deployment Safety Hub",
+      "title": "Notes on: GPT-6 Astra System Card - OpenAI Deployment Safety Hub",
+      "raw": "gpt-6-astra-system-card-openai-deployment-safety-hub",
+      "url": "https://deploymentsafety.openai.com/gpt-6-astra",
+      "created_at": "2026-12-28T02:02:23Z",
+      "updated_at": "2026-12-28T02:02:23Z",
+      "path": "source-notes/notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub.md"
+    },
+    {
+      "id": "universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal",
+      "type": "EvergreenNote",
+      "label": "Universal monitoring pages humans but evasion thins the pause signal",
+      "title": "Universal monitoring pages humans but evasion thins the pause signal",
+      "slug": "universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal",
+      "inputs": [
+        "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
+        "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking"
+      ],
+      "provenance_urls": [
+        "https://deploymentsafety.openai.com/gpt-6-astra",
+        "https://theinjection.dev/items/openai-frontier-misalignment-monitoring/",
+        "https://commandline.microsoft.com/misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak/",
+        "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+      ],
+      "created_at": "2026-12-28T02:06:31Z",
+      "updated_at": "2026-12-28T02:06:31Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal.md"
     }
   ],
   "edges": [
@@ -71232,6 +71286,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -72800,6 +72875,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
       "target": "raw-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
+      "target": "raw-gpt-6-astra-system-card-openai-deployment-safety-hub"
     },
     {
       "type": "SUMMARIZES",
@@ -85700,6 +85780,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal",
+      "target": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal",
+      "target": "a-pausing-gate-holds-late-alerts-and-pausing-needs-conversation-tracking"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets",
       "target": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
     },
@@ -86076,22 +86166,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
-      "target": "human-in-the-loop",
+      "source": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-which-agent-actions-need-a-human-approval-gate-and-how-to-keep-the-gate-meaningful",
-      "target": "single-agent",
+      "source": "notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub",
+      "target": "full-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval",
-      "target": "single-agent",
+      "source": "universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal",
+      "target": "full-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

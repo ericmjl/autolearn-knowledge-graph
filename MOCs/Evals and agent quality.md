@@ -819,6 +819,7 @@
 - [[correlated-judge-bias-hides-inside-the-dispersion-gate|Correlated judge bias hides inside the dispersion gate]]
 - [[live-production-evals-score-the-rubric-vector-a-frozen-canary-cannot-see|Live production evals score the rubric vector a frozen canary cannot see]]
 - [[per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval|Per-action risk tiers, not a global toggle, decide which writes need approval]]
+- [[universal-monitoring-pages-humans-but-evasion-thins-the-pause-signal|Universal monitoring pages humans but evasion thins the pause signal]]
 
 ## Open questions
 
