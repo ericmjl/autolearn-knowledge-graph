@@ -288,6 +288,7 @@
 - [[providers-bind-replayable-reasoning-blocks-to-context-and-refuse-cross-model-substitution|Providers bind replayable reasoning blocks to context and refuse cross-model substitution]]
 - [[per-action-risk-tiers-not-a-global-toggle-decide-which-writes-need-approval|Per-action risk tiers, not a global toggle, decide which writes need approval]]
 - [[an-agent-audit-log-must-record-authority-and-survive-side-door-gaps|An agent audit log must record authority and survive side-door gaps]]
+- [[a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time|A registry-backed gateway rejects unsigned or mis-versioned servers at routing time]]
 
 ## Open questions
 

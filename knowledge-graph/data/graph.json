@@ -47255,6 +47255,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/rolling-judge-samples-catch-user-drift-before-scores-drop.md"
+    },
+    {
+      "id": "raw-mcp-server-registry-discovery-versioning-trust",
+      "type": "RawArticle",
+      "label": "MCP Server Registry: Discovery, Versioning, Trust",
+      "title": "MCP Server Registry: Discovery, Versioning, Trust",
+      "url": "https://mcp-beast.ai/blog/mcp-server-registry",
+      "hash_sha256": "093f84df00dc870c",
+      "fetched_at": "2026-12-28T11:01:24Z",
+      "fetch_status": "ok",
+      "domain": "mcp-beast.ai",
+      "path": "raw/mcp-server-registry-discovery-versioning-trust.md",
+      "created_at": "2026-12-28T11:05:28Z"
+    },
+    {
+      "id": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "type": "SourceNote",
+      "label": "Notes on: MCP Server Registry: Discovery, Versioning, Trust",
+      "title": "Notes on: MCP Server Registry: Discovery, Versioning, Trust",
+      "raw": "mcp-server-registry-discovery-versioning-trust",
+      "url": "https://mcp-beast.ai/blog/mcp-server-registry",
+      "created_at": "2026-12-28T11:01:53Z",
+      "updated_at": "2026-12-28T11:01:53Z",
+      "path": "source-notes/notes-on-mcp-server-registry-discovery-versioning-trust.md"
+    },
+    {
+      "id": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+      "type": "EvergreenNote",
+      "label": "A registry-backed gateway rejects unsigned or mis-versioned servers at routing time",
+      "title": "A registry-backed gateway rejects unsigned or mis-versioned servers at routing time",
+      "slug": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+      "inputs": [
+        "notes-on-mcp-server-registry-discovery-versioning-trust",
+        "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming"
+      ],
+      "provenance_urls": [
+        "https://mcp-beast.ai/blog/mcp-server-registry",
+        "https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/",
+        "https://www.infoq.com/articles/building-ai-agent-gateway-mcp/",
+        "https://martinfowler.com/articles/agentic-ai-security.html",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-28T11:04:13Z",
+      "updated_at": "2026-12-28T11:04:13Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time.md"
     }
   ],
   "edges": [
@@ -72181,6 +72230,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "context-size",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "token-spend",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-in-production",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+      "target": "agentic-workflows",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "rolling-judge-samples-catch-user-drift-before-scores-drop",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims",
       "target": "raw-0-27s-at-37-what-the-august-sandbox-burst-benchmark-really-says-about-cold-start-claims"
@@ -74584,6 +74703,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
       "target": "raw-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "target": "raw-mcp-server-registry-discovery-versioning-trust"
     },
     {
       "type": "SUMMARIZES",
@@ -77124,6 +77248,16 @@
       "target": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
       "why": "A builds on B\u2019s shortlist-not-verdict point by adding the internal gate machinery, grader design, error analysis, and operational metrics.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+      "target": "notes-on-mcp-server-registry-discovery-versioning-trust"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+      "target": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming"
     },
     {
       "type": "SYNTHESIZES",
@@ -87165,71 +87299,50 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-in-production",
-      "target": "context-size",
+      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-in-production",
-      "target": "output-tokens",
+      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-in-production",
-      "target": "eval-set",
+      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "target": "production-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-in-production",
-      "target": "eval-suite",
+      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-in-production",
-      "target": "agentic-workflows",
+      "source": "notes-on-mcp-server-registry-discovery-versioning-trust",
+      "target": "mcp-server",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-in-production",
-      "target": "token-spend",
+      "source": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-in-production",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "rolling-judge-samples-catch-user-drift-before-scores-drop",
-      "target": "agentic-workflows",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "rolling-judge-samples-catch-user-drift-before-scores-drop",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "rolling-judge-samples-catch-user-drift-before-scores-drop",
-      "target": "eval-suite",
+      "source": "a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

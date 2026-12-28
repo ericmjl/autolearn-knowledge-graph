@@ -84,6 +84,7 @@
 - [[notes-on-gpt-6-astra-system-card-openai-deployment-safety-hub|GPT-6 Astra System Card - OpenAI Deployment Safety Hub]]
 - [[notes-on-guide-dynamic-tool-discovery|Guide: Dynamic Tool Discovery]]
 - [[notes-on-context-compaction-and-why-long-agent-sessions-degrade|Context compaction and why long agent sessions degrade]]
+- [[notes-on-mcp-server-registry-discovery-versioning-trust|MCP Server Registry: Discovery, Versioning, Trust]]
 
 ## Notes
 
@@ -148,6 +149,7 @@
 - [[learned-compaction-shifts-the-failure-mode-from-the-trigger-to-the-continuation|Learned compaction shifts the failure mode from the trigger to the continuation]]
 - [[watermarked-epoch-compaction-re-enters-hot-after-one-cold-prefill|Watermarked epoch compaction re-enters hot after one cold prefill]]
 - [[mid-conversation-tool-injection-rides-system-input-not-the-top-level-tools-list|Mid-conversation tool injection rides system_input, not the top-level tools list]]
+- [[a-registry-backed-gateway-rejects-unsigned-or-mis-versioned-servers-at-routing-time|A registry-backed gateway rejects unsigned or mis-versioned servers at routing time]]
 
 ## Open questions
 
